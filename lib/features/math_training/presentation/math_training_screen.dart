@@ -13,6 +13,7 @@ import 'package:morpheusmath/core/widgets/star_burst_button.dart';
 import 'package:morpheusmath/features/english/presentation/widgets/wallet_star_app_bar_action.dart';
 import 'package:morpheusmath/features/math_training/domain/curriculum_progress_tree.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/elem_courses.dart';
+import 'package:morpheusmath/features/math_training/elementary/domain/elem_grade_label.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_course_screen.dart';
 import 'package:morpheusmath/features/math_diagnostic/data/learner_grade_repository.dart';
 import 'package:morpheusmath/features/math_diagnostic/domain/learner_grade_preference.dart';
@@ -557,7 +558,7 @@ class _ElementaryCourseBanner extends StatelessWidget {
               ),
             ),
             icon: const Icon(Icons.auto_stories),
-            label: Text(grade >= 7 ? '중${grade - 6} 개념학습' : '초$grade 개념정리·연산'),
+            label: Text(grade >= 7 ? '${elemGradeLabel(grade)} 개념학습' : '초$grade 개념정리·연산'),
           ),
           const SizedBox(width: 10),
           Expanded(

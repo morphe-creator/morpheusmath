@@ -45,7 +45,7 @@ class IqResultScreen extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Text(
-                    '추정 IQ  ${result.iqEstimate}',
+                    '연습용 추정 IQ  ${result.iqEstimate}',
                     key: const ValueKey('iq-result-iq'),
                     style: const TextStyle(
                       color: _seal,

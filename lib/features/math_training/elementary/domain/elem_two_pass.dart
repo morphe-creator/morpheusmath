@@ -47,6 +47,17 @@ class ElemTwoPassStep {
   final String? explain;
 }
 
+/// 같은 문제의 다른 풀이 하나(「다른 풀이 · 비교」 구역, 2026-12-11 장휘님 승인).
+class ElemTwoPassAlt {
+  const ElemTwoPassAlt({required this.name, required this.how});
+
+  /// 풀이 이름(예: 「칸별 뺄셈」).
+  final String name;
+
+  /// 어떻게 푸는지 한두 줄.
+  final String how;
+}
+
 /// 문제 하나에 붙는 두 번 풀이 안내.
 class ElemTwoPass {
   const ElemTwoPass({
@@ -56,7 +67,12 @@ class ElemTwoPass {
     required this.firstMove,
     required this.steps,
     this.figure,
+    this.workedExample,
     this.handoff = '이제 마지막 계산은 직접 해 봐요.',
+    this.entryPrompt,
+    this.alternatives = const [],
+    this.comparison,
+    this.whyNot,
   });
 
   /// 문제 유형 이름(예: 「움직이는 점과 거리의 제곱의 합」).
@@ -79,4 +95,24 @@ class ElemTwoPass {
 
   /// 2회차를 마친 뒤 호롱이 학생에게 남기는 말.
   final String handoff;
+
+  /// 별도 예제. 안내에 채점 문항의 정답을 노출하지 않으며 유형당 한 번만 연다.
+  final ({String id, String prompt, String summary})? workedExample;
+
+  // ── 선택 구역(2026-12-11 추가, 비워 두면 예전과 똑같이 동작) ──
+
+  /// 진입 물음(예: 「풀이를 같이 해 보고 갈까요, 바로 풀까요?」). 첫 호롱 말 뒤에 붙는다.
+  final String? entryPrompt;
+
+  /// 「다른 풀이 · 비교」: 같은 문제를 푸는 다른 길. 2회차를 마친 뒤 호롱이 하나씩 보여 준다.
+  final List<ElemTwoPassAlt> alternatives;
+
+  /// 두 풀이를 견준 한두 줄(어느 때 어느 풀이가 나은지).
+  final String? comparison;
+
+  /// 「안 되는 경우」: 익숙한 풀이가 통하지 않거나 너무 어려워지는 경우와 그 이유.
+  final String? whyNot;
+
+  /// 2회차 뒤에 보여 줄 선택 구역이 있는지.
+  bool get hasMoreWays => alternatives.isNotEmpty || (comparison?.trim().isNotEmpty ?? false) || (whyNot?.trim().isNotEmpty ?? false);
 }

@@ -14,6 +14,7 @@ import 'package:morpheusmath/features/nonfiction/data/nonfiction_progress.dart';
 import 'package:morpheusmath/core/services/quiz_answer_sound.dart';
 import 'package:morpheusmath/core/services/settings_repository.dart';
 import 'package:morpheusmath/core/widgets/achievement_star_row.dart';
+import 'package:morpheusmath/core/widgets/star_recharge_entry_button.dart';
 import 'package:morpheusmath/features/nonfiction/data/nonfiction_catalog.dart';
 import 'package:morpheusmath/features/nonfiction/data/nonfiction_choice_text.dart';
 import 'package:morpheusmath/features/nonfiction/data/nonfiction_models.dart';
@@ -86,6 +87,7 @@ class _NonfictionQuizScreenState extends ConsumerState<NonfictionQuizScreen> {
   int? _resultStars;
   var _ready = false;
   var _blocked = false;
+  var _passageLocked = false;
   int? _entryCost;
 
   NonfictionUnit? get _unit => NonfictionCatalog.byId(widget.unitId);
@@ -149,6 +151,14 @@ class _NonfictionQuizScreenState extends ConsumerState<NonfictionQuizScreen> {
       return;
     }
     final store = ref.read(lessonMasteryStoreProvider);
+    if (_layer == NonfictionLayer.passage &&
+        !NonfictionProgress.passageOpen(store, unit)) {
+      setState(() {
+        _ready = true;
+        _passageLocked = true;
+      });
+      return;
+    }
     final wallet = ref.read(gamificationRepositoryProvider);
     final plan = NonfictionProgress.entryPlan(store, unit, _stage);
     if (plan.cost <= 0) {
@@ -253,10 +263,14 @@ class _NonfictionQuizScreenState extends ConsumerState<NonfictionQuizScreen> {
 
   bool get _allDone => _items.isNotEmpty && _answered.every((done) => done);
 
+  bool _savingRetry = false;
+
   Future<void> _finish() async {
     if (!mounted) return;
     if (!_allDone || _resultStars != null) return;
     if (_isRetry) {
+      if (_savingRetry) return;
+      _savingRetry = true;
       final correctKeys = <String>{};
       final stillWrong = <String, int>{};
       final stillWrongOrder = <String, List<int>>{};
@@ -273,11 +287,15 @@ class _NonfictionQuizScreenState extends ConsumerState<NonfictionQuizScreen> {
       }
       final prefs = ref.read(sharedPreferencesProvider);
       final refresh = ref.read(nonfictionWrongRefreshProvider.notifier);
-      await NonfictionWrongRepository(prefs).applyRetry(
-        correctKeys: correctKeys,
-        stillWrongPicked: stillWrong,
-        stillWrongOrder: stillWrongOrder,
-      );
+      try {
+        await NonfictionWrongRepository(prefs).applyRetry(
+          correctKeys: correctKeys,
+          stillWrongPicked: stillWrong,
+          stillWrongOrder: stillWrongOrder,
+        );
+      } finally {
+        _savingRetry = false;
+      }
       if (!mounted) return;
       refresh.bump();
       setState(
@@ -345,6 +363,33 @@ class _NonfictionQuizScreenState extends ConsumerState<NonfictionQuizScreen> {
   @override
   Widget build(BuildContext context) {
     final unit = _unit;
+    if (_passageLocked) {
+      return Scaffold(
+        backgroundColor: SocialStudyChrome.paper,
+        body: SafeArea(
+          child: Center(
+            child: Padding(
+              padding: const EdgeInsets.all(24),
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  const Text(
+                    '마지막 실전문제는 비문학 학습 자유이용권으로 풀 수 있어요.',
+                    textAlign: TextAlign.center,
+                    style: TextStyle(color: SocialStudyChrome.ink),
+                  ),
+                  const SizedBox(height: 14),
+                  FilledButton(
+                    onPressed: () => context.go(AppRoutes.nonfictionTraining),
+                    child: const Text('비문학 훈련소로'),
+                  ),
+                ],
+              ),
+            ),
+          ),
+        ),
+      );
+    }
     if (!_ready || _blocked) {
       return Scaffold(
         backgroundColor: SocialStudyChrome.paper,
@@ -367,6 +412,22 @@ class _NonfictionQuizScreenState extends ConsumerState<NonfictionQuizScreen> {
                       height: 1.45,
                     ),
                   ),
+                  if (_blocked) ...[
+                    const SizedBox(height: 14),
+                    StarRechargeEntryButton(
+                      kind: StarKind.blue,
+                      needed: StarEconomy.bluePracticeEntryCost,
+                      color: SocialStudyChrome.seal,
+                      onResolved: () async {
+                        if (!mounted) return;
+                        setState(() {
+                          _blocked = false;
+                          _ready = false;
+                        });
+                        await _charge();
+                      },
+                    ),
+                  ],
                   const SizedBox(height: 16),
                   TextButton(
                     onPressed: () => context.go(AppRoutes.nonfictionLineage),

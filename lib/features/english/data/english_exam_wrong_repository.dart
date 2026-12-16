@@ -21,6 +21,7 @@ class EnglishExamWrongRecord {
     required this.question,
     required this.userSelectedIndex,
     this.timestamp,
+    this.correctStreak = 0,
   });
 
   final String id;
@@ -30,6 +31,7 @@ class EnglishExamWrongRecord {
   final Map<String, dynamic> question;
   final int userSelectedIndex;
   final DateTime? timestamp;
+  final int correctStreak;
 
   String get key => examQuestionId;
 
@@ -41,6 +43,7 @@ class EnglishExamWrongRecord {
         'question': question,
         'userSelectedIndex': userSelectedIndex,
         'timestamp': timestamp?.toIso8601String(),
+        'correctStreak': correctStreak,
       };
 
   static EnglishExamWrongRecord? fromJson(Map<String, dynamic> json) {
@@ -61,6 +64,7 @@ class EnglishExamWrongRecord {
       question: Map<String, dynamic>.from(q),
       userSelectedIndex: (sel as num?)?.toInt() ?? 0,
       timestamp: DateTime.tryParse((json['timestamp'] ?? '').toString()),
+      correctStreak: (json['correctStreak'] as num?)?.toInt() ?? 0,
     );
   }
 }
@@ -121,6 +125,28 @@ class EnglishExamWrongRepository {
       current.removeRange(0, current.length - maxRecords);
     }
     await _saveAll(current);
+  }
+
+  Future<void> recordRetryCorrect(String questionId) async {
+    final records = loadAll();
+    final index = records.indexWhere((record) => record.examQuestionId == questionId);
+    if (index < 0) return;
+    final previous = records[index];
+    if (previous.correctStreak >= 2) {
+      records.removeAt(index);
+    } else {
+      records[index] = EnglishExamWrongRecord(
+        id: previous.id,
+        examQuestionId: previous.examQuestionId,
+        passageId: previous.passageId,
+        passageTitle: previous.passageTitle,
+        question: previous.question,
+        userSelectedIndex: previous.userSelectedIndex,
+        timestamp: previous.timestamp,
+        correctStreak: previous.correctStreak + 1,
+      );
+    }
+    await _saveAll(records);
   }
 
   List<Map<String, dynamic>> questionsForRetry() {

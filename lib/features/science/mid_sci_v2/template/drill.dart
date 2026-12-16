@@ -5,7 +5,9 @@
 /// 연속 정답이 아니어도 「다음 유형으로」 단추로 언제든 넘어갈 수 있다.
 library;
 
+import 'dart:async';
 import 'dart:math';
+import 'package:morpheusmath/core/services/study_wrong_note.dart';
 
 import 'package:flutter/material.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_figure.dart';
@@ -138,6 +140,7 @@ class MidSciDrillScreenState extends State<MidSciDrillScreen> {
           key: ValueKey('drill-ox-${t.id}'),
           title: '$_title · 자료 ${di + 1} O/X',
           dataTitle: d.title,
+          wrongNoteSubject: 'mid_sci_v2_g${SciGrade.ofBook(widget.unit.book).index + 1}',
           type: t,
           typeNo: ti + 1,
           typeCount: d.types.length,
@@ -205,12 +208,14 @@ class MidSciDrillOxView extends StatefulWidget {
     required this.goal,
     required this.random,
     required this.onNext,
+    this.wrongNoteSubject,
     this.nextLabel = '다음 유형으로',
     this.twoTapConfirm = true,
   });
 
   final String title;
   final String dataTitle;
+  final String? wrongNoteSubject;
   final DrillOxType type;
   final int typeNo;
   final int typeCount;
@@ -233,6 +238,7 @@ class _MidSciDrillOxViewState extends State<MidSciDrillOxView> with ElemTwoTapSt
   var _solved = 0;
   var _nRight = 0;
   final _recent = <String>[];
+  final _wrongFigure = GlobalKey();
 
   @override
   void initState() {
@@ -276,7 +282,28 @@ class _MidSciDrillOxViewState extends State<MidSciDrillOxView> with ElemTwoTapSt
         _streak = 0;
       }
     });
+    if (!ok && widget.wrongNoteSubject != null) {
+      unawaited(_saveWrong(widget.wrongNoteSubject!, _item));
+    }
     if (ok && _streak >= widget.goal) await _ask();
+  }
+
+  Future<void> _saveWrong(String subject, DrillOx item) async {
+    final title = widget.title;
+    final id = '$title|${widget.type.id}|${item.text}';
+    try {
+      final material = await studyWrongMaterial(_wrongFigure);
+      final store = await StudyWrongNoteStore.open();
+      await store.wrong(subject, {
+        'id': id, 'unit': title, 'prompt': item.text,
+        'options': ['O', 'X'], 'answer': item.isTrue ? 0 : 1,
+        'explanation': item.explain, 'needsMaterial': true, 'material': material,
+      });
+    } catch (_) {
+      if (mounted) ScaffoldMessenger.maybeOf(context)?.showSnackBar(
+        const SnackBar(content: Text('오답 기록을 저장하지 못했어요.')),
+      );
+    }
   }
 
   Future<void> _ask() async {
@@ -325,7 +352,7 @@ class _MidSciDrillOxViewState extends State<MidSciDrillOxView> with ElemTwoTapSt
         child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
           Row(children: [Flexible(child: ElemPaneLabel('자료 · ${widget.dataTitle}'))]),
           const SizedBox(height: 4),
-          Expanded(child: KeyedSubtree(key: ValueKey('drill-fig-${(_item.figure ?? widget.type.figure).hashCode}'), child: _figure(_item.figure ?? widget.type.figure))),
+          Expanded(child: KeyedSubtree(key: ValueKey('drill-fig-${(_item.figure ?? widget.type.figure).hashCode}'), child: RepaintBoundary(key: _wrongFigure, child: _figure(_item.figure ?? widget.type.figure)))), 
         ]),
       );
 

@@ -9,6 +9,7 @@ abstract final class MemoryCatalog {
   static const heukseolId = 'heukseol';
 
   static const horongEpisode1Id = 'horong_ep1';
+  static const horongEpisode2Id = 'horong_ep2';
 
   static const characters = <MemoryCharacter>[
     MemoryCharacter(id: horongId, displayNameKo: '호롱'),
@@ -23,6 +24,16 @@ abstract final class MemoryCatalog {
       sortIndex: 1,
       titleKo: '1화. 도망쳐서 배워라',
       unlock: MemoryUnlock.entranceFirstSubject,
+    ),
+    MemoryEpisode(
+      id: horongEpisode2Id,
+      characterId: horongId,
+      sortIndex: 2,
+      titleKo: '2화. 모든 것을 배우자',
+      unlock: MemoryUnlock(
+        kind: MemoryUnlockKind.previousEpisode,
+        previousEpisodeId: horongEpisode1Id,
+      ),
     ),
   ];
 

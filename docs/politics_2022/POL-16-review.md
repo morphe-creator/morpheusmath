@@ -1,0 +1,7 @@
+# 정치 16차시 제작·검수 및 전범위 인수인계
+
+- [교육부 고시 제2022-33호 초중등학교 교육과정](https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0&m=0404)과 [국가교육위원회 2024-3호 일부개정 안내](https://www.ne.go.kr/user/bbs/BD_selectBbs.do?q_bbsDocNo=20240927163706792&q_bbsSn=1016)의 사회과 별책 7, [교육과정 운영계획에 게재된 성취기준](https://kukbapman-schoolinfo.vercel.app/api/disclose/download?category=achievement&fileSeq=10&name=2026%ED%95%99%EB%85%84%EB%8F%84+1%ED%95%99%EA%B8%B0+2%ED%95%99%EB%85%84+%EA%B5%90%EC%88%98%ED%95%99%EC%8A%B5+%EC%9A%B4%EC%98%81+%EB%B0%8F+%ED%8F%89%EA%B0%80+%EA%B3%84%ED%9A%8D%28%EC%9D%BC%EB%B6%80+%EC%A0%95%EC%A0%95%2C+2026.07.13%29.pdf&schulIdfCd=898cdd37-fb47-49b2-8003-eb16b897f7e5#page=91)의 [12정치04-04] 범위에 맞췄다.
+- [유엔 헌장 제33조](https://www.un.org/about-us/un-charter/chapter-6)는 교섭·사실 조사·제삼자 조정·중재재판 등 여러 평화적 해결 수단을 제시한다. 정답은 실제 국제 분쟁에 특정 절차가 강제된다고 가정하지 않는다. 원고의 가상 기구는 대화만 돕고 구속력 있는 판정을 하지 않는다.
+- [유네스코 평화·세계시민교육 안내](https://www.unesco.org/en/global-citizenship-peace-education/need-know?hl=en-US)의 타인 관점 이해·비판적 사고·건설적 갈등 해결과 맞춰, 교실의 모의협상에서 출처와 조사 조건을 비교하고 국적 일반화 없이 생계 및 생태 회복·이행 지표를 함께 따진다.
+- 가상 해역과 태풍 이후 식수운반 사례는 별도로 작성했다. 통신 기록 개선과 배분 합의는 다른 성과다. 분쟁 원인 분석과 세계시민 태도를 함께 묻는 개정 전 직접 대응 문항은 대조한 공식 기출에서 확인하지 못했으므로 특정 기출과의 일치를 주장하지 않는다. 앞 15차시의 대응 유형은 단계별 검수 기록에 있다.
+- 정치 전범위 01~16: 성취기준 4영역 각 4차시, 개념 확인 96개, 네이티브 표 16개, 평가 272문항(OX160·자료해석48·실전1 32·실전2 32). 16차시 앱 화면 테스트는 추가했으나 테스트 실행·기기 설치·3층 연동·배포와 구분한다.

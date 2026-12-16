@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import 'package:morpheusmath/core/services/word_tts_service.dart';
+import 'package:morpheusmath/core/services/quiz_answer_sound.dart';
 import 'package:morpheusmath/core/layout/responsive_layout.dart';
 import 'package:morpheusmath/core/services/settings_repository.dart';
 import 'package:morpheusmath/features/korean/data/korean_hangul_wrong_note.dart';
@@ -400,7 +401,9 @@ class _KoreanElementaryTopicScreenState
     final already = _revealed.contains(id);
     final selected = _selected[id];
     if (!already) {
-      _firstCorrect[id] = selected != null && selected == shownCorrectIndex;
+      final correct = selected != null && selected == shownCorrectIndex;
+      _firstCorrect[id] = correct;
+      if (selected != null) playQuizAnswerSoundFromContext(context, correct);
     }
     setState(() => _revealed.add(id));
     final ageId = widget.wrongAgeId;

@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:morpheusmath/core/router/app_router.dart';
+import 'package:morpheusmath/features/entrance_exam/presentation/entrance_application_screen.dart';
+import 'package:morpheusmath/features/math_diagnostic/data/learner_grade_repository.dart';
 import 'package:morpheusmath/features/math_diagnostic/presentation/math_diagnostic_paper.dart';
 import 'package:morpheusmath/features/math_training/data/skill_levels.dart';
 import 'package:morpheusmath/features/social/presentation/social_study_chrome.dart';
@@ -13,8 +15,8 @@ import 'package:morpheusmath/features/study_plan/domain/study_plan_models.dart';
 import 'package:morpheusmath/features/study_plan/domain/study_plan_today.dart';
 import 'package:morpheusmath/features/study_plan/presentation/steady_plan_task_launcher.dart';
 
-/// 1층 성적표 게시판. 진단·자동추천/학습계획·오늘 할 일.
-/// 입학 원서와 매일 미션은 호롱·미션함에서 연다.
+/// 1층 성적표 게시판. 입학 진단평가·과목 진단·자동추천/학습계획·오늘 할 일.
+/// 매일 미션은 호롱 미션함에서 연다.
 class LobbyStudyHubScreen extends ConsumerWidget {
   const LobbyStudyHubScreen({super.key});
 
@@ -39,6 +41,19 @@ class LobbyStudyHubScreen extends ConsumerWidget {
         padding: const EdgeInsets.fromLTRB(20, 8, 20, 28),
         children: [
           _sectionTitle('진단평가'),
+          const SizedBox(height: 8),
+          MathDiagnosticPaperCard(
+            key: const ValueKey('lobby-study-hub-entrance-exam'),
+            onTap: () {
+              final grade = ref.read(learnerGradeRepositoryProvider).load();
+              openEntranceExamEntry(context, grade: grade);
+            },
+            child: const _HubRow(
+              icon: Icons.school_outlined,
+              title: '입학 진단평가',
+              subtitle: '학년을 확인하고 과목 진단을 시작해요',
+            ),
+          ),
           const SizedBox(height: 8),
           MathDiagnosticPaperCard(
             onTap: () => context.push(AppRoutes.mathDiagnostic),

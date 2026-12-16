@@ -1,0 +1,9 @@
+# 한국지리 탐구 KGT-13~15 검수
+- [교육부 고시 제2022-33호](https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0&m=040401&opType=N&s=moe) [별책 7 고시 원문](https://tour.cku.ac.kr/bbs/history/1083/70421/download.do#page=180) pp.174–176. 13 [12한탐04-04] 발전원과 비용·온실가스·안정 공급·에너지 자립, 발전지·소비지 형평성, 탄소중립. 14 [12한탐05-01] 북한 지리와 당면과제, 남북 협력. 15 [12한탐05-02] 경계와 접경, 동아시아 공존.
+- 13 [전력거래소 전력통계정보시스템](https://epsis.kpx.or.kr/epsisnew/selectEkgeGepGbpGrid.do). 수급과 설비 용량 구별, 저장 손실 명시, 발전 운영 단계와 전 과정 배출 비교 구별, 국내 발전과 수입 연료 의존 구별.
+- 14 [국가데이터처 북한통계](https://kosis.kr/bukhan/nkStats/nkStatsIdctChart.do?menuId=M_01_02&num=2), [통일부 북한정보포털](https://nkinfo.unikorea.go.kr/nkp/pge/view.do?menuId=SO301), [지형·도시 지도 교수 자료](https://nkinfo.unikorea.go.kr/nkp/attach/pblictn/pblictn_20260331110549-1901824715781188849.pdf#page=51) 사용. 축척 없는 서쪽·내륙 북동부·동해 쪽 대표 위치 도식. 가상 공유 하천·산림 사례는 실제 정책 아님.
+- 15 [외교부 독도 기본입장](https://www.mofa.go.kr/www/wpge/m_3836/contents.do), [유엔 해양법협약 제5부](https://www.un.org/depts/los/convention_agreements/texts/unclos/part5.htm), [국제해사기구 해상 수색·구조 협약](https://www.imo.org/en/about/conventions/pages/international-convention-on-maritime-search-and-rescue-%28sar%29.aspx) 및 [해양 관할권 정리](https://wwwcdn.imo.org/localresources/en/OurWork/Legal/Documents/LEGMISC8.pdf#page=42) 대조. 수색·구조 구역을 영토·해양 경계와 구별. 가상 연락 훈련과 연안 관측.
+- 유형 참고: [2024년 10월 고3 전국연합학력평가 한국지리 정답·해설](https://wdown.ebsi.co.kr/W61001/01exam/20241015/go3/s_hanji_hsj_RXL7233U.pdf) 4번 영역 및 배타적 경제수역·8번 에너지원별 발전량 비율·12번 북한 주요 지역. 지문·문항·그림 미전재.
+- 공식 01-01~02/02-01~03/03-01~04/04-01~04/05-01~02 총 15개, KGT 01~15 각 기준에 1차시. ranked/3층·기기는 이번 범위 밖.
+- 새 차시별 8화면, 6개 개념 확인·표/도식 1, OX 10(5:5)+자료 3+실전 1 두 문항+독립 B자료의 실전 2 두 문항. 13 저녁 부족 5에서 저장 회수 4를 빼면 1. 14 통보 10분, 통보에서 하류 수위 상승까지 15분. 15 인지 시간 18→6분(12분 단축), 조사 거리와 조위 따로 통제.
+- 원고/앱 TXT 6쌍 바이트 일치. Flutter는 상위 작업.

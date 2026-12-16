@@ -3332,7 +3332,8 @@ class MathProblemGenerator {
     );
   }
 
-  /// H-MAT-04: 실수배 kA, kA±B, ad−bc, (kA)의 ad−bc (주관식; det 기호 미사용)
+  /// H-MAT-04: 실수배 kA, kA±B, 단위행렬 kE를 더하거나 곱한 성분, kA의 성분 합 (주관식).
+  /// 2026-12-11: 2022 개정 공통수학1 범위 밖인 ad−bc(행렬식 · 역행렬 판정) 문항을 단위행렬 문항으로 바꿨다.
   MathProblem _matrixScalarProblem(Random rng, List<int> a, List<int> b) {
     final ks = [-4, -3, -2, 2, 3, 4];
     final k = ks[rng.nextInt(ks.length)];
@@ -3340,7 +3341,6 @@ class MathProblemGenerator {
     final row = rng.nextInt(2);
     final col = rng.nextInt(2);
     final idx = row * 2 + col;
-    final adMinusBc = a[0] * a[3] - a[1] * a[2];
 
     late String stem;
     late String correct;
@@ -3365,16 +3365,21 @@ class MathProblemGenerator {
         correct = '$ans';
         reason = '$k×${a[idx]}−${b[idx]}=$ans.';
       case 3:
-        stem = 'A=${_matrixText(a)} 일 때 ad−bc 의 값은?';
-        correct = '$adMinusBc';
-        reason = 'ad−bc=${a[0]}·${a[3]}−${a[1]}·${a[2]}=$adMinusBc.';
-      case 4:
-        final ans = k * k * adMinusBc;
-        stem = 'A=${_matrixText(a)} 일 때 (${k}A)의 ad−bc 의 값은?';
+        final kp = k.abs();
+        final onDiag = row == col;
+        final ans = a[idx] + (onDiag ? kp : 0);
+        stem =
+            'A=${_matrixText(a)}, E=${_matrixText(const [1, 0, 0, 1])} 일 때 (A+${kp}E)의 (${row + 1},${col + 1}) 성분은?';
         correct = '$ans';
-        reason =
-            '(kA)의 ad−bc = k²·(A의 ad−bc)=($k)²·$adMinusBc=$ans.\n'
-            '(k배만 하면 ${k * adMinusBc} 가 되어 오답)';
+        reason = onDiag
+            ? '${kp}E는 대각선 성분만 $kp. ${a[idx]}+$kp=$ans.'
+            : '${kp}E의 대각선 밖 성분은 0. ${a[idx]}+0=$ans.';
+      case 4:
+        final ans = k * a[idx];
+        stem =
+            'A=${_matrixText(a)}, E=${_matrixText(const [1, 0, 0, 1])} 일 때 ((${k}E)A)의 (${row + 1},${col + 1}) 성분은?';
+        correct = '$ans';
+        reason = '(kE)A = k(EA) = kA. $k×${a[idx]}=$ans.';
       default:
         final ans = k * (a[0] + a[1] + a[2] + a[3]);
         stem = 'A=${_matrixText(a)} 일 때 (${k}A)의 모든 성분의 합은?';
@@ -3387,7 +3392,9 @@ class MathProblemGenerator {
       reason,
       hint: kind <= 2
           ? 'kA는 성분마다 k배, kA±B는 자리마다 k·a±b.'
-          : 'ad−bc, (kA)의 ad−bc = k²·(A의 ad−bc) (2×2).',
+          : kind <= 4
+              ? '단위행렬 E: 대각선 1, 나머지 0. kE는 대각선만 k, (kE)A = kA.'
+              : '합(kA) = k·합(A).',
     );
   }
 

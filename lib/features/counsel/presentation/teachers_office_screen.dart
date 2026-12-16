@@ -11,6 +11,7 @@ import 'package:morpheusmath/core/services/display_name_helper.dart';
 import 'package:morpheusmath/core/services/google_auth_service.dart';
 import 'package:morpheusmath/core/services/settings_repository.dart';
 import 'package:morpheusmath/features/counsel/data/developer_message_repository.dart';
+import 'package:morpheusmath/templates/math_script/math_script.dart';
 import 'package:morpheusmath/features/math_diagnostic/data/learner_grade_repository.dart';
 import 'package:morpheusmath/core/layout/app_portrait_lock.dart';
 import 'package:morpheusmath/core/layout/responsive_layout.dart';
@@ -130,6 +131,29 @@ class TeachersOfficeScreen extends ConsumerWidget {
                         icon: const Icon(Icons.inbox_rounded, size: 20),
                         label: const Text(
                           '받은 쪽지함',
+                          style: TextStyle(fontWeight: FontWeight.w800),
+                        ),
+                      ),
+                      const SizedBox(height: 8),
+                      FilledButton.icon(
+                        key: const ValueKey('math-script-lab-entry'),
+                        onPressed: () => Navigator.of(context).push(
+                          MaterialPageRoute<void>(
+                            builder: (_) => const MathScriptLabScreen(),
+                          ),
+                        ),
+                        style: FilledButton.styleFrom(
+                          backgroundColor: const Color(0xCC3A2A18),
+                          foregroundColor: const Color(0xFFFFE7B3),
+                          side: const BorderSide(color: Color(0xFFD4A574)),
+                          padding: const EdgeInsets.symmetric(
+                            horizontal: 14,
+                            vertical: 10,
+                          ),
+                        ),
+                        icon: const Icon(Icons.science_rounded, size: 20),
+                        label: const Text(
+                          '실험소',
                           style: TextStyle(fontWeight: FontWeight.w800),
                         ),
                       ),

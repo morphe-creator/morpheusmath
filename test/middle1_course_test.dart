@@ -12,6 +12,7 @@ import 'package:morpheusmath/features/math_training/elementary/presentation/elem
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_math_text.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_step_concept_view.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/mid_lab_entry_screen.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_lab_grade_picker.dart';
 
 import 'elementary_upper_kit.dart';
 
@@ -45,7 +46,7 @@ void main() {
     final course = ElemCourses.forGrade(7)!;
     expect(course.grade, 7);
     expect(ElemCourses.readyGrades, [1, 2, 3, 4, 5, 6]);
-    expect(ElemCourses.middleGrades, [7, 8]);
+    expect(ElemCourses.middleGrades, [7, 8, 9]);
     expect(elemCourseTitle(7), '중1 수학');
     expect(elemCourseTitle(5), '초등 5학년 수학');
     expect(course.units.map((u) => u.id), ['m1-prime', 'm1-integer', 'm1-letter', 'm1-equation', 'm1-coord', 'm1-geo', 'm1-construct', 'm1-plane', 'm1-stat']);
@@ -83,6 +84,7 @@ void main() {
             expect(p.isCorrect(p.answer), isTrue, reason: '${s.id} ${p.prompt}');
             if (p.isChoice) {
               expect(p.choices, contains(p.answer), reason: '${s.id} ${p.prompt}');
+              expect(p.choices!.toSet().length, p.choices!.length, reason: '${s.id} 보기 중복 ${p.prompt}: ${p.choices}');
             }
             if (p.answer.startsWith('-')) {
               expect(p.extraKeys, contains('-'), reason: '${s.id} ${p.prompt}');
@@ -92,6 +94,61 @@ void main() {
       }
     }
     expect(short, isEmpty, reason: '30문항을 못 채운 단계');
+  });
+
+  test('중1 정수 대소 비교는 세 수 이상을 배열하거나 순위를 찾는다', () {
+    final unit = ElemCourses.forGrade(7)!.units.firstWhere((u) => u.id == 'm1-integer');
+    final tree = unit.trees.firstWhere((t) => t.id == '중1-정유-01');
+    final stage = tree.stages.first;
+    for (var seed = 0; seed < 100; seed++) {
+      final p = stage.gen(Random(seed), 1);
+      expect(p.prompt, isNot(contains('중 더 큰 수는?')));
+      expect(p.choices, isNotNull);
+      if (p.prompt.contains('차례대로 나열')) {
+        final listed = p.prompt.split('\n').last.split(', ');
+        expect(listed.length, greaterThanOrEqualTo(3), reason: p.prompt);
+        final answerValues = p.answer.split(' → ').map((e) => int.parse(e.replaceAll('−', '-'))).toList();
+        final ascending = p.prompt.contains('작은 수부터');
+        for (var i = 1; i < answerValues.length; i++) {
+          expect(ascending ? answerValues[i - 1] < answerValues[i] : answerValues[i - 1] > answerValues[i], isTrue, reason: '${p.prompt} => ${p.answer}');
+        }
+      } else {
+        final listed = p.prompt.split(' 중에서 ').first.split(', ');
+        expect(listed.length, greaterThanOrEqualTo(3), reason: p.prompt);
+        expect(p.prompt, matches(RegExp(r'[23]번째로 큰 수는\?$')));
+        final rank = int.parse(RegExp(r'(\d+)번째').firstMatch(p.prompt)![1]!);
+        final ordered = listed.map((e) => int.parse(e.replaceAll('−', '-'))).toList()..sort((a, b) => b.compareTo(a));
+        expect(int.parse(p.answer.replaceAll('−', '-')), ordered[rank - 1], reason: p.prompt);
+      }
+    }
+  });
+
+  test('중1 상대도수 비교는 세 반을 배열하는 5지선다이고 대푯값 보기는 세 가지다', () {
+    final stat = ElemCourses.forGrade(7)!.units.firstWhere((u) => u.id == 'm1-stat');
+    final relative = stat.trees.firstWhere((t) => t.id == '중1-통계-03').stages.first;
+    final representative = stat.trees.firstWhere((t) => t.id == '중1-통계-04').stages.first;
+    final pattern = RegExp(r'1반은 (\d+)명 중 (\d+)명, 2반은 (\d+)명 중 (\d+)명, 3반은 (\d+)명 중 (\d+)명이');
+    for (var seed = 0; seed < 100; seed++) {
+      final p = relative.gen(Random(seed), 4);
+      final m = pattern.firstMatch(p.prompt)!;
+      final ratios = <(String, double)>[
+        ('1반', int.parse(m[2]!) / int.parse(m[1]!)),
+        ('2반', int.parse(m[4]!) / int.parse(m[3]!)),
+        ('3반', int.parse(m[6]!) / int.parse(m[5]!)),
+      ];
+      final highFirst = p.prompt.contains('높은 반부터');
+      ratios.sort((a, b) => highFirst ? b.$2.compareTo(a.$2) : a.$2.compareTo(b.$2));
+      expect(p.answer, ratios.map((e) => e.$1).join(' → '), reason: p.prompt);
+      expect(p.choices, hasLength(5));
+      expect(p.choices!.toSet(), hasLength(5));
+      for (final choice in p.choices!) {
+        expect(choice.split(' → ').toSet(), {'1반', '2반', '3반'}, reason: choice);
+      }
+
+      final rep = representative.gen(Random(seed), 4);
+      expect(rep.answer, '중앙값');
+      expect(rep.choices!.toSet(), {'평균', '중앙값', '최빈값'});
+    }
   });
 
   test('중1 모든 단계가 10·20·30문제를 같은 문항 없이 만든다', () {
@@ -276,13 +333,13 @@ void main() {
     expect(find.byKey(const ValueKey('elem-key--')), findsNothing);
   });
 
-  testWidgets('중등 수학학습소 입구: 중1·중2가 열려 있고 중3은 준비 중', (tester) async {
+  testWidgets('중등 수학학습소 입구: 중1·중2·중3이 열려 있다', (tester) async {
     await setLandscape(tester);
     await tester.pumpWidget(elemTestApp(const MidLabEntryScreen(enableSound: false)));
     await tester.pumpAndSettle();
-    expect(find.text('중등 수학학습소'), findsOneWidget);
-    final m3 = tester.widget<FilledButton>(find.byKey(const ValueKey('mid-lab-grade-3')));
-    expect(m3.onPressed, isNull);
+    expect(find.text('중고등 학습소'), findsOneWidget);
+    final m3 = tester.widget<ElemLabGradeCard>(find.byKey(const ValueKey('mid-lab-grade-3')));
+    expect(m3.onPressed, isNotNull);
     await tester.tap(find.byKey(const ValueKey('mid-lab-grade-1')));
     await tester.pumpAndSettle();
     expect(find.textContaining('중1 수학'), findsWidgets);

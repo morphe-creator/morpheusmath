@@ -50,40 +50,15 @@ abstract final class StagedReadingProgress {
     StagedReadingUnit unit, {
     String? adaptiveCueUnitId,
     String? placementStartUnitId,
-  }) {
-    if (adaptiveCueUnitId != null && adaptiveCueUnitId == unit.id) return true;
-    if (placementStartUnitId != null && placementStartUnitId == unit.id) {
-      return true;
-    }
-    // 학년별 추천 출발점과 관계없이 각 단계의 첫 지문은 직접 시작할 수 있다.
-    if (StagedReadingCatalog.isFirstRegularUnit(unit)) return true;
-    if (store.nonfictionOwned || store.teacherToolsActive) return true;
-    final previous = StagedReadingCatalog.previousOf(unit);
-    if (previous == null) return true;
-    return isCleared(store, previous);
-  }
+  }) => true;
 
-  /// 읽기를 마친 뒤(개념 별 2개 이상)이거나 이용권이 있으면 문제를 연다.
+  /// 단원 문제와 단계별 통합 평가는 별도의 단원 실전문제 이용권 대상이 아니다.
   static bool quizOpen(
     LessonMasteryStore store,
     StagedReadingUnit unit, {
     String? adaptiveCueUnitId,
     String? placementStartUnitId,
-  }) {
-    if (!unitUnlocked(
-      store,
-      unit,
-      adaptiveCueUnitId: adaptiveCueUnitId,
-      placementStartUnitId: placementStartUnitId,
-    )) {
-      return false;
-    }
-    if (store.nonfictionOwned) return true;
-    if (unit.isExam) return true;
-    return LessonStarPolicy.canEnterPractice(
-      stars(store, unit, LessonStage.concept) ?? 0,
-    );
-  }
+  }) => true;
 
   static Future<void> recordReadingComplete(
     LessonMasteryStore store,

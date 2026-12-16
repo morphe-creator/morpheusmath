@@ -224,8 +224,15 @@ void main() {
         const ValueKey('staged-reading-commentary-SR-philosophy-S1-01'),
       ),
     );
+    final infoTabs = tester.getRect(
+      find.byKey(const ValueKey('staged-reading-info-tabs')),
+    );
     expect(philosopher.bottom, lessThanOrEqualTo(story.top));
     expect(story.left, lessThan(commentary.left));
+    expect(infoTabs.top, greaterThan(commentary.top));
+    expect((infoTabs.left - commentary.left).abs(), lessThan(2));
+    expect(find.textContaining('민수는 누군가 자기 그림을'), findsOneWidget);
+    expect(find.text('다음'), findsOneWidget);
 
     await tester.tap(
       find.byKey(const ValueKey('staged-reading-info-tab-glossary')),
@@ -298,7 +305,7 @@ void main() {
       size: const Size(1280, 800),
     );
 
-    await tester.tap(find.text('생각해보기'));
+    await tester.tap(find.text('다음'));
     await tester.pumpAndSettle();
 
     expect(

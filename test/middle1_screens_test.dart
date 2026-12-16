@@ -20,6 +20,7 @@ void main() {
       ElemCuboidFigure,
       ElemSolidFigure,
       ElemNetFigure,
+      ElemGeoFigure,
     ],
     keypadTreeIds: const ['중1-소인-03', '중1-정유-02', '중1-정유-03', '중1-일방-02', '중1-좌표-01', '중1-도형-02', '중1-평면-02', '중1-통계-03'],
   );

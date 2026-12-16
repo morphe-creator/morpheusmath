@@ -3,8 +3,9 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:morpheusmath/core/layout/responsive_layout.dart';
 import 'package:morpheusmath/core/services/cloud_ai_provider_utils.dart';
 import 'package:morpheusmath/core/services/google_auth_service.dart';
-import 'package:morpheusmath/core/services/quiz_sound_service.dart';
+import 'package:morpheusmath/core/services/app_sound_apply.dart';
 import 'package:morpheusmath/core/services/settings_repository.dart';
+import 'package:morpheusmath/core/widgets/sound_toggle_volume_tile.dart';
 import 'package:morpheusmath/core/theme/app_typography.dart';
 import 'package:morpheusmath/core/widgets/star_burst_button.dart';
 import 'package:morpheusmath/features/settings/presentation/gemini_api_key_screen.dart';
@@ -40,6 +41,9 @@ class _EnglishLearningSettingsDialog extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final l10n = AppLocalizations.of(context)!;
     final backgroundMusic = ref.watch(backgroundMusicEnabledProvider);
+    final backgroundMusicVolume = ref.watch(backgroundMusicVolumeProvider);
+    final soundEffects = ref.watch(soundEffectsEnabledProvider);
+    final soundEffectsVolume = ref.watch(soundEffectsVolumeProvider);
     final fontScale = ref.watch(contentFontScaleProvider);
     final preferred = ref.watch(preferredCloudAiProviderProvider);
     final active = resolveActiveCloudProvider(ref);
@@ -215,29 +219,35 @@ class _EnglishLearningSettingsDialog extends ConsumerWidget {
                           context,
                           icon: backgroundMusic ? Icons.music_note_outlined : Icons.music_off_outlined,
                           title: l10n.settingsBackgroundMusic,
-                          child: Row(
-                            children: [
-                              Expanded(
-                                child: Text(
-                                  backgroundMusic ? l10n.on : l10n.off,
-                                  style: AppTypography.statValue(context),
-                                ),
-                              ),
-                              Switch.adaptive(
-                                value: backgroundMusic,
-                                activeTrackColor: const Color(0xFF7CB342),
-                                onChanged: (value) async {
-                                  await ref
-                                      .read(backgroundMusicEnabledProvider.notifier)
-                                      .setEnabled(value);
-                                  if (value) {
-                                    await ref.read(quizSoundServiceProvider).startBackground();
-                                  } else {
-                                    await ref.read(quizSoundServiceProvider).stopBackground();
-                                  }
-                                },
-                              ),
-                            ],
+                          child: DarkSoundToggleVolume(
+                            toggleKey: const ValueKey('english-settings-bgm'),
+                            sliderKey: const ValueKey('english-settings-bgm-volume'),
+                            enabledLabel: l10n.on,
+                            disabledLabel: l10n.off,
+                            volumeLabel: l10n.settingsBackgroundMusicVolume,
+                            enabled: backgroundMusic,
+                            volume: backgroundMusicVolume,
+                            onEnabledChanged: (value) => applyBackgroundMusicEnabled(ref, value),
+                            onVolumeChanged: (value) => applyBackgroundMusicVolume(ref, value),
+                            valueStyle: AppTypography.statValue(context),
+                          ),
+                        ),
+                        SizedBox(height: inset * 0.75),
+                        _section(
+                          context,
+                          icon: soundEffects ? Icons.volume_up_outlined : Icons.volume_off_outlined,
+                          title: l10n.settingsSoundEffects,
+                          child: DarkSoundToggleVolume(
+                            toggleKey: const ValueKey('english-settings-sfx'),
+                            sliderKey: const ValueKey('english-settings-sfx-volume'),
+                            enabledLabel: l10n.on,
+                            disabledLabel: l10n.off,
+                            volumeLabel: l10n.settingsSoundEffectsVolume,
+                            enabled: soundEffects,
+                            volume: soundEffectsVolume,
+                            onEnabledChanged: (value) => applySoundEffectsEnabled(ref, value),
+                            onVolumeChanged: (value) => applySoundEffectsVolume(ref, value),
+                            valueStyle: AppTypography.statValue(context),
                           ),
                         ),
                         SizedBox(height: inset * 0.75),

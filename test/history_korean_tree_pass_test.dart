@@ -116,7 +116,7 @@ void main() {
     );
   });
 
-  test('만능별 500개로 중등한국사 트리자유이용권을 열고, 모자라면 열지 않는다', () async {
+  test('만능별 500개로 중등한국사 학습 자유이용권을 열고, 모자라면 열지 않는다', () async {
     SharedPreferences.setMockInitialValues(walletInit(499));
     final prefs = await SharedPreferences.getInstance();
     final wallet = GamificationRepository(prefs);
@@ -159,7 +159,7 @@ void main() {
     expect(wallet.redStars, 0);
   });
 
-  test('만능별 700개로 고등한국사 트리자유이용권을 열고, 모자라면 열지 않는다', () async {
+  test('만능별 700개로 고등한국사 학습 자유이용권을 열고, 모자라면 열지 않는다', () async {
     SharedPreferences.setMockInitialValues(walletInit(699));
     final prefs = await SharedPreferences.getInstance();
     final wallet = GamificationRepository(prefs);

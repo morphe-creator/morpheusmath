@@ -9,6 +9,10 @@ abstract final class LabChrome {
   static const Color creamSoft = Color(0xFFFFF6E4);
   static const Color teal = Color(0xFF2A9D8F);
   static const Color tealDeep = Color(0xFF1D7A70);
+
+  /// 크림 글자가 올라가는 선택·강조 면. [teal]은 크림과 3.1:1이라 면에는 쓰지 않는다.
+  /// (크림 F4E8C8 4.9:1 · FFF6E4 5.4:1)
+  static const Color tealFill = Color(0xFF1A7068);
   static const Color ink = Color(0xFF1B2A4A);
 
   static TextStyle titleStyle(BuildContext context) => TextStyle(
@@ -47,7 +51,7 @@ abstract final class LabChrome {
       isScrollable: false,
       indicatorSize: TabBarIndicatorSize.tab,
       indicator: const BoxDecoration(
-        color: teal,
+        color: tealFill,
         borderRadius: BorderRadius.vertical(top: Radius.circular(8)),
       ),
       labelColor: creamSoft,
@@ -155,8 +159,8 @@ class LabAccentButton extends StatelessWidget {
     return FilledButton(
       onPressed: onPressed,
       style: FilledButton.styleFrom(
-        backgroundColor: LabChrome.teal,
-        disabledBackgroundColor: LabChrome.teal.withValues(alpha: 0.35),
+        backgroundColor: LabChrome.tealFill,
+        disabledBackgroundColor: LabChrome.tealFill.withValues(alpha: 0.35),
         foregroundColor: LabChrome.creamSoft,
         elevation: 0,
         padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 13),

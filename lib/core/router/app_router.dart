@@ -97,6 +97,7 @@ import 'package:morpheusmath/features/history/presentation/history_wrong_note_sc
 import 'package:morpheusmath/features/history/data/history_wrong_repository.dart';
 import 'package:morpheusmath/features/history/presentation/history_world_classroom_screen.dart';
 
+import 'package:morpheusmath/features/social/presentation/social_dialogue_classroom_screen.dart';
 import 'package:morpheusmath/features/social/presentation/social_integrated_notes_screen.dart';
 import 'package:morpheusmath/features/social/presentation/social_integrated_quiz_screen.dart';
 import 'package:morpheusmath/features/social/presentation/social_integrated_training_screen.dart';
@@ -198,6 +199,7 @@ abstract final class AppRoutes {
   static const classroomKorean = '/classroom/korean';
   static const classroomHistory = '/classroom/history';
   static const classroomSocial = '/classroom/social';
+  static const socialIntegratedNew = '/social-dialogue-classroom';
   static const socialIntegrated = '/social-training/integrated-2';
   static const historyTraining = '/history-training';
 
@@ -615,6 +617,29 @@ final routerProvider = Provider<GoRouter>((ref) {
         ),
       ),
       GoRoute(
+        path: AppRoutes.socialIntegratedNew,
+        pageBuilder: (context, state) => classroomHubPage(
+          key: state.pageKey,
+          child: SocialDialogueClassroomScreen(
+            term: switch (state.uri.queryParameters['term']) {
+              '1' => 1,
+              '2' => 2,
+              _ => null,
+            },
+          ),
+        ),
+        routes: [
+          GoRoute(
+            path: 'lesson',
+            builder: (context, state) => SocialIntegratedNotesScreen(
+              unitId: state.uri.queryParameters['unit'] ?? '',
+              openDialogue: true,
+              openOx: state.uri.queryParameters['mode'] == 'ox',
+            ),
+          ),
+        ],
+      ),
+      GoRoute(
         path: AppRoutes.socialIntegrated,
         pageBuilder: (context, state) => classroomHubPage(
           key: state.pageKey,
@@ -644,6 +669,7 @@ final routerProvider = Provider<GoRouter>((ref) {
             path: 'notes',
             builder: (context, state) => SocialIntegratedNotesScreen(
               unitId: state.uri.queryParameters['unit'] ?? '',
+              openDialogue: state.uri.queryParameters['dialogue'] == '1',
             ),
           ),
         ],
@@ -1011,7 +1037,16 @@ final routerProvider = Provider<GoRouter>((ref) {
       ),
       GoRoute(
         path: AppRoutes.koreanVocabulary,
-        builder: (context, state) => const KoreanVocabularyTreeScreen(),
+        builder: (context, state) {
+          // ?scope=elementary(초등 어휘) / secondary(중·고등). 없으면 예전처럼 전체.
+          final scope = KoreanVocabularyScope.parse(
+            state.uri.queryParameters[KoreanVocabularyScope.queryKey],
+          );
+          return KoreanVocabularyTreeScreen(
+            scope: scope,
+            initialGrade34: scope == KoreanVocabularyScope.elementary,
+          );
+        },
       ),
       GoRoute(
         path: AppRoutes.childrenLearning,
@@ -1141,6 +1176,12 @@ final routerProvider = Provider<GoRouter>((ref) {
         path: AppRoutes.scienceTraining,
         builder: (context, state) => const ScienceTrainingScreen(),
         routes: [
+          GoRoute(
+            path: 'statements',
+            builder: (context, state) => ScienceStatementScreen(
+              topicId: state.uri.queryParameters['topicId'] ?? 'IS2-CD-01',
+            ),
+          ),
           GoRoute(
             path: 'topic',
             builder: (context, state) {

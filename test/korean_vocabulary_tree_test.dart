@@ -15,6 +15,21 @@ import 'package:morpheusmath/l10n/app_localizations.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 void main() {
+  testWidgets('어휘 이용권: 종이색과 배포 안내, 잔액 부족 상태를 표시한다', (tester) async {
+    final prefs = await _walletPrefs(red: 0, blue: 10);
+    await _pumpTree(tester, prefs);
+    await tester.tap(find.byKey(const ValueKey('korean-vocab-tree-pass')));
+    await tester.pumpAndSettle();
+    expect(find.byKey(const ValueKey('learningPassDistributionNotice')), findsOneWidget);
+    final dialog = tester.widget<AlertDialog>(find.byKey(const ValueKey('learningPassConfirmation')));
+    expect(dialog.backgroundColor, const Color(0xFFFFFBF4));
+    final confirm = tester.widget<FilledButton>(find.byKey(const ValueKey('korean-vocab-tree-pass-confirm')));
+    expect(confirm.onPressed, isNull);
+    await tester.tap(find.text('취소'));
+    await tester.pumpAndSettle();
+    expect(prefs.getInt(StorageKeys.redStars), 0);
+  });
+
   TestWidgetsFlutterBinding.ensureInitialized();
 
   test('초성 트리 총괄평가는 가지 전체를 쓰고 5개 미만이면 다음 가지와 합친다', () {

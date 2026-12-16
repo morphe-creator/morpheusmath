@@ -1,0 +1,430 @@
+{
+  "unit": "SCI2-08",
+  "status": "2~5차 개정 후보 / JSON·TXT 정적 검증, 앱 호환 별도 확인",
+  "ox": [
+    {
+      "id": "SCI2-08-OX-01",
+      "statement": "기본 중화에서 H⁺와 OH⁻는 1:1로 반응한다.",
+      "answer": "O",
+      "explanation": "반응식 H⁺ + OH⁻ → H₂O에서 계수비는 1:1이다."
+    },
+    {
+      "id": "SCI2-08-OX-02",
+      "statement": "묽은 염산과 NaOH의 중화 뒤 생성된 NaCl은 고체로 가라앉는다.",
+      "answer": "X",
+      "explanation": "묽은 모형에서 Na⁺와 Cl⁻는 물에 이온 상태로 남는다."
+    },
+    {
+      "id": "SCI2-08-OX-03",
+      "statement": "농도가 서로 다른 묽은 염산과 수산화 나트륨 수용액을 같은 부피씩 섞으면 H⁺와 OH⁻가 모두 남지 않는다.",
+      "answer": "X",
+      "explanation": "염산과 수산화 나트륨은 각각 1 mol당 H⁺와 OH⁻를 1 mol씩 공급해요. 농도가 다르면 같은 부피에 들어 있는 이온의 양이 달라 한쪽이 남아요."
+    },
+    {
+      "id": "SCI2-08-OX-04",
+      "statement": "H⁺ 4N개와 OH⁻ 3N개가 반응하면 물 3N개가 새로 생성된다.",
+      "answer": "O",
+      "explanation": "적은 쪽인 OH⁻가 모두 반응한다."
+    },
+    {
+      "id": "SCI2-08-OX-05",
+      "statement": "Ca²⁺와 Cl⁻만 녹아 있는 전기적으로 중성인 물에서 두 이온의 개수가 서로 같다.",
+      "answer": "X",
+      "explanation": "Ca²⁺ 하나마다 Cl⁻가 둘 필요하다. 같은 것은 양·음의 총전하량 절댓값이다."
+    },
+    {
+      "id": "SCI2-08-OX-06",
+      "statement": "묽은 강산과 강염기의 기본 중화 반응은 열을 방출한다.",
+      "answer": "O",
+      "explanation": "중화열이 발생한다."
+    }
+  ],
+  "questions": [
+    {
+      "id": "SCI2-08-D01",
+      "kind": "자료해석",
+      "stimulus": null,
+      "question": "가상 모형: HCl에서 H⁺ 6N개, NaOH에서 OH⁻ 4N개가 공급된다. 새로 생성되는 물 분자 수는?",
+      "options": [
+        {
+          "text": "2N개",
+          "feedback": "남은 H⁺ 수이다."
+        },
+        {
+          "text": "6N개",
+          "feedback": "OH⁻가 부족하다."
+        },
+        {
+          "text": "4N개",
+          "feedback": "맞아요. 두 이온은 1:1로 반응하므로 4N개가 생성된다."
+        },
+        {
+          "text": "10N개",
+          "feedback": "두 이온의 합이다."
+        },
+        {
+          "text": "N개",
+          "feedback": "반응한 OH⁻ 수를 확인한다."
+        }
+      ],
+      "answer_index": 3,
+      "explanation": "두 이온은 1:1로 반응하므로 4N개가 생성된다."
+    },
+    {
+      "id": "SCI2-08-D02",
+      "kind": "자료해석",
+      "stimulus": {
+        "type": "table",
+        "columns": [
+          "실험",
+          "HCl (mL)",
+          "NaOH (mL)"
+        ],
+        "rows": [
+          [
+            "A",
+            30,
+            10
+          ],
+          [
+            "B",
+            30,
+            30
+          ],
+          [
+            "C",
+            30,
+            50
+          ]
+        ],
+        "note": "세 용액은 독립적으로 혼합한다. 두 시약의 몰 농도는 같다."
+      },
+      "question": "같은 농도의 HCl과 NaOH를 사용한다. 각각 HCl 30 mL가 담긴 A·B·C에 NaOH를 각각 10·30·50 mL 넣었다. 반응량이 당량인 것은?",
+      "options": [
+        {
+          "text": "A",
+          "feedback": "A에는 산이 남는다."
+        },
+        {
+          "text": "C",
+          "feedback": "C에는 염기가 남는다."
+        },
+        {
+          "text": "A와 C",
+          "feedback": "A와 C는 각각 산과 염기가 남는다."
+        },
+        {
+          "text": "모두",
+          "feedback": "첨가 부피에 따라 이온 수가 달라진다."
+        },
+        {
+          "text": "B",
+          "feedback": "맞아요. 같은 농도의 일가 강산과 강염기는 같은 부피에서 당량이 같다."
+        }
+      ],
+      "answer_index": 5,
+      "explanation": "같은 농도의 일가 강산과 강염기는 같은 부피에서 당량이 같다.",
+      "hint": "H⁺와 OH⁻를 1:1로 짝지은 다음, 남는 이온에는 구경꾼 이온도 넣어야 하는지 보세요."
+    },
+    {
+      "id": "SCI2-08-P1-01",
+      "kind": "실전문제 세트 1",
+      "stimulus": null,
+      "question": "HCl과 NaOH의 중화에서 물을 만드는 이온 쌍은?",
+      "options": [
+        {
+          "text": "Na⁺, Cl⁻",
+          "feedback": "두 이온은 용액에 남는다."
+        },
+        {
+          "text": "Na⁺, H⁺",
+          "feedback": "두 이온은 양이온이다."
+        },
+        {
+          "text": "H⁺, OH⁻",
+          "feedback": "맞아요. H⁺와 OH⁻가 물을 만든다."
+        },
+        {
+          "text": "Cl⁻, OH⁻",
+          "feedback": "두 이온은 음이온이다."
+        },
+        {
+          "text": "Na⁺, OH⁻",
+          "feedback": "Na⁺는 구경꾼 이온이다."
+        }
+      ],
+      "answer_index": 3,
+      "explanation": "H⁺와 OH⁻가 물을 만든다."
+    },
+    {
+      "id": "SCI2-08-P1-02",
+      "kind": "실전문제 세트 1",
+      "stimulus": null,
+      "question": "H⁺ 5N개와 OH⁻ 2N개가 반응한 뒤 남는 H⁺ 수는?",
+      "options": [
+        {
+          "text": "2N개",
+          "feedback": "반응한 H⁺ 수이다."
+        },
+        {
+          "text": "5N개",
+          "feedback": "반응 전 수이다."
+        },
+        {
+          "text": "7N개",
+          "feedback": "반응 전 두 이온 수의 합이다."
+        },
+        {
+          "text": "3N개",
+          "feedback": "맞아요. 5N-2N=3N이다."
+        },
+        {
+          "text": "0개",
+          "feedback": "산이 과량이다."
+        }
+      ],
+      "answer_index": 4,
+      "explanation": "5N-2N=3N이다."
+    },
+    {
+      "id": "SCI2-08-P1-03",
+      "kind": "실전문제 세트 1",
+      "stimulus": null,
+      "question": "완전 해리한 Ca(OH)₂ N개가 공급하는 OH⁻ 수는? (심화)",
+      "options": [
+        {
+          "text": "N개",
+          "feedback": "칼슘 이온 수이다."
+        },
+        {
+          "text": "0.5N개",
+          "feedback": "두 배를 해야 한다."
+        },
+        {
+          "text": "3N개",
+          "feedback": "전체 이온 수이다."
+        },
+        {
+          "text": "4N개",
+          "feedback": "화학식의 아래첨자는 2이다."
+        },
+        {
+          "text": "2N개",
+          "feedback": "맞아요. 화학식 단위 하나당 OH⁻ 두 개가 생긴다."
+        }
+      ],
+      "answer_index": 5,
+      "explanation": "화학식 단위 하나당 OH⁻ 두 개가 생긴다."
+    },
+    {
+      "id": "SCI2-08-P1-04",
+      "kind": "실전문제 세트 1",
+      "stimulus": null,
+      "question": "같은 농도의 HCl 20 mL에 NaOH 40 mL를 혼합했다. 혼합액의 성질은?",
+      "options": [
+        {
+          "text": "염기성",
+          "feedback": "맞아요. NaOH가 두 배 공급되어 OH⁻가 남는다."
+        },
+        {
+          "text": "산성",
+          "feedback": "OH⁻가 더 많다."
+        },
+        {
+          "text": "중성",
+          "feedback": "두 양이 같지 않다."
+        },
+        {
+          "text": "항상 강산성",
+          "feedback": "염기가 과량이다."
+        },
+        {
+          "text": "판단할 수 없음",
+          "feedback": "농도와 부피로 판단할 수 있다."
+        }
+      ],
+      "answer_index": 1,
+      "explanation": "NaOH가 두 배 공급되어 OH⁻가 남는다."
+    },
+    {
+      "id": "SCI2-08-P1-05",
+      "kind": "실전문제 세트 1",
+      "stimulus": null,
+      "question": "완전 해리 모형에서 HCl 3N개와 NaOH 3N개를 섞었다. 남은 Cl⁻의 수는?",
+      "options": [
+        {
+          "text": "0개",
+          "feedback": "Cl⁻는 중화에 소모되지 않는다."
+        },
+        {
+          "text": "3N개",
+          "feedback": "맞아요. Cl⁻는 구경꾼 이온이다."
+        },
+        {
+          "text": "N개",
+          "feedback": "처음 Cl⁻ 수를 확인한다."
+        },
+        {
+          "text": "6N개",
+          "feedback": "이는 남은 전체 이온 수이다."
+        },
+        {
+          "text": "9N개",
+          "feedback": "Cl⁻는 새로 생성되지 않는다."
+        }
+      ],
+      "answer_index": 2,
+      "explanation": "Cl⁻는 구경꾼 이온이다."
+    },
+    {
+      "id": "SCI2-08-P2-01",
+      "kind": "실전문제 세트 2",
+      "stimulus": null,
+      "question": "0.20 M HCl 50 mL와 0.10 M NaOH 100 mL를 혼합했다. 용액의 성질은? (25℃, 이상적 모형, 심화)",
+      "options": [
+        {
+          "text": "산성",
+          "feedback": "산과 염기가 각각 0.010 mol이다."
+        },
+        {
+          "text": "염기성",
+          "feedback": "염기가 과량이 아니다."
+        },
+        {
+          "text": "중성",
+          "feedback": "맞아요. 두 반응 가능한 양은 각각 0.010 mol이다."
+        },
+        {
+          "text": "항상 강산성",
+          "feedback": "산이 과량이 아니다."
+        },
+        {
+          "text": "농도 정보만으로 판단 불가",
+          "feedback": "부피 정보도 주어졌다."
+        }
+      ],
+      "answer_index": 3,
+      "explanation": "두 반응 가능한 양은 각각 0.010 mol이다."
+    },
+    {
+      "id": "SCI2-08-P2-02",
+      "kind": "실전문제 세트 2",
+      "stimulus": null,
+      "question": "완전 해리 모형에서 HCl 4N개와 NaOH N개를 섞었다. 반응 후 총 이온 수는?",
+      "options": [
+        {
+          "text": "2N개",
+          "feedback": "물 생성 후 남은 이온을 모두 센다."
+        },
+        {
+          "text": "4N개",
+          "feedback": "Cl⁻만의 수이다."
+        },
+        {
+          "text": "5N개",
+          "feedback": "Na⁺와 Cl⁻만 세면 H⁺가 빠진다."
+        },
+        {
+          "text": "8N개",
+          "feedback": "맞아요. H⁺ 3N, Na⁺ N, Cl⁻ 4N으로 합계 8N이다."
+        },
+        {
+          "text": "10N개",
+          "feedback": "반응 전 총 이온 수이다."
+        }
+      ],
+      "answer_index": 4,
+      "explanation": "H⁺ 3N, Na⁺ N, Cl⁻ 4N으로 합계 8N이다."
+    },
+    {
+      "id": "SCI2-08-P2-03",
+      "kind": "실전문제 세트 2",
+      "stimulus": null,
+      "question": "Ca(OH)₂ N개와 HCl 2N개를 완전 해리 모형에서 반응시켰다. 남는 양이온:음이온 개수비는? (심화)",
+      "options": [
+        {
+          "text": "1:1",
+          "feedback": "전하량과 개수를 혼동했다."
+        },
+        {
+          "text": "2:1",
+          "feedback": "비가 반대이다."
+        },
+        {
+          "text": "1:3",
+          "feedback": "Cl⁻는 2N개이다."
+        },
+        {
+          "text": "3:1",
+          "feedback": "양이온은 Ca²⁺ N개이다."
+        },
+        {
+          "text": "1:2",
+          "feedback": "맞아요. Ca²⁺ N개와 Cl⁻ 2N개가 남는다."
+        }
+      ],
+      "answer_index": 5,
+      "explanation": "Ca²⁺ N개와 Cl⁻ 2N개가 남는다."
+    },
+    {
+      "id": "SCI2-08-P2-04",
+      "kind": "실전문제 세트 2",
+      "stimulus": null,
+      "question": "같은 농도의 HCl 40 mL에 NaOH를 20 mL씩 첨가한다. 40 mL에서 60 mL로 늘릴 때 변화는?",
+      "options": [
+        {
+          "text": "남는 OH⁻ 수가 증가한다.",
+          "feedback": "맞아요. 40 mL에서 중화점에 도달한 뒤 OH⁻가 남는다."
+        },
+        {
+          "text": "남는 H⁺ 수가 계속 증가한다.",
+          "feedback": "중화점 이후 산은 소모되어 있다."
+        },
+        {
+          "text": "Cl⁻ 수가 첨가량에 비례해 증가한다.",
+          "feedback": "Cl⁻는 처음 염산에서 공급되었다."
+        },
+        {
+          "text": "Na⁺가 물 분자로 바뀌어 감소한다.",
+          "feedback": "Na⁺는 구경꾼 이온이다."
+        },
+        {
+          "text": "생성 물 분자 수가 계속 증가한다.",
+          "feedback": "중화점 이후 추가 OH⁻는 남는다."
+        }
+      ],
+      "answer_index": 1,
+      "explanation": "40 mL에서 중화점에 도달한 뒤 OH⁻가 남는다."
+    },
+    {
+      "id": "SCI2-08-P2-05",
+      "kind": "실전문제 세트 2",
+      "stimulus": null,
+      "question": "HCl 2N개에 NaOH 5N개를 완전 해리 모형으로 섞었다. 양이온과 음이온 개수의 합은?",
+      "options": [
+        {
+          "text": "4N개",
+          "feedback": "반응한 이온을 제외하고 남은 이온을 센다."
+        },
+        {
+          "text": "10N개",
+          "feedback": "맞아요. Na⁺ 5N, Cl⁻ 2N, OH⁻ 3N이 남는다."
+        },
+        {
+          "text": "5N개",
+          "feedback": "양이온만 센 값이다."
+        },
+        {
+          "text": "7N개",
+          "feedback": "반응 전 용질 수의 합이다."
+        },
+        {
+          "text": "14N개",
+          "feedback": "반응 전 이온 수이다."
+        }
+      ],
+      "answer_index": 2,
+      "explanation": "Na⁺ 5N, Cl⁻ 2N, OH⁻ 3N이 남는다."
+    }
+  ]
+}

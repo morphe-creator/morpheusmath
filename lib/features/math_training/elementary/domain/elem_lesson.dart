@@ -125,6 +125,10 @@ class ElemStepPrompt {
 
   bool get isChoice => choices.isNotEmpty;
 
+  static const openChoiceMarker = '자유선택';
+  bool get isOpenChoice =>
+      isChoice && answer == openChoiceMarker && !choices.contains(answer);
+
   String get solvedReveal => reveal.isNotEmpty ? reveal : '정답은 $answer 이야.';
 
   /// 정답이 `3/4`(분수) 또는 `1 1/2`(대분수) 꼴이고 보기가 없으면 분수 입력판을 쓴다.
@@ -133,6 +137,7 @@ class ElemStepPrompt {
   static final _fraction = RegExp(r'^(?:(\d+)\s+)?(\d+)\s*/\s*(\d+)$');
 
   bool accepts(String raw) {
+    if (isOpenChoice) return choices.contains(raw.trim());
     if (isFraction) {
       final a = _fraction.firstMatch(answer.trim())!;
       final b = _fraction.firstMatch(raw.trim());

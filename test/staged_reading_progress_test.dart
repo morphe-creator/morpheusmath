@@ -42,11 +42,16 @@ void main() {
       );
     });
 
-    test('1단원은 열려 있고, 다음 단원은 이전 문제 별 2개가 있어야 한다', () async {
+    test('다음 단원은 이전 별과 무관하게 열려 있다', () async {
       final first = unit('SR-philosophy-S1-01');
       final second = unit('SR-philosophy-S1-02');
+      expect(StagedReadingProgress.quizOpen(store, second), isTrue);
+      expect(
+        StagedReadingProgress.quizOpen(store, unit('SR-philosophy-S1-EA')),
+        isTrue,
+      );
       expect(StagedReadingProgress.unitUnlocked(store, first), isTrue);
-      expect(StagedReadingProgress.unitUnlocked(store, second), isFalse);
+      expect(StagedReadingProgress.unitUnlocked(store, second), isTrue);
 
       await store.recordBest(
         track: StagedReadingProgress.track,
@@ -54,7 +59,7 @@ void main() {
         stage: LessonStage.practice,
         stars: 1,
       );
-      expect(StagedReadingProgress.unitUnlocked(store, second), isFalse);
+      expect(StagedReadingProgress.unitUnlocked(store, second), isTrue);
 
       await store.recordBest(
         track: StagedReadingProgress.track,
@@ -65,7 +70,7 @@ void main() {
       expect(StagedReadingProgress.unitUnlocked(store, second), isTrue);
     });
 
-    test('초등·중등 모든 단계의 첫 지문은 처음부터 열려 있다', () {
+    test('초등·중등 모든 단계의 첫 지문과 후속 지문이 열린다', () {
       for (final stage in [1, 2, 3, 4, 5, 6, 7]) {
         final units = StagedReadingCatalog.regularUnits('philosophy', stage);
         expect(units, isNotEmpty, reason: '$stage단계');
@@ -77,14 +82,14 @@ void main() {
         if (units.length > 1) {
           expect(
             StagedReadingProgress.unitUnlocked(store, units[1]),
-            isFalse,
+            isTrue,
             reason: '$stage단계 두 번째 지문',
           );
         }
       }
     });
 
-    test('트리자유이용권은 비문학 훈련소와 공유되어 모든 단원을 연다', () async {
+    test('학습 자유이용권은 비문학 훈련소와 공유하여 입장 요금을 면제한다', () async {
       SharedPreferences.setMockInitialValues({
         StorageKeys.nonfictionTreeOwned: true,
       });

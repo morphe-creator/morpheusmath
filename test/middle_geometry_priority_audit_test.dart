@@ -11,18 +11,18 @@ void main() {
   const ids = ['M-GEO-04', 'M-GEO-05', 'M-GEO-06', 'M-GEO-07', 'M-GEO-08'];
 
   group('M-GEO-04~08 객관식·주관식 안전성', () {
-    test('객관식은 선택지 4개가 서로 다르고 정답 번호가 유효하다', () {
+    test('객관식은 선택지 5개가 서로 다르고 정답 번호가 유효하다', () {
       for (final id in ids) {
         final problems = generator.generate(id, 80);
         for (final problem in problems) {
-          if (!problem.question.contains('(답: 번호 1~4)')) continue;
+          if (!problem.question.contains('(답: 번호 1~5)')) continue;
           final options = RegExp(r'^\d\. (.+)$', multiLine: true)
               .allMatches(problem.question)
               .map((match) => match.group(1)!.trim())
               .toList();
-          expect(options, hasLength(4), reason: '$id: ${problem.question}');
-          expect(options.toSet(), hasLength(4), reason: '$id 중복 선택지');
-          expect(['1', '2', '3', '4'], contains(problem.answer), reason: id);
+          expect(options, hasLength(5), reason: '$id: ${problem.question}');
+          expect(options.toSet(), hasLength(5), reason: '$id 중복 선택지');
+          expect(['1', '2', '3', '4', '5'], contains(problem.answer), reason: id);
         }
       }
     });
@@ -31,7 +31,7 @@ void main() {
       for (final id in ids) {
         final problems = generator.generate(id, 80);
         final subjective = problems.where(
-          (problem) => !problem.question.contains('(답: 번호 1~4)'),
+          (problem) => !problem.question.contains('(답: 번호 1~5)'),
         );
         expect(subjective, isNotEmpty, reason: '$id 주관식 없음');
         for (final problem in subjective) {
@@ -101,7 +101,7 @@ void main() {
         expect(problem.question, contains('PA ='));
         expect(problem.question, contains('PB ='));
         expect(problem.geometryExtras?.markedSides, hasLength(3));
-        expect(int.tryParse(problem.answer), inInclusiveRange(1, 4));
+        expect(int.tryParse(problem.answer), inInclusiveRange(1, 5));
       }
       final shortest = distanceProblems.where(
         (p) => p.question.contains('가장 짧은 것은'),

@@ -20,8 +20,12 @@ import 'package:morpheusmath/features/english/presentation/widgets/english_studi
 import 'package:morpheusmath/features/korean/data/korean_ai_client.dart';
 import 'package:morpheusmath/features/korean/data/korean_exam_wrong_repository.dart';
 import 'package:morpheusmath/features/korean/data/korean_passage_repository.dart';
+import 'package:morpheusmath/features/korean/domain/korean_exam_format.dart';
 import 'package:morpheusmath/features/korean/domain/korean_exam_problem_types.dart';
+import 'package:morpheusmath/features/korean/domain/korean_exam_set_builder.dart';
 import 'package:morpheusmath/features/korean/domain/korean_models.dart';
+import 'package:morpheusmath/features/korean/domain/korean_passage_markup.dart';
+import 'package:morpheusmath/features/korean/domain/korean_passage_structure.dart';
 import 'package:morpheusmath/features/korean/domain/korean_prompts.dart';
 import 'package:morpheusmath/features/korean/domain/korean_question_builder.dart';
 import 'package:morpheusmath/features/korean/presentation/korean_passage_analysis_screen.dart';
@@ -171,20 +175,26 @@ class _KoreanPassageProductionScreenState
     required String title,
     required List<Map<String, dynamic>> questions,
     String prefix = 'ko',
+    KoreanQuizSessionMode mode = KoreanQuizSessionMode.practice,
+    bool showSetTimer = false,
+    String questionType = 'composite',
   }) async {
-    final stamped = _stampForWrongTracking(questions, prefix: prefix);
+    final shuffled = KoreanQuestionBuilder.shuffleQuestionOptions(questions);
+    final stamped = _stampForWrongTracking(shuffled, prefix: prefix);
     await Navigator.of(context).push(
       MaterialPageRoute(
         builder: (_) => EnglishAIQuestionScreen(
           title: title,
           passage: _englishBridge(),
           questions: stamped,
-          questionType: 'composite',
+          questionType: questionType,
           trackWrongAnswers: true,
           useKoreanWrongPool: true,
           forcePassageSplitLayout: true,
           inlinePassageActions: true,
-          doubleTapToConfirm: true,
+          doubleTapToConfirm: mode != KoreanQuizSessionMode.exam,
+          koreanQuizSessionMode: mode,
+          showSetTimer: showSetTimer,
         ),
       ),
     );
@@ -255,12 +265,56 @@ class _KoreanPassageProductionScreenState
     }
   }
 
+
+  Future<bool> _ensureReadyAnalysis() async {
+    final reason = KoreanTypeSelector.blockReason(_passage.aiProblemBanks);
+    if (reason == null) return true;
+    if (!mounted) return false;
+    final go = await showDialog<bool>(
+      context: context,
+      builder: (ctx) => AlertDialog(
+        title: const Text('지문 분석이 먼저 필요합니다'),
+        content: Text(reason),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(ctx, false),
+            child: const Text('닫기'),
+          ),
+          FilledButton(
+            onPressed: () => Navigator.pop(ctx, true),
+            child: const Text('분석하러 가기'),
+          ),
+        ],
+      ),
+    );
+    if (go == true && mounted) {
+      await _openPassageAnalysis();
+      _reload();
+    }
+    return KoreanTypeSelector.blockReason(_passage.aiProblemBanks) == null;
+  }
+
   Future<void> _generateAiType(KoreanExamProblemType type) async {
     if (type.id == 'content_match' && _contentExpansionCount >= 2) {
       ScaffoldMessenger.of(context).showSnackBar(
         const SnackBar(content: Text('내용 일치·불일치 후보 추가 생성은 최대 2회까지 가능합니다.')),
       );
       return;
+    }
+    if (!await _ensureReadyAnalysis()) return;
+    final structure = KoreanPassageStructure.fromBanks(_passage.aiProblemBanks);
+    if (structure == null) return;
+    final effectiveId = KoreanTypeSelector.resolve(type.id, structure);
+    final effectiveType =
+        KoreanExamProblemCatalog.byId(effectiveId) ?? type;
+    if (effectiveType.id != type.id && mounted) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(
+          content: Text(
+            '${type.labelKo}은(는) 이 지문 구조에 맞지 않아 ${effectiveType.labelKo}으로 대신 출제합니다.',
+          ),
+        ),
+      );
     }
     final mode = await showPassageAnalysisModeDialog(
       context,
@@ -285,13 +339,17 @@ class _KoreanPassageProductionScreenState
     );
     if (!mounted || !starsReady) return;
 
+    var workType = effectiveType;
     setState(() => _busy = true);
     var generated = false;
+    if (mode == PassageAnalysisMode.precise) {
+      beginPreciseAnalysisFallbackWatch();
+    }
     try {
       final raw = await KoreanAiClient.generate(
         provider: provider,
         apiKey: apiKey,
-        prompt: type.id == 'content_match'
+        prompt: workType.id == 'content_match'
             ? KoreanPrompts.contentCandidatePrompt(
                 passage: _passage,
                 difficulty: _difficulty,
@@ -300,12 +358,12 @@ class _KoreanPassageProductionScreenState
                 additionalCount: _contentCandidates('match').isEmpty ? 10 : 6,
               )
             : KoreanPrompts.promptForType(
-                typeId: type.id,
+                typeId: workType.id,
                 passage: _passage,
                 difficulty: _difficulty,
               ),
       );
-      if (type.id == 'content_match') {
+      if (workType.id == 'content_match') {
         final existingMatch = _contentCandidates('match');
         final existingMismatch = _contentCandidates('mismatch');
         final additionalCount = existingMatch.isEmpty ? 10 : 6;
@@ -325,7 +383,7 @@ class _KoreanPassageProductionScreenState
         final banks = Map<String, dynamic>.from(_passage.aiProblemBanks ?? {});
         banks['content_match'] = {
           'schemaVersion': 3,
-          'promptVersion': 'korean-content-candidates-v1',
+          'promptVersion': 'korean-content-candidates-v2',
           'analysisMode': _analysisMode.name,
           'aiProvider': provider.name,
           'sourceFingerprint': _sourceFingerprint(_passage.text),
@@ -347,22 +405,66 @@ class _KoreanPassageProductionScreenState
       final data = KoreanQuestionBuilder.parseJson(raw);
       var questions = KoreanQuestionBuilder.fromAiResponse(
         data: data,
-        type: type,
+        type: workType,
         sourceText: _passage.text,
       );
+      questions = KoreanTypeSelector.retainValidQuestions(
+        questions: questions,
+        structure: structure,
+        typeId: workType.id,
+      );
+      if (questions.isEmpty &&
+          KoreanPassageStructure.structureSensitiveTypeIds.contains(workType.id)) {
+        final fallbackId = KoreanTypeSelector.resolve(
+          'viewpoint_compare',
+          structure,
+        ) == workType.id
+            ? 'inference'
+            : KoreanTypeSelector.resolve('viewpoint_compare', structure);
+        final fallbackType =
+            KoreanExamProblemCatalog.byId(fallbackId) ??
+                KoreanExamProblemCatalog.inference;
+        if (fallbackType.id != workType.id) {
+          workType = fallbackType;
+          final retryRaw = await KoreanAiClient.generate(
+            provider: provider,
+            apiKey: apiKey,
+            prompt: KoreanPrompts.promptForType(
+              typeId: workType.id,
+              passage: _passage,
+              difficulty: _difficulty,
+            ),
+          );
+          questions = KoreanQuestionBuilder.fromAiResponse(
+            data: KoreanQuestionBuilder.parseJson(retryRaw),
+            type: workType,
+            sourceText: _passage.text,
+          );
+          questions = KoreanTypeSelector.retainValidQuestions(
+            questions: questions,
+            structure: structure,
+            typeId: workType.id,
+          );
+        }
+      }
+      if (questions.isEmpty) {
+        throw StateError(
+          '${type.labelKo}: 분석 결과와 맞지 않거나 유효한 문항이 없습니다. 분석을 확인한 뒤 다시 생성해 주세요.',
+        );
+      }
 
       questions = KoreanQuestionBuilder.rebalanceCorrectPositions(questions);
       final lengthOutliers =
           KoreanQuestionBuilder.correctOptionLengthOutliers(
             questions,
-            lenient: type.id == 'vocabulary',
+            lenient: workType.id == 'vocabulary' || workType.id == 'context_vocab',
           );
-      final hardLengthOutliers = type.id == 'vocabulary'
+      final hardLengthOutliers = (workType.id == 'vocabulary' || workType.id == 'context_vocab')
           ? const <int>[]
           : lengthOutliers;
       if (hardLengthOutliers.isNotEmpty) {
         throw StateError(
-          '${type.labelKo}: 정답 선택지 길이가 지나치게 긴 문항이 '
+          '${workType.labelKo}: 정답 선택지 길이가 지나치게 긴 문항이 '
               '${hardLengthOutliers.length}개 있습니다. 재생성해 주세요.',
         );
       }
@@ -373,9 +475,9 @@ class _KoreanPassageProductionScreenState
           .length;
 
       final banks = Map<String, dynamic>.from(_passage.aiProblemBanks ?? {});
-      banks[type.bankKey] = {
-        'schemaVersion': 2,
-        'promptVersion': 'korean-question-v2',
+      banks[workType.bankKey] = {
+        'schemaVersion': 3,
+        'promptVersion': 'korean-question-v4',
         'analysisMode': _analysisMode.name,
         'aiProvider': provider.name,
         'sourceFingerprint': _sourceFingerprint(_passage.text),
@@ -398,7 +500,12 @@ class _KoreanPassageProductionScreenState
       }
     } finally {
       if (mounted) setState(() => _busy = false);
-      if (generated && mounted) await _launchAiPractice(type);
+      if (generated &&
+          mounted &&
+          mode == PassageAnalysisMode.precise) {
+        showPreciseAnalysisFallbackSnackBarIfNeeded(context);
+      }
+      if (generated && mounted) await _launchAiPractice(workType);
     }
   }
 
@@ -427,6 +534,14 @@ class _KoreanPassageProductionScreenState
 
   Future<void> _onCompositeGenerationTap() async {
     final count = _generatedAiTypeCount;
+    final missingCore = KoreanExamProblemCatalog.aiTypesFor(_passage.passageKind)
+        .where(
+          (type) =>
+              KoreanExamProblemCatalog.isRecommendedNonfiction(type) &&
+              !_hasBank(type),
+        )
+        .map((type) => type.labelKo)
+        .toList();
     if (count < 5) {
       await showDialog<void>(
         context: context,
@@ -434,7 +549,8 @@ class _KoreanPassageProductionScreenState
           title: const Text('통합문제 생성 조건'),
           content: Text(
             '통합문제는 서로 다른 문제 유형을 5개 이상 만든 뒤 사용할 수 있습니다.\n\n'
-            '현재 작성된 유형: $count개\n필요한 유형: 5개',
+            '현재 작성된 유형: $count개\n필요한 유형: 5개'
+            '${missingCore.isEmpty ? '' : '\n아직 없는 수능 핵심 유형: ${missingCore.join(', ')}'}',
           ),
           actions: [
             TextButton(
@@ -532,10 +648,13 @@ class _KoreanPassageProductionScreenState
           .where((c) => !excluded.contains((c['id'] ?? c['text']).toString()))
           .toList()
         ..shuffle(random);
-      candidates.sort(
-        (a, b) => (usage[(a['id'] ?? a['text']).toString()] ?? 0)
-            .compareTo(usage[(b['id'] ?? b['text']).toString()] ?? 0),
-      );
+      candidates.sort((a, b) {
+        final usageCmp = (usage[(a['id'] ?? a['text']).toString()] ?? 0)
+            .compareTo(usage[(b['id'] ?? b['text']).toString()] ?? 0);
+        if (usageCmp != 0) return usageCmp;
+        return KoreanQuestionBuilder.qualityPenalty(a)
+            .compareTo(KoreanQuestionBuilder.qualityPenalty(b));
+      });
       final selected = candidates.first;
       final id = (selected['id'] ?? selected['text']).toString();
       usage[id] = (usage[id] ?? 0) + 1;
@@ -559,6 +678,8 @@ class _KoreanPassageProductionScreenState
       options.shuffle(random);
       final correctIndex = options.indexOf(correct);
       final modeLabel = asksForMatch ? '일치' : '불일치';
+      final evQuote = (correct['evidence'] ?? '').toString().trim();
+      final evIndex = (correct['segmentIndex'] as num?)?.toInt();
       questions.add({
         'question': asksForMatch
             ? '윗글의 내용과 일치하는 것은?'
@@ -572,6 +693,21 @@ class _KoreanPassageProductionScreenState
         'optionRationales': options
             .map((e) => _contentOptionExplanation(e, isCorrect: e == correct))
             .toList(),
+        'choiceReasons': options
+            .map(
+              (e) => KoreanEvidenceLocator.oneLine(
+                _contentOptionExplanation(e, isCorrect: e == correct),
+              ),
+            )
+            .toList(),
+        if (evQuote.isNotEmpty)
+          'evidence': [
+            {
+              if (evIndex != null) 'segmentIndex': evIndex,
+              'quote': evQuote,
+            },
+          ],
+        if (evIndex != null && evIndex > 0) 'evidenceSentenceIndex': evIndex,
         '_contentMode': modeLabel,
         '_compositeType': 'content_match',
         '_typeLabel': '내용 일치·불일치',
@@ -642,7 +778,76 @@ class _KoreanPassageProductionScreenState
     );
   }
 
+  Future<KoreanQuizSessionMode?> _pickQuizMode() async {
+    return showDialog<KoreanQuizSessionMode>(
+      context: context,
+      builder: (ctx) => AlertDialog(
+        title: const Text('풀이 방식'),
+        content: const Text(
+          '연습 모드는 한 문제씩 바로 채점합니다. 순서 배열·문장 삽입이 있으면 함께 나옵니다.\n\n'
+          '실전 모드는 수능형 세트를 끝까지 푼 뒤 한꺼번에 채점합니다. 시간이 표시되며, 순서 배열·문장 삽입은 빠집니다.',
+        ),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(ctx),
+            child: const Text('취소'),
+          ),
+          TextButton(
+            onPressed: () => Navigator.pop(ctx, KoreanQuizSessionMode.practice),
+            child: const Text('연습 모드'),
+          ),
+          FilledButton(
+            onPressed: () => Navigator.pop(ctx, KoreanQuizSessionMode.exam),
+            child: const Text('실전 모드'),
+          ),
+        ],
+      ),
+    );
+  }
+
   Future<void> _launchComposite() async {
+    final mode = await _pickQuizMode();
+    if (mode == null || !mounted) return;
+    if (mode == KoreanQuizSessionMode.exam) {
+      await _launchExamSet();
+    } else {
+      await _launchPracticeComposite();
+    }
+  }
+
+  Future<void> _launchExamSet() async {
+    final banks = <String, List<Map<String, dynamic>>>{};
+    for (final type in KoreanExamProblemCatalog.aiTypesFor(_passage.passageKind)) {
+      final qs = _questionsFromBank(type);
+      if (qs.isEmpty) continue;
+      banks[type.id] = qs;
+    }
+    final plan = KoreanExamSetBuilder.build(
+      banks: banks,
+      passageText: _passage.text,
+      mode: KoreanQuizSessionMode.exam,
+    );
+    if (plan.questions.length < 2) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(
+          content: Text(
+            '수능형 세트를 만들려면 내용 일치, 추론, 보기 적용, 문맥 어휘 가운데 문제를 더 만들어 주세요.',
+          ),
+        ),
+      );
+      return;
+    }
+    await _openQuiz(
+      title: '국어 수능형 실전',
+      questions: plan.questions,
+      prefix: 'exam',
+      mode: KoreanQuizSessionMode.exam,
+      showSetTimer: true,
+      questionType: 'practical_exam',
+    );
+  }
+
+  Future<void> _launchPracticeComposite() async {
     final kind = _passage.passageKind;
     final aiTypes = KoreanExamProblemCatalog.aiTypesFor(kind);
     final picked = <Map<String, dynamic>>[];
@@ -682,9 +887,10 @@ class _KoreanPassageProductionScreenState
     final session = picked.take(min(6, picked.length)).toList();
 
     await _openQuiz(
-      title: '국어 종합 유형 (모의고사형)',
+      title: '국어 종합 유형 (연습)',
       questions: session,
       prefix: 'composite',
+      mode: KoreanQuizSessionMode.practice,
     );
   }
 
@@ -901,21 +1107,30 @@ class _KoreanPassageProductionScreenState
               if (item is! Map) return false;
               return (item['questionHooks'] as List?)?.isNotEmpty == true;
             });
-        if (hasQuestionHooks) return 'AI 분석 완료 · 문제화 포인트 있음';
-        if (hasSegments || summary is Map) return 'AI 분석 완료 · 내용 확인 가능';
+        final hasValidSummary = summary is Map &&
+            (summary['overallSummary'] ?? '').toString().trim().isNotEmpty;
+        if (hasQuestionHooks && hasValidSummary) {
+          return 'AI 분석 완료 · 문제화 포인트 있음';
+        }
+        if (hasValidSummary) return 'AI 분석 완료 · 내용 확인 가능';
+        if (hasSegments) return '문장 분석 있음 · 전체 요약 없음';
       }
       return 'AI 분석 생성';
     }
     if (type.source == KoreanProblemSource.ai) {
-      return _hasBank(type)
-          ? '문제 있음 · 탭: 풀이/재생성'
+      final recommended = KoreanExamProblemCatalog.isRecommendedNonfiction(type);
+      if (_hasBank(type)) {
+        return recommended ? '수능 핵심 · 문제 있음 · 탭: 풀이/재생성' : '문제 있음 · 탭: 풀이/재생성';
+      }
+      return recommended
+          ? '수능 핵심 · AI 문제 생성 (수능·내신형)'
           : 'AI 문제 생성 (수능·내신형)';
     }
     if (type.source == KoreanProblemSource.rule) {
       return type.examStem;
     }
     if (type.source == KoreanProblemSource.session) {
-      return '생성된 유형을 모의고사처럼 혼합 풀이';
+      return '연습 모드와 수능형 실전 모드로 풀이';
     }
     return type.subtitle;
   }

@@ -1416,6 +1416,18 @@ abstract class AppLocalizations {
   /// **'Sound effects (correct/wrong)'**
   String get settingsSoundEffects;
 
+  /// No description provided for @settingsBackgroundMusicVolume.
+  ///
+  /// In en, this message translates to:
+  /// **'Background music volume'**
+  String get settingsBackgroundMusicVolume;
+
+  /// No description provided for @settingsSoundEffectsVolume.
+  ///
+  /// In en, this message translates to:
+  /// **'Sound effects volume'**
+  String get settingsSoundEffectsVolume;
+
   /// No description provided for @settingsGeminiNotConfigured.
   ///
   /// In en, this message translates to:

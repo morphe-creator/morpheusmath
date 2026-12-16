@@ -5,6 +5,8 @@ import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_figure.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_plane_curves.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_plane_parabola.dart';
 
 const Color _ink = Color(0xFF2A241C);
 const Color _soft = Color(0xFF8A7B66);
@@ -363,6 +365,27 @@ class _PlanePainter extends CustomPainter {
     tp.paint(c, Offset(at.dx - tp.width * (anchor.x + 1) / 2, at.dy - tp.height * (anchor.y + 1) / 2));
   }
 
+  /// π 눈금 글자: k 눈금 = {kπ/2}. 짝수 k 는 π · 2π …, 홀수 k 는 분자(π · 3π …) · 가로선 · 분모 2로 쌓는다.
+  static void _piTick(Canvas c, int k, Offset at, {required bool negative}) {
+    final sign = negative ? '−' : '';
+    if (k.isEven) {
+      _text(c, '$sign${k == 2 ? '' : '${k ~/ 2}'}π', at, size: 11, color: _soft);
+      return;
+    }
+    TextPainter tp(String t) => TextPainter(
+          text: TextSpan(text: t, style: const TextStyle(fontSize: 10, color: _soft, fontWeight: FontWeight.w700)),
+          textDirection: TextDirection.ltr,
+        )..layout();
+    final n = tp('${k == 1 ? '' : '$k'}π'), d = tp('2');
+    final w = math.max(n.width, d.width) + 2;
+    n.paint(c, Offset(at.dx - n.width / 2, at.dy - n.height - 0.5));
+    c.drawLine(Offset(at.dx - w / 2, at.dy), Offset(at.dx + w / 2, at.dy), Paint()
+      ..color = _soft
+      ..strokeWidth = 1.1);
+    d.paint(c, Offset(at.dx - d.width / 2, at.dy + 0.5));
+    if (negative) _text(c, '−', Offset(at.dx - w / 2 - 4, at.dy), size: 11, color: _soft);
+  }
+
   @override
   void paint(Canvas canvas, Size s) {
     final r = f.range;
@@ -373,7 +396,8 @@ class _PlanePainter extends CustomPainter {
     final grid = Paint()
       ..color = _line
       ..strokeWidth = 1;
-    for (var k = -r; k <= r; k++) {
+    // 모눈: [ElemPlaneFigure.grid] 가 거짓이면(모의고사형) 그리지 않는다.
+    for (var k = -r; f.grid && k <= r; k++) {
       canvas.drawLine(p(k, -r), p(k, r), grid);
       canvas.drawLine(p(-r, k), p(r, k), grid);
     }
@@ -389,9 +413,16 @@ class _PlanePainter extends CustomPainter {
     _text(canvas, 'y', p(0.45, r + 0.55), size: 16, bold: true);
     _text(canvas, 'O', p(-0.35, -0.35), size: 13, color: _soft);
     final step = r > 6 ? 2 : 1;
-    for (var k = step; k <= r; k += step) {
-      _text(canvas, '$k', p(k, -0.45), size: 12, color: _soft);
-      _text(canvas, '−$k', p(-k, -0.45), size: 12, color: _soft);
+    // 삼각함수 그래프: x 한 눈금 = π/2 라 글자를 π 로 단다(π/2, π, 3π/2, 2π …).
+    // 홀수 눈금(kπ/2)은 분수로 쌓아 쓴다(π 위 · 2 아래, 음수는 앞에 −). 정수 눈금 글자는 모눈을 그릴 때만 단다.
+    for (var k = step; k <= r && (f.grid || f.piTicks); k += step) {
+      if (f.piTicks) {
+        _piTick(canvas, k, p(k, -0.62), negative: false);
+        _piTick(canvas, k, p(-k, -0.62), negative: true);
+      } else {
+        _text(canvas, '$k', p(k, -0.45), size: 12, color: _soft);
+        _text(canvas, '−$k', p(-k, -0.45), size: 12, color: _soft);
+      }
       _text(canvas, '$k', p(-0.4, k), size: 12, color: _soft);
       _text(canvas, '−$k', p(-0.5, -k), size: 12, color: _soft);
     }
@@ -450,9 +481,37 @@ class _PlanePainter extends CustomPainter {
         canvas.drawPath(path, curve);
       }
     }
+    // 이차함수 그래프(중3): 꼭짓점 · 축 · 절편 이름표는 elem_plane_parabola.dart 에서 그린다.
+    paintElemParabolas(canvas, f.parabolas, p, r, shift: f.lines.length);
+    // 유리함수 · 무리함수 곡선(고1): 점근선 · 시작점은 켤 때만 elem_plane_curves.dart 에서 그린다.
+    paintElemPlaneCurves(canvas, f.curves, p, r, shift: f.lines.length + f.parabolas.length);
+    // 원(고1 원의 방정식): 좌표 눈금 범위 밖으로 나가는 부분은 잘라 낸다.
+    if (f.circles.isNotEmpty) {
+      canvas.save();
+      canvas.clipRect(Rect.fromPoints(p(-r, r), p(r, -r)));
+      final ring = Paint()
+        ..color = const Color(0xFF7A4FD0)
+        ..strokeWidth = 3
+        ..style = PaintingStyle.stroke;
+      for (final (x, y, rad) in f.circles) {
+        canvas.drawCircle(p(x, y), rad * unit, ring);
+      }
+      canvas.restore();
+    }
     for (final (name, x, y) in f.points) {
       canvas.drawCircle(p(x, y), 5.5, Paint()..color = const Color(0xFFD84343));
       _text(canvas, name, p(x + 0.45, y + 0.45), size: 15, color: const Color(0xFF9A2A1A), bold: true);
+    }
+    // 곡선 · 점근선 이름표(문제 글에 나온 것만). 흰 바탕을 깔아 선과 겹쳐도 읽히게 한다.
+    for (final (text, x, y) in f.labels) {
+      final tp = TextPainter(
+        text: TextSpan(text: text, style: const TextStyle(fontSize: 13, color: _ink, fontWeight: FontWeight.w800, fontStyle: FontStyle.italic)),
+        textDirection: TextDirection.ltr,
+      )..layout();
+      final o = p(x, y);
+      final box = Rect.fromCenter(center: o, width: tp.width + 6, height: tp.height + 2);
+      canvas.drawRRect(RRect.fromRectAndRadius(box, const Radius.circular(3)), Paint()..color = const Color(0xE6FFFFFF));
+      tp.paint(canvas, Offset(o.dx - tp.width / 2, o.dy - tp.height / 2));
     }
   }
 
@@ -486,11 +545,59 @@ class _GeoPainter extends CustomPainter {
 
   static void _label(Canvas c, String s, Offset at, {double size = 18, Color color = _ink}) {
     if (s.isEmpty) return;
+    if (s.contains('√{')) return _radicalLabel(c, s, at, size: size, color: color);
     final tp = TextPainter(
       text: TextSpan(text: s, style: TextStyle(fontSize: size, color: color, fontWeight: FontWeight.w800)),
       textDirection: TextDirection.ltr,
     )..layout();
     tp.paint(c, at - Offset(tp.width / 2, tp.height / 2));
+  }
+
+  /// 근호가 든 이름표(중3, 예: `2√{3} cm`): 근호 안의 수 위에 가로 막대를 긋는다.
+  /// 그림 이름표 안의 근호: 기호를 직접 그리고, 기호 끝에서 이어진 가로 막대가 근호 안 글 전체를 덮는다.
+  static void _radicalLabel(Canvas c, String s, Offset at, {required double size, required Color color}) {
+    final style = TextStyle(fontSize: size, color: color, fontWeight: FontWeight.w800);
+    final sign = size * 0.55;
+    // (글, 근호 안인지)
+    final pieces = <(TextPainter, bool)>[];
+    var last = 0;
+    for (final m in RegExp(r'√\{([^{}]+)\}').allMatches(s)) {
+      if (m.start > last) pieces.add((TextPainter(text: TextSpan(text: s.substring(last, m.start), style: style), textDirection: TextDirection.ltr)..layout(), false));
+      pieces.add((TextPainter(text: TextSpan(text: m[1], style: style), textDirection: TextDirection.ltr)..layout(), true));
+      last = m.end;
+    }
+    if (last < s.length) pieces.add((TextPainter(text: TextSpan(text: s.substring(last), style: style), textDirection: TextDirection.ltr)..layout(), false));
+    final width = pieces.fold<double>(0, (w, p) => w + p.$1.width + (p.$2 ? sign + 4 : 0));
+    final height = pieces.fold<double>(0, (h, p) => math.max(h, p.$1.height));
+    var x = at.dx - width / 2;
+    final top = at.dy - height / 2;
+    final stroke = (size / 14).clamp(1.2, 2.4);
+    final pen = Paint()
+      ..color = color
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = stroke
+      ..strokeJoin = StrokeJoin.round
+      ..strokeCap = StrokeCap.round;
+    for (final (tp, inside) in pieces) {
+      if (!inside) {
+        tp.paint(c, Offset(x, top));
+        x += tp.width;
+        continue;
+      }
+      final barY = top + height * 0.1;
+      final bottom = top + height * 0.9;
+      c.drawPath(
+        Path()
+          ..moveTo(x + 1, top + (bottom - top) * 0.62)
+          ..lineTo(x + sign * 0.3, top + (bottom - top) * 0.52)
+          ..lineTo(x + sign * 0.62, bottom)
+          ..lineTo(x + sign, barY)
+          ..lineTo(x + sign + 2 + tp.width + 2, barY),
+        pen,
+      );
+      tp.paint(c, Offset(x + sign + 2, top));
+      x += sign + 4 + tp.width;
+    }
   }
 
   static void _dash(Canvas canvas, Offset a, Offset b, Paint p) {
@@ -592,13 +699,28 @@ class _GeoPainter extends CustomPainter {
     final center = poly.isEmpty
         ? at.values.reduce((a, b) => a + b) / at.length.toDouble()
         : poly.reduce((a, b) => a + b) / poly.length.toDouble();
+    // 다각형 밖에서 실선 세 개로 닫힌 삼각형(합동 · 닮음의 두 번째 삼각형 등)은 그 삼각형의 가운데를 기준으로
+    // 변 글자와 꼭짓점 이름을 바깥쪽에 단다.
+    final nb = <String, Set<String>>{};
+    for (final (a, b) in f.segments) {
+      nb.putIfAbsent(a, () => <String>{}).add(b);
+      nb.putIfAbsent(b, () => <String>{}).add(a);
+    }
+    Offset? segTriCenter(String a, String b) {
+      if (!(nb[a]?.contains(b) ?? false)) return null;
+      for (final c in nb[a]!) {
+        if (c != b && (nb[b]?.contains(c) ?? false)) return (at[a]! + at[b]! + at[c]!) / 3;
+      }
+      return null;
+    }
     for (final (a, b, text) in f.sideLabels) {
       final p = at[a], q = at[b];
       if (p == null || q == null) continue;
       final mid = (p + q) / 2;
       final d = (q - p) / math.max((q - p).distance, 1e-6);
       var nrm = Offset(-d.dy, d.dx);
-      if ((mid + nrm - center).distance < (mid - center).distance) nrm = -nrm;
+      final cen = (f.polygon.contains(a) && f.polygon.contains(b) ? null : segTriCenter(a, b)) ?? center;
+      if ((mid + nrm - cen).distance < (mid - cen).distance) nrm = -nrm;
       _label(canvas, text, mid + nrm * 16, size: 16, color: _blue);
     }
     // 각 표시: 꼭짓점에서 두 점 쪽으로 작은 호, 글자는 두 방향의 가운데.
@@ -652,7 +774,11 @@ class _GeoPainter extends CustomPainter {
       final o = at[n]!;
       final out = o - center;
       final onPoly = f.polygon.contains(n);
-      final dir = !onPoly || out.distance < 1 ? const Offset(0.7, 0.7) : out / out.distance;
+      var dir = !onPoly || out.distance < 1 ? const Offset(0.7, 0.7) : out / out.distance;
+      if (!onPoly) {
+        final tc = [for (final b in nb[n] ?? const <String>{}) ?segTriCenter(n, b)];
+        if (tc.isNotEmpty && (o - tc.first).distance > 1) dir = (o - tc.first) / (o - tc.first).distance;
+      }
       _label(canvas, n, o + dir * 17, size: 18);
     }
   }

@@ -7,15 +7,37 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'package:morpheusmath/core/constants/storage_keys.dart';
+import 'package:morpheusmath/core/services/quiz_sound_service.dart';
 import 'package:morpheusmath/core/services/settings_repository.dart';
 import 'package:morpheusmath/features/entrance_exam/data/entrance_exam_repository.dart';
 import 'package:morpheusmath/features/entrance_exam/domain/horong_story_episode1.dart';
+import 'package:morpheusmath/features/entrance_exam/data/horong_story_scene_unlocks.dart';
 import 'package:morpheusmath/features/entrance_exam/domain/horong_story_episode1_script.dart';
+import 'package:morpheusmath/features/entrance_exam/domain/horong_story_episode2.dart';
+import 'package:morpheusmath/features/entrance_exam/domain/horong_story_episode2_script.dart';
+import 'package:morpheusmath/features/entrance_exam/domain/horong_story_scene_gate.dart';
+import 'package:morpheusmath/features/entrance_exam/presentation/horong_daily_mission_box_screen.dart';
 import 'package:morpheusmath/features/entrance_exam/presentation/horong_owl_badge.dart';
+import 'package:morpheusmath/features/horong_orb/data/horong_orb_wallet.dart';
+import 'package:morpheusmath/features/memory_archive/data/memory_progress_store.dart';
 
-/// 호롱 이야기 1화. 삽화 위에 짧은 묶음을 얹는 동화책·비주얼노벨 읽기 화면.
+/// 호롱 스토리 화면 전용 배경음(스토리 화면에서만 루프).
+abstract final class HorongStoryBgm {
+  static const asset = 'assets/sound/horong_story_bgm.mp3';
+}
+
+/// 호롱 이야기 읽기 화면. [episodeNumber] 1(기본)은 1화, 2는 2화이다.
+/// 삽화 위에 짧은 묶음을 얹는 동화책·비주얼노벨 읽기 화면.
+///
+/// 2화는 1화를 끝까지 읽어야 열린다(개발자 계정은 바로 열림).
+///
+/// 배경 그림이 바뀌는 지점마다 호롱의 구슬 1개로 다음 장면을 연다(첫 장면은 무료,
+/// 한 번 연 장면은 다시 볼 때 무료).
 class EntranceStoryEpisode1Screen extends ConsumerStatefulWidget {
-  const EntranceStoryEpisode1Screen({super.key});
+  const EntranceStoryEpisode1Screen({super.key, this.episodeNumber = 1});
+
+  /// 1 또는 2.
+  final int episodeNumber;
 
   @override
   ConsumerState<EntranceStoryEpisode1Screen> createState() =>
@@ -32,8 +54,32 @@ class _EntranceStoryEpisode1ScreenState
   static const _goldDeep = Color(0xFF8C6A2E);
   static const _artToggleDuration = Duration(milliseconds: 200);
 
-  final _beats = buildHorongStoryEpisode1Beats();
+  bool get _isEp2 => widget.episodeNumber == 2;
+
+  String get _storyId =>
+      _isEp2 ? horongStoryEpisode2StoryId : horongStoryEpisode1StoryId;
+
+  String get _beatKey => _isEp2
+      ? StorageKeys.horongStoryEpisode2Beat
+      : StorageKeys.horongStoryEpisode1Beat;
+
+  HorongStorySceneArt _artOf(String id) => _isEp2
+      ? horongStoryEpisode2SceneArtById(id)
+      : horongStorySceneArtById(id);
+
+  late final List<HorongStoryBeat> _beats = _isEp2
+      ? buildHorongStoryEpisode2Beats()
+      : buildHorongStoryEpisode1Beats();
+  late final List<HorongStorySceneSegment> _segments =
+      horongStorySceneSegments(_beats);
   var _index = 0;
+
+  /// 지금 열지 묻는 장면 번호(없으면 null).
+  int? _gateSegment;
+  var _unlocking = false;
+
+  /// 1화에서 2화로 넘어가는 중이면 앱 기본 배경음으로 되돌리지 않는다.
+  var _handoff = false;
   var _visibleChars = 0;
   var _typed = false;
   var _artOnly = false;
@@ -44,6 +90,19 @@ class _EntranceStoryEpisode1ScreenState
   HorongStoryBeat get _beat => _beats[_index.clamp(0, _beats.length - 1)];
 
   bool get _isLast => _index >= _beats.length - 1;
+
+  int _segmentOf(int beat) => horongStorySegmentIndexOfBeat(_segments, beat);
+
+  bool _isSegmentOpen(int segment) => ref
+      .read(horongStorySceneUnlockControllerProvider)
+      .isOpen(_storyId, segment);
+
+  /// 다음 묶음으로 넘어가면 아직 열지 않은 새 장면에 들어가는지.
+  bool get _nextNeedsUnlock {
+    if (_isLast) return false;
+    final next = _segmentOf(_index + 1);
+    return next != _segmentOf(_index) && !_isSegmentOpen(next);
+  }
 
   @override
   void initState() {
@@ -63,6 +122,9 @@ class _EntranceStoryEpisode1ScreenState
       }
     });
     WidgetsBinding.instance.addPostFrameCallback((_) => _restore());
+    Future.microtask(() {
+      if (mounted) _syncStoryBgm();
+    });
   }
 
   @override
@@ -70,7 +132,35 @@ class _EntranceStoryEpisode1ScreenState
     _typeWriter.removeListener(_onTypeTick);
     _typeWriter.dispose();
     _saveBeat();
+    if (!_handoff) _restoreAppBgm();
     super.dispose();
+  }
+
+  /// 스토리 전용 배경음을 설정(켜기/끄기·볼륨)에 맞춰 루프한다.
+  void _syncStoryBgm() {
+    try {
+      final sound = ref.read(quizSoundServiceProvider);
+      unawaited(sound.setBackgroundVolume(ref.read(backgroundMusicVolumeProvider)));
+      if (ref.read(backgroundMusicEnabledProvider)) {
+        unawaited(sound.startBackground(asset: HorongStoryBgm.asset));
+      } else {
+        unawaited(sound.stopBackground());
+      }
+    } catch (e) {
+      debugPrint('EntranceStoryEpisode1Screen._syncStoryBgm skipped: $e');
+    }
+  }
+
+  /// 화면을 떠나면 앱 기본 배경음으로 되돌린다.
+  void _restoreAppBgm() {
+    try {
+      final sound = ref.read(quizSoundServiceProvider);
+      if (ref.read(backgroundMusicEnabledProvider)) {
+        unawaited(sound.startBackground());
+      } else {
+        unawaited(sound.stopBackground());
+      }
+    } catch (_) {}
   }
 
   void _onTypeTick() {
@@ -88,7 +178,10 @@ class _EntranceStoryEpisode1ScreenState
   void _restore() {
     if (!mounted || _restored) return;
     _restored = true;
-    final raw = _prefs.getInt(StorageKeys.horongStoryEpisode1Beat);
+    final saved = _prefs.getInt(_beatKey);
+    // 아직 열지 않은 장면 안에 저장돼 있으면 열린 곳까지만 이어 본다.
+    final reachable = horongStoryLastReachableBeat(_segments, _isSegmentOpen);
+    final raw = saved == null ? null : math.min(saved, reachable);
     if (raw != null && raw > 0 && raw < _beats.length) {
       setState(() {
         _index = raw;
@@ -101,7 +194,7 @@ class _EntranceStoryEpisode1ScreenState
   }
 
   void _saveBeat() {
-    unawaited(_prefs.setInt(StorageKeys.horongStoryEpisode1Beat, _index));
+    unawaited(_prefs.setInt(_beatKey, _index));
   }
 
   void _startTyping({bool instantly = false}) {
@@ -150,11 +243,80 @@ class _EntranceStoryEpisode1ScreenState
       return;
     }
     if (_isLast) {
-      _saveBeat();
-      Navigator.of(context).maybePop();
+      unawaited(_finishStory());
+      return;
+    }
+    if (_nextNeedsUnlock) {
+      if (ref.read(horongOrbAdminBypassProvider)) {
+        unawaited(_unlockNextAsAdmin(_segmentOf(_index + 1)));
+        return;
+      }
+      setState(() => _gateSegment = _segmentOf(_index + 1));
       return;
     }
     _goTo(_index + 1, type: true);
+  }
+
+  /// 끝까지 읽었다고 기록한다. 1화는 이어서 2화로, 2화는 화면을 닫는다.
+  Future<void> _finishStory() async {
+    _saveBeat();
+    await MemoryProgressStore(_prefs).markCompleted(
+      _storyId,
+      beatIndex: _index,
+    );
+    if (!mounted) return;
+    if (!_isEp2) {
+      _handoff = true;
+      await Navigator.of(context).pushReplacement(
+        MaterialPageRoute<void>(
+          builder: (_) => const EntranceStoryEpisode1Screen(episodeNumber: 2),
+        ),
+      );
+      return;
+    }
+    Navigator.of(context).maybePop();
+  }
+
+  /// 개발자 계정은 해금 카드 없이 바로 다음 장면으로 넘어간다(구슬은 쓰지 않음).
+  Future<void> _unlockNextAsAdmin(int segment) async {
+    if (_unlocking) return;
+    setState(() => _unlocking = true);
+    final result = await ref
+        .read(horongStorySceneUnlockControllerProvider.notifier)
+        .unlockWithOrb(_storyId, segment);
+    if (!mounted) return;
+    setState(() => _unlocking = false);
+    if (result == HorongStorySceneUnlockResult.notEnoughOrbs) {
+      setState(() => _gateSegment = segment);
+      return;
+    }
+    _goTo(_segments[segment].startBeat, type: true);
+  }
+
+  void _closeGate() {
+    if (_gateSegment == null) return;
+    setState(() => _gateSegment = null);
+  }
+
+  Future<void> _unlockGate() async {
+    final segment = _gateSegment;
+    if (segment == null || _unlocking) return;
+    setState(() => _unlocking = true);
+    final result = await ref
+        .read(horongStorySceneUnlockControllerProvider.notifier)
+        .unlockWithOrb(_storyId, segment);
+    if (!mounted) return;
+    setState(() => _unlocking = false);
+    if (result == HorongStorySceneUnlockResult.notEnoughOrbs) {
+      // 잔액이 바뀌어 부족 안내 카드로 다시 그려진다.
+      return;
+    }
+    setState(() => _gateSegment = null);
+    _goTo(_segments[segment].startBeat, type: true);
+  }
+
+  Future<void> _openMissionBox() async {
+    await openHorongDailyMissionBox(context);
   }
 
   void _onPrevious() {
@@ -185,9 +347,22 @@ class _EntranceStoryEpisode1ScreenState
 
   @override
   Widget build(BuildContext context) {
-    final unlocked = ref
+    ref.listen<bool>(backgroundMusicEnabledProvider, (prev, next) {
+      _syncStoryBgm();
+    });
+    ref.listen<double>(backgroundMusicVolumeProvider, (prev, next) {
+      unawaited(ref.read(quizSoundServiceProvider).setBackgroundVolume(next));
+    });
+    final entranceOpen = ref
         .watch(entranceExamControllerProvider)
         .storyEpisode1Unlocked;
+    final unlocked = _isEp2
+        ? (ref.watch(horongOrbAdminBypassProvider) ||
+              MemoryProgressStore(_prefs)
+                  .of(horongStoryEpisode1StoryId)
+                  .completed)
+        : entranceOpen;
+    ref.watch(horongStorySceneUnlockControllerProvider);
     return Scaffold(
       backgroundColor: const Color(0xFF1A120C),
       body: unlocked ? _buildReader(context) : _buildLocked(context),
@@ -195,7 +370,7 @@ class _EntranceStoryEpisode1ScreenState
   }
 
   Widget _buildLocked(BuildContext context) {
-    final art = horongStorySceneArtById('scene01_intro');
+    final art = _artOf(_isEp2 ? 'scene01_study_daydream' : 'scene01_intro');
     final side = _useSidePanel(context);
     final panel = ConstrainedBox(
       constraints: const BoxConstraints(maxWidth: 460),
@@ -207,7 +382,9 @@ class _EntranceStoryEpisode1ScreenState
             const HorongOwlBadge(size: 64),
             const SizedBox(height: 16),
             Text(
-              '아직 이야기 1화가 열리지 않았어. 입학 진단을 한 과목만 끝내면 열어 줄게.',
+              _isEp2
+                  ? '아직 이야기 2화가 열리지 않았어. 1화를 끝까지 읽으면 열어 줄게.'
+                  : '아직 이야기 1화가 열리지 않았어. 입학 진단을 한 과목만 끝내면 열어 줄게.',
               style: TextStyle(
                 color: _cream,
                 height: 1.7,
@@ -259,7 +436,7 @@ class _EntranceStoryEpisode1ScreenState
   }
 
   Widget _buildReader(BuildContext context) {
-    final art = horongStorySceneArtById(_beat.sceneId);
+    final art = _artOf(_beat.sceneId);
     final side = _useSidePanel(context);
     return Stack(
       fit: StackFit.expand,
@@ -305,6 +482,191 @@ class _EntranceStoryEpisode1ScreenState
           ),
         ),
         if (_artOnly) SafeArea(child: _backButton()),
+        if (_gateSegment != null) Positioned.fill(child: _gateOverlay(context)),
+      ],
+    );
+  }
+
+  Widget _gateOverlay(BuildContext context) {
+    final balance = ref.watch(horongOrbControllerProvider).balance;
+    const cost = HorongOrbCosts.storyScene;
+    final enough = balance >= cost;
+    final segment = _gateSegment ?? 0;
+    final body = _bodySize(context);
+    return Stack(
+      key: const Key('horong-story-gate'),
+      fit: StackFit.expand,
+      children: [
+        GestureDetector(
+          behavior: HitTestBehavior.opaque,
+          onTap: _unlocking ? null : _closeGate,
+          child: const ColoredBox(color: Color(0xB3000000)),
+        ),
+        SafeArea(
+          child: Center(
+            child: SingleChildScrollView(
+              padding: const EdgeInsets.all(20),
+              child: ConstrainedBox(
+                constraints: const BoxConstraints(maxWidth: 440),
+                child: DecoratedBox(
+                  decoration: BoxDecoration(
+                    color: const Color(0xFFFFF9EC),
+                    borderRadius: BorderRadius.circular(22),
+                    border: Border.all(
+                      color: const Color(0xFFD4BE91),
+                      width: 1.5,
+                    ),
+                    boxShadow: const [
+                      BoxShadow(
+                        color: Color(0x66000000),
+                        blurRadius: 20,
+                        offset: Offset(0, 8),
+                      ),
+                    ],
+                  ),
+                  child: Padding(
+                    padding: const EdgeInsets.fromLTRB(20, 18, 20, 18),
+                    child: Column(
+                      mainAxisSize: MainAxisSize.min,
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      children: [
+                        Row(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            const HorongOwlBadge(size: 54),
+                            const SizedBox(width: 14),
+                            Expanded(
+                              child: Column(
+                                crossAxisAlignment: CrossAxisAlignment.start,
+                                children: [
+                                  Text(
+                                    enough ? '다음 장면 열기' : '구슬이 조금 모자라요',
+                                    style: TextStyle(
+                                      color: const Color(0xFF2F2A21),
+                                      fontWeight: FontWeight.w900,
+                                      fontSize: body * 0.95,
+                                    ),
+                                  ),
+                                  const SizedBox(height: 6),
+                                  Text(
+                                    enough
+                                        ? '여기서부터 새로운 장면이야. 호롱의 구슬 1개로 다음 이야기를 열어 볼래?'
+                                        : '호롱의 구슬이 부족해요. 오늘의 미션에서 모아 오면 다음 장면을 열 수 있어요!',
+                                    key: Key(
+                                      enough
+                                          ? 'horong-story-gate-ask'
+                                          : 'horong-story-gate-short',
+                                    ),
+                                    style: TextStyle(
+                                      color: const Color(0xFF4A4234),
+                                      height: 1.55,
+                                      fontSize: body * 0.74,
+                                    ),
+                                  ),
+                                ],
+                              ),
+                            ),
+                          ],
+                        ),
+                        const SizedBox(height: 16),
+                        DecoratedBox(
+                          decoration: BoxDecoration(
+                            color: const Color(0xFFF4EAD6),
+                            borderRadius: BorderRadius.circular(14),
+                          ),
+                          child: Padding(
+                            padding: const EdgeInsets.symmetric(
+                              horizontal: 14,
+                              vertical: 12,
+                            ),
+                            child: Column(
+                              crossAxisAlignment: CrossAxisAlignment.start,
+                              children: [
+                                Row(
+                                  children: [
+                                    const HorongOrbDot(size: 18),
+                                    const SizedBox(width: 8),
+                                    Expanded(
+                                      child: Text(
+                                        '${segment + 1}번째 장면 · 호롱의 구슬 $cost개',
+                                        style: const TextStyle(
+                                          color: Color(0xFF2F2A21),
+                                          fontWeight: FontWeight.w800,
+                                        ),
+                                      ),
+                                    ),
+                                  ],
+                                ),
+                                const SizedBox(height: 6),
+                                Text(
+                                  '지금 가진 구슬 $balance개',
+                                  key: const Key('horong-story-gate-balance'),
+                                  style: TextStyle(
+                                    color: enough
+                                        ? const Color(0xFF665D4D)
+                                        : const Color(0xFFB04A2E),
+                                    fontWeight: FontWeight.w700,
+                                  ),
+                                ),
+                                const SizedBox(height: 4),
+                                const Text(
+                                  '한 번 연 장면은 언제든 다시 무료로 볼 수 있어요.',
+                                  style: TextStyle(
+                                    color: Color(0xFF8A7F6B),
+                                    fontSize: 12,
+                                  ),
+                                ),
+                              ],
+                            ),
+                          ),
+                        ),
+                        const SizedBox(height: 16),
+                        Row(
+                          children: [
+                            Expanded(
+                              child: OutlinedButton(
+                                key: const Key('horong-story-gate-later'),
+                                onPressed: _unlocking ? null : _closeGate,
+                                style: OutlinedButton.styleFrom(
+                                  foregroundColor: const Color(0xFF665D4D),
+                                  side: const BorderSide(
+                                    color: Color(0xFFD4BE91),
+                                  ),
+                                  padding: const EdgeInsets.symmetric(
+                                    vertical: 14,
+                                  ),
+                                ),
+                                child: Text(enough ? '나중에' : '닫기'),
+                              ),
+                            ),
+                            const SizedBox(width: 10),
+                            Expanded(
+                              child: enough
+                                  ? FilledButton(
+                                      key: const Key('horong-story-gate-unlock'),
+                                      onPressed: _unlocking ? null : _unlockGate,
+                                      style: _goldButtonStyle(),
+                                      child: Text('구슬 $cost개로 열기'),
+                                    )
+                                  : FilledButton(
+                                      key: const Key(
+                                        'horong-story-gate-mission',
+                                      ),
+                                      onPressed: _openMissionBox,
+                                      style: _goldButtonStyle(),
+                                      child: const Text('오늘의 미션함 가기'),
+                                    ),
+                            ),
+                          ],
+                        ),
+                      ],
+                    ),
+                  ),
+                ),
+              ),
+            ),
+          ),
+        ),
       ],
     );
   }
@@ -402,7 +764,9 @@ class _EntranceStoryEpisode1ScreenState
             children: [
               Expanded(
                 child: Text(
-                  horongStoryKeepWords(horongStoryEpisode1.title),
+                  horongStoryKeepWords(
+                    _isEp2 ? horongStoryEpisode2.title : horongStoryEpisode1.title,
+                  ),
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
                   style: TextStyle(
@@ -412,6 +776,12 @@ class _EntranceStoryEpisode1ScreenState
                     height: 1.25,
                   ),
                 ),
+              ),
+              const SizedBox(width: 8),
+              _OrbChip(
+                balance: ref.watch(horongOrbControllerProvider).balance,
+                fontSize: body * 0.68,
+                adminFree: ref.watch(horongOrbAdminBypassProvider),
               ),
               const SizedBox(width: 8),
               Text(
@@ -474,7 +844,15 @@ class _EntranceStoryEpisode1ScreenState
                 child: FilledButton(
                   onPressed: _onAdvance,
                   style: _goldButtonStyle(fontSize: body * 0.85),
-                  child: Text(_isLast && _typed ? '닫기' : '다음'),
+                  child: Text(
+                    _isLast && _typed
+                        ? (_isEp2 ? '닫기' : '2화 보기')
+                        : (_typed &&
+                                _nextNeedsUnlock &&
+                                !ref.watch(horongOrbAdminBypassProvider)
+                            ? '다음 장면 열기'
+                            : '다음'),
+                  ),
                 ),
               ),
             ],
@@ -659,6 +1037,82 @@ class _SceneBackdrop extends StatelessWidget {
           errorBuilder: (context, error, stack) => fallback,
         ),
       ],
+    );
+  }
+}
+
+/// 호롱의 구슬 모양 점(미션함 구슬 막대와 같은 색).
+class HorongOrbDot extends StatelessWidget {
+  const HorongOrbDot({super.key, this.size = 16});
+
+  final double size;
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      width: size,
+      height: size,
+      decoration: const BoxDecoration(
+        shape: BoxShape.circle,
+        gradient: RadialGradient(
+          center: Alignment(-0.3, -0.4),
+          colors: [
+            Color(0xFFFFFFFF),
+            Color(0xFFBFE6FF),
+            Color(0xFF6AA8E8),
+            Color(0xFF3A5FA8),
+          ],
+          stops: [0, 0.3, 0.6, 1],
+        ),
+      ),
+    );
+  }
+}
+
+/// 읽기 패널 위쪽의 보유 구슬 표시.
+class _OrbChip extends StatelessWidget {
+  const _OrbChip({
+    required this.balance,
+    required this.fontSize,
+    this.adminFree = false,
+  });
+
+  final int balance;
+  final double fontSize;
+  final bool adminFree;
+
+  @override
+  Widget build(BuildContext context) {
+    return Tooltip(
+      message: adminFree
+          ? '호롱의 구슬 $balance개 · 개발자 계정은 구슬 없이 장면을 열 수 있어요'
+          : '호롱의 구슬 $balance개 · 새 장면마다 1개',
+      child: DecoratedBox(
+        key: const Key('horong-story-orb-chip'),
+        decoration: BoxDecoration(
+          color: const Color(0x331B2033),
+          borderRadius: BorderRadius.circular(99),
+          border: Border.all(color: const Color(0x88E7B65A)),
+        ),
+        child: Padding(
+          padding: const EdgeInsets.fromLTRB(6, 3, 10, 3),
+          child: Row(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              HorongOrbDot(size: fontSize + 2),
+              const SizedBox(width: 5),
+              Text(
+                adminFree ? '구슬 $balance · 개발자 무료' : '구슬 $balance',
+                style: TextStyle(
+                  color: const Color(0xFFF6EED4),
+                  fontWeight: FontWeight.w800,
+                  fontSize: fontSize,
+                ),
+              ),
+            ],
+          ),
+        ),
+      ),
     );
   }
 }

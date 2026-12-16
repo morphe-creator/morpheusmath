@@ -54,5 +54,5 @@ class ShopSizing {
   double get panelGap => rs(0.015, min: 12, max: 18);
   double get starIcon => rs(0.054, min: 28, max: 58);
   double get tabHeight => rs(0.055, min: 40, max: 52);
-  double get adCardH => rs(0.14, min: 72, max: 112);
+  double get adCardH => rs(0.105, min: 52, max: 76);
 }

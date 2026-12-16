@@ -1715,6 +1715,18 @@ class HighRationalTheoryPages {
         source.last,
       ]);
     }
+    // H-FN-05 평행이동은 q만 → p만 → 함께 → 표준형 순서로 읽는다.
+    // (예전에는 p · q를 한 번에 설명한 뒤 p만 · q만을 뒤에 붙였다.)
+    if (index == 2) {
+      return finish([
+        ..._legacyPages([p06, p05]),
+        ...source.take(source.length - 1),
+        examples[index],
+        if (marker != null) '__DIAGRAM:${marker}__',
+        ..._legacyPages([p07]),
+        source.last,
+      ]);
+    }
     return finish([
       ...source.take(source.length - 1),
       examples[index],

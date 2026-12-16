@@ -18,8 +18,8 @@ import 'package:morpheusmath/features/social/data/cloud_sync_service.dart';
 
 /// 로비·교실의 숨은 별 줍기.
 ///
-/// 두 시간에 활성 별 하나가 생기고, 서버가 여러 방 중 한 곳을 랜덤으로 정한다.
-/// 기기는 자기 방이 활성 방일 때만 그 별을 그리고, 누르면 그 slot 하나를 주워 달라고 요청한다.
+/// Drops appear across the school every two hours; an account keeps up to five.
+/// Each room shows at most one uncollected slot and claims just that slot.
 /// 자리는 그 방의 숨는 곳 여러 개 중 slot으로 하나를 고른다. 같은 시간은 같은 자리.
 /// 아직 찾지 못한 개수는 1층 로비 오른쪽 위에만 보여 준다.
 ///
@@ -72,7 +72,8 @@ Offset lobbyStarFraction(int slot, List<Rect> pockets) {
 
 /// 서버 함수와 같은 한도. 바꾸면 functions/src/index.ts LOBBY_MAX_STARS도 바꾼다.
 class LobbyStarLimits {
-  static const maxStars = 1;
+  static const maxStars = 5;
+  static const maxStarsPerRoom = 1;
 }
 
 /// 숨은 별을 배치할 수 있는 화면 ID.
@@ -84,6 +85,7 @@ class LobbyStarRooms {
   static const floor2Lobby = 'floor2-lobby';
   static const floor3Lobby = 'floor3-lobby';
   static const floor4Lobby = 'floor4-lobby';
+  static const floor5Lobby = 'floor5-lobby';
   static const dorm = 'dorm';
   static const teachersOffice = 'teachers-office';
   static const classroomMath = 'classroom-math';
@@ -98,6 +100,7 @@ class LobbyStarRooms {
     floor2Lobby,
     floor3Lobby,
     floor4Lobby,
+    floor5Lobby,
     dorm,
     teachersOffice,
     classroomMath,
@@ -189,7 +192,8 @@ class LobbyStarPockets {
       LobbyStarRooms.mainLobby => mainLobby,
       LobbyStarRooms.floor2Lobby ||
       LobbyStarRooms.floor3Lobby ||
-      LobbyStarRooms.floor4Lobby => floorLobby,
+      LobbyStarRooms.floor4Lobby ||
+      LobbyStarRooms.floor5Lobby => floorLobby,
       LobbyStarRooms.dorm => dorm,
       LobbyStarRooms.teachersOffice => teachersOffice,
       LobbyStarRooms.classroomMath => classroomMath,
@@ -328,8 +332,10 @@ class _LobbyStarClaimState extends ConsumerState<LobbyStarClaim> {
   void _setStarState(StarRewardGrant grant) {
     // 새 서버는 방마다 최대 하나를 반환한다. 구버전 서버가 잠시 여러 slot을
     // 반환해도 클라이언트에서 여러 별이 한 화면에 겹치지 않게 한 번 더 제한한다.
-    _slots = grant.slots.take(LobbyStarLimits.maxStars).toList();
-    _hiddenStarCount = grant.hiddenStarCount.clamp(0, 1).toInt();
+    _slots = grant.slots.take(LobbyStarLimits.maxStarsPerRoom).toList();
+    _hiddenStarCount = grant.hiddenStarCount
+        .clamp(0, LobbyStarLimits.maxStars)
+        .toInt();
     _notifyRemainingCount();
   }
 
@@ -398,7 +404,7 @@ class _LobbyStarClaimState extends ConsumerState<LobbyStarClaim> {
   }
 
   int get _remainingHiddenStars {
-    return (_hiddenStarCount - _collecting.length)
+    return (_hiddenStarCount - _slots.where(_collecting.contains).length)
         .clamp(0, _hiddenStarCount)
         .toInt();
   }
@@ -525,7 +531,6 @@ class _LobbyStarClaimState extends ConsumerState<LobbyStarClaim> {
   Future<void> _afterCollected(int slot, StarKind kind) async {
     _collecting.remove(slot);
     _slots = _slots.where((s) => s != slot).toList();
-    _hiddenStarCount = 0;
     _notifyRemainingCount();
     _syncEntry();
     // 서버가 수집을 확인한 뒤에만 재생해, 실패한 터치가 보상처럼 들리지 않게 한다.

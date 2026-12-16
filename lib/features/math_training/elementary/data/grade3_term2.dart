@@ -733,6 +733,25 @@ final ElemTree _g3PicGraph = conceptTree(
         _ => pickWord(r, '가장 많은 곳은 어디일까요?', f.labels[f.values.indexOf(hi)], f.labels, '큰 그림이 가장 많은 곳을 찾아요.', figure: f, count: 4),
       };
     }),
+    stage('초3-그림그래프-01', 'story', _c, '그림그래프로 계획 세우기', 27, 'E3-PG-01-W', (r, i) {
+      final a = rnd(r, 2, 6) * 10 + rnd(r, 1, 8);
+      final b = rnd(r, 1, 5) * 10 + rnd(r, 1, 8);
+      final c = rnd(r, 1, 4) * 10 + rnd(r, 1, 8);
+      final f = ElemPictureGraphFigure(const ['가 반', '나 반', '다 반'], [a, b, c]);
+      if (i % 3 == 0) {
+        final expected = a + b + rnd(r, 2, 17);
+        return numQ('세 반이 모은 우유 곽 수를 그린 그림그래프예요. 가 반과 나 반 것을 모아 $expected개를 전시하려면 몇 개가 더 필요할까요?',
+            expected - a - b, '가 반 $a개와 나 반 $b개를 더한 뒤 목표 $expected개에서 빼요. 전시하지 않는 다 반의 수는 더하지 않아요.', figure: f);
+      }
+      if (i % 3 == 1) {
+        final taken = rnd(r, 3, 19);
+        return numQ('세 반이 모은 우유 곽 수예요. 가 반은 모은 것 중 $taken개를 공예에 썼어요. 가 반에 남은 수를 같은 그림으로 다시 그리면 큰 그림은 몇 개일까요?',
+            (a - taken) ~/ 10, '가 반은 $a개를 모았으니 남은 것은 ${a - taken}개예요. 큰 그림은 10개씩 묶고 나머지는 작은 그림으로 나타내요.', figure: f);
+      }
+      final taken = rnd(r, 3, 18);
+      return numQ('세 반이 모은 우유 곽 수예요. 나 반과 다 반의 곽만 합친 뒤 $taken개를 먼저 보냈어요. 아직 보내지 않은 것은 몇 개일까요?',
+          b + c - taken, '나 반 $b개와 다 반 $c개를 합쳐 ${b + c}개예요. 이미 보낸 $taken개만 한 번 빼요.', figure: f);
+    }),
   ],
 );
 

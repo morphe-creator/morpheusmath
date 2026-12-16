@@ -3,6 +3,10 @@ import 'dart:convert';
 
 import 'package:morpheusmath/core/services/network_check.dart';
 import 'package:flutter/material.dart';
+import 'package:morpheusmath/features/science/integration/revised_science_3f.dart';
+import 'package:morpheusmath/features/science/integration/revised_science_homework_screen.dart';
+import 'package:morpheusmath/features/social/integration/revised_social_3f.dart';
+import 'package:morpheusmath/features/social/integration/revised_social_homework_screen.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
@@ -50,6 +54,8 @@ import 'package:morpheusmath/features/social/presentation/assign_homework_sheet.
 import 'package:morpheusmath/features/social/presentation/teacher_bulk_homework_screen.dart';
 import 'package:morpheusmath/features/social/presentation/school_record_page.dart';
 import 'package:morpheusmath/core/services/homework_play_session.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/elem_homework.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_practice_screen.dart';
 import 'package:morpheusmath/features/social/presentation/progress_owner_dialog.dart';
 
 /// 친구 등록 · 관계(친구/선생·학생) · 진도 메일 · 선생님 학생 창.
@@ -1071,6 +1077,51 @@ class _ProgressFriendsScreenState extends ConsumerState<ProgressFriendsScreen>
     );
     switch (a.subject) {
       case HomeworkSubject.math:
+        if (ElemHomework.isElemStage(a.stageId)) {
+          if (!ElemHomework.isAvailable(
+            a.stageId,
+            minAppVersion: a.minAppVersion,
+          )) {
+            if (!mounted) return;
+            await showDialog<void>(
+              context: context,
+              builder: (ctx) => AlertDialog(
+                content: const Text(ElemHomework.updateMessage),
+                actions: [
+                  TextButton(
+                    onPressed: () => Navigator.pop(ctx),
+                    child: const Text('확인'),
+                  ),
+                ],
+              ),
+            );
+            return;
+          }
+          final tree = ElemHomework.treeOf(a.stageId);
+          if (tree == null || tree.stages.isEmpty) {
+            if (!mounted) return;
+            await showDialog<void>(
+              context: context,
+              builder: (ctx) => AlertDialog(
+                content: const Text(ElemHomework.updateMessage),
+                actions: [
+                  TextButton(
+                    onPressed: () => Navigator.pop(ctx),
+                    child: const Text('확인'),
+                  ),
+                ],
+              ),
+            );
+            return;
+          }
+          if (!mounted) return;
+          await Navigator.of(context).push(
+            MaterialPageRoute<void>(
+              builder: (_) => ElemPracticeScreen(tree: tree, stageIndex: 0),
+            ),
+          );
+          return;
+        }
         context.push(
           '${AppRoutes.mathQuiz}?levelId=${Uri.encodeComponent(a.stageId)}$hwQ',
         );
@@ -1089,6 +1140,17 @@ class _ProgressFriendsScreenState extends ConsumerState<ProgressFriendsScreen>
           '${AppRoutes.grammarTraining}/$path?levelId=${Uri.encodeComponent(a.stageId)}$hwQ',
         );
       case HomeworkSubject.science:
+        if (RevisedScience3F.owns(a.stageId)) {
+          await Navigator.of(context).push<void>(
+            MaterialPageRoute(
+              builder: (_) => RevisedScienceHomeworkScreen(
+                stageId: a.stageId,
+                assignmentId: a.id,
+              ),
+            ),
+          );
+          return;
+        }
         context.push(
           '${AppRoutes.scienceTopic}?levelId=${Uri.encodeComponent(a.stageId)}$hwQ',
         );
@@ -1107,6 +1169,17 @@ class _ProgressFriendsScreenState extends ConsumerState<ProgressFriendsScreen>
           '${AppRoutes.historyTopic}?levelId=${Uri.encodeComponent(a.stageId)}$hwQ',
         );
       case HomeworkSubject.social:
+        if (RevisedSocial3F.owns(a.stageId)) {
+          await Navigator.of(context).push<void>(
+            MaterialPageRoute(
+              builder: (_) => RevisedSocialHomeworkScreen(
+                stageId: a.stageId,
+                assignmentId: a.id,
+              ),
+            ),
+          );
+          return;
+        }
         context.push(
           '${AppRoutes.socialIntegrated}/quiz?unit=${Uri.encodeComponent(a.stageId)}&layer=practice$hwQ',
         );

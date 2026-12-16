@@ -22,7 +22,7 @@ void main() {
   late GamificationRepository wallet;
 
   setUp(() async {
-    SharedPreferences.setMockInitialValues({});
+    SharedPreferences.setMockInitialValues({StorageKeys.blueStars: 0});
     prefs = await SharedPreferences.getInstance();
     store = LessonMasteryStore(prefs);
     wallet = GamificationRepository(prefs);
@@ -100,34 +100,20 @@ void main() {
     );
   });
 
-  test('개념 별 2개 전에는 확인(연습)이 열리지 않고, 확인 별 2개 전에는 실전이 열리지 않는다', () async {
+  test('별도 실전문제는 확인 별을 얻어도 이용권이 필요하다', () async {
     final unit = NonfictionCatalog.byId('PH-AN-01')!;
-    expect(NonfictionProgress.checkOpen(store, unit), isFalse);
-    expect(NonfictionProgress.passageOpen(store, unit), isFalse);
-
-    await store.recordBest(
-      track: LessonTrack.nonfiction,
-      chapterKey: unit.id,
-      stage: LessonStage.concept,
-      stars: 1,
-    );
-    expect(NonfictionProgress.checkOpen(store, unit), isFalse);
-
-    await store.recordBest(
-      track: LessonTrack.nonfiction,
-      chapterKey: unit.id,
-      stage: LessonStage.concept,
-      stars: 2,
-    );
     expect(NonfictionProgress.checkOpen(store, unit), isTrue);
     expect(NonfictionProgress.passageOpen(store, unit), isFalse);
-
     await store.recordBest(
       track: LessonTrack.nonfiction,
       chapterKey: unit.id,
       stage: LessonStage.practice,
-      stars: 2,
+      stars: 3,
     );
+    expect(NonfictionProgress.passageOpen(store, unit), isFalse);
+    expect(NonfictionProgress.stars(store, unit, LessonStage.practice), 3);
+    await prefs.setBool(StorageKeys.nonfictionTreeOwned, true);
+    store = LessonMasteryStore(prefs);
     expect(NonfictionProgress.passageOpen(store, unit), isTrue);
   });
 

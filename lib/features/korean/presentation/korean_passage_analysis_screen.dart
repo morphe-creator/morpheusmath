@@ -23,6 +23,7 @@ import 'package:morpheusmath/features/english/presentation/widgets/english_studi
 import 'package:morpheusmath/features/korean/presentation/widgets/korean_studio_help_texts.dart';
 import 'package:morpheusmath/features/korean/data/korean_passage_repository.dart';
 import 'package:morpheusmath/features/korean/domain/korean_models.dart';
+import 'package:morpheusmath/features/korean/domain/korean_passage_structure.dart';
 import 'package:morpheusmath/features/korean/domain/korean_prompts.dart';
 import 'package:morpheusmath/features/math_training/domain/grade_band.dart';
 import 'package:morpheusmath/features/settings/presentation/gemini_api_key_screen.dart';
@@ -56,6 +57,7 @@ class _KoreanPassageAnalysisScreenState
   bool _isAnalyzing = false;
   bool _isSummaryLoading = false;
   bool _fullAnalysisStarted = false;
+  bool _batchAnalyzing = false;
 
   List<String> get _segments => widget.passage.segments;
 
@@ -87,7 +89,9 @@ class _KoreanPassageAnalysisScreenState
 
     final summary = analysis['passageSummary'];
     if (summary is Map) {
-      _summary = Map<String, dynamic>.from(summary);
+      final parsed = Map<String, dynamic>.from(summary);
+      // 빈 객체 {} 는 요약 실패/미완료로 보고 다시 생성한다.
+      _summary = _isValidSummary(parsed) ? parsed : null;
     }
 
     final segs = analysis['segmentAnalyses'];
@@ -231,21 +235,40 @@ class _KoreanPassageAnalysisScreenState
   Future<void> _startFullAnalysis() async {
     if (_fullAnalysisStarted || _busy || _segments.isEmpty) return;
     _fullAnalysisStarted = true;
-    // 전체 흐름을 먼저 잡아야 문장별 분석을 읽을 때 방향을 잃지 않는다.
-    // 요약 호출은 문장별 별 소모에 포함하지 않고, 기존 분석 정책을 유지한다.
-    if (_summary == null || !_isValidSummary(_summary!)) {
-      await _analyzeSummary();
+    _batchAnalyzing = true;
+    if (widget.analysisMode == PassageAnalysisMode.precise) {
+      beginPreciseAnalysisFallbackWatch();
     }
-    final pending = [
-      for (var i = 0; i < _segments.length; i++)
-        if (!_segmentData.containsKey(i) || !_isValidSegmentAnalysis(_segmentData[i]!)) i,
-    ];
-    if (pending.isNotEmpty && !await _spendAnalysisStars(pending.length)) {
-      _fullAnalysisStarted = false;
-      return;
-    }
-    for (final i in pending) {
-      await _analyzeSegment(i, charge: false);
+    try {
+      // 전체 흐름을 먼저 잡아야 문장별 분석을 읽을 때 방향을 잃지 않는다.
+      // 요약 호출은 문장별 별 소모에 포함하지 않고, 기존 분석 정책을 유지한다.
+      if (_summary == null || !_isValidSummary(_summary!)) {
+        await _analyzeSummary();
+      }
+      final pending = [
+        for (var i = 0; i < _segments.length; i++)
+          if (!_segmentData.containsKey(i) || !_isValidSegmentAnalysis(_segmentData[i]!)) i,
+      ];
+      if (pending.isNotEmpty && !await _spendAnalysisStars(pending.length)) {
+        _fullAnalysisStarted = false;
+        return;
+      }
+      for (final i in pending) {
+        await _analyzeSegment(i, charge: false);
+      }
+      if (_summary == null || !_isValidSummary(_summary!)) {
+        await _analyzeSummary();
+      }
+      final completed =
+          (_summary != null && _isValidSummary(_summary!)) ||
+          _segmentData.values.any(_isValidSegmentAnalysis);
+      if (completed &&
+          mounted &&
+          widget.analysisMode == PassageAnalysisMode.precise) {
+        showPreciseAnalysisFallbackSnackBarIfNeeded(context);
+      }
+    } finally {
+      _batchAnalyzing = false;
     }
   }
 
@@ -262,6 +285,10 @@ class _KoreanPassageAnalysisScreenState
     if (charge && !await _spendAnalysisStars(1)) return;
     final provider = await _ensureApi();
     if (provider == null) return;
+    if (!_batchAnalyzing &&
+        widget.analysisMode == PassageAnalysisMode.precise) {
+      beginPreciseAnalysisFallbackWatch();
+    }
     if (mounted) setState(() => _isAnalyzing = true);
     try {
       final images = await _loadReferenceImages();
@@ -282,6 +309,11 @@ class _KoreanPassageAnalysisScreenState
       _segmentData[i] = parsed;
       await _persist();
       if (mounted) setState(() {});
+      if (!_batchAnalyzing &&
+          mounted &&
+          widget.analysisMode == PassageAnalysisMode.precise) {
+        showPreciseAnalysisFallbackSnackBarIfNeeded(context);
+      }
     } catch (e) {
       if (mounted) {
         await showCloudAiErrorDialog(
@@ -300,6 +332,10 @@ class _KoreanPassageAnalysisScreenState
     if (!force && _summary != null && _isValidSummary(_summary!)) return;
     final provider = await _ensureApi();
     if (provider == null) return;
+    if (!_batchAnalyzing &&
+        widget.analysisMode == PassageAnalysisMode.precise) {
+      beginPreciseAnalysisFallbackWatch();
+    }
     if (mounted) setState(() => _isSummaryLoading = true);
     try {
       final images = await _loadReferenceImages();
@@ -310,16 +346,34 @@ class _KoreanPassageAnalysisScreenState
           difficulty: widget.difficulty,
           hasReferenceImages: images.isNotEmpty,
         ),
-        maxTokens: 1500,
+        maxTokens: 4000,
         images: images,
       );
-      final parsed = _parseJson(raw);
+      var parsed = _parseJson(raw);
+      if (!_isValidSummary(parsed)) {
+        final retryRaw = await _generateWithProvider(
+          provider: provider,
+          prompt: KoreanPrompts.passageSummaryPrompt(
+            passage: widget.passage,
+            difficulty: widget.difficulty,
+            hasReferenceImages: images.isNotEmpty,
+          ),
+          maxTokens: 4000,
+          images: images,
+        );
+        parsed = _parseJson(retryRaw);
+      }
       if (!_isValidSummary(parsed)) {
         throw StateError('AI가 국어 지문 요약을 완성된 형식으로 반환하지 않았습니다. 다시 시도해 주세요.');
       }
       _summary = parsed;
       await _persist();
       if (mounted) setState(() {});
+      if (!_batchAnalyzing &&
+          mounted &&
+          widget.analysisMode == PassageAnalysisMode.precise) {
+        showPreciseAnalysisFallbackSnackBarIfNeeded(context);
+      }
     } catch (e) {
       if (mounted) {
         await showCloudAiErrorDialog(
@@ -360,15 +414,20 @@ class _KoreanPassageAnalysisScreenState
   Future<void> _persist() async {
     final banks = Map<String, dynamic>.from(widget.passage.aiProblemBanks ?? {});
     banks['analysis'] = {
-      'passageSummary': _summary ?? {},
+      'passageSummary':
+          (_summary != null && _isValidSummary(_summary!)) ? _summary : null,
+      'passageStructure':
+          (_summary != null && _isValidSummary(_summary!))
+              ? KoreanPassageStructure.fromSummary(_summary!)?.toJson()
+              : null,
       'segmentAnalyses': {
         for (final e in _segmentData.entries) '${e.key}': e.value,
       },
       'passageKind': widget.passage.passageKind.storageValue,
       'analysisMode': widget.analysisMode.name,
       'aiProvider': widget.analysisMode.provider.name,
-      'schemaVersion': 3,
-      'promptVersion': 'korean-analysis-v3-ox',
+      'schemaVersion': 4,
+      'promptVersion': 'korean-analysis-v4-structure',
     };
     final updated = widget.passage.copyWith(aiProblemBanks: banks);
     await ref.read(koreanPassageRepositoryProvider).updatePassage(updated);

@@ -12,6 +12,7 @@ import 'package:morpheusmath/features/math_training/elementary/presentation/elem
     show ElemBubble;
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_subunit_chain.dart';
 import 'package:morpheusmath/features/science/presentation/mech_energy/ey_chrome.dart';
+import 'package:morpheusmath/templates/response/assessment_screen.dart';
 
 class _PilotFiles extends CachingAssetBundle {
   @override
@@ -421,7 +422,7 @@ void main() {
         findsOneWidget,
       );
       await _press(tester, 'informatics-map-INF-01-ox');
-      expect(byKey('informatics-ox-o'), findsOneWidget);
+      expect(byKey('assessment-choice-0'), findsOneWidget);
       await tester.pageBack();
       await tester.pumpAndSettle();
       expect(byKey('informatics-map-INF-01-ox').hitTestable(), findsOneWidget);
@@ -482,47 +483,53 @@ void main() {
   );
 
   testWidgets(
-    'OX needs a selected wrong clause and shows correction only after check',
+    'OX needs a selected wrong clause and shows correction only after confirming',
     (tester) async {
       await _open(tester);
       await _press(tester, 'informatics-stage-ox');
-      await _press(tester, 'informatics-ox-o');
-      await _press(tester, 'informatics-check');
-      await _press(tester, 'informatics-next');
-      await _press(tester, 'informatics-ox-x');
-      final check = byKey('informatics-check');
-      expect(tester.widget<FilledButton>(check).onPressed, isNull);
-      expect(byKey('informatics-feedback-1'), findsNothing);
-      await _press(tester, 'informatics-clause-1');
-      expect(byKey('informatics-feedback-1'), findsNothing);
-      await _press(tester, 'informatics-check');
-      expect(find.text('맞았어요'), findsOneWidget);
+      await _press(tester, 'assessment-choice-0');
+      await _press(tester, 'assessment-choice-0');
+      await _press(tester, 'assessment-next');
+      final item = tester
+          .widget<AssessmentScreen>(find.byType(AssessmentScreen))
+          .items[1];
+      expect(item.isTrue, isFalse);
+      await _press(tester, 'assessment-choice-1');
+      await _press(tester, 'assessment-choice-1');
+      final next = byKey('assessment-next');
+      expect(tester.widget<FilledButton>(next).onPressed, isNull);
+      expect(byKey('assessment-feedback'), findsNothing);
+      await _press(tester, 'assessment-phrase-${item.falsePhrase}');
+      expect(byKey('assessment-feedback'), findsNothing);
+      await _press(tester, 'assessment-phrase-${item.falsePhrase}');
+      expect(find.text('정답이에요 ✓'), findsOneWidget);
       expect(find.textContaining('섬유를 따라 빛 신호를 보낸다'), findsWidgets);
     },
   );
 
   testWidgets(
-    'both practical tiers hide answers until final submission; new-source chart renders',
+    'both practical tiers explain each answer right after confirming; new-source chart renders',
     (tester) async {
       await _open(tester);
       for (final stage in ['practicalOne', 'practicalTwo']) {
         await _press(tester, 'informatics-stage-$stage');
         for (var index = 0; index < 5; index++) {
-          final next = byKey('informatics-next');
+          final next = byKey('assessment-next');
           expect(tester.widget<FilledButton>(next).onPressed, isNull);
-          expect(find.textContaining('정답:'), findsNothing);
-          expect(byKey('informatics-results'), findsNothing);
+          expect(byKey('assessment-feedback'), findsNothing);
+          expect(byKey('assessment-result'), findsNothing);
           if (stage == 'practicalTwo' && index == 3) {
             expect(byKey('informatics-chart-T4'), findsOneWidget);
             expect(byKey('informatics-table-T4'), findsOneWidget);
           }
-          await _press(tester, 'informatics-choice-0');
-          expect(find.textContaining('정답:'), findsNothing);
-          await _press(tester, 'informatics-next');
+          await _press(tester, 'assessment-choice-0');
+          expect(byKey('assessment-feedback'), findsNothing);
+          await _press(tester, 'assessment-choice-0');
+          expect(byKey('assessment-feedback'), findsOneWidget);
+          expect(find.textContaining('정답:'), findsOneWidget);
+          await _press(tester, 'assessment-next');
         }
-        expect(byKey('informatics-results'), findsOneWidget);
-        expect(find.textContaining('문항 정답'), findsOneWidget);
-        expect(find.textContaining('정답:'), findsWidgets);
+        expect(byKey('assessment-result'), findsOneWidget);
         expect(find.text('학습 기록을 저장했어요.'), findsOneWidget);
         final prefs = await SharedPreferences.getInstance();
         final stored = prefs.getString(

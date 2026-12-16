@@ -105,7 +105,8 @@ void main() {
     expect(board.pendingDiagnosis, contains(EntranceSubject.korean));
     expect(board.pendingDiagnosis, contains(EntranceSubject.english));
     expect(board.pendingDiagnosis, isNot(contains(EntranceSubject.history)));
-    expect(board.pendingDiagnosis, isNot(contains(EntranceSubject.social)));
+    // 중등 사회①·②가 연결되어 중등에서는 사회도 「진단 보러 가기」에 든다.
+    expect(board.pendingDiagnosis, contains(EntranceSubject.social));
   });
 
   test('teacher summary is compact, keeps unknown IDs, and survives JSON', () {

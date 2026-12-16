@@ -8,6 +8,7 @@ import 'package:morpheusmath/core/constants/star_economy.dart';
 import 'package:morpheusmath/core/constants/star_ledger_category.dart';
 import 'package:morpheusmath/core/router/app_router.dart';
 import 'package:morpheusmath/core/services/quiz_sound_service.dart';
+import 'package:morpheusmath/core/services/study_wrong_note.dart';
 import 'package:morpheusmath/core/services/settings_repository.dart';
 import 'package:morpheusmath/core/services/wallet_star_gate.dart';
 import 'package:morpheusmath/features/math_training/data/gamification_repository.dart';
@@ -28,9 +29,14 @@ import 'package:morpheusmath/features/social/data/school_record_service.dart';
 /// 돌려준다. 통합 모의는 모의시험 기준(문항 2개당 노랑별 1개)으로 확인 후 쓴다.
 /// 기록 키는 `levelId`다.
 class EyTopicScreen extends ConsumerStatefulWidget {
-  const EyTopicScreen({super.key, required this.levelId});
+  const EyTopicScreen({
+    super.key,
+    required this.levelId,
+    this.fromClassroom = false,
+  });
 
   final String levelId;
+  final bool fromClassroom;
 
   @override
   ConsumerState<EyTopicScreen> createState() => _EyTopicScreenState();
@@ -43,6 +49,7 @@ class _EyTopicScreenState extends ConsumerState<EyTopicScreen> {
   EyUnit? _unit;
   var _stage = _Stage.reading;
   var _section = 0;
+  var _beat = 0;
   var _qIndex = 0;
   int? _selected;
   var _answered = false;
@@ -57,8 +64,7 @@ class _EyTopicScreenState extends ConsumerState<EyTopicScreen> {
   var _mockAsked = false;
   var _mockDeclined = false;
 
-  bool get _isPractice =>
-      _kind == EyNodeKind.basic || _kind == EyNodeKind.type;
+  bool get _isPractice => _kind == EyNodeKind.basic || _kind == EyNodeKind.type;
 
   bool get _isMock => _kind == EyNodeKind.mock;
 
@@ -106,6 +112,7 @@ class _EyTopicScreenState extends ConsumerState<EyTopicScreen> {
     _mockDeclined = false;
     _stage = _isQuizNode ? _Stage.quiz : _Stage.reading;
     _section = 0;
+    _beat = 0;
     _resetQuiz();
     _starCharged = false;
     _starChargeStarted = false;
@@ -171,6 +178,10 @@ class _EyTopicScreenState extends ConsumerState<EyTopicScreen> {
   }
 
   void _leave() {
+    if (widget.fromClassroom) {
+      Navigator.of(context).maybePop();
+      return;
+    }
     if (context.canPop()) {
       context.pop();
     } else {
@@ -202,6 +213,14 @@ class _EyTopicScreenState extends ConsumerState<EyTopicScreen> {
       _leave();
       return;
     }
+    if (widget.fromClassroom) {
+      Navigator.of(context).pushReplacement<void, void>(
+        MaterialPageRoute<void>(
+          builder: (_) => EyTopicScreen(levelId: next, fromClassroom: true),
+        ),
+      );
+      return;
+    }
     context.go('${AppRoutes.scienceTopic}?levelId=$next');
   }
 
@@ -216,10 +235,40 @@ class _EyTopicScreenState extends ConsumerState<EyTopicScreen> {
     }
   }
 
+  Future<void> _saveWrong(EyItem item) async {
+    final unit = _unit;
+    final figures = unit?.figures;
+    try {
+      final store = await StudyWrongNoteStore.open();
+      final asset = figures?[item.figureId]?.asset;
+      final choiceAssets = [
+        for (final id in item.choiceFigureIds) figures?[id]?.asset,
+      ];
+      await store.wrong('science_live.ey', {
+        'id': '${unit?.topicId ?? widget.levelId}|${item.id}',
+        'unit': unit?.title ?? '역학과 에너지',
+        'prompt': item.stem,
+        'options': item.choices,
+        'answer': item.correctIndex,
+        'math': true,
+        'explanation': [item.solution, item.note].where((line) => line.isNotEmpty).join('\n'),
+        'assets': [if (asset != null) asset],
+        'choiceAssets': choiceAssets,
+        'needsMaterial': (item.figureId != null && asset == null) ||
+            (choiceAssets.isNotEmpty && choiceAssets.every((asset) => asset == null)),
+      });
+    } catch (_) {
+      if (mounted) ScaffoldMessenger.maybeOf(context)?.showSnackBar(
+        const SnackBar(content: Text('오답 기록을 저장하지 못했어요.')),
+      );
+    }
+  }
+
   void _onPrimary() {
     final items = _items;
     if (items.isEmpty) return;
     if (!_answered) {
+      if (_selected == null) return;
       final item = items[_qIndex];
       final correct = _selected == item.correctIndex;
       setState(() {
@@ -227,6 +276,7 @@ class _EyTopicScreenState extends ConsumerState<EyTopicScreen> {
         _results.putIfAbsent(_qIndex, () => correct);
       });
       _playAnswerSound(correct);
+      if (!correct) unawaited(_saveWrong(item));
       if (_results.length == items.length) _record();
       return;
     }
@@ -274,7 +324,11 @@ class _EyTopicScreenState extends ConsumerState<EyTopicScreen> {
         correct: correct,
         total: total,
       );
-      MechEnergyCatalog.onPracticeCompleted?.call(widget.levelId, correct, total);
+      MechEnergyCatalog.onPracticeCompleted?.call(
+        widget.levelId,
+        correct,
+        total,
+      );
     } else {
       await scores.saveTheoryBest(
         levelId: widget.levelId,
@@ -389,7 +443,9 @@ class _EyTopicScreenState extends ConsumerState<EyTopicScreen> {
     final String right;
     switch (_stage) {
       case _Stage.reading:
-        right = '${_section + 1} / ${unit.sections.length}쪽';
+        final turns = unit.sections[_section].turns.length;
+        right =
+            '${_section + 1}/${unit.sections.length}쪽 · ${turns == 0 ? 0 : _beat + 1}/$turns';
       case _Stage.quiz:
         right = switch (_kind) {
           EyNodeKind.basic => '기본 문제',
@@ -443,7 +499,11 @@ class _EyTopicScreenState extends ConsumerState<EyTopicScreen> {
         return EyConceptReader(
           unit: unit,
           section: _section,
-          onSection: (i) => setState(() => _section = i),
+          beat: _beat,
+          onPosition: (section, beat) => setState(() {
+            _section = section;
+            _beat = beat;
+          }),
           onStartQuiz: () => setState(() {
             _resetQuiz();
             _stage = _Stage.quiz;
@@ -503,19 +563,41 @@ class EyConceptReader extends StatelessWidget {
     super.key,
     required this.unit,
     required this.section,
-    required this.onSection,
+    required this.beat,
+    required this.onPosition,
     required this.onStartQuiz,
   });
 
   final EyUnit unit;
   final int section;
-  final ValueChanged<int> onSection;
+  final int beat;
+  final void Function(int, int) onPosition;
   final VoidCallback onStartQuiz;
 
   @override
   Widget build(BuildContext context) {
     final n = unit.sections.length;
-    final last = section >= n - 1;
+    if (n == 0) return const Center(child: Text('아직 준비 중이에요.'));
+    final current = unit.sections[section];
+    final lastBeat = beat >= current.turns.length - 1;
+    final last = section >= n - 1 && lastBeat;
+    void previous() {
+      if (beat > 0) {
+        onPosition(section, beat - 1);
+      } else if (section > 0) {
+        final count = unit.sections[section - 1].turns.length;
+        onPosition(section - 1, count == 0 ? 0 : count - 1);
+      }
+    }
+
+    void next() {
+      if (!lastBeat) {
+        onPosition(section, beat + 1);
+      } else if (section < n - 1) {
+        onPosition(section + 1, 0);
+      }
+    }
+
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
@@ -523,7 +605,8 @@ class EyConceptReader extends StatelessWidget {
           child: EyConceptPage(
             key: ValueKey('ey-section-$section'),
             unit: unit,
-            section: unit.sections[section],
+            section: current,
+            beat: beat,
           ),
         ),
         const SizedBox(height: 8),
@@ -532,24 +615,27 @@ class EyConceptReader extends StatelessWidget {
             OutlinedButton(
               key: const ValueKey('ey-prev'),
               style: EyChrome.outlined(),
-              onPressed: section == 0 ? null : () => onSection(section - 1),
+              onPressed: section == 0 && beat == 0 ? null : previous,
               child: const Text('이전'),
             ),
             const SizedBox(width: 10),
             Expanded(
-              child: Row(
-                mainAxisAlignment: MainAxisAlignment.center,
-                children: [
-                  for (var i = 0; i < n; i++)
-                    Padding(
-                      padding: const EdgeInsets.symmetric(horizontal: 3),
-                      child: _PageChip(
-                        label: '${i + 1}',
-                        current: i == section,
-                        onTap: () => onSection(i),
+              child: SingleChildScrollView(
+                scrollDirection: Axis.horizontal,
+                child: Row(
+                  children: [
+                    for (var i = 0; i < n; i++)
+                      Padding(
+                        padding: const EdgeInsets.symmetric(horizontal: 3),
+                        child: _PageChip(
+                          key: ValueKey('ey-page-$i'),
+                          label: '${i + 1}',
+                          current: i == section,
+                          onTap: () => onPosition(i, 0),
+                        ),
                       ),
-                    ),
-                ],
+                  ],
+                ),
               ),
             ),
             const SizedBox(width: 10),
@@ -558,13 +644,13 @@ class EyConceptReader extends StatelessWidget {
                 key: const ValueKey('ey-start-quiz'),
                 style: EyChrome.filled(),
                 onPressed: onStartQuiz,
-                child: Text('개념 문제 ${unit.conceptItems.length}개 풀기'),
+                child: const Text('개념 문제'),
               )
             else
               FilledButton(
                 key: const ValueKey('ey-next'),
                 style: EyChrome.filled(),
-                onPressed: () => onSection(section + 1),
+                onPressed: next,
                 child: const Text('다음'),
               ),
           ],
@@ -576,6 +662,7 @@ class EyConceptReader extends StatelessWidget {
 
 class _PageChip extends StatelessWidget {
   const _PageChip({
+    super.key,
     required this.label,
     required this.current,
     required this.onTap,

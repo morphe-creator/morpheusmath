@@ -2,6 +2,8 @@
 /// This has no UI dependencies and does not register an app course.
 library;
 
+import 'informatics_course.dart';
+
 enum InformaticsPracticeStage {
   ox('OX'),
   evidence('자료해석'),
@@ -67,7 +69,7 @@ Never _invalid(int line, String message) =>
     throw FormatException('$line행: $message');
 
 final _validId = RegExp(r'^[A-Za-z0-9][A-Za-z0-9_-]*$');
-final _unit = RegExp(r'^INF-\d{2}$');
+
 final _marker = RegExp(r'^@(unit|concept자료|자료|문항)\s+(.+)$');
 final _field = RegExp(r'^([^:：]+)[:：]\s*(.+)$');
 final _webp = RegExp(
@@ -84,6 +86,7 @@ const _repeat = {'본문', '행', '보기'};
 InformaticsPractice parseInformaticsPractice(
   String raw, {
   String? expectedUnit,
+  InformaticsCourse course = InformaticsCourse.information,
   bool Function(String path)? imageExists,
 }) {
   final lines = raw
@@ -106,7 +109,7 @@ InformaticsPractice parseInformaticsPractice(
       if (kind == 'unit' || kind == 'concept자료') {
         if (blocks.isNotEmpty) _invalid(line, '머리말은 블록 전에 써 주세요.');
         if (kind == 'unit') {
-          if (unitId != null || !_unit.hasMatch(id)) {
+          if (unitId != null || !course.unitPattern.hasMatch(id)) {
             _invalid(line, '중복되거나 잘못된 @unit입니다.');
           }
           if (expectedUnit != null && id != expectedUnit) {

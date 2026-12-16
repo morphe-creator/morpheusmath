@@ -28,6 +28,9 @@ class ShopDisplayPanel extends StatelessWidget {
     required this.onBuyPack,
     required this.onWatchAd,
     required this.adSubtitle,
+    required this.onWatchOrbAd,
+    required this.orbAdSubtitle,
+    this.orbAdEnabled = true,
     required this.exchangeTarget,
     required this.exchangeAmount,
     required this.onExchangeTarget,
@@ -47,6 +50,9 @@ class ShopDisplayPanel extends StatelessWidget {
   final ValueChanged<StarPack> onBuyPack;
   final VoidCallback onWatchAd;
   final String adSubtitle;
+  final VoidCallback? onWatchOrbAd;
+  final String orbAdSubtitle;
+  final bool orbAdEnabled;
   final StarKind exchangeTarget;
   final int exchangeAmount;
   final ValueChanged<StarKind> onExchangeTarget;
@@ -131,6 +137,9 @@ class ShopDisplayPanel extends StatelessWidget {
         onBuyPack: onBuyPack,
         onWatchAd: onWatchAd,
         adSubtitle: adSubtitle,
+        onWatchOrbAd: onWatchOrbAd,
+        orbAdSubtitle: orbAdSubtitle,
+        orbAdEnabled: orbAdEnabled,
         testCharge: testCharge,
         sizing: s,
       ),
@@ -340,6 +349,9 @@ class _ChargeTab extends StatelessWidget {
     required this.onBuyPack,
     required this.onWatchAd,
     required this.adSubtitle,
+    required this.onWatchOrbAd,
+    required this.orbAdSubtitle,
+    required this.orbAdEnabled,
     required this.testCharge,
     required this.sizing,
   });
@@ -348,6 +360,9 @@ class _ChargeTab extends StatelessWidget {
   final ValueChanged<StarPack> onBuyPack;
   final VoidCallback onWatchAd;
   final String adSubtitle;
+  final VoidCallback? onWatchOrbAd;
+  final String orbAdSubtitle;
+  final bool orbAdEnabled;
   final Widget? testCharge;
   final ShopSizing sizing;
 
@@ -391,12 +406,38 @@ class _ChargeTab extends StatelessWidget {
             },
           ),
         ),
-        SizedBox(height: gap),
-        _AdCard(
-          height: sizing.adCardH,
-          subtitle: adSubtitle,
-          sizing: sizing,
-          onTap: onWatchAd,
+        SizedBox(height: gap * 0.7),
+        Row(
+          children: [
+            Expanded(
+              child: _AdCard(
+                cardKey: const ValueKey('shop-ad-card'),
+                height: sizing.adCardH,
+                title: '광고 보고 만능 받기',
+                subtitle: adSubtitle,
+                sizing: sizing,
+                onTap: onWatchAd,
+              ),
+            ),
+            SizedBox(width: gap * 0.7),
+            Expanded(
+              child: _AdCard(
+                cardKey: const ValueKey('shop-orb-ad-card'),
+                height: sizing.adCardH,
+                title: '광고 보고 호롱의 구슬 받기',
+                subtitle: orbAdSubtitle,
+                sizing: sizing,
+                onTap: orbAdEnabled ? onWatchOrbAd : null,
+                icon: Icons.auto_awesome,
+                startColor: const Color(0xF54A3518),
+                endColor: const Color(0xF82A1C0C),
+                borderColor: const Color(0xB0E8BE78),
+                iconColor: const Color(0xFFE8BE78),
+                titleColor: const Color(0xFFF6EED4),
+                subtitleColor: const Color(0xFFE7C98A),
+              ),
+            ),
+          ],
         ),
         if (testCharge != null) ...[SizedBox(height: gap * 0.6), testCharge!],
       ],
@@ -512,7 +553,11 @@ class _PackCard extends StatelessWidget {
                       ),
                     ),
                     child: Text(
-                      pack.badge == 'BEST' ? '가성비' : pack.badge!,
+                      switch (pack.badge) {
+                        'BEST' => '가성비',
+                        'MAX' => '대용량',
+                        _ => pack.badge!,
+                      },
                       style: TextStyle(
                         color: Colors.white,
                         fontSize: sizing.caption,
@@ -531,77 +576,101 @@ class _PackCard extends StatelessWidget {
 
 class _AdCard extends StatelessWidget {
   const _AdCard({
+    required this.cardKey,
     required this.height,
+    required this.title,
     required this.subtitle,
     required this.sizing,
     required this.onTap,
+    this.icon = Icons.ondemand_video_rounded,
+    this.startColor = const Color(0xF512564E),
+    this.endColor = const Color(0xF80C3A36),
+    this.borderColor = const Color(0xB078E6C8),
+    this.iconColor = const Color(0xFF9EF0D6),
+    this.titleColor = const Color(0xFFF0FFFA),
+    this.subtitleColor = const Color(0xFFBEE8D8),
   });
 
+  final Key cardKey;
   final double height;
+  final String title;
   final String subtitle;
   final ShopSizing sizing;
-  final VoidCallback onTap;
+  final VoidCallback? onTap;
+  final IconData icon;
+  final Color startColor;
+  final Color endColor;
+  final Color borderColor;
+  final Color iconColor;
+  final Color titleColor;
+  final Color subtitleColor;
 
   @override
   Widget build(BuildContext context) {
     final radius = sizing.cardRadius;
-    return Material(
-      color: Colors.transparent,
-      child: InkWell(
-        key: const ValueKey('shop-ad-card'),
-        onTap: onTap,
-        borderRadius: BorderRadius.circular(radius),
-        child: Ink(
-          height: height,
-          decoration: BoxDecoration(
-            borderRadius: BorderRadius.circular(radius),
-            gradient: const LinearGradient(
-              begin: Alignment.topCenter,
-              end: Alignment.bottomCenter,
-              colors: [Color(0xF512564E), Color(0xF80C3A36)],
+    final enabled = onTap != null;
+    return Opacity(
+      opacity: enabled ? 1 : 0.55,
+      child: Material(
+        color: Colors.transparent,
+        child: InkWell(
+          key: cardKey,
+          onTap: onTap,
+          borderRadius: BorderRadius.circular(radius),
+          child: Ink(
+            height: height,
+            decoration: BoxDecoration(
+              borderRadius: BorderRadius.circular(radius),
+              gradient: LinearGradient(
+                begin: Alignment.topCenter,
+                end: Alignment.bottomCenter,
+                colors: [startColor, endColor],
+              ),
+              border: Border.all(color: borderColor, width: 1.5),
             ),
-            border: Border.all(color: const Color(0xB078E6C8), width: 1.5),
-          ),
-          child: Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 16),
-            child: Row(
-              children: [
-                Icon(
-                  Icons.ondemand_video_rounded,
-                  color: const Color(0xFF9EF0D6),
-                  size: sizing.starIcon * 0.9,
-                ),
-                const SizedBox(width: 14),
-                Expanded(
-                  child: Column(
-                    mainAxisAlignment: MainAxisAlignment.center,
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Text(
-                        '광고 보고 만능 받기',
-                        style: TextStyle(
-                          color: const Color(0xFFF0FFFA),
-                          fontSize: sizing.cardName * 0.85,
-                          fontWeight: FontWeight.w800,
-                        ),
-                      ),
-                      if (subtitle.isNotEmpty) ...[
-                        const SizedBox(height: 2),
+            child: Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 12),
+              child: Row(
+                children: [
+                  Icon(
+                    icon,
+                    color: iconColor,
+                    size: sizing.starIcon * 0.72,
+                  ),
+                  const SizedBox(width: 10),
+                  Expanded(
+                    child: Column(
+                      mainAxisAlignment: MainAxisAlignment.center,
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
                         Text(
-                          subtitle,
+                          title,
                           maxLines: 1,
                           overflow: TextOverflow.ellipsis,
                           style: TextStyle(
-                            color: const Color(0xFFBEE8D8),
-                            fontSize: sizing.caption,
-                            fontWeight: FontWeight.w600,
+                            color: titleColor,
+                            fontSize: sizing.body,
+                            fontWeight: FontWeight.w800,
                           ),
                         ),
+                        if (subtitle.isNotEmpty) ...[
+                          const SizedBox(height: 2),
+                          Text(
+                            subtitle,
+                            maxLines: 1,
+                            overflow: TextOverflow.ellipsis,
+                            style: TextStyle(
+                              color: subtitleColor,
+                              fontSize: sizing.caption,
+                              fontWeight: FontWeight.w600,
+                            ),
+                          ),
+                        ],
                       ],
-                    ],
+                    ),
                   ),
-                ),
-              ],
+                ],
+              ),
             ),
           ),
         ),

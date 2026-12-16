@@ -73,7 +73,8 @@ class CurriculumExamSetupArgs {
   final String actionLabel;
   final String contentId;
   final String mapRoute;
-  final void Function(List<SciencePredictItem> items, List<int?> answers)? onFinished;
+  final void Function(List<SciencePredictItem> items, List<int?> answers)?
+  onFinished;
 }
 
 class CurriculumExamSessionArgs {
@@ -86,6 +87,11 @@ class CurriculumExamSessionArgs {
     this.backdropAsset,
     this.setupExtra,
     this.onFinished,
+    this.revealAnswersDuringExam = true,
+    this.showItemReviewDetails = false,
+    this.reviewFigureAssets = const {},
+    this.wrongNoteSubjectOf,
+    this.timeLimit,
   });
 
   final String titleKo;
@@ -95,5 +101,12 @@ class CurriculumExamSessionArgs {
   final String mapRoute;
   final String? backdropAsset;
   final CurriculumExamSetupArgs? setupExtra;
-  final void Function(List<SciencePredictItem> items, List<int?> answers)? onFinished;
+  final bool revealAnswersDuringExam;
+  final bool showItemReviewDetails;
+  final Map<String, String> reviewFigureAssets;
+  final String? Function(SciencePredictItem)? wrongNoteSubjectOf;
+  // Opt-in only: ordinary practice and existing assessments stay unchanged.
+  final Duration? timeLimit;
+  final void Function(List<SciencePredictItem> items, List<int?> answers)?
+  onFinished;
 }

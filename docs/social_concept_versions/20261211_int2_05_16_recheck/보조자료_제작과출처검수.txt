@@ -1,0 +1,9 @@
+# 통합사회2 새 개념 단원 보조 자료와 대조 기준
+범위: 07B·13·14·15·16. 실제 공개 통계를 사용하지 않은 값·사건은 모두 가상.
+13: 별도 「INT2-13_연표_경계개념도.svg」의 두 경계는 실제 선의 좌표나 방향을 제시하지 않는다. 실측 경계 문제에는 실제 지도 출처를 붙일 때만 이용한다. 근거: 통일교육원 통일문제 이해(https://www.unikorea.go.kr/books/problem/problem/under_issues_2020/assets/contents/download.pdf), 통일부(https://nkinfo.unikorea.go.kr/nkp/pge/view.do?menuId=PO004).
+14: 본문에 이동 구분–지원 목표–성과 비교표. 실제 난민 인정 여부를 자료의 제한된 사실로 재판하지 않는다. UNHCR 정의(https://www.unhcr.org/refugee-statistics/methodology/definition/).
+15: 별도 「INT2-15_연령구조_비교도.svg」는 본문 A·B 표와 일치. 실제 남녀·연령의 인구 피라미드 자료에는 명/비율, 기준시점과 축·연령 구간을 반드시 표시한다. 국가통계포털(https://kosis.kr/visual/populationKorea/PopulationDashBoardMain.do).
+16: 가채연수=가채 매장량÷같은 단위의 연간 생산량, 실제 고갈 시점의 예측 아님. 미국 EIA (https://www.eia.gov/finance/performanceprofiles/terms.php). 공급 경로·비용·장기 피해 집단은 별도 판단.
+07B: 저술의 논지를 표의 시기·정책 단서로 사용하되, 민주주의나 경제 체제를 단일 인물 및 한 가지 정책 이름으로 판정하지 않는다. 스미스의 분업·교환, 케인스의 유효 수요, 하이에크·프리드먼 관련 시장과 경쟁 논의의 시점·초점을 따로 본다.
+별도 SVG는 교사용 도해다. 현행 앱의 그림·자산 또는 WebP로 설치한 것이 아니며, 실제 기기에서 표시되는지 확인하지 않았다.
+

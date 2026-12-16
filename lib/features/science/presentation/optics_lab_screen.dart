@@ -154,7 +154,7 @@ class _OpticsLabScreenState extends State<OpticsLabScreen> {
                 }),
                 backgroundColor: WidgetStateProperty.resolveWith((s) {
                   return s.contains(WidgetState.selected)
-                      ? LabChrome.teal
+                      ? LabChrome.tealFill
                       : LabChrome.navy.withValues(alpha: 0.55);
                 }),
               ),

@@ -3,12 +3,9 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:morpheusmath/core/layout/responsive_layout.dart';
 import 'package:morpheusmath/core/router/app_router.dart';
-import 'package:morpheusmath/core/theme/app_typography.dart';
-import 'package:morpheusmath/core/widgets/star_burst_button.dart';
-import 'package:morpheusmath/core/widgets/starry_background.dart';
+import 'package:morpheusmath/features/math_training/presentation/wrong_note/ai_math_learning_palette.dart';
 import 'package:morpheusmath/features/math_training/data/ai_wrong_note_repository.dart';
 import 'package:morpheusmath/features/math_training/domain/wrong_note_meta.dart';
-import 'package:morpheusmath/features/math_training/presentation/quiz/widgets/chalkboard_frame.dart';
 import 'package:morpheusmath/features/math_training/presentation/wrong_note/wrong_note_filter_sheet.dart';
 
 class AiWrongNoteListScreen extends ConsumerStatefulWidget {
@@ -30,12 +27,11 @@ class _AiWrongNoteListScreenState extends ConsumerState<AiWrongNoteListScreen> {
     final repo = ref.read(aiWrongNoteRepositoryProvider);
     final items = repo.filtered(filter: _filter);
 
-    return StarryBackground(
+    return Theme(
+      data: AiMathLearningPalette.theme(context),
       child: Scaffold(
-        backgroundColor: Colors.transparent,
         appBar: AppBar(
-          backgroundColor: Colors.transparent,
-          title: Text(_editing ? '편집 (${_selected.length})' : 'AI 오답노트'),
+          title: Text(_editing ? '편집 (${_selected.length})' : 'AI 수학 문제 풀이'),
           leading: IconButton(
             tooltip: '수업실',
             onPressed: () {
@@ -95,25 +91,22 @@ class _AiWrongNoteListScreenState extends ConsumerState<AiWrongNoteListScreen> {
                         _filter.isActive
                             ? Icons.filter_alt
                             : Icons.filter_alt_outlined,
-                        color:
-                            _filter.isActive ? const Color(0xFFFBBF24) : null,
+                        color: _filter.isActive
+                            ? AiMathLearningPalette.blue
+                            : null,
                       ),
                     ),
                     Padding(
                       padding: const EdgeInsets.only(right: 8),
-                      child: StarBurstButton(
-                        scale: ButtonScale.small,
+                      child: IconButton.filled(
+                        tooltip: '새 문제 분석',
+                        style: IconButton.styleFrom(
+                          backgroundColor: AiMathLearningPalette.blue,
+                          foregroundColor: Colors.white,
+                        ),
                         onPressed: () =>
                             context.push(AppRoutes.aiWrongNoteStudio),
-                        padding: const EdgeInsets.symmetric(
-                          horizontal: 10,
-                          vertical: 8,
-                        ),
-                        borderRadius: 10,
-                        child: const Text(
-                          '오답노트 생성',
-                          style: TextStyle(fontSize: 12),
-                        ),
+                        icon: const Icon(Icons.add_a_photo_outlined),
                       ),
                     ),
                   ],
@@ -125,7 +118,9 @@ class _AiWrongNoteListScreenState extends ConsumerState<AiWrongNoteListScreen> {
           child: Padding(
             padding: responsivePadding(context),
             child: SizedBox.expand(
-              child: ChalkboardFrame(
+              child: Container(
+                padding: const EdgeInsets.all(12),
+                decoration: AiMathLearningPalette.card(),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
@@ -154,7 +149,7 @@ class _AiWrongNoteListScreenState extends ConsumerState<AiWrongNoteListScreen> {
                                     : '오답 목록이 비어 있습니다.\n어려운 문제를 사진으로 찍어 AI 풀이를 만드세요.',
                                 textAlign: TextAlign.center,
                                 style: const TextStyle(
-                                  color: Colors.white70,
+                                  color: AiMathLearningPalette.muted,
                                   height: 1.45,
                                 ),
                               ),
@@ -162,7 +157,7 @@ class _AiWrongNoteListScreenState extends ConsumerState<AiWrongNoteListScreen> {
                           : ListView.separated(
                               itemCount: items.length,
                               separatorBuilder: (_, _) => const Divider(
-                                color: Colors.white24,
+                                color: AiMathLearningPalette.border,
                                 height: 1,
                               ),
                               itemBuilder: (context, i) {
@@ -175,9 +170,9 @@ class _AiWrongNoteListScreenState extends ConsumerState<AiWrongNoteListScreen> {
                                   color: Colors.transparent,
                                   child: ListTile(
                                     selected: selected,
-                                    selectedTileColor: const Color(0x33FBBF24),
-                                    contentPadding:
-                                        const EdgeInsets.symmetric(
+                                    selectedTileColor:
+                                        AiMathLearningPalette.sky,
+                                    contentPadding: const EdgeInsets.symmetric(
                                       horizontal: 4,
                                       vertical: 4,
                                     ),
@@ -187,21 +182,21 @@ class _AiWrongNoteListScreenState extends ConsumerState<AiWrongNoteListScreen> {
                                                 ? Icons.check_box
                                                 : Icons.check_box_outline_blank,
                                             color: selected
-                                                ? const Color(0xFFFBBF24)
-                                                : Colors.white54,
+                                                ? AiMathLearningPalette.blue
+                                                : AiMathLearningPalette.muted,
                                           )
                                         : Icon(
                                             r.hasImage
                                                 ? Icons.photo_outlined
                                                 : Icons.note_alt_outlined,
-                                            color: Colors.white54,
+                                            color: AiMathLearningPalette.muted,
                                           ),
                                     title: Text(
                                       r.heading,
                                       maxLines: 1,
                                       overflow: TextOverflow.ellipsis,
                                       style: const TextStyle(
-                                        color: Colors.white,
+                                        color: AiMathLearningPalette.ink,
                                         fontWeight: FontWeight.w700,
                                       ),
                                     ),
@@ -216,7 +211,7 @@ class _AiWrongNoteListScreenState extends ConsumerState<AiWrongNoteListScreen> {
                                       maxLines: 2,
                                       overflow: TextOverflow.ellipsis,
                                       style: const TextStyle(
-                                        color: Colors.white60,
+                                        color: AiMathLearningPalette.muted,
                                         fontSize: 12,
                                       ),
                                     ),
@@ -267,15 +262,13 @@ class _FilterTag extends StatelessWidget {
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
       decoration: BoxDecoration(
-        color: const Color(0xFFFBBF24).withValues(alpha: 0.18),
+        color: AiMathLearningPalette.sky,
         borderRadius: BorderRadius.circular(8),
-        border: Border.all(
-          color: const Color(0xFFFBBF24).withValues(alpha: 0.55),
-        ),
+        border: Border.all(color: AiMathLearningPalette.border),
       ),
       child: Text(
         label,
-        style: const TextStyle(color: Color(0xFFFDE68A), fontSize: 11),
+        style: const TextStyle(color: AiMathLearningPalette.ink, fontSize: 11),
       ),
     );
   }

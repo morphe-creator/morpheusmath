@@ -1,0 +1,518 @@
+/// 시범 2·3챕터 콘텐츠 (100% 자체 창작). 은설·흑설·ColorBurst 캐릭터는 쓰지 않는다.
+library;
+
+import 'chapter.dart';
+import 'content.dart';
+import 'models.dart';
+
+// ───────────────────────── 1-2-01 숲속 팻말과 받침 ─────────────────────────
+
+const kSignpostStories = <StoryScene>[
+  StoryScene(
+    title: '첫 번째 장면 · 산길 팻말',
+    art: ArtScene.signFork,
+    narration: '아기 토끼가 갈림길에 섰어요. 나무 팻말에 글자가 적혀 있어요.',
+    question: '산으로 가는 팻말은 어느 글자일까요?',
+    promptBefore: '산으로 가는 팻말에는 ',
+    promptAfter: '이라고 적혀 있어요.',
+    fullSentence: '산으로 가는 팻말에는 산이라고 적혀 있어요.',
+    choices: [
+      StoryChoice(
+        word: '사',
+        correct: false,
+        variant: ArtVariant.confused,
+        reactionNarration: '어? 팻말에 사만 적혀 있네! 받침이 빠져서 다른 말이 되었어요.',
+        horongSays: '사와 산은 받침이 달라요. 산으로 가려면 받침 ㄴ이 필요해요!',
+        sfxDetail: 'funny_missing_batchim',
+      ),
+      StoryChoice(
+        word: '산',
+        correct: true,
+        variant: ArtVariant.happy,
+        reactionNarration: '산이라고 적힌 팻말이 반짝여요. 토끼가 산길로 가요!',
+        horongSays: '맞아! 산은 받침 ㄴ이 붙어서 산이 돼요.',
+        sfxDetail: 'sign_mountain',
+      ),
+      StoryChoice(
+        word: '살',
+        correct: false,
+        variant: ArtVariant.stroll,
+        reactionNarration: '살이라고 적힌 팻말로 가자, 토끼가 길을 헤매요!',
+        horongSays: '살은 받침이 ㄹ이에요. 산의 받침과는 다른 소리예요.',
+        sfxDetail: 'funny_wrong_batchim',
+      ),
+    ],
+  ),
+  StoryScene(
+    title: '두 번째 장면 · 밤나무 아래',
+    art: ArtScene.chestnuts,
+    narration: '다람쥐가 밤나무 아래에서 동글동글한 것을 주워요.',
+    question: '다람쥐가 줍는 것은 무엇일까요?',
+    promptBefore: '다람쥐가 ',
+    promptAfter: '을 주워요.',
+    fullSentence: '다람쥐가 밤을 주워요.',
+    choices: [
+      StoryChoice(
+        word: '바',
+        correct: false,
+        variant: ArtVariant.confused,
+        reactionNarration: '바에 받침이 없네? 다람쥐가 공손히 고개를 갸웃해요.',
+        horongSays: '바만 있으면 밤이 아니에요. 받침 ㅁ을 붙여 볼까요?',
+        sfxDetail: 'funny_ba',
+      ),
+      StoryChoice(
+        word: '방',
+        correct: false,
+        variant: ArtVariant.snackRain,
+        reactionNarration: '방이 나무에서 후드득? 집이 떨어질 리는 없어요!',
+        horongSays: '방은 받침이 ㅇ이에요. 다람쥐가 줍는 건 밤이에요.',
+        sfxDetail: 'funny_bang',
+      ),
+      StoryChoice(
+        word: '밤',
+        correct: true,
+        variant: ArtVariant.happy,
+        reactionNarration: '다람쥐가 밤을 살살 주워 담아요. 바구니에 가득!',
+        horongSays: '맞아! 밤은 받침 ㅁ이 붙어요. 바하고는 소리가 다르지요.',
+        sfxDetail: 'chestnut_pick',
+      ),
+    ],
+  ),
+  StoryScene(
+    title: '세 번째 장면 · 꽃밭',
+    art: ArtScene.flowerField,
+    narration: '호롱이가 알록달록 꽃밭을 걸어요. 향기가 솔솔!',
+    question: '무엇이 활짝 피었을까요?',
+    promptBefore: '호롱이 앞에 ',
+    promptAfter: '이 활짝 피었어요.',
+    fullSentence: '호롱이 앞에 꽃이 활짝 피었어요.',
+    choices: [
+      StoryChoice(
+        word: '고',
+        correct: false,
+        variant: ArtVariant.confused,
+        reactionNarration: '고가 피었어요? 받침이 없어서 꽃이 안 보여요!',
+        horongSays: '고와 꽃은 받침이 달라요. 활짝 핀 건 꽃이에요.',
+        sfxDetail: 'funny_go',
+      ),
+      StoryChoice(
+        word: '꽃',
+        correct: true,
+        variant: ArtVariant.happy,
+        reactionNarration: '알록달록 꽃이 활짝 피었어요. 호롱이가 빙글빙글!',
+        horongSays: '맞아! 꽃은 받침 ㅊ이 붙어요.',
+        sfxDetail: 'flower_bloom',
+      ),
+      StoryChoice(
+        word: '곳',
+        correct: false,
+        variant: ArtVariant.stroll,
+        reactionNarration: '곳이 피었어요? 곳은 장소를 가리키는 말이에요!',
+        horongSays: '곳과 꽃은 받침이 달라요. 피어 있는 건 꽃이지요.',
+        sfxDetail: 'funny_got',
+      ),
+    ],
+  ),
+];
+
+const kSignpostSentences = <SentenceItem>[
+  SentenceItem(
+    art: ArtScene.signFork,
+    pictureHint: '갈림길 팻말 앞에서 토끼가 조심히 걸어요.',
+    answer: ['아기 토끼가', '산길에서', '조심조심', '걸어갔어요'],
+    pool: {
+      BlockKind.who: ['다람쥐가', '아기 토끼가', '아기 곰이'],
+      BlockKind.where: ['산길에서', '연못에서', '도시락 안에서'],
+      BlockKind.how: ['조심조심', '냠냠', '엉금엉금'],
+      BlockKind.did: ['걸어갔어요', '낮잠을 잤어요', '도시락을 먹었어요'],
+    },
+    oddNotes: {
+      '다람쥐가': '그림 속 주인공은 아기 토끼예요.',
+      '아기 곰이': '그림 속 주인공은 아기 토끼예요.',
+      '연못에서': '연못이 아니라 산길 팻말 앞이에요!',
+      '도시락 안에서': '도시락 안에 들어가기엔 길이 너무 좁아요!',
+      '냠냠': '냠냠은 맛있게 먹는 소리예요. 걷는 모습과는 안 어울려요.',
+      '엉금엉금': '토끼가 거북이처럼 기어갈까요?',
+      '낮잠을 잤어요': '그림 속 토끼는 눈을 뜨고 걷고 있어요!',
+      '도시락을 먹었어요': '지금은 도시락이 아니라 산길을 걷는 장면이에요.',
+    },
+  ),
+  SentenceItem(
+    art: ArtScene.chestnuts,
+    pictureHint: '나무 아래에서 다람쥐가 무엇을 할까요?',
+    answer: ['다람쥐가', '나무 아래에서', '살살', '밤을 주웠어요'],
+    pool: {
+      BlockKind.who: ['다람쥐가', '아기 토끼가', '아기 곰이'],
+      BlockKind.where: ['나무 아래에서', '무지개 아래에서', '연못에서'],
+      BlockKind.how: ['살살', '깡충깡충', '빙글빙글'],
+      BlockKind.did: ['밤을 주웠어요', '춤을 췄어요', '낮잠을 잤어요'],
+    },
+    oddNotes: {
+      '아기 토끼가': '그림 속 주인공은 다람쥐예요.',
+      '아기 곰이': '그림 속 주인공은 다람쥐예요.',
+      '무지개 아래에서': '지금은 무지개가 아니라 밤나무 아래예요.',
+      '연못에서': '연못에서 밤을 주우면 밤에 물이 묻어요!',
+      '깡충깡충': '깡충깡충은 뛰는 말이에요. 밤은 살살 주워요.',
+      '빙글빙글': '다람쥐가 돌고만 있으면 밤을 못 주워요!',
+      '춤을 췄어요': '그림 속 다람쥐는 밤을 줍고 있어요.',
+      '낮잠을 잤어요': '눈을 반짝 뜨고 밤을 보고 있어요!',
+    },
+  ),
+  SentenceItem(
+    art: ArtScene.flowerField,
+    pictureHint: '꽃밭에서 호롱이가 살랑살랑 걸어요.',
+    answer: ['호롱이가', '꽃밭에서', '살랑살랑', '걸었어요'],
+    pool: {
+      BlockKind.who: ['호롱이가', '다람쥐가', '아기 곰이'],
+      BlockKind.where: ['꽃밭에서', '산길에서', '도시락 안에서'],
+      BlockKind.how: ['살랑살랑', '냠냠', '엉금엉금'],
+      BlockKind.did: ['걸었어요', '밤을 주웠어요', '낮잠을 잤어요'],
+    },
+    oddNotes: {
+      '다람쥐가': '그림 속 주인공은 안경 쓴 하얀 부엉이예요.',
+      '아기 곰이': '그림 속 주인공은 안경 쓴 하얀 부엉이예요.',
+      '산길에서': '산길이 아니라 꽃이 핀 밭이에요.',
+      '도시락 안에서': '도시락 안에서 걷기엔 호롱이가 너무 커요!',
+      '냠냠': '꽃을 먹으면 안 돼요! 살랑살랑 걸어요.',
+      '엉금엉금': '부엉이가 거북이처럼 기어갈까요?',
+      '밤을 주웠어요': '꽃밭에는 밤이 없어요.',
+      '낮잠을 잤어요': '그림 속 호롱이는 눈을 반짝 뜨고 있어요!',
+    },
+  ),
+];
+
+const kSignpostDetectives = <DetectiveItem>[
+  DetectiveItem(
+    art: ArtScene.chestnuts,
+    clue: '배가 고픈 다람쥐가 팻말 앞에서 고개를 갸웃해요. 무엇을 찾을까요?',
+    mood: Mood.curious,
+    lines: ['밤이 어디에 있지', '밥이 다 식었어', '바가 굴러가네'],
+    correctLine: 0,
+    correctPunct: '?',
+    lineOops: {
+      1: '어? 다람쥐가 밥이 식었다고 해요. 지금 찾는 건 나무에서 떨어지는 밤이에요!',
+      2: '바가 굴러간다고요? 받침이 빠진 말은 밤이 아니에요.',
+    },
+    punctOops: {
+      '!': '밤이 어디에 있지! 화가 난 것처럼 들려요. 다람쥐는 궁금해서 묻는 중이에요.',
+      '.': '호롱이가 대답을 기다리지 않는 말투예요. 다람쥐는 찾고 있거든요.',
+    },
+    punctWhy: '물음표(?)는 궁금해서 물어볼 때 써요. 밤이 어디 있는지 묻는 말이에요.',
+    bubbleLeft: true,
+    solvedMood: Mood.smile,
+    solvedSays: '다람쥐가 밤을 찾아 살짝 미소를 지어요.',
+  ),
+  DetectiveItem(
+    art: ArtScene.signFork,
+    clue: '산길 팻말 앞 토끼의 표정을 보세요. 길을 알고 신난 걸까요?',
+    mood: Mood.wow,
+    lines: ['여기가 산이구나', '여기가 사인가 봐', '살이라고 적혀 있네'],
+    correctLine: 0,
+    correctPunct: '!',
+    lineOops: {
+      1: '사인가 봐요? 받침이 빠진 팻말로는 산을 찾을 수 없어요!',
+      2: '살이라고 읽으면 다른 뜻이 돼요. 산으로 가는 팻말을 다시 볼까요?',
+    },
+    punctOops: {
+      '?': '여기가 산이구나? 토끼가 아직 헷갈려 해요. 팻말을 이미 읽었는데요!',
+      '.': '토끼가 신난 표정인데도 시큰둥하게 말해요.',
+    },
+    punctWhy: '느낌표(!)는 알게 되어 기쁜 마음을 힘주어 말할 때 써요.',
+    bubbleLeft: false,
+    solvedMood: Mood.cheer,
+    solvedSays: '산 팻말을 읽고, 토끼가 신나게 길을 가요.',
+  ),
+  DetectiveItem(
+    art: ArtScene.flowerField,
+    clue: '꽃밭에서 호롱이가 기쁜 얼굴이에요. 무엇이 피었을까요?',
+    mood: Mood.cheer,
+    lines: ['와, 꽃이 활짝 피었어요', '곳이 어디지', '고가 지나가요'],
+    correctLine: 0,
+    correctPunct: '!',
+    lineOops: {
+      1: '곳이 어디냐고요? 곳은 장소를 가리켜요. 지금 활짝 핀 건 꽃이에요!',
+      2: '고가 지나간다고요? 받침이 없으면 꽃이 아니에요.',
+    },
+    punctOops: {
+      '?': '꽃이 피었어요? 호롱이가 잘 안 보이나 봐요. 눈앞에 활짝 피었는데요!',
+      '.': '활짝 핀 꽃을 보고도 차분하기만 해요. 기쁜 표정과 안 어울려요!',
+    },
+    punctWhy: '느낌표(!)는 놀라거나 기쁜 마음을 힘주어 말할 때 써요.',
+    bubbleLeft: false,
+    solvedMood: Mood.cheer,
+    solvedSays: '꽃밭에서 호롱이가 날개를 파닥이며 기뻐해요.',
+  ),
+];
+
+/// 시범 2챕터: 1학년 2학기 1단원 「숲속 팻말과 받침」.
+const kSignpostChapter = ElemKoChapter(
+  id: '초1-kor-forest-signs',
+  title: '숲속 팻말과 받침',
+  unitCode: '1-2-01',
+  unitLabel: '1학년 2학기 1단원',
+  playHint: '받침이 있는 말의 소리와 뜻',
+  stories: kSignpostStories,
+  sentences: kSignpostSentences,
+  detectives: kSignpostDetectives,
+  cardName: '숲속 팻말',
+  cardCaption: '산 · 밤 · 꽃',
+  learnedWords: ['산', '밤', '꽃', '밭', '조심조심'],
+  orbReason: '숲속 팻말 챕터를 끝까지 마쳤어요',
+  rewardSays: '산, 밤, 꽃… 받침이 붙으면 소리가 달라져요. 팻말을 잘 읽었어!',
+);
+
+// ───────────────────────── 1-2-04 고맙습니다, 안녕 ─────────────────────────
+
+const kHelloStories = <StoryScene>[
+  StoryScene(
+    title: '첫 번째 장면 · 아침 만남',
+    art: ArtScene.morningGate,
+    narration: '호롱이가 숲속 길에서 친구 토끼를 만났어요.',
+    question: '친구에게는 어떻게 인사할까요?',
+    promptBefore: '호롱이가 친구 토끼에게 ',
+    promptAfter: ' 하고 인사했어요.',
+    fullSentence: '호롱이가 친구 토끼에게 안녕 하고 인사했어요.',
+    choices: [
+      StoryChoice(
+        word: '안녕',
+        correct: true,
+        variant: ArtVariant.happy,
+        reactionNarration: '호롱이와 토끼가 손처럼 날개를 흔들며 안녕, 하고 인사해요!',
+        horongSays: '맞아! 가까운 친구에게는 짧은 인사 안녕이 따뜻해요.',
+        sfxDetail: 'hello_friend',
+      ),
+      StoryChoice(
+        word: '안녕하세요',
+        correct: false,
+        variant: ArtVariant.stroll,
+        reactionNarration: '친구인데도 아주 딱딱하게 안녕하세요, 하고 말하니 토끼가 깜짝 놀래요.',
+        horongSays: '안녕하세요는 어른께 쓰는 인사예요. 친구에게는 안녕이 더 가깝게 들려요.',
+        sfxDetail: 'funny_too_formal',
+      ),
+      StoryChoice(
+        word: '잘 가',
+        correct: false,
+        variant: ArtVariant.confused,
+        reactionNarration: '이제 만났는데 잘 가라고 해요! 토끼가 길을 되돌아가요.',
+        horongSays: '잘 가는 헤어질 때 하는 말이에요. 지금 만난 참이니까 안녕이 맞아요.',
+        sfxDetail: 'funny_goodbye',
+      ),
+    ],
+  ),
+  StoryScene(
+    title: '두 번째 장면 · 숲 지기 할아버지',
+    art: ArtScene.forestElder,
+    narration: '산기슭에서 숲을 지키는 할아버지를 만났어요. 수염이 보송보송!',
+    question: '할아버지께는 어떻게 인사할까요?',
+    promptBefore: '아기 토끼가 할아버지께 ',
+    promptAfter: ' 하고 인사했어요.',
+    fullSentence: '아기 토끼가 할아버지께 안녕하세요 하고 인사했어요.',
+    choices: [
+      StoryChoice(
+        word: '안녕',
+        correct: false,
+        variant: ArtVariant.confused,
+        reactionNarration: '할아버지께 안녕, 하고 짧게 하니 조금 민망한 공기가 흘러요.',
+        horongSays: '친구에게 쓰는 안녕은 할아버지께는 짧게 들릴 수 있어요.',
+        sfxDetail: 'funny_too_casual',
+      ),
+      StoryChoice(
+        word: '안녕하세요',
+        correct: true,
+        variant: ArtVariant.happy,
+        reactionNarration: '토끼가 공손히 안녕하세요, 하고 인사하자 할아버지가 미소를 지어요.',
+        horongSays: '맞아! 어른께는 안녕하세요처럼 높여 인사해요.',
+        sfxDetail: 'hello_elder',
+      ),
+      StoryChoice(
+        word: '야호',
+        correct: false,
+        variant: ArtVariant.snackRain,
+        reactionNarration: '야호! 하고 외치니 새들이 후드득 날아가요. 할아버지는 깜짝 놀라요!',
+        horongSays: '야호는 신날 때 지르는 소리예요. 인사말과는 달라요.',
+        sfxDetail: 'funny_yaho',
+      ),
+    ],
+  ),
+  StoryScene(
+    title: '세 번째 장면 · 나뭇잎 우산',
+    art: ArtScene.thanksGift,
+    narration: '소나기가 와요. 호롱이가 다람쥐에게 나뭇잎 우산을 펼쳐 주었어요.',
+    question: '다람쥐는 어떤 말을 할까요?',
+    promptBefore: '다람쥐가 호롱이에게 ',
+    promptAfter: ' 하고 말했어요.',
+    fullSentence: '다람쥐가 호롱이에게 고맙습니다 하고 말했어요.',
+    choices: [
+      StoryChoice(
+        word: '미안합니다',
+        correct: false,
+        variant: ArtVariant.confused,
+        reactionNarration: '도움을 받았는데 미안합니다, 하고 말하니 호롱이가 고개를 갸웃해요.',
+        horongSays: '미안합니다는 사과할 때 쓰는 말이에요. 도움을 받으면 고맙습니다!',
+        sfxDetail: 'funny_sorry',
+      ),
+      StoryChoice(
+        word: '잘 먹겠습니다',
+        correct: false,
+        variant: ArtVariant.melty,
+        reactionNarration: '우산을 받더니 잘 먹겠습니다? 나뭇잎을 먹을 일은 없어요!',
+        horongSays: '잘 먹겠습니다는 밥을 먹을 때 하는 말이에요.',
+        sfxDetail: 'funny_eat',
+      ),
+      StoryChoice(
+        word: '고맙습니다',
+        correct: true,
+        variant: ArtVariant.happy,
+        reactionNarration: '다람쥐가 살짝 웃으며 고맙습니다, 하고 말해요. 호롱이도 기특해해요.',
+        horongSays: '맞아! 도움을 받으면 고맙습니다 하고 마음을 전해요.',
+        sfxDetail: 'thanks_leaf',
+      ),
+    ],
+  ),
+];
+
+const kHelloSentences = <SentenceItem>[
+  SentenceItem(
+    art: ArtScene.morningGate,
+    pictureHint: '아침 문 앞에서 친구끼리 인사해요.',
+    answer: ['호롱이가', '친구에게', '반갑게', '안녕 인사했어요'],
+    pool: {
+      BlockKind.who: ['호롱이가', '아기 곰이', '다람쥐가'],
+      BlockKind.where: ['친구에게', '할아버지께', '연못에서'],
+      BlockKind.how: ['반갑게', '공손히', '엉금엉금'],
+      BlockKind.did: ['안녕 인사했어요', '고맙습니다 말했어요', '낮잠을 잤어요'],
+    },
+    oddNotes: {
+      '아기 곰이': '그림 속에는 호롱이와 토끼가 있어요.',
+      '다람쥐가': '지금은 다람쥐가 아니라 호롱이가 인사하는 장면이에요.',
+      '할아버지께': '지금은 어른이 아니라 친구를 만난 장면이에요.',
+      '연못에서': '문 앞에서 만난 장면이에요. 연못은 안 보여요!',
+      '공손히': '공손히는 어른께 쓰는 느낌이에요. 친구에게는 반갑게!',
+      '엉금엉금': '기어 가며 인사하면 너무 느려요!',
+      '고맙습니다 말했어요': '지금은 도움을 받은 게 아니라 처음 만난 인사예요.',
+      '낮잠을 잤어요': '눈을 뜨고 손을 흔들고 있어요!',
+    },
+  ),
+  SentenceItem(
+    art: ArtScene.forestElder,
+    pictureHint: '숲 지기 할아버지께 공손히 인사해요.',
+    answer: ['아기 토끼가', '할아버지께', '공손히', '안녕하세요 인사했어요'],
+    pool: {
+      BlockKind.who: ['아기 토끼가', '다람쥐가', '아기 곰이'],
+      BlockKind.where: ['할아버지께', '친구에게', '꽃밭에서'],
+      BlockKind.how: ['공손히', '반갑게', '깡충깡충'],
+      BlockKind.did: ['안녕하세요 인사했어요', '안녕 인사했어요', '밤을 주웠어요'],
+    },
+    oddNotes: {
+      '다람쥐가': '그림 속 주인공은 아기 토끼예요.',
+      '아기 곰이': '그림 속 주인공은 아기 토끼예요.',
+      '친구에게': '앞에 계신 분은 친구 토끼가 아니라 할아버지예요.',
+      '꽃밭에서': '꽃밭이 아니라 산기슭이에요.',
+      '반갑게': '반가운 마음은 있지만, 어른께는 공손히가 더 잘 어울려요.',
+      '깡충깡충': '뛰며 인사하면 할아버지가 깜짝 놀라요!',
+      '안녕 인사했어요': '친구에게 쓰는 짧은 인사예요. 할아버지께는 안녕하세요!',
+      '밤을 주웠어요': '지금은 인사를 하는 장면이에요.',
+    },
+  ),
+  SentenceItem(
+    art: ArtScene.thanksGift,
+    pictureHint: '나뭇잎 우산을 받은 다람쥐의 마음을 문장으로 만들어요.',
+    answer: ['다람쥐가', '호롱이에게', '고마워서', '고맙습니다 말했어요'],
+    pool: {
+      BlockKind.who: ['다람쥐가', '아기 토끼가', '아기 곰이'],
+      BlockKind.where: ['호롱이에게', '할아버지께', '연못에서'],
+      BlockKind.how: ['고마워서', '공손히', '살랑살랑'],
+      BlockKind.did: ['고맙습니다 말했어요', '안녕 인사했어요', '미안합니다 말했어요'],
+    },
+    oddNotes: {
+      '아기 토끼가': '그림 속 주인공은 우산을 받은 다람쥐예요.',
+      '아기 곰이': '그림 속 주인공은 다람쥐예요.',
+      '할아버지께': '도움을 준 친구는 호롱이예요.',
+      '연못에서': '비가 오는 길이에요. 연못 장면이 아니에요!',
+      '공손히': '공손한 마음은 맞지만, 지금 핵심은 고마운 마음이에요.',
+      '살랑살랑': '살랑살랑은 걸음걸이 말이에요.',
+      '안녕 인사했어요': '이미 만난 뒤에 도움을 받은 장면이에요.',
+      '미안합니다 말했어요': '사과할 일이 아니에요. 도움을 받았으니 고맙습니다!',
+    },
+  ),
+];
+
+const kHelloDetectives = <DetectiveItem>[
+  DetectiveItem(
+    art: ArtScene.forestElder,
+    clue: '숲 지기 할아버지 앞에 선 토끼의 표정을 보세요. 어떻게 말할까요?',
+    mood: Mood.curious,
+    lines: ['안녕하세요, 할아버지', '야호, 나 여기 있어', '잘 가, 친구야'],
+    correctLine: 0,
+    correctPunct: '!',
+    lineOops: {
+      1: '야호, 하고 외치니 할아버지가 깜짝 놀라요! 인사말과는 달라요.',
+      2: '이제 만났는데 잘 가라고요? 친구에게 하는 작별 인사예요.',
+    },
+    punctOops: {
+      '?': '안녕하세요, 할아버지? 토끼가 할아버지를 잘 모르겠다는 투예요.',
+      '.': '공손하지만 조금 시큰둥하게 들려요. 밝은 인사는 힘주어 해도 좋아요.',
+    },
+    punctWhy: '느낌표(!)는 밝고 힘 있는 인사에도 쓸 수 있어요. 안녕하세요!',
+    bubbleLeft: true,
+    solvedMood: Mood.smile,
+    solvedSays: '할아버지가 미소를 지으며 토끼의 인사를 받아요.',
+  ),
+  DetectiveItem(
+    art: ArtScene.morningGate,
+    clue: '친구끼리 마주친 호롱이와 토끼예요. 어떤 인사가 어울릴까요?',
+    mood: Mood.happy,
+    lines: ['안녕, 잘 지냈어', '안녕하십니까, 선생님', '죄송합니다, 늦었습니다'],
+    correctLine: 0,
+    correctPunct: '!',
+    lineOops: {
+      1: '친구에게 안녕하십니까, 선생님? 너무 딱딱해서 토끼가 웃어요!',
+      2: '미안하다고 해요. 늦을 일도 없는데 사과부터 하네요.',
+    },
+    punctOops: {
+      '?': '안녕, 잘 지냈어? 물어도 되지만, 반가운 첫마디는 힘주어 인사해도 좋아요.',
+      '.': '친구를 보고도 시큰둥하게 말해요. 반가운 표정과 안 어울려요!',
+    },
+    punctWhy: '느낌표(!)는 반가운 마음을 힘주어 인사할 때 써요.',
+    bubbleLeft: false,
+    solvedMood: Mood.cheer,
+    solvedSays: '두 친구가 밝게 손을 흔들며 안녕, 하고 인사해요.',
+  ),
+  DetectiveItem(
+    art: ArtScene.thanksGift,
+    clue: '나뭇잎 우산을 받은 다람쥐의 표정을 보세요. 어떤 마음이 담길까요?',
+    mood: Mood.smile,
+    lines: ['고맙습니다, 호롱이', '미안합니다, 호롱이', '잘 가, 호롱이'],
+    correctLine: 0,
+    correctPunct: '!',
+    lineOops: {
+      1: '도움을 받았는데 미안합니다, 하고 말해요. 지금은 고마운 마음이에요!',
+      2: '우산을 쓰기도 전에 잘 가라고요? 아직 빗속에 함께 있어요.',
+    },
+    punctOops: {
+      '?': '고맙습니다, 호롱이? 고마운지 잘 모르겠다는 투예요.',
+      '.': '고마운 마음인데 조금 작게만 말해요. 힘주어 전해도 좋아요!',
+    },
+    punctWhy: '느낌표(!)는 고마운 마음을 힘주어 전할 때 써요.',
+    bubbleLeft: false,
+    solvedMood: Mood.smile,
+    solvedSays: '다람쥐가 살짝 웃으며 고맙습니다, 하고 말해요.',
+  ),
+];
+
+/// 시범 3챕터: 1학년 2학기 4단원 「고맙습니다, 안녕」.
+const kHelloChapter = ElemKoChapter(
+  id: '초1-kor-hello-thanks',
+  title: '고맙습니다, 안녕',
+  unitCode: '1-2-04',
+  unitLabel: '1학년 2학기 4단원',
+  playHint: '상황에 맞는 인사와 고마움 표현',
+  stories: kHelloStories,
+  sentences: kHelloSentences,
+  detectives: kHelloDetectives,
+  cardName: '고맙습니다, 안녕',
+  cardCaption: '안녕 · 안녕하세요 · 고맙습니다',
+  learnedWords: ['안녕', '안녕하세요', '고맙습니다', '공손히', '반갑게'],
+  orbReason: '고맙습니다, 안녕 챕터를 끝까지 마쳤어요',
+  rewardSays: '친구에게는 안녕, 어른께는 안녕하세요, 도움을 받으면 고맙습니다!',
+);

@@ -1,0 +1,1 @@
+const http=require('node:http'),fs=require('node:fs'),path=require('node:path'); http.createServer((req,res)=>{if(req.url.split('?')[0]!=='/'){res.writeHead(404);return res.end()} res.writeHead(200,{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-store'});fs.createReadStream(path.join(__dirname,'Mope-Island-Tailor-v3.html')).pipe(res)}).listen(18491,'127.0.0.1');

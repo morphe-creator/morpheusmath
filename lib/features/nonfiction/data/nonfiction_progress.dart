@@ -3,7 +3,6 @@ import 'package:morpheusmath/core/constants/star_ledger_category.dart';
 import 'package:morpheusmath/core/services/lesson_chapters.dart';
 import 'package:morpheusmath/core/services/lesson_mastery_store.dart';
 import 'package:morpheusmath/core/services/lesson_star_policy.dart';
-import 'package:morpheusmath/features/nonfiction/data/nonfiction_catalog.dart';
 import 'package:morpheusmath/features/nonfiction/data/nonfiction_models.dart';
 
 /// 단원·층 해금과 별 단계.
@@ -35,42 +34,29 @@ abstract final class NonfictionProgress {
     return LessonStarPolicy.canEnterNextConcept(value);
   }
 
-  static bool unitUnlocked(LessonMasteryStore store, NonfictionUnit unit) {
-    if (store.nonfictionOwned || store.teacherToolsActive) return true;
-    if (NonfictionCatalog.chapterNumber(unit.id) <= 1) return true;
-    final previous = NonfictionCatalog.previousOf(unit.id);
-    if (previous == null) return true;
-    return isCleared(store, previous);
-  }
+  static bool unitUnlocked(LessonMasteryStore store, NonfictionUnit unit) =>
+      true;
 
   static bool notesOpen(LessonMasteryStore store, NonfictionUnit unit) =>
-      unit.hasNotes && unitUnlocked(store, unit);
+      unit.hasNotes;
 
-  /// 확인 문제 = 연습 층. 개념 별 2개 전(또는 이용권 없음)에는 열리지 않는다.
-  static bool checkOpen(LessonMasteryStore store, NonfictionUnit unit) {
-    if (unit.checkQuestions.isEmpty) return false;
-    if (!unitUnlocked(store, unit)) return false;
-    if (store.nonfictionOwned) return true;
-    return LessonStarPolicy.canEnterPractice(
-      stars(store, unit, LessonStage.concept) ?? 0,
-    );
-  }
+  static bool checkOpen(LessonMasteryStore store, NonfictionUnit unit) =>
+      unit.checkQuestions.isNotEmpty;
 
-  /// 비문학 실전 = 실전 층. 확인(연습) 별 2개 이상, 확인이 없으면 단원만 열려 있으면 된다.
+  /// 총정리가 아니고, 같은 단원에 기본 문제와 별도 실전문제가 모두 있는 경우만 해당한다.
+  static bool requiresPassForFinalPractice(NonfictionUnit unit) =>
+      unit.kind == NonfictionUnitKind.philosopher &&
+      unit.checkQuestions.isNotEmpty &&
+      unit.passageQuestions.isNotEmpty;
+
   static bool passageOpen(LessonMasteryStore store, NonfictionUnit unit) {
-    if (unit.passageQuestions.isEmpty &&
-        unit.kind != NonfictionUnitKind.overview) {
-      return false;
+    if (unit.kind == NonfictionUnitKind.overview) {
+      return unit.passageQuestions.isNotEmpty || unit.checkQuestions.isNotEmpty;
     }
-    if (!unitUnlocked(store, unit)) return false;
-    if (store.nonfictionOwned) return true;
-    if (unit.checkQuestions.isEmpty ||
-        unit.kind == NonfictionUnitKind.overview) {
-      return true;
-    }
-    return LessonStarPolicy.canEnterExam(
-      stars(store, unit, LessonStage.practice) ?? 0,
-    );
+    if (unit.passageQuestions.isEmpty) return false;
+    return !requiresPassForFinalPractice(unit) ||
+        store.nonfictionOwned ||
+        store.teacherToolsActive;
   }
 
   static LessonStage stageFor({

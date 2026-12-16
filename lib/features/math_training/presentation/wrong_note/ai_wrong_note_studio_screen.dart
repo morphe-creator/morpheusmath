@@ -7,21 +7,15 @@ import 'package:go_router/go_router.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:morpheusmath/core/constants/star_economy.dart';
 import 'package:morpheusmath/core/constants/star_ledger_category.dart';
-import 'package:morpheusmath/core/layout/responsive_layout.dart';
 import 'package:morpheusmath/core/router/app_router.dart';
 import 'package:morpheusmath/core/services/cloud_ai_provider_utils.dart';
 import 'package:morpheusmath/core/services/wallet_star_gate.dart';
-import 'package:morpheusmath/core/theme/app_typography.dart';
-import 'package:morpheusmath/core/widgets/star_burst_button.dart';
-import 'package:morpheusmath/core/widgets/starry_background.dart';
-import 'package:morpheusmath/features/english/presentation/widgets/wallet_star_app_bar_action.dart';
+import 'package:morpheusmath/core/widgets/box_aware_math_text.dart';
 import 'package:morpheusmath/features/math_training/data/ai_wrong_note_repository.dart';
 import 'package:morpheusmath/features/math_training/data/gamification_repository.dart';
 import 'package:morpheusmath/features/math_training/data/wrong_note_ai_service.dart';
 import 'package:morpheusmath/features/math_training/domain/wrong_note_meta.dart';
-import 'package:morpheusmath/features/math_training/presentation/quiz/widgets/chalkboard_frame.dart';
-import 'package:morpheusmath/features/math_training/presentation/quiz/widgets/practice_mode_tab_bar.dart';
-import 'package:morpheusmath/features/math_training/presentation/quiz/widgets/quiz_question_text.dart';
+import 'package:morpheusmath/features/math_training/presentation/wrong_note/ai_math_learning_palette.dart';
 
 class AiWrongNoteStudioScreen extends ConsumerStatefulWidget {
   const AiWrongNoteStudioScreen({super.key, this.recordKey});
@@ -37,6 +31,7 @@ class _AiWrongNoteStudioScreenState
     extends ConsumerState<AiWrongNoteStudioScreen>
     with SingleTickerProviderStateMixin {
   late final TabController _tabs;
+  final _analysisAnchor = GlobalKey();
   final _titleCtrl = TextEditingController();
   final _picker = ImagePicker();
   List<AiPhotoWrongNote> _items = [];
@@ -48,7 +43,7 @@ class _AiWrongNoteStudioScreenState
   @override
   void initState() {
     super.initState();
-    _tabs = TabController(length: 3, vsync: this);
+    _tabs = TabController(length: 4, vsync: this);
     WidgetsBinding.instance.addPostFrameCallback((_) => _load());
   }
 
@@ -77,8 +72,8 @@ class _AiWrongNoteStudioScreenState
         idx = 0;
       }
     }
-    _titleCtrl.text = items[idx].title ?? '';
     if (mounted) {
+      _titleCtrl.text = items[idx].title ?? '';
       setState(() {
         _items = items;
         _index = idx;
@@ -107,20 +102,29 @@ class _AiWrongNoteStudioScreenState
     if (shot == null || !mounted) return;
     final bytes = await shot.readAsBytes();
     final ext = shot.path.toLowerCase().endsWith('.png') ? 'png' : 'jpg';
-    final path = await ref.read(aiWrongNoteRepositoryProvider).saveImageBytes(
-          noteId: _current.id,
-          bytes: bytes,
-          ext: ext,
-        );
-    await _persist(_current.copyWith(imagePath: path));
+    final path = await ref
+        .read(aiWrongNoteRepositoryProvider)
+        .saveImageBytes(noteId: _current.id, bytes: bytes, ext: ext);
+    if (!mounted) return;
+    await _persist(_current.copyWith(imagePath: path, clearAnalysis: true));
+    if (mounted) _tabs.animateTo(0);
   }
 
   Future<void> _runAnalysis() async {
     if (_busy) return;
+    setState(() => _busy = true);
+    try {
+      await _runCurrentPhotoAnalysis();
+    } finally {
+      if (mounted) setState(() => _busy = false);
+    }
+  }
+
+  Future<void> _runCurrentPhotoAnalysis() async {
     if (!_current.hasImage) {
-      ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text('먼저 문제 사진을 찍어 주세요.')),
-      );
+      ScaffoldMessenger.of(
+        context,
+      ).showSnackBar(const SnackBar(content: Text('먼저 문제 사진을 찍어 주세요.')));
       return;
     }
     final file = File(_current.imagePath!);
@@ -135,9 +139,9 @@ class _AiWrongNoteStudioScreenState
     final providers = await ensureMathAnalysisProviders(context, ref);
     if (!mounted) return;
     if (providers.isEmpty) {
-      ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text('서버 AI를 쓰려면 로그인해 주세요.')),
-      );
+      ScaffoldMessenger.of(
+        context,
+      ).showSnackBar(const SnackBar(content: Text('서버 AI를 쓰려면 로그인해 주세요.')));
       return;
     }
     final spent = await WalletStarGate.trySpend(
@@ -151,7 +155,6 @@ class _AiWrongNoteStudioScreenState
     );
     if (!spent || !mounted) return;
 
-    setState(() => _busy = true);
     try {
       final bytes = Uint8List.fromList(await file.readAsBytes());
       final mime = _current.imagePath!.toLowerCase().endsWith('.png')
@@ -181,12 +184,26 @@ class _AiWrongNoteStudioScreenState
         title: result.title,
         summary: result.summary,
         detail: result.detail,
+        similarProblem: result.similarProblem,
+        clearSimilarProblem: result.similarProblem == null,
       );
       _titleCtrl.text = next.title ?? '';
       await _persist(next);
-      if (mounted) _tabs.animateTo(0);
+      if (mounted) {
+        _tabs.animateTo(0);
+        final analysis = _analysisAnchor.currentContext;
+        if (analysis != null && MediaQuery.sizeOf(context).width < 800) {
+          await Scrollable.ensureVisible(
+            analysis,
+            alignment: 0.05,
+            duration: const Duration(milliseconds: 260),
+          );
+        }
+      }
     } catch (e) {
-      await ref.read(gamificationRepositoryProvider).addStars(
+      await ref
+          .read(gamificationRepositoryProvider)
+          .addStars(
             StarKind.yellow,
             StarEconomy.aiWrongNoteAnalysis,
             category: StarLedgerCategory.refund,
@@ -195,13 +212,9 @@ class _AiWrongNoteStudioScreenState
       ref.invalidate(gamificationRepositoryProvider);
       if (mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
-          SnackBar(
-            content: Text('분석 실패: $e\nWi-Fi 연결을 확인한 뒤 다시 시도해 주세요.'),
-          ),
+          SnackBar(content: Text('분석 실패: $e\nWi-Fi 연결을 확인한 뒤 다시 시도해 주세요.')),
         );
       }
-    } finally {
-      if (mounted) setState(() => _busy = false);
     }
   }
 
@@ -255,306 +268,406 @@ class _AiWrongNoteStudioScreenState
 
   @override
   Widget build(BuildContext context) {
-    if (_items.isEmpty) {
-      return const StarryBackground(
+    final rec = _items.isEmpty ? null : _current;
+    return Theme(
+      data: AiMathLearningPalette.theme(context),
+      child: PopScope(
+        canPop: !_busy,
         child: Scaffold(
-          backgroundColor: Colors.transparent,
-          body: Center(child: CircularProgressIndicator()),
-        ),
-      );
-    }
-    final rec = _current;
-    final isWide = useSideBySideLearningLayout(context, MediaQuery.sizeOf(context).width);
-    final title = rec.heading;
-
-    final problemPane = ChalkboardFrame(
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          Text(
-            title,
-            maxLines: 1,
-            overflow: TextOverflow.ellipsis,
-            style: TextStyle(
-              color: const Color(0xFFFFF59D),
-              fontWeight: FontWeight.w800,
-              fontSize: scaledFont(context, 14),
+          appBar: AppBar(
+            title: const Text('AI 수학 문제 풀이'),
+            leading: IconButton(
+              tooltip: '목록',
+              onPressed: rec == null || _busy
+                  ? null
+                  : () async {
+                      await _flushTitle();
+                      if (!context.mounted) return;
+                      if (context.canPop()) {
+                        context.pop();
+                      } else {
+                        context.go(AppRoutes.aiWrongNote);
+                      }
+                    },
+              icon: const Icon(Icons.arrow_back),
             ),
-          ),
-          SizedBox(height: quizSpacing(context, 6)),
-          Expanded(
-            child: rec.hasImage && File(rec.imagePath!).existsSync()
-                ? ClipRRect(
-                    borderRadius: BorderRadius.circular(8),
-                    child: InteractiveViewer(
-                      child: Image.file(
-                        File(rec.imagePath!),
-                        fit: BoxFit.contain,
-                      ),
+            actions: [
+              Consumer(
+                builder: (context, ref, _) {
+                  final wallet = ref.watch(gamificationRepositoryProvider);
+                  return IconButton(
+                    tooltip: '노랑별 ${wallet.yellowStars}개 · 별 상점',
+                    onPressed: _busy
+                        ? null
+                        : () => context.push(AppRoutes.shop),
+                    icon: const Icon(
+                      Icons.stars_outlined,
+                      color: Color(0xFF765200),
                     ),
-                  )
-                : Center(
-                    child: Text(
-                      '문제를 사진으로 찍어 주세요.',
-                      style: TextStyle(
-                        color: Colors.white70,
-                        fontSize: scaledFont(context, 13),
-                      ),
-                    ),
-                  ),
-          ),
-          SizedBox(height: quizSpacing(context, 8)),
-          Row(
-            children: [
-              Expanded(
-                child: StarBurstButton(
-                  scale: ButtonScale.small,
-                  onPressed: _busy
-                      ? null
-                      : () => _pickImage(ImageSource.camera),
-                  padding: const EdgeInsets.symmetric(vertical: 8),
-                  child: const Text('사진 찍기', style: TextStyle(fontSize: 12)),
-                ),
+                  );
+                },
               ),
-              const SizedBox(width: 8),
-              Expanded(
-                child: StarBurstButton(
-                  scale: ButtonScale.small,
-                  onPressed: _busy
-                      ? null
-                      : () => _pickImage(ImageSource.gallery),
-                  padding: const EdgeInsets.symmetric(vertical: 8),
-                  child: const Text('앨범', style: TextStyle(fontSize: 12)),
-                ),
+              IconButton(
+                tooltip: '수업실',
+                onPressed: _busy
+                    ? null
+                    : () => context.go(AppRoutes.classroomMath),
+                icon: const Icon(Icons.home_outlined),
               ),
             ],
           ),
-        ],
-      ),
-    );
-
-    final explainPane = ChalkboardFrame(
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          practiceModeTabBar(
-            context: context,
-            controller: _tabs,
-            isScrollable: true,
-            tabs: [
-              practiceModeTab(
-                context,
-                icon: Icons.lightbulb_outline,
-                label: '간단풀이',
-              ),
-              practiceModeTab(
-                context,
-                icon: Icons.menu_book_outlined,
-                label: '상세풀이',
-              ),
-              practiceModeTab(
-                context,
-                icon: Icons.info_outline,
-                label: '정보',
-              ),
-            ],
-          ),
-          SizedBox(height: quizSpacing(context, 6)),
-          Expanded(
-            child: TabBarView(
-              controller: _tabs,
-              children: [
-                _ScrollBody(
-                  text: rec.summary?.trim().isNotEmpty == true
-                      ? WrongNoteAiService.restoreSolutionLineBreaks(
-                          rec.summary!,
-                        )
-                      : 'AI 분석을 누르면 문제 접근 방식(요지 → 식 세우기 → …)이 채워집니다.',
-                ),
-                _ScrollBody(
-                  text: rec.detail?.trim().isNotEmpty == true
-                      ? WrongNoteAiService.leadWithAnswer(
-                          rec.detail!,
-                          null,
-                        )
-                      : 'AI 분석을 누르면 단계별 풀이가 채워집니다.',
-                ),
-                _InfoTab(
-                  titleCtrl: _titleCtrl,
-                  dateLabel: _dateLabel(rec.createdAt),
-                  difficulty: rec.difficulty,
-                  cause: rec.cause,
-                  onTitleSubmitted: (v) => _persist(rec.copyWith(title: v)),
-                  onDifficulty: (d) => _persist(
-                    rec.copyWith(
-                      title: _titleCtrl.text.trim(),
-                      difficulty: d,
-                    ),
-                  ),
-                  onCause: (c) => _persist(
-                    rec.copyWith(
-                      title: _titleCtrl.text.trim(),
-                      cause: c,
-                    ),
-                  ),
-                ),
-              ],
-            ),
-          ),
-        ],
-      ),
-    );
-
-    final body = isWide
-        ? Row(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
-              Expanded(flex: 2, child: problemPane),
-              SizedBox(width: quizPaneGap(context)),
-              Expanded(flex: 3, child: explainPane),
-            ],
-          )
-        : Column(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
-              Expanded(flex: 5, child: problemPane),
-              SizedBox(height: quizPaneGap(context)),
-              Expanded(flex: 6, child: explainPane),
-            ],
-          );
-
-    return StarryBackground(
-      child: Scaffold(
-        backgroundColor: Colors.transparent,
-        appBar: AppBar(
-          backgroundColor: Colors.transparent,
-          title: Text(title, maxLines: 1, overflow: TextOverflow.ellipsis),
-          leading: IconButton(
-            tooltip: '목록',
-            onPressed: () async {
-              await _flushTitle();
-              if (!context.mounted) return;
-              context.go(AppRoutes.aiWrongNote);
-            },
-            icon: const Icon(Icons.arrow_back),
-          ),
-          actions: [
-            const WalletStarAppBarAction(focus: StarKind.yellow),
-            IconButton(
-              tooltip: '수업실',
-              visualDensity: VisualDensity.compact,
-              onPressed: () => context.go(AppRoutes.classroomMath),
-              icon: const Icon(Icons.home_outlined),
-            ),
-          ],
-        ),
-        body: SafeArea(
-          child: Padding(
-            padding: responsivePadding(context),
-            child: Column(
-              children: [
-                Text(
-                  '${_index + 1} / ${_items.length}',
-                  style: const TextStyle(color: Colors.white54, fontSize: 12),
-                ),
-                Expanded(child: body),
-                SizedBox(height: quizSpacing(context, 8)),
-                Row(
-                  children: [
-                    StarBurstButton(
-                      scale: ButtonScale.small,
-                      onPressed: _index <= 0 || _busy ? null : _goPrev,
-                      padding: const EdgeInsets.symmetric(
-                        horizontal: 12,
-                        vertical: 10,
-                      ),
-                      child: const Text('이전'),
-                    ),
-                    const SizedBox(width: 8),
-                    Expanded(
-                      child: Align(
-                        alignment: Alignment.center,
-                        child: StarBurstButton(
-                          onPressed: rec.hasImage && !_busy ? _runAnalysis : null,
-                          padding: const EdgeInsets.symmetric(
-                            horizontal: 14,
-                            vertical: 10,
-                          ),
-                          child: _busy
-                              ? const SizedBox(
-                                  width: 18,
-                                  height: 18,
-                                  child: CircularProgressIndicator(
-                                    strokeWidth: 2,
-                                  ),
-                                )
-                              : Text(
-                                  'AI 분석 (노랑별 ${StarEconomy.aiWrongNoteAnalysis})',
-                                  maxLines: 1,
-                                  overflow: TextOverflow.ellipsis,
-                                  style: const TextStyle(
-                                    fontWeight: FontWeight.w700,
-                                  ),
-                                ),
+          body: rec == null
+              ? const Center(child: CircularProgressIndicator())
+              : SafeArea(
+                  child: LayoutBuilder(
+                    builder: (context, bounds) {
+                      final sideBySide =
+                          bounds.maxWidth >= 800 &&
+                          MediaQuery.textScalerOf(context).scale(1) <= 1.45;
+                      final photo = _problemCard(rec);
+                      final explain = _analysisCard(rec);
+                      final controls = _controls(rec);
+                      if (!sideBySide) {
+                        return ListView(
+                          key: const ValueKey('ai-math-scroll'),
+                          padding: const EdgeInsets.all(12),
+                          children: [
+                            photo,
+                            const SizedBox(height: 12),
+                            controls,
+                            const SizedBox(height: 12),
+                            explain,
+                          ],
+                        );
+                      }
+                      return Padding(
+                        padding: const EdgeInsets.all(14),
+                        child: Row(
+                          crossAxisAlignment: CrossAxisAlignment.stretch,
+                          children: [
+                            Expanded(
+                              flex: 2,
+                              child: ListView(
+                                children: [
+                                  photo,
+                                  const SizedBox(height: 12),
+                                  controls,
+                                ],
+                              ),
+                            ),
+                            const SizedBox(width: 14),
+                            Expanded(
+                              flex: 3,
+                              child: ListView(children: [explain]),
+                            ),
+                          ],
                         ),
-                      ),
-                    ),
-                    const SizedBox(width: 8),
-                    StarBurstButton(
-                      scale: ButtonScale.small,
-                      onPressed: _busy ? null : _goNext,
-                      padding: const EdgeInsets.symmetric(
-                        horizontal: 12,
-                        vertical: 10,
-                      ),
-                      child: const Text('다음'),
-                    ),
-                  ],
+                      );
+                    },
+                  ),
                 ),
-              ],
-            ),
-          ),
         ),
       ),
     );
   }
+
+  Widget _problemCard(AiPhotoWrongNote rec) {
+    final image = rec.hasImage && File(rec.imagePath!).existsSync()
+        ? File(rec.imagePath!)
+        : null;
+    return _Panel(
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Text(
+            rec.heading,
+            style: const TextStyle(
+              fontSize: 20,
+              fontWeight: FontWeight.w800,
+              color: AiMathLearningPalette.ink,
+            ),
+          ),
+          const SizedBox(height: 6),
+          Text(
+            '문제 사진 · ${_index + 1} / ${_items.length}',
+            style: const TextStyle(color: AiMathLearningPalette.muted),
+          ),
+          const SizedBox(height: 10),
+          if (image != null)
+            SizedBox(
+              height: 235,
+              child: ClipRRect(
+                borderRadius: BorderRadius.circular(10),
+                child: InteractiveViewer(
+                  child: Image.file(
+                    image,
+                    fit: BoxFit.contain,
+                    errorBuilder: (context, error, stack) =>
+                        const Center(child: Text('사진을 열 수 없어요. 다시 선택해 주세요.')),
+                  ),
+                ),
+              ),
+            )
+          else
+            Container(
+              padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 16),
+              decoration: AiMathLearningPalette.card(
+                color: AiMathLearningPalette.sky,
+              ),
+              child: const Text(
+                '수식을 포함한 문제 전체가 보이도록 사진을 찍거나 선택해 주세요.',
+                style: TextStyle(
+                  color: AiMathLearningPalette.ink,
+                  height: 1.45,
+                ),
+              ),
+            ),
+          const SizedBox(height: 12),
+          Wrap(
+            spacing: 8,
+            runSpacing: 8,
+            children: [
+              OutlinedButton.icon(
+                onPressed: _busy ? null : () => _pickImage(ImageSource.camera),
+                icon: const Icon(Icons.camera_alt_outlined),
+                label: const Text('사진 찍기'),
+              ),
+              OutlinedButton.icon(
+                onPressed: _busy ? null : () => _pickImage(ImageSource.gallery),
+                icon: const Icon(Icons.photo_library_outlined),
+                label: const Text('앨범'),
+              ),
+            ],
+          ),
+        ],
+      ),
+    );
+  }
+
+  Widget _controls(AiPhotoWrongNote rec) => _Panel(
+    child: Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        FilledButton(
+          key: const ValueKey('ai-math-analyze'),
+          onPressed: rec.hasImage && !_busy ? _runAnalysis : null,
+          child: Text(
+            _busy
+                ? '문제를 분석하고 있어요…'
+                : 'AI 분석 · 노랑별 ${StarEconomy.aiWrongNoteAnalysis}개',
+            textAlign: TextAlign.center,
+          ),
+        ),
+        if (_busy) ...[
+          const SizedBox(height: 8),
+          const LinearProgressIndicator(),
+        ],
+        const SizedBox(height: 6),
+        const Text(
+          '유사문제가 포함되어도 별을 추가로 쓰지 않아요.',
+          style: TextStyle(color: AiMathLearningPalette.muted, height: 1.4),
+        ),
+        const SizedBox(height: 8),
+        Wrap(
+          spacing: 8,
+          runSpacing: 8,
+          children: [
+            OutlinedButton(
+              onPressed: _index <= 0 || _busy ? null : _goPrev,
+              child: const Text('이전 문제'),
+            ),
+            OutlinedButton(
+              onPressed: _busy ? null : _goNext,
+              child: const Text('다음 문제'),
+            ),
+          ],
+        ),
+      ],
+    ),
+  );
+
+  Widget _analysisCard(AiPhotoWrongNote rec) => _Panel(
+    key: _analysisAnchor,
+    child: Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        TabBar(
+          controller: _tabs,
+          isScrollable: true,
+          tabAlignment: TabAlignment.start,
+          indicatorColor: AiMathLearningPalette.blue,
+          labelColor: AiMathLearningPalette.blue,
+          unselectedLabelColor: AiMathLearningPalette.muted,
+          tabs: const [
+            Tab(text: '접근 방법'),
+            Tab(text: '단계별 풀이'),
+            Tab(key: ValueKey('ai-math-practice-tab'), text: '유사문제'),
+            Tab(text: '노트 정보'),
+          ],
+        ),
+        const SizedBox(height: 14),
+        AnimatedBuilder(
+          animation: _tabs,
+          builder: (context, _) => switch (_tabs.index) {
+            0 => _MathBody(
+              text: rec.summary?.trim().isNotEmpty == true
+                  ? WrongNoteAiService.restoreSolutionLineBreaks(rec.summary!)
+                  : 'AI 분석 후 어떤 개념을 써야 할지, 어디서부터 시작할지 볼 수 있어요.',
+            ),
+            1 => _MathBody(
+              text: rec.detail?.trim().isNotEmpty == true
+                  ? WrongNoteAiService.leadWithAnswer(rec.detail!, null)
+                  : 'AI 분석 후 정답과 단계별 계산을 볼 수 있어요.',
+            ),
+            2 => _SimilarProblemView(
+              key: ValueKey((rec.id, rec.similarProblem)),
+              problem: rec.similarProblem,
+              analyzed: rec.isAnalyzed,
+            ),
+            _ => _InfoTab(
+              titleCtrl: _titleCtrl,
+              dateLabel: _dateLabel(rec.createdAt),
+              difficulty: rec.difficulty,
+              cause: rec.cause,
+              editable: !_busy,
+              onTitleSubmitted: (v) => _persist(rec.copyWith(title: v)),
+              onDifficulty: (d) => _persist(
+                rec.copyWith(title: _titleCtrl.text.trim(), difficulty: d),
+              ),
+              onCause: (c) => _persist(
+                rec.copyWith(title: _titleCtrl.text.trim(), cause: c),
+              ),
+            ),
+          },
+        ),
+      ],
+    ),
+  );
 }
 
-class _ScrollBody extends StatelessWidget {
-  const _ScrollBody({required this.text});
-  final String text;
+class _Panel extends StatelessWidget {
+  const _Panel({super.key, required this.child});
+  final Widget child;
+  @override
+  Widget build(BuildContext context) => Container(
+    padding: const EdgeInsets.all(12),
+    decoration: AiMathLearningPalette.card(),
+    child: child,
+  );
+}
 
+class _MathBody extends StatelessWidget {
+  const _MathBody({required this.text});
+  final String text;
   @override
   Widget build(BuildContext context) {
     final lines = text.split('\n');
-    final gap = quizSpacing(context, 6);
-    return Container(
-      decoration: BoxDecoration(
-        color: Colors.black.withValues(alpha: 0.18),
-        borderRadius: BorderRadius.circular(10),
-        border: Border.all(color: Colors.white24),
-      ),
-      child: SingleChildScrollView(
-        padding: EdgeInsets.all(quizSpacing(context, 10)),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            for (var i = 0; i < lines.length; i++) ...[
-              if (i > 0)
-                SizedBox(
-                  height: lines[i].trim().isEmpty ? gap * 1.4 : gap,
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        for (final line in lines)
+          if (line.trim().isEmpty)
+            const SizedBox(height: 7)
+          else
+            Padding(
+              padding: const EdgeInsets.only(bottom: 5),
+              child: BoxAwareMathText(
+                text: line,
+                style: const TextStyle(
+                  color: AiMathLearningPalette.ink,
+                  fontSize: 16,
+                  height: 1.5,
                 ),
-              if (lines[i].trim().isNotEmpty)
-                QuizQuestionText(
-                  text: lines[i],
-                  scrollable: false,
-                  baseFontSize: 13,
-                  height: 1.45,
-                ),
-            ],
-          ],
+                textAlign: TextAlign.start,
+              ),
+            ),
+      ],
+    );
+  }
+}
+
+class _SimilarProblemView extends StatefulWidget {
+  const _SimilarProblemView({
+    super.key,
+    required this.problem,
+    required this.analyzed,
+  });
+  final WrongNoteSimilarProblem? problem;
+  final bool analyzed;
+  @override
+  State<_SimilarProblemView> createState() => _SimilarProblemViewState();
+}
+
+class _SimilarProblemViewState extends State<_SimilarProblemView> {
+  bool _revealed = false;
+  @override
+  Widget build(BuildContext context) {
+    final practice = widget.problem;
+    if (practice == null) {
+      return Text(
+        widget.analyzed
+            ? '이 분석에는 유사문제가 없어요. 원래 문제의 풀이를 확인할 수 있어요.'
+            : '문제를 분석하면 같은 원리로 푸는 연습문제를 함께 볼 수 있어요.',
+        key: const ValueKey('ai-math-practice-unavailable'),
+        style: const TextStyle(color: AiMathLearningPalette.muted, height: 1.5),
+      );
+    }
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        const Text(
+          '같은 원리로 한 번 더',
+          style: TextStyle(
+            color: AiMathLearningPalette.ink,
+            fontWeight: FontWeight.w800,
+            fontSize: 18,
+          ),
         ),
-      ),
+        const SizedBox(height: 4),
+        const Text(
+          'AI가 만든 연습문제예요. 조건과 답을 한 번 더 확인해 주세요.',
+          style: TextStyle(color: AiMathLearningPalette.muted, height: 1.4),
+        ),
+        const SizedBox(height: 10),
+        Container(
+          padding: const EdgeInsets.all(12),
+          decoration: AiMathLearningPalette.card(
+            color: AiMathLearningPalette.sky,
+          ),
+          child: _MathBody(text: practice.question),
+        ),
+        const SizedBox(height: 10),
+        Text(
+          '공통 풀이 원리: ${practice.sharedSkill}',
+          style: const TextStyle(
+            color: AiMathLearningPalette.muted,
+            height: 1.45,
+          ),
+        ),
+        const SizedBox(height: 10),
+        Align(
+          alignment: AlignmentDirectional.centerStart,
+          child: OutlinedButton(
+            key: const ValueKey('ai-math-practice-reveal'),
+            onPressed: () => setState(() => _revealed = !_revealed),
+            child: Text(_revealed ? '정답·풀이 숨기기' : '다 풀었어요 · 정답과 풀이 보기'),
+          ),
+        ),
+        if (_revealed) ...[
+          const SizedBox(height: 10),
+          Container(
+            key: const ValueKey('ai-math-practice-solution'),
+            padding: const EdgeInsets.all(12),
+            decoration: AiMathLearningPalette.card(),
+            child: _MathBody(
+              text: WrongNoteAiService.leadWithAnswer(
+                practice.solution,
+                practice.answer,
+              ),
+            ),
+          ),
+        ],
+      ],
     );
   }
 }
@@ -565,6 +678,7 @@ class _InfoTab extends StatelessWidget {
     required this.dateLabel,
     required this.difficulty,
     required this.cause,
+    required this.editable,
     required this.onTitleSubmitted,
     required this.onDifficulty,
     required this.onCause,
@@ -574,29 +688,34 @@ class _InfoTab extends StatelessWidget {
   final String dateLabel;
   final WrongNoteDifficulty? difficulty;
   final WrongNoteCause? cause;
+  final bool editable;
   final ValueChanged<String> onTitleSubmitted;
   final ValueChanged<WrongNoteDifficulty> onDifficulty;
   final ValueChanged<WrongNoteCause> onCause;
 
   @override
   Widget build(BuildContext context) {
-    return SingleChildScrollView(
+    return Padding(
       padding: const EdgeInsets.fromLTRB(4, 4, 4, 8),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          const Text('제목 (AI 분석 시 자동)', style: TextStyle(color: Colors.white70)),
+          const Text(
+            '제목 (AI 분석 시 자동)',
+            style: TextStyle(color: AiMathLearningPalette.muted),
+          ),
           const SizedBox(height: 6),
           TextField(
             controller: titleCtrl,
+            enabled: editable,
             onSubmitted: onTitleSubmitted,
             onEditingComplete: () => onTitleSubmitted(titleCtrl.text.trim()),
-            style: const TextStyle(color: Colors.white),
+            style: const TextStyle(color: AiMathLearningPalette.ink),
             decoration: InputDecoration(
               hintText: '분석하면 제목이 들어갑니다',
-              hintStyle: const TextStyle(color: Colors.white38),
+              hintStyle: const TextStyle(color: AiMathLearningPalette.muted),
               filled: true,
-              fillColor: Colors.black26,
+              fillColor: AiMathLearningPalette.sky,
               isDense: true,
               border: OutlineInputBorder(
                 borderRadius: BorderRadius.circular(8),
@@ -604,17 +723,23 @@ class _InfoTab extends StatelessWidget {
             ),
           ),
           const SizedBox(height: 14),
-          const Text('날짜', style: TextStyle(color: Colors.white70)),
+          const Text(
+            '날짜',
+            style: TextStyle(color: AiMathLearningPalette.muted),
+          ),
           const SizedBox(height: 6),
           Text(
             dateLabel,
             style: const TextStyle(
-              color: Color(0xFFFBBF24),
+              color: AiMathLearningPalette.blue,
               fontWeight: FontWeight.w700,
             ),
           ),
           const SizedBox(height: 14),
-          const Text('난이도', style: TextStyle(color: Colors.white70)),
+          const Text(
+            '난이도',
+            style: TextStyle(color: AiMathLearningPalette.muted),
+          ),
           const SizedBox(height: 6),
           Wrap(
             spacing: 6,
@@ -624,12 +749,15 @@ class _InfoTab extends StatelessWidget {
                   label: Text(d.labelKo),
                   selected: difficulty == d,
                   visualDensity: VisualDensity.compact,
-                  onSelected: (_) => onDifficulty(d),
+                  onSelected: editable ? (_) => onDifficulty(d) : null,
                 ),
             ],
           ),
           const SizedBox(height: 14),
-          const Text('오답 원인', style: TextStyle(color: Colors.white70)),
+          const Text(
+            '오답 원인',
+            style: TextStyle(color: AiMathLearningPalette.muted),
+          ),
           const SizedBox(height: 6),
           Wrap(
             spacing: 6,
@@ -640,7 +768,7 @@ class _InfoTab extends StatelessWidget {
                   label: Text(c.labelKo),
                   selected: cause == c,
                   visualDensity: VisualDensity.compact,
-                  onSelected: (_) => onCause(c),
+                  onSelected: editable ? (_) => onCause(c) : null,
                 ),
             ],
           ),

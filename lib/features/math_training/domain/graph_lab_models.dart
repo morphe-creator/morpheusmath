@@ -25,7 +25,7 @@ enum RationalShape { basic, general, asymptote }
 /// 무리함수: 시작점 y=a√(x−p)+q, 풀어쓴 y=a√(bx+c)+q.
 enum RadicalShape { start, expanded }
 
-/// 지수·로그: 기본 y=aˣ / log_a x, 평행이동 y=a^(x−p)+q / log_a(x−p)+q.
+/// 지수·로그: 기본 y=aˣ / logₐ x, 평행이동 y=a^(x−p)+q / logₐ(x−p)+q.
 enum ExpLogShape { basic, shifted }
 
 enum TrigKind { sin, cos, tan }
@@ -62,7 +62,7 @@ extension GraphLabKindX on GraphLabKind {
     GraphLabKind.rational => 'y = (ax + b)/(cx + d)  ·  y = a/(x − p) + q',
     GraphLabKind.radical => 'y = a√(x − p) + q  ·  y = a√(bx + c) + q',
     GraphLabKind.exponential => 'y = aˣ  ·  y = a⁽ˣ⁻ᵖ⁾ + q',
-    GraphLabKind.log => 'y = log_a x  ·  y = log_a(x − p) + q',
+    GraphLabKind.log => 'y = logₐ x  ·  y = logₐ(x − p) + q',
     GraphLabKind.trig => 'y = a sin(b(x − p)) + q  ·  y = a sin(bx + c) + q',
     GraphLabKind.circle =>
       '(x − p)² + (y − q)² = r²  ·  x² + y² + ax + by + c = 0',
@@ -115,12 +115,10 @@ GraphLabParams graphLabOpening(GraphLabKind kind) {
     GraphLabKind.cubic => const GraphLabParams(a: 1),
     GraphLabKind.quartic => const GraphLabParams(a: 1, c: -2),
     GraphLabKind.absolute => const GraphLabParams(a: 1, p: 0, q: 0),
+    // 유리함수 연구소는 기본형 y = a/x 로 연다. 평행이동 · 일반형은 모양 버튼으로 바꿔 본다.
     GraphLabKind.rational => const GraphLabParams(
       a: 1,
-      b: 1,
-      c: 1,
-      d: 2,
-      rationalShape: RationalShape.general,
+      rationalShape: RationalShape.basic,
     ),
     GraphLabKind.radical => const GraphLabParams(
       a: 1,
@@ -179,8 +177,8 @@ String graphLabForm(GraphLabKind kind, GraphLabParams params) {
       params.shiftShape == ExpLogShape.basic ? 'y = aˣ' : 'y = a⁽ˣ⁻ᵖ⁾ + q',
     GraphLabKind.log =>
       params.shiftShape == ExpLogShape.basic
-          ? 'y = log_a x'
-          : 'y = log_a(x − p) + q',
+          ? 'y = logₐ x'
+          : 'y = logₐ(x − p) + q',
     GraphLabKind.trig =>
       params.trigShape == TrigShape.phase
           ? 'y = a $fn(b(x − p)) + q'
@@ -722,7 +720,8 @@ class GraphLabParams {
   }
 
   String _logBody() {
-    final tag = (a - 2).abs() < 1e-9 ? 'log₂' : 'log_{${_baseLabel()}}';
+    // 밑은 아래 첨자로(log₂ · log₃ · log₁⁄₂). 밑 글자를 날 글자 그대로 두지 않는다.
+    final tag = 'log${graphSubscript((a - 0.5).abs() < 1e-9 ? '1/2' : graphNum(a))}';
     if (shiftShape == ExpLogShape.basic) return '$tag x';
     final arg = p.abs() < 1e-9 ? 'x' : '(x ${_signed(-p)})';
     final head = '$tag $arg';
@@ -1021,8 +1020,8 @@ class GraphLabParams {
     final grow = a > 1 ? '증가' : '감소(0<a<1)';
     if (shiftShape == ExpLogShape.basic) {
       return [
-        '기본식 y = log_a x 입니다. 정의역은 x > 0, 세로 점근선은 x = 0.',
-        '(1, 0)을 지납니다. log_a 1 = 0 이기 때문입니다.',
+        '기본식 y = logₐ x 입니다. 정의역은 x > 0, 세로 점근선은 x = 0.',
+        '(1, 0)을 지납니다. logₐ 1 = 0 이기 때문입니다.',
         '밑 a = ${_baseLabel()} → $grow 함수입니다.',
         'y = aˣ 와 y = x 대칭입니다. 지수와 로그는 역함수입니다.',
       ];
@@ -1100,7 +1099,7 @@ class GraphLabInverse {
   final GraphLabKind kind;
   final GraphLabParams params;
 
-  /// y = a^(x−p)+q 의 역함수는 y = log_a(x−q)+p. p와 q가 바뀐다.
+  /// y = a^(x−p)+q 의 역함수는 y = logₐ(x−q)+p. p와 q가 바뀐다.
   factory GraphLabInverse._swapped(GraphLabKind kind, GraphLabParams src) {
     final horizontal = src.expLogQ;
     final vertical = src.expLogP;
@@ -1838,7 +1837,7 @@ const _logPredict = <GraphPredictChallenge>[
     after: GraphLabParams(a: 2, shiftShape: ExpLogShape.basic),
     prompt: '이 기본형에서 그래프가 반드시 지나는 점은?',
     choices: [
-      '(1, 0) — 어떤 밑이든 log_a 1 = 0',
+      '(1, 0) — 어떤 밑이든 logₐ 1 = 0',
       '(0, 1) — 지수함수의 (0, 1)을 로그에도 쓴다',
       '(2, 2) — 밑이 2라서 (2, 2)를 지난다',
     ],
@@ -2161,6 +2160,27 @@ double stepGraphLabA(double value, int direction) {
   if (index < 0) index = 0;
   if (index >= graphLabAStops.length) index = graphLabAStops.length - 1;
   return graphLabAStops[index];
+}
+
+/// 아래 첨자 글: graphSubscript('2') → ₂, '1/2' → ₁⁄₂, '−3' → ₋₃ (로그의 밑).
+String graphSubscript(String s) {
+  const digits = '₀₁₂₃₄₅₆₇₈₉';
+  final b = StringBuffer();
+  for (final ch in s.split('')) {
+    final d = int.tryParse(ch);
+    if (d != null) {
+      b.write(digits[d]);
+    } else if (ch == '/') {
+      b.write('⁄');
+    } else if (ch == '−' || ch == '-') {
+      b.write('₋');
+    } else if (ch == '.') {
+      b.write('.');
+    } else {
+      b.write(ch);
+    }
+  }
+  return b.toString();
 }
 
 String graphNum(num n) {

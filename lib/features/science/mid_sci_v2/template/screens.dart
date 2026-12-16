@@ -235,10 +235,14 @@ Widget? _stripTail(Widget? a, Widget? b) {
 }
 
 class UnitRoadmapScreen extends StatelessWidget {
-  const UnitRoadmapScreen({super.key, required this.unit, this.done = 0, this.showSettings = false});
+  const UnitRoadmapScreen({super.key, required this.unit, this.done = 0, this.showSettings = false, this.openAll = false, this.reviewFigure});
   final UnitSpec unit;
   final int done; // 마친 노드 수 → done 번째가 지금 노드
+  final StudyImage? reviewFigure;
   final bool showSettings;
+
+  /// 학습 자유이용권으로 연 단원: 순서와 상관없이 모든 노드를 열 수 있다(2026-12-05).
+  final bool openAll;
 
   @override
   Widget build(BuildContext context) {
@@ -270,6 +274,24 @@ class UnitRoadmapScreen extends StatelessWidget {
         ),
       ),
       body: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+        if (reviewFigure case final figure?)
+          Align(
+            alignment: Alignment.centerRight,
+            child: TextButton.icon(
+              key: const ValueKey('msciReviewFigure'),
+              icon: const Icon(Icons.image_outlined, size: 18),
+              label: const Text('인포그래픽으로 복습'),
+              style: TextButton.styleFrom(
+                foregroundColor: unit.accent,
+                visualDensity: VisualDensity.compact,
+              ),
+              onPressed: () => Navigator.of(context).push(
+                MaterialPageRoute<void>(
+                  builder: (_) => _ReviewFigurePage(figure: figure),
+                ),
+              ),
+            ),
+          ),
         if (!compact) ...[
           HoroBubble(children: [
             MT(done == 0 ? (unit.mathStyle == null ? '새 단원 **「${unit.title}」**이에요! 먼저 **개념학습**에서 일상 예시부터 같이 살펴볼까요?' : '새 단원 **「${unit.title}」**이에요! **${cur.session ?? ''} ${cur.label}**부터, 부엌에서 시작해 볼까요?') : '**${nodes.take(done).map((e) => e.label).join(' · ')}**까지 마쳤어요! 다음은 **${cur.label}** — ${cur.hint}', size: 20, maxLines: 2, height: 1.4),
@@ -285,9 +307,9 @@ class UnitRoadmapScreen extends StatelessWidget {
             node: (i, d) => GestureDetector(
               key: ValueKey('roadNode$i'),
               behavior: HitTestBehavior.opaque,
-              // 마친 노드 · 지금 노드만 열 수 있어요
-              onTap: i <= done && UnitFlowScope.maybeOf(context)?.onOpen != null ? () => UnitFlowScope.maybeOf(context)!.onOpen!(i) : null,
-              child: _nodeView(nodes[i], i < done ? 0 : (i == done ? 1 : 2), d),
+              // 마친 노드 · 지금 노드만 열 수 있어요(이용권 단원은 모든 노드)
+              onTap: (openAll || i <= done) && UnitFlowScope.maybeOf(context)?.onOpen != null ? () => UnitFlowScope.maybeOf(context)!.onOpen!(i) : null,
+              child: _nodeView(nodes[i], i < done ? 0 : (i == done ? 1 : (openAll ? 3 : 2)), d),
             ),
           ),
         ),
@@ -334,8 +356,8 @@ class UnitRoadmapScreen extends StatelessWidget {
             child: Container(
               width: u(28),
               height: u(28),
-              decoration: BoxDecoration(shape: BoxShape.circle, color: status == 0 ? kGreen : (status == 1 ? Colors.white : const Color(0xFFB9B3B7)), border: Border.all(color: Colors.white, width: 2)),
-              child: Icon(status == 0 ? Icons.check_rounded : (status == 1 ? Icons.play_arrow_rounded : Icons.lock_rounded), size: u(18), color: status == 1 ? base : Colors.white),
+              decoration: BoxDecoration(shape: BoxShape.circle, color: status == 0 ? kGreen : (status == 1 || status == 3 ? Colors.white : const Color(0xFFB9B3B7)), border: Border.all(color: Colors.white, width: 2)),
+              child: Icon(status == 0 ? Icons.check_rounded : (status == 1 || status == 3 ? Icons.play_arrow_rounded : Icons.lock_rounded), size: u(18), color: status == 1 || status == 3 ? base : Colors.white),
             ),
           ),
         ]),
@@ -375,6 +397,47 @@ class UnitRoadmapScreen extends StatelessWidget {
           SizedBox(width: u(compact ? 170 : 230), child: Row(children: [NavBtn(done > index ? '${nd.label} 다시 보기  ›' : '${nd.label} 시작  ›', primary: true, onTap: UnitFlowScope.maybeOf(context)?.onOpen == null ? null : () => UnitFlowScope.maybeOf(context)!.onOpen!(index))])),
         ]),
       );
+}
+
+class _ReviewFigurePage extends StatelessWidget {
+  const _ReviewFigurePage({required this.figure});
+
+  final StudyImage figure;
+
+  @override
+  Widget build(BuildContext context) => Scaffold(
+    backgroundColor: Colors.white,
+    appBar: AppBar(title: const Text('인포그래픽으로 복습')),
+    body: SafeArea(
+      child: Column(
+        children: [
+          Expanded(
+            child: InteractiveViewer(
+              maxScale: 4,
+              child: SizedBox.expand(
+                child: Image.asset(
+                  figure.asset,
+                  fit: BoxFit.contain,
+                  excludeFromSemantics: true,
+                  errorBuilder: (_, _, _) =>
+                    const Center(child: Text('이미지를 불러오지 못했어요.')),
+                ),
+              ),
+            ),
+          ),
+          ConstrainedBox(
+            constraints: BoxConstraints(
+              maxHeight: MediaQuery.sizeOf(context).height * .25,
+            ),
+            child: SingleChildScrollView(
+              padding: const EdgeInsets.fromLTRB(16, 8, 16, 16),
+              child: Text(figure.caption, textAlign: TextAlign.center),
+            ),
+          ),
+        ],
+      ),
+    ),
+  );
 }
 
 /// 가로로 미는 노드 행. 칸 너비 = max(화면 ÷ 노드 수, 화면 ÷ 5.5) → 넓은 화면에서도 5~6칸만 보여요.

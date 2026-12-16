@@ -2,21 +2,31 @@ import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:morpheusmath/core/layout/responsive_layout.dart';
 import 'package:morpheusmath/core/router/app_router.dart';
+import 'package:morpheusmath/features/horong_orb/data/horong_orb_wallet.dart';
+import 'package:morpheusmath/features/horong_orb/data/starlight_crystal_wallet.dart';
+import 'package:morpheusmath/features/horong_orb/data/starlight_shard_wallet.dart';
+import 'package:morpheusmath/features/main/presentation/main_hub_screen.dart'
+    show coverDestinationRect;
 import 'package:morpheusmath/features/main/presentation/widgets/hub_tap_object.dart';
+import 'package:morpheusmath/features/main/presentation/widgets/lobby_button_style.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/lobby_floor_travel.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/lobby_star_claim.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/school_nameplate.dart';
+import 'package:morpheusmath/features/social/sim_room/sim_room_screen.dart';
 
-/// 4층 열린 휴게홀. 복도가 아니라 한 장면의 세 가구가 입구다.
-/// 세로 화면에서도 소파·탁자·선반이 보이도록 그림을 잘라 내지 않는다.
+/// 4층 열린 휴게홀. 복도가 아니라 한 장면의 네 구역이 입구다.
+/// (블록게임 소파·오락기 / IQ 탁자 / 기억보관소 선반 / 시뮬레이션 룸 항해 문)
+/// 1~3층 로비처럼 배경을 BoxFit.cover로 화면 끝까지 채우고,
+/// 입구·이름판은 같은 cover 좌표(coverDestinationRect)로 그림에 맞춘다.
 class Floor4HubScreen extends StatelessWidget {
   const Floor4HubScreen({super.key});
 
   static const imageSize = Size(1280, 720);
-  static const backgroundAsset = 'assets/image/intro/lobby_floor4_v1.webp';
+  static const backgroundAsset = 'assets/image/intro/lobby_floor4_v2.webp';
 
   @override
   Widget build(BuildContext context) {
@@ -31,28 +41,33 @@ class Floor4HubScreen extends StatelessWidget {
             top: 0,
             child: LobbyStarClaim(roomId: LobbyStarRooms.floor4Lobby),
           ),
+          const Positioned.fill(
+            child: Image(
+              image: AssetImage(Floor4HubScreen.backgroundAsset),
+              fit: BoxFit.cover,
+              alignment: Alignment.center,
+            ),
+          ),
           LayoutBuilder(
             builder: (context, constraints) {
-              final painted = containDestinationRect(
+              final painted = coverDestinationRect(
                 viewport: constraints.biggest,
                 imageSize: Floor4HubScreen.imageSize,
               );
               return Stack(
                 children: [
-                  Positioned.fromRect(
-                    rect: painted,
-                    child: const Image(
-                      image: AssetImage(Floor4HubScreen.backgroundAsset),
-                      fit: BoxFit.fill,
-                    ),
-                  ),
                   for (final spot in _floor4Spots)
                     _Floor4SpotHotspot(
                       painted: painted,
                       spot: spot,
                       onTap: () {
                         HapticFeedback.selectionClick();
-                        context.push(spot.route);
+                        final open = spot.open;
+                        if (open != null) {
+                          open(context);
+                        } else {
+                          context.push(spot.route!);
+                        }
                       },
                     ),
                   Positioned(
@@ -68,14 +83,30 @@ class Floor4HubScreen extends StatelessWidget {
             },
           ),
           SafeArea(
-            child: Align(
-              alignment: Alignment.topLeft,
-              child: Padding(
-                padding: EdgeInsets.only(
-                  left: content.width * 0.012,
-                  top: content.height * 0.012,
+            child: IgnorePointer(
+              child: Align(
+                alignment: Alignment.topCenter,
+                child: Padding(
+                  padding: EdgeInsets.fromLTRB(
+                    math.max(8.0, content.width * 0.012),
+                    math.max(6.0, content.height * 0.012),
+                    math.max(8.0, content.width * 0.012),
+                    0,
+                  ),
+                  child: const Row(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      SchoolNameplate(label: '4층'),
+                      SizedBox(width: 8),
+                      Expanded(
+                        child: Align(
+                          alignment: Alignment.topRight,
+                          child: _Floor4CurrencyHud(),
+                        ),
+                      ),
+                    ],
+                  ),
                 ),
-                child: const SchoolNameplate(label: '4층'),
               ),
             ),
           ),
@@ -85,10 +116,121 @@ class Floor4HubScreen extends StatelessWidget {
   }
 }
 
+/// 로비의 크롬을 재사용하되 게임에서 실제로 쓰는 잔액만 표시한다.
+class _Floor4CurrencyHud extends ConsumerWidget {
+  const _Floor4CurrencyHud();
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final orb = ref.watch(horongOrbControllerProvider.select((w) => w.balance));
+    final shard = ref.watch(
+      starlightShardControllerProvider.select((w) => w.balance),
+    );
+    final crystal = ref.watch(
+      starlightCrystalControllerProvider.select((w) => w.balance),
+    );
+
+    return LayoutBuilder(
+      builder: (context, constraints) {
+        final compact = constraints.maxWidth < 330;
+        return ConstrainedBox(
+          constraints: const BoxConstraints(maxHeight: 44),
+          child: FittedBox(
+            fit: BoxFit.scaleDown,
+            alignment: Alignment.topRight,
+            child: LobbyChromeBox(
+              key: const ValueKey('floor4-currency-hud'),
+              padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 5),
+              child: Row(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  _Floor4CurrencyItem(
+                    id: 'orb',
+                    name: '호롱의 구슬',
+                    displayName: compact ? '구슬' : '호롱의 구슬',
+                    count: orb,
+                    fallback: Icons.circle,
+                    color: const Color(0xFFC5A4FF),
+                    asset: 'assets/image/intro/currency_horong_orb.webp',
+                  ),
+                  const SizedBox(width: 10),
+                  _Floor4CurrencyItem(
+                    id: 'shard',
+                    name: '별빛 파편',
+                    displayName: compact ? '파편' : '별빛 파편',
+                    count: shard,
+                    fallback: Icons.auto_awesome_rounded,
+                    color: const Color(0xFF7CE7FF),
+                    asset: 'assets/image/intro/currency_starlight_shard.webp',
+                  ),
+                  const SizedBox(width: 10),
+                  _Floor4CurrencyItem(
+                    id: 'crystal',
+                    name: '별빛 결정',
+                    displayName: compact ? '결정' : '별빛 결정',
+                    count: crystal,
+                    fallback: Icons.diamond_rounded,
+                    color: const Color(0xFFFFCE72),
+                    asset: 'assets/image/intro/currency_starlight_crystal.webp',
+                  ),
+                ],
+              ),
+            ),
+          ),
+        );
+      },
+    );
+  }
+}
+
+class _Floor4CurrencyItem extends StatelessWidget {
+  const _Floor4CurrencyItem({
+    required this.id,
+    required this.name,
+    required this.displayName,
+    required this.count,
+    required this.fallback,
+    required this.color,
+    required this.asset,
+  });
+
+  final String id;
+  final String name;
+  final String displayName;
+  final int count;
+  final IconData fallback;
+  final Color color;
+  final String asset;
+
+  @override
+  Widget build(BuildContext context) => Semantics(
+    container: true,
+    excludeSemantics: true,
+    label: '$name $count개',
+    child: Row(
+      key: ValueKey('floor4-currency-$id'),
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        Image.asset(
+          asset,
+          width: 18,
+          height: 18,
+          fit: BoxFit.contain,
+          errorBuilder: (context, error, stackTrace) =>
+              Icon(fallback, size: 18, color: color),
+        ),
+        const SizedBox(width: 3),
+        Text('$displayName $count', style: LobbyChromeStyle.labelStyle),
+      ],
+    ),
+  );
+}
+
 class _Floor4Spot {
   const _Floor4Spot({
     required this.label,
-    required this.route,
+    this.route,
+    this.open,
     required this.hit,
     required this.plaque,
     required this.tapKey,
@@ -96,36 +238,53 @@ class _Floor4Spot {
   });
 
   final String label;
-  final String route;
+
+  /// go_router 경로. [open]이 있으면 그쪽을 쓴다.
+  final String? route;
+
+  /// 라우터 경로가 없는 화면(시뮬레이션 룸)을 여는 함수.
+  final void Function(BuildContext context)? open;
   final Rect hit;
   final Rect plaque;
   final ValueKey<String> tapKey;
   final double plaqueFontSize;
 }
 
-/// 좌표는 1280×720 원화 기준. 그림의 빈 이름판 위에 글자만 올린다.
+/// 4층 로비에서 시뮬레이션 룸(1호 「대항해 모페 거상」)을 연다.
+void openFloor4SimRoom(BuildContext context) {
+  Navigator.of(context).push(SocialSimRoomScreen.route());
+}
+
+/// 좌표는 1280×720 원화(lobby_floor4_v2) 기준. 그림의 빈 이름판 위에 글자만 올린다.
 const _floor4Spots = [
   _Floor4Spot(
-    label: '휴게실',
+    label: '블록게임',
     route: AppRoutes.lounge,
-    hit: Rect.fromLTRB(0.02, 0.36, 0.33, 0.88),
-    plaque: Rect.fromLTRB(0.168, 0.200, 0.280, 0.278),
+    hit: Rect.fromLTRB(0.0, 0.36, 0.30, 0.90),
+    plaque: Rect.fromLTRB(0.156, 0.218, 0.254, 0.282),
     tapKey: ValueKey('floor4-lounge-open'),
   ),
   _Floor4Spot(
     label: 'IQ측정실',
     route: AppRoutes.iqLab,
-    hit: Rect.fromLTRB(0.38, 0.46, 0.655, 0.90),
-    plaque: Rect.fromLTRB(0.484, 0.633, 0.545, 0.681),
+    hit: Rect.fromLTRB(0.32, 0.55, 0.565, 0.90),
+    plaque: Rect.fromLTRB(0.432, 0.624, 0.484, 0.672),
     tapKey: ValueKey('floor4-iq-open'),
     plaqueFontSize: 9,
   ),
   _Floor4Spot(
     label: '기억보관소',
     route: AppRoutes.memoryArchive,
-    hit: Rect.fromLTRB(0.70, 0.30, 0.925, 0.82),
-    plaque: Rect.fromLTRB(0.735, 0.200, 0.847, 0.278),
+    hit: Rect.fromLTRB(0.595, 0.36, 0.765, 0.76),
+    plaque: Rect.fromLTRB(0.627, 0.218, 0.726, 0.282),
     tapKey: ValueKey('floor4-archive-open'),
+  ),
+  _Floor4Spot(
+    label: '시뮬레이션 룸',
+    open: openFloor4SimRoom,
+    hit: Rect.fromLTRB(0.775, 0.29, 0.995, 0.80),
+    plaque: Rect.fromLTRB(0.806, 0.218, 0.914, 0.282),
+    tapKey: ValueKey('floor4-simroom-open'),
   ),
 ];
 
@@ -205,24 +364,6 @@ class _Floor4PlaqueText extends StatelessWidget {
       ),
     );
   }
-}
-
-Rect containDestinationRect({
-  required Size viewport,
-  required Size imageSize,
-}) {
-  final scale = math.min(
-    viewport.width / imageSize.width,
-    viewport.height / imageSize.height,
-  );
-  final w = imageSize.width * scale;
-  final h = imageSize.height * scale;
-  return Rect.fromLTWH(
-    (viewport.width - w) / 2,
-    (viewport.height - h) / 2,
-    w,
-    h,
-  );
 }
 
 Rect _map(Rect painted, Rect n) => Rect.fromLTRB(

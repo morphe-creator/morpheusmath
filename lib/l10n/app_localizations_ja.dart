@@ -703,6 +703,12 @@ class AppLocalizationsJa extends AppLocalizations {
   String get settingsSoundEffects => '効果音（正解/不正解）';
 
   @override
+  String get settingsBackgroundMusicVolume => 'BGMの大きさ';
+
+  @override
+  String get settingsSoundEffectsVolume => '効果音の大きさ';
+
+  @override
   String get settingsGeminiNotConfigured => 'Gemini: 未設定';
 
   @override

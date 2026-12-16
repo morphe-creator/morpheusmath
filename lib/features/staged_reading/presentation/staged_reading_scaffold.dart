@@ -3,6 +3,7 @@ import 'package:go_router/go_router.dart';
 import 'package:morpheusmath/core/router/app_router.dart';
 import 'package:morpheusmath/features/english/presentation/widgets/wallet_star_app_bar_action.dart';
 import 'package:morpheusmath/features/social/presentation/social_study_chrome.dart';
+import 'package:morpheusmath/features/staged_reading/presentation/philosophy_passage_speech.dart';
 
 /// 단계별 훈련 공통 바탕. 말풍선 없이 종이 톤만 쓴다.
 class StagedReadingScaffold extends StatelessWidget {
@@ -102,17 +103,34 @@ class StagedReadingParagraphs extends StatelessWidget {
     super.key,
     required this.paragraphs,
     this.title,
+    this.source,
   });
 
   final List<String> paragraphs;
   final String? title;
 
+  /// `story` 또는 `explain`. 철학 1~2단계 읽어주기 강조에만 쓴다.
+  final String? source;
+
   @override
   Widget build(BuildContext context) {
-    final lines = paragraphs.where((line) => line.trim().isNotEmpty).toList();
+    final highlight = source == null
+        ? null
+        : PhilosophyPassageSpeechHost.highlightOf(context);
+    final lines = <(int, String)>[];
+    for (var i = 0; i < paragraphs.length; i++) {
+      final line = paragraphs[i];
+      if (line.trim().isEmpty) continue;
+      lines.add((i, line));
+    }
     if (lines.isEmpty && (title == null || title!.trim().isEmpty)) {
       return const SizedBox.shrink();
     }
+    const style = TextStyle(
+      color: SocialStudyChrome.ink,
+      height: 1.55,
+      fontSize: 16,
+    );
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
@@ -128,19 +146,52 @@ class StagedReadingParagraphs extends StatelessWidget {
               ),
             ),
           ),
-        for (final line in lines)
+        for (final entry in lines)
           Padding(
             padding: const EdgeInsets.only(bottom: 8),
-            child: Text(
-              line,
-              style: const TextStyle(
-                color: SocialStudyChrome.ink,
-                height: 1.55,
-                fontSize: 16,
-              ),
+            child: _paragraphText(
+              text: entry.$2,
+              index: entry.$1,
+              style: style,
+              highlight: highlight,
             ),
           ),
       ],
+    );
+  }
+
+  Widget _paragraphText({
+    required String text,
+    required int index,
+    required TextStyle style,
+    required PhilosophyPassageHighlight? highlight,
+  }) {
+    final active = highlight != null &&
+        highlight.source == source &&
+        highlight.paragraphIndex == index &&
+        highlight.start >= 0 &&
+        highlight.end > highlight.start &&
+        highlight.end <= text.length;
+    if (!active) {
+      return Text(text, style: style);
+    }
+    final start = highlight.start;
+    final end = highlight.end;
+    return Text.rich(
+      TextSpan(
+        style: style,
+        children: [
+          if (start > 0) TextSpan(text: text.substring(0, start)),
+          TextSpan(
+            text: text.substring(start, end),
+            style: style.copyWith(
+              fontWeight: FontWeight.w800,
+              backgroundColor: const Color(0x382E6B4F),
+            ),
+          ),
+          if (end < text.length) TextSpan(text: text.substring(end)),
+        ],
+      ),
     );
   }
 }

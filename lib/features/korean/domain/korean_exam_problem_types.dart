@@ -229,6 +229,57 @@ abstract final class KoreanExamProblemCatalog {
     kinds: {KoreanPassageKind.poetry},
   );
 
+
+  static const inference = KoreanExamProblemType(
+    id: 'inference',
+    labelKo: '추론(전제·함축)',
+    examStem: '윗글에서 추론할 수 있는 내용으로 가장 적절한 것은?',
+    icon: Icons.psychology_outlined,
+    source: KoreanProblemSource.ai,
+    kinds: {KoreanPassageKind.nonfiction},
+    subtitle: '전제·함축·이끌어 낼 수 있는 내용',
+  );
+
+  static const contextVocab = KoreanExamProblemType(
+    id: 'context_vocab',
+    labelKo: '문맥상 어휘 의미',
+    examStem: '밑줄 친 말이 문맥상 의미하는 바로 가장 적절한 것은?',
+    icon: Icons.format_color_text,
+    source: KoreanProblemSource.ai,
+    kinds: {KoreanPassageKind.nonfiction},
+    subtitle: '지문에 밑줄 친 말의 문맥상 의미',
+  );
+
+  static const viewpointCompare = KoreanExamProblemType(
+    id: 'viewpoint_compare',
+    labelKo: '관점 비교',
+    examStem: '두 견해를 비교한 내용으로 가장 적절한 것은?',
+    icon: Icons.compare_arrows,
+    source: KoreanProblemSource.ai,
+    kinds: {KoreanPassageKind.nonfiction},
+    subtitle: '지문에 나타난 견해 2개 이상을 비교',
+  );
+
+  static const critique = KoreanExamProblemType(
+    id: 'critique',
+    labelKo: '비판·반론',
+    examStem: '필자의 주장에 대한 비판으로 가장 적절한 것은?',
+    icon: Icons.gavel_outlined,
+    source: KoreanProblemSource.ai,
+    kinds: {KoreanPassageKind.nonfiction},
+    subtitle: '주장이 분명한 논증 글에서만 출제',
+  );
+
+  static const causeProcess = KoreanExamProblemType(
+    id: 'cause_process',
+    labelKo: '인과·과정',
+    examStem: '일의 원인이나 과정으로 가장 적절한 것은?',
+    icon: Icons.alt_route,
+    source: KoreanProblemSource.ai,
+    kinds: {KoreanPassageKind.nonfiction},
+    subtitle: '원인·결과·단계·조건의 관계',
+  );
+
   static const composite = KoreanExamProblemType(
     id: 'composite',
     labelKo: '종합 유형',
@@ -248,9 +299,14 @@ abstract final class KoreanExamProblemCatalog {
     contentMatch,
     blank,
     viewpoint,
+    structure,
+    inference,
+    contextVocab,
+    viewpointCompare,
+    critique,
+    causeProcess,
     gist,
     vocabulary,
-    structure,
     character,
     expressionFiction,
     narration,
@@ -275,4 +331,27 @@ abstract final class KoreanExamProblemCatalog {
     }
     return null;
   }
+
+  /// 비문학 수능에서 우선 만들어야 하는 유형.
+  static const recommendedNonfictionTypeIds = {
+    'content_match',
+    'inference',
+    'viewpoint',
+    'context_vocab',
+  };
+
+  static bool isRecommendedNonfiction(KoreanExamProblemType type) =>
+      recommendedNonfictionTypeIds.contains(type.id);
+
+  /// 분석 구조를 보고 추가로 만드는 유형.
+  static const analysisLinkedNonfictionTypeIds = {
+    'inference',
+    'context_vocab',
+    'viewpoint_compare',
+    'critique',
+    'cause_process',
+  };
+
+  static bool isAnalysisLinkedNonfiction(KoreanExamProblemType type) =>
+      analysisLinkedNonfictionTypeIds.contains(type.id);
 }

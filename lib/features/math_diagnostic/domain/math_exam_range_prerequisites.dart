@@ -52,11 +52,11 @@ class MathExamRangePrerequisiteScope {
   }
 }
 
-/// 구 교육과정(구버전) 단원은 시험 대비 진단에 넣지 않는다.
+/// 구 교육과정(구버전) · 2022 교육과정 밖 심화 단원은 시험 대비 진단에 넣지 않는다.
 bool isLegacyCurriculumUnit(String levelId) {
   final placement = curriculumPlacementFor(levelId);
   if (placement == null) return false;
-  return placement.course.contains('구 교육과정');
+  return placement.course.contains('구 교육과정') || placement.course.contains('교육과정 밖');
 }
 
 /// 대상 학년의 정규교과과정 탭. 시험범위는 여기서만 고른다.

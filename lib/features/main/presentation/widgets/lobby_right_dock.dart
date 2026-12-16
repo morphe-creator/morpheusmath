@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:morpheusmath/features/main/presentation/widgets/lobby_referral_dialog.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/lobby_button_style.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/lobby_message_badge.dart';
 import 'package:morpheusmath/features/social/presentation/progress_friends_tabs.dart';
@@ -134,6 +135,7 @@ class _LobbyRightDockState extends State<LobbyRightDock>
                     onInbox: () => _openTab(ProgressFriendsTabs.inbox),
                     onConnect: () => _openTab(ProgressFriendsTabs.connect),
                     onRoster: () => _openTab(ProgressFriendsTabs.roster),
+                    onReferral: () => LobbyReferralDialog.show(context),
                   ),
                   button: _DockButton(
                     buttonKey: const ValueKey('lobby-dock-social'),
@@ -222,6 +224,7 @@ class _SocialFlyout extends StatelessWidget {
     required this.onInbox,
     required this.onConnect,
     required this.onRoster,
+    required this.onReferral,
   });
 
   final Animation<double> animation;
@@ -230,6 +233,7 @@ class _SocialFlyout extends StatelessWidget {
   final VoidCallback onInbox;
   final VoidCallback onConnect;
   final VoidCallback onRoster;
+  final VoidCallback onReferral;
 
   @override
   Widget build(BuildContext context) {
@@ -255,6 +259,12 @@ class _SocialFlyout extends StatelessWidget {
           icon: Icons.groups_rounded,
           label: '명부',
           onTap: onRoster,
+        ),
+        _FlyoutChip(
+          chipKey: const ValueKey('lobby-dock-referral'),
+          icon: Icons.redeem_rounded,
+          label: '추천인 코드',
+          onTap: onReferral,
         ),
       ],
     );

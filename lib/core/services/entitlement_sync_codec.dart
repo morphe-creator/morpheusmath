@@ -29,6 +29,7 @@ abstract final class EntitlementSyncCodec {
     StorageKeys.koreanVocabTreeHigh1Owned: 'koreanVocabHigh1',
     StorageKeys.koreanVocabTreeHigh2Owned: 'koreanVocabHigh2',
     StorageKeys.koreanVocabTreeHigh3Owned: 'koreanVocabHigh3',
+    StorageKeys.koreanGrammarMiddleTreeOwned: 'koreanGrammarMiddle',
   };
 
   static const List<String> hangulActivities = <String>[

@@ -1,20 +1,29 @@
 /// 소단원 팝업: 소단원 하나의 유형을 한 줄씩 보여 주고, 하나씩 진행하게 한다.
 ///
 /// 목록 순서: 개념정리 → (유형 예제) → 유형(연산·문장제 단계) … → [연산 연습 자리] → 소단원 총괄평가.
-/// 지금 할 차례 한 줄만 강조한다. 모든 유형을 통과하면 총괄평가가 열린다(잠금은 안내만, 그래도 해 볼 수 있다).
+/// 한 줄을 추천하되 유형과 총괄평가는 순서에 관계없이 열 수 있다.
 /// 팝업은 고른 항목([ElemSubunitChoice])만 돌려주고, 실제 화면 이동은 부른 쪽이 한다.
 library;
 
 import 'package:flutter/material.dart';
+import 'elem_learning_choice_dialog.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/elem_progress_store.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_course.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_final_assessment.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_hollong.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_math_text.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_widgets.dart';
 import 'package:morpheusmath/features/science/presentation/mech_energy/ey_chrome.dart';
 import 'package:morpheusmath/features/science/presentation/mech_energy/ey_concept_view.dart';
 
-enum ElemSubunitStep { concept, examples, stage, finalTest, legacy, quickDrill }
+enum ElemSubunitStep {
+  concept,
+  examples,
+  stage,
+  finalTest,
+  legacy,
+  quickDrill,
+}
 
 class ElemSubunitChoice {
   const ElemSubunitChoice(this.step, [this.index = 0]);
@@ -63,40 +72,23 @@ Future<ElemSubunitChoice?> showElemSubunitPopup({
   required ElemUnit unit,
   required ElemTree tree,
   required ElemProgressStore? store,
-  required bool Function(int stageIndex) stageLocked,
   required bool unitDone,
-  bool showHint = false,
   bool drillAvailable = false,
   ElemLabStarOffer? starOffer,
+  String? finalShardNote,
 }) {
   return showDialog<ElemSubunitChoice>(
     context: context,
-    builder: (ctx) => Theme(
-      data: EyChrome.theme(Theme.of(ctx)),
-      child: Dialog(
-        key: ValueKey('elem-subunit-popup-${tree.id}'),
-        backgroundColor: EyChrome.paperCard,
-        insetPadding: const EdgeInsets.symmetric(horizontal: 18, vertical: 16),
-        shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(22),
-          side: const BorderSide(color: EyChrome.line),
-        ),
-        child: ConstrainedBox(
-          constraints: BoxConstraints(
-            maxWidth: 600,
-            maxHeight: MediaQuery.sizeOf(ctx).height * 0.9,
-          ),
-          child: _SubunitPopupBody(
-            unit: unit,
-            tree: tree,
-            store: store,
-            stageLocked: stageLocked,
-            unitDone: unitDone,
-            showHint: showHint,
-            drillAvailable: drillAvailable,
-            starOffer: starOffer,
-          ),
-        ),
+    builder: (ctx) => ElemLearningChoiceDialog(
+      dialogKey: ValueKey('elem-subunit-popup-${tree.id}'),
+      child: _SubunitPopupBody(
+        unit: unit,
+        tree: tree,
+        store: store,
+        unitDone: unitDone,
+        drillAvailable: drillAvailable,
+        starOffer: starOffer,
+        finalShardNote: finalShardNote,
       ),
     ),
   );
@@ -111,8 +103,9 @@ class _Row {
     required this.label,
     required this.choice,
     this.done = false,
-    this.locked = false,
     this.optional = false,
+    this.gradeLabel,
+    this.gradeKey,
   });
 
   final Key buttonKey;
@@ -122,7 +115,8 @@ class _Row {
   final String label;
   final ElemSubunitChoice choice;
   final bool done;
-  final bool locked;
+  final String? gradeLabel;
+  final Key? gradeKey;
 
   /// 해도 되고 안 해도 되는 줄(연산 연습). 「지금 할 차례」 강조에서 빠진다.
   final bool optional;
@@ -133,21 +127,19 @@ class _SubunitPopupBody extends StatefulWidget {
     required this.unit,
     required this.tree,
     required this.store,
-    required this.stageLocked,
     required this.unitDone,
-    required this.showHint,
     required this.drillAvailable,
     this.starOffer,
+    this.finalShardNote,
   });
 
   final ElemUnit unit;
   final ElemTree tree;
   final ElemProgressStore? store;
-  final bool Function(int) stageLocked;
   final bool unitDone;
-  final bool showHint;
   final bool drillAvailable;
   final ElemLabStarOffer? starOffer;
+  final String? finalShardNote;
 
   @override
   State<_SubunitPopupBody> createState() => _SubunitPopupBodyState();
@@ -205,22 +197,20 @@ class _SubunitPopupBodyState extends State<_SubunitPopupBody> {
     for (var i = 0; i < tree.stages.length; i++) {
       final s = tree.stages[i];
       final passed = _passed(s.id);
-      final locked = widget.stageLocked(i);
-      final hide = ElemHollong.points && locked && !passed;
+      final tried = widget.store?.attempted(s.id) ?? false;
       final stageCost = _owned
           ? 0
           : (offer != null && i < offer.stageCosts.length ? offer.stageCosts[i] : 0);
       rows.add(_Row(
         buttonKey: ValueKey('elem-stage-${s.id}'),
-        icon: passed ? Icons.check_circle : (hide ? Icons.help_outline : (locked ? Icons.lock_outline : Icons.play_arrow_rounded)),
-        title: hide ? '다음 유형' : s.title,
-        sub: passed
-            ? _record(s.id) + _starHint(stageCost)
-            : ((locked ? '앞 유형을 통과하면 열려요.' : '90% 이상 맞히면 통과') + _starHint(stageCost)),
+        icon: passed ? Icons.check_circle : Icons.play_arrow_rounded,
+        title: s.title,
+        sub: (tried ? _record(s.id) : '90% 이상 맞히면 통과') + _starHint(stageCost),
         label: passed ? '다시' : '시작',
         choice: ElemSubunitChoice(ElemSubunitStep.stage, i),
         done: passed,
-        locked: locked && !passed,
+        gradeLabel: widget.store?.bestGrade(s.id)?.label,
+        gradeKey: ValueKey('elem-stage-grade-${s.id}'),
       ));
     }
     if (ElemQuickDrill.enabled && widget.drillAvailable && !applied) {
@@ -241,20 +231,22 @@ class _SubunitPopupBodyState extends State<_SubunitPopupBody> {
     if (ElemFinalAssessment.exists(tree)) {
       final id = ElemFinalAssessment.stageId(tree);
       final passed = _passed(id);
-      final open = ElemFinalAssessment.unlocked(tree, _passed);
-      final n = ElemFinalAssessment.passedCount(tree, _passed);
       rows.add(_Row(
         buttonKey: ValueKey('elem-final-${tree.id}'),
-        icon: passed ? Icons.check_circle : (open ? Icons.flag_rounded : Icons.lock_outline),
+        icon: passed ? Icons.check_circle : Icons.flag_rounded,
         title: ElemFinalAssessment.title,
         sub: (passed
                 ? _record(id)
-                : (open ? '유형을 섞어서 풀어요. 90% 이상 맞히면 통과' : '유형을 모두 통과하면 열려요 ($n/${tree.stages.length})')) +
-            _starHint(finalCost),
+                : (widget.store?.attempted(id) ?? false)
+                    ? '${_record(id)} · 90% 이상 맞히면 통과'
+                    : '유형을 섞어서 풀어요. 90% 이상 맞히면 통과') +
+            _starHint(finalCost) +
+            (widget.finalShardNote == null ? '' : '\n${widget.finalShardNote}'),
         label: passed ? '다시' : '시작',
         choice: const ElemSubunitChoice(ElemSubunitStep.finalTest),
         done: passed,
-        locked: !open && !passed,
+        gradeLabel: widget.store?.bestGrade(id)?.label,
+        gradeKey: ValueKey('elem-stage-grade-$id'),
       ));
     }
     return rows;
@@ -272,7 +264,7 @@ class _SubunitPopupBodyState extends State<_SubunitPopupBody> {
     final tree = widget.tree;
     final unit = widget.unit;
     final rows = _rows();
-    final current = rows.indexWhere((r) => !r.done && !r.locked && !r.optional);
+    final current = rows.indexWhere((r) => !r.done && !r.optional);
     final offer = widget.starOffer;
     return KeyedSubtree(
       key: ValueKey('elem-unit-detail-${tree.id}'),
@@ -282,7 +274,7 @@ class _SubunitPopupBodyState extends State<_SubunitPopupBody> {
           Row(
             children: [
               Expanded(
-                child: Text(
+                child: elemMathText(
                   tree.title,
                   key: ValueKey('elem-unit-sheet-title-${tree.id}'),
                   style: const TextStyle(color: EyChrome.ink, fontSize: 20, fontWeight: FontWeight.w900, height: 1.3),
@@ -293,7 +285,7 @@ class _SubunitPopupBodyState extends State<_SubunitPopupBody> {
                   Padding(
                     padding: const EdgeInsets.only(right: 4),
                     child: Text(
-                      '트리 이용권',
+                      '학습 자유이용권',
                       key: ValueKey('elem-tree-pass-owned-${tree.id}'),
                       style: const TextStyle(color: EyChrome.seal, fontSize: 13, fontWeight: FontWeight.w800),
                     ),
@@ -305,7 +297,7 @@ class _SubunitPopupBodyState extends State<_SubunitPopupBody> {
                       key: ValueKey('elem-buy-tree-${tree.id}'),
                       style: elemOutlined(),
                       onPressed: offer.onBuy == null ? null : _buy,
-                      child: Text('트리 이용권 · 만능별 ${offer.passRedCost}'),
+                      child: Text('학습 자유이용권 · 만능별 ${offer.passRedCost}'),
                     ),
                   ),
               ],
@@ -324,15 +316,13 @@ class _SubunitPopupBodyState extends State<_SubunitPopupBody> {
           if (tree.summary.isNotEmpty)
             Padding(
               padding: const EdgeInsets.only(top: 2),
-              child: Text(
+              child: elemMathText(
                 tree.summary,
                 style: const TextStyle(color: EyChrome.inkSoft, fontSize: 14, fontWeight: FontWeight.w700),
               ),
             ),
           const SizedBox(height: 8),
           if (ElemHollong.points && widget.unitDone && tree.cycle == ElemCycle.applied) ElemHollongCelebrate(unitTitle: unit.title),
-          if (ElemHollong.points && widget.showHint)
-            const ElemHollongHint(text: '아직 안 연 유형은 물음표로 가려 두었어요. 궁금하면 눌러 볼 수도 있어요.'),
           EyPaperCard(
             key: ValueKey('elem-tree-${tree.id}'),
             child: Column(
@@ -371,37 +361,16 @@ class _RowTile extends StatelessWidget {
   final ValueChanged<ElemSubunitChoice> onPick;
 
   @override
-  Widget build(BuildContext context) {
-    final color = row.done ? EyChrome.seal : (row.locked ? EyChrome.inkSoft : EyChrome.ink);
-    final button = (current && !row.locked)
-        ? FilledButton(key: row.buttonKey, style: elemFilled(), onPressed: () => onPick(row.choice), child: Text(row.label))
-        : OutlinedButton(key: row.buttonKey, style: elemOutlined(), onPressed: () => onPick(row.choice), child: Text(row.label));
-    return Padding(
-      padding: const EdgeInsets.symmetric(vertical: 4),
-      child: Row(
-        children: [
-          Icon(row.icon, color: color, size: 28),
-          const SizedBox(width: 10),
-          Expanded(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(
-                  row.title,
-                  style: TextStyle(color: color, fontSize: 17, fontWeight: current ? FontWeight.w900 : FontWeight.w800),
-                ),
-                if (row.sub.isNotEmpty)
-                  Text(
-                    row.sub,
-                    style: const TextStyle(color: EyChrome.inkSoft, fontSize: 13, fontWeight: FontWeight.w700),
-                  ),
-              ],
-            ),
-          ),
-          const SizedBox(width: 8),
-          button,
-        ],
-      ),
-    );
-  }
+  Widget build(BuildContext context) => ElemLearningChoiceRow(
+    buttonKey: row.buttonKey,
+    icon: row.icon,
+    title: row.title,
+    subtitle: row.sub,
+    label: row.label,
+    current: current,
+    done: row.done,
+    gradeLabel: row.gradeLabel,
+    gradeKey: row.gradeKey,
+    onPick: () => onPick(row.choice),
+  );
 }

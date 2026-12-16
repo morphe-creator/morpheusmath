@@ -91,6 +91,14 @@ void main() {
     expect(find.text('연습.자음의 체계[중1~3학년]'), findsOneWidget);
     expect(find.text('초등 1~2학년군'), findsNothing);
 
+    await tester.tap(find.byKey(const ValueKey('learningPassChip_korean_grammar_mid')));
+    await tester.pumpAndSettle();
+    final pass = tester.widget<Dialog>(find.byKey(const ValueKey('learningPassSheet')));
+    expect(pass.backgroundColor, const Color(0xFFFFFBF4));
+    expect(find.byKey(const ValueKey('learningPassDistributionNotice')), findsOneWidget);
+    await tester.tap(find.byKey(const ValueKey('lpClose')));
+    await tester.pumpAndSettle();
+
     final concept = find.byKey(const ValueKey('grammar-node-KG-PH-02-T'));
     expect(
       find.descendant(of: concept, matching: find.byIcon(Icons.star_rounded)),

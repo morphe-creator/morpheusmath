@@ -360,6 +360,8 @@
   "fontSize": "Font size",
   "settingsBackgroundMusic": "Background music",
   "settingsSoundEffects": "Sound effects (correct/wrong)",
+  "settingsBackgroundMusicVolume": "Background music volume",
+  "settingsSoundEffectsVolume": "Sound effects volume",
   "settingsGeminiNotConfigured": "Gemini: Not configured",
   "settingsGeminiConfigured": "Gemini: ...{suffix}",
   "@settingsGeminiConfigured": {

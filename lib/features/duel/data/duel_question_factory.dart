@@ -1,5 +1,7 @@
 import 'dart:math';
 
+import 'revised_duel_electives.dart';
+
 import 'package:morpheusmath/core/constants/star_economy.dart';
 import 'package:morpheusmath/features/duel/data/duel_korean_vocabulary_question_factory.dart';
 import 'package:morpheusmath/features/duel/data/duel_math_question_factory.dart';
@@ -14,9 +16,11 @@ import 'package:morpheusmath/features/korean_grammar/data/korean_grammar_pending
 import 'package:morpheusmath/features/korean_grammar/data/korean_grammar_practice.dart';
 import 'package:morpheusmath/features/science/data/physics_curriculum_practice.dart';
 import 'package:morpheusmath/features/science/domain/science_models.dart';
+import 'package:morpheusmath/features/science/integration/revised_science_3f.dart';
 import 'package:morpheusmath/features/social/domain/homework_models.dart';
 import 'package:morpheusmath/features/social/data/social_integrated_books.dart';
 import 'package:morpheusmath/features/social/data/social_integrated_unit2.dart';
+import 'package:morpheusmath/features/social/integration/revised_social_3f.dart';
 import 'package:morpheusmath/features/word_training/domain/word_models.dart';
 import 'package:morpheusmath/features/korean/data/korean_vocabulary_training.dart';
 
@@ -109,8 +113,7 @@ class DuelQuestionFactory {
     for (var i = 0; i < pools.length; i++) {
       pools[i] = [
         for (final q in pools[i])
-          if (DuelWrittenAnswer.usable(q, subject) &&
-              !ambiguous.contains(q.id))
+          if (DuelWrittenAnswer.usable(q, subject) && !ambiguous.contains(q.id))
             q,
       ];
     }
@@ -191,14 +194,18 @@ class DuelQuestionFactory {
               entries: koreanVocabularyEntries,
               rng: rng,
             ),
-          HomeworkSubject.science => _choices(scienceItemsFor(stageId)),
+          HomeworkSubject.science =>
+            RevisedDuelElectives.itemsFor(subject, stageId) ??
+            _choices(scienceItemsFor(stageId)),
           HomeworkSubject.math => DuelMathQuestionFactory.build(
             stageId,
             generateCount: min(60, max(24, count + 10)),
             rng: rng,
           ),
           HomeworkSubject.history => _choices(historyItemsFor(stageId)),
-          HomeworkSubject.social => _socialChoices(socialItemsFor(stageId)),
+          HomeworkSubject.social =>
+            RevisedDuelElectives.itemsFor(subject, stageId) ??
+            _socialChoices(socialItemsFor(stageId)),
           // 비문학은 숙제 전용(대결 과목 아님).
           HomeworkSubject.nonfiction => const <DuelQuestion>[],
           HomeworkSubject.word => DuelWordQuestionFactory.build(
@@ -375,6 +382,8 @@ class DuelQuestionFactory {
   /// 선택한 단원에 실제 등록된 문항만 사용한다.
   /// 해설은 풀기 전에 보이는 「한글 뜻」 칸에 넣지 않는다. 지문만 문장 칸에 둔다.
   static List<SocialQuestion> socialItemsFor(String stageId) {
+    // 중등 사회①·② 단원(`ms1-01` …): 5지선다를 4지선다로 줄인 문항(보기 중복 없음·정답 검증).
+    if (RevisedSocial3F.owns(stageId)) return RevisedSocial3F.itemsFor(stageId);
     final unit = socialIntegratedById(stageId);
     if (unit == null) return const [];
     final seen = <String>{};
@@ -403,6 +412,13 @@ class DuelQuestionFactory {
   ];
 
   static List<SciencePredictItem> scienceItemsFor(String stageId) {
+    // 중등 과학 학습소(새 23단원) 단원: 개념대화 · 분류 · 심화 글 문항.
+    if (RevisedScience3F.owns(stageId)) {
+      return [
+        for (final item in RevisedScience3F.itemsFor(stageId))
+          if (usablePredict(item)) item,
+      ];
+    }
     var items = const <SciencePredictItem>[];
     try {
       items = PhysicsCurriculumPractice.forLevelId(stageId);
@@ -447,7 +463,9 @@ class DuelQuestionFactory {
     for (final item in items)
       DuelQuestion(
         id: item.id,
-        prompt: item.question,
+        prompt: item.choices.first.startsWith('O ·')
+            ? '다음 문장의 옳고 그름을 판단하세요.\n${item.question}'
+            : item.question,
         sentence: '',
         options: item.choices,
         correctIndex: item.correctIndex,

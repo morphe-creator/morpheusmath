@@ -294,8 +294,8 @@ void main() {
           expect(problem.explanation, isNot(contains('심화')), reason: problem.question);
           expect(problem.explanation, isNot(contains('연습')), reason: problem.question);
           final options = _options(problem);
-          expect(options, hasLength(4), reason: problem.question);
-          expect(options.toSet(), hasLength(4), reason: problem.question);
+          expect(options, hasLength(5), reason: problem.question);
+          expect(options.toSet(), hasLength(5), reason: problem.question);
           final found = _recompute(id, problem.question);
           expect(options.where((option) => option == found.answer), hasLength(1), reason: problem.question);
           expect(_selected(problem), found.answer, reason: problem.question);
@@ -343,8 +343,8 @@ void main() {
       expect(problems, hasLength(80), reason: id);
       for (final problem in problems) {
         final options = _options(problem);
-        expect(options, hasLength(4), reason: problem.question);
-        expect(options.toSet(), hasLength(4), reason: problem.question);
+        expect(options, hasLength(5), reason: problem.question);
+        expect(options.toSet(), hasLength(5), reason: problem.question);
         final found = _recompute(id, problem.question);
         expect(options.where((option) => option == found.answer), hasLength(1), reason: problem.question);
         expect(_selected(problem), found.answer, reason: problem.question);
@@ -360,8 +360,8 @@ void main() {
     var sawRightRadius = false;
     for (final problem in together) {
       final options = _options(problem);
-      expect(options, hasLength(4), reason: problem.question);
-      expect(options.toSet(), hasLength(4), reason: problem.question);
+      expect(options, hasLength(5), reason: problem.question);
+      expect(options.toSet(), hasLength(5), reason: problem.question);
       final found = _recompute('M-GEO-81', problem.question);
       expect(_selected(problem), found.answer, reason: problem.question);
       if (problem.question.contains('두 변이 7, 24이고 빗변이 25')) {

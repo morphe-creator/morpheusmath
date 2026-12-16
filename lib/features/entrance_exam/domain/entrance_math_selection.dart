@@ -276,6 +276,10 @@ class EntranceMathSessionItem {
     this.fractionShading,
     this.correct,
     this.userAnswer,
+    this.newLabGrade,
+    this.newLabStageId,
+    this.newLabSeed,
+    this.newLabIndex,
   });
 
   final String levelId;
@@ -294,6 +298,23 @@ class EntranceMathSessionItem {
   final FractionShadingVisual? fractionShading;
   final bool? correct;
   final String? userAnswer;
+
+  /// 새 학습소(`elem_courses`) 문항이면 학년 번호(1~9). 기존 math_training 문항은 null.
+  final int? newLabGrade;
+
+  /// 새 학습소 연습 단계 id. 이 단계 생성기로 같은 문항(그림 포함)을 다시 만든다.
+  final String? newLabStageId;
+
+  /// 문항을 만든 씨앗과 생성기 번호(0~9).
+  final int? newLabSeed;
+  final int? newLabIndex;
+
+  /// 새 학습소 문항인지(그림은 저장하지 않고 단계 · 씨앗으로 다시 만든다).
+  bool get isNewLab =>
+      newLabGrade != null &&
+      newLabStageId != null &&
+      newLabSeed != null &&
+      newLabIndex != null;
 
   MathProblem toProblem() => MathProblem(
     question: normalizeEntranceMathTerminology(question),
@@ -329,6 +350,10 @@ class EntranceMathSessionItem {
       fractionShading: fractionShading,
       correct: correct,
       userAnswer: userAnswer,
+      newLabGrade: newLabGrade,
+      newLabStageId: newLabStageId,
+      newLabSeed: newLabSeed,
+      newLabIndex: newLabIndex,
     );
   }
 
@@ -354,6 +379,12 @@ class EntranceMathSessionItem {
       },
     if (correct != null) 'correct': correct,
     if (userAnswer != null) 'userAnswer': userAnswer,
+    if (isNewLab) ...{
+      'newLabGrade': newLabGrade,
+      'newLabStageId': newLabStageId,
+      'newLabSeed': newLabSeed,
+      'newLabIndex': newLabIndex,
+    },
   };
 
   /// 알 수 없는 레벨 ID도 그대로 읽는다. 필수 문자열이 없으면 null.
@@ -406,6 +437,10 @@ class EntranceMathSessionItem {
       fractionShading: fractionShading,
       correct: raw['correct'] is bool ? raw['correct'] as bool : null,
       userAnswer: str(raw['userAnswer']),
+      newLabGrade: raw['newLabGrade'] is int ? raw['newLabGrade'] as int : null,
+      newLabStageId: str(raw['newLabStageId']),
+      newLabSeed: raw['newLabSeed'] is int ? raw['newLabSeed'] as int : null,
+      newLabIndex: raw['newLabIndex'] is int ? raw['newLabIndex'] as int : null,
     );
   }
 }
@@ -502,9 +537,11 @@ EntranceSubjectResult scoreEntranceMathPaper({
 }) {
   final answered = [
     for (final i in items)
-      if (i.correct != null) i,
+      if (i.correct != null &&
+          (i.userAnswer == null || i.userAnswer!.trim().isNotEmpty))
+        i,
   ];
-  final total = answered.isEmpty ? items.length : answered.length;
+  final total = answered.length;
   final correct = answered.where((i) => i.correct == true).length;
   final score = entranceScore100(onLevelCorrect: correct, onLevelTotal: total);
   final verdict = judgeEntranceVerdict(
@@ -516,7 +553,7 @@ EntranceSubjectResult scoreEntranceMathPaper({
     verdict: verdict,
   );
   final itemScores = [
-    for (final i in items)
+    for (final i in answered)
       EntranceMathItemScore(
         levelId: i.levelId,
         correct: i.correct == true,
@@ -537,12 +574,13 @@ EntranceSubjectResult scoreEntranceMathPaper({
     score: score,
     verdict: verdict,
     areas: [
-      EntranceAreaResult(
-        area: EntranceArea.mathCore,
-        correct: correct,
-        total: total,
-        verdict: verdict,
-      ),
+      if (answered.isNotEmpty)
+        EntranceAreaResult(
+          area: EntranceArea.mathCore,
+          correct: correct,
+          total: total,
+          verdict: verdict,
+        ),
     ],
     startStep: startStep,
     completedAt: completedAt ?? DateTime.now(),
@@ -554,9 +592,11 @@ EntranceSubjectResult scoreEntranceMathPaper({
 int entranceMathPromotionScore(List<EntranceMathSessionItem> items) {
   final answered = [
     for (final i in items)
-      if (i.correct != null) i,
+      if (i.correct != null &&
+          (i.userAnswer == null || i.userAnswer!.trim().isNotEmpty))
+        i,
   ];
-  final total = answered.isEmpty ? items.length : answered.length;
+  final total = answered.length;
   final correct = answered.where((i) => i.correct == true).length;
   return entranceScore100(onLevelCorrect: correct, onLevelTotal: total);
 }

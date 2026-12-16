@@ -44,7 +44,8 @@ class ElemPageSpec {
 
   bool matches(String raw) {
     final v = raw.trim().toLowerCase();
-    return v == key || v == label || aliases.any((a) => a.toLowerCase() == v);
+    // 키에 대문자가 있는 형식(choiceFigure · inputFigure)도 찾도록 양쪽을 소문자로 비교한다.
+    return v == key.toLowerCase() || v == label.toLowerCase() || aliases.any((a) => a.toLowerCase() == v);
   }
 }
 
@@ -55,6 +56,7 @@ abstract final class ElemPageTypes {
   static const String infographic = 'infographic';
   static const String compare = 'compare';
   static const String supplement = 'supplement';
+  static const String aiLab = 'aiLab';
 
   static const String choice = 'choice';
   static const String choiceFigure = 'choiceFigure';
@@ -109,6 +111,14 @@ abstract final class ElemPageTypes {
       summary: '본편 개념 옆에 붙는 보충 페이지. 본편 Step과는 따로, 보충 단추로 연다.',
       aliases: ['보충', '보강'],
       fieldTags: {'붙임': 'afterStep'},
+    ),
+    ElemPageSpec(
+      key: aiLab,
+      label: 'AI 실험',
+      summary: '고3 인공지능 수학 체험 페이지. 왼쪽 실험판(픽셀 그리기 · 스팸 필터 · 경사하강법), 오른쪽 호롱 대화. `AI실험:` 줄로 실험을 고른다.',
+      aliases: ['AI실험', '실험실', 'ai체험'],
+      fieldTags: {'AI실험': 'lab'},
+      requiredFields: ['lab'],
     ),
     ElemPageSpec(
       key: choice,

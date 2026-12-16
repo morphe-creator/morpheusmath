@@ -9,8 +9,6 @@ import 'package:morpheusmath/features/social/domain/homework_models.dart';
 /// 시각 받아올림·문장제·개념 설명·방정식·비와 비율·10단 이상 구구단은 넣지 않는다.
 abstract final class DuelOnlineBands {
   static const foundation = <String>[
-    'add_01',
-    'add_02',
     'add_04',
     'add_05',
     'add_06',

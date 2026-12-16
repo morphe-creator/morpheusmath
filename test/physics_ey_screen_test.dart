@@ -13,6 +13,7 @@ import 'package:morpheusmath/core/theme/app_theme.dart';
 import 'package:morpheusmath/features/math_training/data/gamification_repository.dart';
 import 'package:morpheusmath/features/science/data/mech_energy/mech_energy_catalog.dart';
 import 'package:morpheusmath/features/science/presentation/mech_energy/ey_chrome.dart';
+import 'package:morpheusmath/features/science/presentation/mech_energy/ey_math_text.dart';
 import 'package:morpheusmath/features/science/presentation/mech_energy/ey_quiz_view.dart';
 import 'package:morpheusmath/features/science/presentation/mech_energy/ey_topic_screen.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -41,7 +42,9 @@ Future<void> _loadKoreanFont() async {
     if (icons.existsSync()) {
       final iconBytes = Uint8List.fromList(icons.readAsBytesSync());
       final iconLoader = FontLoader('MaterialIcons');
-      iconLoader.addFont(Future<ByteData>.value(ByteData.sublistView(iconBytes)));
+      iconLoader.addFont(
+        Future<ByteData>.value(ByteData.sublistView(iconBytes)),
+      );
       await iconLoader.load();
     }
   }
@@ -85,8 +88,7 @@ Future<void> _pump(WidgetTester tester, Widget child, {int yellow = 0}) async {
           debugShowCheckedModeBanner: false,
           theme: AppTheme.dark,
           // 대화상자(그림 팝업)까지 찍히도록 Navigator 바깥을 감싼다.
-          builder: (context, nav) =>
-              RepaintBoundary(key: _shotKey, child: nav),
+          builder: (context, nav) => RepaintBoundary(key: _shotKey, child: nav),
           home: child,
         ),
       ),
@@ -112,32 +114,51 @@ Future<void> _shot(WidgetTester tester, String name) async {
   expect(file.lengthSync(), greaterThan(1000));
 }
 
+Future<void> _page(WidgetTester tester, int index) async {
+  final chip = find.byKey(ValueKey('ey-page-$index'));
+  await tester.ensureVisible(chip);
+  await tester.tap(chip);
+  await tester.pump();
+}
+
+Future<void> _nextScene(WidgetTester tester) async {
+  await tester.tap(find.byKey(const ValueKey('ey-next')));
+  await tester.pump();
+}
+
 void main() {
   setUpAll(_loadKoreanFont);
 
-  testWidgets('개념: 왼쪽 요점, 오른쪽 학생–선생님 문답, 그림은 버튼으로만', (
-    tester,
-  ) async {
+  testWidgets('개념: 한 장면씩 호롱이 대화와 왼쪽 도형이 나타난다', (tester) async {
     await _pump(tester, const EyTopicScreen(levelId: 'P-EY-01A-T'));
     expect(find.byKey(const ValueKey('ey-points')), findsOneWidget);
     expect(find.byKey(const ValueKey('ey-dialogue')), findsOneWidget);
     final left = tester.getRect(find.byKey(const ValueKey('ey-points')));
     final right = tester.getRect(find.byKey(const ValueKey('ey-dialogue')));
     expect(left.right, lessThan(right.left));
-    expect(find.text('핵심'), findsOneWidget);
-    expect(find.text('왜 그럴까?'), findsOneWidget);
-    expect(find.text('학생'), findsWidgets);
-    expect(find.text('선생님'), findsWidgets);
+    expect(find.text('학생'), findsOneWidget);
+    expect(find.text('호롱이'), findsNothing);
+    expect(find.byKey(const ValueKey('ey-dialogue-turn-1')), findsNothing);
     expect(find.byType(Image), findsNothing);
-    expect(find.text('도형 보기'), findsWidgets);
+    await _nextScene(tester);
+    expect(find.text('호롱이'), findsOneWidget);
+    expect(find.byKey(const ValueKey('ey-dialogue-turn-1')), findsOneWidget);
+    expect(find.byKey(const ValueKey('ey-dialogue-turn-2')), findsNothing);
+    await _nextScene(tester);
+    final inline = find.byKey(const ValueKey('ey-lesson-figure-E0'));
+    expect(inline, findsOneWidget);
+    expect(tester.getRect(inline).right, lessThan(right.left));
+    expect(find.text('도형 보기'), findsOneWidget);
+    await tester.tap(find.byKey(const ValueKey('ey-prev')));
+    await tester.pump();
+    expect(inline, findsNothing);
+    await _nextScene(tester);
+    expect(inline, findsOneWidget);
     expect(tester.takeException(), isNull);
     await _shot(tester, 'ey_01A_p1_concept');
 
     // 평행사변형 쪽(5번째)으로 이동: 수식(근호·첨자)이 조판된다.
-    for (var i = 0; i < 4; i++) {
-      await tester.tap(find.byKey(const ValueKey('ey-next')));
-      await tester.pump();
-    }
+    await _page(tester, 4);
     expect(find.textContaining('평행사변형'), findsWidgets);
     expect(tester.takeException(), isNull);
     await _shot(tester, 'ey_01A_p5_parallelogram');
@@ -153,10 +174,10 @@ void main() {
       await _pump(tester, EyTopicScreen(levelId: '${u.topicId}-T'));
       for (var i = 0; i < u.sections.length; i++) {
         expect(tester.takeException(), isNull, reason: '${u.topicId} $i');
-        if (i < u.sections.length - 1) {
-          await tester.tap(find.byKey(const ValueKey('ey-next')));
-          await tester.pump();
-        }
+        if (i < u.sections.length - 1) await _page(tester, i + 1);
+      }
+      for (var scene = 1; scene < u.sections.last.turns.length; scene++) {
+        await _nextScene(tester);
       }
       expect(find.byKey(const ValueKey('ey-start-quiz')), findsOneWidget);
     }
@@ -164,10 +185,12 @@ void main() {
 
   testWidgets('그림 팝업과 다른 단원 화면 캡처', (tester) async {
     await _pump(tester, const EyTopicScreen(levelId: 'P-EY-02A-T'));
-    for (var i = 0; i < 4; i++) {
-      await tester.tap(find.byKey(const ValueKey('ey-next')));
-      await tester.pump();
+    await _page(tester, 4);
+    final inline = find.byKey(const ValueKey('ey-lesson-figure-E4'));
+    for (var i = 0; i < 20 && inline.evaluate().isEmpty; i++) {
+      await _nextScene(tester);
     }
+    expect(inline, findsOneWidget);
     await _shot(tester, 'ey_02A_p5_range');
     final unit = MechEnergyCatalog.unitFor('P-EY-02A-T')!;
     final fig = unit.figures['E4']!;
@@ -175,8 +198,12 @@ void main() {
     await tester.runAsync(() => precacheImage(AssetImage(fig.asset), ctx));
     await tester.tap(find.byKey(const ValueKey('ey-figure-E4')));
     await tester.pumpAndSettle();
-    expect(find.byType(Image), findsOneWidget);
+    expect(find.byType(Dialog), findsOneWidget);
     await _shot(tester, 'ey_02A_figure_popup');
+    await tester.tap(find.text('닫기'));
+    await tester.pumpAndSettle();
+    expect(inline, findsOneWidget);
+    expect(find.byKey(const ValueKey('ey-section-4')), findsOneWidget);
   });
 
   testWidgets('개념 문제·연습 문제 화면(보기·해설·도형 보기)', (tester) async {
@@ -212,25 +239,81 @@ void main() {
     await _shot(tester, 'ey_01B_practice_answered');
   });
 
+  testWidgets('답을 확인하기 전 오른쪽 칸은 필기판이고 확인 뒤 해설로 바뀐다', (tester) async {
+    final unit = MechEnergyCatalog.unitFor('P-EY-01A-T')!;
+    final item = unit.conceptItems.first;
+
+    Widget quiz({required bool answered}) => Theme(
+      data: EyChrome.theme(AppTheme.dark),
+      child: Scaffold(
+        backgroundColor: EyChrome.paper,
+        body: Padding(
+          padding: const EdgeInsets.fromLTRB(12, 12, 12, 10),
+          child: EyQuizView(
+            unit: unit,
+            item: item,
+            index: 0,
+            total: unit.conceptItems.length,
+            selected: item.correctIndex,
+            answered: answered,
+            onSelect: (_) {},
+            onPrimary: () {},
+            onPrev: null,
+          ),
+        ),
+      ),
+    );
+
+    await _pump(tester, quiz(answered: false));
+    expect(find.byKey(const ValueKey('ey-scratch-canvas')), findsOneWidget);
+    expect(find.byKey(const ValueKey('ey-scratch-pen')), findsOneWidget);
+    expect(find.byKey(const ValueKey('ey-scratch-eraser')), findsOneWidget);
+    expect(find.byKey(const ValueKey('ey-scratch-undo')), findsOneWidget);
+    expect(find.byKey(const ValueKey('ey-scratch-clear')), findsOneWidget);
+    await tester.drag(
+      find.byKey(const ValueKey('ey-scratch-canvas')),
+      const Offset(80, 35),
+    );
+    await tester.pump();
+    await tester.tap(find.byKey(const ValueKey('ey-scratch-undo')));
+    await tester.pump();
+    expect(tester.takeException(), isNull);
+
+    await _pump(tester, quiz(answered: true));
+    expect(find.byKey(const ValueKey('ey-scratch-canvas')), findsNothing);
+    expect(find.text('해설'), findsOneWidget);
+    expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('긴 근호·분수 해설은 좁은 폭에서도 넘치지 않는다', (tester) async {
+    await _pump(
+      tester,
+      const Scaffold(
+        body: Align(
+          alignment: Alignment.topLeft,
+          child: SizedBox(
+            width: 150,
+            child: EyMathText(
+              r'수평 성분은 F_{x}=F cosθ=20×\frac{\sqrt{3}}{2}=10\sqrt{3} N이다. R=\sqrt{F_{1}^{2}+F_{2}^{2}+2F_{1}F_{2} cosθ}',
+              style: TextStyle(fontSize: 15, height: 1.5),
+            ),
+          ),
+        ),
+      ),
+    );
+    expect(tester.takeException(), isNull);
+  });
+
   testWidgets('3A~6 개념 쪽 캡처(10쪽짜리 6단원 포함)', (tester) async {
     await _pump(tester, const EyTopicScreen(levelId: 'P-EY-03A-T'));
-    for (var i = 0; i < 3; i++) {
-      await tester.tap(find.byKey(const ValueKey('ey-next')));
-      await tester.pump();
-    }
+    await _page(tester, 3);
     expect(tester.takeException(), isNull);
     await _shot(tester, 'ey_03A_p4_centripetal');
     await _pump(tester, const EyTopicScreen(levelId: 'P-EY-05-T'));
-    for (var i = 0; i < 3; i++) {
-      await tester.tap(find.byKey(const ValueKey('ey-next')));
-      await tester.pump();
-    }
+    await _page(tester, 3);
     await _shot(tester, 'ey_05_p4_escape');
     await _pump(tester, const EyTopicScreen(levelId: 'P-EY-06-T'));
-    for (var i = 0; i < 5; i++) {
-      await tester.tap(find.byKey(const ValueKey('ey-next')));
-      await tester.pump();
-    }
+    await _page(tester, 5);
     expect(find.text('10'), findsWidgets);
     expect(tester.takeException(), isNull);
     await _shot(tester, 'ey_06_p6_equivalence');
@@ -239,10 +322,7 @@ void main() {
   testWidgets('대단원 Ⅱ·Ⅲ 개념 쪽 캡처', (tester) async {
     Future<void> openAt(String id, int page, String name) async {
       await _pump(tester, EyTopicScreen(levelId: id));
-      for (var i = 0; i < page; i++) {
-        await tester.tap(find.byKey(const ValueKey('ey-next')));
-        await tester.pump();
-      }
+      await _page(tester, page);
       expect(tester.takeException(), isNull, reason: id);
       await _shot(tester, name);
     }
@@ -254,11 +334,7 @@ void main() {
   });
 
   testWidgets('통합 모의: 노랑별 10개(20문항) 확인 뒤 20문항을 푼다', (tester) async {
-    await _pump(
-      tester,
-      const EyTopicScreen(levelId: 'P-EY-I-M1'),
-      yellow: 12,
-    );
+    await _pump(tester, const EyTopicScreen(levelId: 'P-EY-I-M1'), yellow: 12);
     await tester.pump(const Duration(milliseconds: 800));
     expect(find.textContaining('10개 사용'), findsWidgets);
     await tester.tap(find.textContaining('10개 사용').last);
@@ -277,12 +353,25 @@ void main() {
     await tester.pump(const Duration(seconds: 1));
   });
 
+  testWidgets('좁은 세로 화면에서 도형과 대화가 위아래로 배치된다', (tester) async {
+    await _pump(tester, const EyTopicScreen(levelId: 'P-EY-01A-T'));
+    await tester.binding.setSurfaceSize(const Size(320, 560));
+    await tester.pump();
+    await _nextScene(tester);
+    await _nextScene(tester);
+    final points = tester.getRect(find.byKey(const ValueKey('ey-points')));
+    final dialogue = tester.getRect(find.byKey(const ValueKey('ey-dialogue')));
+    expect(points.bottom, lessThan(dialogue.top));
+    expect(find.byKey(const ValueKey('ey-lesson-figure-E0')), findsOneWidget);
+    expect(tester.takeException(), isNull);
+  });
+
   testWidgets('개념 문제로 넘어가 풀고 결과까지 간다', (tester) async {
     await _pump(tester, const EyTopicScreen(levelId: 'P-EY-02B-T'));
     final unit = MechEnergyCatalog.unitFor('P-EY-02B-T')!;
-    for (var i = 0; i < unit.sections.length - 1; i++) {
-      await tester.tap(find.byKey(const ValueKey('ey-next')));
-      await tester.pump();
+    await _page(tester, unit.sections.length - 1);
+    for (var i = 1; i < unit.sections.last.turns.length; i++) {
+      await _nextScene(tester);
     }
     await tester.tap(find.byKey(const ValueKey('ey-start-quiz')));
     await tester.pump();

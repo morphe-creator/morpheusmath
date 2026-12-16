@@ -1,0 +1,12 @@
+4 R 2 long 이동하는 칼슘 이온과 염화 이온
+CHEM22-04 OX {'O': 6, 'X': 6} 자료 4·실전1 5·실전2 5 개별 반응 70 정답 위치 {1: 3, 2: 3, 3: 2, 4: 3, 5: 3} 최장 정답 1/14
+5 P 5 long X 결합의 쌍극자 모멘트 실측값
+5 R 3 long P–Q의 실제 쌍극자 모멘트 크기
+CHEM22-05 OX {'O': 6, 'X': 6} 자료 4·실전1 5·실전2 5 개별 반응 70 정답 위치 {1: 3, 2: 3, 3: 3, 4: 2, 5: 3} 최장 정답 2/14
+6 P 1 long 평면 삼각형
+CHEM22-06 OX {'O': 6, 'X': 6} 자료 4·실전1 5·실전2 5 개별 반응 70 정답 위치 {1: 3, 2: 3, 3: 3, 4: 3, 5: 2} 최장 정답 1/14
+7 D 4 long 결합은 극성, 전체는 무극성
+7 R 4 long 수소와 반응해 W 생성
+CHEM22-07 OX {'O': 6, 'X': 6} 자료 4·실전1 5·실전2 5 개별 반응 70 정답 위치 {1: 2, 2: 3, 3: 3, 4: 3, 5: 3} 최장 정답 2/14
+PASS 5 molecules; projection rotation; hiding lone pairs preserves atom count; all 5 labels
+PASS SVG 8 files parsed and rendered at 960×960 with Inkscape; output WebP dimensions validated; raster contact sheet manually inspected for Korean glyphs/labels.

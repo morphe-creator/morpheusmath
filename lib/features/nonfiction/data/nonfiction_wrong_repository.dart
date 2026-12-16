@@ -21,6 +21,7 @@ class NonfictionWrongRecord {
     required this.explanation,
     required this.savedAtMs,
     this.displayOrder = const [],
+    this.correctStreak = 0,
   });
 
   final String unitId;
@@ -36,6 +37,7 @@ class NonfictionWrongRecord {
   /// 틀렸을 때 화면에 보였던 보기 순서(`[화면 칸] = 원고 보기 번호`).
   /// 예전 기록에는 없으니 비어 있으면 원고 순서로 본다.
   final List<int> displayOrder;
+  final int correctStreak;
 
   String get key => '$unitId|$layer|$questionNo';
 
@@ -49,6 +51,7 @@ class NonfictionWrongRecord {
     'pickedIndex': pickedIndex,
     'explanation': explanation,
     'savedAtMs': savedAtMs,
+    'correctStreak': correctStreak,
     if (displayOrder.isNotEmpty) 'displayOrder': displayOrder,
   };
 
@@ -66,6 +69,7 @@ class NonfictionWrongRecord {
       pickedIndex: (json['pickedIndex'] as num?)?.toInt() ?? 0,
       explanation: json['explanation'] as String? ?? '',
       savedAtMs: (json['savedAtMs'] as num?)?.toInt() ?? 0,
+      correctStreak: (json['correctStreak'] as num?)?.toInt() ?? 0,
       displayOrder: [
         for (final item in json['displayOrder'] as List? ?? const [])
           if (item is num) item.toInt(),
@@ -77,6 +81,7 @@ class NonfictionWrongRecord {
     int? pickedIndex,
     int? savedAtMs,
     List<int>? displayOrder,
+    int? correctStreak,
   }) {
     return NonfictionWrongRecord(
       unitId: unitId,
@@ -89,6 +94,7 @@ class NonfictionWrongRecord {
       explanation: explanation,
       savedAtMs: savedAtMs ?? this.savedAtMs,
       displayOrder: displayOrder ?? this.displayOrder,
+      correctStreak: correctStreak ?? this.correctStreak,
     );
   }
 }
@@ -179,15 +185,10 @@ class NonfictionWrongRepository {
     if (captured.isEmpty) return;
     final repo = NonfictionWrongRepository(prefs);
     final current = [...repo.load()];
-    final seen = {for (final record in current) record.key};
-    var changed = false;
     for (final record in captured) {
-      if (seen.contains(record.key)) continue;
-      current.add(record);
-      seen.add(record.key);
-      changed = true;
+      current.removeWhere((entry) => entry.key == record.key);
+      current.add(record.copyWith(correctStreak: 0));
     }
-    if (!changed) return;
     await repo._write(current);
     onChanged();
   }
@@ -199,7 +200,7 @@ class NonfictionWrongRepository {
     ]);
   }
 
-  /// 다시 풀기에서 맞은 문항은 빼고, 아직 틀린 문항은 고른 답을 갱신한다.
+  /// 다시 풀기에서 연속 3회 맞으면 빠지고, 다시 틀리면 0회부터 시작한다.
   Future<void> applyRetry({
     required Set<String> correctKeys,
     required Map<String, int> stillWrongPicked,
@@ -208,13 +209,19 @@ class NonfictionWrongRepository {
     final now = DateTime.now().millisecondsSinceEpoch;
     final next = <NonfictionWrongRecord>[];
     for (final record in load()) {
-      if (correctKeys.contains(record.key)) continue;
+      if (correctKeys.contains(record.key)) {
+        if (record.correctStreak < 2) {
+          next.add(record.copyWith(correctStreak: record.correctStreak + 1));
+        }
+        continue;
+      }
       final picked = stillWrongPicked[record.key];
       next.add(
         picked == null
             ? record
             : record.copyWith(
                 pickedIndex: picked,
+                correctStreak: 0,
                 savedAtMs: now,
                 displayOrder: stillWrongOrder[record.key],
               ),

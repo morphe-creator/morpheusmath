@@ -1,0 +1,15 @@
+{
+  "unit": "CHEM22-12",
+  "concept": {
+    "step": 5,
+    "path": "CHEM22-12_concept.svg",
+    "alt": "수용액의 pH를 25 ℃에서 측정. 최종 부피 배율 1, 10, 100의 pH는 각각 2, 3, 4. 가로축은 로그 눈금이다."
+  },
+  "assessment": {
+    "S1": {
+      "path": "CHEM22-12_data.svg",
+      "alt": "25 ℃. 같은 강산 원액을 희석했다. X축은 원액 대비 최종 용액 부피 배율(1, 10, 100)로 로그 눈금, Y축은 측정 pH. 점은 (1,3), (10,4), (100,5)이다.",
+      "mode": "graph_visible_alt_accessible_only"
+    }
+  }
+}

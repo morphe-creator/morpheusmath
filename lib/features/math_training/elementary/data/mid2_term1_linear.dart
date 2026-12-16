@@ -110,12 +110,13 @@ String _fn(int n, int d, int c) {
 }
 
 /// 서로 다른 보기 만들기: 정답과 같거나 겹치는 오답은 버린다. 둘이 안 되면 null.
-List<String>? _wrongs(String ans, Iterable<String> cands, {int need = 2}) {
+List<String>? _wrongs(String ans, Iterable<String> cands, {int need = 4}) {
   final out = <String>[];
   for (final c in cands) {
     if (c != ans && !out.contains(c)) out.add(c);
   }
-  return out.length >= need ? out.take(need).toList() : null;
+  if (out.isEmpty) return null;
+  return out.take(need).toList();
 }
 
 /// 해가 하나뿐인 연립방정식의 계수 (a, b, c, d): ax + by, cx + dy (|계수| ≤ [hi]).
@@ -156,7 +157,7 @@ final ElemTree _m2Sys1 = manuscriptTree(
               '${_lin2(a, b, 0)} = ${_lin(a, d)}',
             ]..shuffle(r));
             if (w == null) continue;
-            return choiceQ(r, '다음 중 미지수가 2개인 일차방정식은?', ans, w,
+            return midChoiceQ(r, '다음 중 미지수가 2개인 일차방정식은?', ans, w,
                 '등식이면서, 정리했을 때 x와 y가 모두 남고 차수가 1인 것이에요. 정답은 $ans');
           }
         case 1:
@@ -180,7 +181,7 @@ final ElemTree _m2Sys1 = manuscriptTree(
             final cands = [(y, x), (x + 1, y), (x, y + 1), (-x, y), (x, -y)].where((p) => !on(p)).map((p) => _pt(p.$1, p.$2));
             final w = _wrongs(_pt(x, y), cands);
             if (w == null) continue;
-            return choiceQ(r, '다음 중 일차방정식 $e의 해인 순서쌍 (x, y)는?', _pt(x, y), w,
+            return midChoiceQ(r, '다음 중 일차방정식 $e의 해인 순서쌍 (x, y)는?', _pt(x, y), w,
                 'x = ${midMn(x)}, y = ${midMn(y)}${_eul(midMn(y))} 넣으면 좌변이 ${midMn(c)}${_ga(midMn(c))} 되어 참이에요.');
           }
         default:
@@ -208,7 +209,7 @@ final ElemTree _m2Sys1 = manuscriptTree(
             final cands = [...only1.take(1), ...only2.take(1), (y, x), (x + 1, y - 1)].where((p) => !(on1(p) && on2(p))).map((p) => _pt(p.$1, p.$2));
             final w = _wrongs(_pt(x, y), cands);
             if (w == null) continue;
-            return choiceQ(r, '다음 중 연립방정식 ${_sys(e1, e2)}의 해인 순서쌍 (x, y)는?', _pt(x, y), w,
+            return midChoiceQ(r, '다음 중 연립방정식 ${_sys(e1, e2)}의 해인 순서쌍 (x, y)는?', _pt(x, y), w,
                 '두 일차방정식을 모두 참이 되게 하는 순서쌍이 해예요. 한 식만 맞으면 해가 아니에요. 정답은 ${_pt(x, y)}');
           }
         case 1:
@@ -279,7 +280,7 @@ final ElemTree _m2Sys2 = manuscriptTree(
             final w = _wrongs(ans, [_solXY(y, x), _solXY(-x, y), _solXY(x, -y), _solXY(x + 1, y)]..shuffle(r));
             if (w == null) continue;
             final e2 = _eq(c, d, c * x + d * y);
-            return choiceQ(r, '연립방정식 ${_sys(_eq(a, b, a * x + b * y), e2)}의 해는?', ans, w,
+            return midChoiceQ(r, '연립방정식 ${_sys(_eq(a, b, a * x + b * y), e2)}의 해는?', ans, w,
                 '가감법이나 대입법으로 풀면 $ans. 두 식에 넣어 확인해요.');
           }
       }
@@ -373,9 +374,9 @@ final ElemTree _m2Sys3 = manuscriptTree(
           final x = rnd(r, 2, 8), y = rnd(r, 2, 8);
           final n = x + y, t = p * x + q * y;
           final ans = 'x + y = $n, ${p}x + ${q}y = $t';
-          final w = ['x + y = $t, ${p}x + ${q}y = $n', 'x + y = $n, ${q}x + ${p}y = $t', 'x − y = $n, ${p}x + ${q}y = $t']..shuffle(r);
-          return choiceQ(r, '한 자루에 $p원인 볼펜과 한 자루에 $q원인 연필을 합하여 $n자루 샀더니 $t원이었어요. 볼펜을 x자루, 연필을 y자루라 할 때, 이것을 연립방정식으로 나타내면?',
-              ans, w.take(2), '개수의 합으로 한 식, 금액의 합으로 한 식을 세워요: $ans');
+          final w = ['x + y = $t, ${p}x + ${q}y = $n', 'x + y = $n, ${q}x + ${p}y = $t', 'x − y = $n, ${p}x + ${q}y = $t', '${p}x + ${q}y = $t']..shuffle(r);
+          return midChoiceQ(r, '한 자루에 $p원인 볼펜과 한 자루에 $q원인 연필을 합하여 $n자루 샀더니 $t원이었어요. 볼펜을 x자루, 연필을 y자루라 할 때, 이것을 연립방정식으로 나타내면?',
+              ans, w, '개수의 합으로 한 식, 금액의 합으로 한 식을 세워요: $ans');
       }
     }),
     stage('중2-연립-03', 'compute2', _c, '나이 · 거리 · 자릿수 · 점수', 26, 'M2-SYS-03-C2', (r, i) {
@@ -534,7 +535,7 @@ final ElemTree _m2Lin1 = manuscriptTree(
         case 0:
           final f = _functionPhrases(r)..shuffle(r);
           final ans = _pick(r, _notFunctionPhrases);
-          return choiceQ(r, '다음 중 y가 x의 함수가 아닌 것은?', ans, f.take(2),
+          return midChoiceQ(r, '다음 중 y가 x의 함수가 아닌 것은?', ans, f.take(4),
               '$ans${_eul(ans)} 보면 x의 값 하나에 y의 값이 여러 개이거나 없을 때가 있어요. 그래서 함수가 아니에요.');
         case 1:
           if (r.nextInt(3) == 0) {
@@ -569,7 +570,7 @@ final ElemTree _m2Lin1 = manuscriptTree(
               'y = ${midMn(c)}',
             ]..shuffle(r));
             if (w == null) continue;
-            return choiceQ(r, '다음 중 y가 x에 대한 일차함수인 것은?', ans, w,
+            return midChoiceQ(r, '다음 중 y가 x에 대한 일차함수인 것은?', ans, w,
                 '식을 정리했을 때 y = (x에 대한 일차식) 꼴이면 일차함수예요.${trick ? ' x(x ${c < 0 ? '+' : '−'} ${c.abs()}) − x^{2}을 정리하면 ${_term(-c, 'x')}이에요.' : ''}');
           }
       }
@@ -584,7 +585,7 @@ final ElemTree _m2Lin1 = manuscriptTree(
             final ans = 'y = ${_lin(a, b + m)}';
             final w = _wrongs(ans, ['y = ${_lin(a, b - m)}', if (a + m != 0) 'y = ${_lin(a + m, b)}', 'y = ${_lin(-a, b + m)}']..shuffle(r));
             if (w == null) continue;
-            return choiceQ(r, '일차함수 $base의 그래프를 y축의 방향으로 ${midMn(m)}만큼 평행이동한 그래프의 식은?', ans, w,
+            return midChoiceQ(r, '일차함수 $base의 그래프를 y축의 방향으로 ${midMn(m)}만큼 평행이동한 그래프의 식은?', ans, w,
                 'y축의 방향으로 평행이동하면 기울기는 그대로이고 상수항에 ${midMn(m)}${_eul(midMn(m))} 더해요: $ans');
           }
         case 1:
@@ -603,7 +604,7 @@ final ElemTree _m2Lin1 = manuscriptTree(
             final cands = [(p, q + 1), (-p, q), (p + 1, q), (q, p), (p, -q)].where((t) => !on(t)).map((t) => _pt(t.$1, t.$2));
             final w = _wrongs(_pt(p, q), cands);
             if (w == null) continue;
-            return choiceQ(r, '다음 중 일차함수 y = ${_lin(a, b)}의 그래프 위에 있는 점은?', _pt(p, q), w,
+            return midChoiceQ(r, '다음 중 일차함수 y = ${_lin(a, b)}의 그래프 위에 있는 점은?', _pt(p, q), w,
                 'x 좌표를 식에 넣었을 때 y 좌표가 나오는 점이 그래프 위의 점이에요: x = ${midMn(p)}이면 y = ${midMn(q)}');
           }
       }
@@ -623,6 +624,15 @@ final ElemTree _m2Lin2 = manuscriptTree(
     stage('중2-일차함수-02', 'compute', _c, 'x절편 · y절편 · 증가량', 14, 'M2-LIN-02-C', (r, i) {
       switch (i % 4) {
         case 0:
+          if (i % 8 == 4) {
+            // x절편이 기약분수(분모 2~4)인 일차함수.
+            while (true) {
+              final a = _nz(r, 4, lo: 2), b = _nz(r, 9);
+              if (b % a == 0) continue;
+              return frQ('일차함수 ${_fn(a, 1, b)}의 그래프의 x절편은?', -b, a,
+                  'y = 0을 넣으면 0 = ${_lin(a, b)}, x = ${midFr(-b, a)}');
+            }
+          }
           final a = _nz(r, 4), x0 = _nz(r, 6);
           final b = -a * x0;
           return intQ('일차함수 ${_fn(a, 1, b)}의 그래프의 x절편은?', x0,
@@ -698,16 +708,28 @@ final ElemTree _m2Lin2 = manuscriptTree(
             }
 
             final ans = stmt(true);
-            final w = _wrongs(ans, [stmt(false), stmt(false), stmt(false), stmt(false)]);
+            final wr = <String>{
+              a > 0 ? '오른쪽 아래로 향하는 직선이에요.' : '오른쪽 위로 향하는 직선이에요.',
+              'y절편은 ${midMn(b == 0 ? 1 : -b)}${_yo(midMn(b == 0 ? 1 : -b))}.',
+              '점 ${_pt(0, b + (b >= 0 ? 1 : -1))}${_eul(midMn(b + (b >= 0 ? 1 : -1)))} 지나요.',
+              '일차함수 y = ${_lin(-a, b)}의 그래프와 평행해요.',
+              '기울기는 ${midMn(-a)}${_yo(midMn(-a))}.',
+            };
+            var guard = 0;
+            while (wr.length < 5 && guard++ < 40) {
+              wr.add(stmt(false));
+            }
+            wr.remove(ans);
+            final w = _wrongs(ans, wr);
             if (w == null) continue;
-            return choiceQ(r, '일차함수 $eq의 그래프에 대한 설명으로 옳은 것은?', ans, w,
+            return midChoiceQ(r, '일차함수 $eq의 그래프에 대한 설명으로 옳은 것은?', ans, w,
                 '기울기 ${midMn(a)}, y절편 ${midMn(b)}로 하나씩 확인해요. 옳은 것은 「$ans」');
           }
         default:
           final a = _nz(r, 4), b = _nz(r, 6);
           final miss = a > 0 ? (b > 0 ? 4 : 2) : (b > 0 ? 3 : 1);
-          final w = [for (var q = 1; q <= 4; q++) if (q != miss) '제$q사분면']..shuffle(r);
-          return choiceQ(r, '일차함수 y = ${_lin(a, b)}의 그래프가 지나지 않는 사분면은?', '제$miss사분면', w.take(2),
+          final w = [for (var q = 1; q <= 4; q++) if (q != miss) '제$q사분면', '없다']..shuffle(r);
+          return midChoiceQ(r, '일차함수 y = ${_lin(a, b)}의 그래프가 지나지 않는 사분면은?', '제$miss사분면', w,
               '기울기가 ${a > 0 ? '양수라 오른쪽 위로' : '음수라 오른쪽 아래로'} 향하고 y절편이 ${b > 0 ? '양수' : '음수'}예요. 그래서 제$miss사분면을 지나지 않아요.');
       }
     }),
@@ -722,6 +744,9 @@ List<String>? _fnWrongs(String ans, int n, int d, int b) => _wrongs(ans, [
       _fn(-n, d, b),
       if (d == 1 && b != 0 && b != n) _fn(b, 1, n),
       _fn(n, d, b + 1),
+      _fn(n, d, b - 1),
+      _fn(-n, d, -b),
+      _fn(n + d, d, b),
     ]);
 
 final ElemTree _m2Lin3 = manuscriptTree(
@@ -740,7 +765,7 @@ final ElemTree _m2Lin3 = manuscriptTree(
             final ans = _fn(n, d, b);
             final w = _fnWrongs(ans, n, d, b);
             if (w == null) continue;
-            return choiceQ(r, '기울기가 ${midFr(n, d)}이고 y절편이 ${midMn(b)}인 직선을 그래프로 하는 일차함수의 식은?', ans, w,
+            return midChoiceQ(r, '기울기가 ${midFr(n, d)}이고 y절편이 ${midMn(b)}인 직선을 그래프로 하는 일차함수의 식은?', ans, w,
                 'y = ax + b에서 a는 기울기, b는 y절편이에요: $ans');
           }
         case 1:
@@ -750,7 +775,7 @@ final ElemTree _m2Lin3 = manuscriptTree(
             final ans = _fn(a, 1, b);
             final w = _fnWrongs(ans, a, 1, b);
             if (w == null) continue;
-            return choiceQ(r, '기울기가 ${midMn(a)}이고 점 ${_pt(p, q)}${_eul(midMn(q))} 지나는 직선을 그래프로 하는 일차함수의 식은?', ans, w,
+            return midChoiceQ(r, '기울기가 ${midMn(a)}이고 점 ${_pt(p, q)}${_eul(midMn(q))} 지나는 직선을 그래프로 하는 일차함수의 식은?', ans, w,
                 'y = ${_term(a, 'x')} + b에 점을 넣으면 ${midMn(q)} = ${midMn(a * p)} + b, b = ${midMn(b)}');
           }
         case 2:
@@ -761,7 +786,7 @@ final ElemTree _m2Lin3 = manuscriptTree(
             final ans = _fn(a, 1, b);
             final w = _fnWrongs(ans, a, 1, b);
             if (w == null) continue;
-            return choiceQ(r, '두 점 ${_pt(x1, y1)}, ${_pt(x2, y2)}${_eul(midMn(y2))} 지나는 직선을 그래프로 하는 일차함수의 식은?', ans, w,
+            return midChoiceQ(r, '두 점 ${_pt(x1, y1)}, ${_pt(x2, y2)}${_eul(midMn(y2))} 지나는 직선을 그래프로 하는 일차함수의 식은?', ans, w,
                 '기울기는 (${midMn(y2)} − ${_pa(y1)}) ÷ (${midMn(x2)} − ${_pa(x1)}) = ${midMn(a)}. 한 점을 넣으면 y절편 ${midMn(b)}');
           }
         default:
@@ -776,7 +801,7 @@ final ElemTree _m2Lin3 = manuscriptTree(
             }
             final w = _fnWrongs(ans, sn, sd, n);
             if (w == null) continue;
-            return choiceQ(r, 'x절편이 ${midMn(m)}, y절편이 ${midMn(n)}인 직선을 그래프로 하는 일차함수의 식은?', ans, w,
+            return midChoiceQ(r, 'x절편이 ${midMn(m)}, y절편이 ${midMn(n)}인 직선을 그래프로 하는 일차함수의 식은?', ans, w,
                 '두 점 ${_pt(m, 0)}, ${_pt(0, n)}${_eul(midMn(n))} 지나니 기울기는 ${midFr(-n, m)}, y절편은 ${midMn(n)}');
           }
       }
@@ -795,16 +820,16 @@ final ElemTree _m2Lin3 = manuscriptTree(
         case 2:
           final temp = rnd(r, 10, 25), k = rnd(r, 2, 6);
           final ans = 'y = ${_lin(k, temp)}';
-          final w = ['y = ${_lin(temp, k)}', 'y = ${_lin(k, -temp)}', 'y = ${_lin(-k, temp)}']..shuffle(r);
-          return choiceQ(r, '처음 온도가 $temp°C인 물을 데우면 1분에 $k°C씩 온도가 올라가요. 데우기 시작한 지 x분 후의 물의 온도를 y°C라 할 때, x와 y 사이의 관계식은?',
-              ans, w.take(2), '1분에 $k°C씩 오르니 x분 동안 ${_term(k, 'x')}만큼 올라요: $ans');
+          final w = ['y = ${_lin(temp, k)}', 'y = ${_lin(k, -temp)}', 'y = ${_lin(-k, temp)}', 'y = ${_lin(-k, -temp)}']..shuffle(r);
+          return midChoiceQ(r, '처음 온도가 $temp°C인 물을 데우면 1분에 $k°C씩 온도가 올라가요. 데우기 시작한 지 x분 후의 물의 온도를 y°C라 할 때, x와 y 사이의 관계식은?',
+              ans, w, '1분에 $k°C씩 오르니 x분 동안 ${_term(k, 'x')}만큼 올라요: $ans');
         default:
           while (true) {
             final (n, d, b) = _rndSlope(r);
             final ans = _fn(n, d, b);
             final w = _fnWrongs(ans, n, d, b);
             if (w == null) continue;
-            return choiceQ(r, '그래프가 다음과 같은 일차함수의 식은?', ans, w,
+            return midChoiceQ(r, '그래프가 다음과 같은 일차함수의 식은?', ans, w,
                 'y절편은 점 A의 y좌표 ${midMn(b)}, 기울기는 A에서 B까지 ${midMn(n)} ÷ $d = ${midFr(n, d)}. 그래서 $ans',
                 figure: _graph(n, d, b));
           }
@@ -884,6 +909,17 @@ final ElemUnit unitM2Linfn = ElemUnit(
 
 // ═════════════════════════ 일차함수와 일차방정식 ═════════════════════════
 
+/// 방정식/좌표 오답은 원문 조건까지 검토한 것만 사용한다.
+/// 부족한 보기를 문자열에서 보충하면 다른 정답이나 뜻 없는 보기가 생긴다.
+ElemProblem _fneqChoiceQ(
+  Random r,
+  String prompt,
+  String answer,
+  Iterable<String> wrong,
+  String explanation, {
+  ElemFigure? figure,
+}) => choiceQ(r, prompt, answer, wrong, explanation, figure: figure, count: 5);
+
 /// 일차방정식 ax + by + c = 0.
 String _gen(int a, int b, int c) => '${_lin2(a, b, c)} = 0';
 
@@ -962,7 +998,7 @@ final ElemTree _m2Feq1 = manuscriptTree(
             final ans = _fnFr(-a, b, -c, b);
             final w = _wrongs(ans, [_fnFr(a, b, -c, b), _fnFr(-a, b, c, b), _fnFr(-b, a, -c, a), _fnFr(a, b, c, b)]..shuffle(r));
             if (w == null) continue;
-            return choiceQ(r, '일차방정식 $e${_eul(e)} y에 대하여 풀면?', ans, w,
+            return _fneqChoiceQ(r, '일차방정식 $e${_eul(e)} y에 대하여 풀면?', ans, w,
                 'y항만 남기고 나머지를 이항한 뒤 y의 계수로 나눠요. 정답은 $ans');
           }
         case 2:
@@ -980,10 +1016,19 @@ final ElemTree _m2Feq1 = manuscriptTree(
             final c = a * x + b * y;
             final e = _eq(a, b, c);
             bool on((int, int) p) => a * p.$1 + b * p.$2 == c;
-            final cands = [(y, x), (x + 1, y), (x, y + 1), (-x, y), (x, -y), (x - 1, y + 1)].where((p) => !on(p)).map((p) => _pt(p.$1, p.$2));
+            final cands = [
+              (y, x),
+              (x + 1, y),
+              (x, y + 1),
+              (-x, y),
+              (x, -y),
+              (x - 1, y + 1),
+              (x - 1, y),
+              (x, y - 1),
+            ].where((p) => !on(p)).map((p) => _pt(p.$1, p.$2));
             final w = _wrongs(_pt(x, y), cands);
             if (w == null) continue;
-            return choiceQ(r, '다음 중 일차방정식 $e의 그래프 위에 있는 점은?', _pt(x, y), w,
+            return _fneqChoiceQ(r, '다음 중 일차방정식 $e의 그래프 위에 있는 점은?', _pt(x, y), w,
                 '점의 좌표를 넣어 등식이 참이면 그래프 위의 점이에요. 정답은 ${_pt(x, y)}');
           }
       }
@@ -998,7 +1043,7 @@ final ElemTree _m2Feq1 = manuscriptTree(
             final ans = yAxis ? 'x = ${midMn(p)}' : 'y = ${midMn(q)}';
             final w = _wrongs(ans, ['x = ${midMn(p)}', 'y = ${midMn(q)}', 'x = ${midMn(q)}', 'y = ${midMn(p)}']..shuffle(r));
             if (w == null) continue;
-            return choiceQ(r, '점 ${_pt(p, q)}${_eul(midMn(q))} 지나고 ${yAxis ? 'y축' : 'x축'}에 평행한 직선의 방정식은?', ans, w,
+            return _fneqChoiceQ(r, '점 ${_pt(p, q)}${_eul(midMn(q))} 지나고 ${yAxis ? 'y축' : 'x축'}에 평행한 직선의 방정식은?', ans, w,
                 yAxis ? 'y축에 평행한 직선 위의 점은 x좌표가 모두 ${midMn(p)}${_yo(midMn(p))}. 그래서 $ans' : 'x축에 평행한 직선 위의 점은 y좌표가 모두 ${midMn(q)}${_yo(midMn(q))}. 그래서 $ans');
           }
         case 1:
@@ -1006,14 +1051,19 @@ final ElemTree _m2Feq1 = manuscriptTree(
             final k = rnd(r, 2, 5), v = _nz(r, 5);
             final onX = r.nextBool();
             final e = onX ? '${k}x ${k * v < 0 ? '+' : '−'} ${(k * v).abs()} = 0' : '${k}y ${k * v < 0 ? '+' : '−'} ${(k * v).abs()} = 0';
-            final vx = '점 ${_pt(v, 0)}${_eul('0')} 지나고 y축에 평행한 직선';
-            final vy = '점 ${_pt(0, v)}${_eul(midMn(v))} 지나고 x축에 평행한 직선';
+            String describe(int x, int y, {required bool vertical}) =>
+                '점 ${_pt(x, y)}${_eul(midMn(y))} 지나고 ${vertical ? 'y축' : 'x축'}에 평행한 직선';
+            final vx = describe(v, 0, vertical: true);
+            final vy = describe(0, v, vertical: false);
             final ans = onX ? vx : vy;
+            // x = v 또는 y = v를 빼고 서로 다른 네 직선만 보기로 낸다.
             final w = [
-              onX ? '점 ${_pt(0, v)}${_eul(midMn(v))} 지나고 x축에 평행한 직선' : '점 ${_pt(v, 0)}${_eul('0')} 지나고 y축에 평행한 직선',
-              onX ? '점 ${_pt(v, 0)}${_eul('0')} 지나고 x축에 평행한 직선' : '점 ${_pt(0, v)}${_eul(midMn(v))} 지나고 y축에 평행한 직선',
+              onX ? vy : vx,
+              describe(v, 0, vertical: false), // y = 0
+              describe(0, v, vertical: true), // x = 0
+              onX ? describe(-v, 0, vertical: true) : describe(0, -v, vertical: false),
             ];
-            return choiceQ(r, '일차방정식 $e의 그래프는?', ans, w,
+            return _fneqChoiceQ(r, '일차방정식 $e의 그래프는?', ans, w,
                 '정리하면 ${onX ? 'x' : 'y'} = ${midMn(v)}이에요. ${onX ? 'x좌표가 늘 같으니 y축' : 'y좌표가 늘 같으니 x축'}에 평행한 직선이에요.');
           }
         case 2:
@@ -1022,7 +1072,7 @@ final ElemTree _m2Feq1 = manuscriptTree(
             final vert = r.nextBool();
             final ans = vert ? 'x = ${midMn(v)}' : 'y = ${midMn(v)}';
             final w = [vert ? 'y = ${midMn(v)}' : 'x = ${midMn(v)}', vert ? 'x = ${midMn(-v)}' : 'y = ${midMn(-v)}'];
-            return choiceQ(r, '그림의 직선을 그래프로 하는 일차방정식은?', ans, w,
+            return _fneqChoiceQ(r, '그림의 직선을 그래프로 하는 일차방정식은?', ans, w,
                 vert ? '직선 위의 점은 x좌표가 모두 ${midMn(v)}${_yo(midMn(v))}. 그래서 $ans' : '직선 위의 점은 y좌표가 모두 ${midMn(v)}${_yo(midMn(v))}. 그래서 $ans',
                 figure: ElemPlaneFigure(range: 5, lines: vert ? const [] : [(0, v.toDouble())], verticals: vert ? [v.toDouble()] : const []));
           }
@@ -1034,7 +1084,7 @@ final ElemTree _m2Feq1 = manuscriptTree(
             final ans = vert ? 'x = ${midMn(p)}' : 'y = ${midMn(p)}';
             final w = _wrongs(ans, [vert ? 'y = ${midMn(p)}' : 'x = ${midMn(p)}', vert ? 'y = ${midMn(q1)}' : 'x = ${midMn(q1)}', vert ? 'x = ${midMn(q2)}' : 'y = ${midMn(q2)}']..shuffle(r));
             if (w == null) continue;
-            return choiceQ(r, '두 점 ${_pt(a1, b1)}, ${_pt(a2, b2)}${_eul(midMn(b2))} 지나는 직선의 방정식은?', ans, w,
+            return _fneqChoiceQ(r, '두 점 ${_pt(a1, b1)}, ${_pt(a2, b2)}${_eul(midMn(b2))} 지나는 직선의 방정식은?', ans, w,
                 vert ? '두 점의 x좌표가 ${euro(midMn(p))} 같아서 y축에 평행한 직선 $ans' : '두 점의 y좌표가 ${euro(midMn(p))} 같아서 x축에 평행한 직선 $ans');
           }
         default:
@@ -1070,7 +1120,7 @@ final ElemTree _m2Feq2 = manuscriptTree(
             final cands = [(y, x), (-x, y), (x, -y), (x + 1, y - 1)].where((p) => !both(p)).map((p) => _pt(p.$1, p.$2));
             final w = _wrongs(_pt(x, y), cands);
             if (w == null) continue;
-            return choiceQ(r, '두 일차방정식 ${_sys(e1, e2)}의 그래프의 교점의 좌표는?', _pt(x, y), w,
+            return _fneqChoiceQ(r, '두 일차방정식 ${_sys(e1, e2)}의 그래프의 교점의 좌표는?', _pt(x, y), w,
                 '교점의 좌표는 연립방정식의 해와 같아요. 풀면 x = ${midMn(x)}, y = ${midMn(y)}, 교점은 ${_pt(x, y)}');
           }
         case 1:
@@ -1080,7 +1130,7 @@ final ElemTree _m2Feq2 = manuscriptTree(
             final ans = _solXY(p, q);
             final w = _wrongs(ans, [_solXY(q, p), _solXY(-p, q), _solXY(p, -q), _solXY(p + 1, q)]..shuffle(r));
             if (w == null) continue;
-            return choiceQ(r, '그림은 두 일차방정식 ${_sys(e1, e2)}의 그래프예요. 두 식으로 이루어진 연립방정식의 해는?', ans, w,
+            return _fneqChoiceQ(r, '그림은 두 일차방정식 ${_sys(e1, e2)}의 그래프예요. 두 식으로 이루어진 연립방정식의 해는?', ans, w,
                 '두 직선은 점 ${_pt(p, q)}에서 만나요. 그래서 연립방정식의 해는 $ans',
                 figure: _twoLines(m1, k1, m2, k2));
           }
@@ -1116,7 +1166,7 @@ final ElemTree _m2Feq2 = manuscriptTree(
             final ans = yAxis ? 'x = ${midMn(x)}' : 'y = ${midMn(y)}';
             final w = _wrongs(ans, ['x = ${midMn(y)}', 'y = ${midMn(x)}', 'x = ${midMn(x)}', 'y = ${midMn(y)}']..shuffle(r));
             if (w == null) continue;
-            return choiceQ(r, '두 일차방정식 ${_sys(_eq(a, b, a * x + b * y), _eq(c, d, c * x + d * y))}의 그래프의 교점을 지나고 ${yAxis ? 'y축' : 'x축'}에 평행한 직선의 방정식은?', ans, w,
+            return _fneqChoiceQ(r, '두 일차방정식 ${_sys(_eq(a, b, a * x + b * y), _eq(c, d, c * x + d * y))}의 그래프의 교점을 지나고 ${yAxis ? 'y축' : 'x축'}에 평행한 직선의 방정식은?', ans, w,
                 '교점은 ${_pt(x, y)}이에요. ${yAxis ? 'y축에 평행하면 x좌표가 같아서' : 'x축에 평행하면 y좌표가 같아서'} $ans');
           }
         case 1:

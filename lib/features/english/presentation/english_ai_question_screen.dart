@@ -19,6 +19,10 @@ import 'package:morpheusmath/features/english/presentation/widgets/grammar_compl
 import 'package:morpheusmath/features/english/presentation/widgets/question_complaint_dialog.dart';
 import 'package:morpheusmath/features/english/data/english_exam_wrong_repository.dart';
 import 'package:morpheusmath/features/korean/data/korean_exam_wrong_repository.dart';
+import 'package:morpheusmath/features/korean/domain/korean_exam_format.dart';
+import 'package:morpheusmath/features/korean/domain/korean_passage_markup.dart';
+import 'package:morpheusmath/features/korean/presentation/widgets/korean_quiz_passage_panel.dart';
+import 'package:morpheusmath/features/korean/presentation/widgets/korean_quiz_question_chips.dart';
 import 'package:morpheusmath/features/english/domain/ai_problem_bank_utils.dart';
 import 'package:morpheusmath/features/english/domain/grammar_complain_utils.dart';
 import 'package:morpheusmath/features/english/domain/question_complaint_utils.dart';
@@ -48,11 +52,14 @@ class EnglishAIQuestionScreen extends ConsumerStatefulWidget {
     required this.questions,
     required this.questionType,
     this.trackWrongAnswers = false,
+    this.reviewingEnglishWrongs = false,
     this.useKoreanWrongPool = false,
     this.examStarCharged = false,
     this.forcePassageSplitLayout = false,
     this.inlinePassageActions = false,
     this.doubleTapToConfirm = false,
+    this.koreanQuizSessionMode = KoreanQuizSessionMode.practice,
+    this.showSetTimer = false,
   });
 
   final String title;
@@ -60,6 +67,7 @@ class EnglishAIQuestionScreen extends ConsumerStatefulWidget {
   final List<Map<String, dynamic>> questions; // 각 question: {question, options, correctIndex, explanation?}
   final String questionType; // 'title' | 'grammar' | 'composite' | 'practical_exam'
   final bool trackWrongAnswers;
+  final bool reviewingEnglishWrongs;
 
   /// true면 국어 오답 풀에 저장 (영어 exam wrong pool과 분리).
   final bool useKoreanWrongPool;
@@ -76,6 +84,12 @@ class EnglishAIQuestionScreen extends ConsumerStatefulWidget {
   /// 같은 보기를 다시 누르면 선택을 확정한다.
   final bool doubleTapToConfirm;
 
+  /// 국어 비문학: 연습은 바로 채점, 실전은 세트를 다 고른 뒤 채점한다.
+  final KoreanQuizSessionMode koreanQuizSessionMode;
+
+  /// 실전 세트에서 경과 시간과 권장 시간을 보여 준다.
+  final bool showSetTimer;
+
   @override
   ConsumerState<EnglishAIQuestionScreen> createState() => _EnglishAIQuestionScreenState();
 }
@@ -85,6 +99,9 @@ class _EnglishAIQuestionScreenState extends ConsumerState<EnglishAIQuestionScree
   int _currentIndex = 0;
   int? _selectedIndex;
   bool _answered = false;
+  late List<int?> _selectedByQuestion;
+  late List<bool> _answeredByQuestion;
+  late List<bool> _correctByQuestion;
   final List<CompositeQuestionAttempt> _sessionAttempts = [];
   final Stopwatch _sessionStopwatch = Stopwatch();
 
@@ -144,6 +161,30 @@ class _EnglishAIQuestionScreenState extends ConsumerState<EnglishAIQuestionScree
       (_effectiveQuestionType == 'title_en' ||
           _effectiveQuestionType == 'content_en');
 
+
+  bool get _useKoreanQuizTools =>
+      widget.useKoreanWrongPool && widget.forcePassageSplitLayout;
+
+  List<int> get _evidenceSentenceNumbers {
+    if (!_answered || !_useKoreanQuizTools) return const [];
+    final source = _activePassage.displayText.trim().isNotEmpty
+        ? _activePassage.displayText
+        : _activePassage.text;
+    return KoreanEvidenceLocator.sentenceNumbers(
+      question: _currentQ,
+      sourceText: source,
+    );
+  }
+
+  List<String> get _underlineWords {
+    final values = <String>[];
+    for (final key in ['targetWord', 'underlineWord']) {
+      final value = (_currentQ[key] ?? '').toString().trim();
+      if (value.isNotEmpty) values.add(value);
+    }
+    return values;
+  }
+
   bool get _embedsActionInOptionsPanel =>
       _isContentMatch || _effectiveQuestionType == 'title_en';
 
@@ -154,7 +195,8 @@ class _EnglishAIQuestionScreenState extends ConsumerState<EnglishAIQuestionScree
   }
 
   List<String> get _optionRationales {
-    final raw = _currentQ['optionRationales'] ??
+    final raw = _currentQ['choiceReasons'] ??
+        _currentQ['optionRationales'] ??
         _currentQ['distractorRationales'];
     if (raw is! List) return const [];
     return raw.map((e) => e?.toString() ?? '').toList();
@@ -235,13 +277,31 @@ class _EnglishAIQuestionScreenState extends ConsumerState<EnglishAIQuestionScree
   bool _questionComplaintBusy = false;
   bool _questionComplaintSubmitted = false;
   String? _questionComplaintMessage;
+  bool _setSubmitted = false;
+  Timer? _timerTicker;
+  bool _showParagraphNumbers = true;
+
+  bool get _isKoreanExamMode =>
+      _useKoreanQuizTools &&
+      widget.koreanQuizSessionMode == KoreanQuizSessionMode.exam;
+
+  bool get _revealsFeedback => !_isKoreanExamMode || _setSubmitted;
 
   @override
   void initState() {
     super.initState();
 
     _questions = _resolveQuestions();
-    if (_isComposite) _sessionStopwatch.start();
+    _selectedByQuestion = List<int?>.filled(_questions.length, null);
+    _answeredByQuestion = List<bool>.filled(_questions.length, false);
+    _correctByQuestion = List<bool>.filled(_questions.length, false);
+    _showParagraphNumbers = !_isKoreanExamMode;
+    if (_isComposite || widget.showSetTimer) _sessionStopwatch.start();
+    if (widget.showSetTimer) {
+      _timerTicker = Timer.periodic(const Duration(seconds: 1), (_) {
+        if (mounted) setState(() {});
+      });
+    }
     if (_isWritingCard) _prepareWritingCard();
   }
 
@@ -257,6 +317,7 @@ class _EnglishAIQuestionScreenState extends ConsumerState<EnglishAIQuestionScree
 
   @override
   void dispose() {
+    _timerTicker?.cancel();
     _sessionStopwatch.stop();
     for (final c in _correctionLabelControllers) {
       c.dispose();
@@ -724,6 +785,8 @@ class _EnglishAIQuestionScreenState extends ConsumerState<EnglishAIQuestionScree
 
     if (!isFullyCorrect) {
       await _persistWrongAnswer(1);
+    } else {
+      unawaited(_persistReviewCorrect());
     }
 
     setState(() {
@@ -802,6 +865,8 @@ class _EnglishAIQuestionScreenState extends ConsumerState<EnglishAIQuestionScree
 
     if (!isCorrect) {
       await _persistWrongAnswer(1);
+    } else {
+      unawaited(_persistReviewCorrect());
     }
 
     setState(() {
@@ -811,17 +876,38 @@ class _EnglishAIQuestionScreenState extends ConsumerState<EnglishAIQuestionScree
   }
 
 
-  Future<void> _persistWrongAnswer(int userSelectedIndex) async {
+  Future<void> _persistReviewCorrect() async {
+    if (!widget.reviewingEnglishWrongs || widget.useKoreanWrongPool) return;
+    final id = _currentQ['_examQuestionId'];
+    if (id is! String || id.isEmpty || !_reviewedIds.add(id)) return;
+    try {
+      await ref.read(englishExamWrongRepositoryProvider).recordRetryCorrect(id);
+      if (mounted) notifyEnglishWrongPoolChanged(ref);
+    } catch (_) {
+      _reviewedIds.remove(id);
+      if (mounted) ScaffoldMessenger.maybeOf(context)?.showSnackBar(
+        const SnackBar(content: Text('복습 결과를 저장하지 못했어요.')),
+      );
+    }
+  }
+
+  final _reviewedIds = <String>{};
+
+  Future<void> _persistWrongAnswer(
+    int userSelectedIndex, {
+    Map<String, dynamic>? question,
+  }) async {
     if (!widget.trackWrongAnswers) return;
+    final target = question ?? _currentQ;
     if (widget.useKoreanWrongPool) {
       await ref.read(koreanExamWrongRepositoryProvider).addWrong(
-            question: _currentQ,
+            question: target,
             userSelectedIndex: userSelectedIndex,
           );
       notifyKoreanWrongPoolChanged(ref);
     } else {
       await ref.read(englishExamWrongRepositoryProvider).addWrong(
-            question: _currentQ,
+            question: target,
             userSelectedIndex: userSelectedIndex,
           );
       notifyEnglishWrongPoolChanged(ref);
@@ -829,6 +915,14 @@ class _EnglishAIQuestionScreenState extends ConsumerState<EnglishAIQuestionScree
   }
 
   void _selectOption(int index) {
+    if (_revealsFeedback && _answered) return;
+    if (_isKoreanExamMode && !_setSubmitted) {
+      setState(() {
+        _selectedIndex = index;
+        _selectedByQuestion[_currentIndex] = index;
+      });
+      return;
+    }
     if (_answered) return;
     if (widget.doubleTapToConfirm && _selectedIndex == index) {
       unawaited(_confirm());
@@ -843,44 +937,66 @@ class _EnglishAIQuestionScreenState extends ConsumerState<EnglishAIQuestionScree
     if (_selectedIndex == null) return;
 
     final isCorrect = _selectedIndex == _correctIndex;
-    playQuizAnswerSound(ref, isCorrect);
-    _tally(isCorrect);
+    final firstConfirm = !_answeredByQuestion[_currentIndex];
+    if (firstConfirm) {
+      playQuizAnswerSound(ref, isCorrect);
+      _tally(isCorrect);
 
-    if (_isComposite) {
-      _sessionAttempts.add(
-        CompositeQuestionAttempt(
-          questionIndex: _currentIndex,
-          question: Map<String, dynamic>.from(_currentQ),
-          selectedIndex: _selectedIndex!,
-          isCorrect: isCorrect,
-          earnedPoints: isCorrect ? 1.0 : 0.0,
-          maxPoints: 1.0,
-        ),
-      );
-    }
+      if (_isComposite) {
+        _sessionAttempts.add(
+          CompositeQuestionAttempt(
+            questionIndex: _currentIndex,
+            question: Map<String, dynamic>.from(_currentQ),
+            selectedIndex: _selectedIndex!,
+            isCorrect: isCorrect,
+            earnedPoints: isCorrect ? 1.0 : 0.0,
+            maxPoints: 1.0,
+          ),
+        );
+      }
 
-    if (!isCorrect) {
-      await _persistWrongAnswer(_selectedIndex!);
+      if (!isCorrect) {
+        await _persistWrongAnswer(_selectedIndex!);
+      } else {
+        unawaited(_persistReviewCorrect());
+      }
     }
 
     setState(() {
       _answered = true;
+      _answeredByQuestion[_currentIndex] = true;
+      _correctByQuestion[_currentIndex] = isCorrect;
+      _selectedByQuestion[_currentIndex] = _selectedIndex;
+    });
+  }
+
+  void _jumpToQuestion(int index) {
+    if (index < 0 || index >= _total) return;
+    setState(() {
+      _currentIndex = index;
+      _selectedIndex = _selectedByQuestion[index];
+      _answered = _answeredByQuestion[index];
+      _questionComplaintSubmitted = false;
+      _questionComplaintMessage = null;
+      if (_isWritingCard) _prepareWritingCard();
+      _clearCorrectionInputs();
     });
   }
 
   void _goToNext() {
     if (_currentIndex + 1 < _total) {
-      setState(() {
-        _currentIndex++;
-        _selectedIndex = null;
-        _answered = false;
-        _questionComplaintSubmitted = false;
-        _questionComplaintMessage = null;
-        if (_isWritingCard) _prepareWritingCard();
-        _clearCorrectionInputs();
-      });
-    } else {
+      _jumpToQuestion(_currentIndex + 1);
+    } else if (_isKoreanExamMode && !_setSubmitted) {
+      _goToNextExamQuestion();
+    } else if (_answeredByQuestion.every((done) => done)) {
       unawaited(_finish());
+    } else {
+      final nextUnanswered = _answeredByQuestion.indexWhere((done) => !done);
+      if (nextUnanswered >= 0) {
+        _jumpToQuestion(nextUnanswered);
+      } else {
+        unawaited(_finish());
+      }
     }
   }
 
@@ -951,10 +1067,100 @@ class _EnglishAIQuestionScreenState extends ConsumerState<EnglishAIQuestionScree
   }
 
   String _optionLabel(int index, {required bool numeric}) {
+    if (_useKoreanQuizTools) return KoreanExamFormat.optionLabel(index);
     return numeric ? '${index + 1}.' : '${String.fromCharCode(65 + index)}.';
   }
 
+  String _stemText(AppLocalizations l10n) {
+    final raw = (_currentQ['question'] ?? l10n.problem).toString();
+    if (!_useKoreanQuizTools) return raw;
+    return KoreanExamFormat.numberedStem(_currentIndex + 1, raw);
+  }
+
+  void _goToNextExamQuestion() {
+    if (_selectedIndex != null) {
+      _selectedByQuestion[_currentIndex] = _selectedIndex;
+    }
+    final nextUnanswered = _selectedByQuestion.indexWhere((s) => s == null);
+    if (nextUnanswered >= 0 && nextUnanswered != _currentIndex) {
+      _jumpToQuestion(nextUnanswered);
+    } else if (_currentIndex + 1 < _total) {
+      _jumpToQuestion(_currentIndex + 1);
+    }
+  }
+
+  Future<void> _submitKoreanExamSet() async {
+    for (var i = 0; i < _questions.length; i++) {
+      final selected = _selectedByQuestion[i];
+      final correctIndex = (_questions[i]['correctIndex'] as int?) ?? 0;
+      final isCorrect = selected != null && selected == correctIndex;
+      if (!_answeredByQuestion[i]) {
+        _tally(isCorrect);
+        if (_isComposite) {
+          _sessionAttempts.add(
+            CompositeQuestionAttempt(
+              questionIndex: i,
+              question: Map<String, dynamic>.from(_questions[i]),
+              selectedIndex: selected ?? -1,
+              isCorrect: isCorrect,
+              earnedPoints: isCorrect ? 1.0 : 0.0,
+              maxPoints: 1.0,
+            ),
+          );
+        }
+        if (!isCorrect) {
+          await _persistWrongAnswer(
+            selected ?? -1,
+            question: _questions[i],
+          );
+        }
+        _answeredByQuestion[i] = true;
+        _correctByQuestion[i] = isCorrect;
+      }
+    }
+    if (!mounted) return;
+    setState(() {
+      _setSubmitted = true;
+      _answered = true;
+      _selectedIndex = _selectedByQuestion[_currentIndex];
+    });
+  }
+
   Widget _buildActionButton(AppLocalizations l10n, {bool compact = false}) {
+    if (_isKoreanExamMode && !_setSubmitted) {
+      final allMarked = _selectedByQuestion.every((s) => s != null);
+      final label = allMarked ? '채점하기' : '다음 문제';
+      final enabled = allMarked || _selectedIndex != null;
+      void onPressed() {
+        if (allMarked) {
+          unawaited(_submitKoreanExamSet());
+        } else {
+          _goToNextExamQuestion();
+        }
+      }
+
+      if (compact) {
+        return FilledButton(
+          onPressed: enabled ? onPressed : null,
+          style: FilledButton.styleFrom(
+            backgroundColor: const Color(0xFF4FC3F7),
+            foregroundColor: Colors.black87,
+            padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
+            minimumSize: const Size(0, 36),
+            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(8)),
+          ),
+          child: Text(
+            label,
+            style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 13),
+          ),
+        );
+      }
+      return AnswerConfirmButton(
+        label: label,
+        enabled: enabled,
+        onPressed: onPressed,
+      );
+    }
     if (!_answered) {
       final canSubmit = _isDescriptiveCorrection
           ? _hasAnyCorrectionInput
@@ -1002,45 +1208,103 @@ class _EnglishAIQuestionScreenState extends ConsumerState<EnglishAIQuestionScree
     );
   }
 
-  /// 선지형 보기가 오른쪽(또는 단일 열)에 표시될 때 세로 스크롤 가능한 패널.
+  /// 선지형 보기가 오른쪽(또는 단일 열)에 표시될 때 쓰는 패널.
+  /// 발문(문항 줄기)은 위에 고정하고, 정답 확인 버튼은 한 개만 둔다.
   Widget _buildScrollableOptionsPanel(
     AppLocalizations l10n, {
     bool numericOptions = false,
     bool topActionButton = false,
     bool bottomActionButton = false,
+    bool compactChoices = false,
   }) {
+    final showBottom = bottomActionButton;
+    final showTopConfirm = topActionButton && !showBottom;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        if (topActionButton) ...[
-          Row(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Expanded(
+        Row(
+          crossAxisAlignment: CrossAxisAlignment.center,
+          children: [
+            Expanded(
+              child: Text(
+                l10n.questionProgress(_currentIndex + 1, _total),
+                style: const TextStyle(
+                  color: Colors.amberAccent,
+                  fontSize: 14,
+                  fontWeight: FontWeight.bold,
+                ),
+              ),
+            ),
+            const OptionFontScaleControls(compact: true),
+            if (_isComposite && _compositeTypeLabel != null) ...[
+              const SizedBox(width: 6),
+              Container(
+                padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                decoration: BoxDecoration(
+                  color: Colors.deepPurpleAccent.withValues(alpha: 0.25),
+                  borderRadius: BorderRadius.circular(6),
+                  border: Border.all(
+                    color: Colors.deepPurpleAccent.withValues(alpha: 0.6),
+                  ),
+                ),
                 child: Text(
-                  l10n.questionProgress(_currentIndex + 1, _total),
+                  _compositeTypeLabel!,
                   style: const TextStyle(
-                    color: Colors.amberAccent,
-                    fontSize: 14,
+                    color: Colors.deepPurpleAccent,
+                    fontSize: 11,
                     fontWeight: FontWeight.bold,
                   ),
                 ),
               ),
+            ],
+            if (showTopConfirm) ...[
+              const SizedBox(width: 8),
               _buildActionButton(l10n, compact: true),
             ],
-          ),
+          ],
+        ),
+        if (_useKoreanQuizTools) ...[
           const SizedBox(height: 8),
+          KoreanQuizQuestionChips(
+            total: _total,
+            currentIndex: _currentIndex,
+            answered: _answeredByQuestion,
+            correct: _correctByQuestion,
+            revealCorrectness: _revealsFeedback,
+            marked: [for (final s in _selectedByQuestion) s != null],
+            onSelect: _jumpToQuestion,
+          ),
+          if (widget.showSetTimer) ...[
+            const SizedBox(height: 6),
+            Text(
+              '${KoreanExamFormat.formatElapsed(_sessionStopwatch.elapsed)} · ${KoreanExamFormat.recommendedTimeGuide}',
+              style: const TextStyle(color: Colors.white70, fontSize: 11),
+            ),
+          ],
         ],
+        const SizedBox(height: 8),
+        _buildQuestionContent(
+          l10n,
+          numericOptions: numericOptions,
+          showHeader: false,
+          showStem: true,
+          showOptions: false,
+          compactChoices: compactChoices,
+        ),
+        const SizedBox(height: 8),
         Expanded(
           child: _buildOptionsScrollBox(
             child: _buildQuestionContent(
               l10n,
               numericOptions: numericOptions,
-              showHeader: !topActionButton,
+              showHeader: false,
+              showStem: false,
+              showOptions: true,
+              compactChoices: compactChoices,
             ),
           ),
         ),
-        if (bottomActionButton) ...[
+        if (showBottom) ...[
           const SizedBox(height: 8),
           if (widget.inlinePassageActions)
             Row(
@@ -1068,11 +1332,12 @@ class _EnglishAIQuestionScreenState extends ConsumerState<EnglishAIQuestionScree
         borderRadius: BorderRadius.circular(8),
         border: Border.all(color: Colors.white24),
       ),
+      clipBehavior: Clip.antiAlias,
       child: Scrollbar(
         thumbVisibility: true,
         child: SingleChildScrollView(
           physics: const BouncingScrollPhysics(),
-          padding: const EdgeInsets.all(12),
+          padding: const EdgeInsets.fromLTRB(10, 8, 10, 8),
           child: child,
         ),
       ),
@@ -1089,6 +1354,9 @@ class _EnglishAIQuestionScreenState extends ConsumerState<EnglishAIQuestionScree
     AppLocalizations l10n, {
     bool numericOptions = false,
     bool showHeader = true,
+    bool showStem = true,
+    bool showOptions = true,
+    bool compactChoices = false,
   }) {
     if (_isWritingCard) {
       return _buildWritingCardContent(l10n);
@@ -1134,7 +1402,8 @@ class _EnglishAIQuestionScreenState extends ConsumerState<EnglishAIQuestionScree
           ),
           const SizedBox(height: 8),
         ],
-        if (_effectiveQuestionType == 'insertion' &&
+        if (showStem &&
+            _effectiveQuestionType == 'insertion' &&
             (_currentQ['insertSentence'] as String?)?.isNotEmpty == true) ...[
           Text(
             l10n.optionsInsertionSentence,
@@ -1156,12 +1425,21 @@ class _EnglishAIQuestionScreenState extends ConsumerState<EnglishAIQuestionScree
           ),
           const SizedBox(height: 12),
         ],
-        Text(
-          _currentQ['question'] ?? l10n.problem,
-          style: const TextStyle(color: Colors.white, fontSize: 16, fontWeight: FontWeight.bold),
-        ),
-        const SizedBox(height: 12),
+        if (showStem) ...[
+          Text(
+            _stemText(l10n),
+            style: TextStyle(
+              color: Colors.white,
+              fontSize: compactChoices ? 15 : 16,
+              fontWeight: FontWeight.bold,
+              height: 1.35,
+            ),
+          ),
+          if (_useKoreanQuizTools) ..._buildKoreanStemExcerpt(compactChoices),
+          SizedBox(height: compactChoices ? 8 : 12),
+        ],
         // 선택지
+        if (showOptions) ...[
         ...List.generate(options.length, (i) {
           final isSelected = _selectedIndex == i;
           final isCorrectAnswer = _answered && i == _correctIndex;
@@ -1186,8 +1464,10 @@ class _EnglishAIQuestionScreenState extends ConsumerState<EnglishAIQuestionScree
           return GestureDetector(
             onTap: () => _selectOption(i),
             child: Container(
-              margin: const EdgeInsets.symmetric(vertical: 6),
-              padding: EdgeInsets.all(grammarLegacy ? 16 : 14),
+              margin: EdgeInsets.symmetric(vertical: compactChoices ? 3 : 6),
+              padding: EdgeInsets.all(
+                grammarLegacy ? 16 : (compactChoices ? 10 : 14),
+              ),
               decoration: BoxDecoration(
                 color: bgColor,
                 borderRadius: BorderRadius.circular(10),
@@ -1209,7 +1489,8 @@ class _EnglishAIQuestionScreenState extends ConsumerState<EnglishAIQuestionScree
                               : options[i],
                           style: TextStyle(
                             color: Colors.white,
-                            fontSize: grammarLegacy ? 16 : 15,
+                            fontSize: grammarLegacy ? 16 : (compactChoices ? 14 : 15),
+                            height: 1.35,
                             fontWeight: grammarLegacy ||
                                     grammarMarked ||
                                     grammarSentences ||
@@ -1241,6 +1522,23 @@ class _EnglishAIQuestionScreenState extends ConsumerState<EnglishAIQuestionScree
                             },
                           ),
                         ],
+                        if (_answered &&
+                            _useKoreanQuizTools &&
+                            i < _optionRationales.length &&
+                            _optionRationales[i].trim().isNotEmpty)
+                          Padding(
+                            padding: const EdgeInsets.only(top: 4),
+                            child: Text(
+                              _optionRationales[i].trim(),
+                              style: TextStyle(
+                                color: isCorrectAnswer
+                                    ? Colors.greenAccent.withValues(alpha: 0.9)
+                                    : Colors.white60,
+                                fontSize: compactChoices ? 12 : 13,
+                                height: 1.35,
+                              ),
+                            ),
+                          ),
                       ],
                     ),
                   ),
@@ -1349,7 +1647,7 @@ class _EnglishAIQuestionScreenState extends ConsumerState<EnglishAIQuestionScree
                     style: const TextStyle(color: Colors.white70, fontSize: 14, height: 1.4),
                   ),
                 ],
-                if (_optionRationales.length == options.length) ...[
+                if (!_useKoreanQuizTools && _optionRationales.length == options.length) ...[
                   const SizedBox(height: 12),
                   const Text(
                     '선지별 판단 근거',
@@ -1382,8 +1680,72 @@ class _EnglishAIQuestionScreenState extends ConsumerState<EnglishAIQuestionScree
           ),
           if (_isGrammarMc) _buildGrammarFeedbackActions(),
           if (!_isGrammarMc) _buildQuestionComplaintAction(),
+          if (_useKoreanQuizTools) _buildKoreanNoteAction(),
+        ],
         ],
       ],
+    );
+  }
+
+  List<Widget> _buildKoreanStemExcerpt(bool compactChoices) {
+    final excerpt = (_currentQ['displayPassage'] ?? '').toString().trim();
+    if (excerpt.isEmpty) return const [];
+    final full = (_activePassage.displayText.trim().isNotEmpty
+            ? _activePassage.displayText
+            : _activePassage.text)
+        .replaceAll(RegExp(r'\s+'), ' ')
+        .trim();
+    final compactExcerpt = excerpt.replaceAll(RegExp(r'\s+'), ' ').trim();
+    if (compactExcerpt == full) return const [];
+    return [
+      const SizedBox(height: 8),
+      Container(
+        width: double.infinity,
+        padding: const EdgeInsets.all(10),
+        decoration: BoxDecoration(
+          color: Colors.white.withValues(alpha: 0.06),
+          borderRadius: BorderRadius.circular(8),
+          border: Border.all(color: Colors.white24),
+        ),
+        child: Text(
+          excerpt,
+          style: TextStyle(
+            color: Colors.white,
+            fontSize: compactChoices ? 13 : 14,
+            height: 1.4,
+          ),
+        ),
+      ),
+    ];
+  }
+
+  Widget _buildKoreanNoteAction() {
+    if (!widget.useKoreanWrongPool || !_answered) {
+      return const SizedBox.shrink();
+    }
+    final examQuestionId = (_currentQ['_examQuestionId'] ?? '').toString();
+    final already = ref
+        .read(koreanExamWrongRepositoryProvider)
+        .containsExamQuestion(examQuestionId);
+    return Padding(
+      padding: const EdgeInsets.only(top: 10),
+      child: Align(
+        alignment: Alignment.centerLeft,
+        child: already
+            ? const Text(
+                '오답 노트에 담김',
+                style: TextStyle(color: Colors.white54, fontSize: 12),
+              )
+            : TextButton.icon(
+                onPressed: () async {
+                  await _persistWrongAnswer(_selectedIndex ?? _correctIndex);
+                  if (mounted) setState(() {});
+                },
+                icon: const Icon(Icons.note_add_outlined, size: 16),
+                label: const Text('노트에 담기'),
+                style: TextButton.styleFrom(foregroundColor: Colors.amberAccent),
+              ),
+      ),
     );
   }
 
@@ -1591,7 +1953,12 @@ class _EnglishAIQuestionScreenState extends ConsumerState<EnglishAIQuestionScree
             child: Column(
               children: [
                 LinearProgressIndicator(
-                  value: (_currentIndex + (_answered ? 1 : 0)) / _total,
+                  value: _isKoreanExamMode && !_setSubmitted
+                      ? (_total == 0
+                          ? 0
+                          : _selectedByQuestion.where((s) => s != null).length /
+                              _total)
+                      : (_currentIndex + (_answered ? 1 : 0)) / _total,
                   color: Colors.amberAccent,
                 ),
                 const SizedBox(height: 16),
@@ -1610,6 +1977,8 @@ class _EnglishAIQuestionScreenState extends ConsumerState<EnglishAIQuestionScree
                           topActionButton: _embedsActionInOptionsPanel,
                           bottomActionButton:
                               _isComposite && !_embedsActionInOptionsPanel,
+                          compactChoices: widget.forcePassageSplitLayout ||
+                              widget.inlinePassageActions,
                           ),
                         ),
                 ),
@@ -1672,11 +2041,36 @@ class _EnglishAIQuestionScreenState extends ConsumerState<EnglishAIQuestionScree
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          PassagePanelHeader(_passagePanelLabel(l10n), compact: true),
-          const SizedBox(height: 6),
-          Expanded(
-            child: SingleChildScrollView(child: _buildPassageBody(displayPassage)),
-          ),
+          if (_useKoreanQuizTools)
+            Expanded(
+              child: KoreanQuizPassagePanel(
+                passageId: _activePassage.id,
+                text: _activePassage.displayText.trim().isNotEmpty
+                    ? _activePassage.displayText
+                    : displayPassage,
+                label: _passagePanelLabel(l10n),
+                showEvidence: _answered && _revealsFeedback,
+                evidenceSentenceNumbers: _evidenceSentenceNumbers,
+                evidenceScrollToken: '$_currentIndex-$_answered-$_setSubmitted',
+                underlineWords: _underlineWords,
+                setHeader: _useKoreanQuizTools
+                    ? KoreanExamFormat.setHeader(end: _total)
+                    : null,
+                showParagraphNumbers: _showParagraphNumbers,
+                onToggleParagraphNumbers: _useKoreanQuizTools
+                    ? () => setState(
+                          () => _showParagraphNumbers = !_showParagraphNumbers,
+                        )
+                    : null,
+              ),
+            )
+          else ...[
+            PassagePanelHeader(_passagePanelLabel(l10n), compact: true),
+            const SizedBox(height: 6),
+            Expanded(
+              child: SingleChildScrollView(child: _buildPassageBody(displayPassage)),
+            ),
+          ],
         ],
       ),
     );
@@ -1691,6 +2085,8 @@ class _EnglishAIQuestionScreenState extends ConsumerState<EnglishAIQuestionScree
         topActionButton: _embedsActionInOptionsPanel,
         bottomActionButton: widget.inlinePassageActions ||
             (_isComposite && !_embedsActionInOptionsPanel),
+        compactChoices: widget.forcePassageSplitLayout ||
+            widget.inlinePassageActions,
       ),
     );
 
@@ -1702,12 +2098,12 @@ class _EnglishAIQuestionScreenState extends ConsumerState<EnglishAIQuestionScree
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
               Expanded(
-                flex: widget.forcePassageSplitLayout ? 1 : (_isComposite ? 3 : 2),
+                flex: widget.forcePassageSplitLayout ? 5 : (_isComposite ? 3 : 2),
                 child: passagePanel,
               ),
               const SizedBox(width: 12),
               Expanded(
-                flex: widget.forcePassageSplitLayout ? 1 : (_isComposite ? 2 : 3),
+                flex: widget.forcePassageSplitLayout ? 6 : (_isComposite ? 2 : 3),
                 child: optionsPanel,
               ),
             ],

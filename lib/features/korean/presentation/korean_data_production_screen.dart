@@ -238,6 +238,9 @@ class _KoreanDataProductionScreenState
     if (!paid || !mounted) return;
 
     setState(() => _isAiExtracting = true);
+    if (mode == PassageAnalysisMode.precise) {
+      beginPreciseAnalysisFallbackWatch();
+    }
     try {
       final result = await _extractWithProvider(
         files: files,
@@ -261,6 +264,9 @@ class _KoreanDataProductionScreenState
         append: append,
         providerLabel: cloudAiProviderLabel(provider),
       );
+      if (mode == PassageAnalysisMode.precise) {
+        showPreciseAnalysisFallbackSnackBarIfNeeded(context);
+      }
     } catch (e) {
       if (mounted) {
         await showCloudAiErrorDialog(

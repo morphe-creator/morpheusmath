@@ -2,22 +2,31 @@
 /// 분야(field) 키로 철학 외 영역을 더 붙일 수 있다.
 library;
 
-/// 학생이 고르는 분야. 지금은 철학만 열려 있다.
+/// 학생이 고르는 독립 읽기 분야.
 class StagedReadingField {
-  const StagedReadingField({
-    required this.id,
-    required this.labelKo,
-  });
+  const StagedReadingField({required this.id, required this.labelKo});
 
   final String id;
   final String labelKo;
 
-  static const philosophy = StagedReadingField(
-    id: 'philosophy',
-    labelKo: '철학',
+  static const philosophy = StagedReadingField(id: 'philosophy', labelKo: '철학');
+
+  static const science = StagedReadingField(id: 'science', labelKo: '과학');
+
+  static const people = StagedReadingField(id: 'people', labelKo: '인물');
+  static const arts = StagedReadingField(id: 'arts', labelKo: '예술');
+  static const socialScience = StagedReadingField(
+    id: 'social_science',
+    labelKo: '사회과학',
   );
 
-  static const List<StagedReadingField> all = [philosophy];
+  static const List<StagedReadingField> all = [
+    philosophy,
+    science,
+    people,
+    arts,
+    socialScience,
+  ];
 
   static StagedReadingField? byId(String id) {
     for (final field in all) {
@@ -27,11 +36,7 @@ class StagedReadingField {
   }
 }
 
-enum StagedReadingIntroPlacement {
-  frontHint,
-  afterStory,
-  afterQuestions,
-}
+enum StagedReadingIntroPlacement { frontHint, afterStory, afterQuestions }
 
 enum StagedReadingUnitKind { unit, exam }
 

@@ -49,7 +49,7 @@ final ElemTree _m1Letter1 = manuscriptTree(
         case 1:
           final l = const ['x', 'y', 'a', 'b'][r.nextInt(4)];
           final a = rnd(r, 2, 9);
-          return choiceQ(r, '$a × $l를 곱셈 기호를 생략해 나타낸 것은?', '$a$l', ['$l$a', '$a + $l'],
+          return midChoiceQ(r, '$a × $l를 곱셈 기호를 생략해 나타낸 것은?', '$a$l', ['$l$a', '$a + $l'],
               '수를 문자 앞에 써요: $a × $l = $a$l');
         case 2:
           final m = rnd(r, 2, 9), q = _nz(r, 9);
@@ -58,7 +58,7 @@ final ElemTree _m1Letter1 = manuscriptTree(
           final a = rnd(r, 2, 9), b = rnd(r, 1, 9);
           final right = midLin(a, b);
           final wrong = [midLin(a, -b), midLin(-a, b), '${a}x × $b'].where((s) => s != right).toList();
-          return choiceQ(r, '어떤 수를 x라 할 때, 어떤 수의 $a배에 ${eulReul(b)} 더한 식은?', right, wrong,
+          return midChoiceQ(r, '어떤 수를 x라 할 때, 어떤 수의 $a배에 ${eulReul(b)} 더한 식은?', right, wrong,
               '어떤 수의 $a배는 ${a}x, 거기에 ${eulReul(b)} 더하면 ${yeyo(right)}.');
       }
     }),
@@ -87,8 +87,8 @@ final ElemTree _m1Letter2 = manuscriptTree(
               '상수항끼리 더해요: ${midMn(b)} + ${_p(d)} = ${midMn(b + d)}');
         default:
           final m = rnd(r, 2, 9), k = _nz(r, 9, lo: 2);
-          final wrong = (['${midMn(k)}y', '${midMn(k)}x^2', midMn(k)]..shuffle(r)).take(2).toList();
-          return choiceQ(r, '${m}x와 동류항인 것은?', '${midMn(k)}x', wrong, '문자와 차수가 같으면 동류항이에요. 계수는 달라도 돼요.');
+          final wrong = ['${midMn(k)}y', '${midMn(k)}x^{2}', midMn(k), '${midMn(k)}xy'];
+          return midChoiceQ(r, '${m}x와 동류항인 것은?', '${midMn(k)}x', wrong, '문자와 차수가 같으면 동류항이에요. 계수는 달라도 돼요.');
       }
     }),
   ],
@@ -121,7 +121,7 @@ final ElemTree _m1Letter3 = manuscriptTree(
         default:
           final right = midLin(a - c, b - d);
           final wrong = [midLin(a + c, b - d), midLin(a - c, b + d), midLin(a + c, b + d)].where((s) => s != right).toList();
-          return choiceQ(r, '(${midLin(a, b)}) − (${midLin(c, d)})을 정리한 식은?', right, wrong,
+          return midChoiceQ(r, '(${midLin(a, b)}) − (${midLin(c, d)})을 정리한 식은?', right, wrong,
               '동류항끼리 정리하면 $right이에요.');
       }
     }),
@@ -445,6 +445,15 @@ final ElemTree _m1Coord2 = manuscriptTree(
     stage('중1-좌표-02', 'compute', _c, '정비례 식과 그래프', 12, 'M1-COO-02-C', (r, i) {
       switch (i % 3) {
         case 0:
+          if (i % 6 == 3) {
+            // 비례상수가 분수인 정비례: 답은 기약분수(분모 2~6).
+            while (true) {
+              final a = rnd(r, 2, 6), y0 = _nz(r, 9), c = rnd(r, 1, 9);
+              if (c == a || gcdInt(y0, a) != 1 || (y0 * c) % a == 0 || (y0 * c).abs() ~/ gcdInt(y0 * c, a) > 40) continue;
+              return frQ('y가 x에 정비례하고 x = $a일 때 y = ${yeyo(midMn(y0))}. x = $c일 때 y의 값은?', y0 * c, a,
+                  '비례상수 a = ${midMn(y0)} ÷ $a = ${midFr(y0, a)}, y = ${midFr(y0, a)}x에 x = $c${hasBatchim('$c') ? '을' : '를'} 넣으면 y = ${midFr(y0 * c, a)}');
+            }
+          }
           final k = _nz(r, 9), a = rnd(r, 1, 6);
           var c = rnd(r, 1, 9);
           while (c == a) {
@@ -457,7 +466,7 @@ final ElemTree _m1Coord2 = manuscriptTree(
           return intQ('y = ${midLin(k, 0)}에서 x = ${midMn(n)}일 때 y의 값은?', k * n, '${midMn(k)} × ${_p(n)} = ${midMn(k * n)}');
         default:
           final k = rnd(r, 2, 9);
-          return choiceQ(r, '다음 중 y가 x에 정비례하는 것은?', 'y = ${k}x', ['y = x + $k', 'y = {$k/x}'], 'y = ax 꼴이 정비례예요.');
+          return midChoiceQ(r, '다음 중 y가 x에 정비례하는 것은?', 'y = ${k}x', ['y = x + $k', 'y = {$k/x}'], 'y = ax 꼴이 정비례예요.');
       }
     }),
   ],
@@ -473,6 +482,15 @@ final ElemTree _m1Coord3 = manuscriptTree(
     stage('중1-좌표-03', 'compute', _c, '반비례 식과 그래프', 12, 'M1-COO-03-C', (r, i) {
       switch (i % 3) {
         case 0:
+          if (i % 6 == 3) {
+            // xy가 x로 나누어떨어지지 않는 반비례: 답은 기약분수(분모 2~12).
+            while (true) {
+              final a = rnd(r, 2, 6), b = rnd(r, 1, 12), c = rnd(r, 2, 12), k = a * b;
+              if (c == a || k % c == 0 || k ~/ gcdInt(k, c) > 60) continue;
+              return frQ('y가 x에 반비례하고 x = $a일 때 y = ${yeyo('$b')}. x = $c일 때 y의 값은?', k, c,
+                  'xy = $a × $b = $k, y = $k ÷ $c = ${midFr(k, c)}');
+            }
+          }
           final a = rnd(r, 2, 6), b = rnd(r, 1, 12), k = a * b;
           final ds = [for (var d = 1; d <= k; d++) if (k % d == 0 && d != a) d];
           final c = ds[r.nextInt(ds.length)];

@@ -260,23 +260,15 @@ class _EnglishProblemProductionListScreenState
         ? _passages.first
         : const EnglishPassage(id: 'retry', title: '오답', text: '');
 
-    if (!await WalletStarGate.spendForExam(
-      context: context,
-      ref: ref,
-      actionLabel: l10n.retryWrongOnly,
-    )) {
-      return;
-    }
-
     await Navigator.of(context).push(
       MaterialPageRoute(
         builder: (_) => EnglishAIQuestionScreen(
           title: l10n.retryWrongOnly,
+          reviewingEnglishWrongs: true,
           passage: fallbackPassage,
           questions: questions,
           questionType: 'practical_exam',
           trackWrongAnswers: true,
-          examStarCharged: true,
         ),
       ),
     );

@@ -255,13 +255,13 @@ void main() {
     expect(container.read(gamificationRepositoryProvider).blueStars, 40);
   });
 
-  testWidgets('통합사회2 트리자유이용권은 만능별 500개이고 연습은 별 없이 열린다', (tester) async {
+  testWidgets('통합사회2 학습 자유이용권은 만능별 500개이고 연습은 별 없이 열린다', (tester) async {
     final container = await _pumpMap(tester, yellow: 520, red: 540, blue: 100);
-    expect(find.text('트리자유이용권'), findsOneWidget);
+    expect(find.text('학습 자유이용권'), findsOneWidget);
     await tester.tap(find.byKey(const ValueKey('social-tree-buy')));
     await tester.pump();
     await tester.pump(const Duration(milliseconds: 300));
-    expect(find.textContaining('만능별 500개로 통합사회2 트리자유이용권'), findsOneWidget);
+    expect(find.textContaining('만능별 500개로 통합사회2 학습 자유이용권'), findsOneWidget);
     expect(find.textContaining('학습 PDF와 Word 파일을 포함한 패키지입니다'), findsOneWidget);
     expect(find.textContaining('하늘별이 차감되지 않습니다'), findsOneWidget);
     expect(find.textContaining('별 개수와 상관없이'), findsOneWidget);
@@ -269,7 +269,7 @@ void main() {
     await tester.tap(find.byKey(const ValueKey('social-tree-confirm')));
     await tester.pump();
     await tester.pump(const Duration(milliseconds: 400));
-    expect(find.textContaining('트리자유이용권을 열었어요'), findsOneWidget);
+    expect(find.textContaining('학습 자유이용권을 열었어요'), findsOneWidget);
     expect(find.textContaining('학습 PDF와 Word 파일을 받을 수 있어요'), findsOneWidget);
     await tester.tap(find.text('확인'));
     await tester.pump();
@@ -280,7 +280,7 @@ void main() {
     expect(find.text('이용권 이용 중'), findsOneWidget);
     await tester.tap(find.byKey(const ValueKey('social-book-int1')));
     await tester.pump();
-    expect(find.text('트리자유이용권'), findsOneWidget);
+    expect(find.text('학습 자유이용권'), findsOneWidget);
     expect(find.text('이용권 이용 중'), findsNothing);
     await tester.tap(find.byKey(const ValueKey('social-book-int2')));
     await tester.pump();
@@ -365,14 +365,14 @@ void main() {
     await tester.tap(find.byKey(const ValueKey('social-tree-buy')));
     await tester.pump();
     await tester.pump(const Duration(milliseconds: 300));
-    expect(find.textContaining('만능별 500개로 통합사회1 트리자유이용권'), findsOneWidget);
+    expect(find.textContaining('만능별 500개로 통합사회1 학습 자유이용권'), findsOneWidget);
 
     expect(find.textContaining('학습 PDF와 Word 파일을 포함한 패키지입니다'), findsOneWidget);
     expect(find.textContaining('하늘별이 차감되지 않습니다'), findsOneWidget);
     await tester.tap(find.byKey(const ValueKey('social-tree-confirm')));
     await tester.pump();
     await tester.pump(const Duration(milliseconds: 400));
-    expect(find.textContaining('트리자유이용권을 열었어요'), findsOneWidget);
+    expect(find.textContaining('학습 자유이용권을 열었어요'), findsOneWidget);
     expect(find.textContaining('학습 PDF와 Word 파일을 받을 수 있어요'), findsOneWidget);
     await tester.tap(find.text('확인'));
     await tester.pump();

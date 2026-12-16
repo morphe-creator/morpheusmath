@@ -7,11 +7,16 @@
 library;
 
 import 'package:flutter/material.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/elem_concept_book.dart';
+import 'package:morpheusmath/templates/concept_recap/concept_recap.dart';
+import 'package:morpheusmath/templates/concept_recap/concept_recap_view.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_readable_choice.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_course.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_lesson.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_step_concept_view.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_figure.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_figure_view.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_text_scale.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_widgets.dart';
 import 'package:morpheusmath/features/science/presentation/mech_energy/ey_chrome.dart';
 import 'package:morpheusmath/features/science/presentation/mech_energy/ey_concept_view.dart';
@@ -24,11 +29,24 @@ class ElemConceptScreen extends StatefulWidget {
     required this.screens,
     this.finishLabel = '이 유형으로 연습',
     this.onFinish,
+    this.wrapChoices = false,
+    this.accumulateDialogue = false,
+    this.recap,
+    this.useTreeRecap = true,
   });
 
   final String title;
+
+  /// 본편 Step 뒤에 여는 마지막 정리(공용 `concept_recap`). null 이면 [useTreeRecap] 일 때
+  /// 원고의 같은 트리 `## 마지막 정리` 를 찾는다(없으면 예전과 똑같이 바로 끝난다).
+  final ConceptRecap? recap;
+  final bool useTreeRecap;
   final List<ElemScreen> screens;
   final String finishLabel;
+  final bool wrapChoices;
+
+  /// Keep the shared messenger transcript above the current dialogue beat.
+  final bool accumulateDialogue;
 
   /// 마지막 쪽의 버튼. 없으면 `true` 를 돌려주며 화면을 닫는다.
   final VoidCallback? onFinish;
@@ -40,6 +58,7 @@ class ElemConceptScreen extends StatefulWidget {
 class _ElemConceptScreenState extends State<ElemConceptScreen> {
   var _page = 0;
   final Map<int, int> _picked = {};
+  var _inRecap = false;
 
   ElemScreen get _screen => widget.screens[_page];
 
@@ -55,17 +74,23 @@ class _ElemConceptScreenState extends State<ElemConceptScreen> {
   Widget build(BuildContext context) {
     final plan = widget.screens.map((sc) => sc.lessonPlan).whereType<ElemLessonPlan>().firstOrNull;
     if (plan != null && plan.steps.isNotEmpty) {
+      final recap = widget.recap ?? (widget.useTreeRecap ? ElemConceptBook.recapFor(plan.treeId) : null);
+      if (recap != null && _inRecap) {
+        return ConceptRecapView(
+          title: widget.title,
+          recap: recap,
+          finishLabel: widget.finishLabel,
+          onFinish: _finish,
+          onBack: () => setState(() => _inRecap = false),
+        );
+      }
       return ElemStepConceptView(
         title: widget.title,
         plan: plan,
-        finishLabel: widget.finishLabel,
-        onFinish: () {
-          if (widget.onFinish != null) {
-            widget.onFinish!();
-          } else {
-            Navigator.of(context).maybePop(true);
-          }
-        },
+        finishLabel: recap == null ? widget.finishLabel : kConceptRecapHeading,
+        wrapChoices: widget.wrapChoices,
+        accumulateDialogue: widget.accumulateDialogue,
+        onFinish: recap == null ? _finish : () => setState(() => _inRecap = true),
       );
     }
     final n = widget.screens.length;
@@ -78,6 +103,7 @@ class _ElemConceptScreenState extends State<ElemConceptScreen> {
     return ElemPageScaffold(
       title: (s.title.isEmpty || s.title == widget.title) ? widget.title : '${widget.title} · ${s.title}',
       right: '${_page + 1} / $n쪽',
+      showRightScale: s.keyPoints.isNotEmpty || figures.isNotEmpty,
       body: s.keyPoints.isNotEmpty ? _pinnedBody(s, figures) : _legacyBody(s, figures),
       bottom: Row(
         children: [
@@ -119,7 +145,10 @@ class _ElemConceptScreenState extends State<ElemConceptScreen> {
           const SizedBox(width: 10),
           FilledButton(
             key: ValueKey(last ? 'elem-concept-finish' : 'elem-concept-next'),
-            style: elemFilled(),
+            style: elemFilled().copyWith(
+              padding: const WidgetStatePropertyAll(EdgeInsets.symmetric(horizontal: 20)),
+              minimumSize: const WidgetStatePropertyAll(Size(96, 46)),
+            ),
             onPressed: last ? _finish : () => setState(() => _page += 1),
             child: Text(nextLabel),
           ),
@@ -132,16 +161,18 @@ class _ElemConceptScreenState extends State<ElemConceptScreen> {
     return Row(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        Expanded(flex: 46, child: _dialogueCard(s)),
+        Expanded(flex: 46, child: ElemTextScalePane.left(child: _dialogueCard(s))),
         if (figures.isNotEmpty) ...[
           const SizedBox(width: 10),
           Expanded(
             flex: 54,
-            child: ElemFigurePanel(
-              key: ValueKey('elem-concept-figure-$_page'),
-              figure: figures.first,
-              initiallyOpen: s.figureOpen,
-              emptyText: '',
+            child: ElemTextScalePane.right(
+              child: ElemFigurePanel(
+                key: ValueKey('elem-concept-figure-$_page'),
+                figure: figures.first,
+                initiallyOpen: s.figureOpen,
+                emptyText: '',
+              ),
             ),
           ),
         ],
@@ -153,18 +184,20 @@ class _ElemConceptScreenState extends State<ElemConceptScreen> {
     return Row(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        Expanded(flex: 38, child: _keyPointsCard(s.keyPoints)),
+        Expanded(flex: 38, child: ElemTextScalePane.left(child: _keyPointsCard(s.keyPoints))),
         const SizedBox(width: 10),
         Expanded(
           flex: 62,
-          child: Column(
-            children: [
-              Expanded(flex: figures.isEmpty ? 1 : 11, child: _dialogueCard(s)),
-              if (figures.isNotEmpty) ...[
-                const SizedBox(height: 8),
-                Expanded(flex: 13, child: _figuresCard(figures)),
+          child: ElemTextScalePane.right(
+            child: Column(
+              children: [
+                Expanded(flex: figures.isEmpty ? 1 : 11, child: _dialogueCard(s)),
+                if (figures.isNotEmpty) ...[
+                  const SizedBox(height: 8),
+                  Expanded(flex: 13, child: _figuresCard(figures)),
+                ],
               ],
-            ],
+            ),
           ),
         ),
       ],
@@ -276,6 +309,29 @@ class _ElemConceptScreenState extends State<ElemConceptScreen> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
+        if (widget.wrapChoices)
+          for (var i = 0; i < check.choices.length; i++)
+            Padding(
+              padding: const EdgeInsets.only(bottom: 6),
+              child: ElemReadableChoice(
+                text: check.choices[i],
+                style: const TextStyle(color: EyChrome.ink, fontSize: 16, height: 1.25, fontWeight: FontWeight.w800),
+                horizontalSpace: 24,
+                buildOption: (label) => OutlinedButton(
+                  key: ValueKey('elem-check-$i'),
+                  style: elemOutlined().copyWith(
+                    alignment: Alignment.centerLeft,
+                    padding: const WidgetStatePropertyAll(EdgeInsets.symmetric(horizontal: 12, vertical: 9)),
+                    backgroundColor: WidgetStatePropertyAll(
+                      !done ? EyChrome.paperCard : i == check.answerIndex ? EyChrome.choiceCorrect : i == picked ? EyChrome.choiceWrong : EyChrome.paperCard,
+                    ),
+                  ),
+                  onPressed: () => setState(() => _picked[_page] = i),
+                  child: label,
+                ),
+              ),
+            )
+        else
         Row(
           children: [
             for (var i = 0; i < check.choices.length; i++) ...[

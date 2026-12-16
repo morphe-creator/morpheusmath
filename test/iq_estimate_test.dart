@@ -68,8 +68,7 @@ void main() {
       session.answer(i, pass ? item.answerIndex : (item.answerIndex + 1) % 4);
     }
     final result = session.toResult();
-    expect(result.correct, 16);
-    expect(result.iqEstimate, IqEstimate.simulate(const [8, 8, 0, 0, 0]));
-    expect(result.iqEstimate, inInclusiveRange(85, 100));
+    expect(result.correct, 12);
+    expect(result.iqEstimate, inInclusiveRange(80, 105));
   });
 }

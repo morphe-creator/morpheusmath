@@ -9,6 +9,8 @@ import 'package:morpheusmath/features/math_training/data/skill_levels.dart';
 import 'package:morpheusmath/features/math_training/domain/function_problem.dart';
 import 'package:morpheusmath/features/math_training/domain/grade_band.dart';
 import 'package:morpheusmath/features/math_training/domain/math_problem.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/elem_homework.dart';
+import 'package:morpheusmath/features/math_training/elementary/domain/elem_course.dart';
 
 /// 수학 연산 레벨 문제를 대결용 객관식으로 바꾼다.
 ///
@@ -31,6 +33,13 @@ class DuelMathQuestionFactory {
 
   /// 중1 정수·초등 음수 단원처럼 부호를 배우는 단계인지.
   static bool unitTeachesNegatives(String stageId) {
+    if (ElemHomework.isElemStage(stageId)) {
+      final treeId = ElemHomework.treeIdOf(stageId) ?? '';
+      final found = ElemHomework.locate(treeId);
+      if (found == null) return false;
+      if (found.grade >= 7) return true;
+      return treeId.contains('음수') || treeId.contains('정수');
+    }
     final level = findSkillLevel(stageId);
     if (level == null) return false;
     if (level.gradeBand != GradeBand.elementary) return true;
@@ -45,6 +54,16 @@ class DuelMathQuestionFactory {
   static final _selfContainedFigure = RegExp(r'줄기와 잎 그림|그림 카드');
   static final _space = RegExp(r'\s+');
 
+  /// '오른쪽 삼각형에서 변 CA를 터치해.'처럼 그림을 눌러야 하는 활동.
+  /// 대결은 그 그림이 없고 보기가 수라서 문제만으로 풀 수 없다.
+  static final _touchWord = RegExp(r'터치');
+  static final _touchFigurePart = RegExp(r'꼭짓점|변|높이|∠');
+
+  /// 학습 화면 칠판에만 있는 자료표(줄기와 잎 그림·도수분포표) 머리줄.
+  static final _dataTableHead = RegExp(r'^\s*(줄기\s*│\s*잎|계급\s*│\s*도수)');
+  static final _digit = RegExp(r'\d');
+  static final _wideGap = RegExp(r'\s{2,}');
+
   /// 만들 수 있는 문항만 돌려준다. 단원의 서로 다른 문제 수가 [generateCount]보다
   /// 적거나(풀이 작은 단원) 일부가 대결에 못 쓰이면 그만큼 적게, 아예 없으면 빈 목록을 준다.
   /// 부족하다고 더 만들려고 반복하지 않는다.
@@ -53,6 +72,9 @@ class DuelMathQuestionFactory {
     int generateCount = 24,
     Random? rng,
   }) {
+    if (ElemHomework.isElemStage(stageId)) {
+      return _buildElem(stageId, generateCount: generateCount, rng: rng);
+    }
     final random = rng ?? Random();
     List<MathProblem> generated;
     try {
@@ -120,6 +142,10 @@ class DuelMathQuestionFactory {
       return false;
     }
     if (p.geometryExtras != null || p.functionExtras != null) return true;
+    if (_touchWord.hasMatch(p.question) &&
+        _touchFigurePart.hasMatch(p.question)) {
+      return false;
+    }
     final text = p.question.replaceAll(_selfContainedFigure, '');
     return !_figureWords.hasMatch(text);
   }
@@ -143,7 +169,36 @@ class DuelMathQuestionFactory {
           break;
       }
     }
-    return (parsed?.prompt ?? problem.question).trim();
+    return _withDataTable(problem, (parsed?.prompt ?? problem.question).trim());
+  }
+
+  /// 자료가 칠판(줄기와 잎 그림·도수분포표)에만 있는 문항은 문제 아래에 자료를
+  /// 글로 붙인다. 정답을 알려 주는 '읽는 법' 줄과 합계 줄은 뺀다.
+  static String _withDataTable(MathProblem problem, String prompt) {
+    if (problem.geometryExtras != null || problem.functionExtras != null) {
+      return prompt;
+    }
+    String? page;
+    for (final b in problem.blackboardPages) {
+      if (_dataTableHead.hasMatch(b)) {
+        page = b;
+        break;
+      }
+    }
+    if (page == null) return prompt;
+    final lines = page.split('\n');
+    final head = lines.first.trim().replaceAll(_wideGap, ' ');
+    final rows = [
+      for (final line in lines.skip(1))
+        if (line.contains('│') &&
+            _digit.hasMatch(line) &&
+            !line.contains('합계') &&
+            !line.trimLeft().startsWith('읽는 법'))
+          line.trim().replaceAll(_wideGap, ' '),
+    ];
+    if (rows.isEmpty) return prompt;
+    final stem = prompt.replaceFirst('오른쪽 줄기와 잎 그림', '아래 줄기와 잎 그림');
+    return '$stem\n$head\n${rows.join('\n')}';
   }
 
   static ({List<String> options, int correctIndex})? _choicesFor(
@@ -422,4 +477,105 @@ class DuelMathQuestionFactory {
       correctIndex: answer - 1,
     );
   }
+  static List<DuelQuestion> _buildElem(
+    String stageId, {
+    int generateCount = 24,
+    Random? rng,
+  }) {
+    final tree = ElemHomework.treeOf(stageId);
+    if (tree == null || tree.stages.isEmpty) return const [];
+    final random = rng ?? Random();
+    final usable = <ElemProblem>[];
+    final seen = <String>{};
+    for (final stage in tree.stages) {
+      final batch = stage.buildSet(random, count: generateCount);
+      for (final p in batch) {
+        if (!_elemUsable(p)) continue;
+        if (!seen.add(p.key)) continue;
+        usable.add(p);
+        if (usable.length >= generateCount) break;
+      }
+      if (usable.length >= generateCount) break;
+    }
+    if (usable.isEmpty) return const [];
+    final answerPool = {
+      for (final p in usable) p.answer.trim(),
+    }..removeWhere((a) => a.isEmpty);
+    final out = <DuelQuestion>[];
+    for (var i = 0; i < usable.length; i++) {
+      final p = usable[i];
+      final prompt = p.prompt.trim();
+      if (prompt.isEmpty) continue;
+      final built = _elemChoices(stageId, p, answerPool, random);
+      if (built == null) continue;
+      out.add(
+        DuelQuestion(
+          id: '$stageId-elem-$i-${prompt.hashCode.toUnsigned(20)}',
+          prompt: prompt,
+          sentence: '',
+          options: built.options,
+          correctIndex: built.correctIndex,
+        ),
+      );
+    }
+    return out;
+  }
+
+  static final _elemTouch = RegExp(r'터치');
+  static final _elemTouchPart = RegExp(r'꼭짓점|변|높이|∠');
+  static final _elemNeedFigure = RegExp(
+    r'그림|아래 그래프|위 그래프|다음 그래프|그래프를 보고|표를 보고|좌표평면 위의 점을 보고',
+  );
+  static final _elemSelfFigure = RegExp(r'줄기와 잎 그림|그림 카드');
+  static final _elemDigit = RegExp(r'\d');
+
+  /// 대결에서 그림 없이 풀 수 있는 학습소 문항만 쓴다. 그림 보기·터치 활동은 뺀다.
+  static bool _elemUsable(ElemProblem p) {
+    if (p.answer.trim().isEmpty) return false;
+    if (p.choiceFigures != null) return false;
+    if (_elemTouch.hasMatch(p.prompt) && _elemTouchPart.hasMatch(p.prompt)) {
+      return false;
+    }
+    if (p.figure != null) {
+      final text = p.prompt.replaceAll(_elemSelfFigure, '');
+      if (_elemNeedFigure.hasMatch(text)) return false;
+      if (!_elemDigit.hasMatch(p.prompt)) return false;
+    }
+    return true;
+  }
+
+  static ({List<String> options, int correctIndex})? _elemChoices(
+    String stageId,
+    ElemProblem problem,
+    Set<String> pool,
+    Random rng,
+  ) {
+    final correct = problem.answer.trim();
+    if (correct.isEmpty) return null;
+    final allowNegative = allowsNegativeChoices(stageId, correct);
+    final wrong = <String>[];
+    if (problem.choices != null) {
+      for (final o in problem.choices!) {
+        final t = o.trim();
+        if (t.isEmpty || t == correct || wrong.contains(t)) continue;
+        if (!allowNegative && DuelMathDistractors.looksNegative(t)) continue;
+        wrong.add(t);
+      }
+    }
+    if (wrong.length < 3) {
+      final extra = DuelMathDistractors.pick(
+        correct,
+        rng: rng,
+        pool: pool,
+        exclude: [correct, ...wrong],
+        allowNegative: allowNegative,
+        count: 3 - wrong.length,
+      );
+      if (extra != null) wrong.addAll(extra);
+    }
+    if (wrong.length < 3) return null;
+    final options = [correct, ...wrong.take(3)]..shuffle(rng);
+    return (options: options, correctIndex: options.indexOf(correct));
+  }
+
 }

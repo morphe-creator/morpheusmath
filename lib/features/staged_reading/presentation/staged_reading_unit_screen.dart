@@ -19,6 +19,9 @@ import 'package:morpheusmath/features/staged_reading/data/staged_reading_routes.
 import 'package:morpheusmath/features/staged_reading/presentation/staged_reading_pass.dart';
 import 'package:morpheusmath/features/staged_reading/presentation/staged_reading_philosopher_card.dart';
 import 'package:morpheusmath/features/staged_reading/presentation/staged_reading_scaffold.dart';
+import 'package:morpheusmath/features/staged_reading/presentation/staged_reading_narrated_comic.dart';
+import 'package:morpheusmath/features/staged_reading/domain/philosophy_passage_speakers.dart';
+import 'package:morpheusmath/features/staged_reading/presentation/philosophy_passage_speech.dart';
 
 /// 이야기·설명 글을 읽고 문제로 넘어가는 화면.
 class StagedReadingUnitScreen extends ConsumerStatefulWidget {
@@ -43,6 +46,9 @@ class _StagedReadingUnitScreenState
   var _entryCost = 0;
   var _showQuestionFirst = false;
   var _showReflection = false;
+  static const _goalHiddenKey = 'staged_reading_hide_goal_v1';
+  var _readingGoalHidden = false;
+  var _showNarration = false;
   var _elementaryInfoTab = 0;
 
   StagedReadingUnit? get _unit {
@@ -68,6 +74,7 @@ class _StagedReadingUnitScreenState
     }
     final store = ref.read(lessonMasteryStoreProvider);
     final prefs = ref.read(sharedPreferencesProvider);
+    _readingGoalHidden = prefs.getBool(_goalHiddenKey) ?? false;
     final cueId = StagedReadingPlacementStore.pendingCueUnitId(prefs);
     final startId = StagedReadingPlacementStore.loadPlacement(
       prefs,
@@ -246,6 +253,7 @@ class _StagedReadingUnitScreenState
             child: StagedReadingParagraphs(
               title: '본문',
               paragraphs: unit.storyParagraphs,
+              source: 'story',
             ),
           ),
           const SizedBox(height: 12),
@@ -294,6 +302,7 @@ class _StagedReadingUnitScreenState
             child: StagedReadingParagraphs(
               title: '해설',
               paragraphs: unit.explainParagraphs,
+              source: 'explain',
             ),
           ),
           const SizedBox(height: 12),
@@ -383,7 +392,9 @@ class _StagedReadingUnitScreenState
         .map((philosopher) => philosopher.nameKo.trim())
         .where((name) => name.isNotEmpty)
         .join(' · ');
-    final heading = names.isEmpty ? '철학자의 생각' : '$names의 생각';
+    final heading = unit.field == StagedReadingField.philosophy.id
+        ? (names.isEmpty ? '철학자의 생각' : '$names의 생각')
+        : '우리 주변에서 더 찾아보기';
     final paragraphs = _reflectionParagraphs(unit);
 
     return Padding(
@@ -537,13 +548,14 @@ class _StagedReadingUnitScreenState
       child: StagedReadingParagraphs(
         title: '본문',
         paragraphs: unit.storyParagraphs,
+        source: 'story',
       ),
     );
   }
 
   Widget _elementaryInfoTabs() {
     return Align(
-      alignment: Alignment.centerRight,
+      alignment: Alignment.centerLeft,
       child: SegmentedButton<int>(
         key: const ValueKey('staged-reading-info-tabs'),
         segments: const [
@@ -563,11 +575,21 @@ class _StagedReadingUnitScreenState
             ),
             icon: Icon(Icons.text_fields_rounded, size: 18),
           ),
+          ButtonSegment<int>(
+            value: 2,
+            label: Text('다음'),
+            icon: Icon(Icons.psychology_alt_outlined, size: 18),
+          ),
         ],
         selected: {_elementaryInfoTab},
         showSelectedIcon: false,
         onSelectionChanged: (selection) {
-          setState(() => _elementaryInfoTab = selection.first);
+          final selected = selection.first;
+          if (selected == 2) {
+            setState(() => _showReflection = true);
+          } else {
+            setState(() => _elementaryInfoTab = selected);
+          }
         },
         style: ButtonStyle(
           foregroundColor: WidgetStateProperty.resolveWith(
@@ -608,20 +630,8 @@ class _StagedReadingUnitScreenState
       child: StagedReadingParagraphs(
         title: '해설',
         paragraphs: unit.explainParagraphs,
+        source: 'explain',
       ),
-    );
-  }
-
-  Widget _elementaryReflectionButton(StagedReadingUnit unit) {
-    return FilledButton(
-      key: ValueKey('staged-reading-open-reflection-${unit.id}'),
-      style: FilledButton.styleFrom(
-        backgroundColor: SocialStudyChrome.seal,
-        foregroundColor: Colors.white,
-        minimumSize: const Size.fromHeight(48),
-      ),
-      onPressed: () => setState(() => _showReflection = true),
-      child: const Text('생각해보기'),
     );
   }
 
@@ -634,7 +644,48 @@ class _StagedReadingUnitScreenState
       builder: (context, box) {
         final narrow = box.maxWidth < 720;
         final philosopherQuotes = _elementaryPhilosopherQuotes(unit);
+        final hasSpeech = usesPhilosophyPassageSpeech(unit);
+        final hasGoal =
+            unit.field != StagedReadingField.philosophy.id &&
+            unit.frontHint.isNotEmpty;
+        final goalToggle = hasGoal
+            ? OutlinedButton.icon(
+                key: const ValueKey('staged-reading-goal-toggle'),
+                icon: Icon(
+                  _readingGoalHidden
+                      ? Icons.visibility_outlined
+                      : Icons.visibility_off_outlined,
+                ),
+                label: Text(_readingGoalHidden ? '목표 보이기' : '목표 숨기기'),
+                style: OutlinedButton.styleFrom(
+                  foregroundColor: SocialStudyChrome.ink,
+                  side: const BorderSide(color: SocialStudyChrome.line),
+                  padding: const EdgeInsets.symmetric(horizontal: 10),
+                ),
+                onPressed: () {
+                  final hide = !_readingGoalHidden;
+                  setState(() => _readingGoalHidden = hide);
+                  unawaited(
+                    ref
+                        .read(sharedPreferencesProvider)
+                        .setBool(_goalHiddenKey, hide),
+                  );
+                },
+              )
+            : null;
         final heading = <Widget>[
+          if (hasSpeech) ...[
+            PhilosophyPassageSpeechBar(
+              onOpenNarration: stagedReadingComicAsset(unit) == null
+                  ? null
+                  : () => setState(() => _showNarration = true),
+              trailing: goalToggle,
+            ),
+            const SizedBox(height: 8),
+          ] else if (goalToggle != null) ...[
+            Align(alignment: Alignment.centerLeft, child: goalToggle),
+            const SizedBox(height: 8),
+          ],
           if (notice.isNotEmpty) ...[
             Text(
               notice,
@@ -644,6 +695,14 @@ class _StagedReadingUnitScreenState
               ),
             ),
           ],
+          if (hasGoal && !_readingGoalHidden)
+            StagedReadingCard(
+              key: const ValueKey('staged-reading-reading-goal'),
+              child: StagedReadingParagraphs(
+                title: '오늘의 읽기 목표',
+                paragraphs: unit.frontHint,
+              ),
+            ),
           if (philosopherQuotes.isNotEmpty) ...[
             if (notice.isNotEmpty) const SizedBox(height: 6),
             _elementaryPhilosopherWords(unit),
@@ -659,11 +718,9 @@ class _StagedReadingUnitScreenState
               ...heading,
               _elementaryStoryCard(unit),
               const SizedBox(height: 12),
-              _elementaryInfoTabs(),
-              const SizedBox(height: 10),
               _elementarySelectedInfo(unit),
               const SizedBox(height: 12),
-              _elementaryReflectionButton(unit),
+              _elementaryInfoTabs(),
             ],
           );
         }
@@ -692,8 +749,6 @@ class _StagedReadingUnitScreenState
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.stretch,
                         children: [
-                          _elementaryInfoTabs(),
-                          const SizedBox(height: 10),
                           Expanded(
                             child: ListView(
                               key: const ValueKey(
@@ -703,7 +758,7 @@ class _StagedReadingUnitScreenState
                             ),
                           ),
                           const SizedBox(height: 10),
-                          _elementaryReflectionButton(unit),
+                          _elementaryInfoTabs(),
                         ],
                       ),
                     ),
@@ -714,6 +769,20 @@ class _StagedReadingUnitScreenState
           ),
         );
       },
+    );
+  }
+
+  Widget _elementaryNarrationScreen(StagedReadingUnit unit) {
+    return ColoredBox(
+      key: ValueKey('staged-reading-narration-fullscreen-${unit.id}'),
+      color: Colors.black,
+      child: StagedReadingNarratedComic(
+        unit: unit,
+        fullScreen: true,
+        sideControls: PhilosophyPassageFullscreenControls(
+          onClose: () => setState(() => _showNarration = false),
+        ),
+      ),
     );
   }
 
@@ -919,13 +988,25 @@ class _StagedReadingUnitScreenState
       );
     }
 
-    return StagedReadingScaffold(
+    final scaffold = StagedReadingScaffold(
       title: unit.displayTitle,
       body: _readingBody(
         unit: unit,
         examPassages: examPassages,
         notice: notice,
       ),
+    );
+    if (!usesPhilosophyPassageSpeech(unit)) return scaffold;
+    return PhilosophyPassageSpeechHost(
+      unit: unit,
+      autoStart: false,
+      storyOnly: false,
+      onSpeakingExplain: () {
+        if (_elementaryInfoTab != 0) {
+          setState(() => _elementaryInfoTab = 0);
+        }
+      },
+      child: _showNarration ? _elementaryNarrationScreen(unit) : scaffold,
     );
   }
 }

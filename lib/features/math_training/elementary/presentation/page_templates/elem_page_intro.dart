@@ -10,6 +10,9 @@
 library;
 
 import 'package:flutter/material.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_ink.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_scroll_hint.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_text_scale.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_widgets.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/page_templates/elem_page_motion.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/page_templates/elem_page_template.dart';
@@ -28,15 +31,21 @@ Widget buildElemPageIntro(ElemPageContext c) {
       children: [
         Expanded(
           flex: 5,
-          child: Center(
-            child: SingleChildScrollView(
-              child: ElemAppear(
-                offset: const Offset(-0.08, 0),
-                child: elemMathText(
-                  title,
-                  key: const ValueKey('elem-intro-title'),
-                  textAlign: TextAlign.center,
-                  style: const TextStyle(color: EyChrome.ink, fontSize: 30, fontWeight: FontWeight.w900, height: 1.25),
+          child: ElemTextScalePane.left(
+            child: ElemInkLayer(
+              child: Center(
+                child: ElemScrollHint(
+                  child: SingleChildScrollView(
+                  child: ElemAppear(
+                    offset: const Offset(-0.08, 0),
+                    child: elemMathText(
+                      title,
+                      key: const ValueKey('elem-intro-title'),
+                      textAlign: TextAlign.center,
+                      style: const TextStyle(color: EyChrome.ink, fontSize: 30, fontWeight: FontWeight.w900, height: 1.25),
+                    ),
+                  ),
+                ),
                 ),
               ),
             ),
@@ -50,17 +59,21 @@ Widget buildElemPageIntro(ElemPageContext c) {
         ),
         Expanded(
           flex: 6,
-          child: LayoutBuilder(
-            builder: (context, box) => Center(
-              child: SingleChildScrollView(
-                child: ElemChatMessage(
-                  delay: const Duration(milliseconds: 280),
-                  child: ElemBubble(
-                    key: const ValueKey('elem-intro-question'),
-                    student: false,
-                    text: question,
-                    maxWidth: box.maxWidth,
+          child: ElemTextScalePane.right(
+            child: LayoutBuilder(
+              builder: (context, box) => Center(
+                child: ElemScrollHint(
+                  child: SingleChildScrollView(
+                  child: ElemChatMessage(
+                    delay: const Duration(milliseconds: 280),
+                    child: ElemBubble(
+                      key: const ValueKey('elem-intro-question'),
+                      student: false,
+                      text: question,
+                      maxWidth: box.maxWidth,
+                    ),
                   ),
+                ),
                 ),
               ),
             ),

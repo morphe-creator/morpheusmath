@@ -7,6 +7,7 @@ library;
 import 'dart:math';
 
 import 'package:morpheusmath/features/math_training/elementary/data/elem_upper_kit.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/mid2_geo_kit.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_course.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_figure.dart';
 
@@ -35,9 +36,9 @@ ElemProblem piQ(String prompt, int coef, String explanation, {ElemFigure? figure
 // ───────────────────────── 문항 조각: 기본 도형 ─────────────────────────
 
 ElemProblem _footOf(Random r) {
-  return choiceQ(r, '점 A에서 직선 l에 수선을 내렸을 때, 수선의 발은 어느 점일까요?', 'H', ['A', 'B', 'C'],
+  return midChoiceQ(r, '점 A에서 직선 l에 수선을 내렸을 때, 수선의 발은 어느 점일까요?', 'H', ['A', 'B', 'C', 'P'],
       '수선의 발은 수선과 직선이 만나는 점 H예요.',
-      figure: const ElemLinesFigure('foot', labels: ['A', 'H', 'l']), count: 4);
+      figure: const ElemLinesFigure('foot', labels: ['A', 'H', 'l']));
 }
 
 ElemProblem _midpoint(Random r) {
@@ -49,48 +50,6 @@ ElemProblem _supplement(Random r) {
   var a = rnd(r, 10, 170);
   if (a == 90) a = 95;
   return numQ('한 직선 위에서 ∠a = $a°일 때, 이웃한 ∠b는 몇 도일까?', 180 - a, '180° − $a° = ${180 - a}°');
-}
-
-ElemProblem _complement(Random r) {
-  final a = rnd(r, 5, 85);
-  return numQ('∠A = $a°일 때, ∠A와 합하여 직각이 되는 각은 몇 도일까?', 90 - a, '90° − $a° = ${90 - a}°');
-}
-
-ElemProblem _segSum(Random r) {
-  final x = rnd(r, 3, 30), y = rnd(r, 3, 30);
-  return numQ('세 점 A, B, C가 한 직선 위에 있고 B는 A와 C 사이에 있어요. AB = ${x}cm, BC = ${y}cm이면 AC는 몇 cm일까?', x + y,
-      '$x + $y = ${x + y}(cm)');
-}
-
-ElemProblem _vertEq(Random r) {
-  late int x, m, n, p, q, ang;
-  do {
-    x = rnd(r, 5, 25);
-    m = rnd(r, 3, 5);
-    n = rnd(r, 1, 2);
-    p = rnd(r, 5, 30);
-    q = p + (m - n) * x;
-    ang = m * x + p;
-  } while (ang <= 0 || ang >= 180 || n * x + q <= 0 || n * x + q >= 180);
-  final right = n == 1 ? 'x' : '${n}x';
-  return numQ('두 직선이 만나서 생긴 맞꼭지각의 크기가 (${m}x + $p)°, ($right + $q)°일 때 x의 값은?', x,
-      '맞꼭지각은 같아요: ${m}x + $p = $right + $q, ${m - n}x = ${q - p}, x = $x');
-}
-
-ElemProblem _parallelNeighbor(Random r) {
-  final a = rnd(r, 20, 160);
-  return numQ('l // m이고 ∠a = $a°일 때, ∠a의 동위각과 이웃한 각의 크기는 몇 도일까?', 180 - a, '동위각은 $a°, 이웃한 각은 180° − $a° = ${180 - a}°');
-}
-
-ElemProblem _crossSum(Random r) {
-  final a = rnd(r, 20, 160);
-  return numQ('두 직선이 만나서 네 각이 생겼어요. 한 각이 $a°일 때 나머지 세 각의 합은 몇 도일까?', 360 - a, '네 각의 합은 360°: 360° − $a° = ${360 - a}°');
-}
-
-ElemProblem _corrEq(Random r) {
-  final a = rnd(r, 5, 20), b = rnd(r, 30, 80);
-  final x = b - a;
-  return numQ('l // m이고 동위각이 (2x + $a)°, (x + $b)°일 때 x의 값은?', x, '동위각은 같아요: 2x + $a = x + $b, x = ${b - a}');
 }
 
 ElemProblem _spaceParallel(Random r) {
@@ -107,11 +66,6 @@ ElemProblem _spaceSkew(Random r) {
 ElemProblem _spaceSide(Random r) {
   final n = rnd(r, 3, 20);
   return numQ('$n각기둥에서 밑면과 수직으로 만나는 면은 모두 몇 개일까?', n, '옆면은 모두 밑면에 수직이라서 $n개');
-}
-
-ElemProblem _spaceDist(Random r) {
-  final a = rnd(r, 2, 15), b = rnd(r, 2, 15), c = rnd(r, 2, 30);
-  return numQ('가로 ${a}cm, 세로 ${b}cm, 높이 ${c}cm인 직육면체에서 서로 평행한 두 밑면 사이의 거리는 몇 cm일까?', c, '두 밑면 사이의 거리는 높이 ${c}cm');
 }
 
 // ───────────────────────── 문항 조각: 작도와 합동 ─────────────────────────
@@ -136,13 +90,6 @@ ElemProblem _perpHalf(Random r) {
   return numQ('AB = ${2 * k}cm인 선분의 수직이등분선이 AB와 만나는 점을 M이라 할 때 AM은 몇 cm일까?', k, '중점이라서 ${2 * k} ÷ 2 = $k(cm)');
 }
 
-ElemProblem _angleLeft(Random r) {
-  final a = rnd(r, 20, 90), b = rnd(r, 20, 80);
-  final c = 180 - a - b;
-  if (c <= 0) return _angleLeft(r);
-  return numQ('삼각형 ABC에서 ∠B = $a°, ∠C = $b°일 때 ∠A는 몇 도일까?', c, '180° − $a° − $b° = $c°');
-}
-
 ElemProblem _triMax(Random r) {
   final a = rnd(r, 2, 15), b = a + rnd(r, 1, 15);
   return numQ('두 변의 길이가 ${a}cm, ${b}cm인 삼각형에서 나머지 한 변의 길이를 자연수로 할 때 가장 클 수 있는 값은?', a + b - 1,
@@ -163,57 +110,6 @@ ElemProblem _triCan(Random r) {
   return choiceQ(r, '세 변의 길이가 ${a}cm, ${b}cm, ${c}cm인 삼각형을 만들 수 있을까요?', yes ? '만들 수 있다' : '만들 수 없다', [yes ? '만들 수 없다' : '만들 수 있다'],
       '가장 긴 변 ${s[2]} ${yes ? '<' : '≥'} 나머지 두 변의 합 ${s[0]} + ${s[1]} = ${s[0] + s[1]}',
       count: 2);
-}
-
-ElemProblem _corrSide(Random r) {
-  final pairs = [('AB', 'DE'), ('BC', 'EF'), ('CA', 'FD')];
-  final (p, q) = _pick(r, pairs);
-  final a = rnd(r, 3, 50);
-  return numQ('△ABC ≡ △DEF이고 $p = ${a}cm일 때 $q는 몇 cm일까?', a, '$p의 대응변이 $q라서 같아요: ${a}cm');
-}
-
-ElemProblem _corrAngle(Random r) {
-  final pairs = [('A', 'D'), ('B', 'E'), ('C', 'F')];
-  final (p, q) = _pick(r, pairs);
-  final a = rnd(r, 20, 120);
-  return numQ('△ABC ≡ △DEF이고 ∠$p = $a°일 때 ∠$q는 몇 도일까?', a, '∠$p의 대응각이 ∠$q라서 같아요: $a°');
-}
-
-ElemProblem _congCond(Random r) {
-  var a = rnd(r, 3, 12), b = rnd(r, 3, 12), c = rnd(r, 3, 12);
-  while (a + b <= c || b + c <= a || c + a <= b) {
-    a = rnd(r, 3, 12);
-    b = rnd(r, 3, 12);
-    c = rnd(r, 3, 12);
-  }
-  final x = rnd(r, 30, 80), y = rnd(r, 30, 80);
-  switch (r.nextInt(3)) {
-    case 0:
-      return choiceQ(r, 'AB = DE = ${a}cm, BC = EF = ${b}cm, CA = FD = ${c}cm이면 두 삼각형이 합동인 조건은?', 'SSS', ['SAS', 'ASA'], '세 변이 각각 같으면 SSS 합동');
-    case 1:
-      return choiceQ(r, 'AB = DE = ${a}cm, ∠B = ∠E = $x°, BC = EF = ${b}cm이면 두 삼각형이 합동인 조건은?', 'SAS', ['SSS', 'ASA'],
-          '두 변과 끼인각이 같으면 SAS 합동');
-    default:
-      return choiceQ(r, '∠B = ∠E = $x°, BC = EF = ${a}cm, ∠C = ∠F = $y°이면 두 삼각형이 합동인 조건은?', 'ASA', ['SSS', 'SAS'],
-          '한 변과 양 끝각이 같으면 ASA 합동');
-  }
-}
-
-ElemProblem _congNot(Random r) {
-  final a = rnd(r, 3, 12), b = rnd(r, 3, 12);
-  final x = rnd(r, 30, 80);
-  const yes = '합동이다';
-  const no = '합동이라고 할 수 없다';
-  switch (r.nextInt(4)) {
-    case 0:
-      return choiceQ(r, 'AB = DE = ${a}cm, BC = EF = ${b}cm, ∠A = ∠D = $x°이면 두 삼각형은 합동일까요?', no, [yes], '∠A는 두 변 사이의 각이 아니라서 SAS가 아니에요', count: 2);
-    case 1:
-      return choiceQ(r, '∠A = ∠D = $x°, ∠B = ∠E, ∠C = ∠F이면 두 삼각형은 합동일까요?', no, [yes], '각만 같으면 크기가 다른 삼각형도 있어요', count: 2);
-    case 2:
-      return choiceQ(r, 'AB = DE = ${a}cm, ∠B = ∠E = $x°, BC = EF = ${b}cm이면 두 삼각형은 합동일까요?', yes, [no], '두 변과 끼인각이 같아서 SAS 합동', count: 2);
-    default:
-      return choiceQ(r, 'AB = DE = ${a}cm, BC = EF = ${b}cm, CA = FD = ${a + b - 1}cm이면 두 삼각형은 합동일까요?', yes, [no], '세 변이 각각 같아서 SSS 합동', count: 2);
-  }
 }
 
 // ───────────────────────── 문항 조각: 평면도형·입체도형 ─────────────────────────
@@ -288,9 +184,9 @@ ElemProblem _whichNet(Random r) {
   ];
   final (kind, label, sides) = items[r.nextInt(items.length)];
   final pool = ['정육면체', '원기둥', '원뿔', '삼각기둥', '구']..remove(label);
-  return choiceQ(r, '이 전개도는 어떤 입체도형일까요?', label, pool,
+  return midChoiceQ(r, '이 전개도는 어떤 입체도형일까요?', label, pool,
       '전개도의 면 모양을 보면 ${label}이에요.',
-      figure: ElemNetFigure(kind, sides: sides), count: 4);
+      figure: ElemNetFigure(kind, sides: sides));
 }
 
 ElemProblem _prismCount(Random r) {
@@ -341,21 +237,6 @@ ElemProblem _euler(Random r) {
       '${n + 1} − ${2 * n} + 면 = 2, 면 = ${n + 1}');
 }
 
-ElemProblem _rotateArea(Random r) {
-  final a = rnd(r, 2, 15), b = rnd(r, 2, 15);
-  return piQ('가로 ${a}cm, 세로 ${b}cm인 직사각형을 세로를 축으로 한 바퀴 돌렸어요. 회전축에 수직인 평면으로 자른 단면의 넓이는 몇 π cm²일까? (π를 써서)', a * a,
-      '단면은 반지름 ${a}cm인 원: π × $a² = ${a * a}π');
-}
-
-ElemProblem _prismVolume(Random r) {
-  if (r.nextBool()) {
-    final a = rnd(r, 2, 15), b = rnd(r, 2, 15), c = rnd(r, 2, 15);
-    return numQ('가로 ${a}cm, 세로 ${b}cm, 높이 ${c}cm인 직육면체의 부피는 몇 cm³일까?', a * b * c, '$a × $b × $c = ${a * b * c}(cm³)');
-  }
-  final s = rnd(r, 3, 40), h = rnd(r, 2, 20);
-  return numQ('밑넓이가 ${s}cm²이고 높이가 ${h}cm인 기둥의 부피는 몇 cm³일까?', s * h, '$s × $h = ${s * h}(cm³)');
-}
-
 ElemProblem _cylSurface(Random r) {
   final rad = rnd(r, 2, 12), h = rnd(r, 2, 15);
   return piQ('반지름이 ${rad}cm, 높이가 ${h}cm인 원기둥의 겉넓이는 몇 π cm²일까? (π를 써서)', 2 * rad * rad + 2 * rad * h,
@@ -377,15 +258,6 @@ ElemProblem _sphere(Random r) {
   return piQ('반지름이 ${rad}cm인 구의 겉넓이는 몇 π cm²일까? (π를 써서)', 4 * rad * rad, '4 × $rad² = ${4 * rad * rad}π');
 }
 
-ElemProblem _triExterior(Random r) {
-  var a = rnd(r, 20, 80), b = rnd(r, 20, 80);
-  while (a + b >= 160) {
-    a = rnd(r, 20, 80);
-    b = rnd(r, 20, 80);
-  }
-  return numQ('삼각형에서 ∠A = $a°, ∠B = $b°일 때, 꼭짓점 C의 외각은 몇 도일까?', a + b,
-      '이웃하지 않는 두 내각의 합 $a + $b = ${a + b}');
-}
 ElemProblem _coneSurface(Random r) {
   final rad = rnd(r, 3, 12), l = rad + rnd(r, 1, 10);
   return piQ('밑면의 반지름이 ${rad}cm, 모선의 길이가 ${l}cm인 원뿔의 겉넓이는 몇 π cm²일까? (π를 써서)', rad * rad + rad * l,
@@ -446,8 +318,14 @@ ElemProblem _modeOf(Random r) {
 ElemProblem _whichRep(Random r) {
   final mid = rnd(r, 8, 20);
   final xs = [mid - 3, mid - 1, mid, mid + 2, mid + 40];
-  return choiceQ(r, '자료 ${xs.join(', ')}에서 극단값의 영향을 덜 받는 대푯값은?', '중앙값', ['평균'],
-      '아주 큰 값 ${mid + 40} 때문에 평균이 흔들려요. 중앙값은 $mid이에요.', count: 2);
+  return choiceQ(
+    r,
+    '자료 ${xs.join(', ')}에서 극단값의 영향을 덜 받는 대푯값은?',
+    '중앙값',
+    ['평균', '최빈값'],
+    '아주 큰 값 ${mid + 40} 때문에 평균이 흔들려요. 자료를 순서대로 놓았을 때 가운데 값인 중앙값은 $mid이에요.',
+    count: 3,
+  );
 }
 
 
@@ -469,7 +347,7 @@ ElemProblem _whichClass(Random r) {
   final start = s == 5 ? 5 * rnd(r, 24, 37) : 10 * rnd(r, 12, 18);
   final x = r.nextInt(3) == 0 ? start : start + rnd(r, 0, s - 1);
   String lab(int a) => '$a 이상 ${a + s} 미만';
-  return choiceQ(r, '키가 ${x}cm인 학생이 속하는 계급은? (계급의 크기 $s cm)', lab(start), [lab(start - s), lab(start + s)],
+  return midChoiceQ(r, '키가 ${x}cm인 학생이 속하는 계급은? (계급의 크기 $s cm)', lab(start), [lab(start - s), lab(start + s)],
       '$x cm는 $start 이상 ${start + s} 미만에 들어가요');
 }
 
@@ -483,7 +361,17 @@ ElemProblem _freqMissing(Random r) {
 ElemProblem _classValue(Random r) {
   final s = _pick(r, [10, 20]);
   final lo = s * rnd(r, 1, 15);
-  return numQ('계급이 $lo 이상 ${lo + s} 미만일 때 계급값은 얼마일까?', lo + s ~/ 2, '($lo + ${lo + s}) ÷ 2 = ${lo + s ~/ 2}');
+  final hi = lo + s;
+  final mid = lo + s ~/ 2;
+  return numQ(
+    '계급이 $lo 이상 $hi 미만일 때 계급값은 얼마일까?',
+    mid,
+    '① 계급값은 그 계급을 대표하는 한가운데 값이에요. '
+    '공식은 (계급의 양 끝 값의 합) ÷ 2이고, 이 계급의 양 끝은 ${waGwa(lo)} $hi이에요.\n'
+    '② ($lo + $hi) ÷ 2 = ${lo + hi} ÷ 2 = $mid.\n'
+    '③ 확인: 계급의 크기가 $s이므로 시작값에 절반인 ${s ~/ 2}를 더해도 $lo + ${s ~/ 2} = ${yeyo('$mid')}. '
+    '도수분포다각형을 그릴 때 점을 찍는 가로 위치가 바로 이 계급값이에요.',
+  );
 }
 
 ElemProblem _histArea(Random r) {
@@ -492,24 +380,58 @@ ElemProblem _histArea(Random r) {
   final lo = s * rnd(r, 10, 20);
   final xs = [for (var i = 0; i < n; i++) rnd(r, 2, 12)];
   final tot = xs.fold<int>(0, (a, b) => a + b);
+  final area = s * tot;
   final labels = [for (var i = 0; i < n; i++) '${lo + i * s}~${lo + (i + 1) * s}'];
-  return numQ('아래 히스토그램에서 계급의 크기는 $s, 도수의 총합은 ${yeyo('$tot')}. 직사각형의 넓이의 합은?', s * tot, '$s × $tot = ${s * tot}',
-      figure: ElemBarGraphFigure(labels, xs, step: 2, histogram: true));
+  final parts = [for (final x in xs) '$s × $x'];
+  final partSums = [for (final x in xs) s * x];
+  return numQ(
+    '아래 히스토그램에서 계급의 크기는 $s, 도수의 총합은 ${yeyo('$tot')}. 직사각형의 넓이의 합은?',
+    area,
+    '① 그래프에서 읽기: 히스토그램의 직사각형 가로 너비는 계급의 크기로 모두 ${yeyo('$s')}. '
+    '막대 높이가 각 계급의 도수이고, 도수는 차례로 ${xs.join(', ')}예요. '
+    '도수의 총합은 ${xs.join(' + ')} = ${yeyo('$tot')}.\n'
+    '② 직사각형 하나의 넓이는 (계급의 크기) × (도수)이므로, '
+    '넓이의 합은 계급의 크기 × 도수의 총합 = $s × $tot = ${yeyo('$area')}.\n'
+    '③ 확인: 각 직사각형의 넓이를 더해도 ${parts.join(' + ')} = ${partSums.join(' + ')} = ${euro(area)} 같아요. '
+    '도수분포다각형과 가로축으로 둘러싸인 넓이도 이 값과 같아요.',
+    figure: ElemBarGraphFigure(labels, xs, step: 2, histogram: true),
+  );
 }
 
 ElemProblem _classCount(Random r) {
   final s = _pick(r, [5, 10]);
   final n = rnd(r, 3, 9);
   final lo = s * rnd(r, 8, 20);
-  return numQ('$lo 이상 ${lo + n * s} 미만의 자료를 계급의 크기 $s로 나누면 계급은 몇 개일까?', n, '(${lo + n * s} − $lo) ÷ $s = $n(개)');
+  final hi = lo + n * s;
+  final span = n * s;
+  return numQ(
+    '$lo 이상 $hi 미만의 자료를 계급의 크기 $s로 나누면 계급은 몇 개일까?',
+    n,
+    '① 자료가 놓인 구간은 $lo 이상 $hi 미만이고, 한 계급의 크기(가로 너비)는 ${yeyo('$s')}. '
+    '구간의 길이는 $hi − $lo = ${yeyo('$span')}.\n'
+    '② 계급의 개수 = (구간의 길이) ÷ (계급의 크기) = $span ÷ $s = ${yeyo('$n개')}.\n'
+    '③ 확인: $lo 이상 ${lo + s} 미만, ${lo + s} 이상 ${lo + 2 * s} 미만, …, ${hi - s} 이상 $hi 미만으로 나누면 모두 ${yeyo('$n개')}.',
+  );
 }
 
 ElemProblem _atLeast(Random r) {
   final xs = [for (var i = 0; i < 4; i++) rnd(r, 2, 15)];
   final k = rnd(r, 1, 3);
+  final head = xs.sublist(0, 4 - k);
   final tail = xs.sublist(4 - k);
   final sum = tail.fold<int>(0, (a, b) => a + b);
-  return numQ('네 계급의 도수가 차례로 ${xs.join(', ')}일 때, 가장 큰 쪽의 $k개 계급에 속한 자료는 모두 몇 개일까?', sum, '${tail.join(' + ')} = $sum');
+  final total = xs.fold<int>(0, (a, b) => a + b);
+  final headSum = head.fold<int>(0, (a, b) => a + b);
+  return numQ(
+    '네 계급의 도수가 차례로 ${xs.join(', ')}일 때, 가장 큰 쪽의 $k개 계급에 속한 자료는 모두 몇 개일까?',
+    sum,
+    '① 계급이 작은 값부터 큰 값 순으로 놓여 있고, 각 계급의 도수(히스토그램이라면 막대 높이)는 차례로 ${xs.join(', ')}예요. '
+    '‘가장 큰 쪽의 $k개 계급’은 도수가 큰 계급이 아니라, 값이 큰 쪽에 있는 마지막 $k개 계급이에요. '
+    '그 도수는 ${tail.join(', ')}예요.\n'
+    '② 그 계급에 속한 자료의 수는 도수를 모두 더하면 ${tail.join(' + ')} = ${yeyo('$sum')}.\n'
+    '③ 확인: 네 도수 ${xs.join(' + ')} = $total에서 작은 쪽 ${4 - k}개 계급의 도수 ${head.join(' + ')} = ${eulReul(headSum)} 빼도 '
+    '$total − $headSum = ${yeyo('$sum')}.',
+  );
 }
 
 const _relDen = [4, 5, 8, 10, 20, 25, 40, 50, 100, 200];
@@ -541,13 +463,503 @@ ElemProblem _relRest(Random r) {
 
 ElemProblem _relCompare(Random r) {
   for (;;) {
-    final t1 = _pick(r, [20, 25, 40, 50]), t2 = _pick(r, [20, 25, 40, 50, 100]);
-    final d1 = rnd(r, 2, t1 - 2), d2 = rnd(r, 2, t2 - 2);
-    if (d1 * t2 == d2 * t1) continue;
-    final first = d1 * t2 > d2 * t1;
-    return choiceQ(r, '1반은 $t1명 중 $d1명, 2반은 $t2명 중 $d2명이 안경을 썼어요. 안경 쓴 비율이 더 높은 반은?', first ? '1반' : '2반', [first ? '2반' : '1반'],
-        '1반 ${_dec(d1 * 1000 ~/ t1, 1000)}, 2반 ${_dec(d2 * 1000 ~/ t2, 1000)} (소수 셋째 자리까지)',
-        count: 2);
+    final groups = <(int, int)>[
+      for (var i = 0; i < 3; i++)
+        (() {
+          final total = _pick(r, [20, 25, 40, 50, 100]);
+          return (total, rnd(r, 2, total - 2));
+        })(),
+    ];
+    final ratios = [for (final (total, count) in groups) count / total];
+    if (ratios.toSet().length != 3) continue;
+    final highFirst = r.nextBool();
+    final order = [0, 1, 2]
+      ..sort((a, b) => highFirst ? ratios[b].compareTo(ratios[a]) : ratios[a].compareTo(ratios[b]));
+    String orderText(List<int> xs) => xs.map((i) => '${i + 1}반').join(' → ');
+    final answer = orderText(order);
+    final permutations = <List<int>>[
+      [0, 1, 2],
+      [0, 2, 1],
+      [1, 0, 2],
+      [1, 2, 0],
+      [2, 0, 1],
+      [2, 1, 0],
+    ];
+    final wrongs = permutations.map(orderText).where((e) => e != answer).toList()..shuffle(r);
+    final choices = [answer, ...wrongs.take(4)]..shuffle(r);
+    return ElemProblem(
+      prompt: '${[for (var i = 0; i < groups.length; i++) '${i + 1}반은 ${groups[i].$1}명 중 ${groups[i].$2}명'].join(', ')}이 안경을 썼어요. 안경 쓴 비율이 ${highFirst ? '높은' : '낮은'} 반부터 차례대로 나열한 것은?',
+      answer: answer,
+      choices: choices,
+      explanation: '${[for (var i = 0; i < groups.length; i++) '${i + 1}반 ${_dec(groups[i].$2 * 1000 ~/ groups[i].$1, 1000)}'].join(', ')}이므로 ${highFirst ? '높은' : '낮은'} 순서는 $answer입니다.',
+    );
+  }
+}
+
+// ───────────────────────── 그림 문항: 기본 도형 · 작도와 합동 · 입체 (2026-11-30) ─────────────────────────
+//
+// 그림은 실제 좌표로 그린다(mid2_geo_kit). 문장에는 구할 값이 나오지 않고, 학생이 그림에서 수를 읽어
+// 대응 · 관계를 찾게 한다. 이름표가 없는 보조점은 소문자 한 글자, 직선 이름 l · m 은 짧은 보조 변의 글자로 단다.
+
+/// 일직선 위의 점 이름표가 길이 글자와 겹치지 않도록, 글자가 위로 가게 아래쪽에 둔 보조점.
+GeoPt _below(num cx, num w) => (cx.toDouble(), -0.45 * w);
+
+ElemProblem _midpointFig(Random r) {
+  final k = rnd(r, 3, 60);
+  final u = 6.0;
+  final pts = <String, GeoPt>{'A': (0, 0), 'M': (u, 0), 'B': (2 * u, 0), 'z': _below(u, 2 * u)};
+  return numQ('그림에서 점 M이 선분 AB의 중점일 때, AM은 몇 cm일까?', k, '중점은 선분을 똑같이 둘로 나눠요: AM = ${2 * k} ÷ 2 = $k(cm)',
+      figure: geoFig(pts, seg: const ['AB'], dot: const ['A', 'M', 'B'], tick: const [('AM', 1), ('MB', 1)], side: [('AB', '${2 * k} cm')]));
+}
+
+ElemProblem _segSum(Random r) {
+  late int x, y;
+  do {
+    x = rnd(r, 3, 30);
+    y = rnd(r, 3, 30);
+  } while (max(x, y) > 3 * min(x, y));
+  final pts = <String, GeoPt>{'A': (0, 0), 'B': (x.toDouble(), 0), 'C': ((x + y).toDouble(), 0), 'z': _below((x + y) / 2, x + y)};
+  return numQ('그림에서 세 점 A, B, C가 한 직선 위에 있을 때, AC는 몇 cm일까?', x + y, 'AC = AB + BC = $x + $y = ${x + y}(cm)',
+      figure: geoFig(pts, seg: const ['AC'], dot: const ['A', 'B', 'C'], side: [('AB', '$x cm'), ('BC', '$y cm')]));
+}
+
+ElemProblem _supplementFig(Random r) {
+  var a = rnd(r, 25, 155);
+  if (a == 90) a = 95;
+  final right = r.nextBool(); // 아는 각이 오른쪽인지
+  final t = right ? a : 180 - a;
+  final pts = <String, GeoPt>{'p': (-6, 0), 'O': (0, 0), 'q': (6, 0), 'r': gPolar(5, t)};
+  return numQ('그림과 같이 직선 위의 한 점 O에서 반직선을 그었어요. ∠x의 크기는 몇 도일까?', 180 - a,
+      '한 직선이 이루는 각은 180°예요: x = 180° − $a° = ${180 - a}°',
+      figure: geoFig(pts, seg: const ['pq', 'Or'], ang: right ? [('qOr', '$a°'), ('rOp', 'x')] : [('qOr', 'x'), ('rOp', '$a°')]));
+}
+
+ElemProblem _complement(Random r) {
+  final a = rnd(r, 30, 60);
+  final low = r.nextBool(); // 아는 각이 아래쪽(밑변 쪽)인지
+  final t = low ? a : 90 - a;
+  final pts = <String, GeoPt>{'O': (0, 0), 'p': (6, 0), 'q': (0, 6), 'r': gPolar(5.5, t)};
+  return numQ('그림에서 ∠x의 크기는 몇 도일까?', 90 - a, '직각은 90°예요: x = 90° − $a° = ${90 - a}°',
+      figure: geoFig(pts, seg: const ['Op', 'Oq', 'Or'], right: const ['pOq'], ang: low ? [('pOr', '$a°'), ('rOq', 'x')] : [('pOr', 'x'), ('rOq', '$a°')]));
+}
+
+/// 두 직선이 O에서 만나는 그림. [ang] 은 ∠pOs, 맞꼭지각은 ∠qOt. [side] 가 참이면 그 각이 왼쪽 · 오른쪽에 온다.
+Map<String, GeoPt> _crossPts(int ang, {required bool side}) {
+  final t0 = (side ? 180 : 90) - ang / 2;
+  return {'O': (0, 0), 'p': gPolar(5, t0), 's': gPolar(5, t0 + ang), 'q': gPolar(5, t0 + 180), 't': gPolar(5, t0 + ang + 180)};
+}
+
+ElemProblem _vertEq(Random r) {
+  late int x, m, n, p, q, ang;
+  do {
+    x = rnd(r, 5, 25);
+    m = rnd(r, 3, 5);
+    n = rnd(r, 1, 2);
+    p = rnd(r, 5, 30);
+    q = p + (m - n) * x;
+    ang = m * x + p;
+  } while (ang < 35 || ang > 145);
+  final right = n == 1 ? 'x' : '${n}x';
+  final pts = _crossPts(ang, side: r.nextBool());
+  return numQ('그림에서 ∠a = (${m}x + $p)°, ∠b = ($right + $q)°일 때 x의 값은?', x,
+      '∠a와 ∠b는 맞꼭지각이라서 같아요: ${m}x + $p = $right + $q, ${m - n}x = ${q - p}, x = $x',
+      figure: geoFig(pts, seg: const ['pq', 'st'], dot: const ['O'], ang: const [('pOs', 'a'), ('qOt', 'b')]));
+}
+
+ElemProblem _crossSum(Random r) {
+  final a = rnd(r, 30, 150);
+  final pts = _crossPts(a, side: r.nextBool());
+  return numQ('그림과 같이 두 직선이 한 점에서 만나요. 표시하지 않은 나머지 세 각의 크기의 합은 몇 도일까?', 360 - a,
+      '한 점에 모인 네 각의 합은 360°예요: 360° − $a° = ${360 - a}°',
+      figure: geoFig(pts, seg: const ['pq', 'st'], dot: const ['O'], ang: [('pOs', '$a°')]));
+}
+
+/// 평행한 두 직선 l(위) · m(아래)과 기울기 [theta]° 인 직선. 위 교점 p, 아래 교점 q.
+/// 교점의 네 각 자리: 0 오른쪽 위, 1 왼쪽 위, 2 왼쪽 아래, 3 오른쪽 아래. 자리 0 · 2 는 theta, 1 · 3 은 180 − theta.
+Map<String, GeoPt> _parallelPts(int theta) {
+  const h = 3.0;
+  final run = 2 * h / tan(theta * geoDeg); // 위 교점이 아래 교점보다 오른쪽으로 간 거리
+  final px = run / 2, qx = -run / 2;
+  final dir = gPolar(1, theta);
+  return {
+    'a': (-6.5, h), 'b': (6.5, h), 'c': (-6.5, -h), 'd': (6.5, -h),
+    'p': (px, h), 'q': (qx, -h),
+    'e': gAdd((px, h), gMul(dir, 2.4)), 'f': gAdd((qx, -h), gMul(dir, -2.4)),
+    // 직선 이름 글자를 다는 짧은 보조 변(그리지 않음)
+    'g': (5.4, h), 'i': (6.5, h), 'j': (5.4, -h), 'k': (6.5, -h),
+  };
+}
+
+/// 교점 [v](p 또는 q)의 자리 [pos] 각을 이루는 두 점.
+(String, String) _seat(String v, int pos) {
+  final up = v == 'p' ? 'e' : 'p';
+  final down = v == 'p' ? 'q' : 'f';
+  final rt = v == 'p' ? 'b' : 'd';
+  final lf = v == 'p' ? 'a' : 'c';
+  return switch (pos) { 0 => (rt, up), 1 => (up, lf), 2 => (lf, down), _ => (down, rt) };
+}
+
+(String, String) _seatAng(String v, int pos, String label) {
+  final (s, t) = _seat(v, pos);
+  return ('$s$v$t', label);
+}
+
+ElemGeoFigure _parallelFig(int theta, List<(String, String)> ang) => geoFig(_parallelPts(theta),
+    seg: const ['ab', 'cd', 'ef'], side: const [('gi', 'l'), ('jk', 'm')], ang: ang);
+
+/// 위 교점 자리 [i], 아래 교점 자리 [j] 가 어떤 관계인지(같은 크기일 때).
+String _sameName(int i, int j) => i == j ? '동위각' : ((i == 2 && j == 0) || (i == 3 && j == 1)) ? '엇각' : '';
+
+ElemProblem _parallelNeighbor(Random r) {
+  final theta = rnd(r, 35, 145);
+  if (theta == 90) return _parallelNeighbor(r);
+  final i = r.nextInt(4), j = r.nextInt(4);
+  int at(int pos) => pos.isEven ? theta : 180 - theta;
+  final a = at(i), x = at(j);
+  final known = r.nextBool(); // 아는 각이 위 교점에 있는지
+  final ang = known ? [_seatAng('p', i, '$a°'), _seatAng('q', j, 'x')] : [_seatAng('q', i, '$a°'), _seatAng('p', j, 'x')];
+  final name = known ? _sameName(i, j) : _sameName(j, i);
+  final why = a == x
+      ? (name.isEmpty ? '평행선의 동위각 · 엇각과 맞꼭지각은 크기가 같아요: x = $a°' : 'x는 $a°인 각과 $name이라서 같아요: x = $a°')
+      : '∠x와 한 직선 위에서 이웃한 각은 $a°인 각과 크기가 같아요. 그래서 x = 180° − $a° = $x°';
+  return numQ('그림에서 l // m일 때, ∠x의 크기는 몇 도일까?', x, why, figure: _parallelFig(theta, ang));
+}
+
+ElemProblem _corrEq(Random r) {
+  final a = rnd(r, 5, 20), b = rnd(r, 30, 80);
+  final x = b - a, angle = x + b;
+  // 같은 크기인 두 자리: 동위각(같은 자리) 또는 엇각(위 2 · 아래 0, 위 3 · 아래 1)
+  final pairs = [(0, 0), (1, 1), (2, 2), (3, 3), (2, 0), (3, 1)];
+  final (i, j) = pairs[r.nextInt(pairs.length)];
+  final theta = i.isEven ? angle : 180 - angle;
+  return numQ('그림에서 l // m이고 ∠a = (2x + $a)°, ∠b = (x + $b)°일 때 x의 값은?', x,
+      '∠a와 ∠b는 ${_sameName(i, j)}이라서 같아요: 2x + $a = x + $b, x = $x',
+      figure: _parallelFig(theta, [_seatAng('p', i, 'a'), _seatAng('q', j, 'b')]));
+}
+
+/// 밑변 BC 위에 ∠B = [b]°, ∠C = [c]° 인 삼각형.
+Map<String, GeoPt> _triByAngles(int b, int c) => {'B': (0, 0), 'C': (10, 0), 'A': gApex(b, c)};
+
+ElemProblem _angleLeft(Random r) {
+  late int b, c;
+  do {
+    b = rnd(r, 30, 95);
+    c = rnd(r, 30, 85);
+  } while (180 - b - c < 30);
+  final a = 180 - b - c;
+  return numQ('그림의 △ABC에서 ∠x의 크기는 몇 도일까?', a, '삼각형의 세 내각의 합은 180°예요: x = 180° − $b° − $c° = $a°',
+      figure: geoFig(_triByAngles(b, c), poly: 'ABC', ang: [('ABC', '$b°'), ('ACB', '$c°'), ('BAC', 'x')]));
+}
+
+ElemProblem _triExterior(Random r) {
+  late int a, b;
+  do {
+    a = rnd(r, 30, 85);
+    b = rnd(r, 30, 85);
+  } while (a + b > 150);
+  final pts = _triByAngles(b, 180 - a - b)..['d'] = (14.5, 0);
+  return numQ('그림에서 ∠x의 크기는 몇 도일까?', a + b, '삼각형의 한 외각은 이웃하지 않는 두 내각의 합이에요: x = $a° + $b° = ${a + b}°',
+      figure: geoFig(pts, poly: 'ABC', seg: const ['Cd'], ang: [('BAC', '$a°'), ('ABC', '$b°'), ('ACd', 'x')]));
+}
+
+/// 앞으로 기울지 않게 그린 직육면체 겨냥도 비율(가로 > 높이, 세로는 짧게 그림)에 맞는 세 길이.
+(int, int, int) _boxDims(Random r) {
+  for (;;) {
+    final w = rnd(r, 6, 15), h = rnd(r, 3, 12), d = rnd(r, 3, 12);
+    if (h >= w || h * 10 < w * 4 || d > w || {w, h, d}.length < 3) continue;
+    return (w, d, h);
+  }
+}
+
+ElemProblem _spaceDist(Random r) {
+  final (w, d, h) = _boxDims(r);
+  final faces = [('윗면과 아랫면', h, '높이'), ('앞면과 뒷면', d, '세로'), ('왼쪽 옆면과 오른쪽 옆면', w, '가로')];
+  final (name, v, edge) = faces[r.nextInt(3)];
+  return numQ('그림의 직육면체에서 서로 평행한 $name 사이의 거리는 몇 cm일까?', v, '두 면에 수직인 모서리의 길이가 거리예요: $edge ${v}cm',
+      figure: ElemCuboidFigure(w: '$w cm', d: '$d cm', h: '$h cm'));
+}
+
+ElemProblem _prismVolume(Random r) {
+  if (r.nextBool()) {
+    final (a, b, c) = _boxDims(r);
+    return numQ('그림의 직육면체의 부피는 몇 cm³일까?', a * b * c, '가로 × 세로 × 높이 = $a × $b × $c = ${a * b * c}(cm³)',
+        figure: ElemCuboidFigure(w: '$a cm', d: '$b cm', h: '$c cm'));
+  }
+  final s = rnd(r, 3, 40), h = rnd(r, 2, 20);
+  return numQ('밑넓이가 ${s}cm²이고 높이가 ${h}cm인 기둥의 부피는 몇 cm³일까?', s * h, '$s × $h = ${s * h}(cm³)');
+}
+
+ElemProblem _rotateArea(Random r) {
+  late int a, b;
+  do {
+    a = rnd(r, 2, 15);
+    b = rnd(r, 2, 15);
+  } while (a == b || max(a, b) > 3 * min(a, b));
+  final pts = <String, GeoPt>{'p': (0, 0), 'q': (a.toDouble(), 0), 's': (a.toDouble(), b.toDouble()), 't': (0, b.toDouble())};
+  final leftAxis = r.nextBool(); // 왼쪽 세로를 축으로(아니면 아래 가로를 축으로)
+  final rad = leftAxis ? a : b;
+  if (leftAxis) {
+    pts['u'] = (0, -1.5);
+    pts['v'] = (0, b + 1.5);
+  } else {
+    pts['u'] = (-1.5, 0);
+    pts['v'] = (a + 1.5, 0);
+  }
+  return piQ('그림의 직사각형을 점선을 축으로 하여 한 바퀴 돌렸어요. 회전축에 수직인 평면으로 자른 단면의 넓이는 몇 π cm²일까? (π를 써서)', rad * rad,
+      '축과 마주 보는 변까지의 거리 ${rad}cm가 반지름이라서 단면은 반지름 ${rad}cm인 원: π × $rad² = ${rad * rad}π',
+      figure: geoFig(pts, poly: 'pqst', dash: const ['uv'], side: [(leftAxis ? 'pq' : 'ts', '$a cm'), ('qs', '$b cm')]));
+}
+
+// ── 합동인 두 삼각형 ──
+
+/// 세 변 a(BC) · b(CA) · c(AB)의 맞은편 각 A · B · C(도).
+List<double> _anglesOf(num a, num b, num c) {
+  double at(num x, num y, num z) => acos((y * y + z * z - x * x) / (2 * y * z)) / geoDeg;
+  return [at(a, b, c), at(b, c, a), at(c, a, b)];
+}
+
+/// 세 변이 모두 2 cm 이상 다르고, 가장 작은 각이 32° 이상 · 가장 큰 각이 110° 이하인 삼각형 (BC, CA, AB).
+(int, int, int) _scalene(Random r) {
+  for (;;) {
+    final a = rnd(r, 5, 15), b = rnd(r, 5, 15), c = rnd(r, 5, 15);
+    if ((a - b).abs() < 2 || (b - c).abs() < 2 || (c - a).abs() < 2) continue;
+    if (a + b <= c || b + c <= a || c + a <= b) continue;
+    final angs = _anglesOf(a, b, c);
+    if (angs.reduce(min) < 32 || angs.reduce(max) > 110) continue;
+    return (a, b, c);
+  }
+}
+
+/// 세 각이 모두 35°~100° 이고 서로 8° 이상 다른 삼각형의 ∠B, ∠C (∠A = 180 − B − C).
+(int, int) _anglesTri(Random r) {
+  for (;;) {
+    final b = rnd(r, 35, 100), c = rnd(r, 35, 100);
+    final a = 180 - b - c;
+    if (a < 35 || a > 100) continue;
+    if ((a - b).abs() < 8 || (b - c).abs() < 8 || (c - a).abs() < 8) continue;
+    return (b, c);
+  }
+}
+
+/// 돌리기(도) · 뒤집기. 그대로 옮긴 것(0°, 안 뒤집음)은 빼서 꼭짓점 이름 순서를 따져 보게 한다.
+const _moves = [(0, true), (180, false), (180, true), (90, false), (270, false), (90, true), (270, true), (150, false), (210, true), (40, true), (320, false)];
+
+/// △ABC 오른쪽에 합동인 삼각형을 돌리거나 뒤집어 놓는다. [img] 는 A, B, C 의 대응점 이름.
+Map<String, GeoPt> _pairPts(Random r, Map<String, GeoPt> abc, List<String> img) {
+  final (turn, flip) = _moves[r.nextInt(_moves.length)];
+  const names = ['A', 'B', 'C'];
+  final g = gMul(gAdd(gAdd(abc['A']!, abc['B']!), abc['C']!), 1 / 3);
+  final cs = cos(turn * geoDeg), sn = sin(turn * geoDeg);
+  final moved = [
+    for (final n in names)
+      () {
+        var p = gSub(abc[n]!, g);
+        if (flip) p = (-p.$1, p.$2);
+        return (p.$1 * cs - p.$2 * sn, p.$1 * sn + p.$2 * cs);
+      }(),
+  ];
+  final xs1 = [for (final n in names) abc[n]!.$1];
+  final width = xs1.reduce(max) - xs1.reduce(min);
+  final dx = xs1.reduce(max) + width * 0.55 + 2.5 - moved.map((p) => p.$1).reduce(min);
+  return {
+    for (final n in names) n: abc[n]!,
+    for (var i = 0; i < 3; i++) img[i]: (moved[i].$1 + dx, moved[i].$2 + g.$2),
+  };
+}
+
+/// 합동인 두 삼각형 문항의 공통 재료.
+class _Cong {
+  _Cong(Random r, {required bool bySides}) {
+    img = ['D', 'E', 'F']..shuffle(r);
+    corr = {'A': img[0], 'B': img[1], 'C': img[2]};
+    if (bySides) {
+      final (x, y, z) = _scalene(r);
+      bc = x;
+      ca = y;
+      ab = z;
+      final angs = _anglesOf(x, y, z);
+      angA = angs[0].round();
+      angB = angs[1].round();
+      angC = angs[2].round();
+      pts = _pairPts(r, {'B': (0, 0), 'C': (x.toDouble(), 0), 'A': gApexBySides(x, y, z)}, img);
+    } else {
+      final (b, c) = _anglesTri(r);
+      angB = b;
+      angC = c;
+      angA = 180 - b - c;
+      pts = _pairPts(r, _triByAngles(b, c), img);
+    }
+  }
+
+  late final List<String> img;
+  late final Map<String, String> corr;
+  late final Map<String, GeoPt> pts;
+  int bc = 0, ca = 0, ab = 0;
+  late final int angA, angB, angC;
+
+  String get right => img.join();
+  String get statement => '△ABC ≡ △$right';
+
+  /// 변 이름(두 글자)의 대응변.
+  String side(String s) => '${corr[s[0]]}${corr[s[1]]}';
+
+  /// 꼭짓점 이름 → 그 꼭짓점의 각 표시(점1, 꼭짓점, 점2). 오른쪽 삼각형 이름도 받는다.
+  String angAt(String v) {
+    const left = ['A', 'B', 'C'];
+    final group = left.contains(v) ? left : img;
+    final others = group.where((n) => n != v).toList();
+    return '${others[0]}$v${others[1]}';
+  }
+
+  String vertex(String v) => corr[v]!;
+
+  List<(String, int)> get sides => [('AB', ab), ('BC', bc), ('CA', ca)];
+  List<(String, int)> get angles => [('A', angA), ('B', angB), ('C', angC)];
+
+  String get pairText => 'A와 ${img[0]}, B와 ${img[1]}, C와 ${img[2]}가 대응해요.';
+
+  List<String> get segs => [side('AB'), side('BC'), side('CA')];
+
+  ElemGeoFigure fig({List<(String, String)> side = const [], List<(String, String)> ang = const [], List<(String, int)> tick = const []}) =>
+      geoFig(pts, poly: 'ABC', seg: segs, side: side, ang: ang, tick: tick);
+}
+
+ElemProblem _corrSide(Random r) {
+  final t = _Cong(r, bySides: true);
+  final k = r.nextInt(3);
+  final (ps, pv) = t.sides[k];
+  final other = t.sides[(k + 1 + r.nextInt(2)) % 3];
+  if (r.nextBool()) {
+    // 왼쪽 삼각형의 세 변이 모두 보이고, 오른쪽 삼각형의 한 변을 묻는다.
+    final q = t.side(ps);
+    return numQ('${t.statement}일 때, 그림에서 $q의 길이는 몇 cm일까?', pv,
+        '꼭짓점 순서대로 ${t.pairText} 그래서 $q의 대응변은 $ps이고, $q = $ps = ${pv}cm',
+        figure: t.fig(side: [for (final (s, v) in t.sides) (s, '$v cm'), (q, '?')]));
+  }
+  // 오른쪽 삼각형에 두 변이 보이고, 왼쪽 삼각형의 한 변을 묻는다.
+  final q = t.side(ps);
+  return numQ('${t.statement}일 때, 그림에서 $ps의 길이는 몇 cm일까?', pv,
+      '꼭짓점 순서대로 ${t.pairText} 그래서 $ps의 대응변은 $q이고, $ps = $q = ${pv}cm',
+      figure: t.fig(side: [(ps, '?'), (q, '$pv cm'), (t.side(other.$1), '${other.$2} cm')]));
+}
+
+ElemProblem _corrAngle(Random r) {
+  final t = _Cong(r, bySides: false);
+  final shown = [...t.angles]..shuffle(r);
+  final (v, val) = shown[0];
+  final (w, wval) = shown[1];
+  final q = t.vertex(v);
+  if (r.nextBool()) {
+    // 왼쪽에 두 각, 오른쪽에서 하나를 묻는다.
+    return numQ('${t.statement}일 때, 그림에서 ∠$q의 크기는 몇 도일까?', val,
+        '꼭짓점 순서대로 ${t.pairText} 그래서 ∠$q의 대응각은 ∠$v이고, ∠$q = ∠$v = $val°',
+        figure: t.fig(ang: [(t.angAt(v), '$val°'), (t.angAt(w), '$wval°'), (t.angAt(q), '?')]));
+  }
+  // 오른쪽에 두 각, 왼쪽에서 하나를 묻는다.
+  return numQ('${t.statement}일 때, 그림에서 ∠$v의 크기는 몇 도일까?', val,
+      '꼭짓점 순서대로 ${t.pairText} 그래서 ∠$v의 대응각은 ∠$q이고, ∠$v = ∠$q = $val°',
+      figure: t.fig(ang: [(t.angAt(v), '?'), (t.angAt(q), '$val°'), (t.angAt(t.vertex(w)), '$wval°')]));
+}
+
+/// 응용 「합동의 대응」: 두 삼각형에 흩어진 수를 대응으로 모아 둘레 · 나머지 각을 구한다.
+ElemProblem _corrTwoStep(Random r, int i) {
+  if (i.isEven) {
+    final t = _Cong(r, bySides: true);
+    final order = [...t.sides]..shuffle(r);
+    final (s1, v1) = order[0];
+    final (s2, v2) = order[1];
+    final (s3, v3) = order[2];
+    final askRight = r.nextBool();
+    final tri = askRight ? '△${t.right}' : '△ABC';
+    // 왼쪽에 두 변, 오른쪽에 나머지 한 변(대응변)이 보인다.
+    return numQ('${t.statement}일 때, $tri의 둘레의 길이는 몇 cm일까?', v1 + v2 + v3,
+        '$s3의 대응변이 ${t.side(s3)}라서 $s3 = ${v3}cm. 둘레는 $v1 + $v2 + $v3 = ${v1 + v2 + v3}(cm)',
+        figure: t.fig(side: [(s1, '$v1 cm'), (s2, '$v2 cm'), (t.side(s3), '$v3 cm')]));
+  }
+  final t = _Cong(r, bySides: false);
+  final order = [...t.angles]..shuffle(r);
+  final (v1, a1) = order[0];
+  final (v2, a2) = order[1];
+  final (v3, a3) = order[2];
+  final askRight = r.nextBool();
+  final q = askRight ? t.vertex(v3) : v3;
+  return numQ('${t.statement}일 때, 그림에서 ∠$q의 크기는 몇 도일까?', a3,
+      '∠${t.vertex(v2)}의 대응각이 ∠$v2라서 ∠$v2 = $a2°. ∠$v3 = 180° − $a1° − $a2° = $a3°${askRight ? ', ∠$q = ∠$v3 = $a3°' : ''}',
+      figure: t.fig(ang: [(t.angAt(v1), '$a1°'), (t.angAt(t.vertex(v2)), '$a2°'), (t.angAt(q), '?')]));
+}
+
+/// 합동 조건 표시: 변은 눈금 수(1 · 2 · 3), 각은 • · ∘ · ×. 두 삼각형에 같은 표시를 단다.
+({List<(String, int)> tick, List<(String, String)> ang}) _marks(_Cong t, List<String> sides, List<String> verts) {
+  const am = ['•', '∘', '×'];
+  return (
+    tick: [for (var k = 0; k < sides.length; k++) ...[(sides[k], k + 1), (t.side(sides[k]), k + 1)]],
+    ang: [for (var k = 0; k < verts.length; k++) ...[(t.angAt(verts[k]), am[k]), (t.angAt(t.vertex(verts[k])), am[k])]],
+  );
+}
+
+/// 꼭짓점 [v] 를 낀 두 변.
+List<String> _sidesAt(String v) => switch (v) { 'A' => ['AB', 'CA'], 'B' => ['AB', 'BC'], _ => ['BC', 'CA'] };
+
+/// 변의 양 끝 꼭짓점.
+List<String> _ends(String s) => [s[0], s[1]];
+
+ElemProblem _congCond(Random r) {
+  final t = _Cong(r, bySides: true);
+  const stem = '그림에서 같은 표시를 한 변끼리, 각끼리 크기가 같아요.';
+  switch (r.nextInt(3)) {
+    case 0:
+      final ss = ['AB', 'BC', 'CA']..shuffle(r);
+      final m = _marks(t, ss, const []);
+      return midChoiceQ(r, '$stem ${t.statement}가 되는 합동 조건은?', 'SSS', ['SAS', 'ASA', 'AAS', 'RHS'], '세 쌍의 대응변의 길이가 각각 같아서 SSS 합동',
+          figure: t.fig(tick: m.tick));
+    case 1:
+      final v = _pick(r, const ['A', 'B', 'C']);
+      final ss = _sidesAt(v)..shuffle(r);
+      final m = _marks(t, ss, [v]);
+      return midChoiceQ(r, '$stem ${t.statement}가 되는 합동 조건은?', 'SAS', ['SSS', 'ASA', 'AAS', 'RHS'],
+          '${ss[0]} = ${t.side(ss[0])}, ${ss[1]} = ${t.side(ss[1])}이고 그 끼인각 ∠$v = ∠${t.vertex(v)}라서 SAS 합동',
+          figure: t.fig(tick: m.tick, ang: m.ang));
+    default:
+      final s = _pick(r, const ['AB', 'BC', 'CA']);
+      final vs = _ends(s)..shuffle(r);
+      final m = _marks(t, [s], vs);
+      return midChoiceQ(r, '$stem ${t.statement}가 되는 합동 조건은?', 'ASA', ['SSS', 'SAS', 'AAS', 'RHS'],
+          '$s = ${t.side(s)}이고 그 양 끝 각 ∠${vs[0]} = ∠${t.vertex(vs[0])}, ∠${vs[1]} = ∠${t.vertex(vs[1])}라서 ASA 합동',
+          figure: t.fig(tick: m.tick, ang: m.ang));
+  }
+}
+
+ElemProblem _congNot(Random r) {
+  final t = _Cong(r, bySides: true);
+  const yes = '합동이다';
+  const no = '합동이라고 할 수 없다';
+  const stem = '그림에서 같은 표시를 한 것끼리만 크기가 같다고 알 때, 두 삼각형은 합동일까요?';
+  switch (r.nextInt(4)) {
+    case 0:
+      // 두 변과 끼인각이 아닌 각
+      final v = _pick(r, const ['A', 'B', 'C']);
+      final ss = _sidesAt(v)..shuffle(r);
+      final w = _pick(r, const ['A', 'B', 'C'].where((n) => n != v).toList());
+      final m = _marks(t, ss, [w]);
+      return choiceQ(r, stem, no, [yes], '∠$w는 ${ss[0]}, ${ss[1]} 두 변의 끼인각이 아니라서 SAS가 아니에요. 이것만으로는 모양이 다른 삼각형도 생길 수 있어요',
+          figure: t.fig(tick: m.tick, ang: m.ang), count: 2);
+    case 1:
+      final m = _marks(t, const [], const ['A', 'B', 'C']);
+      return choiceQ(r, stem, no, [yes], '세 각만 같으면 모양은 같아도 크기가 다른 삼각형이 있어요',
+          figure: t.fig(ang: m.ang), count: 2);
+    case 2:
+      final v = _pick(r, const ['A', 'B', 'C']);
+      final ss = _sidesAt(v)..shuffle(r);
+      final m = _marks(t, ss, [v]);
+      return choiceQ(r, stem, yes, [no], '두 변과 그 끼인각 ∠$v가 같아서 SAS 합동이에요', figure: t.fig(tick: m.tick, ang: m.ang), count: 2);
+    default:
+      if (r.nextBool()) {
+        final m = _marks(t, ['AB', 'BC', 'CA']..shuffle(r), const []);
+        return choiceQ(r, stem, yes, [no], '세 쌍의 변이 각각 같아서 SSS 합동이에요', figure: t.fig(tick: m.tick), count: 2);
+      }
+      final s = _pick(r, const ['AB', 'BC', 'CA']);
+      final m = _marks(t, [s], _ends(s)..shuffle(r));
+      return choiceQ(r, stem, yes, [no], '한 변 $s와 그 양 끝 각이 같아서 ASA 합동이에요', figure: t.fig(tick: m.tick, ang: m.ang), count: 2);
   }
 }
 
@@ -563,9 +975,9 @@ final ElemTree _m1Geo1 = manuscriptTree(
     stage('중1-도형-01', 'compute', _c, '선분 · 각 계산', 10, 'M1-GEO-01-C', (r, i) {
       switch (i % 5) {
         case 0:
-          return _midpoint(r);
+          return _midpointFig(r);
         case 1:
-          return _supplement(r);
+          return _supplementFig(r);
         case 2:
           return _complement(r);
         case 3:
@@ -745,7 +1157,7 @@ final ElemTree _m1ConApplied = appliedTree(
   },
   reverse: (r, i) => _angleLeft(r),
   mix: (r, i) => i.isEven ? _triMax(r) : _triMin(r),
-  twoStep: (r, i) => i.isEven ? _corrSide(r) : _corrAngle(r),
+  twoStep: _corrTwoStep,
   speed: (r, i) => i.isEven ? _bisect(r) : _equilateral(r),
   speedSeconds: 7,
 );
@@ -945,7 +1357,7 @@ final ElemTree _m1St3 = manuscriptTree(
   id: '중1-통계-03',
   title: '상대도수',
   codes: const ['9수04-03'],
-  summary: '상대도수 = 도수 ÷ 도수의 총합. 총합은 1이고, 크기가 다른 두 집단은 상대도수로 비교해요.',
+  summary: '상대도수 = 도수 ÷ 도수의 총합. 총합은 1이고, 크기가 다른 여러 집단은 상대도수로 비교해요.',
   legacy: const ['M-ST-04'],
   stages: [
     stage('중1-통계-03', 'compute', _c, '상대도수 구하기', 12, 'M1-ST-03-C', (r, i) {

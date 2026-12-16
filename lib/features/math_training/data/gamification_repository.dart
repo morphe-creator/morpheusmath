@@ -100,7 +100,7 @@ class GamificationRepository {
     if (_prefs.getBool(StorageKeys.starsStarterPackV2) == true) return;
     if (!_prefs.containsKey(StorageKeys.blueStars) ||
         (_prefs.getInt(StorageKeys.blueStars) ?? 0) == 0) {
-      _prefs.setInt(StorageKeys.blueStars, StarEconomy.initialBlueStars);
+      _prefs.setInt(StorageKeys.blueStars, StarEconomy.legacyStarterPackBlueStars);
     }
     if (!_prefs.containsKey(StorageKeys.yellowStars) ||
         (_prefs.getInt(StorageKeys.yellowStars) ?? 0) == 0) {

@@ -60,9 +60,16 @@ class HorongStoryBeat {
     required this.sceneId,
     required this.lines,
     this.chapterHeading,
+    this.gateId,
   });
 
   final String sceneId;
+
+  /// 구슬 해금 묶음 ID. 없으면 삽화(sceneId)가 바뀔 때마다 새 장면이다.
+  /// 2화처럼 삽화가 많은 이야기는 여러 삽화를 한 묶음으로 묶어 구슬 수를 줄인다.
+  final String? gateId;
+
+  String get segmentKey => gateId ?? sceneId;
   final String? chapterHeading;
   final List<HorongStoryLine> lines;
 
@@ -87,6 +94,7 @@ class HorongStoryBeatSpec {
     required this.end,
     required this.sceneId,
     this.showChapterHeading = false,
+    this.gateId,
   });
 
   final int chapterIndex;
@@ -94,11 +102,16 @@ class HorongStoryBeatSpec {
   final int end;
   final String sceneId;
   final bool showChapterHeading;
+  final String? gateId;
 }
+
+/// 원고의 장면 나눔 표시(예: `·  ·  ·`).
+bool _isHorongSceneBreak(String trimmed) =>
+    trimmed.contains('·') && trimmed.replaceAll(RegExp(r'[·\s]'), '').isEmpty;
 
 HorongStoryLineKind horongStoryLineKind(String text) {
   final trimmed = text.trim();
-  if (trimmed == '쾅!' || trimmed == '탕.') {
+  if (trimmed == '쾅!' || trimmed == '탕.' || _isHorongSceneBreak(trimmed)) {
     return HorongStoryLineKind.sound;
   }
   if (trimmed.startsWith('“')) {
@@ -811,11 +824,11 @@ List<HorongStoryBeat> buildHorongStoryEpisode1Beats([
 ]) {
   return [
     for (final spec in horongStoryEpisode1BeatSpecs)
-      _beatFromSpec(episode, spec),
+      horongStoryBeatFromSpec(episode, spec),
   ];
 }
 
-HorongStoryBeat _beatFromSpec(
+HorongStoryBeat horongStoryBeatFromSpec(
   HorongStoryEpisode episode,
   HorongStoryBeatSpec spec,
 ) {
@@ -826,6 +839,7 @@ HorongStoryBeat _beatFromSpec(
   ];
   return HorongStoryBeat(
     sceneId: spec.sceneId,
+    gateId: spec.gateId,
     chapterHeading: spec.showChapterHeading ? chapter.heading : null,
     lines: lines,
   );

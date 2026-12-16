@@ -12,6 +12,7 @@ import 'package:morpheusmath/core/services/lesson_star_policy.dart';
 import 'package:morpheusmath/core/services/quiz_answer_sound.dart';
 import 'package:morpheusmath/core/services/homework_play_session.dart';
 import 'package:morpheusmath/core/widgets/achievement_star_row.dart';
+import 'package:morpheusmath/core/widgets/star_recharge_entry_button.dart';
 import 'package:morpheusmath/features/math_training/data/gamification_repository.dart';
 import 'package:morpheusmath/features/history/data/history_world_exam.dart';
 import 'package:morpheusmath/features/history/data/history_wrong_repository.dart';
@@ -744,14 +745,35 @@ class _SocialIntegratedQuizScreenState
         body: Center(
           child: Padding(
             padding: const EdgeInsets.all(24),
-            child: Text(
-              message,
-              textAlign: TextAlign.center,
-              style: const TextStyle(
-                color: SocialStudyChrome.ink,
-                fontWeight: FontWeight.w800,
-                height: 1.45,
-              ),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                Text(
+                  message,
+                  textAlign: TextAlign.center,
+                  style: const TextStyle(
+                    color: SocialStudyChrome.ink,
+                    fontWeight: FontWeight.w800,
+                    height: 1.45,
+                  ),
+                ),
+                if (_payBlocked) ...[
+                  const SizedBox(height: 14),
+                  StarRechargeEntryButton(
+                    kind: StarKind.blue,
+                    needed: StarEconomy.socialAssessmentBlueCost,
+                    color: SocialStudyChrome.seal,
+                    onResolved: () async {
+                      if (!mounted) return;
+                      setState(() {
+                        _payBlocked = false;
+                        _payReady = false;
+                      });
+                      await _chargeAssessment();
+                    },
+                  ),
+                ],
+              ],
             ),
           ),
         ),
@@ -859,16 +881,37 @@ class _SocialIntegratedQuizScreenState
         body: Center(
           child: Padding(
             padding: const EdgeInsets.all(24),
-            child: Text(
-              _payBlocked
-                  ? '하늘 별 ${StarEconomy.bluePracticeEntryCost}개가 필요해요.\n만능별로 바꾸거나 충전한 뒤 다시 들어와 주세요.'
-                  : '하늘 별을 확인하고 있어요.',
-              textAlign: TextAlign.center,
-              style: const TextStyle(
-                color: SocialStudyChrome.ink,
-                fontWeight: FontWeight.w800,
-                height: 1.45,
-              ),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                Text(
+                  _payBlocked
+                      ? '하늘 별 ${StarEconomy.bluePracticeEntryCost}개가 필요해요.\n만능별로 바꾸거나 충전한 뒤 다시 들어와 주세요.'
+                      : '하늘 별을 확인하고 있어요.',
+                  textAlign: TextAlign.center,
+                  style: const TextStyle(
+                    color: SocialStudyChrome.ink,
+                    fontWeight: FontWeight.w800,
+                    height: 1.45,
+                  ),
+                ),
+                if (_payBlocked) ...[
+                  const SizedBox(height: 14),
+                  StarRechargeEntryButton(
+                    kind: StarKind.blue,
+                    needed: StarEconomy.bluePracticeEntryCost,
+                    color: SocialStudyChrome.seal,
+                    onResolved: () async {
+                      if (!mounted) return;
+                      setState(() {
+                        _payBlocked = false;
+                        _payReady = false;
+                      });
+                      await _chargePractice();
+                    },
+                  ),
+                ],
+              ],
             ),
           ),
         ),

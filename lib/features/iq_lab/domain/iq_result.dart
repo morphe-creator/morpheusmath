@@ -27,7 +27,7 @@ class IqResult {
   final Map<String, IqTypeScore> byType;
   final Map<int, IqTypeScore> byLevel;
 
-  /// 1단계부터 과반(기본 4/8)을 연속으로 맞힌 가장 높은 단계. 없으면 0.
+  /// 진단 단계는 4/6 이상, 상급은 적응형 기준을 통과한 가장 높은 단계. 없으면 0.
   final int reachedLevel;
 
   /// 난이도 가중 연습용 추정 IQ. 공식 지능 점수가 아니다.

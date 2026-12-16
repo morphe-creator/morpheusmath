@@ -179,7 +179,7 @@ void main() {
       expect(open(3, stars: {_id('ㄴ', 2): 3}), isFalse);
     });
 
-    test('트리 이용권이 있으면 기록이 없어도 모든 묶음이 열린다', () {
+    test('학습 자유이용권이 있으면 기록이 없어도 모든 묶음이 열린다', () {
       for (var i = 1; i <= units.length; i++) {
         expect(open(i), i <= 2, reason: '이용권 없이 $i번 묶음');
         expect(open(i, pass: true), isTrue, reason: '이용권으로 $i번 묶음');
@@ -371,7 +371,7 @@ void main() {
       final prefs = await _walletPrefs(red: 0, blue: 3);
       await _pumpTree(tester, prefs);
       expect(find.byKey(const ValueKey('korean-vocab-tree-pass')), findsOneWidget);
-      expect(find.text('트리 이용권 · 만능별 150'), findsOneWidget);
+      expect(find.text('학습 자유이용권 · 만능별 150'), findsOneWidget);
 
       for (final index in [1, 2]) {
         await tester.tap(

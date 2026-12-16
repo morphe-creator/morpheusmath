@@ -585,6 +585,26 @@ final ElemTree _g6Graphs = conceptTree(
         _ => numQ('${waGwa(labels[k])} ${labels[k2]}의 비율을 합하면 몇 %일까요?', ps[k] + ps[k2], '${ps[k]} + ${ps[k2]} = ${ps[k] + ps[k2]}', figure: fig),
       };
     }),
+    stage('초6-그래프-01', 'story', _c, '비율 그래프로 판단하기', 32, 'E6-GR-01-W', (r, i) {
+      final first = rnd(r, 4, 9) * 5;
+      final second = rnd(r, 3, 6) * 5;
+      final third = rnd(r, 2, 4) * 5;
+      final ps = [first, second, third, 100 - first - second - third];
+      final total = rnd(r, 3, 14) * 20;
+      final fig = ElemRatioGraphFigure(const ['버스', '지하철', '도보', '자전거'], ps, pie: i.isOdd);
+      if (i % 3 == 0) {
+        return numQ('한 사람은 통학 방법 하나만 골랐어요. 전체 $total명 중 버스나 지하철을 고른 학생은 몇 명일까요?',
+            total * (first + second) ~/ 100, '두 항목은 겹치지 않아서 $first% + $second%를 구해요. 전체 $total명의 ${first + second}%를 구하면 ${total * (first + second) ~/ 100}명이에요.', figure: fig);
+      }
+      if (i % 3 == 1) {
+        final ride = total * first ~/ 100;
+        return numQ('버스를 고른 학생은 $ride명이에요. 조사에 답한 학생은 모두 몇 명일까요?',
+            total, '버스는 전체의 $first%예요. $ride명을 $first%에 해당하는 부분으로 보고 $ride ÷ $first × 100 = $total명을 구해요.', figure: fig);
+      }
+      final switched = total * rnd(r, 1, 2) ~/ 20;
+      return numQ('응답자 $total명 중 버스에서 도보로 바꾼 학생이 $switched명이에요. 다른 응답은 그대로예요. 바꾼 뒤 도보를 고른 학생은 전체의 몇 %일까요?',
+          third + switched * 100 ~/ total, '전체 인원은 그대로예요. 도보의 기존 비율 $third%에 $switched ÷ $total × 100 = ${switched * 100 ~/ total}%를 더해요.', figure: fig);
+    }),
   ],
 );
 

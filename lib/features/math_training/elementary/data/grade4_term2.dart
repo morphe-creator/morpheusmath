@@ -636,6 +636,27 @@ final ElemTree _g4Polygons = conceptTree(
         _ => numQ('모든 변의 길이의 합이 ${s * n}cm인 정$name의 한 변은 몇 cm일까요?', s, '${divide(s * n, n)} = $s'),
       };
     }),
+    stage('초4-다각형-01', 'story', _c, '다각형으로 만들고 꾸미기', 29, 'E4-POLY-01-W', (r, i) {
+      final n = rnd(r, 4, 10);
+      final name = kPolyNames[n - 3];
+      final s = rnd(r, 3, 14), t = rnd(r, 2, 7);
+      if (i % 3 == 0) {
+        final spare = rnd(r, 2, 24);
+        return numQ('한 변이 ${s}cm인 정$name 액자 $t개의 테두리를 리본으로 둘러요. 리본이 ${n * s * t + spare}cm 있을 때, 겹치는 부분 없이 두르고 남는 리본은 몇 cm일까요?',
+            spare, '한 액자에는 $n × $s = ${n * s}cm가 필요해요. 액자가 $t개이므로 총 ${n * s * t}cm를 전체 리본에서 빼요.');
+      }
+      if (i % 3 == 1) {
+        final used = rnd(r, 0, n - 4);
+        return numQ('$name 모양 판의 한 꼭짓점에서 그을 수 있는 대각선을 모두 그리려고 해요. 이미 그 꼭짓점에서 $used개를 그었어요. 더 그을 대각선은 몇 개일까요?',
+            n - 3 - used, '한 꼭짓점에선 자기 자신과 양옆의 이웃 두 꼭짓점을 제외해요. 남은 ${n - 3}개 중 이미 그린 $used개를 빼요. 모든 꼭짓점에서 시작하는 문제가 아니에요.');
+      }
+      return pickWord(r,
+          '$name 모양의 표지판을 만들었어요. 변 $n개의 길이는 모두 ${s}cm예요. 이 표지판이 정다각형이라고 판단하려면 무엇을 더 확인해야 할까요?',
+          '모든 각의 크기가 같은지',
+          const ['모든 각의 크기가 같은지', '모든 꼭짓점이 같은 색인지', '둘레가 1cm 늘었는지', '변과 꼭짓점 수가 같은지'],
+          '변의 길이가 모두 같다는 건 이미 확인했어요. 정다각형인지 알려면 각의 크기도 모두 같은지 확인해야 해요. 변과 꼭짓점의 수가 같은 건 보통 다각형에서도 성립해요.',
+          count: 4);
+    }),
   ],
 );
 
@@ -655,6 +676,22 @@ final ElemTree _g4PolyApplied = appliedTree(
   },
   reverse: (r, i) {
     final n = rnd(r, 4, 10);
+    // 「대각선이 모두 □개인 다각형」만으로는 가짓수가 7개뿐이라 20·30문항에서 되풀이된다. 대각선 수를 묻는 꼴을 섞는다.
+    switch (i % 5) {
+      case 1:
+        return numQ('${kPolyNames[n - 3]}의 한 꼭짓점에서 그을 수 있는 대각선은 모두 몇 개일까요?', n - 3,
+            '자기 자신과 이웃한 두 꼭짓점을 빼면 $n − 3 = ${n - 3}개');
+      case 2:
+        return numQ('${kPolyNames[n - 3]}의 대각선은 모두 몇 개일까요?', n * (n - 3) ~/ 2,
+            '${times(n, n - 3)} ÷ 2 = ${n * (n - 3) ~/ 2}');
+      case 3:
+        final m = rnd(r, 3, 10);
+        return numQ('${kPolyNames[m - 3]}의 모든 각의 크기의 합은 몇 도일까요? (삼각형 ${m - 2}개로 나누어 생각해요)', (m - 2) * 180,
+            '삼각형 ${m - 2}개, ${times(m - 2, 180)} = ${(m - 2) * 180}°');
+      case 4:
+        return numQ('꼭짓점이 $n개인 다각형의 대각선은 모두 몇 개일까요?', n * (n - 3) ~/ 2,
+            '${times(n, n - 3)} ÷ 2 = ${n * (n - 3) ~/ 2}');
+    }
     return pickWord(r, '대각선이 모두 ${n * (n - 3) ~/ 2}개인 다각형은?', kPolyNames[n - 3], kPolyNames.sublist(1),
         '${times(n, n - 3)} ÷ 2 = ${n * (n - 3) ~/ 2}이라서 ${yeyo(kPolyNames[n - 3])}.');
   },
@@ -754,6 +791,42 @@ final ElemTree _g4LineGraph = conceptTree(
         _ => numQ('세로 눈금 한 칸은 몇 $unit일까요?', step, '세로 눈금 다섯 칸마다 굵은 선이 ${5 * step}$unit라서 한 칸은 $step$unit', figure: fig),
       };
     }),
+    stage('초4-꺾은선-01', 'story', _c, '그래프로 상황 판단하기', 35, 'E4-LINE-01-W', (r, i) {
+      final start = rnd(r, 12, 26);
+      final rise = rnd(r, 2, 9);
+      final drop = rnd(r, 1, 8);
+      final lastRise = rnd(r, 1, 6);
+      final middle = start + rise - drop;
+      final end = middle + lastRise;
+      final fig = ElemLineGraphFigure(
+        const ['9시', '10시', '11시', '12시'],
+        [start, start + rise, middle, end],
+        unit: '°C',
+      );
+      return switch (i % 3) {
+        0 => numQ(
+          '과학실은 기온이 내려간 시간에만 창문을 열었어요. 창문을 연 구간에서 기온은 몇 °C 내려갔나요?',
+          drop,
+          '내려가는 선은 10시부터 11시까지 하나예요. 10시의 ${start + rise}°C에서 11시의 $middle°C를 빼면 $drop°C예요. 가장 높은 점과 가장 낮은 점의 차를 구하는 문제가 아니에요.',
+          figure: fig,
+        ),
+        1 => numQ(
+          '호롱이는 9시부터 12시까지 기온이 올라간 양만 더해서 기록했어요. 올라간 양의 합은 몇 °C인가요?',
+          rise + lastRise,
+          '9시→10시에 $rise°C, 11시→12시에 $lastRise°C 올라갔어요. 둘을 더하면 ${rise + lastRise}°C예요. 처음과 마지막만 비교하면 중간에 내려간 양까지 섞여요.',
+          figure: fig,
+        ),
+        _ => () {
+          final target = end + rnd(r, 1, 7);
+          return numQ(
+            '호롱이는 12시 기온이 $target°C가 되면 화분을 그늘로 옮기기로 했어요. 실제 12시 기온보다 몇 °C 더 올라야 할까요?',
+            target - end,
+            '12시 점의 높이가 $end°C예요. 목표 $target°C에서 현재 $end°C를 빼야 부족한 양 ${target - end}°C를 알 수 있어요.',
+            figure: fig,
+          );
+        }(),
+      };
+    }),
   ],
 );
 
@@ -797,8 +870,8 @@ final ElemTree _g4LineApplied = appliedTree(
   twoStep: (r, i) {
     final a = rnd(r, 5, 20) * 2, gap = rnd(r, 1, 8) * 2;
     final b = r.nextBool() ? a + gap : a - gap + (a - gap > 0 ? 0 : 2 * gap);
-    return numQ('10시에 $a°C, 11시에 $b°C였어요. 10시 30분의 기온은 약 몇 °C로 예상할 수 있을까요?', (a + b) ~/ 2,
-        '($a + $b) ÷ 2 = ${(a + b) ~/ 2}', figure: ElemLineGraphFigure(const ['10시', '11시'], [a, b], step: 2, unit: '°C'));
+    return numQ('10시에 $a°C, 11시에 $b°C였어요. 두 시각 사이에 기온이 일정한 빠르기로 변했다고 가정하면, 10시 30분의 기온은 몇 °C일까요?', (a + b) ~/ 2,
+        '시간의 한가운데이고 일정한 빠르기로 변한다고 가정했으므로 ($a + $b) ÷ 2 = ${(a + b) ~/ 2}°C예요. 두 시각의 기온을 실제로 측정한 값만으로는 10시 30분의 정확한 기온을 알 수 없어요.', figure: ElemLineGraphFigure(const ['10시', '11시'], [a, b], step: 2, unit: '°C'));
   },
   speed: (r, i) {
     final a = rnd(r, 5, 40), b = rnd(r, 5, 40);

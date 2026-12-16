@@ -8,6 +8,11 @@
 /// 순수 함수라 Flutter 없이 시험할 수 있다. 문장 끝 `ㅖ` 다듬기는 `WordTtsService.speakKorean` 이 한다.
 library;
 
+import 'package:morpheusmath/features/math_training/elementary/domain/elem_piecewise.dart';
+import 'package:morpheusmath/features/math_training/elementary/domain/elem_speech_comb.dart';
+import 'package:morpheusmath/features/math_training/elementary/domain/elem_speech_stat.dart';
+import 'package:morpheusmath/features/math_training/elementary/domain/elem_speech_geo.dart';
+
 /// 순환소수 표기 `0.3\dot{45}`(정수 부분 · 순환하지 않는 부분 · 순환마디).
 final RegExp elemRepeatingPattern = RegExp(r'(\d+)\.(\d*)\\dot\{(\d+)\}');
 
@@ -39,6 +44,8 @@ String _sino(int n) {
 /// 화면 글 하나를 읽기 좋은 우리말로 바꾼다.
 String elemSpeechText(String raw) {
   var s = raw.replaceAll('\r', '').replaceAll('\n', '. ');
+  // 교과서식 구간함수 `f(x) = cases{2x + 1 | x < 1 ; x² | x ≥ 1}` → 「f(x)는 x < 1일 때 2x + 1, x ≥ 1일 때 x²」.
+  s = elemPiecewiseSpoken(s);
   s = s.replaceAll(RegExp('[「」『』"]'), '');
   // 순환소수 `0.3\dot{45}` → 「영 점 삼사오사오」(n > 9999 인 정수 부분은 쓰지 않는다).
   s = s.replaceAllMapped(elemRepeatingPattern, (m) => elemRepeatingSpoken(m[1]!, m[2]!, m[3]!));
@@ -47,6 +54,19 @@ String elemSpeechText(String raw) {
   // 문자가 든 부등식 `2x − 1 < 5` → 「2x − 1은 5보다 작다」(수끼리 비교 `3 > 2` 는 그대로).
   s = _inequalities(s);
   s = s.replaceAll('O/X', '오 또는 엑스');
+  // 경우의 수(고3) ₅C₂ · ₃H₄ · ₄Π₂ · 5! · 3⁴ → 「5 씨 2」 · 「3 에이치 4」 · 「4 파이 2」 · 「5 팩토리얼」 · 「3의 4제곱」.
+  s = elemCombSpoken(s);
+  // 통계(고3) X̄ · σ · E(X) · V(X) · |Z| → 「엑스 바」 · 「시그마」 · 「X의 기댓값」 · 「X의 분산」 · 「Z의 절댓값」.
+  s = elemStatSpoken(s);
+  // 기하(고3) a⃗ · AB⃗ · |a⃗| · a⃗ · b⃗ → 「벡터 a」 · 「벡터 AB」 · 「벡터 a의 크기」 · 「벡터 a, 벡터 b의 내적」.
+  s = elemGeoSpoken(s);
+  // 삼각비 `sin A`, `cos 30°`, `tan x` → 「사인 에이」, 「코사인 30도」, 「탄젠트 엑스」.
+  // 삼각함수(고2) `2sin 3x` → 「2 사인 3엑스」, `sin²θ` → 「사인 제곱 세타」.
+  s = s.replaceAllMapped(RegExp(r'(?<![A-Za-z])(sin|cos|tan)([²³]?)(?![A-Za-z])'), (m) {
+    final name = const {'sin': '사인', 'cos': '코사인', 'tan': '탄젠트'}[m[1]]!;
+    final pre = m.start > 0 && RegExp(r'[0-9)}]').hasMatch(s[m.start - 1]) ? ' ' : '';
+    return switch (m[2]) { '²' => '$pre$name 제곱 ', '³' => '$pre$name 세제곱 ', _ => '$pre$name' };
+  });
   // `l // m // n` 처럼 이어 써도 모두 「평행」(겹치는 짝을 위해 바뀌지 않을 때까지).
   for (var prev = ''; prev != s;) {
     prev = s;
@@ -64,6 +84,32 @@ String elemSpeechText(String raw) {
     return ' 에프 ${m[1]}${next >= 0xAC00 && next <= 0xD7A3 ? '' : ' '}';
   });
 
+  // 1-P) 확률(고3 확률과 통계). 괄호를 읽기 전에 바꾼다.
+  // 조합 · 순열 `₅C₂` · `ₙCᵣ` · `₄P₂` → 「5 C 2」 · 「n C r」 · 「4 P 2」, 독립시행 지수 `pʳ(1 − p)ⁿ⁻ʳ` → 「p의 r제곱 (1 − p)의 n 빼기 r제곱」,
+  // 조건부확률 `P(B|A)` → 「P B 바 A」, 확률 `P(A ∩ B)` → 「P A 교집합 B」, 여사건 `Aᶜ` → 「A 여사건」, `∪` → 「합집합」.
+  s = s.replaceAllMapped(RegExp(r'([₀₁₂₃₄₅₆₇₈₉ₙₘ]+)([CP])([₀₁₂₃₄₅₆₇₈₉ᵣₖₓ]+)'), (m) {
+    const plain = {
+      '₀': '0', '₁': '1', '₂': '2', '₃': '3', '₄': '4', '₅': '5', '₆': '6', '₇': '7', '₈': '8', '₉': '9',
+      'ₙ': 'n', 'ₘ': 'm', 'ᵣ': 'r', 'ₖ': 'k', 'ₓ': 'x',
+    };
+    String t(String x) => [for (final ch in x.split('')) plain[ch]].join();
+    return ' ${t(m[1]!)} ${m[2]} ${t(m[3]!)} ';
+  });
+  s = s.replaceAllMapped(RegExp(r'([0-9A-Za-z)])([ⁿᵏᵐ])⁻([ʳᵏ])'), (m) {
+    const plain = {'ⁿ': 'n', 'ᵏ': 'k', 'ᵐ': 'm', 'ʳ': 'r'};
+    return '${m[1]}의 ${plain[m[2]]} 빼기 ${plain[m[3]]}제곱 ';
+  });
+  s = s.replaceAllMapped(RegExp(r'([0-9A-Za-z)])ʳ'), (m) => '${m[1]}의 r제곱 ');
+  s = s.replaceAllMapped(RegExp(r'P\(([^()|]+)\|([^()|]+)\)'), (m) {
+    final next = m.end < s.length ? s.codeUnitAt(m.end) : 0;
+    return ' P ${m[1]!.trim()} 바 ${m[2]!.trim()}${next >= 0xAC00 && next <= 0xD7A3 ? '' : ' '}';
+  });
+  s = s.replaceAllMapped(RegExp(r'(?<![A-Za-z])P\(([^()]+)\)'), (m) {
+    final next = m.end < s.length ? s.codeUnitAt(m.end) : 0;
+    return ' P ${m[1]!.trim()}${next >= 0xAC00 && next <= 0xD7A3 ? '' : ' '}';
+  });
+  s = s.replaceAll('ᶜ', ' 여사건').replaceAll('∪', ' 합집합 ').replaceAll('∩', ' 교집합 ');
+
   // 1) 괄호: 안에 연산 기호가 있으면 수식 괄호로 읽고, 아니면 덧붙인 말로 읽는다.
   //    분수 등을 바꾸기 전에 판정해야 하므로 표시만 해 둔다.
   final paren = RegExp(r'\(([^()]*)\)');
@@ -71,6 +117,8 @@ String elemSpeechText(String raw) {
     s = s.replaceAllMapped(paren, (m) {
       final c = m[1]!.trim();
       // `(a^{2})^{3}`, `(−2)^{4}` 처럼 괄호 뒤에 지수가 붙으면 괄호째 거듭제곱이므로 수식 괄호로 읽는다.
+      // `(√{3})^{2}` 처럼 근호 하나를 묶은 괄호는 「루트 3의 제곱」으로 읽는다(괄호는 읽지 않는다).
+      if (m.end < s.length && s[m.end] == '^' && RegExp(r'^√\{[^{}]+\}$').hasMatch(c)) return c;
       if (m.end < s.length && s[m.end] == '^' && c.isNotEmpty) return '\u0001$c\u0004';
       // (−3), (+6), (−{1/7}) 처럼 부호 붙은 수 하나는 괄호 없이 「마이너스 3」으로 읽는다.
       if (RegExp(r'^[+\-−]\s*(\d+(\.\d+)?|\{[^{}]+\}|\d+/\d+)$').hasMatch(c)) return ' $c ';
@@ -89,6 +137,55 @@ String elemSpeechText(String raw) {
     });
   }
 
+  // 2-00) 수열(고2 대수). 아래첨자 `aₙ₊₁` · `S₁₀` → 「a n 더하기 1」 · 「S 10」.
+  s = s.replaceAllMapped(RegExp(r'([A-Za-z])([₀₁₂₃₄₅₆₇₈₉ₙₖₘᵢₚⱼ₊₋]+)'), (m) {
+    const plain = {
+      '₀': '0', '₁': '1', '₂': '2', '₃': '3', '₄': '4', '₅': '5', '₆': '6', '₇': '7', '₈': '8', '₉': '9',
+      'ₙ': 'n', 'ₖ': 'k', 'ₘ': 'm', 'ᵢ': 'i', 'ₚ': 'p', 'ⱼ': 'j', '₊': ' 더하기 ', '₋': ' 빼기 ',
+    };
+    return '${m[1]} ${[for (final ch in m[2]!.split('')) plain[ch]].join()}';
+  });
+  // 합의 기호 `∑_{k=1}{n}` → 「시그마 k는 1부터 n까지」.
+  s = s.replaceAllMapped(RegExp(r'∑_\{([^{}]+)\}\{([^{}]+)\}'), (m) {
+    String ops(String t) => t.replaceAll('−', ' 빼기 ').replaceAll('+', ' 더하기 ').replaceAll(RegExp(r' +'), ' ').trim();
+    final at = m[1]!.indexOf('=');
+    if (at < 0) return ' 시그마 ${ops(m[1]!)}부터 ${ops(m[2]!)}까지 ';
+    return ' 시그마 ${m[1]!.substring(0, at).trim()}는 ${ops(m[1]!.substring(at + 1))}부터 ${ops(m[2]!)}까지 ';
+  });
+  s = s.replaceAll('∑', ' 시그마 ');
+
+  // 정적분 `∫_{0}{2}` → 「0부터 2까지 적분」(아래끝 · 위끝 순서. 끝 안의 분수는 아래 3)에서 읽는다).
+  s = s.replaceAllMapped(
+    RegExp(r'∫_\{((?:[^{}]|\{[^{}]*\})+)\}\{((?:[^{}]|\{[^{}]*\})+)\}'),
+    (m) => ' ${m[1]}부터 ${m[2]}까지 적분 ',
+  );
+
+  // 2-0) 지수 · 로그(고2 대수).
+  // 거듭제곱근 `³√{8}` → 「3제곱근 8」, `ⁿ√{a}` → 「n제곱근 a」(근호 안 분수는 아래 3)에서 읽는다).
+  s = s.replaceAllMapped(RegExp(r'([⁰¹²³⁴⁵⁶⁷⁸⁹ⁿᵐ]+)√\{((?:[^{}]|\{[^{}]*\})+)\}'), (m) {
+    const sups = '⁰¹²³⁴⁵⁶⁷⁸⁹';
+    final n = [for (final ch in m[1]!.split('')) ch == 'ⁿ' ? 'n' : ch == 'ᵐ' ? 'm' : '${sups.indexOf(ch)}'].join();
+    return ' $n제곱근 ${m[2]} ';
+  });
+  // 문자 위첨자 지수 `aˣ` · `aᵐ` → 「a의 x제곱」(숫자 위첨자는 그대로 둔다).
+  s = s.replaceAllMapped(RegExp(r'([0-9A-Za-z)])([ˣʸⁿᵐᵏᵖ]+)'), (m) {
+    const plain = {'ˣ': 'x', 'ʸ': 'y', 'ⁿ': 'n', 'ᵐ': 'm', 'ᵏ': 'k', 'ᵖ': 'p'};
+    return '${m[1]}의 ${[for (final ch in m[2]!.split('')) plain[ch]].join()}제곱 ';
+  });
+  // 근호 · 분수가 든 지수 `2^{√{2}}` → 「2의 √{2}제곱」(근호는 아래 2)에서 「루트 2」로 읽는다).
+  s = s.replaceAllMapped(RegExp(r'\^\{((?:[^{}]|\{[^{}]*\})*\{[^{}]*\}(?:[^{}]|\{[^{}]*\})*)\}'), (m) => '의 ${m[1]}제곱 ');
+  // 로그 `log_{2} 8` → 「로그 2의 8」, 상용로그 `log 2` → 「로그 2」.
+  s = s.replaceAllMapped(RegExp(r'log_\{([^{}]+)\}\s*'), (m) => ' 로그 ${m[1]}의 ');
+  s = s.replaceAllMapped(RegExp(r'(?<![A-Za-z])log(?![A-Za-z_])\s*'), (_) => ' 로그 ');
+  // 분수 · 식 지수 `2^{2/3}` → 「2의 3분의 2제곱」, `3^{x+1}` → 「3의 x 더하기 1제곱」, `2^{−1/2}` → 「2의 마이너스 2분의 1제곱」,
+  // 로그 지수 `2^{log_{2} 3}` → 「2의 로그 2의 3제곱」(로그는 바로 위에서 이미 읽는 말로 바뀌었다).
+  s = s.replaceAllMapped(RegExp(r'\^\{([^{}]*(?:/|[0-9A-Za-z²³]\s?[+\-−]|로그|[²³()])[^{}]*)\}'), (m) {
+    final e = m[1]!
+        .replaceAllMapped(RegExp(r'([0-9A-Za-z]+)/([0-9A-Za-z]+)'), (f) => '${f[2]}분의 ${f[1]}')
+        .replaceAllMapped(RegExp(r'(?<=[0-9A-Za-z²³])\s*([+\-−])\s*'), (o) => ' ${o[1]} ');
+    return '의 $e제곱 ';
+  });
+
   // 2) 거듭제곱 · 근호.
   // 지수 뒤에 문자가 바로 오면(`a^{2}b`) 한 박자 띄어 「에이의 제곱 비」로 읽는다.
   final pow = RegExp(r'\^\{?([-−]?[0-9A-Za-z□]+)\}?'); // a^{−3}(참고용 음의 지수)도 「에이의 마이너스 3제곱」
@@ -97,7 +194,12 @@ String elemSpeechText(String raw) {
     final next = m.end < before.length ? before[m.end] : '';
     return '의 ${_power(m[1]!.replaceAll('−', '-'))}${RegExp(r'[A-Za-z(]').hasMatch(next) ? ' ' : ''}';
   });
-  s = s.replaceAllMapped(RegExp(r'√\{([^{}]+)\}'), (m) => '루트 ${m[1]}');
+  // 근호(중3): `√{3}` → 「루트 3」, 계수가 붙은 `2√{3}` → 「2 루트 3」, 근호 안 분수 `√{{2/3}}` → 「루트 3분의 2」.
+  s = s.replaceAllMapped(RegExp(r'([0-9A-Za-z])√'), (m) => '${m[1]} √');
+  final radical = RegExp(r'√\{((?:[^{}]|\{[^{}]*\})+)\}');
+  while (radical.hasMatch(s)) {
+    s = s.replaceAllMapped(radical, (m) => '루트 ${m[1]}');
+  }
   // 점 이름의 프라임(G′ 등)은 「지 프라임」처럼 읽는다.
   s = s.replaceAllMapped(RegExp(r'([A-Z])′'), (m) => '${m[1]} 프라임');
 
@@ -158,6 +260,8 @@ String elemSpeechText(String raw) {
     },
   );
   s = s.replaceAll('π', ' 파이');
+  // 각을 나타내는 문자 θ(고2 삼각함수) → 「세타」.
+  s = s.replaceAllMapped(RegExp(r'θ([가-힣])?'), (m) => m[1] == null ? ' 세타 ' : ' 세타${m[1]}');
   s = s.replaceAll('°C', ' 도').replaceAll('°', ' 도');
   s = s.replaceAll('%', ' 퍼센트');
 
@@ -178,6 +282,8 @@ String elemSpeechText(String raw) {
   // 9) 빈칸 · 모양 기호.
   s = s.replaceAllMapped(RegExp(r'[□■]\s?(?=[는은에를을의가이와과분로]|보다|까지|부터)'), (_) => '네모');
   s = s.replaceAll(RegExp(r'[□■]'), ' 네모 ');
+  // `√{□}일 때` 처럼 근호가 □ 바로 뒤를 막으면 「루트 네모일 때」로 붙여 읽는다.
+  s = s.replaceAll(RegExp(r'네모 +(?=일 때)'), '네모');
   s = s.replaceAllMapped(RegExp(r'[△▲]\s?(?=[는은에를을의가이와과분로]|보다|까지|부터)'), (_) => '세모');
   s = s.replaceAll(RegExp(r'[△▲]'), ' 세모 ');
   s = s.replaceAllMapped(RegExp(r'[○●]\s?(?=[는은에를을의가이와과분로]|보다|까지|부터)'), (_) => '동그라미');
@@ -189,7 +295,7 @@ String elemSpeechText(String raw) {
   s = s.replaceAll(RegExp(r'(?<=분의)\s+(?=네모|세모|동그라미)'), ' ');
 
   // 10) 연산 기호.
-  s = s.replaceAll('×', ' 곱하기 ').replaceAll('÷', ' 나누기 ');
+  s = s.replaceAll('×', ' 곱하기 ').replaceAll('÷', ' 나누기 ').replaceAll('±', ' 플러스마이너스 ');
   // 부호와 연산: 화면 글은 연산 기호 앞뒤를 띄우고(9 − 2), 부호는 수에 붙여 쓴다(−3, +6).
   s = s.replaceAllMapped(RegExp(r'[−+]|-(?=\s*[\d{x(\u0001])'), (m) {
     final i = m.start;
@@ -240,7 +346,7 @@ String elemSpeechText(String raw) {
 // ───────────────────────── 부등식 ─────────────────────────
 
 /// 부등식 한쪽: 수 · 문자 · 분수 · 지수 · 괄호 묶음을 연산 기호로 이은 것.
-const String _ineqAtom = r'(?:[0-9A-Za-z{}/^□]|\.(?=\d)|\([^()]*\))+';
+const String _ineqAtom = r'(?:[0-9A-Za-z{}/^□πθ]|\.(?=\d)|\([^()]*\))+';
 const String _ineqSide = '(?:[−\\-+]\\s*)?$_ineqAtom(?:\\s*[+\\-−×÷]\\s*$_ineqAtom)*';
 final RegExp _ineqPattern =
     RegExp('($_ineqSide)\\s*([<>≤≥])\\s*($_ineqSide)(?:\\s*([<>≤≥])\\s*($_ineqSide))?');
@@ -259,6 +365,7 @@ const Map<String, String> _ineqFlip = {'<': '>', '>': '<', '≤': '≥', '≥': 
 bool _sideBatchim(String side) {
   final t = side.trim();
   if (RegExp(r'\^\{?[0-9A-Za-z]+\}?$').hasMatch(t)) return true; // …의 제곱
+  if (RegExp(r'\^\{[^{}]+\}$').hasMatch(t)) return true; // …의 (식)제곱
   if (t.endsWith(')')) return _sideBatchim(t.substring(0, t.length - 1)); // 교과서식: 괄호 안 마지막 글자
   final fr = RegExp(r'\{([^{}/]+)/[^{}]*\}$').firstMatch(t);
   if (fr != null) return _hasBatchim(fr[1]!);
@@ -275,7 +382,7 @@ String _inequalities(String s) {
   for (final m in _ineqPattern.allMatches(s)) {
     if (m.start < pos) continue;
     final sides = [m[1], m[3], m[5]].whereType<String>();
-    if (!sides.any((x) => RegExp('[a-z]').hasMatch(x))) continue;
+    if (!sides.any((x) => RegExp('[a-zθ]').hasMatch(x))) continue;
     out.write(s.substring(pos, m.start));
     var rest = s.substring(m.end);
     var form = 0;
@@ -357,7 +464,7 @@ const Map<String, String> _units = {
 
 bool _isMathGroup(String c) =>
     c.isNotEmpty &&
-    RegExp(r'^[\d\s+\-−×÷./{}□○△a-zA-Z^]+$').hasMatch(c) &&
+    RegExp(r'^[\d\s+\-−×÷./{}□○△a-zA-Z^√πθ²³]+$').hasMatch(c) &&
     RegExp(r'[+\-−×÷]').hasMatch(c);
 
 String _power(String e) => switch (e) {

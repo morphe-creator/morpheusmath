@@ -63,6 +63,7 @@ class HistoryWrongRecord {
     required this.lastPickedIndex,
     required this.wrongCount,
     required this.lastWrongAt,
+    this.correctStreak = 0,
   });
 
   final String itemId;
@@ -78,6 +79,7 @@ class HistoryWrongRecord {
   final int lastPickedIndex;
   final int wrongCount;
   final DateTime lastWrongAt;
+  final int correctStreak;
 
   SciencePredictItem toItem() => SciencePredictItem(
         id: itemId,
@@ -92,6 +94,7 @@ class HistoryWrongRecord {
     int? lastPickedIndex,
     int? wrongCount,
     DateTime? lastWrongAt,
+    int? correctStreak,
   }) =>
       HistoryWrongRecord(
         itemId: itemId,
@@ -107,6 +110,7 @@ class HistoryWrongRecord {
         lastPickedIndex: lastPickedIndex ?? this.lastPickedIndex,
         wrongCount: wrongCount ?? this.wrongCount,
         lastWrongAt: lastWrongAt ?? this.lastWrongAt,
+        correctStreak: correctStreak ?? this.correctStreak,
       );
 
   Map<String, Object?> toJson() => {
@@ -123,6 +127,7 @@ class HistoryWrongRecord {
         'lastPickedIndex': lastPickedIndex,
         'wrongCount': wrongCount,
         'lastWrongAt': lastWrongAt.toUtc().toIso8601String(),
+        'correctStreak': correctStreak,
       };
 
   static HistoryWrongRecord? fromJson(Map<String, dynamic> json) {
@@ -154,6 +159,7 @@ class HistoryWrongRecord {
       explanation: (json['explanation'] as String?) ?? '',
       lastPickedIndex: (json['lastPickedIndex'] as num?)?.toInt() ?? -1,
       wrongCount: (json['wrongCount'] as num?)?.toInt() ?? 1,
+      correctStreak: (json['correctStreak'] as num?)?.toInt() ?? 0,
       lastWrongAt: parsedAt?.toUtc() ?? DateTime.fromMillisecondsSinceEpoch(0, isUtc: true),
     );
   }
@@ -218,6 +224,7 @@ class HistoryWrongRepository {
     required HistoryWrongClassroom classroom,
     required List<SciencePredictItem> items,
     required List<int?> answers,
+    bool review = false,
   }) async {
     final prefs = await SharedPreferences.getInstance();
     final repo = HistoryWrongRepository(
@@ -228,6 +235,7 @@ class HistoryWrongRepository {
       classroom: classroom,
       items: items,
       answers: answers,
+      review: review,
     );
   }
 
@@ -312,18 +320,21 @@ class HistoryWrongRepository {
     required List<SciencePredictItem> items,
     required List<int?> answers,
     String? levelId,
+    bool review = false,
   }) async {
     final limit = items.length < answers.length ? items.length : answers.length;
     for (var i = 0; i < limit; i++) {
       final item = items[i];
       final picked = answers[i];
-      final correct = picked != null && picked == item.correctIndex;
+      if (picked == null) continue;
+      final correct = picked == item.correctIndex;
       await applyOne(
         classroom: classroom,
         item: item,
         pickedIndex: picked,
         correct: correct,
         levelId: levelId,
+        review: review,
         notify: false,
       );
     }
@@ -338,21 +349,31 @@ class HistoryWrongRepository {
     String? levelId,
     HistoryWrongLabels? labels,
     bool notify = true,
+    bool review = false,
   }) async {
-    if (correct) {
-      await remove(classroom: classroom, itemId: item.id, notify: notify);
-      return;
-    }
+    if (pickedIndex == null || (correct && !review)) return;
     final all = List<HistoryWrongRecord>.of(loadAll());
     final index = all.indexWhere(
       (record) => record.classroom == classroom && record.itemId == item.id,
     );
+    if (correct) {
+      if (index < 0) return;
+      final streak = all[index].correctStreak + 1;
+      if (streak >= 3) {
+        all.removeAt(index);
+      } else {
+        all[index] = all[index].copyWith(correctStreak: streak);
+      }
+      await _save(all, notify: notify);
+      return;
+    }
     final now = DateTime.now().toUtc();
-    final picked = pickedIndex ?? -1;
+    final picked = pickedIndex;
     if (index >= 0) {
       all[index] = all[index].copyWith(
         lastPickedIndex: picked,
         wrongCount: all[index].wrongCount + 1,
+        correctStreak: 0,
         lastWrongAt: now,
       );
     } else {

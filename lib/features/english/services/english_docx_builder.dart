@@ -2,6 +2,7 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:archive/archive.dart';
+import 'package:morpheusmath/core/docx/morphe_closing_notice.dart';
 import 'package:path_provider/path_provider.dart';
 
 /// Minimal OOXML (.docx) builder shared by English analysis / problem exports.
@@ -10,10 +11,25 @@ class EnglishDocxBuilder {
     this.title = '영어 자료',
     this.footer = '',
     this.header = '',
+    this.headerRight = '',
     this.footerShowPageNumber = false,
+    this.examPageFooter = false,
     this.bodyCopyright = '',
     this.omitBodyFooterCredit = false,
   });
+
+  /// 머리말 오른쪽 문구(예: 영어 영역). 비어 있으면 왼쪽만 씁니다.
+  final String headerRight;
+
+  /// true이면 꼬리말을 '- 쪽 - © 모페스쿨' 시험지 형식으로 씁니다.
+  final bool examPageFooter;
+
+  /// 마지막 구역의 단 수. [endTwoColumnForSingleColumn] 뒤에는 1입니다.
+  int _trailingColumns = 1;
+  bool _inKeepBlock = false;
+  bool _inPassageBox = false;
+
+  bool get _hasFooterPart => footer.trim().isNotEmpty || examPageFooter;
 
   final String title;
   final String footer;
@@ -78,15 +94,23 @@ class EnglishDocxBuilder {
     );
   }
 
-  void paragraph(String text, {bool bold = false, int size = 20}) {
+  void paragraph(
+    String text, {
+    bool bold = false,
+    int size = 20,
+    String? align,
+    bool keepNext = false,
+  }) {
     if (text.trim().isEmpty) {
       blank();
       return;
     }
+    final jc = (align == null || align.isEmpty) ? '' : '<w:jc w:val="$align"/>';
+    final keep = keepNext ? '<w:keepNext/><w:keepLines/>' : '';
     for (final line in text.split('\n')) {
       _body.writeln(
         '<w:p>'
-        '<w:pPr><w:spacing w:after="60"/>'
+        '<w:pPr>$keep$jc<w:spacing w:after="60"/>'
         '<w:spacing w:line="276" w:lineRule="auto"/></w:pPr>'
         '${_r(line, bold: bold, size: size)}'
         '</w:p>',
@@ -492,22 +516,227 @@ class EnglishDocxBuilder {
 
 
   /// 제목(1단) 닫고 이후 본문을 양단 흐름으로 쓴다.
+  ///
+  /// 다음 구역(2단)을 continuous로 닫으므로 제목과 본문이 같은 쪽에서 시작한다.
   void beginTwoColumnBody() {
     _twoColumnBody = true;
+    _trailingColumns = 2;
+    _body.writeln(_sectionParagraph(columns: 1, type: 'continuous'));
+  }
+
+  /// 2단을 닫고 다음 쪽부터 1단(정답·해설)으로 바꾼다.
+  void endTwoColumnForSingleColumn() {
+    if (_inKeepBlock) endKeepBlock();
+    if (_trailingColumns != 2) {
+      pageBreak();
+      return;
+    }
+    _body.writeln(_sectionParagraph(columns: 2, type: 'continuous'));
+    _trailingColumns = 1;
+    _answerSectionNextPage = true;
+  }
+
+  bool _answerSectionNextPage = false;
+
+  /// 시험지 표지: 올해 모의평가 제목 + 과목 영역 + 반·번호·이름 칸.
+  void writeExamCover({String subjectArea = '영어 영역'}) {
+    final year = DateTime.now().year;
+    paragraph('$year학년도 모페스쿨 실전 모의평가', size: 18, align: 'center');
     _body.writeln(
-      '<w:p><w:pPr><w:sectPr>'
-      '<w:type w:val="continuous"/>'
-      '<w:pgSz w:w="11906" w:h="16838"/>'
-      '<w:pgMar w:top="720" w:right="720" w:bottom="900" w:left="720"/>'
-      '<w:cols w:num="1"/>'
-      '</w:sectPr></w:pPr></w:p>',
+      '<w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="20" w:after="120"/></w:pPr>'
+      '${_r(subjectArea, bold: true, size: 40)}'
+      '</w:p>',
     );
+    String head(String t) =>
+        '<w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="40" w:after="40"/></w:pPr>${_r(t, bold: true)}</w:p>';
+    String line(String t, {bool center = true}) =>
+        '<w:p><w:pPr>${center ? '<w:jc w:val="center"/>' : ''}<w:spacing w:before="40" w:after="40"/></w:pPr>${_r(t)}</w:p>';
+    _body.writeln(
+      '<w:tbl><w:tblPr><w:tblW w:w="5000" w:type="pct"/>'
+      '<w:tblBorders>'
+      '${_tblBorder('top', color: '000000', sz: 8)}'
+      '${_tblBorder('left', color: '000000', sz: 8)}'
+      '${_tblBorder('bottom', color: '000000', sz: 8)}'
+      '${_tblBorder('right', color: '000000', sz: 8)}'
+      '${_tblBorder('insideV', color: '000000', sz: 8)}'
+      '</w:tblBorders></w:tblPr>'
+      '<w:tblGrid><w:gridCol w:w="900"/><w:gridCol w:w="1600"/>'
+      '<w:gridCol w:w="900"/><w:gridCol w:w="1600"/>'
+      '<w:gridCol w:w="900"/><w:gridCol w:w="3566"/></w:tblGrid><w:tr>'
+      '${_tc(head('반'), width: 900, fill: 'EDEDED', valign: 'center')}'
+      '${_tc(line('________'), width: 1600, valign: 'center')}'
+      '${_tc(head('번호'), width: 900, fill: 'EDEDED', valign: 'center')}'
+      '${_tc(line('________'), width: 1600, valign: 'center')}'
+      '${_tc(head('이름'), width: 900, fill: 'EDEDED', valign: 'center')}'
+      '${_tc(line('____________________', center: false), width: 3566, valign: 'center')}'
+      '</w:tr></w:tbl>',
+    );
+    _body.writeln(
+      '<w:p><w:pPr><w:pBdr><w:bottom w:val="single" w:sz="18" w:space="4" w:color="000000"/></w:pBdr>'
+      '<w:spacing w:before="60" w:after="80"/></w:pPr>'
+      '${_r('※ 각 문항의 정답을 보기 번호로 쓰세요.', size: 17, color: muted)}'
+      '</w:p>',
+    );
+  }
+
+  static const choiceMarkers = ['①', '②', '③', '④', '⑤'];
+
+  static String choiceMarker(int index) =>
+      (index >= 0 && index < choiceMarkers.length)
+          ? choiceMarkers[index]
+          : '(${index + 1})';
+
+  /// 보기 앞에 붙어 온 A. / 1) / ① 같은 번호를 떼어 낸다.
+  static String stripChoicePrefix(String raw) {
+    var t = raw.trim();
+    for (final m in choiceMarkers) {
+      if (t.startsWith(m)) return t.substring(m.length).trim();
+    }
+    final m = RegExp(r'^\(?([A-Ea-e1-5])[.)]\s*').firstMatch(t);
+    if (m != null) return t.substring(m.end).trim();
+    return t;
+  }
+
+  /// 보기 문자열이 ① / A. / 1. 같은 번호만인지.
+  static bool isMarkerOnlyOption(String raw) {
+    final t = raw.trim();
+    return t.isNotEmpty && stripChoicePrefix(t).isEmpty;
+  }
+
+  /// 보기 목록이 전부 번호뿐이면(밑줄 지문 문항처럼) true.
+  static bool areMarkerOnlyOptions(List<String> options) {
+    return options.isNotEmpty && options.every(isMarkerOnlyOption);
+  }
+
+  /// 굵은 문항 번호 + 발문. [score]가 있을 때만 [n점]을 붙인다.
+  void writeItemStem(int number, String stem, {int? score}) {
+    final runs = <DocxTextRun>[
+      DocxTextRun('$number. ', bold: true),
+      DocxTextRun(stem),
+    ];
+    if (score != null && score > 0) {
+      runs.add(DocxTextRun('  [$score점]', color: '555555'));
+    }
+    _body.writeln(
+      '<w:p><w:pPr><w:keepNext/><w:keepLines/>'
+      '<w:spacing w:before="120" w:after="60"/><w:ind w:left="300" w:hanging="300"/></w:pPr>'
+      '${runs.map((r) => _r(r.text, bold: r.bold, size: 21, color: r.color)).join()}'
+      '</w:p>',
+    );
+  }
+
+  /// 보기 ①~⑤.
+  ///
+  /// 목록이 번호만이면(밑줄 지문 문항) 한 줄에 `①  ②  ③  ④  ⑤`로 쓴다.
+  /// 본문이 있는 보기는 `①  본문` 각 줄. 어떤 경우에도 번호 뒤에 빈 줄을 만들지 않는다.
+  void writeChoices(List<String> options) {
+    if (options.isEmpty) return;
+    if (areMarkerOnlyOptions(options)) {
+      final line = [
+        for (var i = 0; i < options.length; i++) choiceMarker(i),
+      ].join('  ');
+      _body.writeln(
+        '<w:p><w:pPr><w:spacing w:after="40"/><w:ind w:left="280"/></w:pPr>'
+        '${_r(line, size: 19)}'
+        '</w:p>',
+      );
+      return;
+    }
+    for (var i = 0; i < options.length; i++) {
+      final body = stripChoicePrefix(options[i]);
+      final text = body.isEmpty ? choiceMarker(i) : '${choiceMarker(i)}  $body';
+      _body.writeln(
+        '<w:p><w:pPr>${i < options.length - 1 ? '<w:keepNext/>' : ''}'
+        '<w:spacing w:after="20"/><w:ind w:left="280" w:hanging="280"/></w:pPr>'
+        '${_r(text, size: 19)}'
+        '</w:p>',
+      );
+    }
+  }
+
+  /// 지문을 얇은 테두리 상자에 담는다.
+  void beginPassageBox() {
+    if (_inPassageBox) return;
+    _inPassageBox = true;
+    _body.writeln(
+      '<w:tbl><w:tblPr><w:tblW w:w="5000" w:type="pct"/>'
+      '<w:tblBorders>'
+      '${_tblBorder('top', color: '888888', sz: 4)}'
+      '${_tblBorder('left', color: '888888', sz: 4)}'
+      '${_tblBorder('bottom', color: '888888', sz: 4)}'
+      '${_tblBorder('right', color: '888888', sz: 4)}'
+      '</w:tblBorders></w:tblPr>'
+      '<w:tblGrid><w:gridCol w:w="4800"/></w:tblGrid>'
+      '<w:tr><w:trPr><w:cantSplit/></w:trPr>'
+      '<w:tc><w:tcPr><w:tcW w:w="5000" w:type="pct"/>'
+      '<w:tcMar><w:top w:w="60" w:type="dxa"/><w:left w:w="100" w:type="dxa"/>'
+      '<w:bottom w:w="60" w:type="dxa"/><w:right w:w="100" w:type="dxa"/></w:tcMar></w:tcPr>',
+    );
+  }
+
+  void endPassageBox() {
+    if (!_inPassageBox) return;
+    _inPassageBox = false;
+    _body.writeln('<w:p><w:pPr><w:spacing w:after="0"/></w:pPr></w:p></w:tc></w:tr></w:tbl>');
+  }
+
+  /// 문항 하나(발문·지문·보기)를 단·쪽 사이에서 갈라지지 않는 한 행으로 묶는다.
+  void beginKeepBlock() {
+    if (_inKeepBlock) endKeepBlock();
+    _inKeepBlock = true;
+    _body.writeln(
+      '<w:tbl><w:tblPr><w:tblW w:w="5000" w:type="pct"/>'
+      '<w:tblBorders><w:top w:val="nil"/><w:left w:val="nil"/>'
+      '<w:bottom w:val="nil"/><w:right w:val="nil"/>'
+      '<w:insideH w:val="nil"/><w:insideV w:val="nil"/></w:tblBorders>'
+      '<w:tblCellMar><w:left w:w="0" w:type="dxa"/><w:right w:w="0" w:type="dxa"/></w:tblCellMar>'
+      '</w:tblPr>'
+      '<w:tblGrid><w:gridCol w:w="5000"/></w:tblGrid>'
+      '<w:tr><w:trPr><w:cantSplit/></w:trPr>'
+      '<w:tc><w:tcPr><w:tcW w:w="5000" w:type="pct"/></w:tcPr>',
+    );
+  }
+
+  void endKeepBlock() {
+    if (!_inKeepBlock) return;
+    if (_inPassageBox) endPassageBox();
+    _inKeepBlock = false;
+    _body.writeln('<w:p><w:pPr><w:spacing w:after="60"/></w:pPr></w:p></w:tc></w:tr></w:tbl>');
+  }
+
+  /// 본문 끝 모페스쿨 안내 상자.
+  void writeClosingNotice(MorpheClosingNotice notice) {
+    if (_inKeepBlock) endKeepBlock();
+    blank();
+    copyrightBlock(notice.blockText);
+  }
+
+  String _sectionParagraph({required int columns, String? type}) {
+    return '<w:p><w:pPr>${_sectPrXml(columns: columns, type: type)}</w:pPr></w:p>';
+  }
+
+  String _sectPrXml({required int columns, String? type}) {
+    final headerRef = header.trim().isEmpty
+        ? ''
+        : '<w:headerReference w:type="default" r:id="rIdHeader"/>';
+    final footerRef = _hasFooterPart
+        ? '<w:footerReference w:type="default" r:id="rIdFooter"/>'
+        : '';
+    final typeXml = type == null ? '' : '<w:type w:val="$type"/>';
+    final margin = _twoColumnBody
+        ? '<w:pgMar w:top="720" w:right="720" w:bottom="900" w:left="720" w:header="500" w:footer="500" w:gutter="0"/>'
+        : '<w:pgMar w:top="1134" w:right="1134" w:bottom="1440" w:left="1134" w:header="720" w:footer="720" w:gutter="0"/>';
+    final cols = columns == 2
+        ? '<w:cols w:num="2" w:space="288" w:sep="1"/>'
+        : '<w:cols w:num="1"/>';
+    return '<w:sectPr>$headerRef$footerRef$typeXml'
+        '<w:pgSz w:w="11906" w:h="16838"/>$margin$cols</w:sectPr>';
   }
 
   List<int> toBytes() {
     final documentXml = _documentXml();
     final archive = Archive();
-    final hasFooter = footer.trim().isNotEmpty;
+    final hasFooter = _hasFooterPart;
     final hasHeader = header.trim().isNotEmpty;
 
     archive.addFile(ArchiveFile(
@@ -577,12 +806,6 @@ ${hasHeader ? '  <Relationship Id="rIdHeader" Type="http://schemas.openxmlformat
   }
 
   String _documentXml() {
-    final footerRef = footer.trim().isEmpty
-        ? ''
-        : '<w:footerReference w:type="default" r:id="rIdFooter"/>';
-    final headerRef = header.trim().isEmpty
-        ? ''
-        : '<w:headerReference w:type="default" r:id="rIdHeader"/>';
     final credit = (footer.trim().isEmpty || omitBodyFooterCredit)
         ? ''
         : '<w:p><w:pPr><w:jc w:val="center"/><w:spacing w:before="240" w:after="80"/></w:pPr>'
@@ -593,18 +816,22 @@ ${hasHeader ? '  <Relationship Id="rIdHeader" Type="http://schemas.openxmlformat
   <w:body>
 $_body
 $credit
-    <w:sectPr>
-      $headerRef
-      $footerRef
-      <w:pgSz w:w="11906" w:h="16838"/>
-      ${_twoColumnBody ? '<w:pgMar w:top="720" w:right="720" w:bottom="900" w:left="720"/>' : '<w:pgMar w:top="1134" w:right="1134" w:bottom="1440" w:left="1134"/>'}
-      ${_twoColumnBody ? '<w:cols w:num="2" w:space="288" w:sep="1"/>' : ''}
-    </w:sectPr>
+    ${_sectPrXml(columns: _trailingColumns, type: _answerSectionNextPage ? 'nextPage' : (_trailingColumns == 2 ? 'continuous' : null))}
   </w:body>
 </w:document>''';
   }
 
   String _footerXml() {
+    if (examPageFooter) {
+      String fld(String part) => '<w:r>${_rPrXml(size: 16, color: muted)}$part</w:r>';
+      return '''<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<w:ftr xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">
+  <w:p>
+    <w:pPr><w:jc w:val="center"/><w:spacing w:before="40" w:after="0"/></w:pPr>
+    ${_r('- ', size: 16, color: muted)}${fld('<w:fldChar w:fldCharType="begin"/>')}${fld('<w:instrText xml:space="preserve"> PAGE </w:instrText>')}${fld('<w:fldChar w:fldCharType="end"/>')}${_r(' -    ${MorpheClosingNotice.shortFooter}', size: 16, color: muted)}
+  </w:p>
+</w:ftr>''';
+    }
     if (!footerShowPageNumber) {
       return '''<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <w:ftr xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">
@@ -648,8 +875,9 @@ $credit
       <w:pBdr>
         <w:bottom w:val="single" w:sz="12" w:space="4" w:color="$accent"/>
       </w:pBdr>
+      ${headerRight.isEmpty ? '' : '<w:tabs><w:tab w:val="right" w:pos="10400"/></w:tabs>'}
     </w:pPr>
-    ${_r(header, size: 16, color: muted)}
+    ${_r(header, size: 16, color: muted)}${headerRight.isEmpty ? '' : '<w:r><w:tab/></w:r>${_r(headerRight, bold: true, size: 16)}'}
   </w:p>
 </w:hdr>''';
   }

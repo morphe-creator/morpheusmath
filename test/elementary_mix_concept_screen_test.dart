@@ -103,7 +103,12 @@ void main() {
     await _enter(tester, '1');
     expect(find.byKey(const ValueKey('elem-step-wrong')), findsOneWidget);
     expect(find.byKey(const ValueKey('elem-step-hint')), findsOneWidget);
-    expect(tester.widget<FilledButton>(find.byKey(const ValueKey('elem-concept-next'))).onPressed, isNull);
+    expect(find.byKey(const ValueKey('elem-concept-progress-blocked')), findsOneWidget);
+    await _next(tester);
+    expect(find.text('정답을 다시 찾아볼까요?'), findsOneWidget);
+    await tester.tap(find.byKey(const ValueKey('elem-concept-progress-return')));
+    await tester.pumpAndSettle();
+    expect(find.byKey(const ValueKey('elem-step-wrong')), findsOneWidget);
     _expectExprKept('25 − 12 + 13', current: '25 − 12 = ①');
 
     await _enter(tester, '2');

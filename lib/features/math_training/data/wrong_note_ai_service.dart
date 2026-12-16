@@ -6,10 +6,8 @@ import 'package:morpheusmath/core/services/cloud_ai_provider_utils.dart';
 import 'package:morpheusmath/features/math_training/domain/wrong_note_meta.dart';
 import 'package:morpheusmath/features/settings/presentation/gemini_api_key_screen.dart';
 
-typedef _WrongNoteAdjudicator = Future<WrongNoteAiResult> Function(
-  WrongNoteAiResult,
-  WrongNoteAiResult,
-);
+typedef _WrongNoteAdjudicator =
+    Future<WrongNoteAiResult> Function(WrongNoteAiResult, WrongNoteAiResult);
 typedef _WrongNoteSolver = Future<WrongNoteAiResult> Function();
 
 /// AI 오답노트 분석 — 사진 속 문제의 접근 방식(간단) + 단계별 풀이(상세) + 제목.
@@ -56,11 +54,21 @@ class WrongNoteAiService {
 - suggestedCause: 연산실수 | 공식미흡 | 개념부족 | 조건오독 | 부호실수 | 기타
 - 볼드 표시와 **별표** 강조는 쓰지 마라. 중등 문제면 고등 전용 용어를 쓰지 마라.
 
-JSON 키: title, summary, detail, finalAnswer, suggestedDifficulty, suggestedCause
+- originalProblem: 읽어낸 원문 문제. 사진을 읽을 수 없으면 빈 문자열.
+- similarProblem: 원문 풀이를 확정한 뒤 선택적으로 만들어 주는 유사문제 하나.
+  같은 풀이 원리를 쓰되 숫자·조건 또는 상황을 바꿔 원문 복사나 말만 바꾼 문제가 아니어야 한다.
+  그림 없이 풀도록 조건을 모두 적고, 원문에 쓰인 수준을 넘는 개념은 요구하지 마라.
+  새 문제를 직접 풀고 답을 대입하여 정답과 풀이가 문제 조건에 맞는지 검산한다.
+  question에는 문제만, sharedSkill에는 공통 원리 한 줄만, answer에는 정답만,
+  solution에는 왜 그렇게 푸는지와 계산 순서를 2~4단계로 써라.
+  원문을 정확히 읽지 못했거나 독립적으로 풀 수 있는 문제를 만들 수 없으면 null을 넣는다.
+  예: "similarProblem":{"question":"3x+2=17일 때 x의 값은?","sharedSkill":"등식의 양변에 같은 연산을 해요.","answer":"x=5","solution":"양변에서 2를 빼면 3x=15. 양변을 3으로 나누면 x=5."}
+
+JSON 키: title, summary, detail, finalAnswer, suggestedDifficulty, suggestedCause, originalProblem, similarProblem
 ''';
 
   static const independentVerifySuffix = '''
-이번 요청은 독립 검증이다. 이전 풀이를 가정하지 말고 처음부터 다시 계산하라.
+이번 요청은 독립 검증이다. 이전 풀이를 가정하지 말고 처음부터 다시 계산하라. 이번 독립 검증에서는 similarProblem을 null로 두어도 된다.
   처음부터 다시 계산해서 finalAnswer를 확정한다. detail은 두괄식이다. 첫 줄은 "정답: ..." 이고, 그 다음 줄부터 단계별 계산을 한 줄씩 쓴다.
   수식과 긴 설명은 같은 줄에 쓰지 말고 수식 뒤에서 줄을 바꾼다.
 summary와 detail은 문자열이며 줄바꿈은 \\n 이다. 배열로 주지 마라.
@@ -71,7 +79,8 @@ JSON만 출력한다.
     required String first,
     required String second,
     String? problemContext,
-  }) => '''
+  }) =>
+      '''
 두 개의 독립적인 수학 풀이가 서로 다른 최종 답을 제시했다.
 문제 원문을 다시 확인하고 직접 계산해서 어느 풀이가 맞는지 판정하라.
 두 후보 중 하나를 기계적으로 고르지 말고, 계산 결과와 조건을 검산하라.
@@ -106,12 +115,25 @@ $explanation
 ''';
   }
 
-  static WrongNoteAiResult parseResponse(String raw) {
+  static WrongNoteAiResult parseResponse(
+    String raw, {
+    String? originalQuestion,
+  }) {
     final decoded = _extractJsonMap(raw);
     final title = _asOptionalString(decoded['title']) ?? '';
     final summary = fieldToMultiline(decoded['summary']);
     final detailRaw = fieldToMultiline(decoded['detail']);
     final finalAnswer = _asOptionalString(decoded['finalAnswer']);
+    final similarProblem = WrongNoteSimilarProblem.tryFromJson(
+      decoded['similarProblem'],
+    );
+    final original =
+        originalQuestion ?? _asOptionalString(decoded['originalProblem']) ?? '';
+    final isDuplicate =
+        similarProblem != null &&
+        original.isNotEmpty &&
+        _problemComparisonKey(similarProblem.question) ==
+            _problemComparisonKey(original);
     if (title.isEmpty && summary.isEmpty && detailRaw.isEmpty) {
       throw const FormatException('AI 응답에 제목·해설이 없습니다.');
     }
@@ -125,12 +147,21 @@ $explanation
       title: _shortTitle(title.isEmpty ? '오답 분석' : title),
       summary: summary.isEmpty ? '요점을 다시 분석해 주세요.' : summary,
       detail: detail,
-      suggestedDifficulty:
-          WrongNoteDifficulty.tryParse(decoded['suggestedDifficulty'] as String?),
-      suggestedCause: WrongNoteCause.tryParse(decoded['suggestedCause'] as String?),
-      finalAnswer: (finalAnswer == null || finalAnswer.isEmpty) ? null : finalAnswer,
+      suggestedDifficulty: WrongNoteDifficulty.tryParse(
+        decoded['suggestedDifficulty'] as String?,
+      ),
+      suggestedCause: WrongNoteCause.tryParse(
+        decoded['suggestedCause'] as String?,
+      ),
+      finalAnswer: (finalAnswer == null || finalAnswer.isEmpty)
+          ? null
+          : finalAnswer,
+      similarProblem: isDuplicate ? null : similarProblem,
     );
   }
+
+  static String _problemComparisonKey(String text) =>
+      text.toLowerCase().replaceAll(RegExp(r'[\s?!.。？！,，$]+'), '');
 
   /// JSON 필드가 배열·객체로 와도 줄바꿈 본문으로 합친다.
   static String fieldToMultiline(dynamic value) {
@@ -154,9 +185,7 @@ $explanation
     s = s.replaceAll(r'\n', '\n');
     s = s.replaceAll(RegExp(r'<br\s*/?>', caseSensitive: false), '\n');
     s = s.replaceAllMapped(
-      RegExp(
-        r'(?<!\n)(?<=\S)[ \t]+(?=(?:\d+\.\s|\([a-dA-D]\)\s|정답\s*[:：]))',
-      ),
+      RegExp(r'(?<!\n)(?<=\S)[ \t]+(?=(?:\d+\.\s|\([a-dA-D]\)\s|정답\s*[:：]))'),
       (_) => '\n',
     );
     s = s.replaceAll(RegExp(r'\n{3,}'), '\n\n');
@@ -209,11 +238,9 @@ $explanation
   }
 
   static String? extractFinalAnswerFromDetail(String detail) {
-    final lines = restoreSolutionLineBreaks(detail)
-        .split('\n')
-        .map((e) => e.trim())
-        .where((e) => e.isNotEmpty)
-        .toList();
+    final lines = restoreSolutionLineBreaks(
+      detail,
+    ).split('\n').map((e) => e.trim()).where((e) => e.isNotEmpty).toList();
     if (lines.isEmpty) return null;
     String? first;
     for (final line in lines) {
@@ -259,15 +286,20 @@ $explanation
     return runs[2];
   }
 
-  static WrongNoteAiResult _richerDetail(WrongNoteAiResult a, WrongNoteAiResult b) {
-    if (b.detail.length > a.detail.length) return b;
-    return a;
+  static WrongNoteAiResult _richerDetail(
+    WrongNoteAiResult a,
+    WrongNoteAiResult b,
+  ) {
+    final best = b.detail.length > a.detail.length ? b : a;
+    final other = identical(best, a) ? b : a;
+    if (best.similarProblem != null || other.similarProblem == null)
+      return best;
+    return best.withSimilarProblem(other.similarProblem);
   }
 
   static WrongNoteAiResult _longestDetail(List<WrongNoteAiResult> runs) {
-    return runs.reduce((best, next) => next.detail.length > best.detail.length ? next : best);
+    return runs.reduce(_richerDetail);
   }
-
 
   static String? _asOptionalString(dynamic value) {
     if (value == null) return null;
@@ -279,6 +311,7 @@ $explanation
     final t = value.toString().trim();
     return t.isEmpty ? null : t;
   }
+
   static String _shortTitle(String raw) {
     final t = raw.replaceAll(RegExp(r'\s+'), ' ').trim();
     if (t.length <= 12) return t;
@@ -338,7 +371,7 @@ $explanation
         maxTokens: solveMaxTokens,
         preferJsonObject: true,
       );
-      return parseResponse(text);
+      return parseResponse(text, originalQuestion: question);
     }
 
     final first = await run(verify: false);
@@ -357,7 +390,7 @@ $explanation
           maxTokens: solveMaxTokens,
           preferJsonObject: true,
         );
-        return parseResponse(text);
+        return parseResponse(text, originalQuestion: question);
       },
     );
   }

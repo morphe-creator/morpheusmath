@@ -8,10 +8,10 @@ abstract class IqGenerator {
   IqItem generate({required int seed, required int difficulty});
 }
 
-/// 난이도는 1..5. 범위를 벗어나면 잘라 둔다.
+/// 난이도는 1..8. 범위를 벗어나면 잘라 둔다.
 int clampIqDifficulty(int difficulty) {
   if (difficulty < 1) return 1;
-  if (difficulty > 5) return 5;
+  if (difficulty > 8) return 8;
   return difficulty;
 }
 

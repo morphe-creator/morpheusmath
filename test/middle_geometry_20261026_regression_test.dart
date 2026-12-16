@@ -19,10 +19,21 @@ String _selectedOption(MathProblem problem) {
   return options[index];
 }
 
+/// 기약분수 계수(가로 빗금 U+2044). 나누어떨어지면 정수 문자열.
+String _exactCoeff(int numerator, int denominator) {
+  final g = numerator.gcd(denominator);
+  final n = numerator ~/ g;
+  final d = denominator ~/ g;
+  if (d == 1) return '$n';
+  return '$n⁄$d';
+}
+
+/// 정수로 나누어떨어지는 계수만 받을 때.
 String _exactInteger(num numerator, num denominator) {
-  final value = numerator / denominator;
-  expect(value, value.truncateToDouble());
-  return value.toStringAsFixed(0);
+  final n = numerator.round();
+  final d = denominator.round();
+  expect(n % d, 0, reason: '$numerator/$denominator');
+  return _exactCoeff(n, d);
 }
 
 void main() {
@@ -75,7 +86,7 @@ void main() {
       if (match == null) continue;
       sphereCount++;
       final r = int.parse(match.group(1)!);
-      expect(_selectedOption(problem), _exactInteger(4 * r * r * r, 3));
+      expect(_selectedOption(problem), '${_exactCoeff(4 * r * r * r, 3)}π');
     }
     expect(sphereCount, greaterThan(0));
   });

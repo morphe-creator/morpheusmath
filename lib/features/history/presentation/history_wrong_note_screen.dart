@@ -201,6 +201,7 @@ Future<void> _openRetry(
           classroom: classroom,
           items: answeredItems,
           answers: answers,
+          review: true,
         );
       },
     ),
@@ -355,7 +356,7 @@ class _WrongCard extends StatelessWidget {
           ],
           const SizedBox(height: 8),
           Text(
-            '틀린 횟수 ${record.wrongCount}회 · 최근 ${_formatSeoul(record.lastWrongAt)}',
+            '연속 정답 ${record.correctStreak}/3 · 틀린 횟수 ${record.wrongCount}회 · 최근 ${_formatSeoul(record.lastWrongAt)}',
             style: TextStyle(
               color: const Color(0xFF6D4C41).withValues(alpha: 0.7),
               fontWeight: FontWeight.w600,

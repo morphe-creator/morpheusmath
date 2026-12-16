@@ -8,8 +8,9 @@ import 'package:morpheusmath/features/math_training/data/skill_levels.dart';
 import 'package:morpheusmath/features/math_training/domain/grade_band.dart';
 import 'package:morpheusmath/features/nonfiction/data/nonfiction_catalog.dart';
 import 'package:morpheusmath/features/nonfiction/data/nonfiction_models.dart';
-import 'package:morpheusmath/features/science/data/physics_forest.dart';
-import 'package:morpheusmath/features/social/data/social_integrated_books.dart';
+import 'package:morpheusmath/features/science/integration/revised_science_3f.dart';
+import 'package:morpheusmath/features/science/mid_sci_v2/integration/mid_sci_v2_duel_bank.dart';
+import 'package:morpheusmath/features/social/integration/revised_social_3f.dart';
 import 'package:morpheusmath/features/social/domain/homework_models.dart';
 import 'package:morpheusmath/features/word_training/data/word_repository.dart';
 
@@ -269,11 +270,19 @@ class HomeworkCurriculumTrees {
     return roots;
   }
 
-  static List<HomeworkTreeNode> scienceTree() => _zoneForest(
-    prefix: 'sci',
-    zones: PhysicsForest.zones,
-    keep: (l) => l.playable && (l.isTheory || l.isQuiz),
-  );
+  static List<HomeworkTreeNode> scienceTree() => [
+    ...MidSciV2DuelBank.zones(),
+    for (final course in RevisedScience3F.courses)
+      HomeworkTreeNode(
+        id: 'revised-science:$course',
+        titleKo: course,
+        detailKo: '개정 과학 학습소',
+        children: [
+          for (final id in RevisedScience3F.unitsFor(course))
+            HomeworkTreeNode(id: id, titleKo: RevisedScience3F.titleFor(id)!),
+        ],
+      ),
+  ];
 
   static Future<List<HomeworkTreeNode>> koreanVocabularyTree() async {
     final nodes = await KoreanVocabularyHomework.nodes();
@@ -305,20 +314,7 @@ class HomeworkCurriculumTrees {
     keep: (l) => l.playable == true,
   );
 
-  static List<HomeworkTreeNode> socialTree() => [
-    for (final area in socialIntegrated2Areas)
-      HomeworkTreeNode(
-        id: 'social:${area.title}',
-        titleKo: area.title,
-        children: [
-          for (final unit in area.units)
-            HomeworkTreeNode(
-              id: unit.id,
-              titleKo: '${unit.number}단원 · ${unit.title}',
-            ),
-        ],
-      ),
-  ];
+  static List<HomeworkTreeNode> socialTree() => RevisedSocial3F.zones();
 
   static Future<List<HomeworkTreeNode>> forSubject(
     HomeworkSubject subject,

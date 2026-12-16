@@ -1,7 +1,8 @@
 /// 중2 2학기 — 도형의 닮음(닮음비, 삼각형의 닮음 조건, 평행선과 선분의 길이의 비, 중점연결, 무게중심) (중2 과정 grade 8).
 ///
 /// 개념 화면은 docs/elementary_concepts/m2-similar.md 에서 읽고 연습 단계만 여기서 만든다.
-/// 길이 · 넓이 · 부피는 정수로 둔다. 그림은 실제 좌표로 그린다(mid2_geo_kit.dart).
+/// 길이 · 넓이 · 부피는 정수로 두고, 대응변 · 평행선 길이 문항 일부만 분모 2~9의 기약분수 답을 섞는다(2026-11-30).
+/// 그림은 실제 좌표로 그린다(mid2_geo_kit.dart).
 library;
 
 import 'dart:math';
@@ -24,6 +25,19 @@ String _ig(int n) => _jong[n % 10] ? '이' : '가';
 String _yo(int n) => _jong[n % 10] ? '이에요' : '예요';
 
 int _gcd(int a, int b) => b == 0 ? a : _gcd(b, a % b);
+
+/// 화면용 기약분수 {a/b} (나누어떨어지면 자연수).
+String _fs(int n, int d) {
+  final g = _gcd(n, d);
+  return d ~/ g == 1 ? '${n ~/ g}' : '{${n ~/ g}/${d ~/ g}}';
+}
+
+/// 답이 양의 기약분수 `a/b`(나누어떨어지면 자연수)인 길이 문항.
+ElemProblem _fq(String prompt, int n, int d, String explanation, {ElemFigure? figure}) {
+  final g = _gcd(n, d);
+  final (a, b) = (n ~/ g, d ~/ g);
+  return ElemProblem(prompt: prompt, answer: b == 1 ? '$a' : '$a/$b', explanation: explanation, figure: figure);
+}
 
 /// 서로소이고 m < n 인 닮음비.
 (int, int) _ratio(Random r, {int maxN = 5}) {
@@ -85,6 +99,18 @@ final ElemTree _m2Sim1 = manuscriptTree(
       int sc(int seed) => geoShape(seed * 3 + 1, 35, 60);
       switch (i % 4) {
         case 0:
+          if (i % 8 == 4) {
+            // AB가 m의 배수가 아니면 DE = AB × n ÷ m 은 기약분수(분모 2~4).
+            while (true) {
+              final (m, n) = _ratio(r);
+              final ab = rnd(r, 3, 15);
+              if (ab % m == 0 || ab * n ~/ _gcd(ab * n, m) > 50) continue;
+              final pts = _pair(sb(m * 7 + n + ab), sc(ab + m), 2.0 * m, 2.0 * n);
+              return _fq('△ABC ∽ △DEF이고 닮음비가 $m : $n일 때, AB = $ab cm이면 DE의 길이는 몇 cm일까요?', ab * n, m,
+                  '대응변의 길이의 비가 닮음비예요. $ab : DE = $m : $n이므로 DE = $ab × $n ÷ $m = ${_fs(ab * n, m)} (cm)',
+                  figure: geoFig(pts, poly: 'ABC', seg: const ['DE', 'EF', 'FD'], side: [('AB', '$ab cm'), ('DE', '?')]));
+            }
+          }
           final (m, n) = _ratio(r);
           final k = rnd(r, 1, 5);
           final pts = _pair(sb(m * 7 + n + k), sc(k + m), 2.0 * m, 2.0 * n);
@@ -97,7 +123,7 @@ final ElemTree _m2Sim1 = manuscriptTree(
           final pts = _pair(sb(m * 7 + n + k), sc(k + n), 2.0 * m, 2.0 * n);
           final ans = '$m : $n';
           final wrong = <String>{'$n : $m', '${m * k} : ${n * k}', '$m : ${n + 1}', '${m + 1} : $n'}..remove(ans);
-          return choiceQ(r, '△ABC ∽ △DEF이고 BC = ${m * k} cm, EF = ${n * k} cm일 때, △ABC와 △DEF의 닮음비를 가장 간단한 자연수의 비로 나타내면?', ans,
+          return midChoiceQ(r, '△ABC ∽ △DEF이고 BC = ${m * k} cm, EF = ${n * k} cm일 때, △ABC와 △DEF의 닮음비를 가장 간단한 자연수의 비로 나타내면?', ans,
               wrong.where((w) => !w.contains(' 0') && w != ans).toList(), 'BC와 EF가 대응변이에요. ${m * k} : ${n * k} = $m : $n',
               figure: geoFig(pts, poly: 'ABC', seg: const ['DE', 'EF', 'FD'], side: [('BC', '${m * k} cm'), ('EF', '${n * k} cm')]));
         case 2:
@@ -130,7 +156,7 @@ final ElemTree _m2Sim1 = manuscriptTree(
           final (m, n) = _ratio(r, maxN: 7);
           final ans = '$m : $n';
           final b = geoShape(m + n, 45, 75);
-          return choiceQ(r, '두 닮은 삼각형의 넓이의 비가 ${m * m} : ${n * n}일 때, 닮음비는?', ans, ['${m * m} : ${n * n}', '$n : $m', '${m * m * m} : ${n * n * n}'],
+          return midChoiceQ(r, '두 닮은 삼각형의 넓이의 비가 ${m * m} : ${n * n}일 때, 닮음비는?', ans, ['${m * m} : ${n * n}', '$n : $m', '${m * m * m} : ${n * n * n}'],
               '넓이의 비가 닮음비의 제곱이에요. ${m * m} = $m × $m, ${n * n} = $n × $n이므로 닮음비는 $m : $n',
               figure: geoFig(_pair(b, 60, 2.0 * m, 2.0 * n), poly: 'ABC', seg: const ['DE', 'EF', 'FD']));
         case 2:
@@ -145,7 +171,7 @@ final ElemTree _m2Sim1 = manuscriptTree(
           final vol = r.nextBool();
           final ans = vol ? '${m * m * m} : ${n * n * n}' : '${m * m} : ${n * n}';
           final pool = <String>{'$m : $n', '${m * m} : ${n * n}', '${m * m * m} : ${n * n * n}', '${n * n} : ${m * m}'}..remove(ans);
-          return choiceQ(r, '한 모서리의 길이가 각각 ${m * k} cm, ${n * k} cm인 두 정육면체의 ${vol ? '부피' : '겉넓이'}의 비를 가장 간단한 자연수의 비로 나타내면?', ans, pool.toList(),
+          return midChoiceQ(r, '한 모서리의 길이가 각각 ${m * k} cm, ${n * k} cm인 두 정육면체의 ${vol ? '부피' : '겉넓이'}의 비를 가장 간단한 자연수의 비로 나타내면?', ans, pool.toList(),
               '닮음비가 $m : $n이므로 ${vol ? '부피의 비는 세제곱' : '겉넓이의 비는 제곱'}인 $ans${_yo(int.parse(ans.split(' ').last))}.',
               figure: _cubes(m * k, n * k));
       }
@@ -156,6 +182,7 @@ final ElemTree _m2Sim1 = manuscriptTree(
 // ───────────────────────── 02 삼각형의 닮음 조건 ─────────────────────────
 
 const _conds = ['SSS 닮음', 'SAS 닮음', 'AA 닮음', '닮음이라고 할 수 없다'];
+const _condExtra = 'ASA 닮음'; // 합동 조건을 닮음으로 잘못 옮긴 오답
 
 final ElemTree _m2Sim2 = manuscriptTree(
   id: '중2-닮음-02',
@@ -179,7 +206,7 @@ final ElemTree _m2Sim2 = manuscriptTree(
             2 => ('∠A = $ang°, ∠B = $ang2°, ∠D = $ang°, ∠E = $ang2°', '두 쌍의 대응각의 크기가 각각 같아요.'),
             _ => ('AB = $p cm, BC = $q cm, CA = $s cm, DE = $p2 cm, EF = $q2 cm, FD = ${s2 + 1} cm', 'AB : DE와 BC : EF는 $m : $n인데 CA : FD는 $s : ${s2 + 1}${_ig(s2 + 1)} 되어 같지 않아요.'),
           };
-          return choiceQ(r, '△ABC와 △DEF에서 $text일 때, 두 삼각형이 닮음인 조건은?', _conds[kind], [for (var k = 0; k < 4; k++) if (k != kind) _conds[k]], why, count: 4);
+          return midChoiceQ(r, '△ABC와 △DEF에서 $text일 때, 두 삼각형이 닮음인 조건은?', _conds[kind], [for (var k = 0; k < 4; k++) if (k != kind) _conds[k], _condExtra], why);
         case 1:
           // △ACD ∽ △ABC (∠A 공통, ∠ACD = ∠ABC) → AC² = AD × AB
           while (true) {
@@ -335,7 +362,7 @@ final ElemTree _m2Sim3 = manuscriptTree(
           final pts = _deTri(geoShape(s + w * 3, 50, 75), ab, geoShape(m + n + w, 5, 9), m / (m + n));
           return numQ('△ABC에서 변 AB, AC 위의 점 D, E에 대하여 DE // BC이고 AD = ${m * s} cm, AB = $ab cm, DE = ${m * w} cm일 때, BC의 길이는 몇 cm일까요?', (m + n) * w,
               '△ADE ∽ △ABC (AA 닮음)이고 닮음비는 AD : AB = $m : ${m + n}${_yo(m + n)}. BC = ${m * w} × ${m + n} ÷ $m = ${(m + n) * w} (cm)',
-              figure: geoFig(pts, poly: 'ABC', seg: const ['DE'], side: [('AD', '${m * s} cm'), ('AB', '$ab cm')]));
+              figure: geoFig(pts, poly: 'ABC', seg: const ['DE'], side: [('AD', '${m * s} cm'), ('AB', '$ab cm'), ('BC', '?')]));
         case 2:
           final (m, n) = _ratio(r);
           final s = rnd(r, 1, 4), t = rnd(r, 1, 4);
@@ -344,9 +371,18 @@ final ElemTree _m2Sim3 = manuscriptTree(
           return choiceQ(r, '△ABC에서 변 AB, AC 위의 점 D, E에 대하여 AD = ${m * s} cm, DB = ${n * s} cm, AE = ${m * t} cm, EC = $ec cm일 때, DE와 BC는 평행할까요?', yes ? _isPar : _notPar, [yes ? _notPar : _isPar],
               yes ? 'AD : DB = AE : EC = $m : $n이라 DE // BC예요.' : 'AD : DB는 $m : $n인데 AE : EC는 ${m * t} : $ec라서 같지 않아요.', count: 2);
         default:
+          // 절반은 EF가 기약분수(분모 2~9, 분자 50 이하)가 되게 한다.
+          final frac = i % 8 == 7;
           while (true) {
             final a = rnd(r, 2, 9), b = rnd(r, 2, 12), c = rnd(r, 2, 12);
-            if (a == c || b * c % a != 0) continue;
+            if (a == c) continue;
+            if (frac) {
+              if (b * c % a == 0 || b * c ~/ _gcd(b * c, a) > 50) continue;
+              return _fq('평행한 세 직선 l, m, n이 두 직선과 만나는 점을 그림과 같이 A, B, C와 D, E, F라 해요. AB = $a cm, BC = $b cm, DE = $c cm일 때, EF의 길이는 몇 cm일까요?', b * c, a,
+                  '평행선 사이의 선분의 길이의 비는 같아요. AB : BC = DE : EF, $a : $b = $c : EF, EF = $b × $c ÷ $a = ${_fs(b * c, a)} (cm)',
+                  figure: _threeLines(a, b, c, efLabel: '?'));
+            }
+            if (b * c % a != 0) continue;
             return numQ('평행한 세 직선 l, m, n이 두 직선과 만나는 점을 그림과 같이 A, B, C와 D, E, F라 해요. AB = $a cm, BC = $b cm, DE = $c cm일 때, EF의 길이는 몇 cm일까요?', b * c ~/ a,
                 '평행선 사이의 선분의 길이의 비는 같아요. AB : BC = DE : EF, $a : $b = $c : EF, EF = $b × $c ÷ $a = ${b * c ~/ a} (cm)',
                 figure: _threeLines(a, b, c, efLabel: '?'));
@@ -432,11 +468,11 @@ final ElemTree _m2Sim4 = manuscriptTree(
           final (given, gv, ask, av) = _pick(r, [('AD', 3 * k, 'AG', 2 * k), ('AD', 3 * k, 'GD', k), ('AG', 2 * k, 'GD', k), ('GD', k, 'AD', 3 * k)]);
           return numQ('△ABC의 무게중심을 G, 중선을 AD라 할 때, $given = $gv cm이면 $ask의 길이는 몇 cm일까요?', av,
               '무게중심은 중선을 꼭짓점으로부터 2 : 1로 나눠요. AG : GD : AD = 2 : 1 : 3이므로 $ask = $av cm',
-              figure: geoFig(pts, poly: 'ABC', seg: const ['AD'], dot: const ['G'], tick: const [('BD', 1), ('DC', 1)], side: [(given, '$gv cm')]));
+              figure: geoUsed(geoFig(pts, poly: 'ABC', seg: const ['AD'], dot: const ['G'], tick: const [('BD', 1), ('DC', 1)], side: [(given, '$gv cm')])));
         case 1:
           return numQ('△ABC의 무게중심을 G, 변 AC의 중점을 E라 할 때, BG = ${2 * k} cm이면 GE의 길이는 몇 cm일까요?', k,
               'BE는 중선이고 BG : GE = 2 : 1이에요. GE = ${2 * k} ÷ 2 = $k (cm)',
-              figure: geoFig(pts, poly: 'ABC', seg: const ['BE'], dot: const ['G'], tick: const [('AE', 1), ('EC', 1)], side: [('BG', '${2 * k} cm')]));
+              figure: geoUsed(geoFig(pts, poly: 'ABC', seg: const ['BE'], dot: const ['G'], tick: const [('AE', 1), ('EC', 1)], side: [('BG', '${2 * k} cm')])));
         default:
           final pts2 = Map<String, GeoPt>.of(pts);
           final g = pts['G']!;
@@ -444,7 +480,8 @@ final ElemTree _m2Sim4 = manuscriptTree(
           pts2['Q'] = gMeet(g, (1, 0), pts['A']!, gSub(pts['C']!, pts['A']!));
           return numQ('△ABC의 무게중심 G를 지나고 변 BC에 평행한 직선이 두 변 AB, AC와 만나는 점을 각각 P, Q라 할 때, BC = ${3 * k} cm이면 PQ의 길이는 몇 cm일까요?', 2 * k,
               'AG : AD = 2 : 3이라 △APQ ∽ △ABC의 닮음비도 2 : 3이에요. PQ = ${3 * k} × 2 ÷ 3 = ${2 * k} (cm)',
-              figure: geoFig(pts2, poly: 'ABC', seg: const ['PQ'], dash: const ['AD'], dot: const ['G'], tick: const [('BD', 1), ('DC', 1)], side: [('BC', '${3 * k} cm')]));
+              figure: geoUsed(geoFig(pts2, poly: 'ABC', seg: const ['PQ'], dot: const ['G'], side: [('BC', '${3 * k} cm'), ('PQ', '?')])))
+              .withSolution(geoFig(pts2, poly: 'ABC', seg: const ['PQ'], dash: const ['AD'], dot: const ['G'], tick: const [('BD', 1), ('DC', 1)], side: [('BC', '${3 * k} cm')]));
       }
     }),
     stage('중2-닮음-04', 'compute2', _c, '무게중심과 넓이', 14, 'M2-SIM-04-C2', (r, i) {
@@ -454,19 +491,22 @@ final ElemTree _m2Sim4 = manuscriptTree(
         case 0:
           return numQ('넓이가 ${6 * k} cm²인 △ABC의 무게중심을 G라 할 때, △GAB의 넓이는 몇 cm²일까요?', 2 * k,
               '△GAB, △GBC, △GCA의 넓이는 모두 같아서 △ABC의 3분의 1이에요. ${6 * k} ÷ 3 = ${2 * k} (cm²)',
-              figure: geoFig(pts, poly: 'ABC', seg: const ['GA', 'GB', 'GC'], dot: const ['G']));
+              figure: geoUsed(geoFig(pts, poly: 'ABC', seg: const ['GA', 'GB'], dot: const ['G'])))
+              .withSolution(geoFig(pts, poly: 'ABC', seg: const ['GA', 'GB', 'GC'], dot: const ['G']));
         case 1:
           return numQ('넓이가 ${6 * k} cm²인 △ABC의 무게중심을 G, 변 BC의 중점을 D라 할 때, △GBD의 넓이는 몇 cm²일까요?', k,
               '세 중선이 △ABC를 넓이가 같은 6개의 삼각형으로 나눠요. ${6 * k} ÷ 6 = $k (cm²)',
-              figure: geoFig(pts, poly: 'ABC', seg: const ['AD', 'BE', 'CF'], dot: const ['G'], tick: const [('BD', 1), ('DC', 1)]));
+              figure: geoUsed(geoFig(pts, poly: 'ABC', seg: const ['AD', 'BG'], dot: const ['G'], tick: const [('BD', 1), ('DC', 1)])))
+              .withSolution(geoFig(pts, poly: 'ABC', seg: const ['AD', 'BE', 'CF'], dot: const ['G'], tick: const [('BD', 1), ('DC', 1)]));
         case 2:
           return numQ('△ABC의 무게중심을 G라 할 때, △GBC의 넓이가 $k cm²이면 △ABC의 넓이는 몇 cm²일까요?', 3 * k,
               '△GBC는 △ABC의 3분의 1이에요. $k × 3 = ${3 * k} (cm²)',
-              figure: geoFig(pts, poly: 'ABC', seg: const ['GB', 'GC'], dot: const ['G']));
+              figure: geoUsed(geoFig(pts, poly: 'ABC', seg: const ['GB', 'GC'], dot: const ['G'])));
         default:
           return numQ('넓이가 ${6 * k} cm²인 △ABC의 무게중심을 G, 두 변 BC, CA의 중점을 각각 D, E라 할 때, □GDCE의 넓이는 몇 cm²일까요?', 2 * k,
               '□GDCE는 넓이가 같은 6조각 중 2개(△GDC, △GCE)예요. ${6 * k} ÷ 6 × 2 = ${2 * k} (cm²)',
-              figure: geoFig(pts, poly: 'ABC', seg: const ['AD', 'BE', 'GC'], dot: const ['G'], tick: const [('BD', 1), ('DC', 1), ('CE', 2), ('EA', 2)]));
+              figure: geoUsed(geoFig(pts, poly: 'ABC', seg: const ['AD', 'BE'], dot: const ['G'], tick: const [('BD', 1), ('DC', 1), ('CE', 2), ('EA', 2)])))
+              .withSolution(geoFig(pts, poly: 'ABC', seg: const ['AD', 'BE', 'GC'], dot: const ['G'], tick: const [('BD', 1), ('DC', 1), ('CE', 2), ('EA', 2)]));
       }
     }),
   ],
@@ -518,7 +558,8 @@ final ElemTree _m2SimApplied = appliedTree(
       pts['F'] = gLerp(pts['D']!, pts['C']!, m / (m + n));
       return numQ('AD // BC인 사다리꼴 ABCD에서 변 AB, DC 위의 점 E, F에 대하여 AD // EF이고 AE와 EB의 길이의 비가 $m : $n${_yo(n)}. AD = $ad cm, BC = $bc cm일 때, EF의 길이는 몇 cm일까요?', ef,
           '대각선 AC가 EF와 만나는 점을 P라 하면 △AEP ∽ △ABC에서 EP : BC = $m : ${m + n}, △CPF ∽ △CAD에서 PF : AD = $n : ${m + n}${_yo(m + n)}. EF = ($bc × $m + $ad × $n) ÷ ${m + n} = $ef (cm)',
-          figure: geoFig(pts, poly: 'ABCD', seg: const ['EF'], dash: const ['AC'], side: [('AD', '$ad cm'), ('BC', '$bc cm')]));
+          figure: geoUsed(geoFig(pts, poly: 'ABCD', seg: const ['EF'], side: [('AD', '$ad cm'), ('BC', '$bc cm'), ('EF', '?')])))
+              .withSolution(geoFig(pts, poly: 'ABCD', seg: const ['EF'], dash: const ['AC'], side: [('AD', '$ad cm'), ('BC', '$bc cm')]));
     }
   },
   twoStep: (r, i) {
@@ -528,14 +569,15 @@ final ElemTree _m2SimApplied = appliedTree(
       case 0:
         return numQ('넓이가 ${12 * k} cm²인 △ABC의 두 중선 AD, BE의 교점을 G라 할 때, △GDE의 넓이는 몇 cm²일까요?', k,
             '△ABE는 △ABC의 절반이라 ${6 * k} cm², G는 BE를 2 : 1로 나눠서 △AGE = ${2 * k} cm². DE // AB, DE는 AB의 절반이라 △GDE ∽ △GAB (닮음비 1 : 2), △GAB = ${4 * k} cm²이므로 △GDE = ${4 * k} ÷ 4 = $k (cm²)',
-            figure: geoFig(pts, poly: 'ABC', seg: const ['AD', 'BE', 'DE'], dot: const ['G'], tick: const [('BD', 1), ('DC', 1), ('CE', 2), ('EA', 2)]));
+            figure: geoUsed(geoFig(pts, poly: 'ABC', seg: const ['AD', 'BE', 'DE'], dot: const ['G'], tick: const [('BD', 1), ('DC', 1), ('CE', 2), ('EA', 2)])));
       case 1:
         final g = pts['G']!;
         pts['P'] = gMeet(g, (1, 0), pts['A']!, gSub(pts['B']!, pts['A']!));
         pts['Q'] = gMeet(g, (1, 0), pts['A']!, gSub(pts['C']!, pts['A']!));
         return numQ('넓이가 ${9 * k} cm²인 △ABC의 무게중심 G를 지나고 변 BC에 평행한 직선이 두 변 AB, AC와 만나는 점을 각각 P, Q라 할 때, △APQ의 넓이는 몇 cm²일까요?', 4 * k,
             'AG : AD = 2 : 3이라 △APQ ∽ △ABC의 닮음비는 2 : 3, 넓이의 비는 4 : 9예요. ${9 * k} × 4 ÷ 9 = ${4 * k} (cm²)',
-            figure: geoFig(pts, poly: 'ABC', seg: const ['PQ'], dash: const ['AD'], dot: const ['G'], tick: const [('BD', 1), ('DC', 1)]));
+            figure: geoUsed(geoFig(pts, poly: 'ABC', seg: const ['PQ'], dot: const ['G'])))
+              .withSolution(geoFig(pts, poly: 'ABC', seg: const ['PQ'], dash: const ['AD'], dot: const ['G'], tick: const [('BD', 1), ('DC', 1)]));
       case 2:
         // △GBC 의 무게중심 G′: 중선 GM 위, GG′ : G′M = 2 : 1 → AG′ = AM 의 9분의 8.
         final c = rnd(r, 1, 15);

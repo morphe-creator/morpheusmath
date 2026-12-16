@@ -457,13 +457,29 @@ class ElemConceptFigures {
         case "hist":
           final labels = <String>[];
           final values = <int>[];
+          var step = 1;
+          var unit = '';
           for (final a in args) {
             final kv = a.split("=");
-            labels.add(kv[0].trim());
-            values.add(int.parse(kv[1].trim()));
+            if (kv.length != 2) return null;
+            final label = kv[0].trim();
+            final value = kv[1].trim();
+            if (label == 'step') {
+              final scale = int.tryParse(value);
+              if (scale == null || scale <= 0) return null;
+              step = scale;
+            } else if (label == 'unit') {
+              unit = value;
+            } else {
+              labels.add(label);
+              values.add(int.parse(value));
+            }
           }
           if (labels.isEmpty) return null;
-          return ElemBarGraphFigure(labels, values, histogram: kind == "hist", caption: cap);
+          return ElemBarGraphFigure(
+            labels, values, step: step, unit: unit,
+            histogram: kind == "hist", caption: cap,
+          );
         case "pie":
         case "band":
           final labels = <String>[];

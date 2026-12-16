@@ -1,4 +1,7 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
+import 'package:morpheusmath/features/science/domain/science_wrong_note.dart';
 import 'package:go_router/go_router.dart';
 import 'package:morpheusmath/core/exam/curriculum_exam.dart';
 import 'package:morpheusmath/core/router/app_router.dart';
@@ -26,6 +29,9 @@ class _CurriculumExamSessionScreenState
   var _answered = false;
   var _showResult = false;
   late final List<int?> _answers;
+  Timer? _examTimer;
+  int? _secondsLeft;
+  var _timedOut = false;
 
   CurriculumExamSessionArgs get _args => widget.args;
   List<SciencePredictItem> get _items => _args.items;
@@ -34,19 +40,48 @@ class _CurriculumExamSessionScreenState
   Color get _scaffold => _paper
       ? SocialStudyChrome.paper
       : _args.theme == CurriculumExamTheme.cosmic
-          ? LabChrome.navyDeep
-          : const Color(0xFF120C08);
+      ? LabChrome.navyDeep
+      : const Color(0xFF120C08);
 
   Color get _titleColor => _paper ? SocialStudyChrome.ink : Colors.white;
 
-  Color get _bodyColor => _paper
-      ? SocialStudyChrome.inkSoft
-      : Colors.white.withValues(alpha: 0.78);
+  Color get _bodyColor =>
+      _paper ? SocialStudyChrome.inkSoft : Colors.white.withValues(alpha: 0.78);
 
   @override
   void initState() {
     super.initState();
     _answers = List<int?>.filled(_items.length, null);
+    final limit = _args.timeLimit?.inSeconds;
+    if (_items.isNotEmpty && limit != null && limit > 0) {
+      _secondsLeft = limit;
+      _examTimer = Timer.periodic(const Duration(seconds: 1), (timer) {
+        if (!mounted || _showResult) {
+          timer.cancel();
+          return;
+        }
+        final remaining = limit - timer.tick;
+        if (remaining <= 0) {
+          _secondsLeft = 0;
+          _timedOut = true;
+          _openResult();
+        } else {
+          setState(() => _secondsLeft = remaining);
+        }
+      });
+    }
+  }
+
+  @override
+  void dispose() {
+    _examTimer?.cancel();
+    super.dispose();
+  }
+
+  String get _clockLabel {
+    final seconds = _secondsLeft ?? 0;
+    final part = (seconds % 60).toString().padLeft(2, '0');
+    return '남은 시간 ${seconds ~/ 60}:$part';
   }
 
   int get _correctCount {
@@ -58,9 +93,9 @@ class _CurriculumExamSessionScreenState
   }
 
   List<int> get _wrongIndexes => [
-        for (var i = 0; i < _items.length; i++)
-          if (_answers[i] != _items[i].correctIndex) i,
-      ];
+    for (var i = 0; i < _items.length; i++)
+      if (_answers[i] != _items[i].correctIndex) i,
+  ];
 
   void _select(int choice) {
     if (_answered) return;
@@ -96,11 +131,31 @@ class _CurriculumExamSessionScreenState
 
   void _openResult() {
     if (_showResult) return;
+    _examTimer?.cancel();
     setState(() => _showResult = true);
     if (_finishedNotified) return;
     _finishedNotified = true;
     _args.onFinished?.call(_items, List<int?>.of(_answers));
+    if (_args.wrongNoteSubjectOf != null) unawaited(_saveWrong());
   }
+
+  Future<void> _saveWrong() async {
+    final args = _args;
+    final answers = List<int?>.of(_answers);
+    try {
+      for (final (index, item) in args.items.indexed) {
+        final subject = args.wrongNoteSubjectOf?.call(item);
+        if (subject == null || answers[index] == null || answers[index] == item.correctIndex) continue;
+        await savePredictWrong(subject, item.id.split('-').take(2).join('-'), item,
+          extraFigure: args.reviewFigureAssets[item.id]);
+      }
+    } catch (_) {
+      if (mounted) ScaffoldMessenger.maybeOf(context)?.showSnackBar(
+        const SnackBar(content: Text('오답 기록을 저장하지 못했어요.')),
+      );
+    }
+  }
+
   void _goMap() => context.go(_args.mapRoute);
 
   void _goSetup() {
@@ -129,13 +184,13 @@ class _CurriculumExamSessionScreenState
     final title = _items.isEmpty
         ? '모의시험'
         : _showResult
-            ? '${_args.titleKo} 결과'
-            : _args.titleKo;
+        ? '${_args.titleKo} 결과'
+        : _args.titleKo;
     final subtitle = _items.isEmpty
         ? '출제된 문항이 없어요.'
         : _showResult
-            ? '점수와 틀린 문항의 해설입니다.'
-            : '한 문제씩 풀고, 끝나면 점수와 해설을 봅니다.';
+        ? (_timedOut ? '제한 시간이 끝났어요. 점수와 해설을 확인하세요.' : '점수와 틀린 문항의 해설입니다.')
+        : '한 문제씩 풀고, 끝나면 점수와 해설을 봅니다.';
     final backdrop = _args.backdropAsset;
 
     return Scaffold(
@@ -234,8 +289,8 @@ class _CurriculumExamSessionScreenState
                           ),
                         )
                       : _showResult
-                          ? _result()
-                          : _question(),
+                      ? _result()
+                      : _question(),
                 ),
               ],
             ),
@@ -262,15 +317,29 @@ class _CurriculumExamSessionScreenState
             ),
           ),
         ),
+        if (_secondsLeft != null)
+          Padding(
+            padding: const EdgeInsets.fromLTRB(16, 0, 16, 4),
+            child: Text(
+              _clockLabel,
+              key: const ValueKey('range-mock-clock'),
+              style: TextStyle(color: _titleColor, fontWeight: FontWeight.w700),
+            ),
+          ),
         Expanded(
           child: Padding(
             padding: const EdgeInsets.fromLTRB(10, 0, 10, 10),
             child: SciencePracticeBook(
-              title: '모의시험',
+              title:
+                  _args.revealAnswersDuringExam && !_args.showItemReviewDetails
+                  ? '모의시험'
+                  : _args.titleKo,
               items: _items,
               itemIndex: _index,
               selected: _selected,
               answered: _answered,
+              revealAnswers: _args.revealAnswersDuringExam,
+              choicesInSecondPane: _args.showItemReviewDetails,
               onSelect: _select,
               onPrev: _index > 0 ? _prev : () {},
               onNext: _answered ? _next : () {},
@@ -368,7 +437,9 @@ class _CurriculumExamSessionScreenState
                           Align(
                             alignment: Alignment.centerLeft,
                             child: ScienceFigureButton(
-                              key: ValueKey('curriculum-exam-figure-${item.id}'),
+                              key: ValueKey(
+                                'curriculum-exam-figure-${item.id}',
+                              ),
                               asset: item.popupFigureAsset!,
                               caption: item.popupFigureCaption,
                               foreground: _titleColor,
@@ -393,6 +464,31 @@ class _CurriculumExamSessionScreenState
                           item.why,
                           style: TextStyle(color: _bodyColor, height: 1.45),
                         ),
+                        if (_args.showItemReviewDetails &&
+                            picked != null &&
+                            item.wrongReasons != null &&
+                            picked < item.wrongReasons!.length &&
+                            (item.wrongReasons![picked]?.isNotEmpty ??
+                                false)) ...[
+                          const SizedBox(height: 8),
+                          Text(
+                            '이 보기를 다시 볼까요? ${item.wrongReasons![picked]}',
+                            style: TextStyle(color: _bodyColor, height: 1.45),
+                          ),
+                        ],
+                        if (_args.reviewFigureAssets[item.id]
+                            case final asset?) ...[
+                          const SizedBox(height: 8),
+                          ScienceFigureButton(
+                            key: ValueKey(
+                              'curriculum-exam-review-figure-${item.id}',
+                            ),
+                            asset: asset,
+                            caption: '해설 그림',
+                            foreground: _titleColor,
+                            border: border,
+                          ),
+                        ],
                       ],
                     ),
                   ),

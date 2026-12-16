@@ -16,13 +16,28 @@ class EyMathText extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final nodes = EyMath.parse(text);
-    return Text.rich(
-      TextSpan(style: style, children: _spans(nodes, style)),
-      textAlign: textAlign,
+    return LayoutBuilder(
+      builder: (context, constraints) {
+        final maxInlineWidth = constraints.maxWidth.isFinite
+            ? constraints.maxWidth
+            : MediaQuery.sizeOf(context).width;
+        return Text.rich(
+          TextSpan(
+            style: style,
+            children: _spans(nodes, style, maxInlineWidth),
+          ),
+          textAlign: textAlign,
+          softWrap: true,
+        );
+      },
     );
   }
 
-  static List<InlineSpan> _spans(List<EyMathNode> nodes, TextStyle style) {
+  static List<InlineSpan> _spans(
+    List<EyMathNode> nodes,
+    TextStyle style,
+    double maxInlineWidth,
+  ) {
     final out = <InlineSpan>[];
     final fs = style.fontSize ?? 14;
     for (final n in nodes) {
@@ -38,7 +53,10 @@ class EyMathText extends StatelessWidget {
               child: Transform.translate(
                 offset: Offset(0, superscript ? -fs * 0.38 : fs * 0.22),
                 child: Text.rich(
-                  TextSpan(style: small, children: _spans(children, small)),
+                  TextSpan(
+                    style: small,
+                    children: _spans(children, small, maxInlineWidth),
+                  ),
                 ),
               ),
             ),
@@ -48,30 +66,44 @@ class EyMathText extends StatelessWidget {
           out.add(
             WidgetSpan(
               alignment: PlaceholderAlignment.middle,
-              child: Padding(
-                padding: EdgeInsets.symmetric(horizontal: fs * 0.12),
-                child: IntrinsicWidth(
-                  child: Column(
-                    mainAxisSize: MainAxisSize.min,
-                    crossAxisAlignment: CrossAxisAlignment.stretch,
-                    children: [
-                      Text.rich(
-                        TextSpan(style: part, children: _spans(numerator, part)),
-                        textAlign: TextAlign.center,
+              child: ConstrainedBox(
+                constraints: BoxConstraints(maxWidth: maxInlineWidth),
+                child: FittedBox(
+                  fit: BoxFit.scaleDown,
+                  alignment: Alignment.centerLeft,
+                  child: Padding(
+                    padding: EdgeInsets.symmetric(horizontal: fs * 0.12),
+                    child: IntrinsicWidth(
+                      child: Column(
+                        mainAxisSize: MainAxisSize.min,
+                        crossAxisAlignment: CrossAxisAlignment.stretch,
+                        children: [
+                          Text.rich(
+                            TextSpan(
+                              style: part,
+                              children: _spans(numerator, part, maxInlineWidth),
+                            ),
+                            textAlign: TextAlign.center,
+                          ),
+                          Container(
+                            height: 1.2,
+                            margin: const EdgeInsets.symmetric(vertical: 1.5),
+                            color: style.color,
+                          ),
+                          Text.rich(
+                            TextSpan(
+                              style: part,
+                              children: _spans(
+                                denominator,
+                                part,
+                                maxInlineWidth,
+                              ),
+                            ),
+                            textAlign: TextAlign.center,
+                          ),
+                        ],
                       ),
-                      Container(
-                        height: 1.2,
-                        margin: const EdgeInsets.symmetric(vertical: 1.5),
-                        color: style.color,
-                      ),
-                      Text.rich(
-                        TextSpan(
-                          style: part,
-                          children: _spans(denominator, part),
-                        ),
-                        textAlign: TextAlign.center,
-                      ),
-                    ],
+                    ),
                   ),
                 ),
               ),
@@ -82,26 +114,36 @@ class EyMathText extends StatelessWidget {
           out.add(
             WidgetSpan(
               alignment: PlaceholderAlignment.middle,
-              child: Row(
-                mainAxisSize: MainAxisSize.min,
-                crossAxisAlignment: CrossAxisAlignment.end,
-                children: [
-                  Text('√', style: inner),
-                  Container(
-                    padding: const EdgeInsets.only(top: 1.5, right: 1),
-                    decoration: BoxDecoration(
-                      border: Border(
-                        top: BorderSide(
-                          color: style.color ?? Colors.black,
-                          width: 1.2,
+              child: ConstrainedBox(
+                constraints: BoxConstraints(maxWidth: maxInlineWidth),
+                child: FittedBox(
+                  fit: BoxFit.scaleDown,
+                  alignment: Alignment.centerLeft,
+                  child: Row(
+                    mainAxisSize: MainAxisSize.min,
+                    crossAxisAlignment: CrossAxisAlignment.end,
+                    children: [
+                      Text('√', style: inner),
+                      Container(
+                        padding: const EdgeInsets.only(top: 1.5, right: 1),
+                        decoration: BoxDecoration(
+                          border: Border(
+                            top: BorderSide(
+                              color: style.color ?? Colors.black,
+                              width: 1.2,
+                            ),
+                          ),
+                        ),
+                        child: Text.rich(
+                          TextSpan(
+                            style: inner,
+                            children: _spans(children, inner, maxInlineWidth),
+                          ),
                         ),
                       ),
-                    ),
-                    child: Text.rich(
-                      TextSpan(style: inner, children: _spans(children, inner)),
-                    ),
+                    ],
                   ),
-                ],
+                ),
               ),
             ),
           );
@@ -117,7 +159,7 @@ class EyMathText extends StatelessWidget {
                   Text.rich(
                     TextSpan(
                       style: style.copyWith(height: 1.0),
-                      children: _spans(children, style),
+                      children: _spans(children, style, maxInlineWidth),
                     ),
                   ),
                 ],

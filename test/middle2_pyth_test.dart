@@ -199,6 +199,14 @@ void main() {
       if (!p.isChoice) expect(p.figure != null, !textOnly, reason: '${s.id} ${p.prompt}');
       final f = p.figure;
       if (f == null) continue;
+      // 원기둥 겉면 최단 거리: 문제는 원기둥 겨냥도, 펼친 그림(풀이)은 채점 뒤 해설 그림(2026-11-30).
+      if (f is ElemSolidFigure) {
+        expect(p.prompt, contains('원기둥'), reason: '${s.id} ${p.prompt}');
+        expect(p.solutionFigure, isA<ElemGeoFigure>(), reason: '${s.id} ${p.prompt}');
+        expect(geoFigureProblem(p.solutionFigure! as ElemGeoFigure), isNull, reason: '해설 ${s.id} ${p.prompt}');
+        n++;
+        continue;
+      }
       expect(f, isA<ElemGeoFigure>());
       expect(geoFigureProblem(f as ElemGeoFigure), isNull, reason: '${s.id} ${p.prompt}');
       if (!p.isChoice) {

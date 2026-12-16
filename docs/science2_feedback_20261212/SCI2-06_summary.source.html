@@ -1,0 +1,20 @@
+<!doctype html><meta charset="utf-8"><canvas id="card" width="1600" height="1600"></canvas><output id="rendered"></output><script>
+const c=document.querySelector('canvas'),g=c.getContext('2d');const blue='#133758',dark='#172e46',muted='#38526c',green='#1a6753',red='#9f423b';
+function rect(x,y,w,h,r,fill){g.fillStyle=fill;g.beginPath();g.roundRect(x,y,w,h,r);g.fill();}
+function t(s,x,y,size,color=dark,bold=600){g.fillStyle=color;g.font=bold+' '+size+'px "Malgun Gothic"';g.textBaseline='middle';g.fillText(s,x,y);}
+rect(0,0,1600,1600,0,'#edf3f9');rect(56,54,1488,1492,50,'#fff');rect(56,54,1488,316,48,blue);rect(56,315,1488,55,0,blue);
+t('통합과학 2   /   SCI2-06   /   선택 심화',122,120,38,'#a9d8ef',700);
+t('아연판에 구리가 붙었는데',122,205,68,'#fff',700);
+t('왜 오히려 가벼워질까요?',122,296,68,'#fff',700);
+t('반응식  Zn + Cu²⁺ → Zn²⁺ + Cu',122,430,53,blue,700);
+t('아연 원자 1개가 빠질 때 구리 원자 1개가 붙어요.',122,516,43,muted);
+const cards=[{x:122,bg:'#fff1ed',col:red,title:'아연 용해 · 산화',value:'2.000 g 빠짐',hint:'아연: 65.38 g/mol'},{x:824,bg:'#e6f5ee',col:green,title:'구리 석출 · 환원',value:'약 1.944 g 붙음',hint:'구리: 63.546 g/mol'}];
+for (const k of cards) {rect(k.x,604,650,337,28,k.bg);t(k.title,k.x+42,680,45,k.col,700);t(k.value,k.x+42,777,55,k.col,700);t(k.hint,k.x+42,875,35,muted);}
+t('붙은 질량 − 빠진 질량',122,1042,44,blue,700);
+t('약 1.944 − 2.000 = −0.056 g',122,1128,64,blue,700);
+t('건조한 판의 질량은 약 0.056 g 감소해요.',122,1217,52,green,700);
+g.strokeStyle='#c6d8e7';g.lineWidth=3;g.beginPath();g.moveTo(122,1310);g.lineTo(1474,1310);g.stroke();
+t('가정: 이 반응만 일어나고 생성된 구리가 모두 판에 붙어요.',122,1370,37,muted);
+t('같은 몰수라고 해서 두 금속의 질량이 같은 것은 아니에요.',122,1445,37,muted);
+document.getElementById('rendered').textContent=c.toDataURL('image/webp',.9);
+</script>

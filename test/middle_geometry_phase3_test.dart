@@ -40,7 +40,7 @@ void main() {
       );
       final lines = problem.question.split('\n');
       final answerPosition = int.parse(problem.answer);
-      expect(answerPosition, inInclusiveRange(1, 4));
+      expect(answerPosition, inInclusiveRange(1, 5));
       expect(lines.length, greaterThanOrEqualTo(5));
       expect(lines[answerPosition], startsWith('$answerPosition. '));
     }
@@ -65,7 +65,7 @@ void main() {
       'M-GEO-55',
       'M-GEO-56',
     ]) {
-      test('$id: 16문항 · 4지 · stem 다양', () {
+      test('$id: 16문항 · 5지 · stem 다양', () {
         final ps = gen.generate(id, 16);
         expect(ps.length, 16);
         final stems = <String>{};
@@ -76,7 +76,7 @@ void main() {
           final opts = lines
               .skip(1)
               .where((l) => RegExp(r'^\d+\.').hasMatch(l));
-          expect(opts.length, 4, reason: p.question);
+          expect(opts.length, 5, reason: p.question);
           stems.add(lines.first.trim());
         }
         // 빈출 유형만 섞어도 stem 은 여러 개

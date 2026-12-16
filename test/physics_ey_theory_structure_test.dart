@@ -1,7 +1,9 @@
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
+import 'package:morpheusmath/features/science/data/mech_energy/ey_mock_iii.dart';
 import 'package:morpheusmath/features/science/data/mech_energy/ey_models.dart';
+import 'package:morpheusmath/features/science/data/mech_energy/ey_unit_12.dart';
 import 'package:morpheusmath/features/science/data/mech_energy/ey_plain_text.dart';
 import 'package:morpheusmath/features/science/data/mech_energy/mech_energy_catalog.dart';
 import 'package:morpheusmath/features/science/presentation/mech_energy/ey_math_text.dart';
@@ -44,17 +46,93 @@ final _unitRef = RegExp(
 );
 
 void main() {
+  test(
+    'reviewed spring items append without changing the original sequence',
+    () {
+      final unit = MechEnergyCatalog.unitFor('P-EY-12-P')!;
+      expect(unit.topicId, eyUnit12.topicId);
+      expect(unit.conceptItems, same(eyUnit12.conceptItems));
+      expect(
+        unit.basicItems.map((item) => item.id),
+        eyUnit12.basicItems.map((item) => item.id),
+      );
+      expect(
+        unit.typeItems.take(15).map((item) => item.id),
+        eyUnit12.typeItems.map((item) => item.id),
+      );
+      expect(unit.typeItems.skip(15).map((item) => item.id), [
+        'T-16',
+        'T-17',
+        'T-18',
+      ]);
+      expect(
+        unit.typeItems.skip(15).map((item) => item.choices[item.correctIndex]),
+        ['0.012 J, 0.012 J', '0.10 m, 0.15 J', '8:3, 1:1'],
+      );
+      expect(MechEnergyCatalog.kindOf('P-EY-12-P'), EyNodeKind.type);
+    },
+  );
+
+  test('용수철 에너지의 설명과 평가가 수평·연직 조건을 구분한다', () {
+    final unit = MechEnergyCatalog.unitFor('P-EY-12')!;
+    final check = unit.conceptItems.singleWhere((item) => item.id == '개념7');
+    expect(check.stem, contains('일정한 높이'));
+    expect(check.choices[check.correctIndex], 'O');
+    expect(check.solution, contains('연직 진동에서는 높이도 달라져'));
+    final vertical = unit.sections.singleWhere((s) => s.title.startsWith('7.'));
+    final script = vertical.turns.map((turn) => turn.text).join(' ');
+    expect(script, contains('운동·탄성 퍼텐셜·중력 퍼텐셜'));
+    expect(script, contains('x_{0}+x'));
+    expect(script, contains('두 퍼텐셜 에너지의 합'));
+    expect(unit.figures['E3']!.caption, contains('수평'));
+    final practice = unit.practiceItems.where(
+      (item) => ['B-08', 'T-09', 'T-10'].contains(item.id),
+    );
+    expect(practice.length, 3);
+    expect(practice.every((item) => item.stem.contains('수평면')), isTrue);
+    final mockItems = [
+      ...eyMockIII1.slots.singleWhere((s) => s.id == 'M1-05').variants,
+      ...eyMockIII2.slots.singleWhere((s) => s.id == 'M2-04').variants,
+    ];
+    expect(mockItems.length, 6);
+    expect(mockItems.every((item) => item.stem.contains('수평면')), isTrue);
+    final elastic = mockItems.singleWhere((item) => item.id == 'M2-04-1');
+    expect(elastic.solution, contains('탄성 퍼텐셜 에너지는'));
+    expect(elastic.solution, isNot(contains('운동 에너지는')));
+  });
+
   test('대단원 Ⅰ·Ⅱ·Ⅲ 21개 학습 단위(1A~16)가 입력되어 있다', () {
     expect(MechEnergyCatalog.units.map((u) => u.topicId).toList(), [
       for (final t in [
-        '01A', '01B', '02A', '02B', '03A', '03B', '04A', '04B', '05', '06',
-        '07', '08A', '08B', '09', '10', '11',
-        '12', '13', '14', '15', '16',
+        '01A',
+        '01B',
+        '02A',
+        '02B',
+        '03A',
+        '03B',
+        '04A',
+        '04B',
+        '05',
+        '06',
+        '07',
+        '08A',
+        '08B',
+        '09',
+        '10',
+        '11',
+        '12',
+        '13',
+        '14',
+        '15',
+        '16',
       ])
         'P-EY-$t',
     ]);
-    expect(MechEnergyCatalog.groups.map((g) => g.units.length).toList(),
-        [10, 6, 5]);
+    expect(MechEnergyCatalog.groups.map((g) => g.units.length).toList(), [
+      10,
+      6,
+      5,
+    ]);
     expect(MechEnergyCatalog.unitFor('P-EY-08B-B')?.title, '이상 기체의 상태 방정식');
     expect(MechEnergyCatalog.unitFor('P-EY-16-P')?.title, '정상파와 악기');
     expect(MechEnergyCatalog.unitFor('P-EY-17-T'), isNull);
@@ -67,8 +145,10 @@ void main() {
     group(u.topicId, () {
       test('절마다 왼쪽 요점(핵심·왜 그럴까?·기억할 것)과 오른쪽 문답이 있다', () {
         final first = MechEnergyCatalog.groups.first.units;
-        expect(u.sections.length,
-            first.contains(u) && u.topicId != 'P-EY-06' ? 7 : 10);
+        expect(
+          u.sections.length,
+          first.contains(u) && u.topicId != 'P-EY-06' ? 7 : 10,
+        );
         for (final s in u.sections) {
           final kinds = s.points.map((b) => b.kind).toSet();
           expect(kinds, containsAll(EyPointKind.values), reason: s.title);
@@ -89,7 +169,11 @@ void main() {
       test('그림은 id로만 걸고 파일이 있다([도형 보기] 전용)', () {
         for (final s in u.sections) {
           for (final t in s.turns.where((t) => t.kind == EyTurnKind.figure)) {
-            expect(u.figures.containsKey(t.figureId), isTrue, reason: t.figureId);
+            expect(
+              u.figures.containsKey(t.figureId),
+              isTrue,
+              reason: t.figureId,
+            );
           }
         }
         for (final f in u.figures.values) {
@@ -107,8 +191,11 @@ void main() {
               expect(u.figures.containsKey(id), isTrue, reason: '${i.id} $id');
             }
             final s = i.shuffledChoices();
-            expect(s.choiceFigureIds[s.correctIndex],
-                i.choiceFigureIds[i.correctIndex], reason: i.id);
+            expect(
+              s.choiceFigureIds[s.correctIndex],
+              i.choiceFigureIds[i.correctIndex],
+              reason: i.id,
+            );
             expect(s.choices[s.correctIndex], i.choices[i.correctIndex]);
           }
         }
@@ -126,8 +213,11 @@ void main() {
         final ids = <String>{};
         for (final i in [...u.conceptItems, ...u.practiceItems]) {
           expect(ids.add(i.id), isTrue, reason: i.id);
-          expect(i.choices.length == 5 || i.choices.length == 2, isTrue,
-              reason: i.id);
+          expect(
+            i.choices.length == 5 || i.choices.length == 2,
+            isTrue,
+            reason: i.id,
+          );
           expect(i.choices.toSet().length, i.choices.length, reason: i.id);
           expect(i.correctIndex, inInclusiveRange(0, i.choices.length - 1));
           expect(i.wrongReasons.length, i.choices.length, reason: i.id);
@@ -155,8 +245,12 @@ void main() {
   group('통합 모의 Ⅰ·Ⅱ·Ⅲ-M1·M2', () {
     test('20칸 × 변형 3, 칸이 그 대단원 단원을 가리키고 그림이 있다', () {
       expect(MechEnergyCatalog.mocks.map((m) => m.id).toList(), [
-        'P-EY-I-M1', 'P-EY-I-M2', 'P-EY-II-M1', 'P-EY-II-M2',
-        'P-EY-III-M1', 'P-EY-III-M2',
+        'P-EY-I-M1',
+        'P-EY-I-M2',
+        'P-EY-II-M1',
+        'P-EY-II-M2',
+        'P-EY-III-M1',
+        'P-EY-III-M2',
       ]);
       for (final m in MechEnergyCatalog.mocks) {
         final g = MechEnergyCatalog.groupOf(m.id)!;
@@ -180,8 +274,12 @@ void main() {
               expect(f, isNotNull, reason: i.id);
               expect(File(f!.asset).existsSync(), isTrue, reason: f.asset);
             }
-            for (final t in [i.stem, i.solution, ...i.choices,
-                ...i.wrongReasons.whereType<String>()]) {
+            for (final t in [
+              i.stem,
+              i.solution,
+              ...i.choices,
+              ...i.wrongReasons.whereType<String>(),
+            ]) {
               expect(t.contains(r'$'), isFalse, reason: t);
               expect(_unitRef.hasMatch(t), isFalse, reason: t);
               final visible = EyMath.visibleText(t);
@@ -210,8 +308,11 @@ void main() {
         final part = MechEnergyCatalog.examPool(g.zoneId);
         expect(part.length, 120, reason: g.zoneId);
         for (final i in part) {
-          expect(g.mocks.any((m) => i.id.startsWith('${m.id}-')), isTrue,
-              reason: i.id);
+          expect(
+            g.mocks.any((m) => i.id.startsWith('${m.id}-')),
+            isTrue,
+            reason: i.id,
+          );
         }
       }
       expect(pool.map((i) => i.id).toSet().length, pool.length);
@@ -230,8 +331,11 @@ void main() {
           expect(i.popupFigureAsset, startsWith('assets/science/img/P-EY-'));
           expect(i.popupFigureCaption.trim(), isNotEmpty, reason: i.id);
           for (final raw in [r'\', '^{', '_{', '{', '}', r'$']) {
-            expect(i.popupFigureCaption.contains(raw), isFalse,
-                reason: '$raw in ${i.popupFigureCaption}');
+            expect(
+              i.popupFigureCaption.contains(raw),
+              isFalse,
+              reason: '$raw in ${i.popupFigureCaption}',
+            );
           }
         } else {
           expect(i.popupFigureCaption, isEmpty, reason: i.id);
@@ -248,8 +352,11 @@ void main() {
           for (final (n, s) in m.slots.indexed) {
             if (s.variants.any((v) => v.figureId != null)) {
               slots.add('${m.id}#${n + 1}');
-              expect(s.variants.every((v) => v.figureId != null), isTrue,
-                  reason: '${m.id} ${n + 1}');
+              expect(
+                s.variants.every((v) => v.figureId != null),
+                isTrue,
+                reason: '${m.id} ${n + 1}',
+              );
             }
           }
         }
@@ -262,16 +369,25 @@ void main() {
         'P-EY-III-M1#6',
         'P-EY-III-M2#5',
       });
-      expect(MechEnergyCatalog.examPool('mech-energy-wave')
-          .where((i) => i.hasPopupFigure).length, 6);
+      expect(
+        MechEnergyCatalog.examPool(
+          'mech-energy-wave',
+        ).where((i) => i.hasPopupFigure).length,
+        6,
+      );
       expect(EyPlainText.of(r'v=\sqrt{\frac{GM}{r}}'), 'v=√(GM/r)');
-      expect(EyPlainText.of(r'10\,m s^{-2}'.replaceAll(r'\,', ' ')), '10 m s⁻²');
+      expect(
+        EyPlainText.of(r'10\,m s^{-2}'.replaceAll(r'\,', ' ')),
+        '10 m s⁻²',
+      );
       expect(EyPlainText.of(r'F_{장력}'), 'F장력');
     });
   });
 
   test('수식 해석: 첨자·분수·근호·벡터', () {
-    final n = EyMath.parse(r'R=\sqrt{F_{1}^{2}+F_{2}^{2}}, a=\frac{F_{net}}{m}, \vec{F}');
+    final n = EyMath.parse(
+      r'R=\sqrt{F_{1}^{2}+F_{2}^{2}}, a=\frac{F_{net}}{m}, \vec{F}',
+    );
     expect(n.whereType<EyMathSqrt>().length, 1);
     expect(n.whereType<EyMathFrac>().length, 1);
     expect(n.whereType<EyMathVec>().length, 1);

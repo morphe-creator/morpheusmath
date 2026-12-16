@@ -1,0 +1,338 @@
+{
+  "total": {
+    "OX": 172,
+    "정답 O": 86,
+    "정답 X": 86,
+    "자료해석": 56,
+    "실전1": 67,
+    "실전2": 67,
+    "평가": 362,
+    "개념 확인": 53,
+    "WebP": 23
+  },
+  "units": [
+    {
+      "lesson": "CHEM22-01",
+      "standard": "12화학01-01",
+      "theme": "화학의 사회적 기여",
+      "title": "투명하다고 안전할까? 정수장의 화학",
+      "area": "화학의 언어",
+      "counts": {
+        "OX": 12,
+        "자료해석": 4,
+        "실전1": 5,
+        "실전2": 5
+      },
+      "total": 26,
+      "concept_checks": 4,
+      "webp": [
+        "01_language/CHEM22-01-C01.webp",
+        "01_language/CHEM22-01-C02.webp",
+        "01_language/CHEM22-01-C03.webp"
+      ],
+      "concept": "01_language/CHEM22-01.concept.txt",
+      "practice": "01_language/CHEM22-01.practice.txt",
+      "feedback": "01_language/CHEM22-01.option_feedback.json"
+    },
+    {
+      "lesson": "CHEM22-02",
+      "standard": "12화학01-02",
+      "theme": "입자 수·질량·기체 부피와 몰",
+      "title": "보이지 않는 분자를 저울로 세는 법",
+      "area": "화학의 언어",
+      "counts": {
+        "OX": 12,
+        "자료해석": 4,
+        "실전1": 5,
+        "실전2": 5
+      },
+      "total": 26,
+      "concept_checks": 4,
+      "webp": [
+        "01_language/CHEM22-02-C03.webp"
+      ],
+      "concept": "01_language/CHEM22-02.concept.txt",
+      "practice": "01_language/CHEM22-02.practice.txt",
+      "feedback": "01_language/CHEM22-02.option_feedback.json"
+    },
+    {
+      "lesson": "CHEM22-03",
+      "standard": "12화학01-03",
+      "theme": "반응식과 양적 관계",
+      "title": "처음 넣은 양과 실제 반응한 양은 달라요",
+      "area": "화학의 언어",
+      "counts": {
+        "OX": 12,
+        "자료해석": 4,
+        "실전1": 5,
+        "실전2": 5
+      },
+      "total": 26,
+      "concept_checks": 4,
+      "webp": [
+        "01_language/CHEM22-03-C01.webp",
+        "01_language/CHEM22-03-R3.webp"
+      ],
+      "concept": "01_language/CHEM22-03.concept.txt",
+      "practice": "01_language/CHEM22-03.practice.txt",
+      "feedback": "01_language/CHEM22-03.option_feedback.json"
+    },
+    {
+      "lesson": "CHEM22-04",
+      "standard": "12화학02-01",
+      "theme": "화학 결합의 전기적 성질",
+      "title": "설탕도 녹았는데 왜 불은 안 켜질까?",
+      "area": "물질의 구조와 성질",
+      "counts": {
+        "OX": 12,
+        "자료해석": 4,
+        "실전1": 5,
+        "실전2": 5
+      },
+      "total": 26,
+      "concept_checks": 4,
+      "webp": [
+        "02_structure/visuals/CHEM22-04-conduct.webp",
+        "02_structure/visuals/CHEM22-04-electro.webp"
+      ],
+      "concept": "02_structure/CHEM22-04.concept.txt",
+      "practice": "02_structure/CHEM22-04.practice.txt",
+      "feedback": "02_structure/CHEM22-04.option_feedback.json"
+    },
+    {
+      "lesson": "CHEM22-05",
+      "standard": "12화학02-02",
+      "theme": "전기 음성도와 결합의 극성",
+      "title": "함께 쓰는 전자, 누구 쪽에 더 가까울까?",
+      "area": "물질의 구조와 성질",
+      "counts": {
+        "OX": 12,
+        "자료해석": 4,
+        "실전1": 5,
+        "실전2": 5
+      },
+      "total": 26,
+      "concept_checks": 4,
+      "webp": [
+        "02_structure/visuals/CHEM22-05-dipole.webp",
+        "02_structure/visuals/CHEM22-05-table.webp"
+      ],
+      "concept": "02_structure/CHEM22-05.concept.txt",
+      "practice": "02_structure/CHEM22-05.practice.txt",
+      "feedback": "02_structure/CHEM22-05.option_feedback.json"
+    },
+    {
+      "lesson": "CHEM22-06",
+      "standard": "12화학02-03",
+      "theme": "루이스 전자점식과 분자 구조",
+      "title": "종이 위 점 몇 개로 분자를 세울 수 있을까?",
+      "area": "물질의 구조와 성질",
+      "counts": {
+        "OX": 12,
+        "자료해석": 4,
+        "실전1": 5,
+        "실전2": 5
+      },
+      "total": 26,
+      "concept_checks": 4,
+      "webp": [
+        "02_structure/visuals/CHEM22-06-lewis.webp",
+        "02_structure/visuals/CHEM22-06-shapes.webp"
+      ],
+      "concept": "02_structure/CHEM22-06.concept.txt",
+      "practice": "02_structure/CHEM22-06.practice.txt",
+      "feedback": "02_structure/CHEM22-06.option_feedback.json"
+    },
+    {
+      "lesson": "CHEM22-07",
+      "standard": "12화학02-04",
+      "theme": "분자 구조와 물질의 성질",
+      "title": "화살표가 있는데 왜 분자 전체는 무극성일까?",
+      "area": "물질의 구조와 성질",
+      "counts": {
+        "OX": 12,
+        "자료해석": 4,
+        "실전1": 5,
+        "실전2": 5
+      },
+      "total": 26,
+      "concept_checks": 4,
+      "webp": [
+        "02_structure/visuals/CHEM22-07-compare.webp",
+        "02_structure/visuals/CHEM22-07-mix.webp"
+      ],
+      "concept": "02_structure/CHEM22-07.concept.txt",
+      "practice": "02_structure/CHEM22-07.practice.txt",
+      "feedback": "02_structure/CHEM22-07.option_feedback.json"
+    },
+    {
+      "lesson": "CHEM22-08",
+      "standard": "12화학03-01",
+      "theme": "가역 반응과 동적 평형",
+      "title": "겉으로 그대로인데, 반응은 왜 계속될까요?",
+      "area": "화학 평형",
+      "counts": {
+        "OX": 12,
+        "자료해석": 4,
+        "실전1": 5,
+        "실전2": 5
+      },
+      "total": 26,
+      "concept_checks": 3,
+      "webp": [
+        "03_equilibrium/CHEM22-08-concept.webp"
+      ],
+      "concept": "03_equilibrium/CHEM22-08.concept.txt",
+      "practice": "03_equilibrium/CHEM22-08.practice.txt",
+      "feedback": "03_equilibrium/CHEM22-08.option_feedback.json"
+    },
+    {
+      "lesson": "CHEM22-09",
+      "standard": "12화학03-02",
+      "theme": "농도와 평형 상수",
+      "title": "시작이 달라도 같은 숫자가 될까요?",
+      "area": "화학 평형",
+      "counts": {
+        "OX": 12,
+        "자료해석": 4,
+        "실전1": 5,
+        "실전2": 5
+      },
+      "total": 26,
+      "concept_checks": 3,
+      "webp": [
+        "03_equilibrium/CHEM22-09-concept.webp"
+      ],
+      "concept": "03_equilibrium/CHEM22-09.concept.txt",
+      "practice": "03_equilibrium/CHEM22-09.practice.txt",
+      "feedback": "03_equilibrium/CHEM22-09.option_feedback.json"
+    },
+    {
+      "lesson": "CHEM22-10",
+      "standard": "12화학03-03",
+      "theme": "반응 지수와 반응 방향",
+      "title": "반응 지수 Q는 지금 찍은 사진이에요",
+      "area": "화학 평형",
+      "counts": {
+        "OX": 12,
+        "자료해석": 4,
+        "실전1": 5,
+        "실전2": 5
+      },
+      "total": 26,
+      "concept_checks": 3,
+      "webp": [
+        "03_equilibrium/CHEM22-10-concept.webp"
+      ],
+      "concept": "03_equilibrium/CHEM22-10.concept.txt",
+      "practice": "03_equilibrium/CHEM22-10.practice.txt",
+      "feedback": "03_equilibrium/CHEM22-10.option_feedback.json"
+    },
+    {
+      "lesson": "CHEM22-11",
+      "standard": "12화학03-04",
+      "theme": "조건 변화와 평형 이동",
+      "title": "탄산음료 뚜껑을 열면 왜 기포가 생길까요?",
+      "area": "화학 평형",
+      "counts": {
+        "OX": 12,
+        "자료해석": 4,
+        "실전1": 5,
+        "실전2": 5
+      },
+      "total": 26,
+      "concept_checks": 4,
+      "webp": [
+        "03_equilibrium/CHEM22-11-concept.webp"
+      ],
+      "concept": "03_equilibrium/CHEM22-11.concept.txt",
+      "practice": "03_equilibrium/CHEM22-11.practice.txt",
+      "feedback": "03_equilibrium/CHEM22-11.option_feedback.json"
+    },
+    {
+      "lesson": "CHEM22-12",
+      "standard": "12화학04-01",
+      "theme": "물의 자동 이온화와 pH",
+      "title": "투명한 물도 pH가 다를까?",
+      "area": "역동적인 화학 반응",
+      "counts": {
+        "OX": 10,
+        "자료해석": 3,
+        "실전1": 3,
+        "실전2": 3
+      },
+      "total": 19,
+      "concept_checks": 3,
+      "webp": [
+        "04_dynamic/CHEM22-12_concept.webp",
+        "04_dynamic/CHEM22-12_data.webp"
+      ],
+      "concept": "04_dynamic/CHEM22-12.concept.txt",
+      "practice": "04_dynamic/CHEM22-12.practice.txt",
+      "feedback": "04_dynamic/CHEM22-12.option_feedback.json"
+    },
+    {
+      "lesson": "CHEM22-13",
+      "standard": "12화학04-02",
+      "theme": "몰 농도와 표준 용액",
+      "title": "색은 비슷한데 얼마나 진할까?",
+      "area": "역동적인 화학 반응",
+      "counts": {
+        "OX": 10,
+        "자료해석": 3,
+        "실전1": 3,
+        "실전2": 3
+      },
+      "total": 19,
+      "concept_checks": 3,
+      "webp": [
+        "04_dynamic/CHEM22-13_concept.webp"
+      ],
+      "concept": "04_dynamic/CHEM22-13.concept.txt",
+      "practice": "04_dynamic/CHEM22-13.practice.txt",
+      "feedback": "04_dynamic/CHEM22-13.option_feedback.json"
+    },
+    {
+      "lesson": "CHEM22-14",
+      "standard": "12화학04-03",
+      "theme": "강산·강염기의 중화",
+      "title": "산과 염기, 어느 쪽이 남을까?",
+      "area": "역동적인 화학 반응",
+      "counts": {
+        "OX": 10,
+        "자료해석": 3,
+        "실전1": 3,
+        "실전2": 3
+      },
+      "total": 19,
+      "concept_checks": 3,
+      "webp": [
+        "04_dynamic/CHEM22-14_concept.webp"
+      ],
+      "concept": "04_dynamic/CHEM22-14.concept.txt",
+      "practice": "04_dynamic/CHEM22-14.practice.txt",
+      "feedback": "04_dynamic/CHEM22-14.option_feedback.json"
+    },
+    {
+      "lesson": "CHEM22-15",
+      "standard": "12화학04-04",
+      "theme": "중화 적정과 미지 농도",
+      "title": "모르는 농도를 한 방울씩 찾아요",
+      "area": "역동적인 화학 반응",
+      "counts": {
+        "OX": 10,
+        "자료해석": 3,
+        "실전1": 3,
+        "실전2": 3
+      },
+      "total": 19,
+      "concept_checks": 3,
+      "webp": [
+        "04_dynamic/CHEM22-15_concept.webp"
+      ],
+      "concept": "04_dynamic/CHEM22-15.concept.txt",
+      "practice": "04_dynamic/CHEM22-15.practice.txt",
+      "feedback": "04_dynamic/CHEM22-15.option_feedback.json"
+    }
+  ]
+}

@@ -30,6 +30,7 @@ abstract final class IqGeneratorCatalog {
 
 abstract final class IqItemBank {
   static const targetPerBucket = 36;
+  static const advancedTargetPerBucket = 40;
 
   static void resetCache() => _cache = null;
 
@@ -106,7 +107,8 @@ abstract final class IqItemBank {
     final gen = iqGeneratorByTypeId(typeId);
     var seed = 1;
     var attempts = 0;
-    while (items.length < targetPerBucket && attempts < 2500) {
+    final target = level >= 6 ? advancedTargetPerBucket : targetPerBucket;
+    while (items.length < target && attempts < 4000) {
       tryAdd(gen.generate(seed: seed, difficulty: level));
       seed++;
       attempts++;
@@ -119,7 +121,7 @@ abstract final class IqItemBank {
     final bank = load();
     final used = <String>{};
     final items = <IqItem>[];
-    for (var level = 1; level <= IqSessionPlan.levels; level++) {
+    for (var level = 1; level <= IqSessionPlan.diagnosticLevels; level++) {
       final picked = <IqItem>[];
       for (final typeId in IqSessionPlan.composition[level - 1]) {
         final bucket = [...(bank[bucketKey(typeId, level)] ?? const <IqItem>[])];
@@ -138,13 +140,82 @@ abstract final class IqItemBank {
         picked.add(chosen);
       }
       picked.sort((a, b) => a.complexity.compareTo(b.complexity));
-      final easy = picked.sublist(0, 4);
-      final hard = picked.sublist(4);
+      final midpoint = picked.length ~/ 2;
+      final easy = picked.sublist(0, midpoint);
+      final hard = picked.sublist(midpoint);
       _shuffle(easy, rng);
       _shuffle(hard, rng);
       items.addAll([...easy, ...hard]);
     }
     return _balanceAnswers(items, rng);
+  }
+
+  static List<IqItem> _buildLevelItems({
+    required int seed,
+    required int level,
+    required List<String> composition,
+    required Set<String> used,
+  }) {
+    final rng = Random(seed);
+    final bank = load();
+    final picked = <IqItem>[];
+    for (final typeId in composition) {
+      final bucket = [...(bank[bucketKey(typeId, level)] ?? const <IqItem>[])];
+      _shuffle(bucket, rng);
+      IqItem? chosen;
+      for (final item in bucket) {
+        if (!used.contains(item.puzzleKey)) {
+          chosen = item;
+          break;
+        }
+      }
+      if (chosen == null) {
+        throw StateError('상급 문항 은행이 모자랍니다: $typeId $level');
+      }
+      used.add(chosen.puzzleKey);
+      picked.add(chosen);
+    }
+    return _balanceAnswers(picked, rng);
+  }
+
+  /// 방금 푼 문항이 한 단계의 끝이면 다음 적응형 묶음을 붙인다.
+  /// 더 붙일 문항이 없으면 false를 반환한다.
+  static bool extendAdaptiveSession(IqSession session) {
+    if (session.length == IqSessionPlan.diagnosticItemCount) {
+      final level = IqSessionPlan.routeLevel(
+        correct: session.diagnosticCorrect,
+        hardTailCorrect: session.diagnosticHardTailCorrect,
+      );
+      session.routedLevel = level;
+      if (level == 0) return false;
+      final used = session.items.map((item) => item.puzzleKey).toSet();
+      session.appendItems(_buildLevelItems(
+        seed: session.id.hashCode ^ (level * 7919),
+        level: level,
+        composition: IqSessionPlan.advancedComposition,
+        used: used,
+      ));
+      return true;
+    }
+
+    final advancedEnd = IqSessionPlan.diagnosticItemCount + IqSessionPlan.advancedItemCount;
+    if (session.length == advancedEnd &&
+        session.routedLevel > 0 &&
+        session.routedLevel < IqSessionPlan.levels &&
+        session.advancedCorrect >= 12 &&
+        !session.challengeAdded) {
+      final used = session.items.map((item) => item.puzzleKey).toSet();
+      final nextLevel = session.routedLevel + 1;
+      session.appendItems(_buildLevelItems(
+        seed: session.id.hashCode ^ (nextLevel * 104729),
+        level: nextLevel,
+        composition: IqSessionPlan.challengeComposition,
+        used: used,
+      ));
+      session.challengeAdded = true;
+      return true;
+    }
+    return false;
   }
 
   static IqSession startSession(IqSessionArgs args) {

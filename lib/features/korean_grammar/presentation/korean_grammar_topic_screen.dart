@@ -25,6 +25,7 @@ import 'package:morpheusmath/features/english/presentation/widgets/wallet_star_a
 import 'package:morpheusmath/features/math_training/data/gamification_repository.dart';
 import 'package:morpheusmath/features/math_training/presentation/quiz/widgets/blue_star_depleted_panel.dart';
 import 'package:morpheusmath/features/science/domain/science_models.dart';
+import 'package:morpheusmath/features/science/domain/science_wrong_note.dart';
 import 'package:morpheusmath/features/science/presentation/widgets/science_concept_book.dart';
 import 'package:morpheusmath/features/science/presentation/widgets/science_practice_book.dart';
 
@@ -326,6 +327,13 @@ class _KoreanGrammarTopicScreenState
             if (items.isNotEmpty) {
               final item = items[_practiceIndex.clamp(0, items.length - 1)];
               _playAnswerSound(_practiceSelected == item.correctIndex);
+              if (_practiceSelected != null && _practiceSelected != item.correctIndex) {
+                unawaited(savePredictWrong('korean_grammar_mid', level?.titleKo ?? '국어 문법', item).catchError((Object _) {
+                  if (mounted) ScaffoldMessenger.maybeOf(context)?.showSnackBar(
+                    const SnackBar(content: Text('오답 기록을 저장하지 못했어요.')),
+                  );
+                }));
+              }
               _recordAnswer(
                 _practiceSelected == item.correctIndex,
                 practice: true,

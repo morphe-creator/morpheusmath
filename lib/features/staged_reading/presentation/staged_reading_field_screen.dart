@@ -7,7 +7,7 @@ import 'package:morpheusmath/features/staged_reading/data/staged_reading_routes.
 import 'package:morpheusmath/features/staged_reading/data/staged_reading_track.dart';
 import 'package:morpheusmath/features/staged_reading/presentation/staged_reading_scaffold.dart';
 
-/// 독해 훈련소 분야 선택. 지금은 철학만 열려 있다.
+/// 독해 훈련소 분야 선택.
 class StagedReadingFieldScreen extends StatelessWidget {
   const StagedReadingFieldScreen({super.key, this.track});
 
@@ -15,7 +15,11 @@ class StagedReadingFieldScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final fields = StagedReadingCatalog.fields;
+    final fields = StagedReadingCatalog.fields.where(
+      (field) =>
+          track == null ||
+          StagedReadingCatalog.stagesFor(field.id).any(track!.containsStage),
+    );
     final title = track?.labelKo ?? '독해 훈련소';
     return StagedReadingScaffold(
       title: title,
@@ -37,7 +41,12 @@ class StagedReadingFieldScreen extends StatelessWidget {
               key: ValueKey('staged-reading-field-${field.id}'),
               onTap: () => context.push(
                 track == null
-                    ? StagedReadingRoutes.fieldOf(field.id)
+                    ? StagedReadingRoutes.fieldOf(
+                        field.id,
+                        track: field == StagedReadingField.philosophy
+                            ? null
+                            : StagedReadingTrack.elementary,
+                      )
                     : StagedReadingRoutes.trainingOf(
                         field: field.id,
                         track: track!,
@@ -68,7 +77,12 @@ class _FieldTile extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final subtitle = track?.fieldSubtitle ?? '계단을 따라 차례로 읽어요.';
+    final stages = StagedReadingCatalog.stagesFor(field.id);
+    final subtitle = field == StagedReadingField.philosophy
+        ? track?.fieldSubtitle ?? '계단을 따라 차례로 읽어요.'
+        : stages.length == 1
+        ? '${stages.first}단계 · 첫 번째 이야기'
+        : '${stages.first}~${stages.last}단계 · 계단을 따라 읽어요.';
     return Row(
       children: [
         Container(

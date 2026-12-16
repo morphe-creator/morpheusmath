@@ -24,29 +24,31 @@ void main() {
     expect(IqGeneratorCatalog.generators, hasLength(8));
   });
 
-  test('구성은 5단계 × 8문항이다', () {
-    expect(IqSessionPlan.levels, 5);
-    expect(IqSessionPlan.itemsPerLevel, 8);
-    expect(IqSessionPlan.itemCount, 40);
+  test('구성은 30문항 진단 뒤 6~8단계로 적응 분기한다', () {
+    expect(IqSessionPlan.levels, 8);
+    expect(IqSessionPlan.itemsPerLevel, 6);
+    expect(IqSessionPlan.itemCount, 30);
     expect(IqSessionPlan.composition, hasLength(5));
     for (final row in IqSessionPlan.composition) {
-      expect(row, hasLength(8));
+      expect(row, hasLength(6));
     }
     final totals = IqSessionPlan.typeTotals();
-    expect(totals[IqItemTypes.matrix.id], 10);
-    expect(totals[IqItemTypes.series.id], 6);
+    expect(totals[IqItemTypes.matrix.id], 5);
+    expect(totals[IqItemTypes.series.id], 5);
     expect(totals[IqItemTypes.analogy.id], 5);
-    expect(totals[IqItemTypes.oddOne.id], 4);
-    expect(totals[IqItemTypes.rotation.id], 5);
-    expect(totals[IqItemTypes.folding.id], 4);
-    expect(totals[IqItemTypes.numberRule.id], 3);
+    expect(totals[IqItemTypes.oddOne.id], 3);
+    expect(totals[IqItemTypes.rotation.id], 4);
+    expect(totals[IqItemTypes.folding.id], 3);
+    expect(totals[IqItemTypes.numberRule.id], 2);
     expect(totals[IqItemTypes.symmetry.id], 3);
-    expect(totals.values.reduce((a, b) => a + b), 40);
+    expect(totals.values.reduce((a, b) => a + b), 30);
+    expect(IqSessionPlan.advancedComposition, hasLength(16));
+    expect(IqSessionPlan.challengeComposition, hasLength(8));
   });
 
   test('같은 시드는 같은 문항을 만든다', () {
     for (final gen in IqGeneratorCatalog.generators) {
-      for (final difficulty in [1, 3, 5]) {
+      for (final difficulty in [1, 3, 5, 6, 8]) {
         final a = gen.generate(seed: 42, difficulty: difficulty);
         final b = gen.generate(seed: 42, difficulty: difficulty);
         expect(a.id, b.id);
@@ -62,14 +64,14 @@ void main() {
     }
   });
 
-  test('세션은 40문항이고 1단계부터 5단계로 올라간다', () {
+  test('세션은 30문항이고 진단 1단계부터 5단계로 올라간다', () {
     final session = IqGeneratorCatalog.startSession(
       const IqSessionArgs(seed: 20261125),
     );
-    expect(session.items, hasLength(40));
+    expect(session.items, hasLength(30));
     for (var level = 1; level <= 5; level++) {
-      final slice = session.items.sublist((level - 1) * 8, level * 8);
-      expect(slice, hasLength(8));
+      final slice = session.items.sublist((level - 1) * 6, level * 6);
+      expect(slice, hasLength(6));
       expect(slice.every((e) => e.difficulty == level), isTrue);
     }
     for (var i = 1; i < session.items.length; i++) {
@@ -80,14 +82,14 @@ void main() {
     }
   });
 
-  test('단계 안의 뒤 4문항이 앞 4문항보다 어렵지 않게는 않다', () {
+  test('단계 안의 뒤 3문항이 앞 3문항보다 어렵지 않게는 않다', () {
     final session = IqGeneratorCatalog.startSession(
       const IqSessionArgs(seed: 99),
     );
     for (var level = 1; level <= 5; level++) {
-      final slice = session.items.sublist((level - 1) * 8, level * 8);
-      final easyMax = slice.take(4).map((e) => e.complexity).reduce(max);
-      final hardMin = slice.skip(4).map((e) => e.complexity).reduce(min);
+      final slice = session.items.sublist((level - 1) * 6, level * 6);
+      final easyMax = slice.take(3).map((e) => e.complexity).reduce(max);
+      final hardMin = slice.skip(3).map((e) => e.complexity).reduce(min);
       expect(hardMin, greaterThanOrEqualTo(easyMax), reason: 'level $level');
     }
   });
@@ -95,7 +97,7 @@ void main() {
   test('한 세션의 지문은 겹치지 않는다', () {
     for (final seed in [1, 7, 20261125]) {
       final items = IqItemBank.buildSessionItems(seed: seed);
-      expect(items.map((e) => e.puzzleKey).toSet(), hasLength(40));
+      expect(items.map((e) => e.puzzleKey).toSet(), hasLength(30));
     }
   });
 
@@ -108,16 +110,16 @@ void main() {
         counts[item.answerIndex]++;
       }
       final early = counts[0] + counts[1];
-      expect(early, inInclusiveRange(16, 24), reason: 'seed $seed counts=$counts');
+      expect(early, inInclusiveRange(12, 18), reason: 'seed $seed counts=$counts');
       for (var i = 0; i < 4; i++) {
-        expect(counts[i], inInclusiveRange(6, 14), reason: 'pos $i seed $seed');
+        expect(counts[i], inInclusiveRange(5, 10), reason: 'pos $i seed $seed');
       }
     }
   });
 
   test('은행은 유형×단계마다 30개 이상이고 지문이 서로 다르다', () {
     for (final type in IqItemTypes.all) {
-      for (var level = 1; level <= 5; level++) {
+      for (var level = 1; level <= 8; level++) {
         final items = IqItemBank.itemsFor(type.id, level);
         expect(
           items.length,
@@ -146,7 +148,7 @@ void main() {
     final overlap = a.map((e) => e.puzzleKey).toSet().intersection(
       c.map((e) => e.puzzleKey).toSet(),
     );
-    expect(overlap.length, lessThan(16));
+    expect(overlap.length, lessThan(14));
     expect(IqSessionArgs.fresh().hasTimeLimit, isFalse);
     expect(
       const IqSessionArgs(seed: 1, timeLimitSeconds: 1500).hasTimeLimit,
@@ -160,21 +162,21 @@ void main() {
     );
     for (var i = 0; i < session.length; i++) {
       session.answer(i, session.items[i].answerIndex);
+      if (i + 1 == session.length) IqItemBank.extendAdaptiveSession(session);
     }
     final result = session.toResult();
-    expect(result.total, 40);
-    expect(result.correct, 40);
-    expect(result.reachedLevel, 5);
-    expect(result.byLevel.length, 5);
+    expect(result.total, 46);
+    expect(result.correct, 46);
+    expect(result.reachedLevel, 8);
+    expect(result.byLevel.length, 6);
     expect(result.byType.length, 8);
     expect(result.noteKo, contains('연습용'));
     expect(result.iqEstimate, IqEstimate.maxIq);
     expect(result.toJson()['iqEstimate'], IqEstimate.maxIq);
     expect(result.toJson().containsKey('iqScore'), isFalse);
-    expect(result.toJson()['reachedLevel'], 5);
+    expect(result.toJson()['reachedLevel'], 8);
     for (final score in result.byLevel.values) {
-      expect(score.attempted, 8);
-      expect(score.correct, 8);
+      expect(score.correct, score.attempted);
     }
   });
 
@@ -190,9 +192,9 @@ void main() {
     }
     final result = session.toResult();
     expect(result.reachedLevel, 3);
-    expect(result.byLevel[3]!.correct, 8);
+    expect(result.byLevel[3]!.correct, 6);
     expect(result.byLevel[4]!.correct, 0);
-    expect(result.correct, 24);
+    expect(result.correct, 18);
     expect(
       IqResult.computeReachedLevel({
         1: const IqTypeScore(attempted: 8, correct: 4),
@@ -212,19 +214,19 @@ void main() {
       session.answer(i, i.isEven ? correct : (correct + 1) % 4);
     }
     final result = session.toResult();
-    expect(result.correct, 20);
-    expect(result.total, 40);
+    expect(result.correct, 15);
+    expect(result.total, 30);
     var typed = 0;
     for (final score in result.byType.values) {
       typed += score.attempted;
       expect(score.correct, inInclusiveRange(0, score.attempted));
     }
-    expect(typed, 40);
+    expect(typed, 30);
     var leveled = 0;
     for (final score in result.byLevel.values) {
       leveled += score.attempted;
     }
-    expect(leveled, 40);
+    expect(leveled, 30);
     expect(result.iqEstimate, inInclusiveRange(IqEstimate.minIq, IqEstimate.maxIq));
     expect(result.toJson().containsKey('iqEstimate'), isTrue);
   });

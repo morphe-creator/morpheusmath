@@ -28,6 +28,7 @@ import 'package:morpheusmath/features/english/domain/translation_provider.dart';
 import 'package:morpheusmath/features/math_training/domain/grade_band.dart';
 import 'package:morpheusmath/core/services/settings_repository.dart';
 import 'package:morpheusmath/core/services/passage_analysis_mode.dart';
+import 'package:morpheusmath/core/services/server_ai_proxy.dart';
 import 'package:morpheusmath/core/services/passage_analysis_login_gate.dart';
 import 'package:morpheusmath/features/english/presentation/widgets/english_content_scaler.dart';
 import 'package:morpheusmath/features/english/presentation/widgets/english_studio_help_dialog.dart';
@@ -174,8 +175,19 @@ class _EnglishPassageAnalysisScreenState
         if (widget.generateOnly) {
           _runIncrementalAiPipeline();
         } else {
-          _ensureAnalysisForSentence(0);
-          _ensurePassageSummary();
+          unawaited(() async {
+            if (widget.analysisMode == PassageAnalysisMode.precise) {
+              beginPreciseAnalysisFallbackWatch();
+            }
+            await Future.wait([
+              _ensureAnalysisForSentence(0),
+              _ensurePassageSummary(),
+            ]);
+            if (mounted &&
+                widget.analysisMode == PassageAnalysisMode.precise) {
+              showPreciseAnalysisFallbackSnackBarIfNeeded(context);
+            }
+          }());
         }
       });
       return;
@@ -391,6 +403,9 @@ class _EnglishPassageAnalysisScreenState
       return;
     }
 
+    if (widget.analysisMode == PassageAnalysisMode.precise) {
+      beginPreciseAnalysisFallbackWatch();
+    }
     if (background) _autoRetryGaveUp = false;
     if (background && mounted) {
       setState(() {
@@ -457,15 +472,29 @@ class _EnglishPassageAnalysisScreenState
 
     if (!mounted) return;
     await _persistAnalysisToDb();
+    if (!background &&
+        mounted &&
+        widget.analysisMode == PassageAnalysisMode.precise) {
+      showPreciseAnalysisFallbackSnackBarIfNeeded(context);
+    }
     if (background) {
       if (mounted) {
         setState(() {
           _backgroundPipelineRunning = false;
           _backgroundProgressLabel = null;
         });
-        ScaffoldMessenger.of(
-          context,
-        ).showSnackBar(const SnackBar(content: Text('AI 지문 분석이 완료되었습니다.')));
+        final fallback =
+            widget.analysisMode == PassageAnalysisMode.precise &&
+            ServerAiProxy.consumeOpenaiToGrokFallback();
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(
+            content: Text(
+              fallback
+                  ? preciseAnalysisFallbackSnackMessage
+                  : 'AI 지문 분석이 완료되었습니다.',
+            ),
+          ),
+        );
       }
       return;
     }
@@ -486,7 +515,11 @@ class _EnglishPassageAnalysisScreenState
     if (!await ensurePassageAnalysisSignedIn(context, ref: ref)) return;
     if (!mounted) return;
 
+    if (widget.analysisMode == PassageAnalysisMode.precise) {
+      beginPreciseAnalysisFallbackWatch();
+    }
     setState(() => _foregroundPipelineRunning = true);
+    var supplemented = false;
     try {
       for (final i in plan.sentenceIndicesNeedingAi) {
         if (!mounted) return;
@@ -498,8 +531,14 @@ class _EnglishPassageAnalysisScreenState
       }
       if (!mounted) return;
       await _persistAnalysisToDb();
+      supplemented = true;
     } finally {
       if (mounted) setState(() => _foregroundPipelineRunning = false);
+    }
+    if (supplemented &&
+        mounted &&
+        widget.analysisMode == PassageAnalysisMode.precise) {
+      showPreciseAnalysisFallbackSnackBarIfNeeded(context);
     }
   }
 

@@ -63,10 +63,11 @@ class AssignHomeworkSheet extends ConsumerStatefulWidget {
 
 class _AssignHomeworkSheetState extends ConsumerState<AssignHomeworkSheet> {
   HomeworkSubject _subject = HomeworkSubject.math;
-  MathHomeworkMode? _mathMode;
+  MathHomeworkMode? _mathMode = MathHomeworkMode.byCenter;
   String? _mathGroupId;
   List<HomeworkTreeNode> _mathGradeRoots = const [];
   List<HomeworkTreeNode> _mathConceptRoots = const [];
+  List<HomeworkTreeNode> _mathCenterRoots = const [];
   final Set<String> _selectedStudentUids = {};
   Set<String> _selectedStageIds = {};
   Map<String, String> _leafTitles = {};
@@ -151,14 +152,20 @@ class _AssignHomeworkSheetState extends ConsumerState<AssignHomeworkSheet> {
       final conceptRoots = isMath
           ? MathHomeworkCatalog.byConcept()
           : const <HomeworkTreeNode>[];
+      final centerRoots = isMath
+          ? MathHomeworkCatalog.byCenter()
+          : const <HomeworkTreeNode>[];
       if (!mounted || version != _loadVersion) return;
       setState(() {
         _roots = roots;
         _mathGradeRoots = gradeRoots;
         _mathConceptRoots = conceptRoots;
+        _mathCenterRoots = centerRoots;
         _leafTitles = {
           ...HomeworkCurriculumTrees.leafTitles(roots),
           ...HomeworkCurriculumTrees.leafTitles(gradeRoots),
+          ...HomeworkCurriculumTrees.leafTitles(conceptRoots),
+          ...HomeworkCurriculumTrees.leafTitles(centerRoots),
         };
         _loadingTree = false;
       });
@@ -723,7 +730,7 @@ class _AssignHomeworkSheetState extends ConsumerState<AssignHomeworkSheet> {
     if (_step == 1 &&
         _subject == HomeworkSubject.math &&
         (_mathMode == null || _selectedMathGroup() == null)) {
-      setState(() => _error = '학년별/개념별을 고르고 학년이나 영역을 선택해 주세요.');
+      setState(() => _error = '학년별/개념별/학습소별 중 하나를 고르고 학년이나 영역을 선택해 주세요.');
       return;
     }
     if (_step == 2 && _selectedStageIds.isEmpty) {
@@ -739,6 +746,7 @@ class _AssignHomeworkSheetState extends ConsumerState<AssignHomeworkSheet> {
   List<HomeworkTreeNode> _mathGroups() => switch (_mathMode) {
     MathHomeworkMode.byGrade => _mathGradeRoots,
     MathHomeworkMode.byConcept => _mathConceptRoots,
+    MathHomeworkMode.byCenter => _mathCenterRoots,
     null => const [],
   };
 
@@ -780,7 +788,11 @@ class _AssignHomeworkSheetState extends ConsumerState<AssignHomeworkSheet> {
           spacing: 8,
           runSpacing: 6,
           children: [
-            for (final mode in MathHomeworkMode.values)
+            for (final mode in const [
+              MathHomeworkMode.byCenter,
+              MathHomeworkMode.byGrade,
+              MathHomeworkMode.byConcept,
+            ])
               ChoiceChip(
                 label: Text(mode.labelKo),
                 selected: _mathMode == mode,
@@ -799,7 +811,11 @@ class _AssignHomeworkSheetState extends ConsumerState<AssignHomeworkSheet> {
         if (_mathMode != null) ...[
           const SizedBox(height: 14),
           Text(
-            _mathMode == MathHomeworkMode.byGrade ? '학년 · 과목' : '개념 영역',
+            switch (_mathMode!) {
+              MathHomeworkMode.byGrade => '학년 · 과목',
+              MathHomeworkMode.byConcept => '개념 영역',
+              MathHomeworkMode.byCenter => '학습소 학년',
+            },
             style: const TextStyle(
               fontWeight: FontWeight.w700,
               color: _kLabelBlack,
@@ -807,9 +823,14 @@ class _AssignHomeworkSheetState extends ConsumerState<AssignHomeworkSheet> {
           ),
           const SizedBox(height: 4),
           Text(
-            _mathMode == MathHomeworkMode.byGrade
-                ? '학년을 누르면 교과서 단원 순서대로 세부 진도를 고를 수 있어.'
-                : '영역을 누르면 개념별로 묶인 세부 진도를 고를 수 있어.',
+            switch (_mathMode!) {
+              MathHomeworkMode.byGrade =>
+                '학년을 누르면 교과서 단원 순서대로 세부 진도를 고를 수 있어.',
+              MathHomeworkMode.byConcept =>
+                '영역을 누르면 개념별로 묶인 세부 진도를 고를 수 있어.',
+              MathHomeworkMode.byCenter =>
+                '학년을 누르면 새 학습소 단원을 고를 수 있어. 숙제는 새 학습소 화면에서 열려.',
+            },
             style: TextStyle(color: Colors.grey.shade700, fontSize: 12),
           ),
           const SizedBox(height: 6),

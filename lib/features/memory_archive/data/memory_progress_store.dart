@@ -73,9 +73,7 @@ class MemoryProgressStore {
   Future<void> save(Map<String, MemoryEpisodeProgress> all) async {
     await _prefs.setString(
       StorageKeys.memoryArchiveProgressV1,
-      jsonEncode({
-        for (final e in all.entries) e.key: e.value.toJson(),
-      }),
+      jsonEncode({for (final e in all.entries) e.key: e.value.toJson()}),
     );
   }
 

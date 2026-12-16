@@ -32,7 +32,13 @@ class PassageOcrService {
 
   Future<String?> recognizeFromGallery() => _recognize(ImageSource.gallery);
 
-  Future<XFile?> pickImage(ImageSource source) async {
+  /// [maxWidth]·[maxHeight]·[imageQuality]를 주면 고르는 단계에서 사진을 줄인다(없으면 90 품질 원본 크기).
+  Future<XFile?> pickImage(
+    ImageSource source, {
+    double? maxWidth,
+    double? maxHeight,
+    int? imageQuality,
+  }) async {
     if (!isImagePickSupported) {
       throw UnsupportedError('이미지 선택은 웹을 제외한 앱에서 지원됩니다.');
     }
@@ -48,7 +54,9 @@ class PassageOcrService {
     return _picker.pickImage(
       source: source,
       preferredCameraDevice: CameraDevice.rear,
-      imageQuality: 90,
+      maxWidth: maxWidth,
+      maxHeight: maxHeight,
+      imageQuality: imageQuality ?? 90,
     );
   }
 

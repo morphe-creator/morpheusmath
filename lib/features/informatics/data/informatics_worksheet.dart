@@ -13,10 +13,10 @@ WorksheetUnitSpec informaticsWorksheet(InformaticsCatalogEntry entry) {
     id: entry.id,
     badge: entry.id,
     title: entry.title,
-    course: const WorksheetCourse(
-      id: 'informatics',
-      label: '정보',
-      gradeLabel: '고1',
+    course: WorksheetCourse(
+      id: entry.course.worksheetId,
+      label: entry.course.label,
+      gradeLabel: entry.course.gradeLabel,
       themeColor: 0xFF78522D,
     ),
     summary: [

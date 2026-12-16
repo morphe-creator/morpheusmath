@@ -6,6 +6,8 @@ import 'package:morpheusmath/core/router/app_router.dart';
 import 'package:morpheusmath/features/entrance_exam/data/entrance_exam_repository.dart';
 import 'package:morpheusmath/features/entrance_exam/presentation/entrance_letter_screen.dart';
 import 'package:morpheusmath/features/entrance_exam/domain/entrance_exam_models.dart';
+import 'package:morpheusmath/features/entrance_exam/domain/entrance_new_lab_math_adapter.dart';
+import 'package:morpheusmath/features/entrance_exam/presentation/entrance_subject_open.dart';
 import 'package:morpheusmath/features/math_diagnostic/domain/learner_grade_preference.dart';
 import 'package:morpheusmath/features/math_diagnostic/presentation/math_diagnostic_paper.dart';
 import 'package:morpheusmath/features/math_training/data/skill_levels.dart';
@@ -42,7 +44,32 @@ class EntranceMathResultScreen extends ConsumerWidget {
     };
   }
 
+  /// 학생에게 보이는 단원 이름. 내부 ID(`elab:…` 등)는 보여 주지 않는다.
+  String _unitTitle(String levelId) {
+    final old = findSkillLevel(levelId)?.titleKo;
+    if (old != null && old.isNotEmpty) return old;
+    for (final i in result.itemScores) {
+      if (i.levelId == levelId && i.titleKo.isNotEmpty) return i.titleKo;
+    }
+    return entranceNewLabTitleOf(levelId) ??
+        (isEntranceNewLabLevelId(levelId) ? '새 학습소 단원' : levelId);
+  }
+
   Future<void> _openUnit(BuildContext context, WidgetRef ref, String levelId) async {
+    if (isEntranceNewLabLevelId(levelId)) {
+      if (parseEntranceNewLabLevelId(levelId) == null) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          const SnackBar(content: Text('이 단원은 지금은 없어요. 기록은 그대로 두었어요.')),
+        );
+        return;
+      }
+      await ref
+          .read(entranceExamControllerProvider.notifier)
+          .setFirstMissionHint(EntranceSubject.math, levelId);
+      if (!context.mounted) return;
+      tryOpenEntranceUnit(context, levelId);
+      return;
+    }
     final level = findSkillLevel(levelId);
     if (level == null) {
       if (!context.mounted) return;
@@ -219,10 +246,7 @@ class EntranceMathResultScreen extends ConsumerWidget {
                               children: [
                                 Expanded(
                                   child: Text(
-                                    findSkillLevel(w.levelId)?.titleKo ??
-                                        (w.titleKo.isNotEmpty
-                                            ? w.titleKo
-                                            : w.levelId),
+                                    _unitTitle(w.levelId),
                                     style: const TextStyle(
                                       color: SocialStudyChrome.ink,
                                       fontWeight: FontWeight.w700,
@@ -267,7 +291,7 @@ class EntranceMathResultScreen extends ConsumerWidget {
                 Text(
                   result.firstMissionLevelId == null
                       ? '로비 미션함에 수학이 담겨요.'
-                      : '오늘의 첫 미션은 ${(findSkillLevel(result.firstMissionLevelId!)?.titleKo ?? result.firstMissionLevelId)}부터예요.',
+                      : '오늘의 첫 미션은 ${_unitTitle(result.firstMissionLevelId!)}부터예요.',
                   style: const TextStyle(
                     color: SocialStudyChrome.inkSoft,
                     height: 1.4,

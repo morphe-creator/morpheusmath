@@ -235,7 +235,7 @@ void main() {
     expect(StarEconomy.curriculumTreePassRedCost, 500);
   });
 
-  test('만능별 500개로 세계사 트리자유이용권을 열고, 모자라면 열지 않는다', () async {
+  test('만능별 500개로 세계사 학습 자유이용권을 열고, 모자라면 열지 않는다', () async {
     SharedPreferences.setMockInitialValues({
       StorageKeys.starsUnifiedMigrated: true,
       StorageKeys.starsTriColorMigrated: true,

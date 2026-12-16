@@ -11,7 +11,8 @@ import 'package:morpheusmath/core/services/cloud_ai_provider_utils.dart';
 import 'package:morpheusmath/core/services/display_name_helper.dart';
 import 'package:morpheusmath/core/services/google_auth_service.dart';
 import 'package:morpheusmath/core/constants/storage_keys.dart';
-import 'package:morpheusmath/core/services/quiz_sound_service.dart';
+import 'package:morpheusmath/core/services/app_sound_apply.dart';
+import 'package:morpheusmath/core/widgets/sound_toggle_volume_tile.dart';
 import 'package:morpheusmath/core/services/settings_repository.dart';
 import 'package:morpheusmath/core/theme/app_typography.dart';
 import 'package:morpheusmath/core/widgets/star_burst_button.dart';
@@ -293,7 +294,9 @@ class _SettingsDialogState extends ConsumerState<_SettingsDialog> {
     final l10n = AppLocalizations.of(context)!;
     final vibration = ref.watch(vibrationEnabledProvider);
     final backgroundMusic = ref.watch(backgroundMusicEnabledProvider);
+    final backgroundMusicVolume = ref.watch(backgroundMusicVolumeProvider);
     final soundEffects = ref.watch(soundEffectsEnabledProvider);
+    final soundEffectsVolume = ref.watch(soundEffectsVolumeProvider);
     final locale = ref.watch(localeCodeProvider);
     final googleAccount = ref.watch(googleAuthServiceProvider).currentAccount;
     final cloudSync = ref.watch(cloudSyncServiceProvider);
@@ -334,176 +337,6 @@ class _SettingsDialogState extends ConsumerState<_SettingsDialog> {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.stretch,
                       children: [
-                        if (kDebugMode && isAdmin)
-                          _SettingsSection(
-                            icon: Icons.science_outlined,
-                            title: '임시',
-                            subtitle: '전적 초기화 · 별 추가',
-                            child: Column(
-                              crossAxisAlignment: CrossAxisAlignment.stretch,
-                              children: [
-                                FilledButton.tonal(
-                                  onPressed: () async {
-                                    await ref
-                                        .read(gamificationRepositoryProvider)
-                                        .resetAllForTesting();
-                                    await ref
-                                        .read(trainingScoreRepositoryProvider)
-                                        .clearAll();
-                                    await ref
-                                        .read(mathWrongRepositoryProvider)
-                                        .clearAll();
-                                    if (!context.mounted) return;
-                                    final messenger = ScaffoldMessenger.of(
-                                      context,
-                                    );
-                                    Navigator.of(context).pop();
-                                    messenger.showSnackBar(
-                                      const SnackBar(
-                                        content: Text('전적 초기화 완료'),
-                                        duration: Duration(milliseconds: 1200),
-                                        backgroundColor: Colors.orangeAccent,
-                                      ),
-                                    );
-                                  },
-                                  child: const Text('전적 초기화'),
-                                ),
-                                const SizedBox(height: 8),
-                                FilledButton.tonal(
-                                  onPressed: () async {
-                                    await ref
-                                        .read(gamificationRepositoryProvider)
-                                        .addTestStar();
-                                    if (!context.mounted) return;
-                                    ScaffoldMessenger.of(context).showSnackBar(
-                                      const SnackBar(
-                                        content: Text('별 +1'),
-                                        duration: Duration(milliseconds: 800),
-                                        backgroundColor: Colors.amber,
-                                      ),
-                                    );
-                                  },
-                                  child: const Text('별 추가'),
-                                ),
-                              ],
-                            ),
-                          ),
-                        SizedBox(height: inset * 0.75),
-                        _SettingsSection(
-                          icon: Icons.vibration_outlined,
-                          title: l10n.vibration,
-                          child: Row(
-                            children: [
-                              Expanded(
-                                child: Text(
-                                  vibration ? l10n.on : l10n.off,
-                                  style: AppTypography.statValue(context),
-                                ),
-                              ),
-                              Switch.adaptive(
-                                value: vibration,
-                                activeTrackColor: const Color(0xFF7CB342),
-                                onChanged: (value) {
-                                  ref
-                                      .read(vibrationEnabledProvider.notifier)
-                                      .setEnabled(value);
-                                },
-                              ),
-                            ],
-                          ),
-                        ),
-                        SizedBox(height: inset * 0.75),
-                        _SettingsSection(
-                          icon: backgroundMusic
-                              ? Icons.music_note_outlined
-                              : Icons.music_off_outlined,
-                          title: l10n.settingsBackgroundMusic,
-                          child: Row(
-                            children: [
-                              Expanded(
-                                child: Text(
-                                  backgroundMusic ? l10n.on : l10n.off,
-                                  style: AppTypography.statValue(context),
-                                ),
-                              ),
-                              Switch.adaptive(
-                                value: backgroundMusic,
-                                activeTrackColor: const Color(0xFF7CB342),
-                                onChanged: (value) async {
-                                  await ref
-                                      .read(
-                                        backgroundMusicEnabledProvider.notifier,
-                                      )
-                                      .setEnabled(value);
-                                  if (value) {
-                                    await ref
-                                        .read(quizSoundServiceProvider)
-                                        .startBackground();
-                                  } else {
-                                    await ref
-                                        .read(quizSoundServiceProvider)
-                                        .stopBackground();
-                                  }
-                                },
-                              ),
-                            ],
-                          ),
-                        ),
-                        SizedBox(height: inset * 0.75),
-                        _SettingsSection(
-                          icon: Icons.music_note_outlined,
-                          title: l10n.settingsSoundEffects,
-                          child: Row(
-                            children: [
-                              Expanded(
-                                child: Text(
-                                  soundEffects ? l10n.on : l10n.off,
-                                  style: AppTypography.statValue(context),
-                                ),
-                              ),
-                              Switch.adaptive(
-                                value: soundEffects,
-                                activeTrackColor: const Color(0xFF7CB342),
-                                onChanged: (value) {
-                                  ref
-                                      .read(
-                                        soundEffectsEnabledProvider.notifier,
-                                      )
-                                      .setEnabled(value);
-                                },
-                              ),
-                            ],
-                          ),
-                        ),
-                        SizedBox(height: inset * 0.75),
-                        _SettingsSection(
-                          icon: Icons.translate_outlined,
-                          title: l10n.languageSelectionTitle,
-                          subtitle: l10n.languageSelectionSubtitle,
-                          child: Wrap(
-                            spacing: 8,
-                            runSpacing: 8,
-                            children: [
-                              for (final code in const ['ko', 'en', 'ja', 'zh'])
-                                _LanguageChip(
-                                  label: switch (code) {
-                                    'ko' => l10n.languageKorean,
-                                    'en' => l10n.languageEnglish,
-                                    'ja' => l10n.languageJapanese,
-                                    'zh' => l10n.languageChinese,
-                                    _ => code,
-                                  },
-                                  selected: locale == code,
-                                  onTap: () async {
-                                    await ref
-                                        .read(localeCodeProvider.notifier)
-                                        .setLocale(code);
-                                  },
-                                ),
-                            ],
-                          ),
-                        ),
-                        SizedBox(height: inset * 0.75),
                         _SettingsSection(
                           icon: Icons.g_mobiledata_rounded,
                           title: l10n.googleAccountTitle,
@@ -519,6 +352,62 @@ class _SettingsDialogState extends ConsumerState<_SettingsDialog> {
                                   context,
                                 ).copyWith(fontSize: 13, height: 1.35),
                               ),
+                              if (googleAccount != null) ...[
+                                const SizedBox(height: 8),
+                                StarBurstButton(
+                                  onPressed: _progressBusy
+                                      ? null
+                                      : _saveProgress,
+                                  scale: ButtonScale.small,
+                                  padding: const EdgeInsets.symmetric(
+                                    horizontal: 18,
+                                    vertical: 10,
+                                  ),
+                                  borderRadius: 20,
+                                  backgroundColor: Colors.teal.withValues(
+                                    alpha: 0.25,
+                                  ),
+                                  child: Text(
+                                    _progressBusy
+                                        ? '저장 중…'
+                                        : cloudSync.isCloudAvailable
+                                        ? '진도 상황 서버 저장'
+                                        : '진도 상황 로컬 저장',
+                                  ),
+                                ),
+                              ],
+                              const SizedBox(height: 10),
+                              if (_googleBusy)
+                                const Center(
+                                  child: SizedBox(
+                                    width: 22,
+                                    height: 22,
+                                    child: CircularProgressIndicator(
+                                      strokeWidth: 2,
+                                      color: Colors.lightGreenAccent,
+                                    ),
+                                  ),
+                                )
+                              else
+                                StarBurstButton(
+                                  onPressed: () => _handleGoogleAuth(
+                                    signIn: googleAccount == null,
+                                  ),
+                                  scale: ButtonScale.small,
+                                  padding: const EdgeInsets.symmetric(
+                                    horizontal: 18,
+                                    vertical: 10,
+                                  ),
+                                  borderRadius: 20,
+                                  backgroundColor: Colors.white.withValues(
+                                    alpha: 0.08,
+                                  ),
+                                  child: Text(
+                                    googleAccount == null
+                                        ? l10n.googleSignIn
+                                        : l10n.googleSignOut,
+                                  ),
+                                ),
                               if (googleAccount != null) ...[
                                 const SizedBox(height: 8),
                                 if (_inviteCode != null)
@@ -678,38 +567,6 @@ class _SettingsDialogState extends ConsumerState<_SettingsDialog> {
                                 ),
                               ],
 
-                              const SizedBox(height: 10),
-                              if (_googleBusy)
-                                const Center(
-                                  child: SizedBox(
-                                    width: 22,
-                                    height: 22,
-                                    child: CircularProgressIndicator(
-                                      strokeWidth: 2,
-                                      color: Colors.lightGreenAccent,
-                                    ),
-                                  ),
-                                )
-                              else
-                                StarBurstButton(
-                                  onPressed: () => _handleGoogleAuth(
-                                    signIn: googleAccount == null,
-                                  ),
-                                  scale: ButtonScale.small,
-                                  padding: const EdgeInsets.symmetric(
-                                    horizontal: 18,
-                                    vertical: 10,
-                                  ),
-                                  borderRadius: 20,
-                                  backgroundColor: Colors.white.withValues(
-                                    alpha: 0.08,
-                                  ),
-                                  child: Text(
-                                    googleAccount == null
-                                        ? l10n.googleSignIn
-                                        : l10n.googleSignOut,
-                                  ),
-                                ),
                               if (isAdmin) ...[
                                 const SizedBox(height: 8),
                                 StarBurstButton(
@@ -759,7 +616,8 @@ class _SettingsDialogState extends ConsumerState<_SettingsDialog> {
                                     alpha: 0.08,
                                   ),
                                   child: const Text('관리자 · 별 사용 요약'),
-                                ),                                const SizedBox(height: 8),
+                                ),
+                                const SizedBox(height: 8),
                                 StarBurstButton(
                                   onPressed: () {
                                     Navigator.of(context).pop();
@@ -787,36 +645,17 @@ class _SettingsDialogState extends ConsumerState<_SettingsDialog> {
                                     color: Colors.white.withValues(alpha: 0.1),
                                   ),
                                 ),
-                                child: TeacherSubscriptionSection(
-                                  compact: true,
-                                  onChanged: () {
-                                    if (mounted) setState(() {});
-                                  },
+                                child: Material(
+                                  type: MaterialType.transparency,
+                                  child: TeacherSubscriptionSection(
+                                    compact: true,
+                                    onChanged: () {
+                                      if (mounted) setState(() {});
+                                    },
+                                  ),
                                 ),
                               ),
                               if (googleAccount != null) ...[
-                                const SizedBox(height: 8),
-                                StarBurstButton(
-                                  onPressed: _progressBusy
-                                      ? null
-                                      : _saveProgress,
-                                  scale: ButtonScale.small,
-                                  padding: const EdgeInsets.symmetric(
-                                    horizontal: 18,
-                                    vertical: 10,
-                                  ),
-                                  borderRadius: 20,
-                                  backgroundColor: Colors.teal.withValues(
-                                    alpha: 0.25,
-                                  ),
-                                  child: Text(
-                                    _progressBusy
-                                        ? '저장 중…'
-                                        : cloudSync.isCloudAvailable
-                                        ? '진도 상황 서버 저장'
-                                        : '진도 상황 로컬 저장',
-                                  ),
-                                ),
                                 const SizedBox(height: 4),
                                 TextButton(
                                   onPressed: _googleBusy
@@ -831,6 +670,155 @@ class _SettingsDialogState extends ConsumerState<_SettingsDialog> {
                             ],
                           ),
                         ),
+                        SizedBox(height: inset * 0.75),
+                        _SettingsSection(
+                          icon: Icons.vibration_outlined,
+                          title: l10n.vibration,
+                          child: Row(
+                            children: [
+                              Expanded(
+                                child: Text(
+                                  vibration ? l10n.on : l10n.off,
+                                  style: AppTypography.statValue(context),
+                                ),
+                              ),
+                              Switch.adaptive(
+                                value: vibration,
+                                activeTrackColor: const Color(0xFF7CB342),
+                                onChanged: (value) {
+                                  ref
+                                      .read(vibrationEnabledProvider.notifier)
+                                      .setEnabled(value);
+                                },
+                              ),
+                            ],
+                          ),
+                        ),
+                        SizedBox(height: inset * 0.75),
+                        _SettingsSection(
+                          icon: backgroundMusic
+                              ? Icons.music_note_outlined
+                              : Icons.music_off_outlined,
+                          title: l10n.settingsBackgroundMusic,
+                          child: DarkSoundToggleVolume(
+                            toggleKey: const ValueKey('settings-bgm'),
+                            sliderKey: const ValueKey('settings-bgm-volume'),
+                            enabledLabel: l10n.on,
+                            disabledLabel: l10n.off,
+                            volumeLabel: l10n.settingsBackgroundMusicVolume,
+                            enabled: backgroundMusic,
+                            volume: backgroundMusicVolume,
+                            onEnabledChanged: (value) =>
+                                applyBackgroundMusicEnabled(ref, value),
+                            onVolumeChanged: (value) =>
+                                applyBackgroundMusicVolume(ref, value),
+                            valueStyle: AppTypography.statValue(context),
+                          ),
+                        ),
+                        SizedBox(height: inset * 0.75),
+                        _SettingsSection(
+                          icon: soundEffects
+                              ? Icons.volume_up_outlined
+                              : Icons.volume_off_outlined,
+                          title: l10n.settingsSoundEffects,
+                          child: DarkSoundToggleVolume(
+                            toggleKey: const ValueKey('settings-sfx'),
+                            sliderKey: const ValueKey('settings-sfx-volume'),
+                            enabledLabel: l10n.on,
+                            disabledLabel: l10n.off,
+                            volumeLabel: l10n.settingsSoundEffectsVolume,
+                            enabled: soundEffects,
+                            volume: soundEffectsVolume,
+                            onEnabledChanged: (value) =>
+                                applySoundEffectsEnabled(ref, value),
+                            onVolumeChanged: (value) =>
+                                applySoundEffectsVolume(ref, value),
+                            valueStyle: AppTypography.statValue(context),
+                          ),
+                        ),
+                        SizedBox(height: inset * 0.75),
+                        _SettingsSection(
+                          icon: Icons.translate_outlined,
+                          title: l10n.languageSelectionTitle,
+                          subtitle: l10n.languageSelectionSubtitle,
+                          child: Wrap(
+                            spacing: 8,
+                            runSpacing: 8,
+                            children: [
+                              for (final code in const ['ko', 'en', 'ja', 'zh'])
+                                _LanguageChip(
+                                  label: switch (code) {
+                                    'ko' => l10n.languageKorean,
+                                    'en' => l10n.languageEnglish,
+                                    'ja' => l10n.languageJapanese,
+                                    'zh' => l10n.languageChinese,
+                                    _ => code,
+                                  },
+                                  selected: locale == code,
+                                  onTap: () async {
+                                    await ref
+                                        .read(localeCodeProvider.notifier)
+                                        .setLocale(code);
+                                  },
+                                ),
+                            ],
+                          ),
+                        ),
+                        SizedBox(height: inset * 0.75),
+                        if (kDebugMode && isAdmin)
+                          _SettingsSection(
+                            icon: Icons.science_outlined,
+                            title: '임시',
+                            subtitle: '전적 초기화 · 별 추가',
+                            child: Column(
+                              crossAxisAlignment: CrossAxisAlignment.stretch,
+                              children: [
+                                FilledButton.tonal(
+                                  onPressed: () async {
+                                    await ref
+                                        .read(gamificationRepositoryProvider)
+                                        .resetAllForTesting();
+                                    await ref
+                                        .read(trainingScoreRepositoryProvider)
+                                        .clearAll();
+                                    await ref
+                                        .read(mathWrongRepositoryProvider)
+                                        .clearAll();
+                                    if (!context.mounted) return;
+                                    final messenger = ScaffoldMessenger.of(
+                                      context,
+                                    );
+                                    Navigator.of(context).pop();
+                                    messenger.showSnackBar(
+                                      const SnackBar(
+                                        content: Text('전적 초기화 완료'),
+                                        duration: Duration(milliseconds: 1200),
+                                        backgroundColor: Colors.orangeAccent,
+                                      ),
+                                    );
+                                  },
+                                  child: const Text('전적 초기화'),
+                                ),
+                                const SizedBox(height: 8),
+                                FilledButton.tonal(
+                                  onPressed: () async {
+                                    await ref
+                                        .read(gamificationRepositoryProvider)
+                                        .addTestStar();
+                                    if (!context.mounted) return;
+                                    ScaffoldMessenger.of(context).showSnackBar(
+                                      const SnackBar(
+                                        content: Text('별 +1'),
+                                        duration: Duration(milliseconds: 800),
+                                        backgroundColor: Colors.amber,
+                                      ),
+                                    );
+                                  },
+                                  child: const Text('별 추가'),
+                                ),
+                              ],
+                            ),
+                          ),
                         if (isAdmin) ...[
                           SizedBox(height: inset * 0.75),
 

@@ -25,6 +25,31 @@ final backgroundMusicEnabledProvider =
       BackgroundMusicEnabledNotifier.new,
     );
 
+final backgroundMusicVolumeProvider =
+    NotifierProvider<BackgroundMusicVolumeNotifier, double>(
+      BackgroundMusicVolumeNotifier.new,
+    );
+
+final elemReadAloudEnabledProvider =
+    NotifierProvider<ElemReadAloudEnabledNotifier, bool>(
+      ElemReadAloudEnabledNotifier.new,
+    );
+
+final hollongTtsVolumeProvider =
+    NotifierProvider<HollongTtsVolumeNotifier, double>(
+      HollongTtsVolumeNotifier.new,
+    );
+
+final studentTtsVolumeProvider =
+    NotifierProvider<StudentTtsVolumeNotifier, double>(
+      StudentTtsVolumeNotifier.new,
+    );
+
+final narratorTtsVolumeProvider =
+    NotifierProvider<NarratorTtsVolumeNotifier, double>(
+      NarratorTtsVolumeNotifier.new,
+    );
+
 final hangulChoicePreviewEnabledProvider =
     NotifierProvider<HangulChoicePreviewEnabledNotifier, bool>(
       HangulChoicePreviewEnabledNotifier.new,
@@ -39,6 +64,12 @@ const double kHangulSpeechRateMin = 0.28;
 const double kHangulSpeechRateMax = 0.58;
 const double kHangulSpeechRateDefault = 0.38;
 const double kHangulSpeechRateStep = 0.05;
+
+const double kElemSoundVolumeMin = 0.0;
+const double kElemSoundVolumeMax = 1.0;
+const double kElemTtsVolumeDefault = 1.0;
+const double kBackgroundMusicVolumeDefault = 0.35;
+const double kSoundEffectsVolumeDefault = 1.0;
 
 const double kContentFontScaleMin = 0.85;
 const double kContentFontScaleMax = 1.45;
@@ -113,6 +144,11 @@ final soundEffectsEnabledProvider =
       SoundEffectsEnabledNotifier.new,
     );
 
+final soundEffectsVolumeProvider =
+    NotifierProvider<SoundEffectsVolumeNotifier, double>(
+      SoundEffectsVolumeNotifier.new,
+    );
+
 final geminiApiKeyProvider = NotifierProvider<GeminiApiKeyNotifier, String?>(
   GeminiApiKeyNotifier.new,
 );
@@ -146,6 +182,27 @@ class SettingsRepository {
   bool get backgroundMusicEnabled =>
       _prefs.getBool(StorageKeys.backgroundMusicEnabled) ?? true;
 
+  double get backgroundMusicVolume =>
+      (_prefs.getDouble(StorageKeys.backgroundMusicVolume) ??
+              kBackgroundMusicVolumeDefault)
+          .clamp(kElemSoundVolumeMin, kElemSoundVolumeMax);
+
+  /// 초등 학습소 읽어주기. 키는 기존 `elem_course_v1:read_aloud` 그대로다.
+  bool get elemReadAloudEnabled =>
+      _prefs.getBool(StorageKeys.elemReadAloudEnabled) ?? false;
+
+  double get hollongTtsVolume =>
+      (_prefs.getDouble(StorageKeys.hollongTtsVolume) ?? kElemTtsVolumeDefault)
+          .clamp(kElemSoundVolumeMin, kElemSoundVolumeMax);
+
+  double get studentTtsVolume =>
+      (_prefs.getDouble(StorageKeys.studentTtsVolume) ?? kElemTtsVolumeDefault)
+          .clamp(kElemSoundVolumeMin, kElemSoundVolumeMax);
+
+  double get narratorTtsVolume =>
+      (_prefs.getDouble(StorageKeys.narratorTtsVolume) ?? kElemTtsVolumeDefault)
+          .clamp(kElemSoundVolumeMin, kElemSoundVolumeMax);
+
   /// 발음 연습 보기를 처음 누를 때 소리를 낸다. 끄면 미리듣기가 없다.
   bool get hangulChoicePreviewEnabled =>
       _prefs.getBool(StorageKeys.hangulChoicePreview) ?? true;
@@ -157,6 +214,11 @@ class SettingsRepository {
 
   bool get soundEffectsEnabled =>
       _prefs.getBool(StorageKeys.soundEffectsEnabled) ?? true;
+
+  double get soundEffectsVolume =>
+      (_prefs.getDouble(StorageKeys.soundEffectsVolume) ??
+              kSoundEffectsVolumeDefault)
+          .clamp(kElemSoundVolumeMin, kElemSoundVolumeMax);
 
   double get contentFontScale =>
       (_prefs.getDouble(StorageKeys.contentFontScale) ??
@@ -279,6 +341,38 @@ class SettingsRepository {
     await _prefs.setBool(StorageKeys.backgroundMusicEnabled, enabled);
   }
 
+  Future<void> setBackgroundMusicVolume(double volume) async {
+    await _prefs.setDouble(
+      StorageKeys.backgroundMusicVolume,
+      volume.clamp(kElemSoundVolumeMin, kElemSoundVolumeMax),
+    );
+  }
+
+  Future<void> setElemReadAloudEnabled(bool enabled) async {
+    await _prefs.setBool(StorageKeys.elemReadAloudEnabled, enabled);
+  }
+
+  Future<void> setHollongTtsVolume(double volume) async {
+    await _prefs.setDouble(
+      StorageKeys.hollongTtsVolume,
+      volume.clamp(kElemSoundVolumeMin, kElemSoundVolumeMax),
+    );
+  }
+
+  Future<void> setStudentTtsVolume(double volume) async {
+    await _prefs.setDouble(
+      StorageKeys.studentTtsVolume,
+      volume.clamp(kElemSoundVolumeMin, kElemSoundVolumeMax),
+    );
+  }
+
+  Future<void> setNarratorTtsVolume(double volume) async {
+    await _prefs.setDouble(
+      StorageKeys.narratorTtsVolume,
+      volume.clamp(kElemSoundVolumeMin, kElemSoundVolumeMax),
+    );
+  }
+
   Future<void> setHangulChoicePreviewEnabled(bool enabled) async {
     await _prefs.setBool(StorageKeys.hangulChoicePreview, enabled);
   }
@@ -292,6 +386,13 @@ class SettingsRepository {
 
   Future<void> setSoundEffectsEnabled(bool enabled) async {
     await _prefs.setBool(StorageKeys.soundEffectsEnabled, enabled);
+  }
+
+  Future<void> setSoundEffectsVolume(double volume) async {
+    await _prefs.setDouble(
+      StorageKeys.soundEffectsVolume,
+      volume.clamp(kElemSoundVolumeMin, kElemSoundVolumeMax),
+    );
   }
 
   Future<void> setContentFontScale(double scale) async {
@@ -389,6 +490,60 @@ class BackgroundMusicEnabledNotifier extends Notifier<bool> {
   }
 }
 
+class BackgroundMusicVolumeNotifier extends Notifier<double> {
+  @override
+  double build() => ref.read(settingsRepositoryProvider).backgroundMusicVolume;
+
+  Future<void> setVolume(double volume) async {
+    final clamped = volume.clamp(kElemSoundVolumeMin, kElemSoundVolumeMax);
+    await ref.read(settingsRepositoryProvider).setBackgroundMusicVolume(clamped);
+    state = clamped;
+  }
+}
+
+class ElemReadAloudEnabledNotifier extends Notifier<bool> {
+  @override
+  bool build() => ref.read(settingsRepositoryProvider).elemReadAloudEnabled;
+
+  Future<void> setEnabled(bool enabled) async {
+    await ref.read(settingsRepositoryProvider).setElemReadAloudEnabled(enabled);
+    state = enabled;
+  }
+}
+
+class HollongTtsVolumeNotifier extends Notifier<double> {
+  @override
+  double build() => ref.read(settingsRepositoryProvider).hollongTtsVolume;
+
+  Future<void> setVolume(double volume) async {
+    final clamped = volume.clamp(kElemSoundVolumeMin, kElemSoundVolumeMax);
+    await ref.read(settingsRepositoryProvider).setHollongTtsVolume(clamped);
+    state = clamped;
+  }
+}
+
+class StudentTtsVolumeNotifier extends Notifier<double> {
+  @override
+  double build() => ref.read(settingsRepositoryProvider).studentTtsVolume;
+
+  Future<void> setVolume(double volume) async {
+    final clamped = volume.clamp(kElemSoundVolumeMin, kElemSoundVolumeMax);
+    await ref.read(settingsRepositoryProvider).setStudentTtsVolume(clamped);
+    state = clamped;
+  }
+}
+
+class NarratorTtsVolumeNotifier extends Notifier<double> {
+  @override
+  double build() => ref.read(settingsRepositoryProvider).narratorTtsVolume;
+
+  Future<void> setVolume(double volume) async {
+    final clamped = volume.clamp(kElemSoundVolumeMin, kElemSoundVolumeMax);
+    await ref.read(settingsRepositoryProvider).setNarratorTtsVolume(clamped);
+    state = clamped;
+  }
+}
+
 class HangulChoicePreviewEnabledNotifier extends Notifier<bool> {
   @override
   bool build() =>
@@ -420,6 +575,17 @@ class SoundEffectsEnabledNotifier extends Notifier<bool> {
   Future<void> setEnabled(bool enabled) async {
     await ref.read(settingsRepositoryProvider).setSoundEffectsEnabled(enabled);
     state = enabled;
+  }
+}
+
+class SoundEffectsVolumeNotifier extends Notifier<double> {
+  @override
+  double build() => ref.read(settingsRepositoryProvider).soundEffectsVolume;
+
+  Future<void> setVolume(double volume) async {
+    final clamped = volume.clamp(kElemSoundVolumeMin, kElemSoundVolumeMax);
+    await ref.read(settingsRepositoryProvider).setSoundEffectsVolume(clamped);
+    state = clamped;
   }
 }
 

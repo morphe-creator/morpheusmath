@@ -18,8 +18,8 @@ enum ElemTextScaleSide { left, right }
 
 /// 배율 단계와 저장 키.
 abstract final class ElemTextScale {
-  /// 0.85 ~ 1.6, 기본 1.0.
-  static const List<double> steps = [0.85, 1.0, 1.2, 1.4, 1.6];
+  /// 0.7 ~ 1.6, 기본 1.0. 0.7은 기본(1.0)보다 한 단계 더 줄일 수 있는 A− 하한.
+  static const List<double> steps = [0.7, 0.85, 1.0, 1.2, 1.4, 1.6];
   static const double normal = 1.0;
 
   static const String _prefix = 'elem_ui_v1';
@@ -278,7 +278,7 @@ class _ScaleGlyphButton extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final enabled = onPressed != null;
-    // 상한(1.6) · 하한(0.85)에 닿은 단추는 흐리게 보이고 눌리지 않는다.
+    // 상한(1.6) · 하한(0.7)에 닿은 단추는 흐리게 보이고 눌리지 않는다.
     final color = enabled ? EyChrome.ink : EyChrome.ink.withValues(alpha: 0.28);
     return Tooltip(
       message: tooltip,

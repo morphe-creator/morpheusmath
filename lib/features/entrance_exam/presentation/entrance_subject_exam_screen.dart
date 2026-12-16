@@ -12,7 +12,11 @@ import 'package:morpheusmath/features/staged_reading/data/staged_reading_placeme
 import 'package:morpheusmath/features/entrance_exam/domain/entrance_english_selection.dart';
 import 'package:morpheusmath/features/entrance_exam/domain/entrance_exam_models.dart';
 import 'package:morpheusmath/features/entrance_exam/domain/entrance_history_selection.dart';
+import 'package:morpheusmath/features/entrance_exam/domain/entrance_revised_course.dart';
+import 'package:morpheusmath/features/entrance_exam/presentation/entrance_revised_course_result.dart';
 import 'package:morpheusmath/features/entrance_exam/domain/entrance_korean_selection.dart';
+import 'package:morpheusmath/features/entrance_exam/domain/entrance_science_selection.dart';
+import 'package:morpheusmath/features/entrance_exam/domain/entrance_social_selection.dart';
 import 'package:morpheusmath/features/entrance_exam/domain/entrance_session_item.dart';
 import 'package:morpheusmath/features/entrance_exam/presentation/entrance_promotion_offer_screen.dart';
 import 'package:morpheusmath/features/entrance_exam/presentation/entrance_subject_result_screen.dart';
@@ -39,22 +43,22 @@ EntranceStartStep entranceResolvedStartStepFor({
 }) {
   return switch (subject) {
     EntranceSubject.korean => entranceKoreanResolvedStartStep(
-        stampedGrade: stampedGrade,
-        verdict: verdict,
-      ),
+      stampedGrade: stampedGrade,
+      verdict: verdict,
+    ),
     EntranceSubject.english => entranceEnglishResolvedStartStep(
-        stampedGrade: stampedGrade,
-        verdict: verdict,
-      ),
+      stampedGrade: stampedGrade,
+      verdict: verdict,
+    ),
     EntranceSubject.history => entranceHistoryResolvedStartStep(
-        stampedGrade: stampedGrade,
-        verdict: verdict,
-      ),
+      stampedGrade: stampedGrade,
+      verdict: verdict,
+    ),
     _ => EntranceStartStep(grade: stampedGrade),
   };
 }
 
-/// 국어·영어·역사 입학 진단·승급. 문항은 기존 은행·트리에서 그때그때 고른다.
+/// 국어·영어·역사·과학(중등) 입학 진단·승급. 문항은 기존 은행·트리에서 그때그때 고른다.
 class EntranceSubjectExamScreen extends ConsumerStatefulWidget {
   const EntranceSubjectExamScreen({
     super.key,
@@ -63,13 +67,15 @@ class EntranceSubjectExamScreen extends ConsumerStatefulWidget {
     required this.spec,
     this.isPromotion = false,
     this.promotionStep,
-  });
+    this.revisedCourse,
+  }) : assert(revisedCourse == null || !isPromotion);
 
   final EntranceSubject subject;
   final LearnerGradeChoice grade;
   final EntranceSubjectSpec spec;
   final bool isPromotion;
   final EntranceStartStep? promotionStep;
+  final EntranceRevisedCourse? revisedCourse;
 
   @override
   ConsumerState<EntranceSubjectExamScreen> createState() =>
@@ -91,8 +97,11 @@ class _EntranceSubjectExamScreenState
   Timer? _timer;
   DateTime? _deadline;
   int _seed = 0;
+  bool _finishing = false;
 
   String get _title {
+    final course = widget.revisedCourse;
+    if (course != null) return '${course.label} 선택 진단';
     final name = widget.subject.labelKo;
     return widget.isPromotion ? '$name 승급 테스트' : '$name 입학 진단';
   }
@@ -112,12 +121,14 @@ class _EntranceSubjectExamScreenState
   }
 
   Future<void> _prepare() async {
-    if (widget.isPromotion) {
+    if (widget.isPromotion || widget.revisedCourse != null) {
       await _startFresh();
       return;
     }
-    final progress =
-        ref.read(entranceExamControllerProvider).statusOf(widget.subject).progress;
+    final progress = ref
+        .read(entranceExamControllerProvider)
+        .statusOf(widget.subject)
+        .progress;
     if (progress != null &&
         progress.sessionItems.isNotEmpty &&
         !progress.isPromotion) {
@@ -152,8 +163,8 @@ class _EntranceSubjectExamScreenState
     final isPromo = widget.isPromotion;
     final targetGrade = isPromo
         ? (widget.promotionStep?.grade ??
-            entrancePromotionGradeFor(widget.subject, widget.grade) ??
-            widget.grade)
+              entrancePromotionGradeFor(widget.subject, widget.grade) ??
+              widget.grade)
         : widget.grade;
     final count = isPromo
         ? EntrancePromotion.questionCount
@@ -162,7 +173,7 @@ class _EntranceSubjectExamScreenState
     final areaCounts = band == null
         ? widget.spec.areaCounts
         : (entranceSpecFor(widget.subject, band)?.areaCounts ??
-            widget.spec.areaCounts);
+              widget.spec.areaCounts);
     final seed = DateTime.now().millisecondsSinceEpoch;
     final rng = Random(seed);
     List<EntranceSessionItem> items;
@@ -197,13 +208,16 @@ class _EntranceSubjectExamScreenState
       _loading = false;
       _error = null;
     });
-    await StagedReadingDiagnosticHistory.record(
-      ref.read(sharedPreferencesProvider),
-      [
-        for (final item in items)
-          if (item.area == EntranceArea.koreanNonfiction) item.levelId,
-      ],
-    );
+    if (widget.subject == EntranceSubject.korean) {
+      await StagedReadingDiagnosticHistory.record(
+        ref.read(sharedPreferencesProvider),
+        [
+          for (final item in items)
+            if (item.area == EntranceArea.koreanNonfiction) item.levelId,
+        ],
+      );
+    }
+    if (!mounted) return;
     _syncCurrentSelection();
     if (!isPromo) {
       await _persist();
@@ -218,6 +232,20 @@ class _EntranceSubjectExamScreenState
     required Map<EntranceArea, int> areaCounts,
     required Random random,
   }) {
+    final course = widget.revisedCourse;
+    if (course != null) {
+      return loadEntranceRevisedCoursePool(
+        DefaultAssetBundle.of(context),
+        course,
+        random: random,
+      ).then(
+        (pool) => selectEntranceRevisedCourseItems(
+          pool,
+          random: random,
+          count: questionCount,
+        ),
+      );
+    }
     final excludeStaged = widget.isPromotion
         ? const <String>{}
         : StagedReadingDiagnosticHistory.load(
@@ -225,25 +253,39 @@ class _EntranceSubjectExamScreenState
           );
     return switch (widget.subject) {
       EntranceSubject.korean => selectEntranceKoreanItems(
-          grade: grade,
-          questionCount: questionCount,
-          areaCounts: areaCounts,
-          random: random,
-          excludeStagedQuestionIds: excludeStaged,
-        ),
+        grade: grade,
+        questionCount: questionCount,
+        areaCounts: areaCounts,
+        random: random,
+        excludeStagedQuestionIds: excludeStaged,
+      ),
       EntranceSubject.english => selectEntranceEnglishItems(
+        grade: grade,
+        questionCount: questionCount,
+        areaCounts: areaCounts,
+        random: random,
+      ),
+      EntranceSubject.history => Future.value(
+        selectEntranceHistoryItems(
           grade: grade,
           questionCount: questionCount,
-          areaCounts: areaCounts,
           random: random,
         ),
-      EntranceSubject.history => Future.value(
-          selectEntranceHistoryItems(
-            grade: grade,
-            questionCount: questionCount,
-            random: random,
-          ),
+      ),
+      EntranceSubject.science => Future.value(
+        selectEntranceScienceItems(
+          grade: grade,
+          questionCount: questionCount,
+          random: random,
         ),
+      ),
+      EntranceSubject.social => Future.value(
+        selectEntranceSocialItems(
+          grade: grade,
+          questionCount: questionCount,
+          random: random,
+        ),
+      ),
       _ => Future.value(const []),
     };
   }
@@ -275,7 +317,9 @@ class _EntranceSubjectExamScreenState
     final item = _items[_index];
     final raw = _answers[_index];
     if (item.kind == EntranceItemKind.compose) {
-      _composeSelected = raw == null || raw.isEmpty ? <String>[] : raw.split('\u001f');
+      _composeSelected = raw == null || raw.isEmpty
+          ? <String>[]
+          : raw.split('\u001f');
       _pickedChoice = null;
     } else {
       _composeSelected = const [];
@@ -294,8 +338,10 @@ class _EntranceSubjectExamScreenState
   }
 
   Future<void> _persist() async {
-    if (widget.isPromotion) return;
-    await ref.read(entranceExamControllerProvider.notifier).saveProgress(
+    if (widget.isPromotion || widget.revisedCourse != null) return;
+    await ref
+        .read(entranceExamControllerProvider.notifier)
+        .saveProgress(
           widget.subject,
           nextIndex: _index.clamp(0, _items.length),
           answers: _answers,
@@ -320,7 +366,9 @@ class _EntranceSubjectExamScreenState
           ),
         ),
         content: Text(
-          widget.isPromotion
+          widget.revisedCourse != null
+              ? '선택 과목 진단은 중간 저장되지 않아요. 공통 진단 기록은 그대로예요.'
+              : widget.isPromotion
               ? '승급 테스트는 중간 저장되지 않아요. 지금 나가면 처음부터 다시 시작해요.'
               : '지금까지 푼 내용은 저장돼요. 다시 들어오면 이어서 풀 수 있어요.',
           style: const TextStyle(
@@ -336,7 +384,11 @@ class _EntranceSubjectExamScreenState
           FilledButton(
             key: const ValueKey('entrance-confirm-leave'),
             onPressed: () => Navigator.of(dialogContext).pop(true),
-            child: Text(widget.isPromotion ? '나가기' : '저장하고 나가기'),
+            child: Text(
+              widget.isPromotion || widget.revisedCourse != null
+                  ? '나가기'
+                  : '저장하고 나가기',
+            ),
           ),
         ],
       ),
@@ -386,33 +438,63 @@ class _EntranceSubjectExamScreenState
   }
 
   Future<void> _finish() async {
+    if (_finishing) return;
+    _finishing = true;
     _timer?.cancel();
     _commitCurrent();
+    final course = widget.revisedCourse;
+    if (course != null) {
+      final result = buildEntrancePaperResult(
+        items: _items,
+        answers: _answers,
+        startStep: EntranceStartStep(grade: widget.grade),
+      );
+      await Navigator.of(context).pushReplacement(
+        MaterialPageRoute<void>(
+          builder: (_) => RevisedCourseDiagnosticResultScreen(
+            course: course,
+            result: result,
+          ),
+        ),
+      );
+      return;
+    }
     if (widget.isPromotion) {
       final scored = buildEntrancePaperResult(
         items: _items,
         answers: _answers,
-        startStep: widget.promotionStep ??
+        startStep:
+            widget.promotionStep ??
             EntranceStartStep(
-              grade: entrancePromotionGradeFor(widget.subject, widget.grade) ??
+              grade:
+                  entrancePromotionGradeFor(widget.subject, widget.grade) ??
                   widget.grade,
             ),
       );
-      await ref
-          .read(entranceExamControllerProvider.notifier)
-          .applyPromotion(widget.subject, scored.score);
+      // A timeout leaves unattempted items out of feedback; it cannot award a promotion.
+      final completedAll = scored.itemScores.length == _items.length;
+      if (completedAll) {
+        await ref
+            .read(entranceExamControllerProvider.notifier)
+            .applyPromotion(widget.subject, scored.score);
+      }
       if (!mounted) return;
       final stored = ref
           .read(entranceExamControllerProvider)
           .statusOf(widget.subject)
           .result;
+      if (!completedAll) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          const SnackBar(content: Text('미응답 문항은 오답에 넣지 않았고, 승급은 적용하지 않았어요.')),
+        );
+      }
       await Navigator.of(context).pushReplacement(
         MaterialPageRoute<void>(
           builder: (_) => EntranceSubjectResultScreen(
             subject: widget.subject,
             result: stored ?? scored,
             grade: widget.grade,
-            promotionScore: scored.score,
+            promotionScore: completedAll ? scored.score : null,
           ),
         ),
       );
@@ -445,7 +527,8 @@ class _EntranceSubjectExamScreenState
       await _saveStagedReadingPlacement(result);
     }
     if (!mounted) return;
-    final canPromote = result.offersPromotion &&
+    final canPromote =
+        result.offersPromotion &&
         entrancePromotionGradeFor(widget.subject, widget.grade) != null;
     if (canPromote) {
       await Navigator.of(context).pushReplacement(
@@ -482,6 +565,11 @@ class _EntranceSubjectExamScreenState
   }
 
   String? _historyNote() {
+    if (widget.revisedCourse != null) return '선택한 과목의 학습 표본 · 공통 진단과 별도';
+    if (entranceBandFor(widget.grade) == EntranceBand.high) {
+      if (widget.subject == EntranceSubject.science) return '통합과학 1·2 공통 기초 진단';
+      if (widget.subject == EntranceSubject.social) return '통합사회 1·2 공통 기초 진단';
+    }
     if (widget.subject != EntranceSubject.history) return null;
     return entranceHistoryScopeFor(
       widget.promotionStep?.grade ?? widget.grade,
@@ -686,7 +774,9 @@ class _EntranceSubjectExamScreenState
                     const SizedBox(height: 8),
                   ],
                   if (item.kind == EntranceItemKind.compose &&
-                      (item.koreanGloss ?? item.question).trim().isNotEmpty) ...[
+                      (item.koreanGloss ?? item.question)
+                          .trim()
+                          .isNotEmpty) ...[
                     Container(
                       width: double.infinity,
                       padding: const EdgeInsets.all(12),
@@ -742,10 +832,10 @@ class _EntranceSubjectExamScreenState
             color: _feedbackCorrect != null && i == item.correctIndex
                 ? const Color(0x2634A853)
                 : _feedbackCorrect == false && _pickedChoice == i
-                    ? const Color(0x26D94B45)
-                    : _pickedChoice == i
-                        ? const Color(0x24B0703A)
-                        : const Color(0x10B0703A),
+                ? const Color(0x26D94B45)
+                : _pickedChoice == i
+                ? const Color(0x24B0703A)
+                : const Color(0x10B0703A),
             borderRadius: BorderRadius.circular(10),
             child: InkWell(
               borderRadius: BorderRadius.circular(10),
@@ -753,8 +843,10 @@ class _EntranceSubjectExamScreenState
                   ? () => setState(() => _pickedChoice = i)
                   : null,
               child: Padding(
-                padding:
-                    const EdgeInsets.symmetric(horizontal: 12, vertical: 12),
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 12,
+                  vertical: 12,
+                ),
                 child: Row(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
@@ -829,14 +921,16 @@ class _EntranceSubjectExamScreenState
                     for (var i = 0; i < used.length; i++)
                       ActionChip(
                         label: Text(used[i]),
-                        onPressed: _feedbackCorrect != null ? null : () {
-                          setState(() {
-                            _composeSelected = [
-                              ...used.sublist(0, i),
-                              ...used.sublist(i + 1),
-                            ];
-                          });
-                        },
+                        onPressed: _feedbackCorrect != null
+                            ? null
+                            : () {
+                                setState(() {
+                                  _composeSelected = [
+                                    ...used.sublist(0, i),
+                                    ...used.sublist(i + 1),
+                                  ];
+                                });
+                              },
                       ),
                   ],
                 ),
@@ -849,9 +943,11 @@ class _EntranceSubjectExamScreenState
             for (final word in remaining)
               ActionChip(
                 label: Text(word),
-                onPressed: _feedbackCorrect != null ? null : () {
-                  setState(() => _composeSelected = [...used, word]);
-                },
+                onPressed: _feedbackCorrect != null
+                    ? null
+                    : () {
+                        setState(() => _composeSelected = [...used, word]);
+                      },
               ),
           ],
         ),

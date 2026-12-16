@@ -371,7 +371,9 @@ class _DuelLobbyScreenState extends ConsumerState<DuelLobbyScreen> {
         !_busy && room.status == DuelRoomStatus.waiting && room.allInRoomReady;
 
     return DuelWaitingStage(
-      title: room.listTitle ?? '${room.subject.labelKo} · 친구 대결',
+      title:
+          room.listTitle ??
+          '${room.subject == HomeworkSubject.social ? '사회' : room.subject.labelKo} · 친구 대결',
       slots: slots,
       hostUid: room.hostUid,
       myUid: myUid,

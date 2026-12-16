@@ -15,7 +15,9 @@ import 'package:morpheusmath/features/science/presentation/widgets/titration_lab
 
 /// 중화 적정. 방울이 액면에 닿은 뒤, 빠른 반응을 천천히 보여 전도도가 꺾이는 자리를 본다.
 class TitrationLabScreen extends StatefulWidget {
-  const TitrationLabScreen({super.key});
+  const TitrationLabScreen({super.key, this.returnToLesson = false});
+
+  final bool returnToLesson;
 
   @override
   State<TitrationLabScreen> createState() => _TitrationLabScreenState();
@@ -228,8 +230,8 @@ class _TitrationLabScreenState extends State<TitrationLabScreen>
       return _run.dropPhase == TitrationDropPhase.falling
           ? '방울이 액면을 향해 떨어진다. 아직 반응은 시작되지 않았다.'
           : _run.dropPhase == TitrationDropPhase.reacting
-              ? '액면에 닿았다. ${_run.buretteFormula}이(가) ${_run.flaskFormula}과 만나는 빠른 반응을 천천히 본다.'
-              : '다음 방울을 기다린다. 반응이 끝난 뒤에 한 방울이 더 떨어진다.';
+          ? '액면에 닿았다. ${_run.buretteFormula}이(가) ${_run.flaskFormula}과 만나는 빠른 반응을 천천히 본다.'
+          : '다음 방울을 기다린다. 반응이 끝난 뒤에 한 방울이 더 떨어진다.';
     }
     return '비커와 뷰렛에 산·염기를 고른다. 반대 방향(비커↔뷰렛)으로도 실험할 수 있다.';
   }
@@ -272,18 +274,21 @@ class _TitrationLabScreenState extends State<TitrationLabScreen>
             style: AppTypography.appBarTitle(context),
           ),
           leading: IconButton(
-            icon: const Icon(Icons.arrow_back),
+            tooltip: widget.returnToLesson ? '수업으로 돌아가기' : null,
+            icon: Icon(widget.returnToLesson ? Icons.close : Icons.arrow_back),
             onPressed: () {
-              if (context.canPop()) {
+              if (widget.returnToLesson) {
+                Navigator.of(context).pop();
+              } else if (context.canPop()) {
                 context.pop();
               } else {
                 context.go(AppRoutes.scienceLab);
               }
             },
           ),
-          actions: const [
-            WalletStarAppBarAction(focus: StarKind.blue),
-          ],
+          actions: widget.returnToLesson
+              ? null
+              : const [WalletStarAppBarAction(focus: StarKind.blue)],
         ),
         body: SafeArea(
           child: Padding(
@@ -328,10 +333,7 @@ class _TitrationLabScreenState extends State<TitrationLabScreen>
   }
 
   Widget _scene() {
-    return TitrationLabScene(
-      run: _run,
-      particles: _particles,
-    );
+    return TitrationLabScene(run: _run, particles: _particles);
   }
 
   Widget _controls() {
@@ -353,11 +355,11 @@ class _TitrationLabScreenState extends State<TitrationLabScreen>
                   onTap: locked
                       ? null
                       : () => _setConfig(
-                            _run.config.copyWith(
-                              role: TitrationRole.acidFlask,
-                              acid: AcidKind.hcl,
-                            ),
+                          _run.config.copyWith(
+                            role: TitrationRole.acidFlask,
+                            acid: AcidKind.hcl,
                           ),
+                        ),
                 ),
                 _chip(
                   '아세트산',
@@ -365,11 +367,11 @@ class _TitrationLabScreenState extends State<TitrationLabScreen>
                   onTap: locked
                       ? null
                       : () => _setConfig(
-                            _run.config.copyWith(
-                              role: TitrationRole.acidFlask,
-                              acid: AcidKind.acetic,
-                            ),
+                          _run.config.copyWith(
+                            role: TitrationRole.acidFlask,
+                            acid: AcidKind.acetic,
                           ),
+                        ),
                 ),
                 _chip(
                   'NaOH',
@@ -377,11 +379,11 @@ class _TitrationLabScreenState extends State<TitrationLabScreen>
                   onTap: locked
                       ? null
                       : () => _setConfig(
-                            _run.config.copyWith(
-                              role: TitrationRole.baseFlask,
-                              base: BaseKind.naoh,
-                            ),
+                          _run.config.copyWith(
+                            role: TitrationRole.baseFlask,
+                            base: BaseKind.naoh,
                           ),
+                        ),
                 ),
                 _chip(
                   '암모니아',
@@ -389,11 +391,11 @@ class _TitrationLabScreenState extends State<TitrationLabScreen>
                   onTap: locked
                       ? null
                       : () => _setConfig(
-                            _run.config.copyWith(
-                              role: TitrationRole.baseFlask,
-                              base: BaseKind.ammonia,
-                            ),
+                          _run.config.copyWith(
+                            role: TitrationRole.baseFlask,
+                            base: BaseKind.ammonia,
                           ),
+                        ),
                 ),
               ],
             ),
@@ -409,8 +411,8 @@ class _TitrationLabScreenState extends State<TitrationLabScreen>
                         onTap: locked
                             ? null
                             : () => _setConfig(
-                                  _run.config.copyWith(base: BaseKind.naoh),
-                                ),
+                                _run.config.copyWith(base: BaseKind.naoh),
+                              ),
                       ),
                       _chip(
                         '암모니아',
@@ -418,8 +420,8 @@ class _TitrationLabScreenState extends State<TitrationLabScreen>
                         onTap: locked
                             ? null
                             : () => _setConfig(
-                                  _run.config.copyWith(base: BaseKind.ammonia),
-                                ),
+                                _run.config.copyWith(base: BaseKind.ammonia),
+                              ),
                       ),
                     ]
                   : [
@@ -429,8 +431,8 @@ class _TitrationLabScreenState extends State<TitrationLabScreen>
                         onTap: locked
                             ? null
                             : () => _setConfig(
-                                  _run.config.copyWith(acid: AcidKind.hcl),
-                                ),
+                                _run.config.copyWith(acid: AcidKind.hcl),
+                              ),
                       ),
                       _chip(
                         '아세트산',
@@ -438,8 +440,8 @@ class _TitrationLabScreenState extends State<TitrationLabScreen>
                         onTap: locked
                             ? null
                             : () => _setConfig(
-                                  _run.config.copyWith(acid: AcidKind.acetic),
-                                ),
+                                _run.config.copyWith(acid: AcidKind.acetic),
+                              ),
                       ),
                     ],
             ),
@@ -512,8 +514,7 @@ class _TitrationLabScreenState extends State<TitrationLabScreen>
                     TitrationRun.intervalMax,
                     locked
                         ? null
-                        : (v) =>
-                            _setConfig(_run.config.copyWith(intervalS: v)),
+                        : (v) => _setConfig(_run.config.copyWith(intervalS: v)),
                   ),
                 ],
               ),
@@ -529,10 +530,7 @@ class _TitrationLabScreenState extends State<TitrationLabScreen>
                 ),
                 const SizedBox(width: 8),
                 Expanded(
-                  child: LabOutlinedButton(
-                    label: '다시',
-                    onPressed: _reset,
-                  ),
+                  child: LabOutlinedButton(label: '다시', onPressed: _reset),
                 ),
               ],
             ),
@@ -545,11 +543,7 @@ class _TitrationLabScreenState extends State<TitrationLabScreen>
   }
 
   Widget _chipWrap({required List<Widget> children}) {
-    return Wrap(
-      spacing: 6,
-      runSpacing: 6,
-      children: children,
-    );
+    return Wrap(spacing: 6, runSpacing: 6, children: children);
   }
 
   Widget _chip(String label, {required bool selected, VoidCallback? onTap}) {
@@ -558,7 +552,7 @@ class _TitrationLabScreenState extends State<TitrationLabScreen>
       selected: selected,
       onSelected: onTap == null ? null : (_) => onTap(),
       showCheckmark: false,
-      selectedColor: LabChrome.teal,
+      selectedColor: LabChrome.tealFill,
       backgroundColor: LabChrome.navy.withValues(alpha: 0.55),
       labelStyle: TextStyle(
         color: selected ? LabChrome.creamSoft : LabChrome.cream,
@@ -567,7 +561,7 @@ class _TitrationLabScreenState extends State<TitrationLabScreen>
       ),
       side: BorderSide(
         color: selected
-            ? LabChrome.teal
+            ? LabChrome.tealFill
             : LabChrome.cream.withValues(alpha: 0.28),
       ),
     );

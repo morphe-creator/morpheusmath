@@ -114,12 +114,13 @@ _Mo _rndMono(Random r, (String, String) p, {int maxC = 5, int minC = 2, int maxE
 }
 
 /// 서로 다른 보기 만들기: 정답과 같거나 겹치는 오답은 버린다. 둘이 안 되면 null.
-List<String>? _wrongs(String ans, Iterable<String> cands, {int need = 2}) {
+List<String>? _wrongs(String ans, Iterable<String> cands, {int need = 4}) {
   final out = <String>[];
   for (final c in cands) {
     if (c != ans && !out.contains(c)) out.add(c);
   }
-  return out.length >= need ? out.take(need).toList() : null;
+  if (out.isEmpty) return null;
+  return out.take(need).toList();
 }
 
 // ═════════════════════════ 식의 계산 ═════════════════════════
@@ -153,7 +154,7 @@ final ElemTree _m2Exp1 = manuscriptTree(
             final w = _wrongs(ans, ['$l^{${m + n + k}}', '$l^{${m * n * k}}', '$l^{${(m + n) * k}}']);
             if (w == null) continue;
             final q = '$l^{$m} × ($l^{$n})^{$k}';
-            return choiceQ(r, '$q${_eul(q)} 간단히 하면?', ans, w,
+            return midChoiceQ(r, '$q${_eul(q)} 간단히 하면?', ans, w,
                 '($l^{$n})^{$k} = $l^{${n * k}}, 그다음 $l^{$m} × $l^{${n * k}} = $l^{${m + n * k}}');
           }
         default:
@@ -186,7 +187,7 @@ final ElemTree _m2Exp1 = manuscriptTree(
               : m == n
                   ? '똑같은 식으로 나누면 1이에요. 0이 아니에요.'
                   : '나누는 쪽의 지수가 더 커서 분모에 $l^{$d}이 남아요.';
-          return choiceQ(r, '$q${_eul(q)} 간단히 하면?', ans, _wrongs(ans, cands)!, '{$l^{$m}/$l^{$n}}에서 $why');
+          return midChoiceQ(r, '$q${_eul(q)} 간단히 하면?', ans, _wrongs(ans, cands)!, '{$l^{$m}/$l^{$n}}에서 $why');
         case 2:
           final (p1, p2) = _pick(r, _pairs);
           final p = rnd(r, 1, 4), q = rnd(r, 2, 4), n = rnd(r, 2, 4);
@@ -206,7 +207,7 @@ final ElemTree _m2Exp1 = manuscriptTree(
               _mono(midPow(c, n), {l: p}),
             ])!;
             final q = '(${_m(base)})^{$n}';
-            return choiceQ(r, '$q${_eul(q)} 간단히 하면?', ans, w,
+            return midChoiceQ(r, '$q${_eul(q)} 간단히 하면?', ans, w,
                 '계수도 $n제곱해요: ${eulReul(midMn(c))} $n번 곱하면 ${midMn(midPow(c, n))}, $l의 지수는 $p × $n = ${p * n}');
           }
           final (p1, p2) = _pick(r, _pairs);
@@ -220,7 +221,7 @@ final ElemTree _m2Exp1 = manuscriptTree(
             '{$top/${_vars({p2: q * n})}}',
           ])!;
           final qq = '({$top/$bot})^{$n}';
-          return choiceQ(r, '$qq${_eul(qq)} 간단히 하면?', ans, w, '분자와 분모를 각각 $n제곱해요.');
+          return midChoiceQ(r, '$qq${_eul(qq)} 간단히 하면?', ans, w, '분자와 분모를 각각 $n제곱해요.');
       }
     }),
   ],
@@ -246,7 +247,7 @@ final ElemTree _m2Exp2 = manuscriptTree(
             final w = _wrongs(ans, [_mono(-a.$1 * b.$1, _mul(a, b).$2), _mono(a.$1 * b.$1, prodE), _mono(a.$1 + b.$1, _mul(a, b).$2)]);
             if (w == null) continue;
             final q = '${_m(a)} × ${_pm(b)}';
-            return choiceQ(r, '$q${_eul(q)} 간단히 하면?', ans, w,
+            return midChoiceQ(r, '$q${_eul(q)} 간단히 하면?', ans, w,
                 '계수끼리: ${midMn(a.$1)} × ${_pa(b.$1)} = ${midMn(a.$1 * b.$1)}, 같은 문자끼리 지수를 더해요. → $ans');
           }
         case 1:
@@ -277,7 +278,7 @@ final ElemTree _m2Exp2 = manuscriptTree(
             ]);
             if (w == null) continue;
             final q = '(${_m(base)})^{$n} × ${_pm(b)}';
-            return choiceQ(r, '$q${_eul(q)} 간단히 하면?', ans, w,
+            return midChoiceQ(r, '$q${_eul(q)} 간단히 하면?', ans, w,
                 '먼저 거듭제곱: (${_m(base)})^{$n} = ${_m(pw)}, 그다음 계수끼리 · 문자끼리 곱해요. → $ans');
           }
       }
@@ -295,10 +296,12 @@ final ElemTree _m2Exp2 = manuscriptTree(
               _mono(q.$1, _mul(a, b).$2),
               _mono(-q.$1, q.$2),
               _mono(a.$1 - b.$1, q.$2),
+              _mono(2 * q.$1, q.$2),
+              '0',
             ]);
             if (w == null) continue;
             final qq = '${_m(a)} ÷ ${_pm(b)}';
-            return choiceQ(r, '$qq${_eul(qq)} 간단히 하면?', ans, w,
+            return midChoiceQ(r, '$qq${_eul(qq)} 간단히 하면?', ans, w,
                 b.$1 < 0
                     ? '분수로 고치고 분자와 분모의 부호를 함께 바꿔요: {${_m((-a.$1, a.$2))}/${_m((-b.$1, b.$2))}}. 계수끼리 나누고 같은 문자의 지수끼리 빼면 $ans'
                     : '분수로 고쳐요: {${_m(a)}/${_m(b)}}. 계수끼리 나누고 같은 문자의 지수끼리 빼면 $ans');
@@ -317,10 +320,10 @@ final ElemTree _m2Exp2 = manuscriptTree(
             final ans = _mono(cqq, qv);
             final dText = '{$nu/$den}${_vars(dv)}';
             final wrongC = ca * nu % den == 0 ? ca * nu ~/ den : -cqq;
-            final w = _wrongs(ans, [_mono(wrongC, qv), _mono(-cqq, qv), _mono(cqq, av)]);
+            final w = _wrongs(ans, [_mono(wrongC, qv), _mono(-cqq, qv), _mono(cqq, av), _mono(ca, qv), '0']);
             if (w == null) continue;
             final qq = '${_m(a)} ÷ $dText';
-            return choiceQ(r, '$qq${_eul(qq)} 간단히 하면?', ans, w,
+            return midChoiceQ(r, '$qq${_eul(qq)} 간단히 하면?', ans, w,
                 '나누는 식의 역수를 곱해요: ${_m(a)} × {$den/$nu${_vars(dv)}} = $ans');
           }
         case 2:
@@ -337,10 +340,12 @@ final ElemTree _m2Exp2 = manuscriptTree(
               _mono(-res.$1, res.$2),
               _mono(res.$1, {for (final k in [p.$1, p.$2]) k: ab.$2[k]! + cv[k]!}),
               _mono(ab.$1 * cc, res.$2),
+              _mono(2 * res.$1, res.$2),
+              '0',
             ]);
             if (w == null) continue;
             final qq = '${_m(a)} × ${_pm(b)} ÷ ${_pm((cc, cv))}';
-            return choiceQ(r, '$qq${_eul(qq)} 간단히 하면?', ans, w,
+            return midChoiceQ(r, '$qq${_eul(qq)} 간단히 하면?', ans, w,
                 '앞에서부터: ${_m(a)} × ${_pm(b)} = ${_m(ab)}, 이것을 ${_m((cc, cv))}${_ro(_m((cc, cv)))} 나누면 $ans');
           }
         default:
@@ -389,7 +394,7 @@ final ElemTree _m2Exp3 = manuscriptTree(
             final w = _wrongs(ans, [_lin2(a1 - a2, b1 + b2, 0, p.$1, p.$2), _lin2(a1 + a2, b1 - b2, 0, p.$1, p.$2), _lin2(a1 + a2, b1 + b2, 0, p.$1, p.$2)]);
             if (w == null) continue;
             final q = '(${_lin2(a1, b1, 0, p.$1, p.$2)}) − (${_lin2(a2, b2, 0, p.$1, p.$2)})';
-            return choiceQ(r, '$q${_eul(q)} 간단히 하면?', ans, w, '괄호 앞 −는 괄호 안 두 항의 부호를 모두 바꿔요. 동류항끼리 모으면 $ans');
+            return midChoiceQ(r, '$q${_eul(q)} 간단히 하면?', ans, w, '괄호 앞 −는 괄호 안 두 항의 부호를 모두 바꿔요. 동류항끼리 모으면 $ans');
           }
         case 2:
           final a = _nz(r, 6), b = _nz(r, 9), c = _nz(r, 9), d = _nz(r, 6), e = _nz(r, 9), f = _nz(r, 9);
@@ -412,7 +417,7 @@ final ElemTree _m2Exp3 = manuscriptTree(
             '{1/$l^{2}} ${m < 0 ? '−' : '+'} ${m.abs()}',
             _lin(k, m, l),
           ]..shuffle(r);
-          return choiceQ(r, '다음 중 $l에 대한 이차식인 것은?', ans, w.take(2),
+          return midChoiceQ(r, '다음 중 $l에 대한 이차식인 것은?', ans, w.take(4),
               '식을 정리했을 때 차수가 가장 큰 항이 $l^{2}이면 이차식이에요. 분모에 문자가 있으면 다항식이 아니에요.');
       }
     }),
@@ -431,7 +436,7 @@ final ElemTree _m2Exp3 = manuscriptTree(
             ]);
             if (w == null) continue;
             final q = '${_mono(k, {l1: 1})}(${_lin2(c1, c2, 0, l1, l2)})';
-            return choiceQ(r, '$q${_eul(q)} 전개하면?', ans, w,
+            return midChoiceQ(r, '$q${_eul(q)} 전개하면?', ans, w,
                 '${_mono(k, {l1: 1})}를 괄호 안의 두 항에 모두 곱해요: $ans');
           }
         case 1:
@@ -449,7 +454,7 @@ final ElemTree _m2Exp3 = manuscriptTree(
             final w = _wrongs(ans, [_poly([(q1, {l1: 1}), (-q2, {l2: 1})]), _poly([(-q1, {l1: 1}), (-q2, {l2: 1})]), _poly([(q1, {l1: 1}), (t2.$1, t2.$2)])]);
             if (w == null) continue;
             final qq = '(${_poly([t1, t2])}) ÷ ${_pm(m)}';
-            return choiceQ(r, '$qq${_eul(qq)} 간단히 하면?', ans, w,
+            return midChoiceQ(r, '$qq${_eul(qq)} 간단히 하면?', ans, w,
                 '각 항을 ${_m(m)}${_ro(_m(m))} 나눠요: ${_m(t1)} ÷ ${_pm(m)} = ${_m((q1, {l1: 1}))}, ${_m(t2)} ÷ ${_pm(m)} = ${_m((q2, {l2: 1}))}. 그래서 $ans');
           }
         default:
@@ -500,15 +505,15 @@ final ElemTree _m2ExpApplied = appliedTree(
       final t1 = _mul(q1, m), t2 = _mul(q2, m);
       if (i.isEven) {
         final ans = _poly([q1, q2]);
-        final w = _wrongs(ans, [_poly([q1, (-q2.$1, q2.$2)]), _poly([t1, t2]), _poly([(-q1.$1, q1.$2), q2])]);
+        final w = _wrongs(ans, [_poly([q1, (-q2.$1, q2.$2)]), _poly([t1, t2]), _poly([(-q1.$1, q1.$2), q2]), _poly([(-q1.$1, q1.$2), (-q2.$1, q2.$2)]), '0']);
         if (w == null) continue;
-        return choiceQ(r, '□ × ${_pm(m)} = ${_poly([t1, t2])}일 때, □에 알맞은 식은?', ans, w,
+        return midChoiceQ(r, '□ × ${_pm(m)} = ${_poly([t1, t2])}일 때, □에 알맞은 식은?', ans, w,
             '□ = (${_poly([t1, t2])}) ÷ ${_pm(m)} = $ans');
       }
       final ans = _poly([t1, t2]);
-      final w = _wrongs(ans, [_poly([t1, (-t2.$1, t2.$2)]), _poly([q1, q2]), _poly([(-t1.$1, t1.$2), t2])]);
+      final w = _wrongs(ans, [_poly([t1, (-t2.$1, t2.$2)]), _poly([q1, q2]), _poly([(-t1.$1, t1.$2), t2]), _poly([(-t1.$1, t1.$2), (-t2.$1, t2.$2)]), '0']);
       if (w == null) continue;
-      return choiceQ(r, '□ ÷ ${_pm(m)} = ${_poly([q1, q2])}일 때, □에 알맞은 식은?', ans, w,
+      return midChoiceQ(r, '□ ÷ ${_pm(m)} = ${_poly([q1, q2])}일 때, □에 알맞은 식은?', ans, w,
           '□ = (${_poly([q1, q2])}) × ${_pm(m)} = $ans');
     }
   },
@@ -532,9 +537,9 @@ final ElemTree _m2ExpApplied = appliedTree(
           final h = (rnd(r, 2, 6), {l1: rnd(r, 0, 2), l2: rnd(r, 1, 2)});
           final s = _mul(wv, h);
           final ans = _m(h);
-          final w = _wrongs(ans, [_mono(h.$1, _mul(s, wv).$2), _mono(s.$1 - wv.$1, h.$2), _m(s)]);
+          final w = _wrongs(ans, [_mono(h.$1, _mul(s, wv).$2), _mono(s.$1 - wv.$1, h.$2), _m(s), _mono(2 * h.$1, h.$2), '0']);
           if (w == null) continue;
-          return choiceQ(r, '넓이가 ${_m(s)}인 직사각형의 가로의 길이가 ${_m(wv)}일 때, 세로의 길이는?', ans, w,
+          return midChoiceQ(r, '넓이가 ${_m(s)}인 직사각형의 가로의 길이가 ${_m(wv)}일 때, 세로의 길이는?', ans, w,
               '세로 = 넓이 ÷ 가로 = ${_m(s)} ÷ ${_m(wv)} = $ans');
         case 1:
           // 삼각형: 높이 = 넓이 × 2 ÷ 밑변
@@ -543,9 +548,9 @@ final ElemTree _m2ExpApplied = appliedTree(
           final prod = _mul(b, h);
           final s = (prod.$1 ~/ 2, prod.$2);
           final ans = _m(h);
-          final w = _wrongs(ans, [_mono(h.$1 ~/ 2, h.$2), _mono(h.$1 * 2, h.$2), _mono(h.$1, _mul(s, b).$2)]);
+          final w = _wrongs(ans, [_mono(h.$1 ~/ 2, h.$2), _mono(h.$1 * 2, h.$2), _mono(h.$1, _mul(s, b).$2), _m(s), '0']);
           if (w == null) continue;
-          return choiceQ(r, '밑변의 길이가 ${_m(b)}이고 넓이가 ${_m(s)}인 삼각형의 높이는?', ans, w,
+          return midChoiceQ(r, '밑변의 길이가 ${_m(b)}이고 넓이가 ${_m(s)}인 삼각형의 높이는?', ans, w,
               '넓이 = {1/2} × 밑변 × 높이이니까 높이 = ${_m(s)} × 2 ÷ ${_m(b)} = $ans');
         default:
           // 직육면체: 높이 = 부피 ÷ (가로 × 세로)
@@ -554,9 +559,9 @@ final ElemTree _m2ExpApplied = appliedTree(
           final h = (rnd(r, 2, 5), {l1: rnd(r, 0, 2), l2: rnd(r, 1, 2)});
           final v = _mul(_mul(a, b), h);
           final ans = _m(h);
-          final w = _wrongs(ans, [_mono(h.$1, _mul(v, a).$2), _m(_mul(a, h)), _mono(v.$1 ~/ a.$1, _mul(b, h).$2)]);
+          final w = _wrongs(ans, [_mono(h.$1, _mul(v, a).$2), _m(_mul(a, h)), _mono(v.$1 ~/ a.$1, _mul(b, h).$2), _mono(2 * h.$1, h.$2), '0']);
           if (w == null) continue;
-          return choiceQ(r, '밑면의 가로의 길이가 ${_m(a)}, 세로의 길이가 ${_m(b)}이고 부피가 ${_m(v)}인 직육면체의 높이는?', ans, w,
+          return midChoiceQ(r, '밑면의 가로의 길이가 ${_m(a)}, 세로의 길이가 ${_m(b)}이고 부피가 ${_m(v)}인 직육면체의 높이는?', ans, w,
               '높이 = 부피 ÷ (가로 × 세로) = ${_m(v)} ÷ ${_m(_mul(a, b))} = $ans');
       }
     }
@@ -600,8 +605,11 @@ String _solvedOp(int a, String op) => a > 0 ? op : _flip[op]!;
 String _sol(String op, num k) => 'x $op ${k is int ? midMn(k) : elemDec(k)}';
 
 /// `x ≥ k` 꼴 해를 나타낸 수직선(눈금 k − 4 ~ k + 4).
-ElemIneqLineFigure _ineqFigure(String sol, int k) {
-  final op = sol.split(' ')[1];
+ElemIneqLineFigure _ineqFigure(String sol, [int? fallbackK]) {
+  final parts = sol.split(' ');
+  final op = parts[1];
+  final parsed = int.tryParse(parts.last.replaceAll('−', '-').replaceAll(' ', ''));
+  final k = parsed ?? fallbackK!;
   final right = op == '>' || op == '≥';
   final closed = op == '≥' || op == '≤';
   return ElemIneqLineFigure(
@@ -616,7 +624,7 @@ ElemIneqLineFigure _ineqFigure(String sol, int k) {
 
 /// 해 고르기 보기: 정답 하나와 방향·경계를 틀린 것.
 List<String> _solWrongs(String op, int k, {int? alt}) {
-  final c = <String>[_sol(_flip[op]!, k), _sol(op, alt ?? -k), _sol(op.length == 1 && (op == '<' || op == '>') ? (op == '<' ? '≤' : '≥') : (op == '≤' ? '<' : '>'), k)];
+  final c = <String>[_sol(_flip[op]!, k), _sol(op, alt ?? -k), _sol(op.length == 1 && (op == '<' || op == '>') ? (op == '<' ? '≤' : '≥') : (op == '≤' ? '<' : '>'), k), _sol(op, k + 1), _sol(_flip[op]!, alt ?? (k == 0 ? 1 : -k))];
   return _wrongs(_sol(op, k), c)!;
 }
 
@@ -646,19 +654,19 @@ final ElemTree _m2Ineq1 = manuscriptTree(
           final n = rnd(r, 2, 20), k = rnd(r, 2, 9), c = rnd(r, 1, 9);
           switch ((i ~/ 3) % 5) {
             case 0:
-              return choiceQ(r, '「x는 $n보다 크지 않다」를 부등식으로 나타내면?', 'x ≤ $n', ['x < $n', 'x ≥ $n'],
+              return midChoiceQ(r, '「x는 $n보다 크지 않다」를 부등식으로 나타내면?', 'x ≤ $n', ['x < $n', 'x ≥ $n'],
                   '크지 않다 = 작거나 같다. 그래서 x ≤ $n');
             case 1:
-              return choiceQ(r, '「x의 $k배는 $n 이상이다」를 부등식으로 나타내면?', '${k}x ≥ $n', ['${k}x > $n', '${k}x ≤ $n'],
+              return midChoiceQ(r, '「x의 $k배는 $n 이상이다」를 부등식으로 나타내면?', '${k}x ≥ $n', ['${k}x > $n', '${k}x ≤ $n'],
                   '이상은 같은 것도 포함해요. ${k}x ≥ $n');
             case 2:
-              return choiceQ(r, '「x에 ${eulReul(c)} 더한 수는 $n 미만이다」를 부등식으로 나타내면?', 'x + $c < $n', ['x + $c ≤ $n', 'x + $c > $n'],
+              return midChoiceQ(r, '「x에 ${eulReul(c)} 더한 수는 $n 미만이다」를 부등식으로 나타내면?', 'x + $c < $n', ['x + $c ≤ $n', 'x + $c > $n'],
                   '미만은 같은 것을 포함하지 않아요. x + $c < $n');
             case 3:
-              return choiceQ(r, '「x에서 ${eulReul(c)} 뺀 수는 $n 초과이다」를 부등식으로 나타내면?', 'x − $c > $n', ['x − $c ≥ $n', 'x − $c < $n'],
+              return midChoiceQ(r, '「x에서 ${eulReul(c)} 뺀 수는 $n 초과이다」를 부등식으로 나타내면?', 'x − $c > $n', ['x − $c ≥ $n', 'x − $c < $n'],
                   '초과는 같은 것을 포함하지 않아요. x − $c > $n');
             default:
-              return choiceQ(r, '「x의 $k배에서 ${eulReul(c)} 뺀 수는 $n보다 작지 않다」를 부등식으로 나타내면?', '${k}x − $c ≥ $n',
+              return midChoiceQ(r, '「x의 $k배에서 ${eulReul(c)} 뺀 수는 $n보다 작지 않다」를 부등식으로 나타내면?', '${k}x − $c ≥ $n',
                   ['${k}x − $c > $n', '${k}x − $c ≤ $n'], '작지 않다 = 크거나 같다. ${k}x − $c ≥ $n');
           }
         case 1:
@@ -685,7 +693,7 @@ final ElemTree _m2Ineq1 = manuscriptTree(
             final ans = ineq(true);
             final w = [ineq(false), ineq(false)];
             final vs = midMn(v);
-            return choiceQ(r, '다음 중 x = $vs${_ga(vs)} 해인 부등식은?', ans, w,
+            return midChoiceQ(r, '다음 중 x = $vs${_ga(vs)} 해인 부등식은?', ans, w,
                 'x에 $vs${_eul(vs)} 넣어 참이 되는 것을 찾아요. $ans에서 좌변은 ${midMn(_evalLin(ans, v))}');
           }
         default:
@@ -728,7 +736,14 @@ final ElemTree _m2Ineq1 = manuscriptTree(
               }
             }
             final ans = stmt(true);
-            return choiceQ(r, 'a < b일 때, 다음 중 옳은 것은?', ans, [stmt(false), stmt(false)],
+            final wr = <String>[];
+            var guard = 0;
+            while (wr.length < 4 && guard++ < 60) {
+              final s = stmt(false);
+              if (s != ans && !wr.contains(s)) wr.add(s);
+            }
+            if (wr.length < 4) continue;
+            return midChoiceQ(r, 'a < b일 때, 다음 중 옳은 것은?', ans, wr,
                 '양변에 음수를 곱할 때만 부등호 방향이 바뀌어요. 옳은 것은 $ans');
           }
         default:
@@ -740,7 +755,7 @@ final ElemTree _m2Ineq1 = manuscriptTree(
             final ans = '$e $op2 ${midMn(ev)}';
             final w = _wrongs(ans, ['$e ${_flip[op2]} ${midMn(ev)}', '$e $op2 ${midMn(k * v)}', '$e $op2 ${midMn(v + c)}']);
             if (w == null) continue;
-            return choiceQ(r, 'x $op ${midMn(v)}일 때, $e의 값의 범위는?', ans, w,
+            return midChoiceQ(r, 'x $op ${midMn(v)}일 때, $e의 값의 범위는?', ans, w,
                 '양변에 ${eulReul(midMn(k))} 곱하고 ${eulReul(midMn(c))} 더해요. ${k > 0 ? '양수를 곱하면 부등호 방향은 그대로예요.' : '음수를 곱하면 부등호 방향이 바뀌어요.'} → $ans');
           }
       }
@@ -771,7 +786,7 @@ final ElemTree _m2Ineq2 = manuscriptTree(
           final a = _nz(r, 6), b = rnd(r, -9, 9), k = rnd(r, -6, 6), op = _pick(r, _ops);
           final c = a * k + b;
           final so = _solvedOp(a, op);
-          return choiceQ(r, '부등식 ${_lin(a, b)} $op ${midMn(c)}의 해는?', _sol(so, k), _solWrongs(so, k, alt: k == 0 ? 1 : null),
+          return midChoiceQ(r, '부등식 ${_lin(a, b)} $op ${midMn(c)}의 해는?', _sol(so, k), _solWrongs(so, k, alt: k == 0 ? 1 : null),
               '${b == 0 ? '' : '${midMn(b)}${_eul(midMn(b))} 이항하면 ${_lin(a, 0)} $op ${midMn(c - b)}. '}${_whySolve(a, op)} → ${_sol(so, k)}');
         case 1:
           while (true) {
@@ -780,7 +795,7 @@ final ElemTree _m2Ineq2 = manuscriptTree(
             final d = b + (a - cc) * k;
             if (d.abs() > 30) continue;
             final so = _solvedOp(a - cc, op);
-            return choiceQ(r, '부등식 ${_lin(a, b)} $op ${_lin(cc, d)}의 해는?', _sol(so, k), _solWrongs(so, k, alt: k == 0 ? -1 : null),
+            return midChoiceQ(r, '부등식 ${_lin(a, b)} $op ${_lin(cc, d)}의 해는?', _sol(so, k), _solWrongs(so, k, alt: k == 0 ? -1 : null),
                 'x항은 왼쪽, 수는 오른쪽으로 이항: ${_lin(a - cc, 0)} $op ${midMn(d - b)}. ${_whySolve(a - cc, op)} → ${_sol(so, k)}');
           }
         default:
@@ -791,15 +806,16 @@ final ElemTree _m2Ineq2 = manuscriptTree(
           if ((i ~/ 3).isEven) {
             // 해를 보고 맞는 그림 고르기(그림 객관식).
             final ans = _sol(so, k);
-            final w = [for (final o in _ops) _sol(o, k)]..remove(ans);
+            final shifted = _sol(so, k == 0 ? 1 : -k);
+            final w = [for (final o in _ops) _sol(o, k), shifted]..remove(ans);
             w.shuffle(r);
-            return figureChoiceQ(r, '부등식 ${_lin(a, b)} $op ${midMn(c)}의 해를 수직선 위에 바르게 나타낸 것은?', ans, w.take(2),
+            return midFigureChoiceQ(r, '부등식 ${_lin(a, b)} $op ${midMn(c)}의 해를 수직선 위에 바르게 나타낸 것은?', ans, w.take(4),
                 (t) => _ineqFigure(t, k), '해는 $ans. $why');
           }
           // 그림을 보고 해 고르기: 수직선이 나타내는 해를 갖는 부등식을 고른다.
           final ans = '${_lin(a, b)} $op ${midMn(c)}';
-          final w = [for (final o in _ops) if (o != op) '${_lin(a, b)} $o ${midMn(c)}']..shuffle(r);
-          return choiceQ(r, '다음 중 해를 수직선 위에 나타낸 것이 그림과 같은 부등식은?', ans, w.take(2),
+          final w = [for (final o in _ops) if (o != op) '${_lin(a, b)} $o ${midMn(c)}', '${_lin(a, b)} $op ${midMn(c + (c == 0 ? 1 : -c))}']..shuffle(r);
+          return midChoiceQ(r, '다음 중 해를 수직선 위에 나타낸 것이 그림과 같은 부등식은?', ans, w,
               '그림의 해는 ${_sol(so, k)}. ${a < 0 ? 'x의 계수가 음수라서 ${midMn(a)}${_ro(midMn(a))} 나누면 부등호 방향이 바뀌어요. ' : ''}$why',
               figure: _ineqFigure(_sol(so, k), k));
       }
@@ -815,7 +831,7 @@ final ElemTree _m2Ineq2 = manuscriptTree(
             if (d.abs() > 40) continue;
             final so = _solvedOp(coef, op);
             final rhs = cc == 0 ? midMn(d) : _lin(cc, d);
-            return choiceQ(r, '부등식 ${midMn(m)}(${_lin(a, b)}) $op $rhs의 해는?', _sol(so, k), _solWrongs(so, k, alt: k == 0 ? 2 : null),
+            return midChoiceQ(r, '부등식 ${midMn(m)}(${_lin(a, b)}) $op $rhs의 해는?', _sol(so, k), _solWrongs(so, k, alt: k == 0 ? 2 : null),
                 '괄호를 풀면 ${_lin(m * a, m * b)} $op $rhs. 정리하면 ${_lin(coef, 0)} $op ${midMn(d - m * b)}. ${_whySolve(coef, op)} → ${_sol(so, k)}');
           }
         case 1:
@@ -832,7 +848,7 @@ final ElemTree _m2Ineq2 = manuscriptTree(
               final d = b + t * co;
               final so = _solvedOp(co, op);
               String side(int den, int cst) => cst == 0 ? '{x/$den}' : '{x/$den} ${cst < 0 ? '−' : '+'} ${cst.abs()}';
-              return choiceQ(r, '부등식 ${side(p, b)} $op ${side(q, d)}의 해는?', _sol(so, k), _solWrongs(so, k),
+              return midChoiceQ(r, '부등식 ${side(p, b)} $op ${side(q, d)}의 해는?', _sol(so, k), _solWrongs(so, k),
                   '양변에 $l을 곱하면 ${_lin(l ~/ p, l * b)} $op ${_lin(l ~/ q, l * d)}. 정리하면 ${_lin(co, 0)} $op ${midMn(l * (d - b))} → ${_sol(so, k)}');
             }
             // 소수 계수: (A x + B)/10 op (C x + D)/10
@@ -841,7 +857,7 @@ final ElemTree _m2Ineq2 = manuscriptTree(
             final dd = bb + (aa - cc) * k;
             if (dd.abs() > 40) continue;
             final so = _solvedOp(aa - cc, op);
-            return choiceQ(r, '부등식 ${_decLin(aa, bb)} $op ${_decLin(cc, dd)}의 해는?', _sol(so, k), _solWrongs(so, k, alt: k == 0 ? 3 : null),
+            return midChoiceQ(r, '부등식 ${_decLin(aa, bb)} $op ${_decLin(cc, dd)}의 해는?', _sol(so, k), _solWrongs(so, k, alt: k == 0 ? 3 : null),
                 '양변에 10을 곱하면 ${_lin(aa, bb)} $op ${_lin(cc, dd)}. 정리하면 ${_lin(aa - cc, 0)} $op ${midMn(dd - bb)} → ${_sol(so, k)}');
           }
         default:
@@ -925,8 +941,8 @@ final ElemTree _m2Ineq3 = manuscriptTree(
           final kind = (i ~/ 3) % 3;
           final (word, op) = [('이하', '≤'), ('미만', '<'), ('이상', '≥')][kind];
           final ans = '${p}x + $b $op $m';
-          final w = [for (final o in _ops) if (o != op) '${p}x + $b $o $m']..shuffle(r);
-          return choiceQ(r, '한 개에 $p원인 사탕 x개와 $b원짜리 상자 하나의 값이 $m원 $word예요. 이것을 부등식으로 나타내면?', ans, w.take(2),
+          final w = [for (final o in _ops) if (o != op) '${p}x + $b $o $m', '$m $op ${p}x + $b']..shuffle(r);
+          return midChoiceQ(r, '한 개에 $p원인 사탕 x개와 $b원짜리 상자 하나의 값이 $m원 $word예요. 이것을 부등식으로 나타내면?', ans, w,
               '${word == '이하' ? '이하는' : '$word은'} ${{'≤': '「작거나 같다」', '<': '「작다」', '≥': '「크거나 같다」'}[op]}로 나타내요. 사탕 값 ${p}x에 상자 값 $b을 더해요.');
       }
     }),
@@ -995,7 +1011,7 @@ final ElemTree _m2IneqApplied = appliedTree(
   speed: (r, i) {
     final a = _nz(r, 6, lo: 2), k = rnd(r, -6, 6), op = _pick(r, _ops);
     final so = _solvedOp(a, op);
-    return choiceQ(r, '부등식 ${_lin(a, 0)} $op ${midMn(a * k)}의 해는?', _sol(so, k), [_sol(_flip[so]!, k), _sol(so, -k == k ? k + 1 : -k)],
+    return midChoiceQ(r, '부등식 ${_lin(a, 0)} $op ${midMn(a * k)}의 해는?', _sol(so, k), [_sol(_flip[so]!, k), _sol(so, -k == k ? k + 1 : -k)],
         _whySolve(a, op));
   },
   speedSeconds: 8,

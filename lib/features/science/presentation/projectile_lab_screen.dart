@@ -217,7 +217,7 @@ class _ProjectileLabScreenState extends State<ProjectileLabScreen>
   Widget _tabChip(String label, _DoneTab tab) {
     final on = _doneTab == tab;
     return Material(
-      color: on ? LabChrome.teal : Colors.transparent,
+      color: on ? LabChrome.tealFill : Colors.transparent,
       borderRadius: BorderRadius.circular(8),
       child: InkWell(
         onTap: () => setState(() => _doneTab = tab),
@@ -280,7 +280,7 @@ class _ProjectileLabScreenState extends State<ProjectileLabScreen>
                 }),
                 backgroundColor: WidgetStateProperty.resolveWith((s) {
                   return s.contains(WidgetState.selected)
-                      ? LabChrome.teal
+                      ? LabChrome.tealFill
                       : LabChrome.navy.withValues(alpha: 0.55);
                 }),
               ),

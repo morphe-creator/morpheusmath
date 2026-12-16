@@ -668,7 +668,7 @@ void main() {
     expect(find.byKey(const ValueKey('social-unit-INT1-01')), findsOneWidget);
     expect(find.text('통합적 관점'), findsWidgets);
     expect(find.byKey(const ValueKey('social-tree-buy')), findsOneWidget);
-    expect(find.text('트리자유이용권'), findsOneWidget);
+    expect(find.text('학습 자유이용권'), findsOneWidget);
 
     await tester.tap(find.byKey(const ValueKey('social-unit-INT1-01')));
     await tester.pump();

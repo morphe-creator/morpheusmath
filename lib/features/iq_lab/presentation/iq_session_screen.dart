@@ -61,6 +61,9 @@ class _IqSessionScreenState extends State<IqSessionScreen> {
 
   void _pick(int choice) {
     _session.answer(_index, choice);
+    if (_index + 1 == _session.length) {
+      IqItemBank.extendAdaptiveSession(_session);
+    }
     if (_index + 1 < _session.length) {
       setState(() => _index++);
       return;

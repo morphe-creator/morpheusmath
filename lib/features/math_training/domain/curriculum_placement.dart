@@ -5,6 +5,11 @@ import 'package:morpheusmath/features/math_training/data/skill_levels.dart';
 ///
 /// 2022 개정 교육과정 기준의 **대략적** 대응입니다.
 /// 학교·출판사 교과서 단원 번호는 다를 수 있어 안내 문구로 씁니다.
+///
+/// 2022 개정 고등 수학 편제(2026-12-11 정리):
+/// - 공통수학1: 다항식 · 방정식과 부등식(복소수 포함) · 경우의 수(합·곱의 법칙, 순열과 조합) · 행렬(덧셈 · 뺄셈 · 실수배 · 곱셈)
+/// - 공통수학2: 도형의 방정식 · 집합과 명제 · 함수와 그래프(함수, 유리함수와 무리함수)
+/// - 대수: 지수함수와 로그함수 · 삼각함수 · 수열 / 미적분Ⅰ · 미적분Ⅱ · 확률과 통계는 각 과목명으로 쓴다.
 class CurriculumPlacement {
   const CurriculumPlacement({
     required this.course,
@@ -66,13 +71,12 @@ CurriculumPlacement? curriculumPlacementFor(String levelId) {
 // ── 명시 매핑 (신규·예외) ────────────────────────────────────
 
 const _explicit = <String, CurriculumPlacement>{
-  // 행렬 연립은 현행 공통수학의 기본 방정식 단원으로 일괄 표시하지 않고,
-  // 구 교육과정·일부 내신에서 다루는 확장 유형임을 학습 화면에 알린다.
+  // 행렬은 2022 개정 공통수학1 4단원으로 돌아왔지만 연산(덧셈 · 뺄셈 · 실수배 · 곱셈)까지만 다룬다.
+  // 역행렬로 연립방정식을 푸는 유형은 범위 밖 심화임을 학습 화면에 알린다.
   'H-EQ-04': CurriculumPlacement(
-    course: '구 교육과정 · 일부 내신',
-    unit: '행렬을 이용한 연립방정식',
-    note: '2022 개정 공통수학의 기본 필수 유형과는 범위가 다를 수 있어.',
-    legacyCourse: '2015 개정 수학의 행렬 관련 내용',
+    course: '공통수학1 · 교육과정 밖 심화',
+    unit: '행렬 · 행렬로 푸는 연립방정식',
+    note: '2022 개정 공통수학1 행렬은 덧셈 · 뺄셈 · 실수배 · 곱셈(2 × 2 이하)까지 다뤄요. 역행렬로 연립방정식을 푸는 건 범위 밖 심화예요.',
   ),
   // 삼각 빈출 보강
   'H-GEO-67': CurriculumPlacement(
@@ -93,7 +97,7 @@ const _explicit = <String, CurriculumPlacement>{
     note: '모의·내신 초빈출 유형.',
   ),
   'H-GEO-70': CurriculumPlacement(
-    course: '공통수학1 · 대수',
+    course: '대수',
     unit: '삼각함수',
     topic: '삼각함수 부등식',
   ),
@@ -118,9 +122,9 @@ const _explicit = <String, CurriculumPlacement>{
     topic: '현의 방정식',
   ),
   // 수열
-  'SEQ-26': CurriculumPlacement(course: '공통수학1 · 대수', unit: '수열', topic: '점화식'),
+  'SEQ-26': CurriculumPlacement(course: '대수', unit: '수열', topic: '점화식'),
   'SEQ-27': CurriculumPlacement(
-    course: '공통수학1 · 대수',
+    course: '대수',
     unit: '수열',
     topic: '수학적 귀납법',
   ),
@@ -131,6 +135,13 @@ const _explicit = <String, CurriculumPlacement>{
 int? _idNum(String id, String prefix) {
   if (!id.startsWith(prefix)) return null;
   return int.tryParse(id.substring(prefix.length));
+}
+
+/// `H-EQ-04-H3`처럼 뒤에 꼬리가 붙어도 앞 번호만 읽는다. 없으면 0.
+int _leadNum(String id, String prefix) {
+  if (!id.startsWith(prefix)) return 0;
+  final m = RegExp(r'^\d+').firstMatch(id.substring(prefix.length));
+  return m == null ? 0 : int.parse(m.group(0)!);
 }
 
 bool _idNumIn(String id, String prefix, int lo, int hi) {
@@ -451,9 +462,10 @@ CurriculumPlacement? _fromPrefix(String id) {
         (n >= 61 && n <= 65) ||
         (n >= 67 && n <= 70)) {
       return CurriculumPlacement(
-        course: '공통수학1 · 대수',
+        course: '대수',
         unit: '삼각함수',
         topic: _hGeoTrigTopic(n),
+        legacyCourse: '수학Ⅰ',
       );
     }
     // 도형의 방정식
@@ -518,67 +530,115 @@ CurriculumPlacement? _fromPrefix(String id) {
     final n = int.tryParse(id.substring(5)) ?? 0;
     if (n >= 23 && n <= 30) {
       return const CurriculumPlacement(
-        course: '공통수학1',
+        course: '공통수학2',
         unit: '함수와 그래프',
         topic: '함수의 개념 · 합성 · 역함수',
       );
     }
     if (n == 1 || n == 2 || n == 47 || n == 48) {
       return const CurriculumPlacement(
-        course: '공통수학1',
-        unit: '유리함수 · 무리함수',
+        course: '공통수학2',
+        unit: '함수와 그래프 · 유리함수와 무리함수',
         topic: '유리식',
       );
     }
     if ((n >= 3 && n <= 11) || n == 49 || n == 50 || n == 51) {
       return const CurriculumPlacement(
-        course: '공통수학1',
-        unit: '유리함수 · 무리함수',
+        course: '공통수학2',
+        unit: '함수와 그래프 · 유리함수와 무리함수',
         topic: '유리함수',
       );
     }
     if (n >= 12 && n <= 22) {
       return const CurriculumPlacement(
-        course: '공통수학1',
-        unit: '유리함수 · 무리함수',
+        course: '공통수학2',
+        unit: '함수와 그래프 · 유리함수와 무리함수',
         topic: '무리함수',
       );
     }
     if (n >= 31) {
       return const CurriculumPlacement(
-        course: '공통수학1 · 대수',
+        course: '대수',
         unit: '지수함수와 로그함수',
+        legacyCourse: '수학Ⅰ',
       );
     }
   }
 
   // 방정식
   if (id.startsWith('H-EQ-')) {
-    return const CurriculumPlacement(
-      course: '공통수학1 · 대수',
+    final n = _leadNum(id, 'H-EQ-');
+    if (n == 16) {
+      return const CurriculumPlacement(
+        course: '공통수학1',
+        unit: '다항식',
+        topic: '나머지정리 · 조립제법',
+      );
+    }
+    if (n == 3) {
+      return const CurriculumPlacement(
+        course: '교육과정 밖 심화',
+        unit: '방정식과 부등식 · 부등식의 영역',
+        note: '부등식의 영역은 2022 개정 공통수학1 · 2에서 다루지 않아요. 연립부등식 · 이차부등식을 익힌 뒤 보는 심화예요.',
+      );
+    }
+    if (n >= 11 && n <= 13) {
+      return const CurriculumPlacement(
+        course: '공통수학1 · 교육과정 밖 심화',
+        unit: '방정식과 부등식',
+        topic: '분수부등식',
+        note: '분수부등식은 2022 개정 공통수학1 성취기준에 없어요. 이차부등식을 응용하는 심화로 다뤄요.',
+      );
+    }
+    final topic = switch (n) {
+      18 || 19 => '복소수와 이차방정식',
+      20 || 21 || 22 => '이차방정식과 이차함수',
+      _ => '여러 가지 방정식과 부등식',
+    };
+    return CurriculumPlacement(
+      course: '공통수학1',
       unit: '방정식과 부등식',
-      note: '일부 유형은 고1 심화·내신 확장입니다.',
+      topic: topic,
+      note: n == 22 ? '이차함수의 최대 · 최소는 제한된 범위에서만 다뤄요.' : null,
     );
   }
 
   // 다항식
   if (id.startsWith('H-POLY-')) {
-    return const CurriculumPlacement(course: '공통수학1', unit: '다항식');
+    return const CurriculumPlacement(course: '공통수학1', unit: '다항식', legacyCourse: '수학(상)');
   }
 
-  // 복소·행렬 (과정 변천 안내)
+  // 복소수: 공통수학1 2단원 방정식과 부등식의 첫 중단원(복소수와 이차방정식).
   if (id.startsWith('H-CPX-')) {
-    return const CurriculumPlacement(
-      course: '공통수학1 (또는 구 과정)',
-      unit: '복소수',
-      note: '학교 진도·선택에 따라 시기가 다를 수 있습니다.',
+    final n = _leadNum(id, 'H-CPX-');
+    return CurriculumPlacement(
+      course: '공통수학1',
+      unit: '방정식과 부등식 · 복소수와 이차방정식',
+      topic: n == 8 || n == 9 ? '복소수와 방정식' : '복소수',
+      note: n == 15 ? '복소수의 절댓값은 공통수학1 범위 밖 확장이에요.' : null,
+      legacyCourse: '수학(상)',
     );
   }
+  // 행렬: 2022 개정 공통수학1 4단원(행렬과 그 연산). 역행렬 · 연립방정식은 범위 밖.
   if (id.startsWith('H-MAT-')) {
-    return const CurriculumPlacement(
-      course: '구 과정 · 일부 내신',
+    final n = _leadNum(id, 'H-MAT-');
+    if (n == 9 || n == 10) {
+      return CurriculumPlacement(
+        course: '공통수학1 · 교육과정 밖 심화',
+        unit: '행렬',
+        topic: n == 10 ? '역행렬' : '행렬과 연립방정식',
+        note: '2022 개정 공통수학1은 역행렬을 다루지 않아요. 행렬 연산을 익힌 뒤 보는 심화예요.',
+      );
+    }
+    return CurriculumPlacement(
+      course: '공통수학1',
       unit: '행렬',
-      note: '2022 개정 공통에서는 다루지 않는 경우가 많습니다.',
+      topic: '행렬과 그 연산',
+      note: switch (n) {
+        5 => '영행렬 · 단위행렬은 용어로만 써요.',
+        8 => '덧셈 · 뺄셈 · 실수배로 푸는 행렬방정식까지가 범위예요.',
+        _ => '행과 열이 2 이하인 행렬의 곱셈까지 다뤄요.',
+      },
     );
   }
 
@@ -595,6 +655,19 @@ CurriculumPlacement? _fromPrefix(String id) {
     return const CurriculumPlacement(course: '확률과 통계', unit: '확률');
   }
   if (id.startsWith('H-PE-')) {
+    final n = _leadNum(id, 'H-PE-');
+    if (n >= 9 && n <= 11) {
+      return CurriculumPlacement(
+        course: '확률과 통계',
+        unit: '경우의 수',
+        topic: switch (n) {
+          9 => '원순열',
+          10 => '중복순열',
+          _ => '같은 것이 있는 순열',
+        },
+        note: '2022 개정에서는 공통수학1 순열 다음, 확률과 통계에서 배워요.',
+      );
+    }
     return const CurriculumPlacement(
       course: '공통수학1',
       unit: '경우의 수',
@@ -603,11 +676,29 @@ CurriculumPlacement? _fromPrefix(String id) {
     );
   }
   if (id.startsWith('H-CB-')) {
+    final n = _leadNum(id, 'H-CB-');
+    if (n == 5 || n == 6) {
+      return CurriculumPlacement(
+        course: '확률과 통계',
+        unit: '경우의 수',
+        topic: n == 5 ? '중복조합' : '같은 것이 있는 순열',
+      );
+    }
+    if (n == 11) {
+      return const CurriculumPlacement(course: '확률과 통계', unit: '경우의 수', topic: '이항정리');
+    }
+    if (n == 12 || n == 13) {
+      return const CurriculumPlacement(
+        course: '확률과 통계',
+        unit: '확률',
+        topic: '조합을 이용한 확률',
+        note: '조합 계산은 공통수학1, 확률은 확률과 통계에서 배워요.',
+      );
+    }
     return const CurriculumPlacement(
       course: '공통수학1',
       unit: '경우의 수',
-      topic: '조합 · 이항정리',
-      note: '조합은 공통수학1 핵심이고, 이항정리·확률 연결은 확장 유형입니다.',
+      topic: '조합',
     );
   }
   if (id.startsWith('H-PD-')) {
@@ -642,20 +733,20 @@ CurriculumPlacement? _fromPrefix(String id) {
 
   // 수열
   if (id.startsWith('SEQ-') || id.startsWith('SIG-')) {
-    return const CurriculumPlacement(course: '공통수학1 · 대수', unit: '수열');
+    return const CurriculumPlacement(course: '대수', unit: '수열', legacyCourse: '수학Ⅰ');
   }
 
   // 집합·명제
   if (id.startsWith('H-SET-')) {
     return const CurriculumPlacement(
-      course: '공통수학1',
+      course: '공통수학2',
       unit: '집합과 명제',
       topic: '집합',
     );
   }
   if (id.startsWith('H-PROP-')) {
     return const CurriculumPlacement(
-      course: '공통수학1',
+      course: '공통수학2',
       unit: '집합과 명제',
       topic: '명제',
     );

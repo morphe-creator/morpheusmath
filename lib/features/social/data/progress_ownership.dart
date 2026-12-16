@@ -4,6 +4,7 @@ import 'package:morpheusmath/features/english_combo_writing/data/combo_writing_s
 import 'package:morpheusmath/features/math_training/data/gamification_repository.dart';
 import 'package:morpheusmath/features/social/data/private_progress_uploader.dart';
 import 'package:morpheusmath/features/social/data/school_record_repository.dart';
+import 'package:morpheusmath/features/social/data/revised_classroom_progress.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// 기기 로컬 진도의 소유 계정(uid) 확인 결과.
@@ -34,6 +35,7 @@ class ProgressOwnership {
     StorageKeys.wordBestScores,
     StorageKeys.grammarBestScores,
     StorageKeys.scienceBestScores,
+    StorageKeys.lessonBestStarsV1,
     StorageKeys.koreanVocabStars,
     StorageKeys.koreanVocabLearned,
     StorageKeys.koreanVocabWrong,
@@ -78,6 +80,20 @@ class ProgressOwnership {
   static List<String> get allSessionKeys =>
       <String>[...progressKeys, ...starSessionKeys];
 
+  Iterable<String> _sessionKeysFor(String slot) sync* {
+    yield* allSessionKeys;
+    final suffix = '__uid_$slot';
+    final keys = <String>{};
+    for (final key in _prefs.getKeys()) {
+      if (RevisedClassroomProgress.isSessionKey(key)) keys.add(key);
+      if (key.endsWith(suffix)) {
+        final base = key.substring(0, key.length - suffix.length);
+        if (RevisedClassroomProgress.isSessionKey(base)) keys.add(base);
+      }
+    }
+    yield* keys;
+  }
+
   /// 로그아웃 상태(기기) 진도 보관 슬롯.
   static const String guestSlot = '__guest__';
 
@@ -112,7 +128,7 @@ class ProgressOwnership {
     if (owner != null) return ProgressOwnerStatus.conflict;
 
     // 기존 기기: 전역 키를 지우지 않고, 이 uid 몫의 백업 사본만 만든다.
-    for (final key in allSessionKeys) {
+    for (final key in _sessionKeysFor(uid)) {
       await _copy(key, backupKey(key, uid), overwrite: false);
     }
     await _prefs.setString(StorageKeys.progressOwnerUid, uid);
@@ -148,7 +164,7 @@ class ProgressOwnership {
     if (previous != null && previous != newUid) {
       await _backupCurrentFor(previous);
     }
-    for (final key in allSessionKeys) {
+    for (final key in _sessionKeysFor(newUid)) {
       final saved = backupKey(key, newUid);
       if (_prefs.containsKey(saved)) {
         await _copy(saved, key, overwrite: true);
@@ -186,7 +202,7 @@ class ProgressOwnership {
       await _backupCurrentFor(guestSlot);
       return;
     }
-    for (final key in allSessionKeys) {
+    for (final key in _sessionKeysFor(guestSlot)) {
       final saved = backupKey(key, guestSlot);
       if (_prefs.containsKey(saved)) {
         await _copy(saved, key, overwrite: true);
@@ -229,7 +245,7 @@ class ProgressOwnership {
   }
 
   Future<void> _backupCurrentFor(String uid) async {
-    for (final key in allSessionKeys) {
+    for (final key in _sessionKeysFor(uid)) {
       if (_prefs.containsKey(key)) {
         await _copy(key, backupKey(key, uid), overwrite: true);
       }

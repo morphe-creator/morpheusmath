@@ -102,4 +102,35 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.byKey(const ValueKey('elem-step-correct')), findsOneWidget);
   });
+
+  testWidgets('빈칸 · 기호 · 문자 분수, 식 분모, 전각 슬래시도 슬래시 없이 쌓아서 그린다(초5 심화 문항)', (tester) async {
+    await tester.pumpWidget(
+      MaterialApp(
+        home: Scaffold(
+          body: Column(
+            children: [
+              elemMathText('3/4을 □/6보다 크고 9/△ 이면 ▲/● 과 ㉠/12 그리고 1/(3 × □)이에요. 3／4 와 1⁄2'),
+              elemMathText('{1/6} < □/24 < 2/3일 때, □ 안에 들어갈 수 있는 자연수는 모두 몇 개인지 구하시오. 1/□ + 1/△ = 5/6'),
+            ],
+          ),
+        ),
+      ),
+    );
+    expect(find.byType(ElemStackedFraction), findsNWidgets(8 + 6));
+    expect(find.byKey(const ValueKey('elem-frac-□-6')), findsOneWidget);
+    expect(find.byKey(const ValueKey('elem-frac-9-△')), findsOneWidget);
+    expect(find.byKey(const ValueKey('elem-frac-▲-●')), findsOneWidget);
+    expect(find.byKey(const ValueKey('elem-frac-㉠-12')), findsOneWidget);
+    expect(find.byKey(const ValueKey('elem-frac-1-3 × □')), findsOneWidget);
+    expect(find.byKey(const ValueKey('elem-frac-1-2')), findsOneWidget);
+    for (final e in find.byType(RichText).evaluate()) {
+      final plain = (e.widget as RichText).text.toPlainText(includePlaceholders: false);
+      expect(plain.contains(RegExp(r'[/／⁄]')), isFalse, reason: plain);
+    }
+    // 진짜 슬래시가 필요한 곳은 그대로 둔다.
+    expect(elemHasFraction('(O/X) 속도 5 m/s, 80 km/h'), isFalse);
+    expect(elemHasFraction('2026/11/29'), isFalse);
+    expect(elemSpokenMath('1/(3 × □)'), '3 × □분의 1');
+    expect(elemSpokenMath('3／4'), '4분의 3');
+  });
 }

@@ -28,9 +28,9 @@ class BoatLabScene extends StatelessWidget {
 
   static const boatAsset = 'assets/science/lab_boat_empty.webp';
   static const crateAsset = 'assets/science/lab_cargo_crate.webp';
-  static const eunseolSit = 'assets/science/eunseol_boat_sit.jpg';
-  static const eunseolPanic = 'assets/science/eunseol_boat_panic.jpg';
-  static const eunseolSos = 'assets/science/eunseol_boat_sos.jpg';
+  static const eunseolSit = 'assets/science/eunseol_boat_sit.webp';
+  static const eunseolPanic = 'assets/science/eunseol_boat_panic.webp';
+  static const eunseolSos = 'assets/science/eunseol_boat_sos.webp';
 
   static String eunseolSitAssetFor(int cargoCount) {
     if (cargoCount >= 2) return eunseolPanic;

@@ -8,6 +8,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:morpheusmath/features/informatics/data/informatics_catalog.dart';
 import 'package:morpheusmath/features/informatics/domain/informatics_practice_txt.dart';
 import 'package:morpheusmath/features/informatics/presentation/informatics_classroom_screen.dart';
+import 'package:morpheusmath/features/math_training/elementary/domain/elem_figure.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_step_concept_view.dart';
 
 const _units = 'docs/informatics_pilot/units';
@@ -92,7 +93,7 @@ void main() {
       await _app(t, files);
       final last = _key('informatics-map-INF-31-concept');
       final listScroll = find.descendant(
-        of: _key('informatics-map-vertical'),
+        of: find.byKey(const PageStorageKey('informatics-map-vertical')),
         matching: find.byWidgetPredicate(
           (w) => w is Scrollable && w.axisDirection == AxisDirection.down,
         ),
@@ -113,26 +114,47 @@ void main() {
         t.widget<InkWell>(_key('informatics-map-INF-31-ox')).onTap,
         isNull,
       );
-      expect(_key('informatics-unit-INF-32'), findsNothing);
+      expect(_key('informatics-unit-row-INF-32'), findsNothing);
       expect(t.takeException(), isNull);
     },
   );
 
   testWidgets(
-    'actual INF-02 opens its own validated practical bank and keeps answers hidden',
+    'actual INF-02 opens its own validated practical bank and explains only after confirming',
     (t) async {
       await _app(t, _Files());
       await _tap(t, 'informatics-map-INF-02-practicalTwo');
       expect(find.text('공연장의 예매 키오스크'), findsOneWidget);
       expect(find.text('학교 축제의 게임 부스'), findsNothing);
       expect(find.textContaining('정답:'), findsNothing);
-      await _tap(t, 'informatics-choice-0');
+      await _tap(t, 'assessment-choice-0');
       expect(find.textContaining('정답:'), findsNothing);
-      await _tap(t, 'informatics-next');
+      await _tap(t, 'assessment-choice-0');
+      expect(_key('assessment-feedback'), findsOneWidget);
+      await _tap(t, 'assessment-next');
+      expect(_key('assessment-feedback'), findsNothing);
       expect(find.textContaining('정답:'), findsNothing);
       expect(t.takeException(), isNull);
     },
   );
+
+  testWidgets('revised INF-27 loads the comparison tables from the unit map', (
+    t,
+  ) async {
+    await _app(t, _Files());
+    await _tap(t, 'informatics-map-INF-27-concept');
+    final plan = t
+        .widget<ElemStepConceptView>(find.byType(ElemStepConceptView))
+        .plan;
+    expect(plan.unitId, 'INF-27');
+    final tables = plan.steps
+        .expand((s) => s.beats)
+        .map((b) => b.figure)
+        .whereType<ElemTableFigure>();
+    expect(tables, hasLength(2));
+    expect(tables.first.header, containsAll(['정상→이상 오탐', '이상→정상 누락']));
+    expect(t.takeException(), isNull);
+  });
 
   test(
     'renaming an old source does not make it a new practical-2 material',

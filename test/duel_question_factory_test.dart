@@ -132,7 +132,12 @@ void main() {
         seed: 4,
       );
       expect(stem, isNotEmpty);
-      expect(stem.any((q) => q.prompt.contains('줄기와 잎 그림')), isTrue);
+      // Stems can refer simply to “자료”. Require the actual self-contained
+      // stem/leaf header and rows, not a particular phrase in the question.
+      final stemAndLeaf = RegExp(
+        r'줄기\s*│\s*잎[^\n]*\n\s*\d+\s*│\s*\d+',
+      );
+      expect(stem.every((q) => stemAndLeaf.hasMatch(q.prompt)), isTrue);
       final card = DuelQuestionFactory.build(
         subject: HomeworkSubject.math,
         stageIds: ['M-ST-12'],
@@ -429,8 +434,7 @@ void main() {
       expect(leaves.length, greaterThan(5));
       final theme = themes.firstWhere(
         (item) =>
-            item.words.length >= 12 &&
-            leaves.any((leaf) => leaf.id == item.id),
+            item.words.length >= 12 && leaves.any((leaf) => leaf.id == item.id),
       );
       List<Map<String, dynamic>> paper(int seed) => [
         for (final q in DuelQuestionFactory.build(
@@ -663,6 +667,7 @@ void main() {
             }
           }
         }
+
         for (final n in roots) {
           walk(n);
         }
@@ -670,15 +675,59 @@ void main() {
       }
 
       final duel = await DuelStageTrees.forSubject(HomeworkSubject.social);
-      expect(duel.map((n) => n.titleKo).toList(), ['통합사회1', '통합사회2']);
-      final leaves = leafIds(duel);
-      expect(leaves, containsAll(['INT1-01', 'INT1-12', 'INT2-01', 'INT2-16']));
-      expect(leaves.where((id) => id.startsWith('INT1-')).length, 12);
-      expect(leaves.where((id) => id.startsWith('INT2-')).length, 17);
+      expect(duel.where((zone) => !zone.id.startsWith('duel-elective:')).map((n) => n.titleKo), [
+        '중등 사회① · 사회②',
+        '통합사회1',
+        '통합사회2',
+        '사회와 문화',
+        '경제',
+        '동아시아 역사 기행',
+        '세계사',
+      ]);
+      final leaves = leafIds(
+        duel.where((zone) => !zone.id.startsWith('duel-elective:')).toList(),
+      );
+      expect(
+        leaves,
+        containsAll([
+          'rev-social:INT1-01',
+          'rev-social:INT1-12',
+          'rev-social:INT2-01',
+          'rev-social:INT2-07B',
+          'rev-social:INT2-16',
+        ]),
+      );
+      expect(
+        leaves.where((id) => id.startsWith('rev-social:INT1-')).length,
+        12,
+      );
+      expect(
+        leaves.where((id) => id.startsWith('rev-social:INT2-')).length,
+        17,
+      );
+      expect(leaves.length, 101);
 
       final homework = leafIds(HomeworkCurriculumTrees.socialTree());
-      expect(homework.any((id) => id.startsWith('INT1-')), isFalse);
-      expect(homework, contains('INT2-01'));
+      expect(homework, leaves);
+      for (final id in homework) {
+        final pool = DuelQuestionFactory.socialItemsFor(id);
+        expect(pool, isNotEmpty, reason: id);
+        expect(
+          pool.where(
+            (q) => q.answerIndex < 0 || q.answerIndex >= q.choices.length,
+          ),
+          isEmpty,
+        );
+      }
+      final revisedPaper = DuelQuestionFactory.build(
+        subject: HomeworkSubject.social,
+        stageIds: ['rev-social:ECO-01', 'rev-social:INT2-07B'],
+        count: 10,
+        seed: 218,
+      );
+      expect(revisedPaper, hasLength(10));
+      expect(revisedPaper.any((q) => q.id.startsWith('ECO-01')), isTrue);
+      expect(revisedPaper.any((q) => q.id.startsWith('INT2-07B')), isTrue);
 
       final paper = DuelQuestionFactory.build(
         subject: HomeworkSubject.social,
@@ -704,10 +753,7 @@ void main() {
       );
       expect(paper, isNotEmpty);
       expect(paper.every((q) => q.gloss.isEmpty), isTrue);
-      expect(
-        paper.any((q) => q.prompt.contains('성과를 낸 사람')),
-        isTrue,
-      );
+      expect(paper.any((q) => q.prompt.contains('성과를 낸 사람')), isTrue);
       expect(paper.any((q) => q.sentence.isNotEmpty), isTrue);
       for (final q in paper) {
         _expectValidChoice(q);
@@ -729,13 +775,16 @@ void main() {
 
   group('보기 섞기(모든 과목, 대결실 포함)', () {
     // 같은 방(씨앗)은 같은 순서, 방이 바뀌면 순서가 바뀐다. 정답 추적은 유지.
-    List<DuelQuestion> make(HomeworkSubject subject, List<String> ids, int seed) =>
-        DuelQuestionFactory.build(
-          subject: subject,
-          stageIds: ids,
-          count: 12,
-          seed: seed,
-        );
+    List<DuelQuestion> make(
+      HomeworkSubject subject,
+      List<String> ids,
+      int seed,
+    ) => DuelQuestionFactory.build(
+      subject: subject,
+      stageIds: ids,
+      count: 12,
+      seed: seed,
+    );
 
     test('역사: 원본 정답 글자는 그대로 정답이고 위치는 씨앗마다 달라진다', () {
       final stageIds = [
@@ -814,5 +863,6 @@ void main() {
         [for (final q in make(HomeworkSubject.korean, stageIds, 3)) q.toMap()],
         [for (final q in make(HomeworkSubject.korean, stageIds, 3)) q.toMap()],
       );
-    });  });
+    });
+  });
 }

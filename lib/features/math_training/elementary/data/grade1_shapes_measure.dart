@@ -15,11 +15,40 @@ const _c = ElemStageKind.compute;
 // 여러 가지 모양 (상자·둥근기둥·공 모양)
 // ─────────────────────────────────────────────────────────────
 
-const Map<ElemShape, List<String>> _solidObjects = {
-  ElemShape.box: ['주사위', '휴지 상자', '선물 상자', '필통', '냉장고'],
-  ElemShape.cylinder: ['음료 캔', '두루마리 휴지', '딱풀', '북', '연필꽂이 통'],
-  ElemShape.sphere: ['축구공', '구슬', '수박', '농구공', '야구공'],
+const Map<ElemShape, List<ElemEverydayObject>> _solidObjects = {
+  ElemShape.box: [
+    ElemEverydayObject.dice,
+    ElemEverydayObject.tissueBox,
+    ElemEverydayObject.giftBox,
+    ElemEverydayObject.pencilCase,
+    ElemEverydayObject.fridge,
+  ],
+  ElemShape.cylinder: [
+    ElemEverydayObject.drinkCan,
+    ElemEverydayObject.toiletPaper,
+    ElemEverydayObject.glueStick,
+    ElemEverydayObject.drum,
+    ElemEverydayObject.pencilHolder,
+  ],
+  ElemShape.sphere: [
+    ElemEverydayObject.soccerBall,
+    ElemEverydayObject.marble,
+    ElemEverydayObject.watermelon,
+    ElemEverydayObject.basketball,
+    ElemEverydayObject.baseball,
+  ],
 };
+
+const _solidExamples = ElemObjectsFigure([
+  ElemEverydayObject.dice,
+  ElemEverydayObject.drinkCan,
+  ElemEverydayObject.soccerBall,
+]);
+
+const _solidCoreExamples = ElemObjectsFigure([
+  ElemEverydayObject.tissueBox,
+  ElemEverydayObject.toiletPaper,
+]);
 
 const List<ElemShape> _solids = [ElemShape.box, ElemShape.cylinder, ElemShape.sphere];
 
@@ -28,9 +57,9 @@ const _solidLegend = ElemShapesFigure(_solids, labels: true);
 ElemProblem _whichSolid(Random r) {
   final shape = pick(r, _solids);
   final obj = pick(r, _solidObjects[shape]!);
-  return choiceQ(r, '${eunNeun(obj)} 어떤 모양일까요?', shape.labelKo,
+  return choiceQ(r, '${eunNeun(obj.labelKo)} 어떤 모양일까요?', shape.labelKo,
       [for (final s in _solids) if (s != shape) s.labelKo],
-      '${eunNeun(obj)} ${yeyo(shape.labelKo)}.', figure: _solidLegend);
+      '${eunNeun(obj.labelKo)} ${yeyo(shape.labelKo)}.', figure: ElemObjectsFigure([obj]));
 }
 
 const List<(String, ElemShape, List<ElemShape>, String)> _solidTraits = [
@@ -47,14 +76,15 @@ ElemProblem _solidTrait(Random r) {
       figure: _solidLegend);
 }
 
-/// 물건 이름 여러 개 중 한 모양이 몇 개인지 센다.
+/// 물건 그림 여러 개 중 한 모양이 몇 개인지 센다.
 ElemProblem _solidCountQ(Random r) {
-  final all = [for (final s in _solids) for (final o in _solidObjects[s]!) (o, s)]..shuffle(r);
+  final all = [for (final s in _solids) for (final o in _solidObjects[s]!) o]..shuffle(r);
   final list = all.take(rnd(r, 4, 6)).toList();
-  final target = pick(r, list).$2;
-  final n = list.where((e) => e.$2 == target).length;
-  return numQ('${list.map((e) => e.$1).join(', ')} 중에서 ${eunNeun(target.labelKo)} 몇 개일까요?', n,
-      '${list.where((e) => e.$2 == target).map((e) => e.$1).join(', ')}, 모두 ${yeyo('$n개')}.', figure: _solidLegend);
+  final target = pick(r, list).shape;
+  final hits = [for (final o in list) if (o.shape == target) o];
+  return numQ('다음 물건 중에서 ${eunNeun(target.labelKo)} 몇 개일까요?', hits.length,
+      '${hits.map((e) => e.labelKo).join(', ')}, 모두 ${yeyo('${hits.length}개')}.',
+      figure: ElemObjectsFigure(list));
 }
 
 const List<(String, ElemShape)> _solidTraitAsk = [
@@ -63,13 +93,19 @@ const List<(String, ElemShape)> _solidTraitAsk = [
   ('눕히면 굴러가고, 세우면 쌓을 수 있는 것은?', ElemShape.cylinder),
 ];
 
-/// 모양의 특징에 맞는 물건 고르기(물건 이름 보기 3개, 모양이 모두 다름).
+/// 모양의 특징에 맞는 물건 고르기(물건 그림 보기 3개, 모양이 모두 다름).
 ElemProblem _solidTraitObjQ(Random r) {
   final ask = pick(r, _solidTraitAsk);
   final objs = {for (final s in _solids) s: pick(r, _solidObjects[s]!)};
   final ans = objs[ask.$2]!;
-  return choiceQ(r, ask.$1, ans, [for (final e in objs.entries) if (e.key != ask.$2) e.value],
-      '${eunNeun(ans)} ${yeyo(ask.$2.labelKo)}.', figure: _solidLegend);
+  return figureChoiceQ(
+    r,
+    ask.$1,
+    ans.labelKo,
+    [for (final e in objs.entries) if (e.key != ask.$2) e.value.labelKo],
+    (c) => ElemObjectsFigure([ElemEverydayObject.byLabel(c)]),
+    '${eunNeun(ans.labelKo)} ${yeyo(ask.$2.labelKo)}.',
+  );
 }
 
 ElemProblem _countShapes(Random r, List<ElemShape> pool) {
@@ -91,7 +127,7 @@ final ElemTree _solidFind = ElemTree(
     ElemScreen(
       title: '단원 소개',
       lines: [ElemLine(ElemLineKind.intro, '장난감 정리할 때 모양끼리 모아 봐요.')],
-      figure: _solidLegend,
+      figure: _solidExamples,
     ),
     ElemScreen(
       title: '세 가지 모양',
@@ -99,7 +135,7 @@ final ElemTree _solidFind = ElemTree(
         ElemLine(ElemLineKind.student, '주사위, 음료 캔, 축구공은 모양이 달라요.'),
         ElemLine(ElemLineKind.teacher, '상자 모양, 둥근기둥 모양, 공 모양이에요.'),
       ],
-      figure: _solidLegend,
+      figure: _solidExamples,
     ),
     ElemScreen(
       title: '핵심 문답 · 기억할 것',
@@ -107,13 +143,12 @@ final ElemTree _solidFind = ElemTree(
         ElemLine(ElemLineKind.core, '휴지 상자는 상자 모양, 두루마리 휴지는 둥근기둥 모양이에요.'),
         ElemLine(ElemLineKind.remember, '물건을 보고 비슷한 모양끼리 모아요.'),
       ],
-      figure: _solidLegend,
-      figureOpen: false,
+      figure: _solidCoreExamples,
     ),
     ElemScreen(
       title: '짧은 점검',
       lines: [ElemLine(ElemLineKind.teacher, '수박은 어떤 모양일까요?')],
-      figure: _solidLegend,
+      figure: ElemObjectsFigure([ElemEverydayObject.watermelon]),
       check: ElemCheck(choices: ['상자 모양', '둥근기둥 모양', '공 모양'], answerIndex: 2, reveal: '수박은 둥근 공 모양이에요.'),
     ),
   ],
@@ -186,8 +221,14 @@ final ElemTree _solidApplied = ElemTree(
       final other = pick(r, [for (final s in _solids) if (s != main) s]);
       final same = (_solidObjects[main]!.toList()..shuffle(r)).take(2).toList();
       final odd = pick(r, _solidObjects[other]!);
-      return choiceQ(r, '모양이 다른 하나는?', odd, same,
-          '${eunNeun(odd)} ${other.labelKo}, 나머지는 ${yeyo(main.labelKo)}.');
+      return figureChoiceQ(
+        r,
+        '모양이 다른 하나는?',
+        odd.labelKo,
+        [for (final o in same) o.labelKo],
+        (c) => ElemObjectsFigure([ElemEverydayObject.byLabel(c)]),
+        '${eunNeun(odd.labelKo)} ${other.labelKo}, 나머지는 ${yeyo(main.labelKo)}.',
+      );
     },
     mixThree: (r, i) => i.isEven ? _solidTraitObjQ(r) : _solidCountQ(r),
     twoStep: (r, i) {
@@ -437,11 +478,32 @@ final ElemUnit unitCompare = ElemUnit(
 // 모양과 시각
 // ─────────────────────────────────────────────────────────────
 
-const Map<ElemShape, List<String>> _flatObjects = {
-  ElemShape.triangle: ['삼각자', '샌드위치 조각', '삼각김밥', '교통 표지판(세모)'],
-  ElemShape.square: ['공책', '창문', '액자', '스케치북'],
-  ElemShape.circle: ['동전', '접시', '시계', '단추'],
+const Map<ElemShape, List<ElemEverydayObject>> _flatObjects = {
+  ElemShape.triangle: [
+    ElemEverydayObject.setSquare,
+    ElemEverydayObject.sandwich,
+    ElemEverydayObject.triangleKimbap,
+    ElemEverydayObject.trafficSign,
+  ],
+  ElemShape.square: [
+    ElemEverydayObject.notebook,
+    ElemEverydayObject.window,
+    ElemEverydayObject.frame,
+    ElemEverydayObject.sketchbook,
+  ],
+  ElemShape.circle: [
+    ElemEverydayObject.coin,
+    ElemEverydayObject.plate,
+    ElemEverydayObject.clock,
+    ElemEverydayObject.button,
+  ],
 };
+
+const _flatExamples = ElemObjectsFigure([
+  ElemEverydayObject.coin,
+  ElemEverydayObject.notebook,
+  ElemEverydayObject.triangleKimbap,
+]);
 
 const List<ElemShape> _flats = [ElemShape.triangle, ElemShape.square, ElemShape.circle];
 const _flatLegend = ElemShapesFigure(_flats, labels: true);
@@ -457,25 +519,32 @@ ElemProblem _whichFlat(Random r, int i) {
     if (r.nextBool()) {
       final objs = {for (final s in _flats) s: pick(r, _flatObjects[s]!)};
       final ans = objs[t.$2]!;
-      return choiceQ(r, '${t.$1} 물건은?', ans, [for (final e in objs.entries) if (e.key != t.$2) e.value],
-          '${eunNeun(ans)} ${yeyo(t.$2.labelKo)}. ${t.$3}', figure: _flatLegend);
+      return figureChoiceQ(
+        r,
+        '${t.$1} 물건은?',
+        ans.labelKo,
+        [for (final e in objs.entries) if (e.key != t.$2) e.value.labelKo],
+        (c) => ElemObjectsFigure([ElemEverydayObject.byLabel(c)]),
+        '${eunNeun(ans.labelKo)} ${yeyo(t.$2.labelKo)}. ${t.$3}',
+      );
     }
     return choiceQ(r, '${t.$1} 모양은?', t.$2.labelKo, [for (final s in _flats) if (s != t.$2) s.labelKo], t.$3,
         figure: _flatLegend);
   }
   if (i % 3 == 1) {
-    final all = [for (final s in _flats) for (final o in _flatObjects[s]!) (o, s)]..shuffle(r);
+    final all = [for (final s in _flats) for (final o in _flatObjects[s]!) o]..shuffle(r);
     final list = all.take(rnd(r, 4, 6)).toList();
-    final target = pick(r, list).$2;
-    final n = list.where((e) => e.$2 == target).length;
-    return numQ('${list.map((e) => e.$1).join(', ')} 중에서 겉모양이 ${iGa(target.labelKo)} 것은 몇 개일까요?', n,
-        '${list.where((e) => e.$2 == target).map((e) => e.$1).join(', ')}, 모두 ${yeyo('$n개')}.', figure: _flatLegend);
+    final target = pick(r, list).shape;
+    final hits = [for (final o in list) if (o.shape == target) o];
+    return numQ('다음 물건 중에서 겉모양이 ${iGa(target.labelKo)} 것은 몇 개일까요?', hits.length,
+        '${hits.map((e) => e.labelKo).join(', ')}, 모두 ${yeyo('${hits.length}개')}.',
+        figure: ElemObjectsFigure(list));
   }
   final shape = pick(r, _flats);
   final obj = pick(r, _flatObjects[shape]!);
-  return choiceQ(r, '$obj의 겉모양은 어떤 모양일까요?', shape.labelKo,
-      [for (final s in _flats) if (s != shape) s.labelKo], '${eunNeun(obj)} ${yeyo(shape.labelKo)}.',
-      figure: _flatLegend);
+  return choiceQ(r, '${obj.labelKo}의 겉모양은 어떤 모양일까요?', shape.labelKo,
+      [for (final s in _flats) if (s != shape) s.labelKo], '${eunNeun(obj.labelKo)} ${yeyo(shape.labelKo)}.',
+      figure: ElemObjectsFigure([obj]));
 }
 
 String clockText(int h, int m) => m == 0 ? '$h시' : '$h시 30분';
@@ -507,7 +576,7 @@ final ElemTree _flatTree = ElemTree(
     ElemScreen(
       title: '단원 소개',
       lines: [ElemLine(ElemLineKind.intro, '동전, 공책, 삼각김밥의 모양을 찾아봐요.')],
-      figure: _flatLegend,
+      figure: _flatExamples,
     ),
     ElemScreen(
       title: '세 가지 모양',
@@ -515,7 +584,7 @@ final ElemTree _flatTree = ElemTree(
         ElemLine(ElemLineKind.student, '동전을 종이에 대고 그리면요?'),
         ElemLine(ElemLineKind.teacher, '동그란 원 모양이 나와요.'),
       ],
-      figure: ElemShapesFigure([ElemShape.circle], labels: true),
+      figure: ElemObjectsFigure([ElemEverydayObject.coin]),
     ),
     ElemScreen(
       title: '뾰족한 곳',

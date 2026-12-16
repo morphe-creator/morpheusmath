@@ -1,4 +1,7 @@
 import 'package:morpheusmath/features/math_training/data/skill_levels.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/elem_courses.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/elem_homework.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/elem_legacy_links.dart';
 import 'package:morpheusmath/features/math_training/domain/curriculum_placement.dart';
 import 'package:morpheusmath/features/math_training/domain/curriculum_progress_tree.dart';
 import 'package:morpheusmath/features/math_training/domain/grade_band.dart';
@@ -7,12 +10,13 @@ import 'package:morpheusmath/features/math_training/domain/math_skill_tab.dart';
 import 'package:morpheusmath/features/social/presentation/homework_stage_tree_picker.dart';
 
 /// 숙제 보내기 · 수학 진도 고르기 방식.
-enum MathHomeworkMode { byGrade, byConcept }
+enum MathHomeworkMode { byGrade, byConcept, byCenter }
 
 extension MathHomeworkModeX on MathHomeworkMode {
   String get labelKo => switch (this) {
     MathHomeworkMode.byGrade => '학년별',
     MathHomeworkMode.byConcept => '개념별',
+    MathHomeworkMode.byCenter => '학습소별',
   };
 }
 
@@ -20,9 +24,10 @@ extension MathHomeworkModeX on MathHomeworkMode {
 ///
 /// - 학년별: 학년(과목) → 교과서 단원(교과 순서) → 세부 레벨
 /// - 개념별: 개념 영역(스킬 트리 탭) → 범주 → 세부 레벨
+/// - 학습소별: 새 초·중등 학습소 학년 → 단원 → 트리. 리프는 `elem:` 숙제 유형
 ///
-/// 레벨 ID는 그대로 쓰고, 학년·순서는 [CurriculumProgressTree] 와
-/// [curriculumPlacementFor] 에 이미 있는 정보만 사용한다.
+/// 학년별·개념별의 레벨 ID는 그대로 쓰고, 이미 나간 숙제·진도 키·별은
+/// 바꾸지 않는다.
 class MathHomeworkCatalog {
   MathHomeworkCatalog._();
 
@@ -60,6 +65,19 @@ class MathHomeworkCatalog {
     (MathSkillTab.sequences, '수열'),
     (MathSkillTab.calculus, '미적분'),
   ];
+
+  /// 숙제 목록의 학년 칸만 옮긴다. 레벨 ID는 그대로. 교과 경계 단계는 손대지 않는다.
+  static const gradeMoves = <String, ({String grade, String unit})>{
+    'mul_10': (grade: '초등 3~4학년', unit: '초3 · 2학기'),
+    'div_10': (grade: '초등 3~4학년', unit: '초3 · 2학기'),
+    'E-PCT-04': (grade: '초등 5~6학년', unit: '초6 · 1학기'),
+    'E-PCT-09': (grade: '초등 5~6학년', unit: '초6 · 1학기'),
+    'E-PCT-10': (grade: '초등 5~6학년', unit: '초6 · 1학기'),
+    'M-EXP-01': (grade: '중1', unit: '1학기 · 정수와 유리수'),
+    'M-GEO-61': (grade: '중2', unit: '2학기 · 삼각형의 성질'),
+    'M-ST-05': (grade: '중1', unit: '2학기 · 자료의 정리와 해석'),
+    'M-ST-06': (grade: '중1', unit: '2학기 · 자료의 정리와 해석'),
+  };
 
   static String? _elementaryGrade(CurriculumPlacement? p) {
     final course = p?.course;
@@ -183,7 +201,36 @@ class MathHomeworkCatalog {
           .putIfAbsent(otherUnitTitle, () => [])
           .add(l);
     }
+    _applyHomeworkGradeMoves(grades);
     return grades;
+  }
+
+  /// 학년이 맞지 않던 9개만 숙제 목록의 학년 칸을 옮긴다.
+  static void _applyHomeworkGradeMoves(
+    Map<String, Map<String, List<SkillLevelDefinition>>> grades,
+  ) {
+    for (final e in gradeMoves.entries) {
+      SkillLevelDefinition? found;
+      for (final units in grades.values) {
+        for (final list in units.values) {
+          final i = list.indexWhere((l) => l.id == e.key);
+          if (i >= 0) {
+            found = list.removeAt(i);
+            break;
+          }
+        }
+        if (found != null) break;
+      }
+      if (found == null) continue;
+      grades
+          .putIfAbsent(e.value.grade, () => {})
+          .putIfAbsent(e.value.unit, () => [])
+          .add(found);
+    }
+    for (final units in [...grades.values]) {
+      units.removeWhere((_, list) => list.isEmpty);
+    }
+    grades.removeWhere((_, units) => units.isEmpty);
   }
 
   /// 교과 진도 트리(단원)에 들어 있지 않은 구현 레벨.
@@ -272,9 +319,51 @@ class MathHomeworkCatalog {
     ];
   }
 
+  /// 학습소별: 새 초·중등 학습소 학년 → 단원(학기 순) → 트리.
+  ///
+  /// 리프 ID는 `elem:<트리ID>` 이고, 숙제는 새 학습소 연습 화면에서 열린다.
+  /// 구 연산학습소 항목은 학년별·개념별에 그대로 남아 있다.
+  static List<HomeworkTreeNode> byCenter() {
+    final roots = <HomeworkTreeNode>[];
+    for (final grade in ElemLegacyLinks.grades) {
+      final course = ElemCourses.forGrade(grade);
+      if (course == null) continue;
+      final units = <HomeworkTreeNode>[];
+      for (final term in const [1, 2]) {
+        for (final unit in course.unitsForTerm(term)) {
+          final trees = [
+            for (final tree in unit.allTrees)
+              HomeworkTreeNode(
+                id: ElemHomework.stageIdOf(tree.id),
+                titleKo: plainMathTitle(tree.title),
+              ),
+          ];
+          if (trees.isEmpty) continue;
+          units.add(
+            HomeworkTreeNode(
+              id: 'mathl:$grade:${unit.id}',
+              titleKo: '$term학기 · ${plainMathTitle(unit.title)}',
+              children: trees,
+            ),
+          );
+        }
+      }
+      if (units.isEmpty) continue;
+      roots.add(
+        HomeworkTreeNode(
+          id: 'mathl:$grade',
+          titleKo: elemCourseTitle(grade),
+          children: units,
+        ),
+      );
+    }
+    return roots;
+  }
+
   static List<HomeworkTreeNode> rootsFor(MathHomeworkMode mode) =>
       switch (mode) {
         MathHomeworkMode.byGrade => byGrade(),
         MathHomeworkMode.byConcept => byConcept(),
+        MathHomeworkMode.byCenter => byCenter(),
       };
 }

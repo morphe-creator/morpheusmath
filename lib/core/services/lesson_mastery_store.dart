@@ -14,6 +14,9 @@ import 'package:morpheusmath/features/english_grammar/data/grammar_map_tabs.dart
 import 'package:morpheusmath/features/history/data/history_domains.dart';
 import 'package:morpheusmath/features/korean/data/korean_vocabulary_training.dart';
 import 'package:morpheusmath/features/korean/data/korean_vocabulary_unlock.dart';
+import 'package:morpheusmath/core/learning_pass/learning_pass.dart';
+import 'package:morpheusmath/features/korean_grammar/data/korean_grammar_forest.dart';
+import 'package:morpheusmath/features/korean_grammar/data/korean_grammar_learning_pass.dart';
 import 'package:morpheusmath/features/math_training/data/gamification_repository.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -58,6 +61,27 @@ class LessonMasteryStore {
   bool get nonfictionOwned =>
       _prefs.getBool(StorageKeys.nonfictionTreeOwned) ?? false;
 
+  /// 중등 국어문법 학습 자유이용권(전단원). bool 키 또는 공용 학습 자유이용권 id.
+  bool get koreanGrammarMiddleOwned =>
+      LearningPassStore(_prefs).hasFullPass(koreanGrammarMiddlePassSubject());
+
+  /// 국어 문법 [levelId]의 단원이 학습 자유이용권(전단원 또는 그 단원)으로 열렸는지.
+  bool ownsKoreanGrammarUnit(String? levelId) {
+    final subject = koreanGrammarMiddlePassSubject();
+    final pass = LearningPassStore(_prefs);
+    if (pass.hasFullPass(subject)) return true;
+    if (levelId == null) return false;
+    final unit = KoreanGrammarForest.byId(levelId)?.unitIndex ?? 0;
+    if (unit < 1) return false;
+    return pass.boughtUnit(subject, koreanGrammarPassUnitId(unit));
+  }
+
+  /// 중등 국어문법 학습 자유이용권을 켠다(별은 화면에서 이미 냈다). 서버 필드도 함께 켠다.
+  Future<void> markKoreanGrammarMiddleOwned() async {
+    await _prefs.setBool(StorageKeys.koreanGrammarMiddleTreeOwned, true);
+    await LearningPassStore(_prefs).grantFull(koreanGrammarMiddlePassSubject());
+  }
+
   bool ownsHistoryTree(HistoryTree tree) => switch (tree) {
     HistoryTree.foundation => historyFoundationOwned,
     HistoryTree.standard => historyStandardOwned,
@@ -82,6 +106,7 @@ class LessonMasteryStore {
     LessonTrack.history => ownsHistoryTreeForLevel(levelId),
     LessonTrack.nonfiction => nonfictionOwned,
     LessonTrack.stagedReading => nonfictionOwned,
+    LessonTrack.koreanGrammar => ownsKoreanGrammarUnit(levelId),
     _ => false,
   };
 
@@ -104,7 +129,7 @@ class LessonMasteryStore {
       StarKind.red,
       tab.treePassRedCost,
       category: StarLedgerCategory.enGrammar,
-      labelKo: '${tab.labelKo} 영문법 트리 이용권',
+      labelKo: '${tab.labelKo} 영문법 학습 자유이용권',
       contentId: 'EN-GRAMMAR-${tab.treePassStorageSuffix.toUpperCase()}-TREE',
     );
     if (!ok) return false;
@@ -132,7 +157,7 @@ class LessonMasteryStore {
       StarKind.red,
       band.treePassRedCost,
       category: StarLedgerCategory.other,
-      labelKo: '국어 어휘 ${band.title} 트리 이용권',
+      labelKo: '국어 어휘 ${band.title} 학습 자유이용권',
       contentId: 'KOREAN-VOCAB-${band.name.toUpperCase()}-TREE',
     );
     if (!ok) return false;
@@ -200,7 +225,7 @@ class LessonMasteryStore {
         StarKind.red,
         StarEconomy.curriculumTreePassRedCost,
         category: StarLedgerCategory.historyLesson,
-        labelKo: '중등 세계사 트리자유이용권',
+        labelKo: '중등 세계사 학습 자유이용권',
         contentId: 'HST3-TREE',
       );
       if (!ok) return false;
@@ -216,7 +241,7 @@ class LessonMasteryStore {
       StarKind.red,
       StarEconomy.socialTreePassRedCost,
       category: StarLedgerCategory.socialLesson,
-      labelKo: int1 ? '통합사회1 트리자유이용권' : '통합사회2 트리자유이용권',
+      labelKo: int1 ? '통합사회1 학습 자유이용권' : '통합사회2 학습 자유이용권',
       contentId: int1 ? 'INT1-TREE' : 'INT2-TREE',
     );
     if (!ok) return false;
@@ -252,7 +277,7 @@ class LessonMasteryStore {
       StarKind.red,
       historyTreeRedCost(tree),
       category: StarLedgerCategory.historyLesson,
-      labelKo: ' 트리자유이용권',
+      labelKo: '${tree.titleKo} 학습 자유이용권',
       contentId: switch (tree) {
         HistoryTree.foundation => 'HST2-TREE',
         HistoryTree.standard => 'HST1-TREE',
@@ -320,7 +345,7 @@ class LessonMasteryStore {
       StarKind.red,
       cost,
       category: StarLedgerCategory.mathLesson,
-      labelKo: '수학학습소 「$title」 트리 이용권',
+      labelKo: '수학학습소 「$title」 학습 자유이용권',
       contentId: 'ELEM-LAB-TREE-$id',
     );
     if (!ok) return false;

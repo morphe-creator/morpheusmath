@@ -55,7 +55,38 @@ void main() {
           throwsFormatException,
         );
       }
-      expect(checks, 435);
+      expect(checks, 438);
+    },
+  );
+
+  test(
+    'INF-27 isolates equal accuracy, alert tradeoffs, and undefined recall',
+    () {
+      final spec = informaticsLabSpecs['INF-27']!;
+      final cautious = runInformaticsLab(spec, ['정상 7 / 이상 3', '신중하게 경보']);
+      final broad = runInformaticsLab(spec, ['정상 7 / 이상 3', '넉넉히 경보']);
+      expect(
+        cautious,
+        containsAll([
+          '정확도: 80%',
+          '이상 재현율: 66.7%',
+          '누락 5점·오탐 1점이면 오류 비용 6점',
+          '누락 1점·오탐 4점이면 오류 비용 5점',
+        ]),
+      );
+      expect(
+        broad,
+        containsAll([
+          '정확도: 80%',
+          '이상 재현율: 100%',
+          '누락 5점·오탐 1점이면 오류 비용 2점',
+          '누락 1점·오탐 4점이면 오류 비용 8점',
+        ]),
+      );
+      expect(
+        runInformaticsLab(spec, ['정상 10 / 이상 0', '넉넉히 경보']),
+        contains('이상 재현율: 미정의 (실제 이상 없음)'),
+      );
     },
   );
 

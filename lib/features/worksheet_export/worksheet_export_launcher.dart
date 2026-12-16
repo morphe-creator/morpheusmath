@@ -50,10 +50,46 @@ class WorksheetExportHub {
   static const fontRegularAsset = 'assets/fonts/worksheet/GothicA1-Regular.ttf';
   static const fontBoldAsset = 'assets/fonts/worksheet/GothicA1-Bold.ttf';
 
+  /// 한자(CJK) 보조 글꼴 — 본문 글꼴에 없는 한자(例: 記述, 仁)가 ? 로 바뀌지 않게 PDF 에 함께 쓴다 (Noto Sans KR 한자 부분집합, OFL)
+  static const fontHanjaAsset = 'assets/fonts/worksheet/NotoSansKR-Hanja-Regular.ttf';
+
   static WorksheetFonts? _fonts;
 
-  static Future<WorksheetFonts> fonts() async =>
-      _fonts ??= WorksheetFonts(regular: await rootBundle.load(fontRegularAsset), bold: await rootBundle.load(fontBoldAsset));
+  static Future<WorksheetFonts> fonts() async {
+    final cached = _fonts;
+    if (cached != null) return cached;
+    ByteData? hanja;
+    try {
+      hanja = await rootBundle.load(fontHanjaAsset);
+    } catch (_) {
+      hanja = null; // 보조 글꼴이 없으면 한자만 ? 로 바뀐다 (학습지는 그대로 만든다)
+    }
+    return _fonts = WorksheetFonts(regular: await rootBundle.load(fontRegularAsset), bold: await rootBundle.load(fontBoldAsset), hanja: hanja);
+  }
+
+  /// 마지막 쪽 모페스쿨 QR 홍보 배너 (2026-12-13). 에셋이 없거나 읽기 실패면 null → 배너 없이 안내 문구만.
+  static const closingBannerAsset = 'assets/images/worksheet_promo_banner.png';
+  static const closingBannerWidthPx = 1907;
+  static const closingBannerHeightPx = 762;
+
+  static MaterialImage? _closingBanner;
+  static bool _closingBannerTried = false;
+
+  static Future<MaterialImage?> closingBanner() async {
+    if (_closingBannerTried) return _closingBanner;
+    _closingBannerTried = true;
+    try {
+      final data = await rootBundle.load(closingBannerAsset);
+      _closingBanner = MaterialImage(
+        data.buffer.asUint8List(data.offsetInBytes, data.lengthInBytes),
+        closingBannerWidthPx,
+        closingBannerHeightPx,
+      );
+    } catch (_) {
+      _closingBanner = null;
+    }
+    return _closingBanner;
+  }
 
   /// [adapterId] 어댑터 안에서만 단원을 찾는다(다른 과목 단원은 만들지 않음).
   static WorksheetUnitSpec? unitOf(String adapterId, String unitId) {
@@ -138,7 +174,8 @@ Future<void> openWorksheetExportForUnit(
     // 진행 표시가 먼저 그려지도록 한 프레임 양보
     await Future<void>.delayed(const Duration(milliseconds: 50));
     final fonts = req.format == WorksheetFormat.pdf ? await WorksheetExportHub.fonts() : null;
-    final bytes = await WorksheetExporter.render(req, fonts: fonts, rasterizer: OffscreenFigureRasterizer());
+    final banner = await WorksheetExportHub.closingBanner();
+    final bytes = await WorksheetExporter.render(req, fonts: fonts, rasterizer: OffscreenFigureRasterizer(), closingBanner: banner);
     final dir = await MathWorksheetExporter.preferredSaveDirectory();
     if (!await dir.exists()) await dir.create(recursive: true);
     final file = File('${dir.path}${Platform.pathSeparator}${req.fileName}');

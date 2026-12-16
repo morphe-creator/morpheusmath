@@ -7,6 +7,7 @@ library;
 import 'dart:math';
 
 import 'package:morpheusmath/features/math_training/elementary/data/elem_upper_kit.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/mid2_geo_kit.dart' show geoUsed;
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_course.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_figure.dart';
 
@@ -224,6 +225,7 @@ final ElemTree _m2Tri2 = manuscriptTree(
           // RHS 는 cos A = AC ÷ AB, SAS 는 tan A = BC ÷ AC 로 그림의 모양을 글의 길이에 맞춘다.
           final a = switch (kind) { 1 => acos(l / h) / _deg, 2 => atan(h / l) / _deg, _ => a0 };
           const names = ['RHA 합동', 'RHS 합동', 'SAS 합동', '합동이라고 할 수 없다'];
+          const nameExtra = 'ASA 합동'; // 직각삼각형에서 각만 보고 합동이라고 하는 오답
           final p = _twoRight(a);
           late String given, why;
           late ElemGeoFigure fig;
@@ -248,7 +250,7 @@ final ElemTree _m2Tri2 = manuscriptTree(
                 ..['E'] = (p['F']!.$1 + 9 * tan(a * _deg), 0);
               fig = _geo(q, seg: const ['AB', 'BC', 'CA', 'DE', 'EF', 'FD'], right: const ['ACB', 'DFE'], ang: [('CAB', '$a0°'), ('FDE', '$a0°')]);
           }
-          return choiceQ(r, '∠C와 ∠F가 직각인 두 직각삼각형 ABC와 DEF에서 $given. 두 삼각형은 어떤 조건으로 합동일까요?', names[kind], [for (var k = 0; k < 4; k++) if (k != kind) names[k]], why,
+          return midChoiceQ(r, '∠C와 ∠F가 직각인 두 직각삼각형 ABC와 DEF에서 $given. 두 삼각형은 어떤 조건으로 합동일까요?', names[kind], [for (var k = 0; k < 4; k++) if (k != kind) names[k], nameExtra], why,
               figure: fig);
         case 1:
           final n = rnd(r, 3, 14), a = 25 + (n * 7) % 40, byAngle = r.nextBool(), askBc = r.nextBool();
@@ -353,21 +355,24 @@ final ElemTree _m2Tri3 = manuscriptTree(
           final p = _withCircum(b, c);
           return numQ('점 O가 △ABC의 외심이고 OA = $n cm일 때, 두 선분 OB와 OC의 길이의 합은 몇 cm일까요?', 2 * n,
               '외심에서 세 꼭짓점까지의 거리는 같아요. OB = OC = $n cm, 합은 ${2 * n} cm',
-              figure: _geo(p, poly: 'ABC', dash: const ['OA', 'OB', 'OC'], circle: [('O', _rad(p, 'O', 'A'))], dot: const ['O'], side: [('OA', '$n cm')]));
+              figure: _geo(p, poly: 'ABC', dash: const ['OA', 'OB', 'OC'], dot: const ['O'], side: [('OA', '$n cm'), ('OB', '?'), ('OC', '?')]))
+              .withSolution(_geo(p, poly: 'ABC', dash: const ['OA', 'OB', 'OC'], circle: [('O', _rad(p, 'O', 'A'))], tick: const [('OA', 1), ('OB', 1), ('OC', 1)], dot: const ['O'], side: [('OA', '$n cm')]));
         case 1:
           final k = rnd(r, 3, 13), b = 25 + (k * 7) % 40;
           final p = <String, _Pt>{'A': (0, 10 * tan(b * _deg)), 'B': (10, 0), 'C': (0, 0)};
           p['O'] = _mul(_add(p['A']!, p['B']!), 0.5);
           return numQ('∠C = 90°인 직각삼각형 ABC에서 AB = ${2 * k} cm일 때, △ABC의 외접원의 반지름의 길이는 몇 cm일까요?', k,
               '직각삼각형의 외심은 빗변의 중점이에요. 반지름 = ${2 * k} ÷ 2 = $k (cm)',
-              figure: _geo(p, poly: 'ABC', dash: const ['OC'], right: const ['ACB'], circle: [('O', _rad(p, 'O', 'A'))], dot: const ['O'], side: [('AB', '${2 * k} cm')]));
+              figure: geoUsed(_geo(p, poly: 'ABC', right: const ['ACB'], side: [('AB', '${2 * k} cm')])))
+              .withSolution(_geo(p, poly: 'ABC', dash: const ['OC'], right: const ['ACB'], circle: [('O', _rad(p, 'O', 'A'))], tick: const [('OA', 1), ('OB', 1), ('OC', 1)], dot: const ['O'], side: [('AB', '${2 * k} cm')]));
         case 2:
           final c = rnd(r, 35, 80), b = _shape(c, max(15, 91 - c), 80);
           final al = 90 - c;
           final p = _withCircum(b, c);
           return numQ('점 O가 △ABC의 외심이고 ∠OAB = $al°일 때, ∠AOB의 크기는?', 180 - 2 * al,
               'OA = OB이므로 △OAB는 이등변삼각형이에요. ∠OBA = $al°, ∠AOB = 180° − $al° × 2 = ${180 - 2 * al}°',
-              figure: _geo(p, poly: 'ABC', dash: const ['OA', 'OB', 'OC'], circle: [('O', _rad(p, 'O', 'A'))], dot: const ['O'], ang: [('OAB', '$al°'), ('AOB', '?')]));
+              figure: _geo(p, poly: 'ABC', dash: const ['OA', 'OB'], dot: const ['O'], ang: [('OAB', '$al°'), ('AOB', '?')]))
+              .withSolution(_geo(p, poly: 'ABC', dash: const ['OA', 'OB'], circle: [('O', _rad(p, 'O', 'A'))], tick: const [('OA', 1), ('OB', 1)], dot: const ['O'], ang: [('OAB', '$al°'), ('OBA', '$al°')]));
         default:
           while (true) {
             final kind = r.nextInt(3);
@@ -395,26 +400,30 @@ final ElemTree _m2Tri3 = manuscriptTree(
           final p = _withCircum(al + be, be + ga);
           return numQ('점 O가 △ABC의 외심이고 ∠OAB = $al°, ∠OBC = $be°일 때, ∠OCA의 크기는?', ga,
               '∠OAB + ∠OBC + ∠OCA = 90°이므로 ∠OCA = 90° − $al° − $be° = $ga°',
-              figure: _geo(p, poly: 'ABC', dash: const ['OA', 'OB', 'OC'], circle: [('O', _rad(p, 'O', 'A'))], dot: const ['O'], ang: [('OAB', '$al°'), ('OBC', '$be°'), ('OCA', '?')]));
+              figure: _geo(p, poly: 'ABC', dash: const ['OA', 'OB', 'OC'], dot: const ['O'], ang: [('OAB', '$al°'), ('OBC', '$be°'), ('OCA', '?')]))
+              .withSolution(_geo(p, poly: 'ABC', dash: const ['OA', 'OB', 'OC'], circle: [('O', _rad(p, 'O', 'A'))], tick: const [('OA', 1), ('OB', 1), ('OC', 1)], dot: const ['O'], ang: [('OAB', '$al°'), ('OBA', '$al°'), ('OBC', '$be°'), ('OCB', '$be°')]));
         case 1:
           final a = rnd(r, 30, 85), b = _shape(a, max(10, 91 - a), 85);
           final p = _withCircum(b, 180 - a - b);
           return numQ('점 O가 △ABC의 외심이고 ∠A = $a°일 때, ∠BOC의 크기는?', 2 * a,
               '∠BOC = 2∠A = $a° × 2 = ${2 * a}°',
-              figure: _geo(p, poly: 'ABC', dash: const ['OB', 'OC'], circle: [('O', _rad(p, 'O', 'A'))], dot: const ['O'], ang: [('CAB', '$a°'), ('BOC', '?')]));
+              figure: _geo(p, poly: 'ABC', dash: const ['OB', 'OC'], dot: const ['O'], ang: [('CAB', '$a°'), ('BOC', '?')]))
+              .withSolution(_geo(p, poly: 'ABC', dash: const ['OB', 'OC'], circle: [('O', _rad(p, 'O', 'A'))], dot: const ['O'], ang: [('CAB', '$a°'), ('BOC', '${2 * a}°')]));
         case 2:
           final a = rnd(r, 30, 85), b = _shape(a, max(10, 91 - a), 85);
           final p = _withCircum(b, 180 - a - b);
           return numQ('점 O가 △ABC의 외심이고 ∠BOC = ${2 * a}°일 때, ∠A의 크기는?', a,
               '∠BOC = 2∠A이므로 ∠A = ${2 * a}° ÷ 2 = $a°',
-              figure: _geo(p, poly: 'ABC', dash: const ['OB', 'OC'], circle: [('O', _rad(p, 'O', 'A'))], dot: const ['O'], ang: [('BOC', '${2 * a}°'), ('CAB', '?')]));
+              figure: _geo(p, poly: 'ABC', dash: const ['OB', 'OC'], dot: const ['O'], ang: [('BOC', '${2 * a}°'), ('CAB', '?')]))
+              .withSolution(_geo(p, poly: 'ABC', dash: const ['OB', 'OC'], circle: [('O', _rad(p, 'O', 'A'))], dot: const ['O'], ang: [('BOC', '${2 * a}°'), ('CAB', '$a°')]));
         default:
           final al = rnd(r, 10, 60), ga = rnd(r, 10, 80 - al);
           final be = 90 - al - ga;
           final p = _withCircum(al + be, be + ga);
           return numQ('점 O가 △ABC의 외심이고 ∠OBA = $al°, ∠OCA = $ga°일 때, ∠A의 크기는?', al + ga,
               'OA = OB = OC이므로 ∠OAB = ∠OBA = $al°, ∠OAC = ∠OCA = $ga°. ∠A = $al° + $ga° = ${al + ga}°',
-              figure: _geo(p, poly: 'ABC', dash: const ['OA', 'OB', 'OC'], circle: [('O', _rad(p, 'O', 'A'))], dot: const ['O'], ang: [('OBA', '$al°'), ('OCA', '$ga°')]));
+              figure: _geo(p, poly: 'ABC', dash: const ['OB', 'OC'], dot: const ['O'], ang: [('OBA', '$al°'), ('OCA', '$ga°'), ('CAB', '?')]))
+              .withSolution(_geo(p, poly: 'ABC', dash: const ['OA', 'OB', 'OC'], circle: [('O', _rad(p, 'O', 'A'))], tick: const [('OA', 1), ('OB', 1), ('OC', 1)], dot: const ['O'], ang: [('OBA', '$al°'), ('OAB', '$al°'), ('OCA', '$ga°'), ('OAC', '$ga°')]));
       }
     }),
   ],
@@ -445,25 +454,29 @@ final ElemTree _m2Tri4 = manuscriptTree(
           final (p, rad) = _withIn(2 * be, 2 * ga);
           return numQ('점 I가 △ABC의 내심이고 ∠IAB = $al°, ∠IBC = $be°일 때, ∠ICA의 크기는?', ga,
               '∠A + ∠B + ∠C = 180°의 절반: ∠IAB + ∠IBC + ∠ICA = 90°, ∠ICA = 90° − $al° − $be° = $ga°',
-              figure: _geo(p, poly: 'ABC', dash: const ['IA', 'IB', 'IC'], circle: [('I', rad)], dot: const ['I'], ang: [('IAB', '$al°'), ('IBC', '$be°'), ('ICA', '?')]));
+              figure: _geo(p, poly: 'ABC', dash: const ['IA', 'IB', 'IC'], dot: const ['I'], ang: [('IAB', '$al°'), ('IBC', '$be°'), ('ICA', '?')]))
+              .withSolution(_geo(p, poly: 'ABC', dash: const ['IA', 'IB', 'IC'], circle: [('I', rad)], dot: const ['I'], ang: [('IAB', '$al°'), ('CAI', '$al°'), ('IBC', '$be°'), ('ABI', '$be°'), ('ICA', '$ga°'), ('BCI', '$ga°')]));
         case 1:
           final a = 2 * rnd(r, 15, 60), b = _shape(a, 20, 160 - a);
           final (p, rad) = _withIn(b, 180 - a - b);
           return numQ('점 I가 △ABC의 내심이고 ∠A = $a°일 때, ∠BIC의 크기는?', 90 + a ~/ 2,
               '∠BIC = 90° + ∠A ÷ 2 = 90° + ${a ~/ 2}° = ${90 + a ~/ 2}°',
-              figure: _geo(p, poly: 'ABC', seg: const ['IB', 'IC'], circle: [('I', rad)], dot: const ['I'], ang: [('CAB', '$a°'), ('BIC', '?')]));
+              figure: _geo(p, poly: 'ABC', seg: const ['IB', 'IC'], dot: const ['I'], ang: [('CAB', '$a°'), ('BIC', '?')]))
+              .withSolution(_geo(p, poly: 'ABC', seg: const ['IB', 'IC'], circle: [('I', rad)], dot: const ['I'], ang: [('CAB', '$a°'), ('ABI', '•'), ('IBC', '•'), ('BCI', '∘'), ('ICA', '∘')]));
         case 2:
           final a = 2 * rnd(r, 15, 60), b = _shape(a, 20, 160 - a);
           final (p, rad) = _withIn(b, 180 - a - b);
           return numQ('점 I가 △ABC의 내심이고 ∠BIC = ${90 + a ~/ 2}°일 때, ∠A의 크기는?', a,
               '∠BIC = 90° + ∠A ÷ 2이므로 ∠A = (${90 + a ~/ 2}° − 90°) × 2 = $a°',
-              figure: _geo(p, poly: 'ABC', seg: const ['IB', 'IC'], circle: [('I', rad)], dot: const ['I'], ang: [('BIC', '${90 + a ~/ 2}°'), ('CAB', '?')]));
+              figure: _geo(p, poly: 'ABC', seg: const ['IB', 'IC'], dot: const ['I'], ang: [('BIC', '${90 + a ~/ 2}°'), ('CAB', '?')]))
+              .withSolution(_geo(p, poly: 'ABC', seg: const ['IB', 'IC'], circle: [('I', rad)], dot: const ['I'], ang: [('BIC', '${90 + a ~/ 2}°'), ('ABI', '•'), ('IBC', '•'), ('BCI', '∘'), ('ICA', '∘')]));
         default:
           final be = rnd(r, 10, 60), ga = rnd(r, 10, 80 - be);
           final (p, rad) = _withIn(2 * be, 2 * ga);
           return numQ('점 I가 △ABC의 내심이고 ∠IBA = $be°, ∠ICA = $ga°일 때, ∠A의 크기는?', 180 - 2 * be - 2 * ga,
               '∠B = $be° × 2 = ${2 * be}°, ∠C = $ga° × 2 = ${2 * ga}°이므로 ∠A = 180° − ${2 * be}° − ${2 * ga}° = ${180 - 2 * be - 2 * ga}°',
-              figure: _geo(p, poly: 'ABC', dash: const ['IA', 'IB', 'IC'], circle: [('I', rad)], dot: const ['I'], ang: [('IBA', '$be°'), ('ICA', '$ga°')]));
+              figure: _geo(p, poly: 'ABC', dash: const ['IB', 'IC'], dot: const ['I'], ang: [('IBA', '$be°'), ('ICA', '$ga°'), ('CAB', '?')]))
+              .withSolution(_geo(p, poly: 'ABC', dash: const ['IB', 'IC'], circle: [('I', rad)], dot: const ['I'], ang: [('IBA', '$be°'), ('CBI', '$be°'), ('ICA', '$ga°'), ('BCI', '$ga°')]));
       }
     }),
     stage('중2-삼각형-04', 'compute2', _c, '내접원과 길이 · 넓이', 16, 'M2-TRI-04-C2', (r, i) {
@@ -486,7 +499,8 @@ final ElemTree _m2Tri4 = manuscriptTree(
           final (lo, hi) = (min(a, b), max(a, b));
           return numQ('점 I가 △ABC의 내심이고 내접원의 반지름의 길이가 $rr cm, △ABC의 둘레의 길이가 $perim cm일 때, △ABC의 넓이는 몇 cm²일까요?', rr * perim ~/ 2,
               '△ABC = △IAB + △IBC + △ICA = $rr × $perim ÷ 2 = ${rr * perim ~/ 2} (cm²)',
-              figure: _geo(rightIn(lo, hi), poly: 'ABC', dash: const ['IA', 'IB', 'IC'], circle: [('I', rr.toDouble())], dot: const ['I']));
+              figure: _geo(rightIn(lo, hi), poly: 'ABC', circle: [('I', rr.toDouble())], dot: const ['I']))
+              .withSolution(_geo(rightIn(lo, hi), poly: 'ABC', dash: const ['IA', 'IB', 'IC'], circle: [('I', rr.toDouble())], dot: const ['I']));
         case 2:
           while (true) {
             final x = rnd(r, 2, 9), y = rnd(r, 2, 9), z = rnd(r, 2, 9);
@@ -511,7 +525,8 @@ final ElemTree _m2Tri4 = manuscriptTree(
           final (lo, hi) = (min(a, b), max(a, b));
           return numQ('점 I가 △ABC의 내심이고 △ABC의 넓이가 $area cm², 둘레의 길이가 $perim cm일 때, 내접원의 반지름의 길이는 몇 cm일까요?', rr,
               '넓이 = r × 둘레 ÷ 2이므로 $area = r × $perim ÷ 2, r = $rr (cm)',
-              figure: _geo(rightIn(lo, hi), poly: 'ABC', dash: const ['IA', 'IB', 'IC'], circle: [('I', rr.toDouble())], dot: const ['I']));
+              figure: _geo(rightIn(lo, hi), poly: 'ABC', circle: [('I', rr.toDouble())], dot: const ['I']))
+              .withSolution(_geo(rightIn(lo, hi), poly: 'ABC', dash: const ['IA', 'IB', 'IC'], circle: [('I', rr.toDouble())], dot: const ['I']));
       }
     }),
   ],
@@ -534,26 +549,27 @@ final ElemTree _m2TriApplied = appliedTree(
     if (i.isEven) {
       final p = _withCircum(b, 180 - a - b);
       return numQ('점 O가 △ABC의 외심이고 ∠A = $a°일 때, ∠BOC = □°예요. □에 알맞은 수는?', 2 * a, '∠BOC = 2∠A = ${2 * a}°',
-          figure: _geo(p, poly: 'ABC', dash: const ['OB', 'OC'], circle: [('O', _rad(p, 'O', 'A'))], dot: const ['O'], ang: [('CAB', '$a°'), ('BOC', '□°')]));
+          figure: _geo(p, poly: 'ABC', dash: const ['OB', 'OC'], dot: const ['O'], ang: [('CAB', '$a°'), ('BOC', '□°')]));
     }
     final (p, rad) = _withIn(b, 180 - a - b);
     return numQ('점 I가 △ABC의 내심이고 ∠A = $a°일 때, ∠BIC = □°예요. □에 알맞은 수는?', 90 + a ~/ 2, '∠BIC = 90° + ${a ~/ 2}° = ${90 + a ~/ 2}°',
-        figure: _geo(p, poly: 'ABC', seg: const ['IB', 'IC'], circle: [('I', rad)], dot: const ['I'], ang: [('CAB', '$a°'), ('BIC', '□°')]));
+        figure: _geo(p, poly: 'ABC', seg: const ['IB', 'IC'], dot: const ['I'], ang: [('CAB', '$a°'), ('BIC', '□°')]));
   },
   reverse: (r, i) {
     // ∠A = 2k (예각) → ∠BOC = 4k, ∠BIC = 90 + k
     final k = rnd(r, 13, 42), b = _shape(k, max(20, 91 - 2 * k), 80);
     final p = _withCircum(b, 180 - 2 * k - b);
     p['I'] = _incircle(p['A']!, p['B']!, p['C']!).$1;
-    final fig = _geo(p, poly: 'ABC', seg: const ['OB', 'OC'], dash: const ['IB', 'IC'], dot: const ['O', 'I']);
+    ElemGeoFigure fig(String boc, String bic) =>
+        _geo(p, poly: 'ABC', seg: const ['OB', 'OC'], dash: const ['IB', 'IC'], dot: const ['O', 'I'], ang: [('BOC', boc), ('BIC', bic)]);
     if (i.isEven) {
       return numQ('점 O와 점 I가 각각 △ABC의 외심과 내심이고 ∠BOC = ${4 * k}°일 때, ∠BIC의 크기는?', 90 + k,
           '∠A = ${4 * k}° ÷ 2 = ${2 * k}°, ∠BIC = 90° + ${2 * k}° ÷ 2 = ${90 + k}°',
-          figure: fig);
+          figure: fig('${4 * k}°', '?'));
     }
     return numQ('점 O와 점 I가 각각 △ABC의 외심과 내심이고 ∠BIC = ${90 + k}°일 때, ∠BOC의 크기는?', 4 * k,
         '∠A = (${90 + k}° − 90°) × 2 = ${2 * k}°, ∠BOC = 2∠A = ${4 * k}°',
-        figure: fig);
+        figure: fig('?', '${90 + k}°'));
   },
   mix: (r, i) {
     if (i.isEven) {

@@ -16,6 +16,7 @@ import 'package:morpheusmath/features/math_training/domain/grade_band.dart';
 import 'package:morpheusmath/features/math_training/domain/grading_calculator.dart';
 import 'package:morpheusmath/features/math_training/domain/math_skill_tab.dart';
 import 'package:morpheusmath/features/math_training/presentation/skill_tree/skill_tree_map.dart';
+import 'package:morpheusmath/features/worksheet_export/worksheet_range_math.dart';
 import 'package:morpheusmath/l10n/app_localizations.dart';
 
 class SkillTreeTabPanel extends ConsumerStatefulWidget {
@@ -356,6 +357,28 @@ class _SkillTreeTabPanelState extends ConsumerState<SkillTreeTabPanel> {
                   color: wrongCount > 0 ? Colors.redAccent : Colors.white54,
                   onTap: () => _onWrongPoolTap(context),
                 ),
+                // 모의시험 보기: 진도별 보기(단원 줄이 있을 때)에서만
+                if (widget.lanes != null && levels.isNotEmpty) ...[
+                  const SizedBox(height: 8),
+                  _LeftControlButton(
+                    key: const ValueKey('mathMockExamButton'),
+                    label: '모의시험\n보기',
+                    icon: Icons.quiz_outlined,
+                    isSelected: false,
+                    color: accent,
+                    onTap: () => openMathRangeExam(context, ref, initialTab: CurriculumProgressTree.tabOf(levels.first.id)),
+                  ),
+                  // 학습지 만들기: 모의시험 보기 바로 아래 (소단원 선택 → 개념정리 + 문제 학습지)
+                  const SizedBox(height: 8),
+                  _LeftControlButton(
+                    key: const ValueKey('mathWorksheetButton'),
+                    label: '학습지\n만들기',
+                    icon: Icons.description_outlined,
+                    isSelected: false,
+                    color: accent,
+                    onTap: () => openMathRangeExam(context, ref, initialTab: CurriculumProgressTree.tabOf(levels.first.id), worksheet: true),
+                  ),
+                ],
                     ],
                   ),
                 ),
@@ -410,6 +433,7 @@ enum _WrongPoolDialogAction { cancel, start, clear }
 // 왼쪽 컨트롤 버튼 (세로 스택용, 간단한 스타일)
 class _LeftControlButton extends StatelessWidget {
   const _LeftControlButton({
+    super.key,
     required this.label,
     this.icon,
     required this.isSelected,

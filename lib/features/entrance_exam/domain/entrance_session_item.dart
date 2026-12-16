@@ -59,31 +59,29 @@ class EntranceSessionItem {
       (openId != null && openId!.isNotEmpty) ? openId! : levelId;
 
   List<List<String>> get allAcceptedWordLists => [
-        if (correctWords.isNotEmpty) correctWords,
-        ...acceptedVariants,
-      ];
+    if (correctWords.isNotEmpty) correctWords,
+    ...acceptedVariants,
+  ];
 
   Map<String, Object?> toJson() => {
-        'levelId': levelId,
-        'titleKo': titleKo,
-        'laneTitle': laneTitle,
-        'area': area.name,
-        'kind': kind.name,
-        'question': question,
-        if (explanation.isNotEmpty) 'explanation': explanation,
-        if (passage != null && passage!.isNotEmpty) 'passage': passage,
-        if (choices.isNotEmpty) 'choices': choices,
-        if (correctIndex != null) 'correctIndex': correctIndex,
-        if (choiceExplanations.isNotEmpty)
-          'choiceExplanations': choiceExplanations,
-        if (promptLabel != null) 'promptLabel': promptLabel,
-        if (koreanGloss != null) 'koreanGloss': koreanGloss,
-        if (correctWords.isNotEmpty) 'correctWords': correctWords,
-        if (acceptedVariants.isNotEmpty)
-          'acceptedVariants': acceptedVariants,
-        if (poolWords.isNotEmpty) 'poolWords': poolWords,
-        if (openId != null && openId!.isNotEmpty) 'openId': openId,
-      };
+    'levelId': levelId,
+    'titleKo': titleKo,
+    'laneTitle': laneTitle,
+    'area': area.name,
+    'kind': kind.name,
+    'question': question,
+    if (explanation.isNotEmpty) 'explanation': explanation,
+    if (passage != null && passage!.isNotEmpty) 'passage': passage,
+    if (choices.isNotEmpty) 'choices': choices,
+    if (correctIndex != null) 'correctIndex': correctIndex,
+    if (choiceExplanations.isNotEmpty) 'choiceExplanations': choiceExplanations,
+    if (promptLabel != null) 'promptLabel': promptLabel,
+    if (koreanGloss != null) 'koreanGloss': koreanGloss,
+    if (correctWords.isNotEmpty) 'correctWords': correctWords,
+    if (acceptedVariants.isNotEmpty) 'acceptedVariants': acceptedVariants,
+    if (poolWords.isNotEmpty) 'poolWords': poolWords,
+    if (openId != null && openId!.isNotEmpty) 'openId': openId,
+  };
 
   /// 없는 단원 ID도 문자열 그대로 읽는다. levelId가 비면 null.
   static EntranceSessionItem? fromJson(Object? raw) {
@@ -111,16 +109,21 @@ class EntranceSessionItem {
       area: area,
       kind: kind,
       question: raw['question'] is String ? raw['question'] as String : '',
-      explanation:
-          raw['explanation'] is String ? raw['explanation'] as String : '',
+      explanation: raw['explanation'] is String
+          ? raw['explanation'] as String
+          : '',
       passage: raw['passage'] is String ? raw['passage'] as String : null,
       choices: choices,
-      correctIndex: raw['correctIndex'] is int ? raw['correctIndex'] as int : null,
+      correctIndex: raw['correctIndex'] is int
+          ? raw['correctIndex'] as int
+          : null,
       choiceExplanations: _stringList(raw['choiceExplanations']),
-      promptLabel:
-          raw['promptLabel'] is String ? raw['promptLabel'] as String : null,
-      koreanGloss:
-          raw['koreanGloss'] is String ? raw['koreanGloss'] as String : null,
+      promptLabel: raw['promptLabel'] is String
+          ? raw['promptLabel'] as String
+          : null,
+      koreanGloss: raw['koreanGloss'] is String
+          ? raw['koreanGloss'] as String
+          : null,
       correctWords: _stringList(raw['correctWords']),
       acceptedVariants: variants,
       poolWords: _stringList(raw['poolWords']),
@@ -137,24 +140,73 @@ List<String> _stringList(Object? raw) {
   ];
 }
 
-/// 키(단원·주제) 사이를 돌아가며 고른다. 모자라면 같은 항목을 한 번 더 써서 문항 수에 맞춘다.
+/// Text-only paper: omit questions that depend on an illustration we cannot show.
+
+bool entranceNeedsUnshownFigure(String prompt) => RegExp(
+  r'(?:그림|사진|지도|그래프|표)(?:을 보고|를 보고|에서 보이는)|'
+  r'(?:이|위|다음|아래|오른쪽|왼쪽)\s*(?:그림|사진|지도|그래프|표)(?:의|를|을|은|는|에서|과|와|처럼|\s)',
+).hasMatch(prompt);
+
+/// Reject ambiguous options. Randomize unordered text without shuffling
+/// ordered numeric alternatives or the familiar O / X order.
+(List<String>, int)? entranceDiagnosticChoices(
+  List<String> choices,
+  int correct,
+  Random random,
+) {
+  if (choices.length < 2 ||
+      correct < 0 ||
+      correct >= choices.length ||
+      choices.any((choice) => choice.trim().isEmpty) ||
+      choices
+              .map((choice) => choice.replaceAll(RegExp(r'\s+'), ' ').trim())
+              .toSet()
+              .length !=
+          choices.length) {
+    return null;
+  }
+  final numeric = RegExp(r'^[+−\-]?(?:\d|\.\d)');
+  if ((choices.length == 2 && choices.contains('O') && choices.contains('X')) ||
+      choices.every(numeric.hasMatch)) {
+    return (choices, correct);
+  }
+  final order = List<int>.generate(choices.length, (i) => i)..shuffle(random);
+  return ([for (final i in order) choices[i]], order.indexOf(correct));
+}
+
+/// Duplicate prompts are not reused merely to fill a diagnostic quota.
+List<EntranceSessionItem> uniqueEntranceReviewItems(
+  Iterable<EntranceSessionItem> pool,
+) {
+  final seen = <(String, String)>{};
+  String normalize(String text) => text.replaceAll(RegExp(r'\s+'), ' ').trim();
+  return [
+    for (final item in pool)
+      if (seen.add((normalize(item.question), normalize(item.passage ?? ''))))
+        item,
+  ];
+}
+
+/// 키(단원·주제) 사이를 돌아가며 고른다. 한 세션 안에서 같은 항목을 반복하지 않는다.
 List<T> evenSampleByKey<T>(
   List<T> items, {
   required String Function(T item) keyOf,
   required int targetCount,
   required Random random,
 }) {
-  final cap = targetCount.clamp(1, kEntranceMaxQuestions);
+  final cap = targetCount.clamp(0, kEntranceMaxQuestions);
   if (items.isEmpty || cap <= 0) return const [];
 
   final keyOrder = <String>[];
   final byKey = <String, List<T>>{};
   for (final item in items) {
     final key = keyOf(item);
-    byKey.putIfAbsent(key, () {
-      keyOrder.add(key);
-      return <T>[];
-    }).add(item);
+    byKey
+        .putIfAbsent(key, () {
+          keyOrder.add(key);
+          return <T>[];
+        })
+        .add(item);
   }
   for (final key in keyOrder) {
     byKey[key]!.shuffle(random);
@@ -162,14 +214,13 @@ List<T> evenSampleByKey<T>(
 
   final picked = <T>[];
   var lap = 0;
-  while (picked.length < cap && lap < 8) {
+  while (picked.length < cap) {
     var added = false;
     for (final key in keyOrder) {
       if (picked.length >= cap) break;
       final bucket = byKey[key]!;
-      if (bucket.isEmpty) continue;
-      final index = lap < bucket.length ? lap : lap % bucket.length;
-      picked.add(bucket[index]);
+      if (lap >= bucket.length) continue;
+      picked.add(bucket[lap]);
       added = true;
     }
     if (!added) break;
@@ -254,10 +305,16 @@ bool gradeMcItem(EntranceSessionItem item, String? answer) {
   if (answer == null || answer.isEmpty) return false;
   final index = item.correctIndex;
   if (index != null && index >= 0 && index < item.choices.length) {
-    if (answer == item.choices[index] || answer == '$index') return true;
+    // Newly saved answers are zero-based indices. A numeric option
+    // must not be mistaken for a different option's index.
+    final chosenIndex = int.tryParse(answer);
+    if (chosenIndex != null &&
+        chosenIndex >= 0 &&
+        chosenIndex < item.choices.length) {
+      return chosenIndex == index;
+    }
+    return answer == item.choices[index];
   }
-  final parsed = int.tryParse(answer);
-  if (parsed != null && parsed == index) return true;
   return false;
 }
 
@@ -294,6 +351,7 @@ EntranceSubjectResult buildEntrancePaperResult({
   for (var i = 0; i < items.length; i++) {
     final item = items[i];
     final answer = i < answers.length ? answers[i] : null;
+    if (answer == null || answer.trim().isEmpty) continue;
     final correct = gradeEntranceItem(item, answer);
     scores.add(
       EntranceMathItemScore(

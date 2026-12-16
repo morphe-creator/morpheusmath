@@ -73,6 +73,7 @@ class HomeworkAssignment {
     required this.titleKo,
     required this.status,
     this.minScore,
+    this.minAppVersion,
     this.assignedAt,
     this.completedAt,
     this.completedScore,
@@ -88,6 +89,8 @@ class HomeworkAssignment {
   final String titleKo;
   final HomeworkStatus status;
   final int? minScore;
+  /// 새 학습소 숙제(elem:)를 열 수 있는 최소 앱 버전. 없으면 제한 없음.
+  final String? minAppVersion;
   final DateTime? assignedAt;
   final DateTime? completedAt;
   final int? completedScore;
@@ -108,6 +111,10 @@ class HomeworkAssignment {
       titleKo: (map['titleKo'] ?? '').toString(),
       status: HomeworkStatusX.fromWire(map['status']?.toString()),
       minScore: (map['minScore'] as num?)?.toInt(),
+      minAppVersion: () {
+        final raw = (map['minAppVersion'] ?? '').toString().trim();
+        return raw.isEmpty ? null : raw;
+      }(),
       assignedAt: parseAt(map['assignedAt']),
       completedAt: parseAt(map['completedAt']),
       completedScore: (map['completedScore'] as num?)?.toInt(),

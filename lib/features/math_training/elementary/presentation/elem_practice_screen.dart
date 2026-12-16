@@ -30,6 +30,8 @@ import 'package:morpheusmath/features/math_training/elementary/data/elem_progres
 import 'package:morpheusmath/features/math_training/elementary/data/elem_homework.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_course.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_grade.dart';
+import 'package:morpheusmath/features/math_training/elementary/domain/elem_final_assessment.dart';
+import 'package:morpheusmath/features/math_training/elementary/domain/elem_stage_flow.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_figure.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_fraction_policy.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_figure_view.dart';
@@ -42,6 +44,8 @@ import 'package:morpheusmath/features/science/presentation/mech_energy/ey_chrome
 import 'package:morpheusmath/features/science/presentation/mech_energy/ey_concept_view.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_math_text.dart';
 import 'package:morpheusmath/features/horong_orb/data/grade_reward_policy.dart';
+import 'package:morpheusmath/features/horong_orb/data/starlight_shard_wallet.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/elem_final_shard_rewards.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_advanced_ladder_view.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_paren_problem.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_paren_picker.dart';
@@ -61,6 +65,11 @@ class ElemPracticeScreen extends ConsumerStatefulWidget {
     this.autoAdvance = const Duration(milliseconds: 800),
     this.questionCount,
     this.onRunReward,
+    this.subunitShardContentGrade,
+    this.offerFinalWhenDone = false,
+    this.nextLevel,
+    this.nextLevelLabel,
+    this.mockGrade,
   });
 
   final ElemTree tree;
@@ -79,6 +88,21 @@ class ElemPracticeScreen extends ConsumerStatefulWidget {
   /// (예: 심화 Lv 3·4 최초 클리어 「별빛 결정 +N 획득!」). 진도 저장은 그대로다.
   final Future<String?> Function(bool passed)? onRunReward;
 
+  /// Only the real subunit assessment route opts into shard rewards.
+  final int? subunitShardContentGrade;
+
+  /// 소단원 유형을 모두 통과하면 결과 화면에 「총괄평가로」 버튼을 보여 준다(누르면 [ElemGoFinal]을 돌려준다).
+  final bool offerFinalWhenDone;
+
+  /// 심화 한 회를 통과하면 이어서 열 다음 레벨 번호(누르면 [ElemGoNextLevel]을 돌려준다). 없으면 null.
+  final int? nextLevel;
+
+  /// [nextLevel] 버튼 글(예: 「다음: 심화 Lv 3」).
+  final String? nextLevelLabel;
+
+  /// Opt-in independent mock: no guidance, live grading feedback or writes.
+  final int? mockGrade;
+
   @override
   ConsumerState<ElemPracticeScreen> createState() => _ElemPracticeScreenState();
 }
@@ -86,6 +110,11 @@ class ElemPracticeScreen extends ConsumerStatefulWidget {
 class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
   late final Random _random = widget.random ?? Random();
   late List<ElemProblem> _problems;
+  final _mockAnswers = <String>[];
+  Timer? _mockCountdown;
+  int _mockRemaining = 0;
+  bool _mockTimedOut = false;
+  bool get _isMock => widget.mockGrade != null;
   var _index = 0;
   var _input = '';
   var _fracNum = '';
@@ -102,6 +131,7 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
 
   /// 호롱이 「두 번 풀이」 안내([ElemProblem.twoPass])를 이미 본(또는 건너뛴) 문제 번호.
   final Set<int> _guided = {};
+  final Set<String> _guidedKinds = {};
 
   /// O/X 문항에서 「잘 모르겠다」를 고른 문항 번호. 고른 즉시 오답노트에 남겼으므로
   /// 한 회 끝([_finish])에는 다시 넘기지 않는다.
@@ -145,7 +175,7 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
     try {
       _readAloud = ref.read(elemReadAloudEnabledProvider);
     } catch (_) {}
-    if (_store == null) {
+    if (_store == null && !_isMock) {
       ElemProgressStore.open().then((s) {
         if (!mounted) return;
         _store = s;
@@ -161,6 +191,7 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
   @override
   void dispose() {
     _advance?.cancel();
+    _mockCountdown?.cancel();
     unawaited(_tts?.stop());
     super.dispose();
   }
@@ -264,8 +295,30 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
     _pending = null;
     _answered = false;
     _results.clear();
+    _mockAnswers.clear();
+    _mockCountdown?.cancel();
+    _mockTimedOut = false;
+    if (_isMock) {
+      final total = 120 * _problems.length;
+      final end = DateTime.now().add(Duration(seconds: total));
+      _mockRemaining = total;
+      _mockCountdown = Timer.periodic(const Duration(seconds: 1), (timer) {
+        if (_finished) return;
+        final elapsed = (end.difference(DateTime.now()).inMilliseconds / 1000).ceil();
+        final remaining = total - timer.tick;
+        setState(() => _mockRemaining = (elapsed < remaining ? elapsed : remaining).clamp(0, total));
+        if (_mockRemaining > 0) return;
+        _mockTimedOut = true;
+        while (_results.length < _problems.length) {
+          _results.add(false);
+          _mockAnswers.add('미응답');
+        }
+        _finish();
+      });
+    }
     _unsureIdx.clear();
     _guided.clear();
+    _guidedKinds.clear();
     _times.clear();
     _finished = false;
     _verdict = null;
@@ -291,7 +344,7 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
   }
 
   /// 이 트리의 학년(초1~6, 중1=7 …). 분수 답 채점 정책에 쓴다.
-  int? get _treeGrade => ElemPrereqMap.unitOfTree(widget.tree.id)?.unit.grade;
+  int? get _treeGrade => widget.mockGrade ?? ElemPrereqMap.unitOfTree(widget.tree.id)?.unit.grade;
 
   /// 읽어 주는 문제 글: 중등은 화면처럼 분수 답 끝에 「(기약분수로)」를 붙인다.
   String get _spokenPrompt => elemUpperTreeId(widget.tree.id) ? ElemFractionPolicy.notedPrompt(_problem) : _problem.prompt;
@@ -312,9 +365,11 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
       _answered = true;
       _picked = value;
       _results.add(ok);
+      if (_isMock) _mockAnswers.add(value);
       if (unsure) _unsureIdx.add(_results.length - 1);
       _times.add(_watch.elapsedMilliseconds / 1000);
     });
+    if (_isMock) return;
     if (unsure) {
       // 틀림 효과음 대신 조용히 넘기고, 고른 즉시 오답노트(미션함)에 남긴다.
       unawaited(
@@ -364,6 +419,12 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
 
   void _finish() {
     if (_finished) return;
+    if (_isMock) {
+      _mockCountdown?.cancel();
+      _stopSpeech();
+      setState(() => _finished = true);
+      return;
+    }
     final verdict = ElemPassPolicy.judge(
       correct: _correct,
       total: _results.length,
@@ -398,15 +459,23 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
               ? ElemGradeLines.lower(lower.first.label, _lineRandom)
               : ElemGradeLines.noLower(_lineRandom);
     });
+    // 순서를 건너뛰어 뒤 유형을 먼저 풀었어도 이 회의 등급을 그 유형에 그대로 남긴다.
     unawaited(_store?.saveRun(
       _stage.id,
       passed: verdict == ElemVerdict.passed,
       correct: _correct,
       averageSeconds: _avg,
+      grade: grade,
     ));
     // 내 학년보다 아래 학년 콘텐츠: 학습은 자유, 구슬·별빛 결정 보상은 없음(학년 미설정·선생님·개발자는 제외).
     final rewardEligible = GradeRewardPolicy.eligibleForId(_prefsOrNull(), widget.tree.id);
     _rewardText = rewardEligible ? null : GradeRewardPolicy.reviewOnlyNote;
+    final contentGrade = widget.subunitShardContentGrade;
+    final shardPrefs = contentGrade == null ? null : _prefsOrNull();
+    if (contentGrade != null && shardPrefs != null &&
+        _stage.kind == ElemStageKind.finalAssessment) {
+      unawaited(_claimFinalShard(shardPrefs, contentGrade, grade));
+    }
     final reward = widget.onRunReward;
     if (reward != null) {
       unawaited(() async {
@@ -440,6 +509,37 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
     );
   }
 
+  Future<void> _claimFinalShard(
+    SharedPreferences prefs,
+    int contentGrade,
+    ElemGrade grade,
+  ) async {
+    try {
+      final wallet = ref.read(starlightShardControllerProvider.notifier);
+      final amount = await ElemFinalShardRewards.claim(
+        prefs: prefs,
+        contentGrade: contentGrade,
+        stageId: _stage.id,
+        isS: grade == ElemGrade.s,
+        submitted: _results.length,
+        questionCount: _problems.length,
+        roll: (key) => wallet.claimDrop(
+          grade: grade.label,
+          reason: '수학 소단원 총괄평가',
+          dedupeKey: key,
+          contentGrade: contentGrade,
+        ),
+      );
+      if (mounted && amount != null) {
+        setState(() => _rewardText = amount > 0
+            ? '별빛 파편 +$amount 획득!'
+            : '별빛 파편 미당첨');
+      }
+    } catch (error) {
+      debugPrint('Math subunit shard reward: $error');
+    }
+  }
+
   SharedPreferences? _prefsOrNull() {
     try {
       return ref.read(sharedPreferencesProvider);
@@ -455,8 +555,26 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
     return i >= 0 && widget.tree.stages[i].kind.isWord ? i : null;
   }
 
-  int? get _nextIndex =>
-      widget.stageIndex + 1 < widget.tree.stages.length ? widget.stageIndex + 1 : null;
+  bool _passedId(String id) => _store?.passed(id) ?? false;
+
+  bool get _passedNow => _verdict == ElemVerdict.passed;
+
+  /// 이어서 할 유형: 아직 통과하지 않은 다음 유형(뒤 → 앞 순). 모두 통과면 바로 다음 칸(복습).
+  int? get _nextIndex => ElemStageFlow.nextStage(
+        widget.tree.stages,
+        widget.stageIndex,
+        _passedId,
+        currentPassed: _passedNow,
+      );
+
+  /// 소단원 유형을 이번 회로 모두 통과했고, 총괄평가가 아직이면 「총괄평가로」를 권한다.
+  bool get _offerFinal =>
+      widget.offerFinalWhenDone &&
+      _passedNow &&
+      _stage.kind != ElemStageKind.finalAssessment &&
+      ElemFinalAssessment.exists(widget.tree) &&
+      ElemStageFlow.allPassed(widget.tree.stages, widget.stageIndex, _passedId, currentPassed: true) &&
+      !_passedId(ElemFinalAssessment.stageId(widget.tree));
 
   /// 다른 단계로 가기: 이 화면을 닫으며 단계 번호를 돌려준다(목록 화면이 연다).
   void _goStage(int i) => Navigator.of(context).pop(i);
@@ -516,6 +634,7 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
   Widget build(BuildContext context) {
     _listenReadAloud();
     final title = '${widget.tree.title} · ${_stage.title}';
+    if (_finished && _isMock) return _mockResult(title);
     if (_finished) {
       return ElemPageScaffold(
         title: title,
@@ -527,18 +646,24 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
       );
     }
     final guide = _problem.twoPass;
-    if (guide != null && !_guided.contains(_index)) {
+    final exampleId = guide?.workedExample?.id;
+    if (!_isMock && guide != null && !_guided.contains(_index) &&
+        (exampleId == null || !_guidedKinds.contains(exampleId))) {
       return ElemPageScaffold(
         title: title,
         right: '${_index + 1} / ${_problems.length} · 호롱이와 먼저',
         actions: _topActions(),
-        showRightScale: true,
+        showRightScale: exampleId == null || MediaQuery.sizeOf(context).width >= 620,
         body: ElemTwoPassView(
           key: ValueKey('elem-twopass-$_index'),
           problem: _problem,
           guide: guide,
+          explainFirst: exampleId != null,
           onDone: () {
-            setState(() => _guided.add(_index));
+            setState(() {
+              _guided.add(_index);
+              if (exampleId != null) _guidedKinds.add(exampleId);
+            });
             // 안내를 보는 시간은 풀이 시간에 넣지 않는다.
             _watch
               ..reset()
@@ -551,7 +676,9 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
     final mid = elemUpperTreeId(widget.tree.id);
     return ElemPageScaffold(
       title: title,
-      right: '${_index + 1} / ${_problems.length} · 기준 ${_stage.seconds.toStringAsFixed(0)}초',
+      right: _isMock
+          ? '${_index + 1} / ${_problems.length} · 남은 시간 ${_mockRemaining ~/ 60}:${(_mockRemaining % 60).toString().padLeft(2, '0')}'
+          : '${_index + 1} / ${_problems.length} · 기준 ${_stage.seconds.toStringAsFixed(0)}초',
       actions: _topActions(),
       showRightScale: !mid,
       body: mid
@@ -562,7 +689,7 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
               kindLabel: _stage.kind == ElemStageKind.compute ? _stage.title : _stage.kind.labelKo,
               answerBox: _problem.isChoice ? null : _answerBox(),
               choiceBox: _problem.isChoice ? _choiceBox() : null,
-              feedback: _answered ? _feedback() : null,
+              feedback: _answered && !_isMock ? _feedback() : null,
             )
           : Row(
               crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -586,7 +713,7 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
                 ),
               ],
             ),
-      bottom: _answered && !_results.last
+      bottom: _answered && (_isMock || !_results.last)
           ? _nextRow()
           : (mid && _problem.isChoice ? null : _answerRow()),
     );
@@ -837,7 +964,7 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
             const SizedBox(height: 12),
             _answerBox(),
           ],
-          if (_answered) ...[
+          if (_answered && !_isMock) ...[
             const SizedBox(height: 12),
             _feedback(),
           ],
@@ -1144,6 +1271,7 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
 
   Color _choiceFill(String c) {
     if (!_answered) return c == _pending ? EyChrome.keyFill : EyChrome.paperCard;
+    if (_isMock) return c == _picked ? EyChrome.keyFill : EyChrome.paperCard;
     if (c == _problem.answer) return EyChrome.choiceCorrect;
     if (c == _picked) return _problem.isUnsure(c) ? _unsureFill : EyChrome.choiceWrong;
     return EyChrome.paperCard;
@@ -1167,6 +1295,54 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
         ElemVerdict.retry => '조금만 더! 같은 단계를 다시 해 봐요.',
         ElemVerdict.stepDown => '그림이 있는 단계에서 다시 연습해 봐요.',
       };
+
+  Widget _mockResult(String title) {
+    return ElemPageScaffold(
+      title: title,
+      right: '결과',
+      showRightScale: false,
+      body: ListView(
+        key: const ValueKey('math-range-mock-result'),
+        padding: const EdgeInsets.all(12),
+        children: [
+          Text('정답 $_correct / ${_results.length}문항',
+              style: const TextStyle(fontSize: 24, fontWeight: FontWeight.w900)),
+          const SizedBox(height: 6),
+          const Text('결과는 학습 진도나 보상에 반영되지 않아요.'),
+          if (_mockTimedOut) const Text('제한시간이 끝나 자동 제출됐어요.'),
+          for (var i = 0; i < _results.length; i++)
+            ExpansionTile(
+              key: ValueKey('math-range-mock-review-$i'),
+              title: Text('${i + 1}번 · ${_results[i] ? '정답' : '오답'}'),
+              subtitle: elemMathText(_problems[i].prompt),
+              childrenPadding: const EdgeInsets.fromLTRB(16, 0, 16, 16),
+              expandedCrossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                if (_problems[i].figure case final figure?)
+                  SizedBox(height: 220, child: ElemFigureView(figure, showCaption: true)),
+                if (_problems[i].choiceFigures case final figures?)
+                  if (_problems[i].choices?.indexOf(_problems[i].answer)
+                      case final int answerIndex when answerIndex >= 0 && answerIndex < figures.length)
+                    SizedBox(height: 220, child: ElemFigureView(figures[answerIndex], showCaption: true)),
+                elemMathText('내 답: ${_mockAnswers[i]}'),
+                elemMathText('정답: ${_problems[i].answer}'),
+                const SizedBox(height: 6),
+                elemMathText(_problems[i].explanation),
+                if (_problems[i].solutionFigure case final figure?)
+                  SizedBox(height: 220, child: ElemFigureView(figure, showCaption: true)),
+              ],
+            ),
+        ],
+      ),
+      bottom: Align(
+        alignment: Alignment.centerRight,
+        child: FilledButton(
+          onPressed: () => Navigator.of(context).maybePop(),
+          child: const Text('목록으로'),
+        ),
+      ),
+    );
+  }
 
   Widget _resultBody() {
     return ElemGradeResultView(
@@ -1234,13 +1410,29 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
           onPressed: () => setState(_start),
           child: const Text('다시 하기'),
         ),
-        if (_verdict == ElemVerdict.passed && next != null) ...[
+        if (_offerFinal) ...[
+          const SizedBox(width: 10),
+          FilledButton(
+            key: const ValueKey('elem-result-final'),
+            style: elemFilled(),
+            onPressed: () => Navigator.of(context).pop(const ElemGoFinal()),
+            child: const Text('다음: ${ElemFinalAssessment.title}'),
+          ),
+        ] else if (_passedNow && next != null) ...[
           const SizedBox(width: 10),
           FilledButton(
             key: const ValueKey('elem-result-next'),
             style: elemFilled(),
             onPressed: () => _goStage(next),
             child: elemMathText('다음: ${widget.tree.stages[next].title}'),
+          ),
+        ] else if (_passedNow && widget.nextLevel != null) ...[
+          const SizedBox(width: 10),
+          FilledButton(
+            key: const ValueKey('elem-result-next-level'),
+            style: elemFilled(),
+            onPressed: () => Navigator.of(context).pop(ElemGoNextLevel(widget.nextLevel!)),
+            child: elemMathText(widget.nextLevelLabel ?? '다음 레벨'),
           ),
         ],
       ],

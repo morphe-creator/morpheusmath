@@ -205,7 +205,7 @@ class _FlameLabScreenState extends State<FlameLabScreen>
                 }),
                 backgroundColor: WidgetStateProperty.resolveWith((s) {
                   return s.contains(WidgetState.selected)
-                      ? LabChrome.teal
+                      ? LabChrome.tealFill
                       : LabChrome.navy.withValues(alpha: 0.55);
                 }),
               ),
@@ -278,7 +278,7 @@ class _FlameLabScreenState extends State<FlameLabScreen>
     required VoidCallback? onTap,
   }) {
     return Material(
-      color: selected ? LabChrome.teal : LabChrome.navy.withValues(alpha: 0.7),
+      color: selected ? LabChrome.tealFill : LabChrome.navy.withValues(alpha: 0.7),
       borderRadius: BorderRadius.circular(999),
       child: InkWell(
         onTap: onTap,

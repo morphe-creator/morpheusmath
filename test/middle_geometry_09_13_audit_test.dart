@@ -16,17 +16,17 @@ void main() {
   ).allMatches(question).map((m) => m.group(1)!.trim()).toList();
 
   group('M-GEO-09~13 객관식과 오른쪽 도형 계약', () {
-    test('모든 객관식은 서로 다른 선택지 4개와 오른쪽 도형을 가진다', () {
+    test('모든 객관식은 서로 다른 선택지 5개와 오른쪽 도형을 가진다', () {
       for (final id in ids) {
         final problems = generator.generate(id, 80);
         expect(problems, hasLength(80), reason: id);
         for (final problem in problems.where(
-          (p) => p.question.contains('(답: 번호 1~4)'),
+          (p) => p.question.contains('(답: 번호 1~5)'),
         )) {
           final options = optionsOf(problem.question);
-          expect(options, hasLength(4), reason: '$id ${problem.question}');
-          expect(options.toSet(), hasLength(4), reason: '$id 중복 선택지');
-          expect(['1', '2', '3', '4'], contains(problem.answer), reason: id);
+          expect(options, hasLength(5), reason: '$id ${problem.question}');
+          expect(options.toSet(), hasLength(5), reason: '$id 중복 선택지');
+          expect(['1', '2', '3', '4', '5'], contains(problem.answer), reason: id);
           expect(
             problem.geometryExtras,
             isNotNull,
@@ -38,7 +38,7 @@ void main() {
 
     test('M-GEO-10은 문자 입력 주관식 없이 전부 도형 객관식이다', () {
       final problems = generator.generate('M-GEO-10', 80);
-      expect(problems.every((p) => p.question.contains('(답: 번호 1~4)')), isTrue);
+      expect(problems.every((p) => p.question.contains('(답: 번호 1~5)')), isTrue);
       expect(problems.every((p) => p.geometryExtras != null), isTrue);
       expect(problems.any((p) => p.question.contains('교선은?')), isTrue);
     });
@@ -52,7 +52,8 @@ void main() {
       for (final problem in target) {
         expect(problem.geometryExtras?.labels.first, 'intersect');
         final options = optionsOf(problem.question);
-        expect(options.toSet(), {'A', 'Q', 'P', 'R'});
+        expect(options, hasLength(5));
+        expect(options.toSet(), containsAll({'A', 'Q', 'P', 'R'}));
         expect(options[int.parse(problem.answer) - 1], 'P');
       }
     });
@@ -111,7 +112,7 @@ void main() {
     test('M-GEO-13의 주관식은 숫자 답만 사용한다', () {
       final problems = generator.generate('M-GEO-13', 80);
       final subjective = problems.where(
-        (p) => !p.question.contains('(답: 번호 1~4)'),
+        (p) => !p.question.contains('(답: 번호 1~5)'),
       );
       expect(subjective, isNotEmpty);
       expect(subjective.every((p) => int.tryParse(p.answer) != null), isTrue);

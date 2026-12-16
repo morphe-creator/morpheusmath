@@ -27,7 +27,9 @@ abstract final class KoreanStudioHelpTexts {
     StudioHelpStep(
       title: '문제 만들기',
       where:
-          '주제·제목, 빈칸 추론 같은 유형을 누르고 AI 문제를 만들어요. '
+          '지문 분석이 끝난 뒤에만 문제를 만들 수 있어요. '
+          '수능 핵심(주제·제목, 내용 일치, 빈칸 추론, 보기 적용, 구조·전개)과 '
+          '추론·문맥상 어휘·관점 비교·비판·반론·인과 유형을 눌러요. '
           '유형 1개당 노랑별 ${StarEconomy.koreanAiProblemTypeGenerate}개예요.',
     ),
     StudioHelpStep(
@@ -47,7 +49,9 @@ abstract final class KoreanStudioHelpTexts {
   /// 문제 만들기 화면 상단.
   static const productionHint =
       '「지문 분석」으로 먼저 읽고(문장당 노랑별 ${StarEconomy.koreanPassageAnalysisPerSegment}), '
-      'AI 유형은 1개당 노랑별 ${StarEconomy.koreanAiProblemTypeGenerate}로 만들어요.';
+      '분석이 끝나야 문제를 만들 수 있어요. '
+      '수능 핵심과 추론·문맥 어휘·관점 비교·비판·반론·인과 유형을 이어서 만들면 좋아요. '
+      'AI 유형은 1개당 노랑별 ${StarEconomy.koreanAiProblemTypeGenerate}예요.';
 
   /// 지문 분석 화면 — 분석 진행 중일 때만 표시.
   static const analysisBusyHint = '분석이 끝날 때까지 이 화면에서 기다려 주세요. 나가면 분석이 멈춰요.';
@@ -102,7 +106,7 @@ abstract final class KoreanStudioHelpTexts {
         heading: '사용 방법',
         body:
             '1. 「지문 분석」을 누르고 분석 방식을 고르면 분석 화면이 열려요.\n'
-            '2. 문제 유형(주제·제목, 내용 일치·불일치, 빈칸 추론 등)을 누르면 AI 문제를 만들어요. '
+            '2. 수능 핵심 유형(주제·제목, 내용 일치·불일치, 빈칸 추론, 보기 적용, 구조·전개)을 누르면 AI 문제를 만들어요. '
             '유형 1개당 노랑별 ${StarEconomy.koreanAiProblemTypeGenerate}개예요.\n'
             '3. 문제가 있는 유형을 다시 누르면 「풀이」 또는 「문제 재생성 (AI)」을 고를 수 있어요. '
             '재생성도 노랑별 ${StarEconomy.koreanAiProblemTypeGenerate}개예요.\n'

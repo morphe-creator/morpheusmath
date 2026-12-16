@@ -19,6 +19,7 @@ import 'package:morpheusmath/features/math_training/domain/grade_band.dart';
 import 'package:morpheusmath/features/math_training/presentation/quiz/widgets/answer_confirm_button.dart';
 import 'package:morpheusmath/features/math_training/presentation/quiz/widgets/answer_ink_control_bar.dart';
 import 'package:morpheusmath/features/math_training/presentation/quiz/widgets/answer_ink_pad.dart';
+import 'package:morpheusmath/features/word_training/presentation/widgets/verb_answer_ink_fields.dart';
 import 'package:morpheusmath/features/word_training/data/verb_conjugation_repository.dart';
 import 'package:morpheusmath/features/word_training/data/word_wrong_repository.dart';
 import 'package:morpheusmath/features/word_training/domain/verb_conjugation_confusable.dart';
@@ -116,8 +117,10 @@ class _VerbConjugationQuizScreenState
   final _pastFocus = FocusNode();
   final _ppFocus = FocusNode();
 
-  /// 필기 패드 키 (문항·필드 전환 시 재생성)
-  GlobalKey<AnswerInkPadState> _inkKey = GlobalKey<AnswerInkPadState>();
+  /// 문항 안에서는 원형·과거·과거분사 필기를 각자 유지한다.
+  List<GlobalKey<AnswerInkPadState>> _inkKeys = [];
+  GlobalKey<AnswerInkPadState> get _inkKey =>
+      _inkKeys[_useTripleSubj ? _activeTripleField : 0];
 
   VerbConjugationTheme? _theme;
   var _loadFailed = false;
@@ -140,8 +143,9 @@ class _VerbConjugationQuizScreenState
   var _blockedNoStars = false;
 
   /// 주관식 입력: 필기 기본, 키보드는 선택
-  late _SubjInputMode _inputMode =
-      digitalInkSupported ? _SubjInputMode.ink : _SubjInputMode.keyboard;
+  late _SubjInputMode _inputMode = digitalInkSupported
+      ? _SubjInputMode.ink
+      : _SubjInputMode.keyboard;
 
   /// 단일 주관식 필기 인식 결과
   var _inkAnswer = '';
@@ -159,12 +163,12 @@ class _VerbConjugationQuizScreenState
   List<bool?>? _tripleSlotOk;
 
   bool get _useTripleSubj =>
-      widget.comprehensive &&
-      widget.testFormat == WordTestFormat.subjective;
+      widget.comprehensive && widget.testFormat == WordTestFormat.subjective;
 
   @override
   void initState() {
     super.initState();
+    _resetInkPad();
     _load();
     if (digitalInkSupported) {
       unawaited(DigitalInkService.instance.ensureReady());
@@ -185,7 +189,10 @@ class _VerbConjugationQuizScreenState
   }
 
   void _resetInkPad() {
-    _inkKey = GlobalKey<AnswerInkPadState>();
+    _inkKeys = List.generate(
+      _useTripleSubj ? 3 : 1,
+      (_) => GlobalKey<AnswerInkPadState>(),
+    );
     _inkAnswer = '';
     _inkCandidates = [];
   }
@@ -358,27 +365,29 @@ class _VerbConjugationQuizScreenState
     }
   }
 
-  void _applyInkToActive(List<String> candidates) {
+  void _applyInk(int field, List<String> candidates) {
     if (candidates.isEmpty) return;
     if (_useTripleSubj) {
       if (_tripleSubj.isEmpty) return;
       final q = _tripleSubj[_index];
-      final slot = VerbFormSlot.values[_activeTripleField];
-      final chosen = VerbConjugationScoring.bestDisplay(
+      final slot = VerbFormSlot.values[field];
+      final chosen =
+          VerbConjugationScoring.bestDisplay(
             candidates,
-            q.answers[_activeTripleField],
+            q.answers[field],
             slot: slot,
           ) ??
           candidates.first;
       final cleaned = chosen.trim();
       if (cleaned.isEmpty) return;
-      _tripleCtrlAt(_activeTripleField).text = cleaned;
-      _tripleCandidates[_activeTripleField] = List<String>.from(candidates);
+      _tripleCtrlAt(field).text = cleaned;
+      _tripleCandidates[field] = List<String>.from(candidates);
     } else {
       String chosen = candidates.first;
       if (_subj.isNotEmpty) {
         final q = _subj[_index];
-        chosen = VerbConjugationScoring.bestDisplay(
+        chosen =
+            VerbConjugationScoring.bestDisplay(
               candidates,
               q.answer,
               slot: q.slot,
@@ -393,14 +402,18 @@ class _VerbConjugationQuizScreenState
     }
   }
 
-  void _advanceTripleField() {
-    for (var i = 0; i < 3; i++) {
-      final ni = (_activeTripleField + 1 + i) % 3;
-      if (_tripleCtrlAt(ni).text.trim().isEmpty) {
-        _activeTripleField = ni;
-        break;
+  void _markInkEdited(int field) {
+    if (!mounted || _answered) return;
+    setState(() {
+      if (_useTripleSubj) {
+        _tripleCandidates[field] = [];
+        _tripleCtrlAt(field).clear();
+      } else {
+        _inkAnswer = '';
+        _inkCandidates = [];
+        _inputCtrl.clear();
       }
-    }
+    });
   }
 
   /// 뜻 제시 → 영어 3단 + 혼동형 오답(cutted 등)
@@ -456,8 +469,10 @@ class _VerbConjugationQuizScreenState
   Future<void> _confirmMc() async {
     if (_answered || _pickStep < 3) return;
     final q = _mc[_index];
-    final ok = List.generate(3, (i) => _picked[i] == q.correctOrdered[i])
-        .every((e) => e);
+    final ok = List.generate(
+      3,
+      (i) => _picked[i] == q.correctOrdered[i],
+    ).every((e) => e);
     setState(() {
       _answered = true;
       _lastOk = ok;
@@ -465,7 +480,9 @@ class _VerbConjugationQuizScreenState
     });
     await _feedback(ok);
     if (!ok) {
-      await ref.read(wordWrongRepositoryProvider).addWrong(
+      await ref
+          .read(wordWrongRepositoryProvider)
+          .addWrong(
             themeId: widget.themeId,
             en: q.entry.tripleEn,
             ko: q.entry.tripleKo,
@@ -537,7 +554,9 @@ class _VerbConjugationQuizScreenState
     });
     await _feedback(ok);
     if (!ok) {
-      await ref.read(wordWrongRepositoryProvider).addWrong(
+      await ref
+          .read(wordWrongRepositoryProvider)
+          .addWrong(
             themeId: widget.themeId,
             en: q.entry.tripleEn,
             ko: q.entry.tripleKo,
@@ -548,11 +567,6 @@ class _VerbConjugationQuizScreenState
 
   Future<void> _confirmTripleSubj() async {
     if (_answered) return;
-    if (_inputMode == _SubjInputMode.ink &&
-        (_inkKey.currentState?.hasInk ?? false)) {
-      await _inkKey.currentState?.recognizeNow();
-      if (!mounted) return;
-    }
     final q = _tripleSubj[_index];
     final candidatesBySlot = _tripleCandidatesForScoring();
     if (candidatesBySlot.any((c) => c.isEmpty)) return;
@@ -570,7 +584,9 @@ class _VerbConjugationQuizScreenState
     });
     await _feedback(ok);
     if (!ok) {
-      await ref.read(wordWrongRepositoryProvider).addWrong(
+      await ref
+          .read(wordWrongRepositoryProvider)
+          .addWrong(
             themeId: widget.themeId,
             en: q.entry.tripleEn,
             ko: q.entry.tripleKo,
@@ -644,8 +660,11 @@ class _VerbConjugationQuizScreenState
               child: Column(
                 mainAxisSize: MainAxisSize.min,
                 children: [
-                  const Icon(Icons.star_rounded,
-                      size: 64, color: WordLibraryPalette.moon),
+                  const Icon(
+                    Icons.star_rounded,
+                    size: 64,
+                    color: WordLibraryPalette.moon,
+                  ),
                   const SizedBox(height: 12),
                   const Text(
                     '별이 모두 소진되었어요',
@@ -661,7 +680,10 @@ class _VerbConjugationQuizScreenState
                     '(정답률 90% 이상이면 환급 · 만능 1→하늘 ${StarEconomy.redToBlueRate})',
                     textAlign: TextAlign.center,
                     style: const TextStyle(
-                        color: Colors.white70, height: 1.4, fontSize: 14),
+                      color: Colors.white70,
+                      height: 1.4,
+                      fontSize: 14,
+                    ),
                   ),
                   const SizedBox(height: 24),
                   StarBurstButton(
@@ -692,8 +714,10 @@ class _VerbConjugationQuizScreenState
           backgroundColor: Colors.transparent,
           appBar: AppBar(backgroundColor: Colors.transparent),
           body: Center(
-            child: Text(l10n.levelNotFound,
-                style: const TextStyle(color: Colors.white70)),
+            child: Text(
+              l10n.levelNotFound,
+              style: const TextStyle(color: Colors.white70),
+            ),
           ),
         ),
       );
@@ -713,8 +737,8 @@ class _VerbConjugationQuizScreenState
       final starMsg = !_starCharged
           ? null
           : (isHigh
-              ? '등급이 A또는 S임으로 하늘 별이 소진되지 않습니다!'
-              : '등급이 B이하임으로 하늘 별이 1개 소모됩니다...');
+                ? '등급이 A또는 S임으로 하늘 별이 소진되지 않습니다!'
+                : '등급이 B이하임으로 하늘 별이 1개 소모됩니다...');
       return WordLibraryBackground(
         child: Scaffold(
           backgroundColor: Colors.transparent,
@@ -768,17 +792,16 @@ class _VerbConjugationQuizScreenState
                   Text(
                     '결과: $_correctCount / $total',
                     style: const TextStyle(
-                        color: Colors.white,
-                        fontSize: 22,
-                        fontWeight: FontWeight.bold),
+                      color: Colors.white,
+                      fontSize: 22,
+                      fontWeight: FontWeight.bold,
+                    ),
                   ),
                   const SizedBox(height: 8),
                   Text(
                     '등급 ${grade.label}',
                     style: TextStyle(
-                      color: isHigh
-                          ? const Color(0xFF81C784)
-                          : Colors.white70,
+                      color: isHigh ? const Color(0xFF81C784) : Colors.white70,
                       fontSize: 18,
                       fontWeight: FontWeight.w700,
                     ),
@@ -833,7 +856,11 @@ class _VerbConjugationQuizScreenState
       return FilterChip(
         selected: selected,
         showCheckmark: false,
-        avatar: Icon(icon, size: 16, color: selected ? Colors.black87 : Colors.white70),
+        avatar: Icon(
+          icon,
+          size: 16,
+          color: selected ? Colors.black87 : Colors.white70,
+        ),
         label: Text(
           label,
           style: TextStyle(
@@ -861,9 +888,7 @@ class _VerbConjugationQuizScreenState
             label: '필기',
             icon: Icons.draw_rounded,
             selected: _inputMode == _SubjInputMode.ink,
-            onTap: _answered
-                ? null
-                : () => _setInputMode(_SubjInputMode.ink),
+            onTap: _answered ? null : () => _setInputMode(_SubjInputMode.ink),
           ),
         modeChip(
           label: '키보드',
@@ -874,7 +899,11 @@ class _VerbConjugationQuizScreenState
               : () => _setInputMode(_SubjInputMode.keyboard),
         ),
         ActionChip(
-          avatar: const Icon(Icons.mic_none_rounded, size: 16, color: Colors.white54),
+          avatar: const Icon(
+            Icons.mic_none_rounded,
+            size: 16,
+            color: Colors.white54,
+          ),
           label: const Text(
             '음성(검토)',
             style: TextStyle(fontSize: 12, color: Colors.white54),
@@ -1053,15 +1082,16 @@ class _VerbConjugationQuizScreenState
                   padding: EdgeInsets.all(isLandscape ? 8 : 10),
                   margin: const EdgeInsets.only(bottom: 8),
                   decoration: BoxDecoration(
-                    color: (_lastOk ? Colors.green : Colors.red)
-                        .withValues(alpha: 0.2),
+                    color: (_lastOk ? Colors.green : Colors.red).withValues(
+                      alpha: 0.2,
+                    ),
                     borderRadius: BorderRadius.circular(8),
                   ),
                   child: Text(
                     _lastOk
                         ? '정답!'
                         : '오답\n정답: ${q.correctOrdered.join(' · ')}\n'
-                            '${q.entry.tripleEn}\n${q.entry.tripleKo}',
+                              '${q.entry.tripleEn}\n${q.entry.tripleKo}',
                     style: TextStyle(
                       color: Colors.white,
                       fontSize: isLandscape ? 12 : 13,
@@ -1072,9 +1102,7 @@ class _VerbConjugationQuizScreenState
               ] else
                 StarBurstButton(
                   onPressed: _pickStep >= 3 ? _confirmMc : null,
-                  child: Text(
-                    _pickStep >= 3 ? '확인' : '3개 선택 ($_pickStep/3)',
-                  ),
+                  child: Text(_pickStep >= 3 ? '확인' : '3개 선택 ($_pickStep/3)'),
                 ),
             ],
           ),
@@ -1114,7 +1142,8 @@ class _VerbConjugationQuizScreenState
         final selected = highlightIndex == i && !_answered;
         Color border;
         Color fill;
-        final marked = _answered &&
+        final marked =
+            _answered &&
             slotOk != null &&
             i < slotOk.length &&
             slotOk[i] != null;
@@ -1171,12 +1200,7 @@ class _VerbConjugationQuizScreenState
                     color: Colors.transparent,
                     child: InkWell(
                       borderRadius: BorderRadius.circular(8),
-                      onTap: _answered
-                          ? null
-                          : () {
-                              onTap(i);
-                              _inkKey.currentState?.clear();
-                            },
+                      onTap: _answered ? null : () => onTap(i),
                       child: child,
                     ),
                   ),
@@ -1213,24 +1237,15 @@ class _VerbConjugationQuizScreenState
             ),
           ),
         Expanded(
-          child: AnswerInkPad(
-            key: _inkKey,
-            enabled: !_answered,
-            expand: true,
-            hideHeaderBar: true,
-            recognitionMode: InkRecognitionMode.letters,
-            onRecognized: (_) {},
-            onRecognizedCandidates: (list) {
-              if (_answered || list.isEmpty) return;
-              setState(() {
-                _applyInkToActive(list);
-                if (_useTripleSubj) {
-                  _advanceTripleField();
-                }
-              });
-              _inkKey.currentState?.clear();
+          child: VerbAnswerInkFields(
+            padKeys: _inkKeys,
+            activeSlot: _useTripleSubj ? _activeTripleField : 0,
+            onCandidates: (field, list) {
+              if (!mounted || _answered || list.isEmpty) return;
+              setState(() => _applyInk(field, list));
             },
-            onInkChanged: () {
+            onEdited: _markInkEdited,
+            onStateChanged: () {
               if (mounted) setState(() {});
             },
           ),
@@ -1296,8 +1311,8 @@ class _VerbConjugationQuizScreenState
       for (final s in VerbFormSlot.values)
         s == q.slot
             ? (_answered
-                ? (_singleTypedAnswer.isEmpty ? '—' : _singleTypedAnswer)
-                : '_____')
+                  ? (_singleTypedAnswer.isEmpty ? '—' : _singleTypedAnswer)
+                  : '_____')
             : q.entry.formOf(s),
     ];
 
@@ -1362,9 +1377,7 @@ class _VerbConjugationQuizScreenState
           horizontal: 12,
           vertical: isLandscape ? 10 : 12,
         ),
-        border: OutlineInputBorder(
-          borderRadius: BorderRadius.circular(10),
-        ),
+        border: OutlineInputBorder(borderRadius: BorderRadius.circular(10)),
         hintText: '영어 스펠링 (키보드)',
         hintStyle: const TextStyle(color: Colors.white38),
       ),
@@ -1381,15 +1394,16 @@ class _VerbConjugationQuizScreenState
                 padding: const EdgeInsets.all(12),
                 margin: const EdgeInsets.only(bottom: 8),
                 decoration: BoxDecoration(
-                  color: (_lastOk ? Colors.green : Colors.red)
-                      .withValues(alpha: 0.2),
+                  color: (_lastOk ? Colors.green : Colors.red).withValues(
+                    alpha: 0.2,
+                  ),
                   borderRadius: BorderRadius.circular(8),
                 ),
                 child: Text(
                   _lastOk
                       ? '정답!'
                       : '오답 · 정답: ${_acceptedLabel(q.answer, q.slot)}\n'
-                          '${q.entry.tripleEn}\n${q.entry.tripleKo}',
+                            '${q.entry.tripleEn}\n${q.entry.tripleKo}',
                   style: const TextStyle(color: Colors.white, fontSize: 13),
                 ),
               ),
@@ -1397,34 +1411,36 @@ class _VerbConjugationQuizScreenState
             ],
           )
         : useInk
-            ? AnswerInkControlBar(
-                recognizing: _inkKey.currentState?.recognizing ?? false,
-                hasInk: _inkKey.currentState?.hasInk ?? false,
-                enabled: true,
-                onRecognize: () async {
-                  await _inkKey.currentState?.recognizeNow();
-                  if (mounted) setState(() {});
-                },
-                onClear: () {
-                  _inkKey.currentState?.clear();
-                  setState(() {
-                    _inkAnswer = '';
-                    _inkCandidates = [];
-                    _inputCtrl.clear();
-                  });
-                },
-                trailing: AnswerConfirmButton(
-                  enabled: _singleCandidates.isNotEmpty,
-                  onPressed: _confirmSubj,
-                  label: '확인',
-                  compact: true,
-                ),
-              )
-            : StarBurstButton(
-                onPressed:
-                    _singleCandidates.isEmpty ? null : _confirmSubj,
-                child: const Text('확인'),
-              );
+        ? AnswerInkControlBar(
+            recognizing: _inkKey.currentState?.recognizing ?? false,
+            hasInk: _inkKey.currentState?.hasInk ?? false,
+            enabled: true,
+            onRecognize: () async {
+              await _inkKey.currentState?.recognizeNow();
+              if (mounted) setState(() {});
+            },
+            onClear: () {
+              _inkKey.currentState?.clear();
+              setState(() {
+                _inkAnswer = '';
+                _inkCandidates = [];
+                _inputCtrl.clear();
+              });
+            },
+            trailing: AnswerConfirmButton(
+              enabled:
+                  !(_inkKey.currentState?.recognizing ?? false) &&
+                  (_singleCandidates.isNotEmpty ||
+                      (_inkKey.currentState?.hasInk ?? false)),
+              onPressed: _confirmSubj,
+              label: '확인',
+              compact: true,
+            ),
+          )
+        : StarBurstButton(
+            onPressed: _singleCandidates.isEmpty ? null : _confirmSubj,
+            child: const Text('확인'),
+          );
 
     return _buildSubjSplit(
       left: left,
@@ -1462,8 +1478,9 @@ class _VerbConjugationQuizScreenState
               focusNode: foci[i],
               enabled: !_answered,
               style: const TextStyle(color: Colors.white, fontSize: 14),
-              textInputAction:
-                  i < 2 ? TextInputAction.next : TextInputAction.done,
+              textInputAction: i < 2
+                  ? TextInputAction.next
+                  : TextInputAction.done,
               decoration: InputDecoration(
                 filled: true,
                 fillColor: Colors.white.withValues(alpha: 0.08),
@@ -1518,15 +1535,13 @@ class _VerbConjugationQuizScreenState
         SizedBox(height: isLandscape ? 10 : 12),
         if (useInk && !_answered)
           Text(
-            '지금 칸: ${labels[_activeTripleField]}',
+            '지금 칸: ${labels[_activeTripleField]} · 다 쓴 뒤 인식, 다음 칸을 눌러요.',
             style: const TextStyle(color: Colors.white54, fontSize: 12),
           ),
         if (useInk && !_answered) const SizedBox(height: 6),
         _buildFormStatusRow(
           labels: labels,
-          values: [
-            for (final v in values) v.trim().isEmpty ? '—' : v.trim(),
-          ],
+          values: [for (final v in values) v.trim().isEmpty ? '—' : v.trim()],
           highlightIndex: _activeTripleField,
           slotOk: _tripleSlotOk,
           onTap: useInk && !_answered
@@ -1549,21 +1564,15 @@ class _VerbConjugationQuizScreenState
                 padding: const EdgeInsets.all(12),
                 margin: const EdgeInsets.only(bottom: 8),
                 decoration: BoxDecoration(
-                  color: (_lastOk ? Colors.green : Colors.red)
-                      .withValues(alpha: 0.2),
+                  color: (_lastOk ? Colors.green : Colors.red).withValues(
+                    alpha: 0.2,
+                  ),
                   borderRadius: BorderRadius.circular(8),
                 ),
                 child: Text(
                   _lastOk
                       ? '정답!'
-                      : '오답\n정답: ${[
-                          _acceptedLabel(q.answers[0], VerbFormSlot.base),
-                          _acceptedLabel(q.answers[1], VerbFormSlot.past),
-                          _acceptedLabel(
-                            q.answers[2],
-                            VerbFormSlot.pastParticiple,
-                          ),
-                        ].join(' · ')}\n${q.entry.tripleKo}',
+                      : '오답\n정답: ${[_acceptedLabel(q.answers[0], VerbFormSlot.base), _acceptedLabel(q.answers[1], VerbFormSlot.past), _acceptedLabel(q.answers[2], VerbFormSlot.pastParticiple)].join(' · ')}\n${q.entry.tripleKo}',
                   style: const TextStyle(color: Colors.white, fontSize: 13),
                 ),
               ),
@@ -1571,32 +1580,32 @@ class _VerbConjugationQuizScreenState
             ],
           )
         : useInk
-            ? AnswerInkControlBar(
-                recognizing: _inkKey.currentState?.recognizing ?? false,
-                hasInk: _inkKey.currentState?.hasInk ?? false,
-                enabled: true,
-                onRecognize: () async {
-                  await _inkKey.currentState?.recognizeNow();
-                  if (mounted) setState(() {});
-                },
-                onClear: () {
-                  _inkKey.currentState?.clear();
-                  setState(() {
-                    _tripleCtrlAt(_activeTripleField).clear();
-                    _tripleCandidates[_activeTripleField] = [];
-                  });
-                },
-                trailing: AnswerConfirmButton(
-                  enabled: allFilled,
-                  onPressed: _confirmTripleSubj,
-                  label: '확인',
-                  compact: true,
-                ),
-              )
-            : StarBurstButton(
-                onPressed: allFilled ? _confirmTripleSubj : null,
-                child: Text(allFilled ? '확인' : '세 칸을 모두 입력'),
-              );
+        ? AnswerInkControlBar(
+            recognizing: _inkKey.currentState?.recognizing ?? false,
+            hasInk: _inkKey.currentState?.hasInk ?? false,
+            enabled: true,
+            onRecognize: () async {
+              await _inkKey.currentState?.recognizeNow();
+              if (mounted) setState(() {});
+            },
+            onClear: () {
+              _inkKey.currentState?.clear();
+              setState(() {
+                _tripleCtrlAt(_activeTripleField).clear();
+                _tripleCandidates[_activeTripleField] = [];
+              });
+            },
+            trailing: AnswerConfirmButton(
+              enabled: allFilled,
+              onPressed: _confirmTripleSubj,
+              label: '확인',
+              compact: true,
+            ),
+          )
+        : StarBurstButton(
+            onPressed: allFilled ? _confirmTripleSubj : null,
+            child: Text(allFilled ? '확인' : '세 칸을 모두 입력'),
+          );
 
     final recognized = useInk && !_answered
         ? ctrls[_activeTripleField].text.trim()

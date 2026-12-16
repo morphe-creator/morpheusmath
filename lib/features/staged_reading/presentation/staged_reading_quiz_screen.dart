@@ -2,6 +2,7 @@ import 'dart:async';
 import 'dart:math';
 
 import 'package:flutter/material.dart';
+import 'package:morpheusmath/core/services/study_wrong_note.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:morpheusmath/core/services/lesson_chapters.dart';
@@ -184,6 +185,35 @@ class _StagedReadingQuizScreenState
     final correct = choice == _items[_index].answerIndex;
     setState(() => _picked[_index] = choice);
     playQuizAnswerSound(ref, correct);
+    if (!correct && _unit != null) {
+      unawaited(_saveWrong(_unit!, _items[_index].question));
+    }
+  }
+
+  Future<void> _saveWrong(StagedReadingUnit unit, StagedReadingQuestion question) async {
+    try {
+      final passage = unit.passageFor(question);
+      final store = await StudyWrongNoteStore.open();
+      await store.wrong('staged-reading.${unit.field}', {
+        'id': '${unit.id}|${question.id}',
+        'unit': unit.title,
+        'prompt': question.prompt,
+        'options': question.choices,
+        'answer': question.answerIndex,
+        'explanation': question.explanation,
+        'sources': [
+          {'text': [
+            if (question.passageTitle.isNotEmpty) question.passageTitle,
+            if (passage.isNotEmpty) ...passage else ...unit.storyParagraphs,
+            if (passage.isEmpty) ...unit.explainParagraphs,
+          ].join('\n\n')},
+        ],
+      });
+    } catch (_) {
+      if (mounted) ScaffoldMessenger.maybeOf(context)?.showSnackBar(
+        const SnackBar(content: Text('오답 기록을 저장하지 못했어요.')),
+      );
+    }
   }
 
   Future<void> _next() async {

@@ -12,6 +12,7 @@ import 'package:morpheusmath/features/science/presentation/widgets/electric_indu
 import 'package:morpheusmath/features/science/presentation/widgets/electric_lab_scene.dart';
 import 'package:morpheusmath/features/science/presentation/widgets/lab_actor.dart';
 import 'package:morpheusmath/features/science/presentation/widgets/lab_chrome.dart';
+import 'widgets/induction_energy_dialog.dart';
 
 class ElectricLabScreen extends StatefulWidget {
   const ElectricLabScreen({super.key, this.initialMode = ElectricMode.charge});
@@ -126,8 +127,15 @@ class _ElectricLabScreenState extends State<ElectricLabScreen>
               }
             },
           ),
-          actions: const [
-            WalletStarAppBarAction(focus: StarKind.blue),
+          actions: [
+            if (widget.initialMode == ElectricMode.magnet)
+              IconButton(
+                key: const ValueKey('electric-lab-induction-energy'),
+                tooltip: '유도 에너지 실험',
+                icon: const Icon(Icons.science_outlined),
+                onPressed: () => showInductionEnergyLab(context),
+              ),
+            const WalletStarAppBarAction(focus: StarKind.blue),
           ],
         ),
         body: SafeArea(
@@ -270,7 +278,7 @@ class _ElectricLabScreenState extends State<ElectricLabScreen>
                   }),
                   backgroundColor: WidgetStateProperty.resolveWith((s) {
                     return s.contains(WidgetState.selected)
-                        ? LabChrome.teal
+                        ? LabChrome.tealFill
                         : LabChrome.navy.withValues(alpha: 0.55);
                   }),
                 ),
@@ -442,7 +450,7 @@ class _ElectricLabScreenState extends State<ElectricLabScreen>
       }),
       backgroundColor: WidgetStateProperty.resolveWith((s) {
         return s.contains(WidgetState.selected)
-            ? LabChrome.teal
+            ? LabChrome.tealFill
             : LabChrome.navy.withValues(alpha: 0.55);
       }),
     );
@@ -453,8 +461,19 @@ class _ElectricLabScreenState extends State<ElectricLabScreen>
       padding: const EdgeInsets.only(bottom: 6),
       child: Row(
         children: [
-          Expanded(child: Text(label, style: LabChrome.labelStyle(context))),
-          Text(value, style: LabChrome.titleStyle(context)),
+          Text(label, style: LabChrome.labelStyle(context)),
+          const SizedBox(width: 8),
+          // 값 글자가 길어도 좁은 패널에서 넘치지 않게 줄여 맞춘다.
+          Expanded(
+            child: Align(
+              alignment: Alignment.centerRight,
+              child: FittedBox(
+                fit: BoxFit.scaleDown,
+                alignment: Alignment.centerRight,
+                child: Text(value, style: LabChrome.titleStyle(context)),
+              ),
+            ),
+          ),
         ],
       ),
     );

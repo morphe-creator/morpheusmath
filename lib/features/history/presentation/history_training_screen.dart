@@ -159,7 +159,7 @@ class _HistoryTrainingScreenState extends ConsumerState<HistoryTrainingScreen> {
   }
 
   String _passPitch({required int cost, required int red}) {
-    return '만능별 $cost개로 ${_tree.titleKo} 트리자유이용권을 엽니다.\n'
+    return '만능별 $cost개로 ${_tree.titleKo} 학습 자유이용권을 엽니다.\n'
         '이 트리의 문제를 이용할 때 하늘별이 차감되지 않습니다.\n'
         '처음 두 단원은 이용권 없이도 하늘별이 차감되지 않습니다.\n\n'
         '가지고 있는 만능별: $red개';
@@ -169,7 +169,7 @@ class _HistoryTrainingScreenState extends ConsumerState<HistoryTrainingScreen> {
     final store = ref.read(lessonMasteryStoreProvider);
     if (store.ownsHistoryTree(_tree)) {
       _tell(
-        '${_tree.titleKo} 트리자유이용권을 이용 중이에요. '
+        '${_tree.titleKo} 학습 자유이용권을 이용 중이에요. '
         '문제를 이용할 때 하늘별이 차감되지 않습니다.',
       );
       return;
@@ -196,7 +196,7 @@ class _HistoryTrainingScreenState extends ConsumerState<HistoryTrainingScreen> {
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
                 Text(
-                  '${_tree.titleKo} 트리자유이용권',
+                  '${_tree.titleKo} 학습 자유이용권',
                   style: const TextStyle(
                     color: Colors.white,
                     fontSize: 20,
@@ -273,7 +273,7 @@ class _HistoryTrainingScreenState extends ConsumerState<HistoryTrainingScreen> {
     setState(() {});
     _tell(
       ok
-          ? '${_tree.titleKo} 트리자유이용권을 열었어요. 문제를 이용할 때 하늘별이 차감되지 않습니다.'
+          ? '${_tree.titleKo} 학습 자유이용권을 열었어요. 문제를 이용할 때 하늘별이 차감되지 않습니다.'
           : '구매에 실패했습니다. 다시 시도해 주세요.',
     );
   }
@@ -622,7 +622,7 @@ class _HistoryTrainingScreenState extends ConsumerState<HistoryTrainingScreen> {
                             ),
                           ),
                           child: Text(
-                            _passOwned ? '이용권 이용 중' : '트리자유이용권',
+                            _passOwned ? '이용권 이용 중' : '학습 자유이용권',
                             style: const TextStyle(
                               fontWeight: FontWeight.w800,
                               fontSize: 12,
@@ -828,7 +828,7 @@ class _TreeChip extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Material(
-      color: selected ? LabChrome.teal : LabChrome.navy,
+      color: selected ? LabChrome.tealFill : LabChrome.navy,
       borderRadius: BorderRadius.circular(999),
       child: InkWell(
         onTap: onTap,

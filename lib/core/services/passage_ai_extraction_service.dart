@@ -9,9 +9,24 @@ import 'package:morpheusmath/core/services/passage_typo_fix.dart';
 import 'package:morpheusmath/core/services/passage_text_normalize.dart';
 import 'package:morpheusmath/features/settings/presentation/gemini_api_key_screen.dart';
 import 'package:morpheusmath/core/services/cloud_ai_provider_utils.dart';
+import 'package:morpheusmath/features/english/domain/english_passage_content_filter.dart';
 
 /// AI 비전으로 사진에서 영어 지문을 추출합니다.
 /// 문제지(선택지·체크 표시 포함)인 경우 체크된 정답에 해당하는 지문을 복원합니다.
+class PassageExtractedQuestion {
+  const PassageExtractedQuestion({
+    required this.question,
+    this.choices = const [],
+    this.answer = '',
+    this.explanation = '',
+  });
+
+  final String question;
+  final List<String> choices;
+  final String answer;
+  final String explanation;
+}
+
 class PassageAiExtractionResult {
   const PassageAiExtractionResult({
     required this.passage,
@@ -20,6 +35,7 @@ class PassageAiExtractionResult {
     this.contentKind,
     this.answer,
     this.explanation,
+    this.originalQuestions = const [],
     this.typoFixes = const [],
   });
 
@@ -34,6 +50,7 @@ class PassageAiExtractionResult {
   final String? contentKind;
   final String? answer;
   final String? explanation;
+  final List<PassageExtractedQuestion> originalQuestions;
 
   bool get isProblemItem => contentKind == 'problem_item';
 
@@ -49,16 +66,24 @@ class PassageAiExtractionService {
 
   static const _extractionPrompt = '''
 You extract English text from a photo for a Korean exam-prep app.
-First decide: is this a READING PASSAGE body, or a standalone PROBLEM item?
+Your only goal is to return the continuous ENGLISH READING PASSAGE body.
+
+## PASSAGE-ONLY RULE (HIGHEST PRIORITY)
+- The photo may already contain questions made from the passage. NEVER copy those existing questions into "passage".
+- Exclude every question number, Korean or English question stem, blank instruction, underlined-item instruction, numbered/circled choice, answer, explanation, scoring note, page number, header, footer and watermark.
+- English text is not automatically passage text. English answer choices and English question stems such as "Which of the following..." must also be excluded.
+- A marked answer may be used only to reconstruct the original passage (sentence insertion/order/grammar). The answer label, choices and explanation must never be appended to the passage.
+- If the photo contains only a standalone exercise and no coherent multi-sentence reading passage, return status "no_passage" and an empty passage. Do not turn the solved exercise into a new passage.
+- If questions belonging to the passage are visible, copy them separately into "original_questions" and solve them. They must remain separate from "passage".
 
 ## content_kind (REQUIRED)
 - "reading_passage": multi-sentence article/essay OR exam item whose main deliverable is the reading passage body.
-- "problem_item": single problem (grammar blank, word choice, sentence correction, short cloze, one-line insert, etc.) — NOT a long reading passage.
+- "no_passage": no coherent multi-sentence reading passage body is present.
 
 ## Case A — Plain passage photo (content_kind: reading_passage)
 If the image is mostly a continuous English article/essay (no exam choices), transcribe the passage faithfully.
 Remove column-wrap line breaks; keep only true paragraph breaks between distinct paragraphs.
-source_type: "plain_passage". answer and explanation: empty string.
+source_type: "plain_passage". original_questions: [].
 
 ## Case B — Exam page with READING PASSAGE (content_kind: reading_passage)
 If the image shows an exam item whose main content is a reading passage (Korean instructions, numbered choices, checkmarks, etc.):
@@ -71,16 +96,10 @@ If the image shows an exam item whose main content is a reading passage (Korean 
    - Title / content-match items: output the main reading passage body.
 4. If no check mark is visible, extract the longest coherent English reading passage and ignore choices/stems.
 source_type: "exam_checked" or "exam_fallback".
-answer: short correct choice label if visible (e.g. "③", "(B)"); else "".
-explanation: brief Korean note (1-2 sentences) on how the checked answer was applied; else "".
+original_questions: every visible question belonging to this passage. Preserve its original wording and choices, then provide the correct answer and a concise Korean explanation. If none are visible, return [].
 
-## Case C — Standalone PROBLEM, not a reading passage (content_kind: problem_item)
-If the image is a problem whose result is a solved sentence — NOT a multi-sentence reading passage:
-- "passage": the English sentence(s) with the problem FULLY SOLVED (blanks filled, correct grammar applied, correct choice inserted). This is the completed English text, not the raw question stem.
-- "answer": correct answer in short form (e.g. "③", "(C) emphasize", "had been living").
-- "explanation": brief explanation in KOREAN (2-4 sentences) why this answer is correct.
-- source_type: "problem_solved"
-- If user marked an answer, use that; otherwise solve the problem yourself.
+## Case C — No reading passage
+If there is no coherent English reading passage body, return status "no_passage", passage "", original_questions [] and source_type "no_passage".
 
 ## Obvious typo correction (CRITICAL — keep it minimal)
 The printed source may contain real typos (misspelling, missing plural -s, subject-verb agreement slip, doubled word).
@@ -91,8 +110,9 @@ The printed source may contain real typos (misspelling, missing plural -s, subje
 - If there is no typo, "typo_fixes" is [].
 
 ## Output rules
-- "passage" field: English text only (solved sentence for problem_item; passage body for reading_passage).
-- Remove question numbers, choice labels (①②③, A-E), page headers, watermarks from passage.
+- "passage" field: English reading passage body only.
+- Remove question numbers, question stems, blanks/instructions, choice labels and choice text (①②③, 1-5, A-E), answers, explanations, page headers and watermarks from passage.
+- "original_questions" field: question material only. Do not paraphrase the question or choices. If a printed solution is visible, verify it; otherwise solve from the passage.
 
 ## Line break normalization (CRITICAL — do this before returning JSON)
 1. Join spurious column-wrap line breaks within sentences/paragraphs.
@@ -107,10 +127,9 @@ The app splits sentences on `//`, NOT on every period.
 - Example: "Mr. Kim left early. // She stayed until noon."
 - Do NOT insert `//` inside a sentence or after every line wrap.
 - Paragraphs still use `\\n\\n`. Sentence marks `//` are inside paragraphs.
-- problem_item: if there is more than one sentence, still use `//`. A single solved sentence needs no `//`.
 
 Return JSON only (no markdown fences, no extra text):
-{"passage":"...","title_hint":"short English title or first words","source_type":"plain_passage|exam_checked|exam_fallback|problem_solved","content_kind":"reading_passage|problem_item","answer":"...","explanation":"...","typo_fixes":[{"original":"...","fixed":"...","reason":"...","confidence":"high"}]}
+{"status":"ok|no_passage","passage":"...","title_hint":"short English title or first words","source_type":"plain_passage|exam_checked|exam_fallback|no_passage","content_kind":"reading_passage|no_passage","original_questions":[{"question":"original question text","choices":["① ...","② ..."],"answer":"③","explanation":"한국어 풀이"}],"typo_fixes":[{"original":"...","fixed":"...","reason":"...","confidence":"high"}]}
 ''';
 
   bool get isSupported => PassageOcrService.instance.isImagePickSupported;
@@ -206,34 +225,67 @@ Return JSON only (no markdown fences, no extra text):
       if (start != -1 && end > start) {
         final decoded = jsonDecode(text.substring(start, end + 1));
         if (decoded is Map) {
+          final status = (decoded['status'] ?? '').toString().trim();
+          final contentKind = (decoded['content_kind'] ?? '').toString().trim();
+          if (status == 'no_passage' || contentKind == 'no_passage' || contentKind == 'problem_item') {
+            throw StateError('사진에서 영어 지문 본문을 찾지 못했습니다. 문제와 보기를 제외하고 본문이 보이게 다시 찍어 주세요.');
+          }
           final rawPassage = (decoded['passage'] ?? '').toString().trim();
           // 명백한 오타 자동 교정 (검증을 통과한 작은 수정만; 애매하면 그대로)
           final (passage, typoFixes) = PassageTypoFixUtils.apply(
             rawPassage,
             decoded['typo_fixes'],
           );
-          if (passage.isNotEmpty) {
+          final passageOnly = EnglishPassageContentFilter.cleanText(
+            passage,
+            keepSentenceMarkers: passage.contains('//'),
+          );
+          if (passageOnly.isNotEmpty) {
+            final originalQuestions = _parseOriginalQuestions(
+              decoded['original_questions'],
+            );
+            final legacyAnswer = _normalizeHint(
+              decoded['answer']?.toString().trim(),
+            );
+            final legacyExplanation = _normalizeHint(
+              decoded['explanation']?.toString().trim(),
+            );
             return PassageAiExtractionResult(
               typoFixes: typoFixes,
-              passage: _normalizePassageText(passage),
+              passage: _normalizePassageText(passageOnly),
               titleHint: _normalizeHint(
                 (decoded['title_hint'] as String?)?.trim(),
               ),
               sourceType: (decoded['source_type'] as String?)?.trim(),
-              contentKind: (decoded['content_kind'] as String?)?.trim(),
-              answer: _normalizeHint((decoded['answer'] as String?)?.trim()),
-              explanation: _normalizeExplanation(
-                (decoded['explanation'] as String?)?.trim(),
-              ),
+              contentKind: 'reading_passage',
+              originalQuestions: originalQuestions,
+              answer: originalQuestions.isEmpty
+                  ? legacyAnswer
+                  : _questionAnswerSummary(originalQuestions),
+              explanation: originalQuestions.isEmpty
+                  ? legacyExplanation
+                  : _questionAndSolutionText(originalQuestions),
             );
           }
+          throw StateError(
+            '사진에서 영어 지문 본문을 찾지 못했습니다. 문제와 보기를 제외하고 본문이 보이게 다시 찍어 주세요.',
+          );
         }
       }
+    } on StateError {
+      rethrow;
     } catch (_) {}
 
+    final fallback = EnglishPassageContentFilter.cleanText(text);
+    if (fallback.isEmpty) {
+      throw StateError(
+        '사진에서 영어 지문 본문을 찾지 못했습니다. 문제와 보기를 제외하고 본문이 보이게 다시 찍어 주세요.',
+      );
+    }
     return PassageAiExtractionResult(
-      passage: _normalizePassageText(text),
+      passage: _normalizePassageText(fallback),
       sourceType: 'raw_text',
+      contentKind: 'reading_passage',
     );
   }
 
@@ -248,9 +300,61 @@ Return JSON only (no markdown fences, no extra text):
     return normalized.isEmpty ? null : normalized;
   }
 
-  String? _normalizeExplanation(String? raw) {
-    if (raw == null || raw.isEmpty) return null;
-    final normalized = PassageTextNormalize.normalize(raw).trim();
-    return normalized.isEmpty ? null : normalized;
+  List<PassageExtractedQuestion> _parseOriginalQuestions(Object? raw) {
+    if (raw is! List) return const [];
+    final out = <PassageExtractedQuestion>[];
+    for (final item in raw) {
+      if (item is! Map) continue;
+      final question = PassageTextNormalize.normalize(
+        (item['question'] ?? '').toString(),
+      ).trim();
+      if (question.isEmpty) continue;
+      final choices = item['choices'] is List
+          ? [
+              for (final choice in item['choices'] as List)
+                if (choice.toString().trim().isNotEmpty)
+                  PassageTextNormalize.normalize(choice.toString()).trim(),
+            ]
+          : const <String>[];
+      out.add(
+        PassageExtractedQuestion(
+          question: question,
+          choices: choices,
+          answer: PassageTextNormalize.normalize(
+            (item['answer'] ?? '').toString(),
+          ).trim(),
+          explanation: PassageTextNormalize.normalize(
+            (item['explanation'] ?? '').toString(),
+          ).trim(),
+        ),
+      );
+    }
+    return out;
   }
+
+  String _questionAnswerSummary(List<PassageExtractedQuestion> questions) {
+    if (questions.length == 1) return questions.single.answer;
+    return [
+      for (final entry in questions.indexed)
+        '${entry.$1 + 1}. ${entry.$2.answer.isEmpty ? '(정답 확인 필요)' : entry.$2.answer}',
+    ].join('\n');
+  }
+
+  String _questionAndSolutionText(List<PassageExtractedQuestion> questions) {
+    final blocks = <String>[];
+    for (final entry in questions.indexed) {
+      final number = entry.$1 + 1;
+      final question = entry.$2;
+      final lines = <String>[
+        '[원문 문제 $number]',
+        question.question,
+        ...question.choices,
+        if (question.answer.isNotEmpty) '정답: ${question.answer}',
+        if (question.explanation.isNotEmpty) '풀이: ${question.explanation}',
+      ];
+      blocks.add(lines.join('\n'));
+    }
+    return blocks.join('\n\n');
+  }
+
 }

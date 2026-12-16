@@ -144,7 +144,7 @@ class _BoatLabScreenState extends State<BoatLabScreen>
           actions: [
             FilledButton(
               style: FilledButton.styleFrom(
-                backgroundColor: LabChrome.teal,
+                backgroundColor: LabChrome.tealFill,
                 foregroundColor: LabChrome.creamSoft,
               ),
               onPressed: () => Navigator.of(ctx).pop(),

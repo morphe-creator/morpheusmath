@@ -10,10 +10,17 @@ import 'package:morpheusmath/features/math_training/elementary/data/elem_progres
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_course.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_grade.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_grade_result_view.dart';
+import 'package:morpheusmath/core/services/settings_repository.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_practice_screen.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-Widget _app(Widget c) => ProviderScope(child: MaterialApp(home: c));
+Future<Widget> _app(Widget c) async {
+  final prefs = await SharedPreferences.getInstance();
+  return ProviderScope(
+    overrides: [sharedPreferencesProvider.overrideWithValue(prefs)],
+    child: MaterialApp(home: c),
+  );
+}
 
 Future<void> _screen(WidgetTester t, Size s) async {
   t.view.physicalSize = s;
@@ -52,7 +59,7 @@ void main() {
     SharedPreferences.setMockInitialValues({'elem_course_v1:read_aloud': true});
     final store = await ElemProgressStore.open();
     final p = c.stage.buildSet(Random(3), count: 10).first;
-    await tester.pumpWidget(_app(_practice(c, store)));
+    await tester.pumpWidget(await _app(_practice(c, store)));
     await tester.pump();
     final a = p.choices!.indexOf(p.answer);
     final b = p.choices!.indexWhere((x) => x != p.answer);
@@ -67,11 +74,12 @@ void main() {
     await tester.tap(find.byKey(ValueKey('elem-choice-$a')));
     await tester.pump();
     expect(find.byKey(const ValueKey('elem-feedback')), findsOneWidget);
-    // 끄면 바로 확정(다음 문제).
+    // 끄면 바로 확정(다음 문제). 토글은 상단 사운드 설정 창 안에 있다.
     await tester.pump(const Duration(milliseconds: 20));
-    await tester.tap(find.byKey(const ValueKey('elem-read-toggle')));
-    await tester.pump();
-    expect(find.text('읽어주기 끔'), findsOneWidget);
+    await tester.tap(find.byKey(const ValueKey('elem-sound-settings')));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(const ValueKey('elem-sound-read-aloud')));
+    await tester.pumpAndSettle();
     expect(store.readAloud, isFalse);
     await tester.pumpWidget(const SizedBox());
     expect(tester.takeException(), isNull);
@@ -87,7 +95,7 @@ void main() {
     });
     final store = await ElemProgressStore.open();
     final expected = c.stage.buildSet(Random(3), count: 10);
-    await tester.pumpWidget(_app(_practice(c, store)));
+    await tester.pumpWidget(await _app(_practice(c, store)));
     await tester.pump();
     for (final (n, p) in expected.indexed) {
       final wrong = p.choices!.indexWhere((x) => x != p.answer);
@@ -131,7 +139,7 @@ void main() {
       expect(find.byKey(const ValueKey('elem-result')), findsOneWidget);
     }
 
-    await tester.pumpWidget(_app(Builder(
+    await tester.pumpWidget(await _app(Builder(
       builder: (ctx) => Scaffold(
         body: Center(
           child: TextButton(

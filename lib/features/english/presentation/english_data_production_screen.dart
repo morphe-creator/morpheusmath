@@ -479,12 +479,10 @@ class _EnglishDataProductionScreenState
 
       final extracted = result!;
       final modeLabel = switch (extracted.sourceType) {
-        'problem_solved' => '문제 풀이 문장 + 해설',
-        'exam_checked' =>
-          extracted.hasSolution ? '체크된 정답 기준 지문 + 해설' : '체크된 정답 기준 지문',
-        'exam_fallback' => '문제지에서 본문 추출',
+        'exam_checked' => '본문 복원 · 원문 문제 분리',
+        'exam_fallback' => '본문 · 원문 문제 분리',
         'plain_passage' => '본문 사진 인식',
-        _ => extracted.isProblemItem ? '문제 풀이 문장' : 'AI 추출',
+        _ => '영어 본문 분리',
       };
 
       const providerNote = '';
@@ -495,7 +493,7 @@ class _EnglishDataProductionScreenState
         extracted: extracted,
         replaceSuccessMessage:
             'AI 지문 추출 완료$providerNote — $modeLabel.'
-            '${extracted.hasSolution ? ' 해설 버튼에서 정답·풀이를 확인하세요.' : ''}',
+            '${extracted.hasSolution ? ' 원문 문제와 풀이는 별도 탭에서 확인하세요.' : ''}',
       );
     } catch (e) {
       if (mounted) {
@@ -530,9 +528,9 @@ class _EnglishDataProductionScreenState
             const Text(
               '사진을 AI에 보내 영어 지문을 추출합니다.\n\n'
               '• 본문만 찍은 경우: 지문 그대로 추출\n'
-              '• 문제지(독해 본문)인 경우: 체크된 정답에 맞는 지문을 복원\n'
-              '• 단일 문제(빈칸·문법·어휘)인 경우: 풀이 완료 문장 + 정답·해설 제공\n'
-              '  (해설 버튼에서 지문/해설 탭으로 확인)',
+              '• 문제지 사진인 경우: 영어 본문과 기존 문제를 서로 분리\n'
+              '• 새 문제 생성과 정리요약에는 영어 본문만 사용\n'
+              '• 기존 문제는 원문 보기·정답·풀이와 함께 별도 탭에 표시',
               style: TextStyle(
                 color: Colors.white70,
                 fontSize: 13,
@@ -635,7 +633,7 @@ class _EnglishDataProductionScreenState
                   indicatorColor: Colors.lightBlueAccent,
                   tabs: [
                     Tab(text: '지문'),
-                    Tab(text: '해설'),
+                    Tab(text: '원문 문제·풀이'),
                   ],
                 ),
                 const SizedBox(height: 8),

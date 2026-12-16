@@ -1,15 +1,24 @@
 import 'package:flutter/material.dart';
+import 'package:morpheusmath/features/tech_home/tech_home_classroom.dart';
+import 'package:morpheusmath/features/main/presentation/widgets/lobby_star_claim.dart';
 import 'package:go_router/go_router.dart';
-import 'package:morpheusmath/features/floor4/presentation/floor4_hub_screen.dart'
-    show containDestinationRect;
+import 'package:morpheusmath/features/main/presentation/main_hub_screen.dart'
+    show coverDestinationRect;
 import 'package:morpheusmath/features/informatics/presentation/informatics_classroom_screen.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/hub_tap_object.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/lobby_floor_travel.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/school_nameplate.dart';
 
 /// 사진 속 중앙 문은 실제 정보 수업으로, 우하단은 다른 층으로 이어진다.
+/// 배경은 1~3층 로비처럼 BoxFit.cover로 화면을 채우고, 문·이름판은 cover 좌표로 맞춘다.
 class Floor5HubScreen extends StatelessWidget {
-  const Floor5HubScreen({super.key});
+  const Floor5HubScreen({
+    super.key,
+    this.techHomeEnabled = const bool.fromEnvironment('TECH_HOME_READY'),
+  });
+
+  /// Disabled in existing builds until curriculum and device checks are complete.
+  final bool techHomeEnabled;
 
   static const imageSize = Size(1280, 720);
   static const backgroundAsset = 'assets/image/intro/lobby_floor5_v1.webp';
@@ -27,7 +36,7 @@ class Floor5HubScreen extends StatelessWidget {
       backgroundColor: const Color(0xFF212B30),
       body: LayoutBuilder(
         builder: (context, box) {
-          final imageRect = containDestinationRect(
+          final imageRect = coverDestinationRect(
             viewport: box.biggest,
             imageSize: imageSize,
           );
@@ -37,20 +46,36 @@ class Floor5HubScreen extends StatelessWidget {
             imageRect.left + imageRect.width * rect.right,
             imageRect.top + imageRect.height * rect.bottom,
           );
+          final techDoor = fromArt(
+            Rect.fromCenter(
+              center: Offset(0.305, _doorHit.center.dy),
+              width: 0.145,
+              height: _doorHit.height,
+            ),
+          );
+          final techDoorVisible = (Offset.zero & box.biggest).contains(
+            techDoor.center,
+          );
+          void openTechHome() => Navigator.of(context).push<void>(
+            MaterialPageRoute(builder: (_) => const TechHomeClassroom()),
+          );
           return Stack(
             fit: StackFit.expand,
             children: [
-              Positioned.fromRect(
-                rect: imageRect,
+              const LobbyStarClaim(roomId: LobbyStarRooms.floor5Lobby),
+              Positioned.fill(
                 child: Image.asset(
                   backgroundAsset,
-                  fit: BoxFit.fill,
+                  fit: BoxFit.cover,
+                  alignment: Alignment.center,
                   excludeFromSemantics: true,
                   errorBuilder: (context, error, stackTrace) =>
                       const _Floor5BackgroundFallback(),
                 ),
               ),
-              for (final room in _workInProgress)
+              for (final room in _workInProgress.where(
+                (r) => !techHomeEnabled || r.id != 'left',
+              ))
                 Positioned.fromRect(
                   rect: fromArt(
                     Rect.fromCenter(
@@ -62,6 +87,50 @@ class Floor5HubScreen extends StatelessWidget {
                   child: _PendingRoomPlaque(
                     key: ValueKey('floor5-construction-${room.id}'),
                     accessibleName: room.accessibleName,
+                  ),
+                ),
+              if (techHomeEnabled && techDoorVisible) ...[
+                Positioned.fromRect(
+                  rect: techDoor,
+                  child: Semantics(
+                    button: true,
+                    label: '기술·가정 학습실 입장',
+                    child: HubTapObject(
+                      haptic: HubHapticKind.selection,
+                      onTap: openTechHome,
+                      child: const SizedBox.expand(
+                        key: ValueKey('floor5-tech-home-open'),
+                      ),
+                    ),
+                  ),
+                ),
+                Positioned.fromRect(
+                  rect: fromArt(
+                    Rect.fromCenter(
+                      center: Offset(0.305, _doorPlaque.center.dy),
+                      width: _doorPlaque.width,
+                      height: _doorPlaque.height,
+                    ),
+                  ),
+                  child: const IgnorePointer(
+                    child: Center(
+                      child: FittedBox(
+                        fit: BoxFit.scaleDown,
+                        child: SchoolNameplate(label: '기술·가정', compact: true),
+                      ),
+                    ),
+                  ),
+                ),
+              ],
+              if (techHomeEnabled && !techDoorVisible)
+                Positioned(
+                  top: MediaQuery.paddingOf(context).top + 10,
+                  right: 10,
+                  child: FilledButton.tonalIcon(
+                    key: const ValueKey('floor5-tech-home-open'),
+                    onPressed: openTechHome,
+                    icon: const Icon(Icons.home_work_outlined),
+                    label: const Text('기술·가정'),
                   ),
                 ),
               Positioned.fromRect(

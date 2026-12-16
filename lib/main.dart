@@ -19,7 +19,6 @@ import 'package:morpheusmath/core/services/google_auth_service.dart';
 import 'package:morpheusmath/core/services/iap_service.dart';
 import 'package:morpheusmath/core/services/push_notification_service.dart';
 import 'package:morpheusmath/core/services/settings_repository.dart';
-import 'package:morpheusmath/core/widgets/update_notice_gate.dart';
 import 'package:morpheusmath/features/history/data/history_record_migration.dart';
 import 'package:morpheusmath/features/history/data/history_unlock_key_migration.dart';
 import 'package:morpheusmath/features/profile/data/profile_repository.dart';
@@ -149,7 +148,7 @@ Future<void> main() async {
   runApp(
     ProviderScope(
       overrides: [sharedPreferencesProvider.overrideWithValue(prefs)],
-      child: const _Bootstrap(child: UpdateNoticeGate(child: MorpheusApp())),
+      child: const _Bootstrap(child: MorpheusApp()),
     ),
   );
 }

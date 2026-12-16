@@ -16,7 +16,7 @@
           "title": "2. 활발하면 사이가 보통 멀어진다",
           "points": "온도↑ → 움직임↑\n움직임이 커지면 사이가 보통 멀어짐\n가까워진다는 말은 식을 때\n비열·팽창으로 이어짐",
           "story": "입자가 더 세게 흔들리면 서로 밀어내듯 사이가 멀어진다. 그래서 더워지면 부피가 늘어나는 쪽이 보통이다. 뜨거운 물체가 식을 때에는 움직임이 둔해지고 사이가 다시 가까워진다. ‘온도가 높을수록 입자가 가깝다’는 말은 뒤집힌 것이다.",
-          "illust": "assets/science/practice/heat_particles.png"
+          "illust": "assets/science/practice/heat_particles.webp"
         },
         {
           "title": "3. 온도와 열은 다른 말",
@@ -69,7 +69,7 @@
           ],
           "answer": 1,
           "why": "온도가 오르면 움직임이 활발해져 사이가 보통 멀어진다.",
-          "image": "assets/science/practice/heat_particles_plain.png",
+          "image": "assets/science/practice/heat_particles_plain.webp",
           "scene": null
         },
         {
@@ -430,7 +430,7 @@
           "title": "5. 세 길을 가르다",
           "points": "냄비 손잡이: 전도\n국이 위아래로: 대류\n햇볕: 복사\n한 냄비에도 길이 여럿일 수 있음",
           "story": "은설이 냄비를 본다. 손잡이까지는 전도, 국이 위아래로 섞이는 것은 대류, 창가 햇볕은 복사다. 이름을 먼저 외우지 말고, 무엇이 흔들림을 넘기는지·무엇이 자리를 바꾸는지·무엇이 공간을 건너는지 읽어라.",
-          "illust": "assets/science/practice/heat_three_paths.png"
+          "illust": "assets/science/practice/heat_three_paths.webp"
         },
         {
           "title": "요약",
@@ -787,7 +787,7 @@
           ],
           "answer": 1,
           "why": "①은 손잡이다. 금속은 빠르고 나무는 느리다.",
-          "image": "assets/science/practice/heat_three_paths_numbers.png",
+          "image": "assets/science/practice/heat_three_paths_numbers.webp",
           "scene": null
         },
         {
@@ -801,7 +801,7 @@
           ],
           "answer": 2,
           "why": "②는 국 안의 순환이다. 고체 이웃 넘김이 아니다.",
-          "image": "assets/science/practice/heat_three_paths_numbers.png",
+          "image": "assets/science/practice/heat_three_paths_numbers.webp",
           "scene": null
         },
         {
@@ -815,7 +815,7 @@
           ],
           "answer": 3,
           "why": "③은 햇볕이다. 진공에서도 가능한 길.",
-          "image": "assets/science/practice/heat_three_paths_numbers.png",
+          "image": "assets/science/practice/heat_three_paths_numbers.webp",
           "scene": null
         },
         {
@@ -829,7 +829,7 @@
           ],
           "answer": 1,
           "why": "한 냄비에도 일이 다르면 길이 여럿이다. 이름을 먼저 외우지 마라.",
-          "image": "assets/science/practice/heat_three_paths_numbers.png",
+          "image": "assets/science/practice/heat_three_paths_numbers.webp",
           "scene": null
         }
       ],
@@ -868,7 +868,7 @@
           "title": "5. 바이메탈이 휘는 이유",
           "points": "팽창 정도가 다른 두 금속을 붙임\n더우면 잘 늘어나는 쪽이 바깥\n덜 늘어나는 쪽으로 휨\n온도 조절기에 씀",
           "story": "두 금속을 붙여 데우면, 잘 늘어나는 쪽이 더 길어진다. 붙어 있으니 직선으로 못 가고, 덜 늘어나는 금속 쪽으로 휜다. 그래서 바이메탈이 스위치를 밀거나 당길 수 있다. 휘는 마법이 아니라, 늘어남이 달라서 생기는 몸짓이다.",
-          "illust": "assets/science/practice/heat_bimetal.png"
+          "illust": "assets/science/practice/heat_bimetal.webp"
         },
         {
           "title": "요약",
@@ -1262,37 +1262,37 @@
           "title": "1. 화살표 하나",
           "points": "힘은 눈에 잘 안 보임\n그래서 화살표로 그림\n시작점은 힘이 닿는 곳\n끝은 가는 쪽",
           "story": "밀고 당기는 손은 보여도, 중력은 잘 안 보여. 그래서 그림에 화살표를 그려. 시작은 힘이 닿는 자리, 끝은 그 힘이 가리키는 쪽이야.",
-          "illust": "assets/science/practice/arrow_one.png"
+          "illust": "assets/science/practice/arrow_one.webp"
         },
         {
           "title": "2. 길이가 크기",
           "points": "긴 화살표 = 센 힘\n짧은 화살표 = 약한 힘\n길이를 정확히 그려야\n크기를 비교할 수 있음",
           "story": "같은 아래여도, 긴 화살표는 더 세게 당긴다는 뜻이야. 3 과 6 처럼 정수로만 생각하면 돼. 길이가 정확하게 표현되면 크기를 정확히 비교할 수 있다.",
-          "illust": "assets/science/practice/arrow_length.png"
+          "illust": "assets/science/practice/arrow_length.webp"
         },
         {
           "title": "3. 끝이 방향",
           "points": "화살표 끝이 가리키는 쪽\n그게 힘의 방향\n길이만 같고\n방향이 다르면 다른 힘",
           "story": "오른쪽으로 민 것과 왼쪽으로 민 것은, 길이가 같아도 다른 이야기야. 끝만 보면 방향을 읽을 수 있어. ‘힘의 느낌’에서 말한 ‘어느 쪽’이 여기 화살표 끝이야.",
-          "illust": "assets/science/practice/arrow_dir.png"
+          "illust": "assets/science/practice/arrow_dir.webp"
         },
         {
           "title": "4. 중력과 반대로 미는 힘",
           "points": "물체에 작용하는 중력\n화살표 → 아래(지구 중심)\n지면이 밀어 주는 힘\n그 반대 방향",
           "story": "우리는 중력이 어디에나 있다고 하지만 움직이지 않아. 그 이유는 반대 방향으로 지면이 우리를 밀고 있기 때문이야. 중력이 있어도 우리는 움직이지 않아. 대신 바닥이 없으면 중력만 남아서 떨어지게 돼.",
-          "illust": "assets/science/practice/arrow_gravity_ground.png"
+          "illust": "assets/science/practice/arrow_gravity_ground.webp"
         },
         {
           "title": "5. 여러 화살표",
           "points": "한 물체에 여러 힘\n동시에 잡아당기면\n시작과 끝을 이어서\n남는 화살표를 읽는다",
           "story": "한 물체를 서로 동시에 잡아당기면 어떻게 될까? 어디로 가는지 알고 싶다면 모든 화살표의 시작과 끝점을 연결하면 알 수 있어.",
-          "illust": "assets/science/practice/arrow_many.png"
+          "illust": "assets/science/practice/arrow_many.webp"
         },
         {
           "title": "요약",
           "points": "① 길이 = 세기\n② 끝 = 방향\n③ 시작 = 힘이 닿는 자리\n④ 시작과 끝을 이으면 남는 힘을 안다",
           "story": "힘의 단위는 N이다. 운동 법칙과 만유인력 법칙을 정리한 뉴턴의 업적을 기리며 N을 힘의 단위로 쓰기로 했어.",
-          "illust": "assets/science/practice/force_12_4.png"
+          "illust": "assets/science/practice/force_12_4.webp"
         }
       ],
       "practice": [
@@ -1377,7 +1377,7 @@
           ],
           "answer": 1,
           "why": "한 물체에 화살표가 여러 개일 수 있다. 어디로 가는지 알려면 시작과 끝을 잇는다.",
-          "image": "assets/science/practice/arrow_many.png",
+          "image": "assets/science/practice/arrow_many.webp",
           "scene": null
         },
         {
@@ -1517,7 +1517,7 @@
           ],
           "answer": 1,
           "why": "상자 하나에 힘이 여러 개일 수 있다. 시작과 끝을 이으면 남는 힘을 안다.",
-          "image": "assets/science/practice/arrow_many.png",
+          "image": "assets/science/practice/arrow_many.webp",
           "scene": null
         },
         {
@@ -1601,7 +1601,7 @@
           ],
           "answer": 3,
           "why": "어디로 가는지 알고 싶다면 모든 화살표의 시작과 끝점을 연결하면 된다.",
-          "image": "assets/science/practice/arrow_many.png",
+          "image": "assets/science/practice/arrow_many.webp",
           "scene": null
         },
         {
@@ -1902,13 +1902,13 @@
           "id": "P-ME-C1-01-P-11",
           "question": "과학에서 말하는 힘에 대한 설명으로 알맞은 것은?",
           "choices": [
-            "물체의 모양이나 움직임이 바뀌게 하는 원인",
-            "서로 닿아 있을 때만 생기고 떨어져 있으면 없는 것",
-            "물체가 얼마나 빠르게 움직이는지를 나타내는 값",
-            "움직이는 물체에만 있고 멈춘 물체에는 없는 것"
+            "물체가 공간을 차지하는 정도를 나타내는 크기",
+            "지구가 물체를 아래로 끌어당기는 작용만을 가리키는 말",
+            "움직이는 물체에만 있고 멈춘 물체에는 없는 것",
+            "한 물체가 다른 물체를 밀거나 당길 때 생기는 작용"
           ],
-          "answer": 1,
-          "why": "모양이나 움직임이 바뀌었다면 그 원인으로 힘이 작용한 것이다. 얼마나 빠르게 움직이는지는 속력이고, 힘은 움직임을 바꾸는 작용이다. 멈춰 있는 물체에도 중력 같은 힘이 작용한다.",
+          "answer": 4,
+          "why": "힘은 물체끼리 서로 밀고 당기는 작용이라서 상대 물체가 있어야 한다. 물체가 공간을 차지하는 정도는 부피이다. 멈춰 있는 물체에도 중력 같은 힘이 작용한다.",
           "image": null,
           "scene": null
         },
@@ -2106,7 +2106,7 @@
           "title": "1. 같은 줄에서",
           "points": "힘을 한 줄에 놓고\n같은 방향은 더하고\n반대는 빼\n그걸 합성이라 해",
           "story": "화살표를 같은 줄에 그려 봐. 앞으로 3, 또 앞으로 2면 앞으로 5. 앞으로 3, 뒤로 2면 앞으로 1.",
-          "illust": "assets/science/practice/arrow_many.png"
+          "illust": "assets/science/practice/arrow_many.webp"
         },
         {
           "title": "2. 같은 방향",
@@ -2136,7 +2136,7 @@
           "title": "5. 화살표로 다시",
           "points": "긴 화살표가 센 힘\n합친 화살표 하나\n알짜힘과 같은 그림\n힘의 표시와 이어짐",
           "story": "힘의 표시에서 배운 화살표를, 이제 하나로 합쳐. 그 하나가 남는 이야기야.",
-          "illust": "assets/science/practice/force_12_4.png"
+          "illust": "assets/science/practice/force_12_4.webp"
         },
         {
           "title": "6. 같은 줄 정리",
@@ -2160,21 +2160,21 @@
           "title": "요약",
           "points": "① 같은 줄에서 같은 방향은 더한다\n② 반대 방향은 센 쪽에서 뺀다\n③ 남은 힘의 방향은 센 쪽이다\n④ 크기가 같으면 합성힘은 0이다",
           "story": "힘의 합성은 여러 힘을 하나의 화살표로 바꾸어 읽는 방법이다. 먼저 방향을 확인하고, 같은 방향이면 더하고 반대 방향이면 뺀다.",
-          "illust": "assets/science/practice/force_12_4.png"
+          "illust": "assets/science/practice/force_12_4.webp"
         }
       ],
       "practice": [
         {
           "id": "P-ME-C1-07-P-G1",
-          "question": "흑설과 은설이 상자를 모두 왼쪽으로 밀고 있다. 흑설의 힘은 9 N, 은설의 힘은 5 N이다. 상자가 받는 알짜힘의 크기와 방향은?",
+          "question": "흑설은 상자를 오른쪽으로 8 N의 힘으로 밀고, 은설은 왼쪽으로 11 N의 힘으로 민다. 상자가 받는 알짜힘의 크기와 방향은?",
           "choices": [
-            "5 N ←",
-            "4 N ←",
-            "14 N →",
-            "14 N ←"
+            "11 N ←",
+            "3 N →",
+            "8 N ←",
+            "3 N ←"
           ],
           "answer": 4,
-          "why": "같은 쪽으로 미는 두 힘은 합쳐져 더 세게 민다. 9+5=14 N이고, 방향은 두 힘이 향하는 왼쪽이다. 같은 쪽으로 미는 힘은 서로 돕기 때문에 뺀 값이 아니라 더한 값이다.",
+          "why": "반대쪽으로 미는 두 힘은 서로 상쇄되어 차만 남는다. 11−8=3 N이고, 더 큰 힘이 향하는 왼쪽이 알짜힘의 방향이다. 알짜힘의 방향은 더 큰 힘이 향하는 쪽이다.",
           "image": null,
           "scene": null
         },
@@ -3990,12 +3990,12 @@
           "question": "부력을 가장 알맞게 설명한 것은?",
           "choices": [
             "물체가 물 위에 떠 있을 때에만 새로 생겨나는 힘",
+            "물체가 물을 아래로 밀어낼 때 물체가 얻게 되는 에너지",
             "액체가 물체를 아래에서 위로 받쳐 올려 주는 힘",
-            "공기가 물체를 위에서 아래로 눌러 물속에 밀어 넣는 힘",
-            "물이 물체를 자석처럼 수면 쪽으로 세게 끌어당기는 힘"
+            "물체 안쪽에서 생겨나 물에 가라앉지 않게 하는 힘"
           ],
-          "answer": 2,
-          "why": "물이나 기름 같은 액체는 잠긴 물체를 위로 받친다. 중력에 맞서는 이 힘이 부력이다. 가라앉은 물체도 부력을 받는다.",
+          "answer": 3,
+          "why": "물이나 기름 같은 액체는 잠긴 물체를 위로 받친다. 중력에 맞서는 이 힘이 부력이다. 부력은 에너지가 아니라 힘이다.",
           "image": null,
           "scene": null
         },
@@ -4003,13 +4003,13 @@
           "id": "P-FL-03-P-2",
           "question": "수만 톤짜리 쇠배는 물에 뜨는데, 손톱만 한 쇠못은 물에 던지면 가라앉는다. 이 수수께끼에서 알 수 있는 것으로 가장 알맞은 것은?",
           "choices": [
-            "같은 쇠로 만든 물체는 크기와 모양이 달라도 늘 같은 결과가 나온다",
-            "물체가 크기만 크면 무게와 상관없이 물에 뜨게 되어 있다",
             "뜨는지는 무게만이 아니라 부력과 중력의 겨루기로 정해진다",
-            "물체가 가벼울수록 물 위에 더 잘 뜨는 것이 언제나 성립한다"
+            "물체가 크기만 크면 무게와 상관없이 물에 뜨게 되어 있다",
+            "물체가 무거울수록 물 위에 더 잘 뜨는 것이 언제나 성립한다",
+            "수만 톤짜리 쇠배는 실제로는 무게가 거의 없어서 물에 뜨는 것이다"
           ],
-          "answer": 3,
-          "why": "무거운 배도 뜨고 가벼운 못도 가라앉는다. 무게만이 아니라 위로 미는 부력과 아래로 당기는 중력의 겨루기가 결과를 정한다. 큰 쇠덩이도 가라앉는다. 크기 하나로도 정해지지 않는다.",
+          "answer": 1,
+          "why": "무거운 배도 뜨고 가벼운 못도 가라앉는다. 무게만이 아니라 위로 미는 부력과 아래로 당기는 중력의 겨루기가 결과를 정한다. 무거운 돌은 가라앉는다. 무게 하나로는 정해지지 않는다.",
           "image": null,
           "scene": null
         },
@@ -4017,13 +4017,13 @@
           "id": "P-FL-03-P-3",
           "question": "가만히 있는 물에 잠긴 물체가 받는 부력의 방향은?",
           "choices": [
-            "물이 흘러가는 쪽으로 향하는 방향",
-            "물체의 움직임과 상관없이 늘 위쪽",
-            "가장 가까운 벽 쪽의 옆 방향",
-            "물체 둘레의 사방으로 향하는 방향"
+            "중력과 반대로 향하는 위쪽",
+            "물체의 무거운 부분이 향하는 방향",
+            "물체 둘레의 사방으로 향하는 방향",
+            "물체가 움직이는 방향과 같은 방향"
           ],
-          "answer": 2,
-          "why": "가만히 있는 물에서 부력은 물체의 움직임과 상관없이 위쪽이다. 물이 아래 면을 더 세게 밀기 때문이다. 부력은 물의 흐름과 관계없이 위쪽이다.",
+          "answer": 1,
+          "why": "부력은 아래로 당기는 중력에 맞서 물체를 받치는 힘이라서, 깊이와 상관없이 위쪽을 향한다. 무거운 쪽이 어디든 부력은 위쪽이다.",
           "image": null,
           "scene": null
         },
@@ -4031,13 +4031,13 @@
           "id": "P-FL-03-P-4",
           "question": "물속에서 몸이 가벼워진 느낌이 드는 까닭으로 가장 알맞은 것은?",
           "choices": [
-            "물속에서는 몸을 이루는 물질의 질량이 줄어들어 가벼워진 것이어서",
-            "물이 몸을 위로 밀어 올려 아래로 당기는 힘의 일부에 맞서서",
+            "물속에서는 몸을 느끼는 감각이 둔해져서 가볍다고 느낄 뿐이어서",
+            "중력은 그대로이지만 위쪽을 향한 부력이 몸을 받쳐 주고 있어서",
             "물속에서는 중력이 약해져서 몸을 아래로 끌어당기는 힘이 줄어서",
-            "물이 몸을 사방에서 똑같이 눌러 모든 힘이 서로 상쇄되어서"
+            "물속에서는 지구와의 거리가 멀어져 지구가 당기는 힘이 줄어서"
           ],
           "answer": 2,
-          "why": "중력은 그대로인데 위로 미는 부력이 더해진다. 그만큼 몸을 드는 데 힘이 덜 든다. 질량은 변하지 않는다. 위로 미는 힘이 더해질 뿐이다.",
+          "why": "몸에 중력과 부력이 함께 작용해 아래로 남는 힘이 줄어든다. 그래서 가벼운 느낌이 든다. 물속이라고 지구와의 거리가 달라지지 않는다.",
           "image": null,
           "scene": null
         },
@@ -4045,13 +4045,13 @@
           "id": "P-FL-03-P-5",
           "question": "용수철저울에 물체를 매달아 공기 중에서와 물속에 완전히 잠기게 담갔을 때의 눈금을 표에 나타냈다. 물이 물체를 위로 미는 힘(부력)은?",
           "choices": [
-            "8 N",
-            "0.63 N",
-            "3 N",
-            "5 N"
+            "0.33 N",
+            "6 N",
+            "4 N",
+            "2 N"
           ],
           "answer": 3,
-          "why": "물이 위로 받쳐 주는 만큼 저울 눈금이 줄어든다. 줄어든 값은 8−5=3이므로 부력은 3 N이다. 눈금이 줄어든 만큼이 부력이다.",
+          "why": "물이 위로 받쳐 주는 만큼 저울 눈금이 줄어든다. 줄어든 값은 6−2=4이므로 부력은 4 N이다. 눈금이 줄어든 만큼이 부력이다.",
           "image": null,
           "scene": null
         },
@@ -4073,13 +4073,13 @@
           "id": "P-FL-03-P-7",
           "question": "물속에 눈에 보이지 않는 경계로 둘러싼 물덩이를 생각하면, 이 물덩이는 가라앉지도 떠오르지도 않고 가만히 있다. 그 까닭으로 알맞은 것은?",
           "choices": [
-            "물덩이가 받는 중력만큼 주변의 물이 위로 받쳐 주고 있어서",
             "주변의 물이 아래로 누르는 힘이 중력보다 더 크게 작용해서",
-            "물덩이는 물로 이루어져 있어서 중력을 받지 않아서",
+            "물덩이가 받는 중력만큼 주변의 물이 위로 받쳐 주고 있어서",
+            "물덩이 주변의 물이 모두 정지해 있어서 아무 힘도 작용하지 않아서",
             "물덩이가 가벼워서 주변의 물이 아래로 눌러도 못 움직여서"
           ],
-          "answer": 1,
-          "why": "주변 물이 받치는 힘이 중력만큼이라 두 힘이 맞서 움직이지 않는다. 이 받치는 힘이 부력이다. 물도 질량이 있어 중력을 받는다.",
+          "answer": 2,
+          "why": "주변 물이 받치는 힘이 중력만큼이라 두 힘이 맞서 움직이지 않는다. 이 받치는 힘이 부력이다. 아래로 더 크면 물덩이는 내려간다.",
           "image": null,
           "scene": null
         },
@@ -4087,13 +4087,13 @@
           "id": "P-FL-03-P-8",
           "question": "물속에 완전히 잠긴 물체가 받는 부력의 크기와 같은 것은?",
           "choices": [
-            "물체의 밀도를 g/cm³로 나타낸 값",
+            "물에 넣기 전 공기 중에서 잰 물체의 질량",
             "물체가 물속에 잠겨 있는 깊이를 잰 값",
-            "물체 자리에 있던 물덩이가 받던 중력",
-            "물에 넣기 전 공기 중에서 잰 물체의 질량"
+            "물체가 밀어내어 자리를 비켜 준 물의 무게",
+            "물체가 밀어내어 비켜 준 물의 부피를 잰 값"
           ],
           "answer": 3,
-          "why": "물체를 그 자리에 넣어도 받치는 힘은 같다. 그래서 부력은 그 물덩이의 무게와 같다. 완전히 잠기면 깊이와 상관없다.",
+          "why": "부력은 물체 자리에 있던 물덩이가 받던 중력과 같다. 그 물덩이가 곧 밀려난 물이다. 물체의 질량이나 무게와 부력은 다른 값이다.",
           "image": null,
           "scene": null
         },
@@ -4101,13 +4101,13 @@
           "id": "P-FL-03-P-9",
           "question": "물속의 물체가 받는 두 힘을 표에 나타냈다. 이 순간 물체의 움직임과 두 힘을 합친 힘으로 알맞은 것은?",
           "choices": [
-            "아래로 가라앉으며, 합친 힘은 아래쪽 3 N이다",
-            "위로 떠오르며, 합친 힘은 위쪽 3 N이다",
-            "아래로 가라앉으며, 합친 힘은 아래쪽 11 N이다",
-            "그 자리에 머물며, 합친 힘은 0 N이다"
+            "위로 떠오르며, 합친 힘은 위쪽 8 N이다",
+            "그 자리에 머물며, 합친 힘은 0 N이다",
+            "아래로 가라앉으며, 합친 힘은 아래쪽 2 N이다",
+            "위로 떠오르며, 합친 힘은 위쪽 2 N이다"
           ],
-          "answer": 1,
-          "why": "중력과 부력은 방향이 반대라 서로 맞서서 큰 쪽에서 작은 쪽을 뺀 3 N만 남는다. 남는 힘이 아래쪽이라 물체는 아래로 가라앉는다.",
+          "answer": 4,
+          "why": "중력과 부력은 방향이 반대라 서로 맞서서 큰 쪽에서 작은 쪽을 뺀 2 N만 남는다. 남는 힘이 위쪽이라 물체는 위로 떠오른다.",
           "image": null,
           "scene": null
         },
@@ -4115,13 +4115,13 @@
           "id": "P-FL-03-P-10",
           "question": "물속에 잠긴 물체를 가만히 놓았더니 물 위로 떠올랐다. 그 까닭으로 가장 알맞은 것은?",
           "choices": [
-            "같은 부피의 물보다 가벼워 부력이 중력보다 커서",
-            "물체 안의 공기가 물을 아래로 밀어내서 가벼워져서",
-            "물체의 모양이 길쭉해서 물이 아래에서만 받치기 때문에",
+            "수면이 물체를 위에서 끌어당기는 힘이 작용해서",
+            "물체의 질량이 작아서 물이 받치는 힘이 더 크게 작용해서",
+            "같은 자리의 물덩이보다 물체가 가벼워 받치는 힘이 남아서",
             "물체가 단단해서 물에 부딪히면 위로 튕겨 올라가기 때문에"
           ],
-          "answer": 1,
-          "why": "물체가 같은 부피의 물덩이보다 가벼우면 받치는 힘이 남는다. 그 힘이 위로 물체를 밀어 올린다. 단단함이 아니라 같은 부피의 물보다 가벼운지가 이유다.",
+          "answer": 3,
+          "why": "같은 자리의 받치는 힘은 물덩이일 때와 같다. 물체가 가벼우니 위로 힘이 남아 뜬다. 수면이 당기는 것이 아니라 부력이 중력보다 큰 것이다.",
           "image": null,
           "scene": null
         },
@@ -4130,9 +4130,9 @@
           "question": "어떤 플라스틱(1.0 g/cm³) 재질의 작은 물체를 물(1.0 g/cm³) 속에 완전히 잠기게 한 뒤 가만히 놓았다. 어떻게 될까?",
           "choices": [
             "물속 중간에 머문다",
-            "질량을 알아야 판단할 수 있다",
             "바닥까지 가라앉는다",
-            "물 위로 떠오른다"
+            "물 위로 떠오른다",
+            "질량을 알아야 판단할 수 있다"
           ],
           "answer": 1,
           "why": "뜨고 가라앉음은 밀도를 비교하여 안다. 어떤 플라스틱의 밀도 1.0가 물의 1.0보다 같아 부력과 중력이 같다. 그래서 그 자리에 머문다.",
@@ -4143,13 +4143,13 @@
           "id": "P-FL-03-P-12",
           "question": "물속 바닥에 가라앉아 있는 돌에 대한 설명으로 알맞은 것은?",
           "choices": [
-            "물이 돌을 위에서 누르기만 할 뿐 아래에서는 전혀 밀지 않는다",
-            "물속의 돌이 가볍게 들리는 것은 부력이 돌을 받치기 때문이다",
+            "부력을 받지만 돌의 무게보다 작아서 바닥이 나머지를 받친다",
             "가라앉은 돌에는 부력과 중력이 둘 다 사라지고 바닥만 작용한다",
-            "바닥이 돌을 받쳐 주는 힘이 곧 부력이므로 부력은 바닥이 주는 힘이다"
+            "부력이 중력보다 커서 돌이 바닥에 꾹 눌려 있는 상태이다",
+            "물속에서 돌이 가볍게 느껴지는 것은 느낌일 뿐 위로 미는 힘은 없다"
           ],
-          "answer": 2,
-          "why": "가라앉은 돌도 부력을 받아 물 밖에서보다 가볍게 들린다. 다만 부력이 무게보다 작다. 부력은 물이 주는 힘이다. 바닥이 받치는 힘은 따로 있다.",
+          "answer": 1,
+          "why": "돌은 부력을 받는다. 그 크기가 무게보다 작아서 가라앉고, 모자란 만큼은 바닥이 받쳐 준다. 부력이 더 크면 돌은 떠오른다.",
           "image": null,
           "scene": null
         },
@@ -4157,13 +4157,13 @@
           "id": "P-FL-03-P-13",
           "question": "쇠로 만든 커다란 배가 물에 뜨는 까닭으로 가장 알맞은 것은?",
           "choices": [
-            "쇠는 바닷물 위에서는 지구가 당기는 힘을 거의 받지 않아서",
+            "배에 쓰인 쇠가 물보다 밀도가 작은 특별한 쇠로 만들어져서",
+            "배 바닥이 넓어서 쇠의 무게가 물 위에 넓게 퍼져 줄어들기 때문에",
             "속이 비어 있어 배 전체의 평균 밀도가 물보다 작아서",
-            "쇠가 물에 닿으면 가벼운 물질로 성질이 바뀌어서",
-            "배에 쓰인 쇠가 물보다 밀도가 작은 특별한 쇠로 만들어져서"
+            "배의 쇠는 물이 쇠를 위에서 눌러 아래로 가라앉히지 못해서"
           ],
-          "answer": 2,
-          "why": "쇠 덩어리는 가라앉지만 배는 속이 대부분 공기라 전체를 한 덩어리로 보면 같은 부피의 물보다 가볍다. 쇠가 물에서 다른 물질로 바뀌지 않는다.",
+          "answer": 3,
+          "why": "쇠 덩어리는 가라앉지만 배는 속이 대부분 공기라 전체를 한 덩어리로 보면 같은 부피의 물보다 가볍다. 넓게 퍼져도 무게는 그대로다. 더 많은 물을 밀어내 부력이 커지는 것이다.",
           "image": null,
           "scene": null
         },
@@ -4185,13 +4185,13 @@
           "id": "P-FL-03-P-15",
           "question": "잠수함이 물속으로 가라앉으려고 할 때 하는 일로 알맞은 것은?",
           "choices": [
-            "탱크에 공기를 더 채워 평균 밀도를 크게 높여 놓는다",
-            "선체 전체를 부풀려 몸체의 부피를 크게 늘려 놓는다",
-            "탱크에 바닷물을 가득 채워 잠수함 전체의 무게를 늘린다",
-            "선체를 아래쪽으로 기울여 중력을 더 세게 받게 방향을 바꾼다"
+            "물탱크를 채워 같은 부피의 바닷물보다 더 무겁게 만든다",
+            "잠수함 안의 사람들이 모두 아래층으로 내려가 무게의 중심을 낮춘다",
+            "선체 겉의 쇠를 얇게 벗겨 내서 가벼운 몸체로 바꿔 놓는다",
+            "선체 전체를 부풀려 몸체의 부피를 크게 늘려 놓는다"
           ],
-          "answer": 3,
-          "why": "무게가 늘면 평균 밀도가 커진다. 같은 부피의 바닷물보다 무거워지면 중력이 부력보다 커져 가라앉는다. 중력의 세기는 방향과 상관없다. 평균 밀도가 커져야 가라앉는다.",
+          "answer": 1,
+          "why": "같은 부피의 바닷물보다 무거워지면 부력보다 중력이 커진다. 부피는 그대로이고 무게만 늘었다. 부피가 커지면 부력이 커져 떠오른다.",
           "image": null,
           "scene": null
         },
@@ -4199,13 +4199,13 @@
           "id": "P-FL-03-P-16",
           "question": "사해에서는 수영을 못 해도 몸이 물 위에 쉽게 뜬다. 그 까닭으로 가장 알맞은 것은?",
           "choices": [
-            "사해는 물이 얕아서 물 아래 바닥이 몸을 받쳐 주기 때문에",
             "소금이 피부를 통해 몸속으로 들어가 몸의 밀도가 크게 작아져서",
+            "사해는 물이 얕아서 물 아래 바닥이 몸을 받쳐 주기 때문에",
             "사해 물의 밀도(약 1.2)가 몸보다 커서 몸이 가라앉지 않아서",
-            "사해의 물이 매우 차가워서 몸이 오그라들어 가벼워지기 때문에"
+            "소금 알갱이가 몸 아래에 두껍게 가득 쌓여 몸을 받쳐 올려서"
           ],
           "answer": 3,
-          "why": "몸의 밀도는 물과 비슷하다. 사해 물이 더 무거우니 부력이 몸의 무게를 넘어 떠오른다. 온도가 아니라 소금물의 밀도가 이유다.",
+          "why": "몸의 밀도는 물과 비슷하다. 사해 물이 더 무거우니 부력이 몸의 무게를 넘어 떠오른다. 소금이 몸속으로 들어가 가벼워지지 않는다.",
           "image": null,
           "scene": null
         },
@@ -4213,13 +4213,13 @@
           "id": "P-FL-03-P-17",
           "question": "물에 떠 있는 배에 짐을 더 실었더니 배가 조금 더 잠겼다. 그 까닭으로 가장 알맞은 것은?",
           "choices": [
-            "짐을 실으면 배 바닥에서 물이 받쳐 주는 넓이가 줄어 더 내려가서",
-            "무거워진 배의 무게와 같도록 더 잠겨 밀어낸 물이 늘어서",
-            "짐을 실으면 배 전체의 평균 밀도가 작아져서 더 깊이 들어가서",
-            "짐이 늘어난 만큼 중력이 더 세져 부력을 이겨 버려서"
+            "짐의 무게 때문에 부력이 사라져 배가 아래로 내려가서",
+            "짐 때문에 배의 부피가 줄어들어 물속으로 더 깊이 들어가서",
+            "무거워진 배를 받치려면 훨씬 더 많은 물을 밀어내야 해서",
+            "짐을 실으면 배 전체의 평균 밀도가 작아져서 더 깊이 들어가서"
           ],
-          "answer": 2,
-          "why": "뜬 배의 부력은 배의 무게와 같다. 짐이 늘었으니 더 잠겨 부력을 키운다. 무게가 늘 뿐 중력의 세기가 세지는 것이 아니고, 더 잠겨 균형을 이룬다.",
+          "answer": 3,
+          "why": "부력이 배의 무게와 같아야 뜬다. 무거워지면 밀어낸 물이 더 많아야 해서 더 잠긴다. 짐을 실으면 무게가 늘어 평균 밀도가 커진다. 그래서 더 잠긴다.",
           "image": null,
           "scene": null
         },
@@ -4255,13 +4255,13 @@
           "id": "P-FL-03-P-20",
           "question": "공을 물속에 완전히 잠기게 한 뒤 더 깊이 내려 보냈다. 공이 받는 부력은?",
           "choices": [
-            "변하지 않는다. 공의 부피만큼 물을 밀어내는 것은 같기 때문이다",
             "깊어질수록 커진다. 위에서 누르는 물이 더 많아지기 때문이다",
+            "처음과 같다. 밀어낸 물의 양이 그대로이기 때문이다",
             "깊어질수록 사라진다. 공이 물속 깊이 들어가면 부력이 없어진다",
-            "깊어질수록 작아진다. 깊은 곳은 중력이 약해지기 때문이다"
+            "깊어질수록 커진다. 깊이만큼 더 많은 양의 물을 밀어내기 때문이다"
           ],
-          "answer": 1,
-          "why": "부력은 밀어낸 물의 무게이고 그 양은 공의 부피로 정해진다. 깊이는 상관이 없다. 깊이 몇 m로 중력은 달라지지 않는다.",
+          "answer": 2,
+          "why": "완전히 잠긴 공이 밀어내는 물은 공의 부피만큼으로 깊이와 상관없다. 그래서 부력도 그대로다. 밀어낸 물의 양은 공의 부피로 정해져 깊이가 달라도 그대로다.",
           "image": null,
           "scene": null
         },
@@ -4269,27 +4269,27 @@
           "id": "P-FL-03-P-21",
           "question": "물체 A, B를 같은 물에 완전히 잠기게 했다. 표를 보고 받는 부력이 더 큰 쪽을 고르면?",
           "choices": [
-            "표만으로는 알 수 없다",
-            "A가 더 크다",
+            "B가 더 크다",
             "두 물체가 같다",
-            "B가 더 크다"
+            "표만으로는 알 수 없다",
+            "A가 더 크다"
           ],
-          "answer": 4,
-          "why": "부력은 밀어낸 물의 무게이고, 완전히 잠기면 밀어낸 물의 양은 부피로 정해진다. 부피가 큰 B의 부력이 더 크다. 질량은 상관없다.",
+          "answer": 2,
+          "why": "두 물체의 부피가 60 cm³로 같아 밀어낸 물의 양이 같다. 질량이 달라도 부력은 같다.",
           "image": null,
           "scene": null
         },
         {
           "id": "P-FL-03-P-22",
-          "question": "얇은 철판으로 속이 빈 그릇을 만들었더니 전체 질량이 790 g, 속 빈 부분까지 합친 전체 부피가 200 cm³이다. 이 그릇을 물(1.0 g/cm³)에 조용히 놓으면?",
+          "question": "얇은 철판으로 속이 빈 그릇을 만들었더니 전체 질량이 790 g, 속 빈 부분까지 합친 전체 부피가 1000 cm³이다. 이 그릇을 물(1.0 g/cm³)에 조용히 놓으면?",
           "choices": [
-            "그릇 속을 알아야 판단할 수 있다",
-            "바닥까지 가라앉는다",
             "물 위에 떠오른다",
-            "물속 중간에 머문다"
+            "물속 중간에 머문다",
+            "그릇 속을 알아야 판단할 수 있다",
+            "바닥까지 가라앉는다"
           ],
-          "answer": 2,
-          "why": "속이 빈 그릇은 전체를 한 덩어리로 본 평균 밀도로 판단한다. 790÷200=3.95 g/cm³이고 물의 1.0보다 커서 같은 부피의 물보다 무거우니 가라앉는다.",
+          "answer": 1,
+          "why": "속이 빈 그릇은 전체를 한 덩어리로 본 평균 밀도로 판단한다. 790÷1000=0.79 g/cm³이고 물의 1.0보다 작아 같은 부피의 물보다 가벼우니 뜬다.",
           "image": null,
           "scene": null
         },
@@ -4312,12 +4312,12 @@
           "question": "열기구가 하늘로 떠오르는 까닭으로 가장 알맞은 것은?",
           "choices": [
             "데운 공기는 위로 올라가려는 성질이 있어 풍선을 끌고 올라가기 때문에",
+            "공기는 물과 달라서 물체를 위로 밀어 올리는 힘을 전혀 주지 않아서",
             "데운 공기는 질량이 완전히 없어져서 풍선이 가벼워지기 때문에",
-            "데워져 가벼워진 공기 덕분에 바깥 공기보다 더 가벼워져서",
-            "풍선 안에서 타는 불꽃이 풍선을 직접 위로 밀어 올리기 때문에"
+            "데운 공기가 퍼져 전체의 평균 밀도가 바깥 공기보다 작아져서"
           ],
-          "answer": 3,
-          "why": "공기도 같은 부피의 공기 덩이 무게만큼 위로 받친다. 열기구가 그보다 가벼워지면 위로 떠오른다. 불꽃은 공기를 데울 뿐 풍선을 직접 밀지 않는다.",
+          "answer": 4,
+          "why": "데운 공기는 같은 부피 안의 양이 줄어 가벼워진다. 열기구 전체가 바깥 공기보다 가벼워져 뜬다. 공기도 물체를 위로 밀지만, 보통은 작아서 느끼지 못한다.",
           "image": null,
           "scene": null
         }
@@ -4408,19 +4408,19 @@
           "title": "4. 나란하면 속력이 변한다",
           "points": "알짜힘이 가는 방향과 나란하면\n속력만 변함\n같은 쪽이면 빨라짐\n반대면 느려짐",
           "story": "경사면을 내려오는 수레, 떨어지는 사과는 힘과 가는 방향이 같다. 속력이 커진다. 위로 던진 공이 올라갈 때, 브레이크를 밟은 자동차는 힘이 가는 방향과 반대라 속력이 작아진다. 방향을 꺾는 손이 아니니 속력 이야기만 남는다. F=ma 이름은 아직이다.",
-          "illust": "assets/science/practice/net_force_three.png"
+          "illust": "assets/science/practice/net_force_three.webp"
         },
         {
           "title": "5. 수직이면 방향만 변한다",
           "points": "알짜힘이 가는 방향과 직각이면\n속력은 그대로\n방향만 꺾임\n선풍기 날개처럼 원을 그림",
           "story": "힘이 옆에서 직각으로만 당기면, 빠르기를 더하거나 빼지 않고 길만 꺾는다. 그래서 일정한 속력으로 원을 그릴 수 있다. 원의 중심 쪽으로 당기는 손이다. 속력이 변한다고 단정하지 마라. 직각이면 방향의 이야기다.",
-          "illust": "assets/science/practice/net_force_three.png"
+          "illust": "assets/science/practice/net_force_three.webp"
         },
         {
           "title": "6. 비스듬하면 둘 다 변한다",
           "points": "알짜힘이 비스듬하면\n속력도 방향도 변함\n던져 올린 물체의 포물선\n한 손이 두 일을 같이 함",
           "story": "힘에 나란한 조각은 속력을, 직각인 조각은 방향을 바꾼다. 비스듬히 던진 공이 포물선을 그리는 까닭이다. 왜 세 갈래로 나누냐면, 남는 손이 어느 쪽을 가리키느냐에 따라 바뀌는 이야기가 다르기 때문이다.",
-          "illust": "assets/science/practice/net_force_three.png"
+          "illust": "assets/science/practice/net_force_three.webp"
         },
         {
           "title": "요약",
@@ -4777,7 +4777,7 @@
           ],
           "answer": 1,
           "why": "①은 나란하고 같은 쪽. 속력 이야기다. F=ma 이름은 아직이다.",
-          "image": "assets/science/practice/net_force_three_numbers.png",
+          "image": "assets/science/practice/net_force_three_numbers.webp",
           "scene": null
         },
         {
@@ -4791,7 +4791,7 @@
           ],
           "answer": 2,
           "why": "②는 수직. 선풍기 날개처럼 원을 그릴 수 있다.",
-          "image": "assets/science/practice/net_force_three_numbers.png",
+          "image": "assets/science/practice/net_force_three_numbers.webp",
           "scene": null
         },
         {
@@ -4805,7 +4805,7 @@
           ],
           "answer": 3,
           "why": "③은 비스듬. 나란한 조각은 속력을, 직각인 조각은 방향을 바꾼다.",
-          "image": "assets/science/practice/net_force_three_numbers.png",
+          "image": "assets/science/practice/net_force_three_numbers.webp",
           "scene": null
         },
         {
@@ -4819,7 +4819,7 @@
           ],
           "answer": 1,
           "why": "나란·수직·비스듬을 한 말로 두지 마라. 남는 힘이 어느 쪽인지가 갈래다.",
-          "image": "assets/science/practice/net_force_three_numbers.png",
+          "image": "assets/science/practice/net_force_three_numbers.webp",
           "scene": null
         }
       ],
@@ -4927,7 +4927,7 @@
           "title": "2. 못과 널빤지",
           "points": "같은 망치라도\n못 끝이 좁아 잘 들어감\n널빤지는 넓어 잘 안 들어감\n좁을수록 압력이 크다",
           "story": "흑설이 같은 힘으로 못을 치면 끝이 좁아 나무에 박힌다. 같은 손을 넓은 널빤지에 주면 나무가 거의 안 들어간다. 힘이 사라진 게 아니다. 면적이 나눠 먹어서 한 칸이 약해진 것이다. 눈 위에 눕으면 덜 빠지고 발끝으로 서면 푹 들어가는 것도 같은 이유다.",
-          "illust": "assets/science/practice/pressure_area.png"
+          "illust": "assets/science/practice/pressure_area.webp"
         },
         {
           "title": "3. 기체는 벽에 부딪혀 민다",
@@ -5404,7 +5404,7 @@
           "title": "6. 그래프에서 x를 넣고 y를 읽다",
           "points": "가로 = 부피, 입력 x\n세로 = 압력, 결과 y\n① 가로에서 고른다\n② 곡선까지 올라간다\n③ 세로를 읽는다\n가로가 커지면 세로는 작아진다",
           "story": "은설이 주사기 칸을 가로축에 둔다. 그 자리에서 위로 올라가면 압력이 나온다. 점 A는 가로 1 → 세로 4, 점 B는 가로 2 → 세로 2. 칸이 넓어지니 충돌이 드물어 세로가 낮아진 것이다. 곱을 계산하는 일이 아니라, 가로를 넣고 세로를 읽는 시소다.",
-          "illust": "assets/science/practice/boyle_pv.png"
+          "illust": "assets/science/practice/boyle_pv.webp"
         },
         {
           "title": "요약",
@@ -5761,7 +5761,7 @@
           ],
           "answer": 1,
           "why": "가로에서 칸의 크기를 고른 뒤, 점선을 따라 올라가 세로에서 압력을 읽는다. 온도는 붙잡아 둔 전제라 축이 아니다.",
-          "image": "assets/science/practice/boyle_pv_plain.png",
+          "image": "assets/science/practice/boyle_pv_plain.webp",
           "scene": null
         },
         {
@@ -5775,7 +5775,7 @@
           ],
           "answer": 1,
           "why": "가로 1에서 위로 올라가면 점 A, 왼쪽 세로를 읽으면 4다. 칸이 좁으니 충돌이 잦아 압력이 크다.",
-          "image": "assets/science/practice/boyle_pv_plain.png",
+          "image": "assets/science/practice/boyle_pv_plain.webp",
           "scene": null
         },
         {
@@ -5789,7 +5789,7 @@
           ],
           "answer": 3,
           "why": "가로 2에서 올라가면 점 B, 세로는 2다. A(가로 1, 세로 4)보다 칸이 넓어 충돌이 드물다.",
-          "image": "assets/science/practice/boyle_pv_plain.png",
+          "image": "assets/science/practice/boyle_pv_plain.webp",
           "scene": null
         },
         {
@@ -5803,7 +5803,7 @@
           ],
           "answer": 1,
           "why": "가로 1→2로 커질 때 세로 4→2로 작아진다. 온도를 붙잡은 채 칸이 넓어지면 벽이 덜 맞는다. 보일.",
-          "image": "assets/science/practice/boyle_pv_plain.png",
+          "image": "assets/science/practice/boyle_pv_plain.webp",
           "scene": null
         },
         {
@@ -5817,7 +5817,7 @@
           ],
           "answer": 1,
           "why": "온도를 붙잡아 두고 부피만 바꾼 장면이다. 곡선이 오른쪽 아래로 내려간다. 샤를은 압력 일정, 오른쪽 위로 올라가는 직선이다.",
-          "image": "assets/science/practice/boyle_pv_plain.png",
+          "image": "assets/science/practice/boyle_pv_plain.webp",
           "scene": null
         },
         {
@@ -5831,7 +5831,7 @@
           ],
           "answer": 1,
           "why": "곡선 공식보다 길을 먼저 남긴다. 가로 → 올라간다 → 세로. 그 길이 점선이다.",
-          "image": "assets/science/practice/boyle_pv_plain.png",
+          "image": "assets/science/practice/boyle_pv_plain.webp",
           "scene": null
         }
       ],
@@ -5933,7 +5933,7 @@
           "title": "6. 그래프에서 x를 넣고 y를 읽다",
           "points": "가로 = 온도, 입력 x\n세로 = 부피, 결과 y\n① 가로에서 고른다\n② 직선까지 올라간다\n③ 세로를 읽는다\n가로가 커지면 세로도 커진다",
           "story": "흑설이 따뜻한 정도를 가로축에 둔다. 그 자리에서 위로 올라가면 칸의 크기가 나온다. 점 C는 가로 1 → 세로 1, 점 D는 가로 3 → 세로 3. 활기가 커지니 뚜껑이 밀려 세로가 높아진 것이다. 절대온도 곱이 아니라, 가로를 넣고 세로를 읽는 같이 감이다.",
-          "illust": "assets/science/practice/charles_vt.png"
+          "illust": "assets/science/practice/charles_vt.webp"
         },
         {
           "title": "요약",
@@ -6290,7 +6290,7 @@
           ],
           "answer": 2,
           "why": "가로에서 따뜻한 정도를 고른 뒤, 점선을 따라 올라가 세로에서 칸의 크기를 읽는다. 압력은 붙잡아 둔 전제라 축이 아니다.",
-          "image": "assets/science/practice/charles_vt_plain.png",
+          "image": "assets/science/practice/charles_vt_plain.webp",
           "scene": null
         },
         {
@@ -6304,7 +6304,7 @@
           ],
           "answer": 4,
           "why": "가로 1에서 위로 올라가면 점 C, 세로를 읽으면 1이다. 활기가 작아 뚜껑을 조금만 민다.",
-          "image": "assets/science/practice/charles_vt_plain.png",
+          "image": "assets/science/practice/charles_vt_plain.webp",
           "scene": null
         },
         {
@@ -6318,7 +6318,7 @@
           ],
           "answer": 3,
           "why": "가로 3에서 올라가면 점 D, 세로는 3이다. C보다 따뜻하니 입자가 세게 밀어 칸이 넓다.",
-          "image": "assets/science/practice/charles_vt_plain.png",
+          "image": "assets/science/practice/charles_vt_plain.webp",
           "scene": null
         },
         {
@@ -6332,7 +6332,7 @@
           ],
           "answer": 2,
           "why": "가로 1→3으로 커질 때 세로 1→3으로 커진다. 압력을 붙잡은 채 활기가 칸을 밀어 올린다. 샤를.",
-          "image": "assets/science/practice/charles_vt_plain.png",
+          "image": "assets/science/practice/charles_vt_plain.webp",
           "scene": null
         },
         {
@@ -6346,7 +6346,7 @@
           ],
           "answer": 2,
           "why": "압력을 붙잡아 두고 온도만 바꾼 장면이다. 직선이 오른쪽 위로 올라간다. 보일은 온도 일정, 오른쪽 아래로 내려가는 곡선이다.",
-          "image": "assets/science/practice/charles_vt_plain.png",
+          "image": "assets/science/practice/charles_vt_plain.webp",
           "scene": null
         },
         {
@@ -6360,7 +6360,7 @@
           ],
           "answer": 3,
           "why": "가로 2를 고르고 직선까지 올라가면, 세로는 2다. C(1,1)와 D(3,3) 사이. 절대온도 곱이 아니라 x를 넣고 y를 읽는 일이다.",
-          "image": "assets/science/practice/charles_vt_plain.png",
+          "image": "assets/science/practice/charles_vt_plain.webp",
           "scene": null
         }
       ],
@@ -6426,7 +6426,7 @@
           "title": "1. 같은 줄에서",
           "points": "힘을 한 줄에 놓고\n같은 방향은 더하고\n반대는 빼\n그걸 합성이라 해",
           "story": "화살표를 같은 줄에 그려 봐. 앞으로 3, 또 앞으로 2면 앞으로 5. 앞으로 3, 뒤로 2면 앞으로 1.",
-          "illust": "assets/science/practice/arrow_many.png"
+          "illust": "assets/science/practice/arrow_many.webp"
         },
         {
           "title": "2. 같은 방향",
@@ -6456,7 +6456,7 @@
           "title": "5. 화살표로 다시",
           "points": "긴 화살표가 센 힘\n합친 화살표 하나\n알짜힘과 같은 그림\n힘의 표시와 이어짐",
           "story": "힘의 표시에서 배운 화살표를, 이제 하나로 합쳐. 그 하나가 남는 이야기야.",
-          "illust": "assets/science/practice/force_12_4.png"
+          "illust": "assets/science/practice/force_12_4.webp"
         },
         {
           "title": "6. 같은 줄 정리",
@@ -6480,21 +6480,21 @@
           "title": "요약",
           "points": "① 같은 줄에서 같은 방향은 더한다\n② 반대 방향은 센 쪽에서 뺀다\n③ 남은 힘의 방향은 센 쪽이다\n④ 크기가 같으면 합성힘은 0이다",
           "story": "힘의 합성은 여러 힘을 하나의 화살표로 바꾸어 읽는 방법이다. 먼저 방향을 확인하고, 같은 방향이면 더하고 반대 방향이면 뺀다.",
-          "illust": "assets/science/practice/force_12_4.png"
+          "illust": "assets/science/practice/force_12_4.webp"
         }
       ],
       "practice": [
         {
           "id": "P-ME-C1-07-P-G1",
-          "question": "흑설과 은설이 상자를 모두 왼쪽으로 밀고 있다. 흑설의 힘은 9 N, 은설의 힘은 5 N이다. 상자가 받는 알짜힘의 크기와 방향은?",
+          "question": "흑설은 상자를 오른쪽으로 8 N의 힘으로 밀고, 은설은 왼쪽으로 11 N의 힘으로 민다. 상자가 받는 알짜힘의 크기와 방향은?",
           "choices": [
-            "5 N ←",
-            "4 N ←",
-            "14 N →",
-            "14 N ←"
+            "11 N ←",
+            "3 N →",
+            "8 N ←",
+            "3 N ←"
           ],
           "answer": 4,
-          "why": "같은 쪽으로 미는 두 힘은 합쳐져 더 세게 민다. 9+5=14 N이고, 방향은 두 힘이 향하는 왼쪽이다. 같은 쪽으로 미는 힘은 서로 돕기 때문에 뺀 값이 아니라 더한 값이다.",
+          "why": "반대쪽으로 미는 두 힘은 서로 상쇄되어 차만 남는다. 11−8=3 N이고, 더 큰 힘이 향하는 왼쪽이 알짜힘의 방향이다. 알짜힘의 방향은 더 큰 힘이 향하는 쪽이다.",
           "image": null,
           "scene": null
         },
@@ -7139,7 +7139,7 @@
           ],
           "answer": 1,
           "why": "고르게 가면 자리는 빠르기×시간이다. 8×2=16 m. t만 적거나 제곱하면 등가속 함정이다.",
-          "image": "assets/science/practice/st_linear.png",
+          "image": "assets/science/practice/st_linear.webp",
           "scene": null
         },
         {
@@ -7153,7 +7153,7 @@
           ],
           "answer": 1,
           "why": "v=8 m/s로 고르면 s=8t라 2 s→16 m, 4 s→32 m이고 그래프는 직선이다.",
-          "image": "assets/science/practice/st_linear.png",
+          "image": "assets/science/practice/st_linear.webp",
           "scene": null
         },
         {
@@ -7239,7 +7239,7 @@
           ],
           "answer": 1,
           "why": "고르게 가면 s-t가 직선이다. 휘면 박자가 바뀐다.",
-          "image": "assets/science/practice/st_linear.png",
+          "image": "assets/science/practice/st_linear.webp",
           "scene": null
         },
         {
@@ -7390,7 +7390,7 @@
           ],
           "answer": 1,
           "why": "가로수가 점점 빨리 스치면, 속도가 불어나는 빠르기가 가속도다. 끝점 18만 보면 안 된다.\n(18-2)÷8=2. 단위는 m/s². 16은 18-2만 뺀 함정이다.",
-          "image": "assets/science/practice/vt_a2.png",
+          "image": "assets/science/practice/vt_a2.webp",
           "scene": null
         },
         {
@@ -7404,7 +7404,7 @@
           ],
           "answer": 1,
           "why": "창밖 가로수가 스친 만큼이 이동이다. 속력×시간이 아니라, 변하는 속력은 사다리꼴 넓이다.\n(2+18)/2×8=80 m. 144는 끝속력 18×8, 16은 18-2만 본 함정이다.",
-          "image": "assets/science/practice/vt_a2.png",
+          "image": "assets/science/practice/vt_a2.webp",
           "scene": null
         },
         {
@@ -7418,7 +7418,7 @@
           ],
           "answer": 1,
           "why": "처음 속력은 출발점 2 m/s다. 18은 8 s의 끝점이다.\nㄱ은 기울기 (18-2)÷8=2라 옳고, ㄷ은 사다리꼴 넓이 80 m라 옳다. ㄴ만 틀리다.",
-          "image": "assets/science/practice/vt_a2.png",
+          "image": "assets/science/practice/vt_a2.webp",
           "scene": null
         },
         {
@@ -7432,7 +7432,7 @@
           ],
           "answer": 1,
           "why": "처음 4 s는 가로수가 점점 빨리 스친다. 속력이 0에서 12로 불어난 빠르기가 가속도다.\n12÷4=3 m/s². 12는 나중 속력이고, 4는 시간만 본 함정이다.",
-          "image": "assets/science/practice/vt_then_coast.png",
+          "image": "assets/science/practice/vt_then_coast.webp",
           "scene": null
         },
         {
@@ -7446,7 +7446,7 @@
           ],
           "answer": 1,
           "why": "빨라지는 구간은 삼각형 넓이, 같은 박자 구간은 직사각형 넓이다.\n½×4×12=24, 12×4=48, 합 72 m. 96은 12×8, 48과 24는 한쪽만 센 함정이다.",
-          "image": "assets/science/practice/vt_then_coast.png",
+          "image": "assets/science/practice/vt_then_coast.webp",
           "scene": null
         },
         {
@@ -7460,7 +7460,7 @@
           ],
           "answer": 1,
           "why": "4 s 뒤 가로수는 같은 박자라 속력이 12로 고정이다. 가속도는 0이지 12가 아니다.\nㄱ은 12÷4=3이라 옳고, ㄷ은 24+48=72라 옳다. ㄴ만 틀리다.",
-          "image": "assets/science/practice/vt_then_coast.png",
+          "image": "assets/science/practice/vt_then_coast.webp",
           "scene": null
         },
         {
@@ -7515,7 +7515,7 @@
           ],
           "answer": 1,
           "why": "s=t²=9 m. 시각 3을 자리로 적으면 안 된다. 곱하면 27.",
-          "image": "assets/science/practice/st_quad.png",
+          "image": "assets/science/practice/st_quad.webp",
           "scene": null
         },
         {
@@ -7529,7 +7529,7 @@
           ],
           "answer": 1,
           "why": "박자가 빨라지면 s-t는 휜다. ㄱ·ㄷ만 옳다. ㄴ은 등속의 직선이다.",
-          "image": "assets/science/practice/st_quad.png",
+          "image": "assets/science/practice/st_quad.webp",
           "scene": null
         },
         {
@@ -7543,7 +7543,7 @@
           ],
           "answer": 1,
           "why": "(18-2)÷8=2. 빼기만 하면 16이다.",
-          "image": "assets/science/practice/vt_a2.png",
+          "image": "assets/science/practice/vt_a2.webp",
           "scene": null
         },
         {
@@ -7557,7 +7557,7 @@
           ],
           "answer": 1,
           "why": "(2+18)/2×8=80. 끝속력×시간은 144.",
-          "image": "assets/science/practice/vt_a2.png",
+          "image": "assets/science/practice/vt_a2.webp",
           "scene": null
         },
         {
@@ -7597,25 +7597,25 @@
           "title": "3. 자리를 시간에 그리다",
           "points": "가로 = 시간\n세로 = 지금 자리\n그걸 자리-시간 그래프\nx-t, 또는 s-t",
           "story": "종이를 가로로 시간을, 세로로 지금 자리를 두자. 창밖 가로수가 스칠 때마다 점이 위로 올라가. 그 점들을 이으면 선이 된다. 그게 자리-시간 그림이야. 실험 차의 위 칸에 있던 그 그림과 같아. 새 실험이 아니야.",
-          "illust": "assets/science/practice/st_linear.png"
+          "illust": "assets/science/practice/st_linear.webp"
         },
         {
           "title": "4. 기울기가 지금 빠름",
           "points": "선이 가파르면\n같은 시간에 자리를 많이 옮김\n기울기 = 지금 빠름\n가로수 박자가 촘촘함",
           "story": "선이 완만하면 창밖이 천천히 스쳐. 가파르면 톡·톡·톡, 박자가 빨라. 같은 시간 동안 세로가 얼마나 올라갔느냐가 지금 빠름이야. 그걸 기울기라고 불러. 기울기가 속도다. 선의 높이가 지금 자리이고, 기울기가 지금 얼마나 빠른지다. 두 말을 섞지 마.",
-          "illust": "assets/science/practice/st_linear.png"
+          "illust": "assets/science/practice/st_linear.webp"
         },
         {
           "title": "5. 곧은 오름선",
           "points": "곧은 오름선 = 박자가 고름\n기울기가 그대로\n지금 빠름이 안 변함\n그게 등속",
           "story": "가로수가 같은 박자면, 자리-시간 선은 곧은 오름선이야. 기울기가 그대로라 지금 빠름이 안 변해. 등속. 휘는 선이나 가로로 누운 선과 바꿔 읽지 마.",
-          "illust": "assets/science/practice/st_linear.png"
+          "illust": "assets/science/practice/st_linear.webp"
         },
         {
           "title": "6. 휘는 선",
           "points": "점점 가팔라짐\n박자가 촘촘해짐\n지금 빠름이 커지는 중\n등속의 곧은 선이 아님",
           "story": "창밖 박자가 점점 촘촘해지면 선이 점점 가팔라져. 그게 휘는 선이야. 옆 별 등가속의 장면. 곧은 등속의 오름선으로 읽지 마. 기울기가 커지고 있으면 지금 빠름이 커지는 중이야.",
-          "illust": "assets/science/practice/st_accel.png"
+          "illust": "assets/science/practice/st_accel.webp"
         },
         {
           "title": "7. 가로로 평평하면",
@@ -7627,13 +7627,13 @@
           "title": "8. 숫자: 기울기 읽기",
           "points": "고르게 8 m/s\n2 s 동안 자리 16 m\n기울기 = 16 ÷ 2\n= 8 m/s",
           "story": "가로수가 같은 박자로 스쳐, 2 s 만에 자리가 16 m 올랐다. 16 ÷ 2 = 8. 지금 빠름은 8 m/s. 세로 숫자 16을 그대로 빠르기라 적으면 틀린다. 시간으로 나눠야 기울기다. 5 s면 자리는 40 m. 40 ÷ 5 도 역시 8.",
-          "illust": "assets/science/practice/st_linear.png"
+          "illust": "assets/science/practice/st_linear.webp"
         },
         {
           "title": "요약",
           "points": "① 가로=시간, 세로=자리\n② 기울기 = 지금 빠름\n③ 곧은 오름=등속, 평평=정지, 가팔라짐=빨라지는 중\n④ 높이와 기울기를 섞지 말 것",
           "story": "선은 창밖의 박자를 종이에 옮긴 것이다. 기울기를 가로수 스침으로 되돌리면, 이 별은 끝이다. 옆 별에서 속도-시간을 본다.",
-          "illust": "assets/science/practice/st_linear.png"
+          "illust": "assets/science/practice/st_linear.webp"
         }
       ],
       "practice": [
@@ -7648,7 +7648,7 @@
           ],
           "answer": 1,
           "why": "고르게 가면 자리는 빠르기×시간이다. 8×2=16 m. t만 적거나 세로 끝점을 시각으로만 읽으면 안 된다.",
-          "image": "assets/science/practice/st_linear.png",
+          "image": "assets/science/practice/st_linear.webp",
           "scene": null
         },
         {
@@ -7662,7 +7662,7 @@
           ],
           "answer": 1,
           "why": "2 s에 자리 16 m, 기울기 8이 빠름이다. ㄷ은 세로 값을 속력으로 읽은 함정.",
-          "image": "assets/science/practice/st_linear.png",
+          "image": "assets/science/practice/st_linear.webp",
           "scene": null
         },
         {
@@ -7676,8 +7676,8 @@
           ],
           "answer": 1,
           "why": "곧으면 박자가 고르고, 평평하면 창밖이 안 스친다. 가팔라지면 지금 빠름이 커진다.",
-          "image": "assets/science/practice/st_linear.png",
-          "scene": "assets/science/practice/st_quad.png"
+          "image": "assets/science/practice/st_linear.webp",
+          "scene": "assets/science/practice/st_quad.webp"
         },
         {
           "id": "P-ME-C2-05-P-G4",
@@ -7690,7 +7690,7 @@
           ],
           "answer": 1,
           "why": "선이 점점 가파르면 지금 빠름이 커진다. 등속의 곧은 선으로 읽지 마.",
-          "image": "assets/science/practice/st_accel.png",
+          "image": "assets/science/practice/st_accel.webp",
           "scene": null
         },
         {
@@ -7704,7 +7704,7 @@
           ],
           "answer": 1,
           "why": "세로가 자리다. 기울기는 같은 시간에 자리가 얼마나 올랐는지, 곧 지금 빠름이다.",
-          "image": "assets/science/practice/st_linear.png",
+          "image": "assets/science/practice/st_linear.webp",
           "scene": null
         },
         {
@@ -7718,7 +7718,7 @@
           ],
           "answer": 1,
           "why": "시간이 가도 자리가 안 바뀌면 기울기 0. 멈춰 있으면 창밖이 스치지 않는다.",
-          "image": "assets/science/practice/st_rest.png",
+          "image": "assets/science/practice/st_rest.webp",
           "scene": null
         },
         {
@@ -7732,7 +7732,7 @@
           ],
           "answer": 1,
           "why": "기울기가 커지면 지금 빠름이 커진다. 곧은 등속 선이 아니다.",
-          "image": "assets/science/practice/st_quad.png",
+          "image": "assets/science/practice/st_quad.webp",
           "scene": null
         },
         {
@@ -7746,7 +7746,7 @@
           ],
           "answer": 1,
           "why": "32÷4=8 m/s. 세로 32를 그대로 빠르기라 적으면 틀린다.",
-          "image": "assets/science/practice/st_linear.png",
+          "image": "assets/science/practice/st_linear.webp",
           "scene": null
         },
         {
@@ -7790,7 +7790,7 @@
           ],
           "answer": 1,
           "why": "4×8=32 m는 자리다. 기울기 8이 빠름이다. ㄷ은 높이를 속력으로 읽은 함정.",
-          "image": "assets/science/practice/st_linear.png",
+          "image": "assets/science/practice/st_linear.webp",
           "scene": null
         },
         {
@@ -7832,7 +7832,7 @@
           ],
           "answer": 1,
           "why": "고른 박자면 x-t는 곧은 오름, v-t는 가로 평평. 같은 창밖의 다른 그림.",
-          "image": "assets/science/practice/st_linear.png",
+          "image": "assets/science/practice/st_linear.webp",
           "scene": null
         },
         {
@@ -7846,7 +7846,7 @@
           ],
           "answer": 1,
           "why": "가팔라지면 지금 빠름이 커진다. ㄷ은 휘는 선을 등속으로 읽은 함정.",
-          "image": "assets/science/practice/st_accel.png",
+          "image": "assets/science/practice/st_accel.webp",
           "scene": null
         }
       ]
@@ -7866,43 +7866,43 @@
           "title": "2. 빠름을 시간에 그리다",
           "points": "가로 = 시간\n세로 = 지금 빠름\n그걸 속도-시간 그래프\nv-t",
           "story": "가로가 시간인 건 같아. 세로만 지금 빠름이야. 창밖 박자가 고르면, 세로 숫자가 그대로라 선이 가로로 평평해. 박자가 점점 빨라지면, 세로가 올라가며 선이 기운다. 실험 차의 옆 칸에 있던 그 그림과 같아.",
-          "illust": "assets/science/practice/vt_uniform.png"
+          "illust": "assets/science/practice/vt_uniform.webp"
         },
         {
           "title": "3. 기울기가 불어남",
           "points": "v-t 가파름 = 불어남\n평평하면 불어남 0\n기울기 = 가속도\n빠르기와 불어남을 가른다",
           "story": "선이 가로로 평평하면, 이미 빠른데 더 빨라지지는 않아. 등속. 기울기 0. 선이 오르면 매 초 같은 크기로 불어난다. 등가속. 창밖이 빨리 스친다고 해서 꼭 더 빨라지고 있는 건 아니야. 세로가 지금 빠름이고, 기울기가 그 빠름이 얼마나 불어나나다.",
-          "illust": "assets/science/practice/vt_a2.png"
+          "illust": "assets/science/practice/vt_a2.webp"
         },
         {
           "title": "4. 아래 넓이가 간 거리",
           "points": "선 아래 칸\n그 넓이가 옮긴 자리\n넓이 = 이동\n끝점 숫자를 거리로 읽지 마",
           "story": "세로가 빠름이면, 그 빠름이 쌓인 시간이 간 거리야. 그림에서 선 아래 칸의 넓이가 가로수 몇 그루를 지나왔는지다. 끝점의 속력 숫자를 그대로 거리라 적으면 틀린다. 그건 지금 빠름이지, 간 자리가 아니야. 고르게 8 m/s 로 5 s 이면 아래가 직사각형이라 8 × 5 = 40 m.",
-          "illust": "assets/science/practice/vt_uniform.png"
+          "illust": "assets/science/practice/vt_uniform.webp"
         },
         {
           "title": "5. 고른 빠름과 불어나는 빠름",
           "points": "평평한 v-t = 등속\n오르는 직선 = 등가속\n세로가 지금 빠름\n기울기가 불어남",
           "story": "같은 창가다. 선이 가로로 평평하면 이미 빠른데 더 빨라지지는 않아. 등속. 선이 곧게 오르면 매 초 같은 크기로 불어난다. 등가속. 창밖이 빨리 스친다고 해서 꼭 더 빨라지고 있는 건 아니야.",
-          "illust": "assets/science/practice/vt_a2.png"
+          "illust": "assets/science/practice/vt_a2.webp"
         },
         {
           "title": "6. 숫자: 넓이 읽기",
           "points": "아래 직사각형 2×8 = 16 m\n위 삼각형 (16×8)/2 = 64 m\n합 16+64 = 80 m\n끝속력×시간은 144",
           "story": "창밖이 8 s 동안 점점 빨리 스쳤다. 처음엔 2 m/s. 아래 칸을 한 덩어리로 세지 말고 쪼개 보자. 처음부터 있던 빠름의 직사각형은 2×8=16 m. 그 위, 불어난 빠름의 삼각형은 (16×8)/2=64 m. 16+64=80 m. (2+18)/2×8 과 같은 80이다. 18×8=144 는 칸을 큰 네모로만 센 함정이다.",
-          "illust": "assets/science/practice/vt_a2.png"
+          "illust": "assets/science/practice/vt_a2.webp"
         },
         {
           "title": "7. 빨라지다가 고른 박자",
           "points": "앞 칸 삼각형 24 m\n뒤 칸 직사각형 48 m\n합 72 m\n끝점 12를 거리로 읽지 마",
           "story": "처음 4 s는 가로수가 점점 빨리 스치고, 그다음 4 s는 같은 박자야. 앞 칸은 삼각형 ½×4×12=24 m. 뒤 칸은 직사각형 12×4=48 m. 더하면 72 m. 12를 거리라 적거나 12×8=96 하면 칸을 안 센 것이다. 같은 창밖을 직사각형+삼각형으로 세는 버릇이면, 사다리꼴 80도 16+64로 열린다.",
-          "illust": "assets/science/practice/vt_then_coast.png"
+          "illust": "assets/science/practice/vt_then_coast.webp"
         },
         {
           "title": "요약",
           "points": "① 가로=시간, 세로=빠름\n② 기울기 = 불어남(가속도)\n③ 아래 넓이 = 이동 (칸을 쪼개 센다)\n④ 끝속력을 거리로 읽지 말 것",
           "story": "같은 창밖을 두 그림으로 읽는다. 자리-시간은 기울기가 빠름, 속도-시간은 넓이가 이동. 사다리꼴 80은 16+64. 두 선을 바꿔 부르지 않으면 이 별은 끝이다.",
-          "illust": "assets/science/practice/vt_uniform.png"
+          "illust": "assets/science/practice/vt_uniform.webp"
         }
       ],
       "practice": [
@@ -7917,7 +7917,7 @@
           ],
           "answer": 1,
           "why": "평평한 선의 아래 칸은 직사각형. 8×5=40 m. 끝속력 8을 거리로 읽으면 안 된다.",
-          "image": "assets/science/practice/vt_uniform.png",
+          "image": "assets/science/practice/vt_uniform.webp",
           "scene": null
         },
         {
@@ -7931,7 +7931,7 @@
           ],
           "answer": 1,
           "why": "2+2×8=18 m/s. 빼기만 하면 16, 시각 8을 속력으로 적으면 안 된다.",
-          "image": "assets/science/practice/vt_a2.png",
+          "image": "assets/science/practice/vt_a2.webp",
           "scene": null
         },
         {
@@ -7945,7 +7945,7 @@
           ],
           "answer": 1,
           "why": "½×4×12=24, 12×4=48, 합 72 m. ㄷ은 끝속력을 거리로 읽었다.",
-          "image": "assets/science/practice/vt_then_coast.png",
+          "image": "assets/science/practice/vt_then_coast.webp",
           "scene": null
         },
         {
@@ -7959,7 +7959,7 @@
           ],
           "answer": 1,
           "why": "아래 2×8=16(직사각형)과 불어난 (16×8)/2=64(삼각형)를 더하면 80. 18×8=144는 칸을 네모로만 센 함정.",
-          "image": "assets/science/practice/vt_a2.png",
+          "image": "assets/science/practice/vt_a2.webp",
           "scene": null
         },
         {
@@ -7973,7 +7973,7 @@
           ],
           "answer": 1,
           "why": "세로가 빠름이다. 기울기는 그 빠름이 얼마나 불어나나, 곧 가속도다.",
-          "image": "assets/science/practice/vt_a2.png",
+          "image": "assets/science/practice/vt_a2.webp",
           "scene": null
         },
         {
@@ -7987,7 +7987,7 @@
           ],
           "answer": 1,
           "why": "빠름이 쌓인 시간이 간 거리다. 끝점 숫자를 거리로 읽지 마라.",
-          "image": "assets/science/practice/vt_uniform.png",
+          "image": "assets/science/practice/vt_uniform.webp",
           "scene": null
         },
         {
@@ -8001,7 +8001,7 @@
           ],
           "answer": 1,
           "why": "세로가 그대로면 빠름이 안 불어난다. 이미 빨라도 가속도는 0.",
-          "image": "assets/science/practice/vt_uniform.png",
+          "image": "assets/science/practice/vt_uniform.webp",
           "scene": null
         },
         {
@@ -8015,7 +8015,7 @@
           ],
           "answer": 1,
           "why": "세로 끝은 지금 속력이다. 칸의 넓이가 이동이다.",
-          "image": "assets/science/practice/vt_a2.png",
+          "image": "assets/science/practice/vt_a2.webp",
           "scene": null
         },
         {
@@ -8029,7 +8029,7 @@
           ],
           "answer": 1,
           "why": "세로가 그대로면 빠름이 안 불어난다. 이미 빨라도 가속도는 0.",
-          "image": "assets/science/practice/vt_uniform.png",
+          "image": "assets/science/practice/vt_uniform.webp",
           "scene": null
         },
         {
@@ -8043,7 +8043,7 @@
           ],
           "answer": 1,
           "why": "세로가 올라가는 직선이면 매 초 같은 크기로 불어난다. 평평한 등속이 아니다.",
-          "image": "assets/science/practice/vt_a2.png",
+          "image": "assets/science/practice/vt_a2.webp",
           "scene": null
         }
       ],
@@ -8059,7 +8059,7 @@
           ],
           "answer": 1,
           "why": "(18-2)÷8=2. 넓이 (2+18)/2×8=80. ㄷ은 끝속력을 거리로 읽었다.",
-          "image": "assets/science/practice/vt_a2.png",
+          "image": "assets/science/practice/vt_a2.webp",
           "scene": null
         },
         {
@@ -8073,7 +8073,7 @@
           ],
           "answer": 1,
           "why": "8×4=32. 더하면 12, 끝점 8을 거리로 읽으면 안 된다.",
-          "image": "assets/science/practice/vt_uniform.png",
+          "image": "assets/science/practice/vt_uniform.webp",
           "scene": null
         },
         {
@@ -8087,7 +8087,7 @@
           ],
           "answer": 1,
           "why": "앞 칸 삼각형 ½×4×12=24, 뒤 칸 직사각형 12×4=48, 합 72 m. ㄴ은 끝속력을 거리로 읽었다.",
-          "image": "assets/science/practice/vt_then_coast.png",
+          "image": "assets/science/practice/vt_then_coast.webp",
           "scene": null
         },
         {
@@ -8186,7 +8186,7 @@
           ],
           "answer": 1,
           "why": "가만히 놓으면 속력이 매 초 10씩 불어난다. 시각 3을 속력으로 적으면 안 된다.\nv=gt=10×3=30 m/s. 15는 5×3 함정이다.",
-          "image": "assets/science/practice/vt_fall_g10.png",
+          "image": "assets/science/practice/vt_fall_g10.webp",
           "scene": null
         },
         {
@@ -8200,7 +8200,7 @@
           ],
           "answer": 1,
           "why": "속력 그래프의 끝점 20을 거리로 읽으면 안 된다. 떨어진 칸은 넓이, h=5t²이다.\n5×2²=5×4=20 m. 40은 10×4, 10은 5×2만 곱한 함정이다.",
-          "image": "assets/science/practice/vt_fall_g10.png",
+          "image": "assets/science/practice/vt_fall_g10.webp",
           "scene": null
         },
         {
@@ -8214,7 +8214,7 @@
           ],
           "answer": 1,
           "why": "기울기는 속력이 불어나는 빠르기라 g=10이다. 거리는 끝속력 30이 아니라 넓이 5×3²=45 m다.\nㄱ과 ㄴ만 옳다. ㄷ은 속력을 거리로 읽은 함정이다.",
-          "image": "assets/science/practice/vt_fall_g10.png",
+          "image": "assets/science/practice/vt_fall_g10.webp",
           "scene": null
         },
         {
@@ -8300,7 +8300,7 @@
           ],
           "answer": 1,
           "why": "v=10×3=30. h=5×9=45. 속력을 거리로 읽으면 30 m가 된다.",
-          "image": "assets/science/practice/vt_fall_g10.png",
+          "image": "assets/science/practice/vt_fall_g10.webp",
           "scene": null
         },
         {
@@ -8356,7 +8356,7 @@
           ],
           "answer": 1,
           "why": "v=20, h=5×4=20, 기울기 10. 이 시각에서는 ㄱㄴㄷ이 모두 맞다.",
-          "image": "assets/science/practice/vt_fall_g10.png",
+          "image": "assets/science/practice/vt_fall_g10.webp",
           "scene": null
         }
       ]
@@ -10443,13 +10443,13 @@
           "id": "P-FL-01-P-1",
           "question": "밀도를 가장 알맞게 설명한 것은?",
           "choices": [
-            "물질을 이루는 입자 한 개가 지닌 무게를 그대로 나타내는 값",
-            "1 cm³ 크기의 칸 하나에 들어 있는 물질의 질량",
+            "질량과 부피를 곱해서 얻는, 크기와 무게를 합친 값",
+            "같은 부피 안에 물질이 얼마나 많이 들어 있는지를 나타낸 값",
             "물체가 놓인 공간에서 차지하는 크기를 나타낸 값",
-            "눈으로 본 색과 단단함을 비교하여 물질을 가르는 특징"
+            "물체를 이루는 물질의 전체 양을 모두 합쳐 나타낸 값"
           ],
           "answer": 2,
-          "why": "질량을 부피로 나눈 값은 부피 1 cm³당 질량이다. 그래서 밀도는 1 cm³ 하나에 든 질량으로 읽는다. 이것은 부피다. 밀도에는 부피와 질량이 모두 쓰인다.",
+          "why": "밀도는 크기를 똑같이 맞추고 비교하려고 만든 값이다. 질량을 부피로 나누므로 1 cm³ 안에 든 질량을 뜻한다. 이것은 질량이다. 밀도는 부피를 같게 맞춰 비교한 값이다.",
           "image": null,
           "scene": null
         },
@@ -10457,12 +10457,12 @@
           "id": "P-FL-01-P-2",
           "question": "질량이 30 g이고 부피가 40 cm³인 조각의 밀도는?",
           "choices": [
-            "1.33 g/cm³",
             "0.75 g/cm³",
             "1200 g/cm³",
+            "1.33 g/cm³",
             "70 g/cm³"
           ],
-          "answer": 2,
+          "answer": 1,
           "why": "밀도는 1 cm³ 안의 질량이므로 질량을 부피로 나눈다. 30÷40=0.75이므로 0.75 g/cm³이다. 1 cm³마다 0.75 g씩 들어 있다는 뜻이다.",
           "image": null,
           "scene": null
@@ -10471,13 +10471,13 @@
           "id": "P-FL-01-P-3",
           "question": "울퉁불퉁한 돌의 밀도를 구하려고 한다. 질량과 부피를 재는 방법으로 알맞은 것은?",
           "choices": [
-            "돌을 넣기 전에 눈금실린더에 있던 물의 눈금을 돌의 부피로 쓴다",
-            "모양이 울퉁불퉁하면 부피를 잴 수 없으니 질량만으로 구한다고 본다",
             "질량은 윗접시저울로 재고, 부피는 물에 넣기 전후의 눈금 차이로 구한다",
-            "질량은 윗접시저울로 재고, 부피는 자로 가로·세로·높이를 재어 곱해 구한다"
+            "돌을 넣은 눈금실린더의 눈금에서 저울로 잰 돌의 질량을 빼서 부피를 구한다",
+            "질량은 윗접시저울로 재고, 부피는 자로 가로·세로·높이를 재어 곱해 구한다",
+            "저울에 올린 돌의 눈금을 g이 아닌 cm³ 단위로 바꿔 읽어 부피로 쓴다"
           ],
-          "answer": 3,
-          "why": "저울은 물질의 양(질량)을 재고, 울퉁불퉁한 돌의 부피는 밀려 오른 물의 양으로 구한다. 물을 이용하면 모양이 불규칙해도 부피를 잴 수 있다.",
+          "answer": 1,
+          "why": "저울은 물질의 양(질량)을 재고, 울퉁불퉁한 돌의 부피는 밀려 오른 물의 양으로 구한다. 질량(g)은 부피(cm³)에서 뺄 수 없다. 처음과 나중 눈금의 차가 부피다.",
           "image": null,
           "scene": null
         },
@@ -10499,13 +10499,13 @@
           "id": "P-FL-01-P-5",
           "question": "밀도가 7.9 g/cm³인 철덩이를 똑같이 반으로 잘랐더니 한 조각의 밀도가 처음과 같았다. 그 까닭으로 알맞은 것은?",
           "choices": [
+            "조각이 작아져도 1 cm³ 안에 든 철의 질량은 그대로여서",
             "밀도는 물체 전체가 아닌 표면의 한 점만 보고 정해지기 때문에",
-            "질량이 줄어든 만큼 부피가 늘어나 서로 상쇄되어서",
-            "철 입자가 놓인 촘촘한 정도가 자르기 전후에 달라지지 않아서",
-            "쪼갠 직후에만 같고 시간이 지나면 조금씩 달라지게 되어서"
+            "쪼갠 직후에만 같고 시간이 지나면 조금씩 달라지게 되어서",
+            "부피는 그대로고 질량만 반이 되지만 밀도는 규칙상 안 변해서"
           ],
-          "answer": 3,
-          "why": "자른다고 입자가 가벼워지거나 흩어지지 않는다. 같은 크기에 든 질량이 같으니 밀도도 같다. 자르면 부피도 줄어든다. 늘어나는 것은 없다.",
+          "answer": 1,
+          "why": "같은 철이면 1 cm³에 든 질량이 같다. 양이 줄어도 1 cm³당 질량은 그대로이므로 밀도도 같다. 부피도 반이 되기 때문에 변하지 않는 것이다.",
           "image": null,
           "scene": null
         },
@@ -10527,27 +10527,27 @@
           "id": "P-FL-01-P-7",
           "question": "철, 알루미늄, 금의 밀도는 서로 다르다. 물질마다 밀도가 다른 까닭으로 가장 알맞은 것은?",
           "choices": [
-            "물질을 처음 만들 때 받은 열의 양이 물질마다 서로 달라서",
+            "같은 부피에 들어가는 입자 전체의 무게가 물질마다 달라서",
             "단단한 물질일수록 입자 하나가 항상 더 가벼워지기 때문에",
-            "같은 부피에 든 입자의 무게와 수가 물질마다 달라서",
-            "저울의 눈금이 물질에 따라 다르게 읽히기 때문에"
+            "저울의 눈금이 물질에 따라 다르게 읽히기 때문에",
+            "철은 자석에 붙고 금은 붙지 않듯 자석에 붙는 성질이 달라서"
           ],
-          "answer": 3,
-          "why": "밀도는 같은 부피 안의 질량이다. 입자가 무겁고 촘촘할수록 질량이 커 밀도가 크다. 단단하다고 입자가 가벼운 것은 아니다.",
+          "answer": 1,
+          "why": "같은 크기에 든 입자 전체의 무게가 곧 밀도다. 그 값이 물질마다 다르다. 단단하다고 입자가 가벼운 것은 아니다.",
           "image": null,
           "scene": null
         },
         {
           "id": "P-FL-01-P-8",
-          "question": "질량이 81 g인 돌을 눈금실린더의 물에 완전히 잠기게 넣었다. 표는 돌을 넣기 전과 넣은 뒤의 눈금이다. 이 돌의 밀도는?",
+          "question": "질량이 60 g인 돌을 눈금실린더의 물에 완전히 잠기게 넣었다. 표는 돌을 넣기 전과 넣은 뒤의 눈금이다. 이 돌의 밀도는?",
           "choices": [
-            "30 g/cm³",
-            "2.7 g/cm³",
-            "1.35 g/cm³",
-            "0.37 g/cm³"
+            "0.33 g/cm³",
+            "1.2 g/cm³",
+            "20 g/cm³",
+            "3 g/cm³"
           ],
-          "answer": 2,
-          "why": "돌의 부피는 물이 밀려 오른 만큼이라 90−60=30 mL, 곧 30 cm³이다. 81÷30=2.7이므로 2.7 g/cm³이다. 눈금 전체가 아니라 오른 만큼이 부피다.",
+          "answer": 4,
+          "why": "돌의 부피는 물이 밀려 오른 만큼이라 70−50=20 mL, 곧 20 cm³이다. 60÷20=3이므로 3 g/cm³이다. 눈금 전체가 아니라 오른 만큼이 부피다.",
           "image": null,
           "scene": null
         },
@@ -10569,13 +10569,13 @@
           "id": "P-FL-01-P-10",
           "question": "얼음이 물 위에 뜨는 까닭으로 가장 알맞은 것은?",
           "choices": [
-            "얼면서 부피가 약 9 % 늘어 같은 부피의 물보다 가벼워져서",
+            "얼음을 이루는 입자가 물 입자보다 훨씬 가벼워지기 때문에",
             "얼음은 고체여서 물속에서는 중력을 거의 받지 않기 때문에",
-            "얼음 속에 갇힌 공기 방울이 얼음 전체를 위로 끌어올려 주기 때문에",
-            "얼음이 차가워서 물이 얼음을 위로 밀어 올려 주기 때문에"
+            "얼면서 부피가 약 9 % 늘어 같은 부피의 물보다 가벼워져서",
+            "얼음 속에 갇힌 공기 방울이 얼음 전체를 위로 끌어올려 주기 때문에"
           ],
-          "answer": 1,
-          "why": "물이 얼 때 질량은 그대로이고 부피만 늘어 밀도가 약 0.92로 작아진다. 같은 부피에서 얼음이 더 가볍다. 온도 자체가 원인이 아니라 밀도 차이가 원인이다.",
+          "answer": 3,
+          "why": "물이 얼 때 질량은 그대로이고 부피만 늘어 밀도가 약 0.92로 작아진다. 같은 부피에서 얼음이 더 가볍다. 얼음도 중력을 받는다. 물이 더 세게 받칠 뿐이다.",
           "image": null,
           "scene": null
         },
@@ -10584,40 +10584,40 @@
           "question": "병에 물을 붓고 그 위에 식용유를 부었더니 식용유가 위에 층을 이루었다. 그 까닭으로 가장 알맞은 것은?",
           "choices": [
             "식용유 입자가 물 입자 사이에 끼어들지 못하고 물 표면에 달라붙어서",
-            "식용유가 눈에 잘 띄지 않아 위로 올라간 것처럼 보이기 때문에",
-            "같은 부피로 비교하면 식용유가 물보다 가벼워 위로 올라가서",
-            "식용유는 지구가 거의 끌어당기지 않아서 아래로 내려가지 못해서"
+            "식용유의 밀도가 물보다 작아 물이 아래로 내려가며 층이 나뉘어서",
+            "식용유의 부피가 물의 부피보다 더 커서 위로 밀려나게 되어서",
+            "식용유가 눈에 잘 띄지 않아 위로 올라간 것처럼 보이기 때문에"
           ],
-          "answer": 3,
-          "why": "식용유(약 0.92)는 물(1.0)보다 밀도가 작다. 같은 부피에서 가벼운 쪽이 위에 자리를 잡는다. 실제로 위에 층이 생긴 것이다.",
+          "answer": 2,
+          "why": "밀도가 큰 물이 아래로 내려가고 작은 식용유가 위로 밀려 올라 층이 생긴다. 실제로 위에 층이 생긴 것이다.",
           "image": null,
           "scene": null
         },
         {
           "id": "P-FL-01-P-12",
-          "question": "질량 790 g, 부피 100 cm³인 물체를 수은(밀도 13.6 g/cm³)에 조심스럽게 완전히 잠기게 넣었다가 가만히 놓았다. 물체는 어떻게 될까?",
+          "question": "질량 100 g, 부피 100 cm³인 물체를 물(밀도 1.0 g/cm³)에 조심스럽게 완전히 잠기게 넣었다가 가만히 놓았다. 물체는 어떻게 될까?",
           "choices": [
             "액체 위로 떠오른다",
+            "밀도만으로는 알 수 없다",
             "액체 속 중간에 머문다",
-            "바닥까지 가라앉는다",
-            "밀도만으로는 알 수 없다"
+            "바닥까지 가라앉는다"
           ],
-          "answer": 1,
-          "why": "뜨고 가라앉음은 밀도를 비교하여 안다. 물체의 밀도는 790÷100=7.9 g/cm³로, 수은(13.6)보다 작아서 같은 부피의 수은보다 가벼워 뜬다.",
+          "answer": 3,
+          "why": "뜨고 가라앉음은 밀도를 비교하여 안다. 물체의 밀도는 100÷100=1 g/cm³로, 물(1.0)보다 같아서 두 힘이 같아 그 자리에 머문다.",
           "image": null,
           "scene": null
         },
         {
           "id": "P-FL-01-P-13",
-          "question": "부피가 같은 구리 덩어리(9.0 g/cm³)와 납 덩어리(11.3 g/cm³)가 있다. 질량이 더 큰 쪽은?",
+          "question": "질량이 같은 철 덩어리(7.9 g/cm³)와 알루미늄 덩어리(2.7 g/cm³)가 있다. 부피가 더 큰 쪽은?",
           "choices": [
+            "철 덩어리",
             "밀도만으로는 비교할 수 없다",
-            "구리 덩어리",
-            "두 덩어리가 서로 같다",
-            "납 덩어리"
+            "알루미늄 덩어리",
+            "두 덩어리가 서로 같다"
           ],
-          "answer": 4,
-          "why": "질량=밀도×부피라서 부피가 같으면 밀도가 큰 쪽이 무겁다. 납이 구리보다 밀도가 크므로 납 덩어리의 질량이 더 크다.",
+          "answer": 3,
+          "why": "부피=질량÷밀도라서 질량이 같으면 밀도가 작은 쪽의 부피가 크다. 알루미늄이 철보다 밀도가 작으므로 알루미늄 덩어리의 부피가 더 크다.",
           "image": null,
           "scene": null
         },
@@ -10625,13 +10625,13 @@
           "id": "P-FL-01-P-14",
           "question": "크고 가벼운 스티로폼 덩어리와 작은 납덩이를 비교한 설명으로 알맞은 것은?",
           "choices": [
-            "두 물체 중에서 질량이 큰 쪽이 밀도도 반드시 더 크게 나온다",
-            "둘 다 고체여서 밀도가 서로 같으므로 비교할 수가 없다",
-            "납덩이가 작아도 1 cm³ 안에 든 질량은 스티로폼보다 훨씬 많다",
+            "스티로폼은 커서 무거워 보이지만 같은 부피의 납보다 가볍다",
+            "납덩이가 스티로폼 덩어리보다 훨씬 작으므로 밀도도 납이 더 작다",
+            "스티로폼과 납덩이는 같은 g/cm³로 재면 밀도가 서로 똑같이 나온다",
             "무게는 저울로 잴 수 있지만 밀도는 눈으로만 비교할 수 있다"
           ],
-          "answer": 3,
-          "why": "작은 납덩이도 같은 부피로 맞추면 납이 더 무겁다. 그래서 밀도는 납이 더 크다. 질량과 부피를 재면 밀도를 구할 수 있다.",
+          "answer": 1,
+          "why": "부피를 같게 놓고 비교하면 납이 더 무겁다. 밀도는 납이 스티로폼보다 크다. 밀도는 물질마다 다르다. 같은 부피에서 질량이 크게 다르다.",
           "image": null,
           "scene": null
         },
@@ -10639,13 +10639,13 @@
           "id": "P-FL-01-P-15",
           "question": "큰 통나무는 물에 뜨는데 작은 쇠못은 물에 가라앉는다. 그 까닭으로 가장 알맞은 것은?",
           "choices": [
-            "통나무는 물과 같은 종류의 물질이어서 서로 끌어당겨 물 위에 머물러서",
-            "쇠못은 단단해서 물속으로 파고들고 통나무는 물렁해서 물이 받쳐 주어서",
+            "물체가 클수록 물이 받치는 힘이 커져서 쇠도 크게 만들면 반드시 뜨게 되어서",
             "통나무는 같은 부피의 물보다 가볍고 쇠못은 같은 부피의 물보다 무거워서",
-            "통나무는 크기가 커서 물을 많이 밀어내지만 쇠못은 너무 작아서 밀어내지 못해서"
+            "쇠못은 단단해서 물속으로 파고들고 통나무는 물렁해서 물이 받쳐 주어서",
+            "통나무는 가라앉는 속도가 아주 느려서 뜨는 것처럼 보이고 쇠못은 빨리 가라앉아서"
           ],
-          "answer": 3,
-          "why": "가라앉는지는 질량이 아니라 같은 부피일 때의 무게, 곧 밀도가 정한다. 나무는 물보다 밀도가 작아 뜨고 철(7.9)은 커서 가라앉는다. 크기가 커도 밀도가 크면 가라앉는다. 작은 나무 조각도 물에 뜬다.",
+          "answer": 2,
+          "why": "가라앉는지는 질량이 아니라 같은 부피일 때의 무게, 곧 밀도가 정한다. 나무는 물보다 밀도가 작아 뜨고 철(7.9)은 커서 가라앉는다. 쇠 덩어리는 아무리 크게 만들어도 같은 부피의 물보다 무겁다. 속이 비어야 뜰 수 있다.",
           "image": null,
           "scene": null
         },
@@ -10653,13 +10653,13 @@
           "id": "P-FL-01-P-16",
           "question": "공기의 밀도(약 0.0012 g/cm³)는 물의 밀도(약 1 g/cm³)보다 훨씬 작다. 그 까닭으로 가장 알맞은 것은?",
           "choices": [
-            "공기는 부피가 일정하지 않아서 질량을 재는 것이 불가능해서",
-            "공기는 항상 위로 올라가려는 성질을 타고나기 때문에",
-            "공기 입자는 서로 세게 밀어내며 흩어져 입자 하나가 가벼워져서",
-            "같은 크기에 든 공기 입자의 수가 물 입자 수보다 훨씬 적어서"
+            "공기 입자는 눈에 보이지 않을 만큼 작아서 무게가 아예 없어서",
+            "공기 입자는 서로 붙어 있어서 한 덩어리처럼 가벼워지기 때문에",
+            "공기는 입자가 흩어져 있어 같은 부피의 질량이 작아서",
+            "공기 입자는 물 입자보다 크기가 훨씬 커서 더 가볍기 때문에"
           ],
-          "answer": 4,
-          "why": "공기는 입자 수가 적어 같은 크기에 든 질량이 작다. 그래서 밀도가 작다. 위로 가려는 성질이 있어서가 아니다. 입자가 적어서다.",
+          "answer": 3,
+          "why": "흩어진 입자는 같은 부피에 든 질량이 작다. 밀도는 그 질량이므로 아주 작다. 기체 입자는 서로 멀리 떨어져 있다.",
           "image": null,
           "scene": null
         },
@@ -10681,9 +10681,9 @@
           "id": "P-FL-01-P-18",
           "question": "네 조각의 질량과 부피를 재어 표에 적었다. 같은 물질로 만들어졌을 가능성이 가장 큰 두 조각은?",
           "choices": [
-            "조각(가)와 조각(다)",
-            "조각(가)와 조각(나)",
             "조각(다)와 조각(라)",
+            "조각(가)와 조각(나)",
+            "조각(가)와 조각(다)",
             "조각(가)와 조각(라)"
           ],
           "answer": 4,
@@ -10695,13 +10695,13 @@
           "id": "P-FL-01-P-19",
           "question": "맹물에 가라앉아 있던 달걀이 소금을 충분히 녹이자 떠올랐다. 그 까닭으로 가장 알맞은 것은?",
           "choices": [
-            "소금을 녹이자 물의 부피가 줄어들어 물이 더 가벼워졌기 때문에",
+            "소금이 녹아 물의 밀도가 커져 같은 부피에서 달걀보다 무거워져서",
             "소금이 달걀 껍데기를 얇게 만들어서 달걀이 가벼워졌기 때문에",
-            "소금 때문에 달걀이 가벼워져서 달걀의 밀도가 작아졌기 때문에",
-            "소금물의 밀도가 달걀보다 커져 달걀을 받치는 힘이 커져서"
+            "소금을 많이 녹이면 물의 부피가 크게 늘어나 달걀을 위로 밀어 올려서",
+            "소금이 녹으면서 생긴 작은 기포가 달걀에 붙어 달걀을 위로 끌어올려서"
           ],
-          "answer": 4,
-          "why": "소금물이 같은 부피의 달걀보다 무거워지면 위로 받치는 힘이 중력을 이겨 달걀이 뜬다. 달걀은 그대로다. 달라진 것은 액체다.",
+          "answer": 1,
+          "why": "달걀은 그대로이고 액체가 달라졌다. 소금물의 밀도가 달걀보다 커지면 달걀이 위로 밀려 올라 뜬다. 소금이 녹아도 부피는 거의 그대로이고, 질량이 늘어 밀도가 커진다.",
           "image": null,
           "scene": null
         },
@@ -10709,13 +10709,13 @@
           "id": "P-FL-01-P-20",
           "question": "물속 100 cm³ 물덩이가 있던 자리에 같은 부피의 쇠구슬을 대신 넣었더니 쇠구슬이 가라앉았다. 그 까닭으로 가장 알맞은 것은?",
           "choices": [
-            "받치는 힘은 같은데 쇠구슬이 더 무거워 당기는 힘이 커서",
-            "물이 쇠구슬을 위에서 누르기만 하고 아래에서는 안 받쳐서",
+            "쇠구슬이 들어가면 주변 물이 위로 받치는 힘이 사라져서",
             "쇠는 고체라서 물이 아래에서 받쳐 줄 수 없기 때문에",
-            "쇠구슬은 중력을 받지만 물덩이는 중력을 받지 않아서"
+            "쇠구슬이 있으면 받치는 힘이 두 배가 되어 눌려 내려가서",
+            "같은 자리에서 쇠구슬의 밀도가 물보다 커 중력이 이겨서"
           ],
-          "answer": 1,
-          "why": "같은 자리의 받치는 힘은 변함이 없다. 쇠구슬의 중력이 더 커서 아래로 내려간다. 물은 아래에서 위로도 받친다.",
+          "answer": 4,
+          "why": "밀도가 크다는 말은 같은 부피에서 더 무겁다는 뜻이다. 그래서 중력이 받치는 힘을 이긴다. 주변 물은 그대로여서 받치는 힘도 그대로다.",
           "image": null,
           "scene": null
         },
@@ -10836,7 +10836,7 @@
           "title": "2. 못과 널빤지",
           "points": "같은 망치라도\n못 끝이 좁아 잘 들어감\n널빤지는 넓어 잘 안 들어감\n좁을수록 압력이 크다",
           "story": "흑설이 같은 힘으로 못을 치면 끝이 좁아 나무에 박힌다. 같은 손을 넓은 널빤지에 주면 나무가 거의 안 들어간다. 힘이 사라진 게 아니다. 면적이 나눠 먹어서 한 칸이 약해진 것이다. 눈 위에 눕으면 덜 빠지고 발끝으로 서면 푹 들어가는 것도 같은 이유다.",
-          "illust": "assets/science/practice/pressure_area.png"
+          "illust": "assets/science/practice/pressure_area.webp"
         },
         {
           "title": "3. 기체는 벽에 부딪혀 민다",
@@ -11328,12 +11328,12 @@
           "question": "부력을 가장 알맞게 설명한 것은?",
           "choices": [
             "물체가 물 위에 떠 있을 때에만 새로 생겨나는 힘",
+            "물체가 물을 아래로 밀어낼 때 물체가 얻게 되는 에너지",
             "액체가 물체를 아래에서 위로 받쳐 올려 주는 힘",
-            "공기가 물체를 위에서 아래로 눌러 물속에 밀어 넣는 힘",
-            "물이 물체를 자석처럼 수면 쪽으로 세게 끌어당기는 힘"
+            "물체 안쪽에서 생겨나 물에 가라앉지 않게 하는 힘"
           ],
-          "answer": 2,
-          "why": "물이나 기름 같은 액체는 잠긴 물체를 위로 받친다. 중력에 맞서는 이 힘이 부력이다. 가라앉은 물체도 부력을 받는다.",
+          "answer": 3,
+          "why": "물이나 기름 같은 액체는 잠긴 물체를 위로 받친다. 중력에 맞서는 이 힘이 부력이다. 부력은 에너지가 아니라 힘이다.",
           "image": null,
           "scene": null
         },
@@ -11341,13 +11341,13 @@
           "id": "P-FL-03-P-2",
           "question": "수만 톤짜리 쇠배는 물에 뜨는데, 손톱만 한 쇠못은 물에 던지면 가라앉는다. 이 수수께끼에서 알 수 있는 것으로 가장 알맞은 것은?",
           "choices": [
-            "같은 쇠로 만든 물체는 크기와 모양이 달라도 늘 같은 결과가 나온다",
-            "물체가 크기만 크면 무게와 상관없이 물에 뜨게 되어 있다",
             "뜨는지는 무게만이 아니라 부력과 중력의 겨루기로 정해진다",
-            "물체가 가벼울수록 물 위에 더 잘 뜨는 것이 언제나 성립한다"
+            "물체가 크기만 크면 무게와 상관없이 물에 뜨게 되어 있다",
+            "물체가 무거울수록 물 위에 더 잘 뜨는 것이 언제나 성립한다",
+            "수만 톤짜리 쇠배는 실제로는 무게가 거의 없어서 물에 뜨는 것이다"
           ],
-          "answer": 3,
-          "why": "무거운 배도 뜨고 가벼운 못도 가라앉는다. 무게만이 아니라 위로 미는 부력과 아래로 당기는 중력의 겨루기가 결과를 정한다. 큰 쇠덩이도 가라앉는다. 크기 하나로도 정해지지 않는다.",
+          "answer": 1,
+          "why": "무거운 배도 뜨고 가벼운 못도 가라앉는다. 무게만이 아니라 위로 미는 부력과 아래로 당기는 중력의 겨루기가 결과를 정한다. 무거운 돌은 가라앉는다. 무게 하나로는 정해지지 않는다.",
           "image": null,
           "scene": null
         },
@@ -11355,13 +11355,13 @@
           "id": "P-FL-03-P-3",
           "question": "가만히 있는 물에 잠긴 물체가 받는 부력의 방향은?",
           "choices": [
-            "물이 흘러가는 쪽으로 향하는 방향",
-            "물체의 움직임과 상관없이 늘 위쪽",
-            "가장 가까운 벽 쪽의 옆 방향",
-            "물체 둘레의 사방으로 향하는 방향"
+            "중력과 반대로 향하는 위쪽",
+            "물체의 무거운 부분이 향하는 방향",
+            "물체 둘레의 사방으로 향하는 방향",
+            "물체가 움직이는 방향과 같은 방향"
           ],
-          "answer": 2,
-          "why": "가만히 있는 물에서 부력은 물체의 움직임과 상관없이 위쪽이다. 물이 아래 면을 더 세게 밀기 때문이다. 부력은 물의 흐름과 관계없이 위쪽이다.",
+          "answer": 1,
+          "why": "부력은 아래로 당기는 중력에 맞서 물체를 받치는 힘이라서, 깊이와 상관없이 위쪽을 향한다. 무거운 쪽이 어디든 부력은 위쪽이다.",
           "image": null,
           "scene": null
         },
@@ -11369,13 +11369,13 @@
           "id": "P-FL-03-P-4",
           "question": "물속에서 몸이 가벼워진 느낌이 드는 까닭으로 가장 알맞은 것은?",
           "choices": [
-            "물속에서는 몸을 이루는 물질의 질량이 줄어들어 가벼워진 것이어서",
-            "물이 몸을 위로 밀어 올려 아래로 당기는 힘의 일부에 맞서서",
+            "물속에서는 몸을 느끼는 감각이 둔해져서 가볍다고 느낄 뿐이어서",
+            "중력은 그대로이지만 위쪽을 향한 부력이 몸을 받쳐 주고 있어서",
             "물속에서는 중력이 약해져서 몸을 아래로 끌어당기는 힘이 줄어서",
-            "물이 몸을 사방에서 똑같이 눌러 모든 힘이 서로 상쇄되어서"
+            "물속에서는 지구와의 거리가 멀어져 지구가 당기는 힘이 줄어서"
           ],
           "answer": 2,
-          "why": "중력은 그대로인데 위로 미는 부력이 더해진다. 그만큼 몸을 드는 데 힘이 덜 든다. 질량은 변하지 않는다. 위로 미는 힘이 더해질 뿐이다.",
+          "why": "몸에 중력과 부력이 함께 작용해 아래로 남는 힘이 줄어든다. 그래서 가벼운 느낌이 든다. 물속이라고 지구와의 거리가 달라지지 않는다.",
           "image": null,
           "scene": null
         },
@@ -11383,13 +11383,13 @@
           "id": "P-FL-03-P-5",
           "question": "용수철저울에 물체를 매달아 공기 중에서와 물속에 완전히 잠기게 담갔을 때의 눈금을 표에 나타냈다. 물이 물체를 위로 미는 힘(부력)은?",
           "choices": [
-            "8 N",
-            "0.63 N",
-            "3 N",
-            "5 N"
+            "0.33 N",
+            "6 N",
+            "4 N",
+            "2 N"
           ],
           "answer": 3,
-          "why": "물이 위로 받쳐 주는 만큼 저울 눈금이 줄어든다. 줄어든 값은 8−5=3이므로 부력은 3 N이다. 눈금이 줄어든 만큼이 부력이다.",
+          "why": "물이 위로 받쳐 주는 만큼 저울 눈금이 줄어든다. 줄어든 값은 6−2=4이므로 부력은 4 N이다. 눈금이 줄어든 만큼이 부력이다.",
           "image": null,
           "scene": null
         },
@@ -11411,13 +11411,13 @@
           "id": "P-FL-03-P-7",
           "question": "물속에 눈에 보이지 않는 경계로 둘러싼 물덩이를 생각하면, 이 물덩이는 가라앉지도 떠오르지도 않고 가만히 있다. 그 까닭으로 알맞은 것은?",
           "choices": [
-            "물덩이가 받는 중력만큼 주변의 물이 위로 받쳐 주고 있어서",
             "주변의 물이 아래로 누르는 힘이 중력보다 더 크게 작용해서",
-            "물덩이는 물로 이루어져 있어서 중력을 받지 않아서",
+            "물덩이가 받는 중력만큼 주변의 물이 위로 받쳐 주고 있어서",
+            "물덩이 주변의 물이 모두 정지해 있어서 아무 힘도 작용하지 않아서",
             "물덩이가 가벼워서 주변의 물이 아래로 눌러도 못 움직여서"
           ],
-          "answer": 1,
-          "why": "주변 물이 받치는 힘이 중력만큼이라 두 힘이 맞서 움직이지 않는다. 이 받치는 힘이 부력이다. 물도 질량이 있어 중력을 받는다.",
+          "answer": 2,
+          "why": "주변 물이 받치는 힘이 중력만큼이라 두 힘이 맞서 움직이지 않는다. 이 받치는 힘이 부력이다. 아래로 더 크면 물덩이는 내려간다.",
           "image": null,
           "scene": null
         },
@@ -11425,13 +11425,13 @@
           "id": "P-FL-03-P-8",
           "question": "물속에 완전히 잠긴 물체가 받는 부력의 크기와 같은 것은?",
           "choices": [
-            "물체의 밀도를 g/cm³로 나타낸 값",
+            "물에 넣기 전 공기 중에서 잰 물체의 질량",
             "물체가 물속에 잠겨 있는 깊이를 잰 값",
-            "물체 자리에 있던 물덩이가 받던 중력",
-            "물에 넣기 전 공기 중에서 잰 물체의 질량"
+            "물체가 밀어내어 자리를 비켜 준 물의 무게",
+            "물체가 밀어내어 비켜 준 물의 부피를 잰 값"
           ],
           "answer": 3,
-          "why": "물체를 그 자리에 넣어도 받치는 힘은 같다. 그래서 부력은 그 물덩이의 무게와 같다. 완전히 잠기면 깊이와 상관없다.",
+          "why": "부력은 물체 자리에 있던 물덩이가 받던 중력과 같다. 그 물덩이가 곧 밀려난 물이다. 물체의 질량이나 무게와 부력은 다른 값이다.",
           "image": null,
           "scene": null
         },
@@ -11439,13 +11439,13 @@
           "id": "P-FL-03-P-9",
           "question": "물속의 물체가 받는 두 힘을 표에 나타냈다. 이 순간 물체의 움직임과 두 힘을 합친 힘으로 알맞은 것은?",
           "choices": [
-            "아래로 가라앉으며, 합친 힘은 아래쪽 3 N이다",
-            "위로 떠오르며, 합친 힘은 위쪽 3 N이다",
-            "아래로 가라앉으며, 합친 힘은 아래쪽 11 N이다",
-            "그 자리에 머물며, 합친 힘은 0 N이다"
+            "위로 떠오르며, 합친 힘은 위쪽 8 N이다",
+            "그 자리에 머물며, 합친 힘은 0 N이다",
+            "아래로 가라앉으며, 합친 힘은 아래쪽 2 N이다",
+            "위로 떠오르며, 합친 힘은 위쪽 2 N이다"
           ],
-          "answer": 1,
-          "why": "중력과 부력은 방향이 반대라 서로 맞서서 큰 쪽에서 작은 쪽을 뺀 3 N만 남는다. 남는 힘이 아래쪽이라 물체는 아래로 가라앉는다.",
+          "answer": 4,
+          "why": "중력과 부력은 방향이 반대라 서로 맞서서 큰 쪽에서 작은 쪽을 뺀 2 N만 남는다. 남는 힘이 위쪽이라 물체는 위로 떠오른다.",
           "image": null,
           "scene": null
         },
@@ -11453,13 +11453,13 @@
           "id": "P-FL-03-P-10",
           "question": "물속에 잠긴 물체를 가만히 놓았더니 물 위로 떠올랐다. 그 까닭으로 가장 알맞은 것은?",
           "choices": [
-            "같은 부피의 물보다 가벼워 부력이 중력보다 커서",
-            "물체 안의 공기가 물을 아래로 밀어내서 가벼워져서",
-            "물체의 모양이 길쭉해서 물이 아래에서만 받치기 때문에",
+            "수면이 물체를 위에서 끌어당기는 힘이 작용해서",
+            "물체의 질량이 작아서 물이 받치는 힘이 더 크게 작용해서",
+            "같은 자리의 물덩이보다 물체가 가벼워 받치는 힘이 남아서",
             "물체가 단단해서 물에 부딪히면 위로 튕겨 올라가기 때문에"
           ],
-          "answer": 1,
-          "why": "물체가 같은 부피의 물덩이보다 가벼우면 받치는 힘이 남는다. 그 힘이 위로 물체를 밀어 올린다. 단단함이 아니라 같은 부피의 물보다 가벼운지가 이유다.",
+          "answer": 3,
+          "why": "같은 자리의 받치는 힘은 물덩이일 때와 같다. 물체가 가벼우니 위로 힘이 남아 뜬다. 수면이 당기는 것이 아니라 부력이 중력보다 큰 것이다.",
           "image": null,
           "scene": null
         },
@@ -11468,9 +11468,9 @@
           "question": "어떤 플라스틱(1.0 g/cm³) 재질의 작은 물체를 물(1.0 g/cm³) 속에 완전히 잠기게 한 뒤 가만히 놓았다. 어떻게 될까?",
           "choices": [
             "물속 중간에 머문다",
-            "질량을 알아야 판단할 수 있다",
             "바닥까지 가라앉는다",
-            "물 위로 떠오른다"
+            "물 위로 떠오른다",
+            "질량을 알아야 판단할 수 있다"
           ],
           "answer": 1,
           "why": "뜨고 가라앉음은 밀도를 비교하여 안다. 어떤 플라스틱의 밀도 1.0가 물의 1.0보다 같아 부력과 중력이 같다. 그래서 그 자리에 머문다.",
@@ -11481,13 +11481,13 @@
           "id": "P-FL-03-P-12",
           "question": "물속 바닥에 가라앉아 있는 돌에 대한 설명으로 알맞은 것은?",
           "choices": [
-            "물이 돌을 위에서 누르기만 할 뿐 아래에서는 전혀 밀지 않는다",
-            "물속의 돌이 가볍게 들리는 것은 부력이 돌을 받치기 때문이다",
+            "부력을 받지만 돌의 무게보다 작아서 바닥이 나머지를 받친다",
             "가라앉은 돌에는 부력과 중력이 둘 다 사라지고 바닥만 작용한다",
-            "바닥이 돌을 받쳐 주는 힘이 곧 부력이므로 부력은 바닥이 주는 힘이다"
+            "부력이 중력보다 커서 돌이 바닥에 꾹 눌려 있는 상태이다",
+            "물속에서 돌이 가볍게 느껴지는 것은 느낌일 뿐 위로 미는 힘은 없다"
           ],
-          "answer": 2,
-          "why": "가라앉은 돌도 부력을 받아 물 밖에서보다 가볍게 들린다. 다만 부력이 무게보다 작다. 부력은 물이 주는 힘이다. 바닥이 받치는 힘은 따로 있다.",
+          "answer": 1,
+          "why": "돌은 부력을 받는다. 그 크기가 무게보다 작아서 가라앉고, 모자란 만큼은 바닥이 받쳐 준다. 부력이 더 크면 돌은 떠오른다.",
           "image": null,
           "scene": null
         },
@@ -11495,13 +11495,13 @@
           "id": "P-FL-03-P-13",
           "question": "쇠로 만든 커다란 배가 물에 뜨는 까닭으로 가장 알맞은 것은?",
           "choices": [
-            "쇠는 바닷물 위에서는 지구가 당기는 힘을 거의 받지 않아서",
+            "배에 쓰인 쇠가 물보다 밀도가 작은 특별한 쇠로 만들어져서",
+            "배 바닥이 넓어서 쇠의 무게가 물 위에 넓게 퍼져 줄어들기 때문에",
             "속이 비어 있어 배 전체의 평균 밀도가 물보다 작아서",
-            "쇠가 물에 닿으면 가벼운 물질로 성질이 바뀌어서",
-            "배에 쓰인 쇠가 물보다 밀도가 작은 특별한 쇠로 만들어져서"
+            "배의 쇠는 물이 쇠를 위에서 눌러 아래로 가라앉히지 못해서"
           ],
-          "answer": 2,
-          "why": "쇠 덩어리는 가라앉지만 배는 속이 대부분 공기라 전체를 한 덩어리로 보면 같은 부피의 물보다 가볍다. 쇠가 물에서 다른 물질로 바뀌지 않는다.",
+          "answer": 3,
+          "why": "쇠 덩어리는 가라앉지만 배는 속이 대부분 공기라 전체를 한 덩어리로 보면 같은 부피의 물보다 가볍다. 넓게 퍼져도 무게는 그대로다. 더 많은 물을 밀어내 부력이 커지는 것이다.",
           "image": null,
           "scene": null
         },
@@ -11523,13 +11523,13 @@
           "id": "P-FL-03-P-15",
           "question": "잠수함이 물속으로 가라앉으려고 할 때 하는 일로 알맞은 것은?",
           "choices": [
-            "탱크에 공기를 더 채워 평균 밀도를 크게 높여 놓는다",
-            "선체 전체를 부풀려 몸체의 부피를 크게 늘려 놓는다",
-            "탱크에 바닷물을 가득 채워 잠수함 전체의 무게를 늘린다",
-            "선체를 아래쪽으로 기울여 중력을 더 세게 받게 방향을 바꾼다"
+            "물탱크를 채워 같은 부피의 바닷물보다 더 무겁게 만든다",
+            "잠수함 안의 사람들이 모두 아래층으로 내려가 무게의 중심을 낮춘다",
+            "선체 겉의 쇠를 얇게 벗겨 내서 가벼운 몸체로 바꿔 놓는다",
+            "선체 전체를 부풀려 몸체의 부피를 크게 늘려 놓는다"
           ],
-          "answer": 3,
-          "why": "무게가 늘면 평균 밀도가 커진다. 같은 부피의 바닷물보다 무거워지면 중력이 부력보다 커져 가라앉는다. 중력의 세기는 방향과 상관없다. 평균 밀도가 커져야 가라앉는다.",
+          "answer": 1,
+          "why": "같은 부피의 바닷물보다 무거워지면 부력보다 중력이 커진다. 부피는 그대로이고 무게만 늘었다. 부피가 커지면 부력이 커져 떠오른다.",
           "image": null,
           "scene": null
         },
@@ -11537,13 +11537,13 @@
           "id": "P-FL-03-P-16",
           "question": "사해에서는 수영을 못 해도 몸이 물 위에 쉽게 뜬다. 그 까닭으로 가장 알맞은 것은?",
           "choices": [
-            "사해는 물이 얕아서 물 아래 바닥이 몸을 받쳐 주기 때문에",
             "소금이 피부를 통해 몸속으로 들어가 몸의 밀도가 크게 작아져서",
+            "사해는 물이 얕아서 물 아래 바닥이 몸을 받쳐 주기 때문에",
             "사해 물의 밀도(약 1.2)가 몸보다 커서 몸이 가라앉지 않아서",
-            "사해의 물이 매우 차가워서 몸이 오그라들어 가벼워지기 때문에"
+            "소금 알갱이가 몸 아래에 두껍게 가득 쌓여 몸을 받쳐 올려서"
           ],
           "answer": 3,
-          "why": "몸의 밀도는 물과 비슷하다. 사해 물이 더 무거우니 부력이 몸의 무게를 넘어 떠오른다. 온도가 아니라 소금물의 밀도가 이유다.",
+          "why": "몸의 밀도는 물과 비슷하다. 사해 물이 더 무거우니 부력이 몸의 무게를 넘어 떠오른다. 소금이 몸속으로 들어가 가벼워지지 않는다.",
           "image": null,
           "scene": null
         },
@@ -11551,13 +11551,13 @@
           "id": "P-FL-03-P-17",
           "question": "물에 떠 있는 배에 짐을 더 실었더니 배가 조금 더 잠겼다. 그 까닭으로 가장 알맞은 것은?",
           "choices": [
-            "짐을 실으면 배 바닥에서 물이 받쳐 주는 넓이가 줄어 더 내려가서",
-            "무거워진 배의 무게와 같도록 더 잠겨 밀어낸 물이 늘어서",
-            "짐을 실으면 배 전체의 평균 밀도가 작아져서 더 깊이 들어가서",
-            "짐이 늘어난 만큼 중력이 더 세져 부력을 이겨 버려서"
+            "짐의 무게 때문에 부력이 사라져 배가 아래로 내려가서",
+            "짐 때문에 배의 부피가 줄어들어 물속으로 더 깊이 들어가서",
+            "무거워진 배를 받치려면 훨씬 더 많은 물을 밀어내야 해서",
+            "짐을 실으면 배 전체의 평균 밀도가 작아져서 더 깊이 들어가서"
           ],
-          "answer": 2,
-          "why": "뜬 배의 부력은 배의 무게와 같다. 짐이 늘었으니 더 잠겨 부력을 키운다. 무게가 늘 뿐 중력의 세기가 세지는 것이 아니고, 더 잠겨 균형을 이룬다.",
+          "answer": 3,
+          "why": "부력이 배의 무게와 같아야 뜬다. 무거워지면 밀어낸 물이 더 많아야 해서 더 잠긴다. 짐을 실으면 무게가 늘어 평균 밀도가 커진다. 그래서 더 잠긴다.",
           "image": null,
           "scene": null
         },
@@ -11593,13 +11593,13 @@
           "id": "P-FL-03-P-20",
           "question": "공을 물속에 완전히 잠기게 한 뒤 더 깊이 내려 보냈다. 공이 받는 부력은?",
           "choices": [
-            "변하지 않는다. 공의 부피만큼 물을 밀어내는 것은 같기 때문이다",
             "깊어질수록 커진다. 위에서 누르는 물이 더 많아지기 때문이다",
+            "처음과 같다. 밀어낸 물의 양이 그대로이기 때문이다",
             "깊어질수록 사라진다. 공이 물속 깊이 들어가면 부력이 없어진다",
-            "깊어질수록 작아진다. 깊은 곳은 중력이 약해지기 때문이다"
+            "깊어질수록 커진다. 깊이만큼 더 많은 양의 물을 밀어내기 때문이다"
           ],
-          "answer": 1,
-          "why": "부력은 밀어낸 물의 무게이고 그 양은 공의 부피로 정해진다. 깊이는 상관이 없다. 깊이 몇 m로 중력은 달라지지 않는다.",
+          "answer": 2,
+          "why": "완전히 잠긴 공이 밀어내는 물은 공의 부피만큼으로 깊이와 상관없다. 그래서 부력도 그대로다. 밀어낸 물의 양은 공의 부피로 정해져 깊이가 달라도 그대로다.",
           "image": null,
           "scene": null
         },
@@ -11607,27 +11607,27 @@
           "id": "P-FL-03-P-21",
           "question": "물체 A, B를 같은 물에 완전히 잠기게 했다. 표를 보고 받는 부력이 더 큰 쪽을 고르면?",
           "choices": [
-            "표만으로는 알 수 없다",
-            "A가 더 크다",
+            "B가 더 크다",
             "두 물체가 같다",
-            "B가 더 크다"
+            "표만으로는 알 수 없다",
+            "A가 더 크다"
           ],
-          "answer": 4,
-          "why": "부력은 밀어낸 물의 무게이고, 완전히 잠기면 밀어낸 물의 양은 부피로 정해진다. 부피가 큰 B의 부력이 더 크다. 질량은 상관없다.",
+          "answer": 2,
+          "why": "두 물체의 부피가 60 cm³로 같아 밀어낸 물의 양이 같다. 질량이 달라도 부력은 같다.",
           "image": null,
           "scene": null
         },
         {
           "id": "P-FL-03-P-22",
-          "question": "얇은 철판으로 속이 빈 그릇을 만들었더니 전체 질량이 790 g, 속 빈 부분까지 합친 전체 부피가 200 cm³이다. 이 그릇을 물(1.0 g/cm³)에 조용히 놓으면?",
+          "question": "얇은 철판으로 속이 빈 그릇을 만들었더니 전체 질량이 790 g, 속 빈 부분까지 합친 전체 부피가 1000 cm³이다. 이 그릇을 물(1.0 g/cm³)에 조용히 놓으면?",
           "choices": [
-            "그릇 속을 알아야 판단할 수 있다",
-            "바닥까지 가라앉는다",
             "물 위에 떠오른다",
-            "물속 중간에 머문다"
+            "물속 중간에 머문다",
+            "그릇 속을 알아야 판단할 수 있다",
+            "바닥까지 가라앉는다"
           ],
-          "answer": 2,
-          "why": "속이 빈 그릇은 전체를 한 덩어리로 본 평균 밀도로 판단한다. 790÷200=3.95 g/cm³이고 물의 1.0보다 커서 같은 부피의 물보다 무거우니 가라앉는다.",
+          "answer": 1,
+          "why": "속이 빈 그릇은 전체를 한 덩어리로 본 평균 밀도로 판단한다. 790÷1000=0.79 g/cm³이고 물의 1.0보다 작아 같은 부피의 물보다 가벼우니 뜬다.",
           "image": null,
           "scene": null
         },
@@ -11650,12 +11650,12 @@
           "question": "열기구가 하늘로 떠오르는 까닭으로 가장 알맞은 것은?",
           "choices": [
             "데운 공기는 위로 올라가려는 성질이 있어 풍선을 끌고 올라가기 때문에",
+            "공기는 물과 달라서 물체를 위로 밀어 올리는 힘을 전혀 주지 않아서",
             "데운 공기는 질량이 완전히 없어져서 풍선이 가벼워지기 때문에",
-            "데워져 가벼워진 공기 덕분에 바깥 공기보다 더 가벼워져서",
-            "풍선 안에서 타는 불꽃이 풍선을 직접 위로 밀어 올리기 때문에"
+            "데운 공기가 퍼져 전체의 평균 밀도가 바깥 공기보다 작아져서"
           ],
-          "answer": 3,
-          "why": "공기도 같은 부피의 공기 덩이 무게만큼 위로 받친다. 열기구가 그보다 가벼워지면 위로 떠오른다. 불꽃은 공기를 데울 뿐 풍선을 직접 밀지 않는다.",
+          "answer": 4,
+          "why": "데운 공기는 같은 부피 안의 양이 줄어 가벼워진다. 열기구 전체가 바깥 공기보다 가벼워져 뜬다. 공기도 물체를 위로 밀지만, 보통은 작아서 느끼지 못한다.",
           "image": null,
           "scene": null
         }
@@ -11758,7 +11758,7 @@
           "title": "6. 그래프에서 x를 넣고 y를 읽다",
           "points": "가로 = 부피, 입력 x\n세로 = 압력, 결과 y\n① 가로에서 고른다\n② 곡선까지 올라간다\n③ 세로를 읽는다\n가로가 커지면 세로는 작아진다",
           "story": "은설이 주사기 칸을 가로축에 둔다. 그 자리에서 위로 올라가면 압력이 나온다. 점 A는 가로 1 → 세로 4, 점 B는 가로 2 → 세로 2. 칸이 넓어지니 충돌이 드물어 세로가 낮아진 것이다. 곱을 계산하는 일이 아니라, 가로를 넣고 세로를 읽는 시소다.",
-          "illust": "assets/science/practice/boyle_pv.png"
+          "illust": "assets/science/practice/boyle_pv.webp"
         },
         {
           "title": "요약",
@@ -12115,7 +12115,7 @@
           ],
           "answer": 1,
           "why": "가로에서 칸의 크기를 고른 뒤, 점선을 따라 올라가 세로에서 압력을 읽는다. 온도는 붙잡아 둔 전제라 축이 아니다.",
-          "image": "assets/science/practice/boyle_pv_plain.png",
+          "image": "assets/science/practice/boyle_pv_plain.webp",
           "scene": null
         },
         {
@@ -12129,7 +12129,7 @@
           ],
           "answer": 1,
           "why": "가로 1에서 위로 올라가면 점 A, 왼쪽 세로를 읽으면 4다. 칸이 좁으니 충돌이 잦아 압력이 크다.",
-          "image": "assets/science/practice/boyle_pv_plain.png",
+          "image": "assets/science/practice/boyle_pv_plain.webp",
           "scene": null
         },
         {
@@ -12143,7 +12143,7 @@
           ],
           "answer": 3,
           "why": "가로 2에서 올라가면 점 B, 세로는 2다. A(가로 1, 세로 4)보다 칸이 넓어 충돌이 드물다.",
-          "image": "assets/science/practice/boyle_pv_plain.png",
+          "image": "assets/science/practice/boyle_pv_plain.webp",
           "scene": null
         },
         {
@@ -12157,7 +12157,7 @@
           ],
           "answer": 1,
           "why": "가로 1→2로 커질 때 세로 4→2로 작아진다. 온도를 붙잡은 채 칸이 넓어지면 벽이 덜 맞는다. 보일.",
-          "image": "assets/science/practice/boyle_pv_plain.png",
+          "image": "assets/science/practice/boyle_pv_plain.webp",
           "scene": null
         },
         {
@@ -12171,7 +12171,7 @@
           ],
           "answer": 1,
           "why": "온도를 붙잡아 두고 부피만 바꾼 장면이다. 곡선이 오른쪽 아래로 내려간다. 샤를은 압력 일정, 오른쪽 위로 올라가는 직선이다.",
-          "image": "assets/science/practice/boyle_pv_plain.png",
+          "image": "assets/science/practice/boyle_pv_plain.webp",
           "scene": null
         },
         {
@@ -12185,7 +12185,7 @@
           ],
           "answer": 1,
           "why": "곡선 공식보다 길을 먼저 남긴다. 가로 → 올라간다 → 세로. 그 길이 점선이다.",
-          "image": "assets/science/practice/boyle_pv_plain.png",
+          "image": "assets/science/practice/boyle_pv_plain.webp",
           "scene": null
         }
       ],
@@ -12472,7 +12472,7 @@
           ],
           "answer": 1,
           "why": "빽빽한 길이 저항이다. 한 점의 V나 I만 보면 안 되고, V를 I로 나눈다.\n예: 8÷4=2 Ω. 8은 전압, 0.5는 I/V를 뒤집은 함정이다.",
-          "image": "assets/science/practice/vi_ohm2.png",
+          "image": "assets/science/practice/vi_ohm2.webp",
           "scene": null
         },
         {
@@ -12486,7 +12486,7 @@
           ],
           "answer": 1,
           "why": "기울기 V/I가 저항이다. V=2I이므로 I=4면 V=8이고 R=2다.\nㄱ과 ㄴ만 옳다. ㄷ은 전압 숫자를 저항으로 읽은 함정이다.",
-          "image": "assets/science/practice/vi_ohm2.png",
+          "image": "assets/science/practice/vi_ohm2.webp",
           "scene": null
         },
         {
@@ -13894,7 +13894,7 @@
           "title": "5. 세 길을 가르다",
           "points": "냄비 손잡이: 전도\n국이 위아래로: 대류\n햇볕: 복사\n한 냄비에도 길이 여럿일 수 있음",
           "story": "은설이 냄비를 본다. 손잡이까지는 전도, 국이 위아래로 섞이는 것은 대류, 창가 햇볕은 복사다. 이름을 먼저 외우지 말고, 무엇이 흔들림을 넘기는지·무엇이 자리를 바꾸는지·무엇이 공간을 건너는지 읽어라.",
-          "illust": "assets/science/practice/heat_three_paths.png"
+          "illust": "assets/science/practice/heat_three_paths.webp"
         },
         {
           "title": "요약",
@@ -14251,7 +14251,7 @@
           ],
           "answer": 1,
           "why": "①은 손잡이다. 금속은 빠르고 나무는 느리다.",
-          "image": "assets/science/practice/heat_three_paths_numbers.png",
+          "image": "assets/science/practice/heat_three_paths_numbers.webp",
           "scene": null
         },
         {
@@ -14265,7 +14265,7 @@
           ],
           "answer": 2,
           "why": "②는 국 안의 순환이다. 고체 이웃 넘김이 아니다.",
-          "image": "assets/science/practice/heat_three_paths_numbers.png",
+          "image": "assets/science/practice/heat_three_paths_numbers.webp",
           "scene": null
         },
         {
@@ -14279,7 +14279,7 @@
           ],
           "answer": 3,
           "why": "③은 햇볕이다. 진공에서도 가능한 길.",
-          "image": "assets/science/practice/heat_three_paths_numbers.png",
+          "image": "assets/science/practice/heat_three_paths_numbers.webp",
           "scene": null
         },
         {
@@ -14293,7 +14293,7 @@
           ],
           "answer": 1,
           "why": "한 냄비에도 일이 다르면 길이 여럿이다. 이름을 먼저 외우지 마라.",
-          "image": "assets/science/practice/heat_three_paths_numbers.png",
+          "image": "assets/science/practice/heat_three_paths_numbers.webp",
           "scene": null
         }
       ],
@@ -14332,7 +14332,7 @@
           "title": "5. 바이메탈이 휘는 이유",
           "points": "팽창 정도가 다른 두 금속을 붙임\n더우면 잘 늘어나는 쪽이 바깥\n덜 늘어나는 쪽으로 휨\n온도 조절기에 씀",
           "story": "두 금속을 붙여 데우면, 잘 늘어나는 쪽이 더 길어진다. 붙어 있으니 직선으로 못 가고, 덜 늘어나는 금속 쪽으로 휜다. 그래서 바이메탈이 스위치를 밀거나 당길 수 있다. 휘는 마법이 아니라, 늘어남이 달라서 생기는 몸짓이다.",
-          "illust": "assets/science/practice/heat_bimetal.png"
+          "illust": "assets/science/practice/heat_bimetal.webp"
         },
         {
           "title": "요약",

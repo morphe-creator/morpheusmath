@@ -44,7 +44,11 @@ Future<void> _openConceptQuiz(
   );
   await tester.pump();
   final unit = MechEnergyCatalog.unitFor('P-EY-01A-T')!;
-  for (var i = 0; i < unit.sections.length - 1; i++) {
+  final summary = find.byKey(ValueKey('ey-page-${unit.sections.length - 1}'));
+  await tester.ensureVisible(summary);
+  await tester.tap(summary);
+  await tester.pump();
+  for (var i = 1; i < unit.sections.last.turns.length; i++) {
     await tester.tap(find.byKey(const ValueKey('ey-next')));
     await tester.pump();
   }

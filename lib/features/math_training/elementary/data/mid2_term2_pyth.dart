@@ -77,6 +77,20 @@ Map<String, GeoPt> _box(num a, num b, num c) {
 const _boxSeg = ['AB', 'BC', 'BF', 'CG', 'EF', 'FG', 'GH', 'HE', 'AE'];
 const _boxHidden = ['AD', 'DC', 'DH'];
 
+/// 원기둥 겨냥도(실을 감는 문제의 문제 그림). 펼친 그림은 해설에만 둔다.
+const ElemFigure _cylinder = ElemSolidFigure('cylinder');
+
+/// 정사각뿔 겨냥도: 밑면 한 변 2[a](앞 모서리), 높이 [h](점선), 옆면의 높이(구하는 것)는 ?.
+/// 꼭짓점 이름은 글에 없으니 소문자(이름표 없음)로 둔다.
+ElemGeoFigure _pyramid(num a, num h) {
+  final s = 0.8 * a, t = 0.6 * a;
+  final pts = <String, GeoPt>{
+    'p': (-a.toDouble(), 0), 'q': (a.toDouble(), 0), 'u': (a + s, t), 'w': (-a + s, t),
+    'o': (s / 2, t / 2), 'v': (s / 2, t / 2 + h), 'n': (0, 0),
+  };
+  return geoFig(pts, seg: const ['pq', 'qu', 'vp', 'vq', 'vu', 'vn'], dash: const ['uw', 'wp', 'vw', 'vo'], side: [('pq', '${2 * a} cm'), ('vo', '$h cm'), ('vn', '?')]);
+}
+
 /// 이등변삼각형 ABC (AB = AC, 밑변 BC = 2[a], 높이 [b]), H 는 BC 의 중점.
 Map<String, GeoPt> _iso(num a, num b) => {'A': (a.toDouble(), b.toDouble()), 'B': (0, 0), 'C': (2.0 * a, 0), 'H': (a.toDouble(), 0)};
 
@@ -305,17 +319,20 @@ final ElemTree _m2Pyt3 = manuscriptTree(
           if (i % 8 == 2) {
             return numQ('AB = AC = $c cm, BC = ${2 * a} cm인 이등변삼각형 ABC의 꼭짓점 A에서 변 BC에 내린 수선의 발을 H라 할 때, AH의 길이는 몇 cm일까요?', b,
                 '이등변삼각형의 꼭짓점에서 밑변에 내린 수선은 밑변을 이등분해요. BH = $a cm, AH^{2} = $c^{2} − $a^{2} = ${b * b} = $b^{2}이므로 AH = $b cm',
-                figure: geoFig(pts, poly: 'ABC', dash: const ['AH'], right: const ['AHC'], tick: const [('BH', 1), ('HC', 1)], side: [('AB', '$c cm'), ('BC', '${2 * a} cm'), ('AH', '?')]));
+                figure: geoFig(pts, poly: 'ABC', dash: const ['AH'], right: const ['AHC'], tick: const [('AB', 1), ('AC', 1)], side: [('AB', '$c cm'), ('BC', '${2 * a} cm'), ('AH', '?')]))
+            .withSolution(geoFig(pts, poly: 'ABC', dash: const ['AH'], right: const ['AHC'], tick: const [('BH', 1), ('HC', 1)], side: [('AB', '$c cm'), ('BH', '$a cm'), ('AH', '$b cm')]));
           }
           return numQ('AB = AC = $c cm, BC = ${2 * a} cm인 이등변삼각형 ABC의 넓이는 몇 cm²일까요?', a * b,
               '꼭짓점 A에서 BC에 수선 AH를 그으면 BH = $a cm, AH^{2} = $c^{2} − $a^{2} = ${b * b}이므로 AH = $b cm. 넓이 = ${2 * a} × $b ÷ 2 = ${a * b} (cm²)',
-              figure: geoFig(pts, poly: 'ABC', dash: const ['AH'], right: const ['AHC'], side: [('AB', '$c cm'), ('BC', '${2 * a} cm')]));
+              figure: geoUsed(geoFig(pts, poly: 'ABC', tick: const [('AB', 1), ('AC', 1)], side: [('AB', '$c cm'), ('BC', '${2 * a} cm')])))
+          .withSolution(geoFig(pts, poly: 'ABC', dash: const ['AH'], right: const ['AHC'], tick: const [('BH', 1), ('HC', 1)], side: [('AB', '$c cm'), ('BH', '$a cm'), ('AH', '$b cm')]));
         default:
           final pts = <String, GeoPt>{'A': (-a.toDouble(), 0), 'B': (0, -b.toDouble()), 'C': (a.toDouble(), 0), 'D': (0, b.toDouble()), 'O': (0, 0)};
           final perim = i % 8 == 7;
           return numQ('두 대각선의 길이가 ${2 * a} cm, ${2 * b} cm인 마름모 ABCD의 ${perim ? '둘레의 길이' : '한 변의 길이'}는 몇 cm일까요?', perim ? 4 * c : c,
               '마름모의 두 대각선은 서로를 수직이등분해요. OA = $a cm, OB = $b cm, AB^{2} = $a^{2} + $b^{2} = ${c * c} = $c^{2}이므로 AB = $c cm${perim ? '. 둘레 = $c × 4 = ${4 * c} (cm)' : ''}',
-              figure: geoFig(pts, poly: 'ABCD', seg: const ['AC', 'BD'], right: const ['AOB'], side: [('AC', '${2 * a} cm'), ('BD', '${2 * b} cm')]));
+              figure: geoUsed(geoFig(pts, poly: 'ABCD', seg: const ['AC', 'BD'], side: [('AC', '${2 * a} cm'), ('BD', '${2 * b} cm')])))
+          .withSolution(geoFig(pts, poly: 'ABCD', seg: const ['AC', 'BD'], right: const ['AOB'], tick: const [('OA', 1), ('OC', 1), ('OB', 2), ('OD', 2)], side: [('OA', '$a cm'), ('OB', '$b cm'), ('AB', '$c cm')]));
       }
     }),
     stage('중2-피타고라스-03', 'compute2', _c, '사다리꼴과 생활 속 길이', 18, 'M2-PYT-03-C2', (r, i) {
@@ -326,7 +343,8 @@ final ElemTree _m2Pyt3 = manuscriptTree(
           final pts = <String, GeoPt>{'A': (0, b.toDouble()), 'B': (0, 0), 'C': ((d + a).toDouble(), 0), 'D': (d.toDouble(), b.toDouble()), 'H': (d.toDouble(), 0)};
           return numQ('AD // BC, ∠B = 90°인 사다리꼴 ABCD에서 AD = $d cm, BC = ${d + a} cm, AB = $b cm일 때, CD의 길이는 몇 cm일까요?', c,
               '꼭짓점 D에서 BC에 수선 DH를 그으면 DH = $b cm, HC = ${d + a} − $d = $a (cm)예요. CD^{2} = $a^{2} + $b^{2} = ${c * c} = $c^{2}이므로 CD = $c cm',
-              figure: geoFig(pts, poly: 'ABCD', dash: const ['DH'], right: const ['ABC', 'DHC'], side: [('AD', '$d cm'), ('BC', '${d + a} cm'), ('AB', '$b cm'), ('CD', '?')]));
+              figure: geoUsed(geoFig(pts, poly: 'ABCD', right: const ['ABC'], side: [('AD', '$d cm'), ('BC', '${d + a} cm'), ('AB', '$b cm'), ('CD', '?')])))
+              .withSolution(geoFig(pts, poly: 'ABCD', dash: const ['DH'], right: const ['ABC', 'DHC'], side: [('AD', '$d cm'), ('DH', '$b cm'), ('HC', '$a cm'), ('CD', '$c cm')]));
         case 1:
           final (a, b, c) = _rt(r);
           final d = rnd(r, 2, 12);
@@ -338,7 +356,11 @@ final ElemTree _m2Pyt3 = manuscriptTree(
           return numQ('AD // BC인 등변사다리꼴 ABCD에서 AB = DC = $c cm, AD = $d cm, BC = ${d + 2 * a} cm일 때, ${area ? '사다리꼴 ABCD의 넓이는 몇 cm²일까요?' : '높이는 몇 cm일까요?'}',
               area ? (d + a) * b : b,
               '꼭짓점 A에서 BC에 수선 AH를 그으면 BH = (${d + 2 * a} − $d) ÷ 2 = $a (cm), AH^{2} = $c^{2} − $a^{2} = ${b * b}이므로 높이는 $b cm${area ? '. 넓이 = ($d + ${d + 2 * a}) × $b ÷ 2 = ${(d + a) * b} (cm²)' : ''}',
-              figure: geoFig(pts, poly: 'ABCD', dash: const ['AH'], right: const ['AHC'], tick: const [('AB', 1), ('DC', 1)], side: [('AB', '$c cm'), ('AD', '$d cm'), ('BC', '${d + 2 * a} cm')]));
+              figure: area
+                  ? geoUsed(geoFig(pts, poly: 'ABCD', tick: const [('AB', 1), ('DC', 1)], side: [('AB', '$c cm'), ('AD', '$d cm'), ('BC', '${d + 2 * a} cm')]))
+                  : geoFig({for (final e in pts.entries) e.key == 'H' ? 'h' : e.key: e.value},
+                      poly: 'ABCD', dash: const ['Ah'], right: const ['AhC'], tick: const [('AB', 1), ('DC', 1)], side: [('AB', '$c cm'), ('AD', '$d cm'), ('BC', '${d + 2 * a} cm'), ('Ah', '?')]))
+              .withSolution(geoFig(pts, poly: 'ABCD', dash: const ['AH'], right: const ['AHC'], tick: const [('AB', 1), ('DC', 1)], side: [('AB', '$c cm'), ('BH', '$a cm'), ('AH', '$b cm'), ('AD', '$d cm')]));
         case 2:
           final ladder = r.nextBool();
           final (a, b, c) = _rt(r, ladder ? _small : _tri);
@@ -383,11 +405,12 @@ final ElemTree _m2Pyt4 = manuscriptTree(
           if (i % 4 == 0) {
             return numQ('가로가 $a cm, 세로가 $b cm, 높이가 $c cm인 직육면체의 대각선 AG의 길이는 몇 cm일까요?', d,
                 '밑면의 대각선 AC에서 AC^{2} = $a^{2} + $b^{2} = ${a * a + b * b}, △ACG에서 AG^{2} = AC^{2} + CG^{2} = ${a * a + b * b} + ${c * c} = ${d * d} = $d^{2}이므로 AG = $d cm',
-                figure: geoFig(pts, seg: _boxSeg, dash: const [..._boxHidden, 'AG', 'AC'], side: [('AB', '$a cm'), ('BC', '$b cm'), ('CG', '$c cm')]));
+                figure: geoFig(pts, seg: _boxSeg, dash: const [..._boxHidden, 'AG'], side: [('AB', '$a cm'), ('BC', '$b cm'), ('CG', '$c cm'), ('AG', '?')]))
+            .withSolution(geoFig(pts, seg: _boxSeg, dash: const [..._boxHidden, 'AG', 'AC'], side: [('AB', '$a cm'), ('BC', '$b cm'), ('CG', '$c cm')]));
           }
           return numQ('가로가 $a cm, 세로가 $b cm인 직육면체의 대각선 AG의 길이가 $d cm일 때, 이 직육면체의 높이는 몇 cm일까요?', c,
               '높이를 h cm라 하면 AG^{2} = $a^{2} + $b^{2} + h^{2}에서 h^{2} = ${d * d} − ${a * a} − ${b * b} = ${c * c} = $c^{2}이므로 높이는 $c cm',
-              figure: geoFig(pts, seg: _boxSeg, dash: const [..._boxHidden, 'AG'], side: [('AB', '$a cm'), ('BC', '$b cm')]));
+              figure: geoFig(pts, seg: _boxSeg, dash: const [..._boxHidden, 'AG'], side: [('AB', '$a cm'), ('BC', '$b cm'), ('CG', '?')]));
         case 2:
           final (rad, h, l) = _rt(r);
           final pts = <String, GeoPt>{'A': (0, h.toDouble()), 'B': (-rad.toDouble(), 0), 'C': (rad.toDouble(), 0), 'O': (0, 0)};
@@ -404,7 +427,8 @@ final ElemTree _m2Pyt4 = manuscriptTree(
           final pts = <String, GeoPt>{'A': (0, h.toDouble()), 'M': (-a.toDouble(), 0), 'N': (a.toDouble(), 0), 'H': (0, 0)};
           return numQ('밑면은 한 변의 길이가 ${2 * a} cm인 정사각형이고 높이가 $h cm인 정사각뿔이 있어요. 옆면인 이등변삼각형의 높이는 몇 cm일까요?', c,
               '꼭짓점 A에서 밑면에 내린 수선의 발 H는 밑면의 한가운데이고, 밑면의 한 변의 중점 N까지 HN = $a cm예요. 옆면의 높이 AN에서 AN^{2} = $h^{2} + $a^{2} = ${c * c} = $c^{2}이므로 $c cm',
-              figure: geoFig(pts, poly: 'AMN', dash: const ['AH'], right: const ['AHN'], side: [('MN', '${2 * a} cm'), ('AH', '$h cm'), ('AN', '?')]));
+              figure: _pyramid(a, h))
+          .withSolution(geoFig(pts, poly: 'AMN', dash: const ['AH'], right: const ['AHN'], side: [('MN', '${2 * a} cm'), ('AH', '$h cm'), ('HN', '$a cm'), ('AN', '$c cm')]));
       }
     }),
     stage('중2-피타고라스-04', 'compute2', _c, '최단 거리', 18, 'M2-PYT-04-C2', (r, i) {
@@ -419,13 +443,15 @@ final ElemTree _m2Pyt4 = manuscriptTree(
           };
           return numQ('가로가 $a cm, 세로가 $b cm, 높이가 $c cm인 직육면체의 겉면을 따라 꼭짓점 A에서 모서리 BF를 지나 꼭짓점 G까지 실을 감을 때, 실의 가장 짧은 길이는 몇 cm일까요?', s,
               '앞면과 옆면을 펼치면 실은 직사각형의 대각선 AG가 돼요. 가로는 $a + $b = $p (cm), 세로는 $c cm라서 AG^{2} = $p^{2} + $c^{2} = ${s * s} = $s^{2}, AG = $s cm',
-              figure: geoFig(pts, seg: const ['AC', 'CG', 'GE', 'EA', 'BF'], dash: const ['AG'], side: [('AB', '$a cm'), ('BC', '$b cm'), ('CG', '$c cm')]));
+              figure: geoFig(_box(a, b, c), seg: _boxSeg, dash: _boxHidden, side: [('AB', '$a cm'), ('BC', '$b cm'), ('CG', '$c cm')]))
+          .withSolution(geoFig(pts, seg: const ['AC', 'CG', 'GE', 'EA', 'BF'], dash: const ['AG'], side: [('AB', '$a cm'), ('BC', '$b cm'), ('CG', '$c cm'), ('AG', '$s cm')]));
         case 1:
           final (l, h, s) = _rt(r);
           final pts = <String, GeoPt>{'A': (0, 0), 'C': (l.toDouble(), 0), 'B': (l.toDouble(), h.toDouble()), 'D': (0, h.toDouble())};
           return numQ('밑면의 둘레의 길이가 $l cm, 높이가 $h cm인 원기둥의 옆면을 따라 밑면의 한 점 A에서 바로 위의 점까지 실을 한 바퀴 감아 올라갈 때, 실의 가장 짧은 길이는 몇 cm일까요?', s,
               '옆면을 펼치면 가로 $l cm, 세로 $h cm인 직사각형이고 실은 그 대각선이에요. $l^{2} + $h^{2} = ${s * s} = $s^{2}이므로 $s cm',
-              figure: geoFig(pts, poly: 'ACBD', dash: const ['AB'], right: const ['ACB'], side: [('AC', '$l cm'), ('CB', '$h cm')]));
+              figure: _cylinder)
+          .withSolution(geoFig(pts, poly: 'ACBD', dash: const ['AB'], right: const ['ACB'], side: [('AC', '$l cm'), ('CB', '$h cm'), ('AB', '$s cm')]));
         case 2:
           final (d, t, s) = _rt(r);
           final a = rnd(r, 1, t - 1), b = t - a;
@@ -435,14 +461,16 @@ final ElemTree _m2Pyt4 = manuscriptTree(
           };
           return numQ('직선 l에서 점 A까지의 거리는 $a m, 점 B까지의 거리는 $b m이고, 두 점 A, B에서 l에 내린 수선의 발 사이의 거리는 $d m예요. A에서 l 위의 한 점 P에 들렀다가 B까지 갈 때, 가장 짧은 거리는 몇 m일까요?', s,
               'l에 대하여 B와 대칭인 점 C를 잡으면 PB = PC라서 AP + PB의 가장 짧은 값은 AC예요. AC^{2} = $d^{2} + ($a + $b)^{2} = ${d * d} + ${t * t} = ${s * s} = $s^{2}이므로 $s m',
-              figure: geoFig(pts, seg: const ['lm', 'AH', 'BK', 'AP', 'PB'], dash: const ['KC', 'PC'], right: const ['AHK', 'BKH'], side: [('AH', '$a m'), ('BK', '$b m'), ('HK', '$d m')]));
+              figure: geoUsed(geoFig(pts, seg: const ['lm', 'AH', 'BK', 'AP', 'PB'], right: const ['AHK', 'BKH'], side: [('AH', '$a m'), ('BK', '$b m'), ('HK', '$d m')])))
+          .withSolution(geoFig(pts, seg: const ['lm', 'AH', 'BK', 'AP', 'PB'], dash: const ['KC', 'PC'], right: const ['AHK', 'BKH'], tick: const [('BK', 1), ('KC', 1)], side: [('AH', '$a m'), ('HK', '$d m')]));
         default:
           final (l2, h, s) = _pick(r, [for (final t in _tri) ...[(t.$1, t.$2, t.$3), (t.$2, t.$1, t.$3)]].where((t) => t.$1.isEven).toList());
           final l = l2 * 2;
           final pts = <String, GeoPt>{'A': (0, 0), 'C': (l2.toDouble(), 0), 'B': (l2.toDouble(), h.toDouble()), 'D': (0, h.toDouble())};
           return numQ('밑면의 둘레의 길이가 $l cm, 높이가 $h cm인 원기둥의 옆면을 따라 아래 밑면의 한 점 A에서 반 바퀴 돌아 맞은편 위 밑면의 점 B까지 갈 때, 가장 짧은 거리는 몇 cm일까요?', s,
               '옆면의 절반을 펼치면 가로 $l ÷ 2 = $l2 (cm), 세로 $h cm인 직사각형이에요. $l2^{2} + $h^{2} = ${s * s} = $s^{2}이므로 $s cm',
-              figure: geoFig(pts, poly: 'ACBD', dash: const ['AB'], right: const ['ACB'], side: [('AC', '$l2 cm'), ('CB', '$h cm')]));
+              figure: _cylinder)
+          .withSolution(geoFig(pts, poly: 'ACBD', dash: const ['AB'], right: const ['ACB'], side: [('AC', '$l2 cm'), ('CB', '$h cm'), ('AB', '$s cm')]));
       }
     }),
   ],
@@ -507,7 +535,8 @@ final ElemTree _m2PytApplied = appliedTree(
     final pts = <String, GeoPt>{'A': (0, 0), 'C': (ac, 0), 'B': (a * cos(ta), -a * sin(ta)), 'D': (p * cos(tp), p * sin(tp))};
     return numQ('∠B = ∠D = 90°인 사각형 ABCD에서 AB = $a cm, BC = $b cm, AD = $p cm일 때, CD의 길이는 몇 cm일까요?', q,
         '대각선 AC를 그으면 △ABC와 △ADC가 모두 직각삼각형이라 AC^{2} = $a^{2} + $b^{2} = ${a * a + b * b}이고 AC^{2} = $p^{2} + CD^{2}이에요. CD^{2} = ${a * a + b * b} − ${p * p} = ${q * q} = $q^{2}이므로 CD = $q cm',
-        figure: geoFig(pts, poly: 'ABCD', dash: const ['AC'], right: const ['ABC', 'ADC'], side: [('AB', '$a cm'), ('BC', '$b cm'), ('AD', '$p cm'), ('CD', '?')]));
+        figure: geoFig(pts, poly: 'ABCD', right: const ['ABC', 'ADC'], side: [('AB', '$a cm'), ('BC', '$b cm'), ('AD', '$p cm'), ('CD', '?')]))
+        .withSolution(geoFig(pts, poly: 'ABCD', dash: const ['AC'], right: const ['ABC', 'ADC'], side: [('AB', '$a cm'), ('BC', '$b cm'), ('AD', '$p cm'), ('CD', '$q cm')]));
   },
   twoStep: (r, i) {
     final turns = i.isEven ? 2 : 3;
@@ -526,7 +555,8 @@ final ElemTree _m2PytApplied = appliedTree(
     }
     return numQ('밑면의 둘레의 길이가 $l cm, 높이가 $h cm인 원기둥의 옆면을 따라 밑면의 한 점 A에서 바로 위의 점까지 실을 $turns바퀴 감아 올라갈 때, 실의 가장 짧은 길이는 몇 cm일까요?', s,
         '옆면을 $turns번 이어 펼치면 가로 $l × $turns = $w cm, 세로 $h cm인 직사각형이고 실은 그 대각선이에요. $w^{2} + $h^{2} = ${s * s} = $s^{2}이므로 $s cm',
-        figure: geoFig(pts, poly: 'ACBD', seg: [for (var k = 1; k < turns; k++) '${'pqr'[k - 1]}${'xyz'[k - 1]}'], dash: const ['AB'], side: [('AC', '$w cm'), ('CB', '$h cm')]));
+        figure: _cylinder)
+        .withSolution(geoFig(pts, poly: 'ACBD', seg: [for (var k = 1; k < turns; k++) '${'pqr'[k - 1]}${'xyz'[k - 1]}'], dash: const ['AB'], side: [('AC', '$w cm'), ('CB', '$h cm'), ('AB', '$s cm')]));
   },
   speed: (r, i) {
     final (a, b, c) = _rt(r);

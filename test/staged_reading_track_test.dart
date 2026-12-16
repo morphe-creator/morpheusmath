@@ -19,7 +19,7 @@ void main() {
       expect(StagedReadingTrack.elementary.labelKo, '초등독해 훈련소');
       expect(StagedReadingTrack.middle.labelKo, '중등독해 훈련소');
       expect(NonfictionLabels.highSchoolTraining, '고등 비문학 훈련소');
-      expect(NonfictionLabels.treePass, '비문학 트리자유이용권');
+      expect(NonfictionLabels.treePass, '비문학 학습 자유이용권');
       expect(
         StagedReadingTrack.elementary.labelKo,
         isNot(contains('elementary')),

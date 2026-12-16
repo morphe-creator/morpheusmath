@@ -40,21 +40,19 @@ class IqGlyph {
     );
   }
 
-  IqGlyph rotated(int quarterTurns) => copyWith(
-    turns: (turns + quarterTurns) % 4,
-  );
+  IqGlyph rotated(int quarterTurns) =>
+      copyWith(turns: (turns + quarterTurns) % 4);
 
-  /// 세로 거울(좌우 반전).
-  IqGlyph flippedHorizontal() => copyWith(
-    mirrored: !mirrored,
-    turns: (turns == 1 || turns == 3) ? (turns + 2) % 4 : turns,
-  );
+  /// 화면에서 세로로 선 거울에 비친 모습(좌우 반전).
+  ///
+  /// [mirrored]는 회전이 끝난 도형을 화면 기준으로 좌우 반전한다.
+  /// 따라서 좌우 반전은 회전값을 바꾸지 않고 거울 상태만 전환한다.
+  IqGlyph flippedHorizontal() => copyWith(mirrored: !mirrored);
 
-  /// 가로 거울(위아래 반전).
-  IqGlyph flippedVertical() => copyWith(
-    mirrored: !mirrored,
-    turns: (turns == 0 || turns == 2) ? (turns + 2) % 4 : turns,
-  );
+  /// 화면에서 가로로 놓인 거울에 비친 모습(위아래 반전).
+  /// 위아래 반전은 좌우 반전 뒤 180도 회전한 것과 같다.
+  IqGlyph flippedVertical() =>
+      copyWith(mirrored: !mirrored, turns: (turns + 2) % 4);
 
   String get key => '$shape:$fill:$turns:${mirrored ? 1 : 0}:$mark';
 }
@@ -127,7 +125,7 @@ class IqItem {
   final IqVisualSpec? visual;
   final List<IqVisualSpec?>? choiceVisuals;
 
-  /// 1..5
+  /// 1..8. 6..8단계는 30문항 진단 뒤에만 출제한다.
   final int difficulty;
 
   /// 같은 단계 안에서의 상대 난도. 클수록 더 어렵다.
@@ -188,8 +186,9 @@ class IqItem {
       answerIndex: answerIndex ?? this.answerIndex,
       explanationKo: explanationKo ?? this.explanationKo,
       visual: clearVisual ? null : (visual ?? this.visual),
-      choiceVisuals:
-          clearChoiceVisuals ? null : (choiceVisuals ?? this.choiceVisuals),
+      choiceVisuals: clearChoiceVisuals
+          ? null
+          : (choiceVisuals ?? this.choiceVisuals),
       difficulty: difficulty ?? this.difficulty,
       complexity: complexity ?? this.complexity,
     );
@@ -212,8 +211,7 @@ class IqItem {
     var nextVisuals = choiceVisuals;
     var nextVisual = visual;
 
-    if (choiceVisuals != null &&
-        choiceVisuals!.length == choices.length) {
+    if (choiceVisuals != null && choiceVisuals!.length == choices.length) {
       nextVisuals = swapped(choiceVisuals!);
       if (!usesSlotLabels) nextChoices = swapped(choices);
     } else if (typeId == 'odd_one' &&

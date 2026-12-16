@@ -1,6 +1,7 @@
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
+import 'package:morpheusmath/core/widgets/star_recharge_entry_button.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:morpheusmath/core/widgets/pannable_map_viewport.dart';
 import 'package:morpheusmath/core/services/content_progression.dart';
@@ -28,6 +29,7 @@ import 'package:morpheusmath/features/social/data/social_manuscript_files.dart';
 import 'package:morpheusmath/features/social/presentation/social_assessment_dialog.dart';
 import 'package:morpheusmath/features/social/presentation/social_manuscript_save.dart';
 import 'package:morpheusmath/features/social/presentation/social_study_chrome.dart';
+import 'package:morpheusmath/features/social/sim_room/sim_room_screen.dart';
 import 'package:morpheusmath/features/social/presentation/widgets/study_lock_dialog.dart';
 
 /// 사회학습소 맵. 통합사회1·2의 영역을 자료 지도처럼 가로로 잇는다.
@@ -120,7 +122,7 @@ class _SocialIntegratedTrainingScreenState
     required bool word,
   }) {
     if (!_canTakeManuscript(unit)) {
-      _tell('트리자유이용권을 열면 이 단원의 학습 PDF와 Word를 받을 수 있어요.');
+      _tell('학습 자유이용권을 열면 이 단원의 학습 PDF와 Word를 받을 수 있어요.');
       return;
     }
     showSocialManuscriptSheet(
@@ -254,7 +256,7 @@ class _SocialIntegratedTrainingScreenState
     final freeFiles = _bookHasLearningPdf || _bookHasLearningWord
         ? '1단원과 2단원은 이용권 없이도 하늘별이 차감되지 않고, PDF와 Word를 받을 수 있습니다.\n'
         : '1단원과 2단원은 이용권 없이도 하늘별이 차감되지 않습니다.\n';
-    return '만능별 $cost개로 $_labelKo 트리자유이용권을 엽니다.\n'
+    return '만능별 $cost개로 $_labelKo 학습 자유이용권을 엽니다.\n'
         '$_packageLine'
         '${widget.world ? '이 트리' : '이 책'}의 문제를 이용할 때 하늘별이 차감되지 않습니다.\n'
         '개념 별, 연습 별 개수와 상관없이 연습문제와 실전문제로 들어갈 수 있습니다.\n'
@@ -270,10 +272,10 @@ class _SocialIntegratedTrainingScreenState
   }
 
   String get _passOwnedMessage =>
-      _passStatusMessage('$_labelKo 트리자유이용권을 이용 중이에요.');
+      _passStatusMessage('$_labelKo 학습 자유이용권을 이용 중이에요.');
 
   String get _passOpenedMessage =>
-      _passStatusMessage('$_labelKo 트리자유이용권을 열었어요.');
+      _passStatusMessage('$_labelKo 학습 자유이용권을 열었어요.');
 
   Future<void> _buyTree() async {
     final container = lessonContainerOf(context);
@@ -307,7 +309,7 @@ class _SocialIntegratedTrainingScreenState
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
                 Text(
-                  '$_labelKo 트리자유이용권',
+                  '$_labelKo 학습 자유이용권',
                   style: const TextStyle(
                     color: SocialStudyChrome.ink,
                     fontSize: 20,
@@ -359,11 +361,22 @@ class _SocialIntegratedTrainingScreenState
       ),
     );
     if (buy != true || !mounted) return;
-    final wallet = container.read(gamificationRepositoryProvider);
+    var wallet = container.read(gamificationRepositoryProvider);
     if (wallet.redStars < cost) {
-      _tell('만능별이 부족합니다. 광고보기 또는 상점에서 충전하세요.');
-      return;
+      // 공용 충전 · 광고 · 교환 창으로 바로 채울 수 있게 한다.
+      final filled = await showStarRechargeSheet(
+        context,
+        kind: StarKind.red,
+        needed: cost,
+      );
+      if (!mounted) return;
+      if (!filled ||
+          container.read(gamificationRepositoryProvider).redStars < cost) {
+        _tell('만능별이 부족합니다. 광고보기 또는 상점에서 충전하세요.');
+        return;
+      }
     }
+    wallet = container.read(gamificationRepositoryProvider);
     // 로그인한 계정인데 서버에 닿지 않으면 이용권이 이 기기에만 저장된다. 먼저 알리고 선택하게 한다.
     final cloud = container.read(cloudSyncServiceProvider);
     if (cloud.isCloudAvailable && !await cloud.isServerReachable()) {
@@ -845,6 +858,27 @@ class _SocialIntegratedTrainingScreenState
                           ),
                           const SizedBox(width: 8),
                         ],
+                        // [sail_merchant_20261203] 사회 통합 시뮬레이션룸 입구
+                        if (!widget.world) ...[
+                          TextButton.icon(
+                            key: const ValueKey('social-simroom-open'),
+                            onPressed: () => Navigator.of(context).push(SocialSimRoomScreen.route()),
+                            style: TextButton.styleFrom(
+                              foregroundColor: SocialStudyChrome.seal,
+                              backgroundColor: SocialStudyChrome.paperCard,
+                              padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 8),
+                              minimumSize: Size.zero,
+                              tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+                              side: const BorderSide(color: SocialStudyChrome.line),
+                            ),
+                            icon: const Icon(Icons.sailing_rounded, size: 16),
+                            label: const Text(
+                              '시뮬레이션룸',
+                              style: TextStyle(fontWeight: FontWeight.w800, fontSize: 12),
+                            ),
+                          ),
+                          const SizedBox(width: 8),
+                        ],
                         TextButton(
                           key: const ValueKey('social-tree-buy'),
                           onPressed: _buyTree,
@@ -862,7 +896,7 @@ class _SocialIntegratedTrainingScreenState
                             ),
                           ),
                           child: Text(
-                            _passOwned ? '이용권 이용 중' : '트리자유이용권',
+                            _passOwned ? '이용권 이용 중' : '학습 자유이용권',
                             style: const TextStyle(
                               fontWeight: FontWeight.w800,
                               fontSize: 12,

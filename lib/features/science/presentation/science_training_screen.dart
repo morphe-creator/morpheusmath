@@ -754,7 +754,7 @@ class _DomainChip extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Material(
-      color: selected ? LabChrome.teal : LabChrome.navy,
+      color: selected ? LabChrome.tealFill : LabChrome.navy,
       borderRadius: BorderRadius.circular(999),
       child: InkWell(
         onTap: onTap,

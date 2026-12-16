@@ -73,10 +73,11 @@ void main() {
     }
   });
 
-  test('행렬 연립은 구 교육과정·일부 내신으로 안내한다', () {
+  test('행렬 연립은 2022 공통수학1 범위 밖 심화로 안내한다', () {
     final placement = curriculumPlacementFor('H-EQ-04');
     expect(placement, isNotNull);
-    expect(placement!.course, contains('구 교육과정'));
+    expect(placement!.course, contains('교육과정 밖'));
+    expect(placement.unit, contains('행렬'));
     expect(placement.note, contains('2022 개정'));
   });
 

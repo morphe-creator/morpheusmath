@@ -8,6 +8,8 @@ import 'package:morpheusmath/core/router/app_router.dart';
 import 'package:morpheusmath/core/services/quiz_sound_service.dart';
 import 'package:morpheusmath/core/services/settings_repository.dart';
 import 'package:morpheusmath/core/theme/app_theme.dart';
+import 'package:morpheusmath/core/widgets/update_notice_gate.dart';
+import 'package:morpheusmath/features/lounge_block_pvp/presentation/pvp_invite_prompt_listener.dart';
 import 'package:morpheusmath/l10n/app_localizations.dart';
 
 class MorpheusApp extends ConsumerStatefulWidget {
@@ -36,8 +38,12 @@ class _MorpheusAppState extends ConsumerState<MorpheusApp>
       if (!mounted) return;
       try {
         final enabled = ref.read(backgroundMusicEnabledProvider);
+        final sound = ref.read(quizSoundServiceProvider);
+        await sound.setBackgroundVolume(ref.read(backgroundMusicVolumeProvider));
+        await sound.setSfxEnabled(ref.read(soundEffectsEnabledProvider));
+        await sound.setSfxVolume(ref.read(soundEffectsVolumeProvider));
         if (enabled) {
-          await ref.read(quizSoundServiceProvider).startBackground();
+          await sound.startBackground();
         }
       } catch (e, st) {
         debugPrint('MorpheusApp.startBackground: $e\n$st');
@@ -100,6 +106,13 @@ class _MorpheusAppState extends ConsumerState<MorpheusApp>
         GlobalCupertinoLocalizations.delegate,
       ],
       routerConfig: router,
+      builder: (context, child) => UpdateNoticeGate(
+        // 4층 블록게임 친구 대전 초대: 앱 어디에 있든 받는다.
+        child: PvpInvitePromptListener(
+          navigatorKey: rootNavigatorKey,
+          child: child ?? const SizedBox.shrink(),
+        ),
+      ),
       debugShowCheckedModeBanner: false,
     );
   }

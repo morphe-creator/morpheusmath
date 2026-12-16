@@ -123,6 +123,11 @@ class NonfictionWrongNoteScreen extends ConsumerWidget {
                           ],
                         ),
                         Text(
+                          '연속 정답 ${record.correctStreak}/3',
+                          style: const TextStyle(color: SocialStudyChrome.inkSoft),
+                        ),
+                        const SizedBox(height: 4),
+                        Text(
                           record.prompt,
                           style: const TextStyle(
                             color: SocialStudyChrome.ink,

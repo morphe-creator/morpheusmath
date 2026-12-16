@@ -18,6 +18,7 @@ class ElemPageContext {
     required this.chat,
     this.figure,
     this.aidLeft,
+    this.resolved = false,
   });
 
   final ElemConceptStep step;
@@ -36,6 +37,10 @@ class ElemPageContext {
   /// 풀이 도움 자료(참고 칸 · 힌트 탭)가 있는 장면이면, 왼쪽 판을 받아 감싸 주는 함수. 없으면 null.
   /// 템플릿은 왼쪽 판을 [leftPane] 으로 한 번 감싸기만 하면 된다.
   final Widget Function(Widget base)? aidLeft;
+
+  /// 이 장면의 물음이 이미 풀렸는가(맞혔거나 답이 공개됨). 물음이 없으면 false.
+  /// 정답 뒤에 칠판이 바뀌는 템플릿(수학 대본 `mathScript`)이 쓴다. 다른 템플릿은 안 읽는다(2026-12-06).
+  final bool resolved;
 
   /// 왼쪽 판 [base] 에 참고 칸 · 힌트 탭을 입힌다(자료가 없으면 [base] 그대로).
   Widget leftPane(Widget base) => aidLeft?.call(base) ?? base;

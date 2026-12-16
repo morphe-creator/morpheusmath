@@ -37,7 +37,7 @@ class StarRewardGrant {
   /// 현재 방에서 줍을 수 있는 활성 별의 slot.
   final List<int> slots;
 
-  /// 모든 방을 통틀어 아직 찾지 못한 활성 별의 수. 현재 정책은 0 또는 1이다.
+  /// Number of uncollected stars across the school (0–5).
   final int hiddenStarCount;
 
   /// 현재 활성 별이 배치된 방 ID.
@@ -83,6 +83,8 @@ class StarRewardClaim {
       'claim': claim,
       'slot': ?slot,
       'roomId': ?roomId,
+      if (claim == 'lobby-status' || claim == 'lobby-pick')
+        'lobbySlotsVersion': 2,
       'platform': kIsWeb ? 'web' : defaultTargetPlatform.name,
       'appVersion': const String.fromEnvironment('APP_VERSION'),
     });

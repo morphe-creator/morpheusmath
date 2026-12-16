@@ -155,6 +155,8 @@ class ElemProblem {
     this.figurePlacement = ElemFigurePlacement.left,
     this.ox = false,
     this.twoPass,
+    this.choiceFeedback,
+    this.misconceptionTags,
   })  : assert(choiceFigures == null || (choices != null && choiceFigures.length == choices.length)),
         assert(!ox || choices != null);
 
@@ -191,6 +193,13 @@ class ElemProblem {
   /// 중복 판정 [key] 에는 넣지 않는다.
   final ElemTwoPass? twoPass;
 
+  /// 보기별 호롱이 피드백(보기 글 → 왜 맞/틀렸는지). 없으면 기본 대응(정답/오답 + 해설).
+  /// 공용 답변 대응 모듈(lib/templates/response)이 읽는다. 중복 판정 [key] 에는 넣지 않는다.
+  final Map<String, String>? choiceFeedback;
+
+  /// 보기별 오개념 태그(보기 글 → 태그). 약점 기록에 쓴다. 중복 판정 [key] 에는 넣지 않는다.
+  final Map<String, String>? misconceptionTags;
+
   /// 두 번 풀이 안내를 붙인 같은 문항.
   ElemProblem withTwoPass(ElemTwoPass? guide) => ElemProblem(
         prompt: prompt,
@@ -204,6 +213,8 @@ class ElemProblem {
         figurePlacement: figurePlacement,
         ox: ox,
         twoPass: guide,
+        choiceFeedback: choiceFeedback,
+        misconceptionTags: misconceptionTags,
       );
 
   bool get isOx => ox;
@@ -224,6 +235,8 @@ class ElemProblem {
         figurePlacement: figurePlacement,
         ox: ox,
         twoPass: twoPass,
+        choiceFeedback: choiceFeedback,
+        misconceptionTags: misconceptionTags,
       );
 
   /// 그림 자리만 바꾼 같은 문항.
@@ -239,6 +252,8 @@ class ElemProblem {
         figurePlacement: placement,
         ox: ox,
         twoPass: twoPass,
+        choiceFeedback: choiceFeedback,
+        misconceptionTags: misconceptionTags,
       );
 
   bool get isChoice => choices != null;

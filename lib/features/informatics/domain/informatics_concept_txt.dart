@@ -2,6 +2,8 @@
 /// Does not register these lessons in the Social or Math catalogue.
 library;
 
+import 'informatics_course.dart';
+
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_concept_markdown.dart';
 import 'package:morpheusmath/features/social/domain/social_concept_txt.dart';
 
@@ -13,6 +15,7 @@ class InformaticsConcept {
 
 InformaticsConcept parseInformaticsConcept(
   String raw, {
+  InformaticsCourse course = InformaticsCourse.information,
   bool Function(String path)? imageExists,
   Set<String> assetDirs = const {},
 }) {
@@ -21,21 +24,23 @@ InformaticsConcept parseInformaticsConcept(
       .split(RegExp(r'\r?\n'));
   final heading = lines.indexWhere((l) => l.trimLeft().startsWith('##'));
   final limit = heading < 0 ? lines.length : heading;
-  final subject = RegExp(r'^\s*@(교과|과목)\s*[:：]?\s*정보\s*$');
+  final subject = RegExp(
+    r'^\s*@(교과|과목)\s*[:：]?\s*' + RegExp.escape(course.label) + r'\s*$',
+  );
   final subjects = <int>[
     for (var i = 0; i < limit; i++)
       if (subject.hasMatch(lines[i])) i,
   ];
   if (subjects.length != 1) {
-    throw const FormatException('개념 머리말에 @교과 정보가 한 줄 필요해요.');
+    throw FormatException('개념 머리말에 @교과 ${course.label}가 한 줄 필요해요.');
   }
-  final unitPattern = RegExp(r'^\s*@unit\s+(INF-\d{2})\s*$');
+  final unitPattern = RegExp(r'^\s*@unit\s+(\S+)\s*$');
   final units = <String>[
     for (final line in lines.take(limit))
       if (unitPattern.firstMatch(line) case final m?) m[1]!,
   ];
-  if (units.length != 1) {
-    throw const FormatException('개념 머리말에 @unit INF-XX가 한 줄 필요해요.');
+  if (units.length != 1 || !course.unitPattern.hasMatch(units.single)) {
+    throw FormatException('개념 머리말에 @unit ${course.unitPrefix}-XX가 한 줄 필요해요.');
   }
 
   // The legacy visual/dialogue syntax is shared, but its converter is

@@ -143,7 +143,7 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
-  testWidgets('소단원 총괄평가는 모든 유형을 통과해야 열리고, 기존 진도 키는 그대로다', (tester) async {
+  testWidgets('소단원 총괄평가는 마지막 유형이 미통과여도 바로 열린다', (tester) async {
     await _setSize(tester, _landscape);
     final unit = ElemCourses.forGrade(1)!.units.firstWhere((u) => u.id == 'g1-addsub1');
     final tree = unit.trees.first;
@@ -159,25 +159,11 @@ void main() {
     await tester.pumpAndSettle();
     final finalBtn = find.byKey(ValueKey('elem-final-${tree.id}'));
     expect(finalBtn, findsOneWidget);
-    expect(find.textContaining('유형을 모두 통과하면 열려요'), findsOneWidget);
-    // 잠겨 있으면 확인 창이 먼저 나온다.
+    expect(find.textContaining('유형을 모두 통과하면 열려요'), findsNothing);
+    expect(store.passed(tree.stages.last.id), isFalse);
     await tester.ensureVisible(finalBtn);
     await tester.pumpAndSettle();
     await tester.tap(finalBtn);
-    await tester.pumpAndSettle();
-    expect(find.byKey(const ValueKey('elem-lock-cancel')), findsOneWidget);
-    await tester.tap(find.byKey(const ValueKey('elem-lock-cancel')));
-    await tester.pumpAndSettle();
-    await tester.tap(find.byKey(const ValueKey('elem-unit-sheet-close')));
-    await tester.pumpAndSettle();
-    // 마지막 유형까지 통과하면 열린다(이미 통과한 진도는 그대로 인정).
-    await store.saveRun(tree.stages.last.id, passed: true, correct: 9, averageSeconds: 1);
-    await tester.tap(node);
-    await tester.pumpAndSettle();
-    expect(find.textContaining('90% 이상 맞히면 통과'), findsWidgets);
-    await tester.ensureVisible(find.byKey(ValueKey('elem-final-${tree.id}')));
-    await tester.pumpAndSettle();
-    await tester.tap(find.byKey(ValueKey('elem-final-${tree.id}')));
     await tester.pumpAndSettle();
     expect(find.byKey(const ValueKey('elem-lock-cancel')), findsNothing);
     expect(find.textContaining('1 / '), findsOneWidget);

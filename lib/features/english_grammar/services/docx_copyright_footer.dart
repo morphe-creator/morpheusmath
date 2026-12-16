@@ -1,13 +1,15 @@
 import 'dart:convert';
 
 import 'package:archive/archive.dart';
+import 'package:morpheusmath/core/docx/morphe_closing_notice.dart';
 import 'package:morpheusmath/features/english/services/english_docx_builder.dart';
 
 /// 기존 docx 본문은 그대로 두고 바닥글에 저작권만 넣는다.
 class DocxCopyrightFooter {
   DocxCopyrightFooter._();
 
-  static const line = '© 모페스쿨 / morpheschool · 문법학습소';
+  static const line =
+      '${MorpheClosingNotice.shortFooter} / morpheschool · 문법학습소';
 
   static List<int> stamp(List<int> docxBytes, {String text = line}) {
     final archive = ZipDecoder().decodeBytes(docxBytes);
@@ -60,7 +62,10 @@ class DocxCopyrightFooter {
         '<w:sectPr><w:footerReference w:type="default" r:id="$rid"/>',
       );
     }
-    document = _appendBodyCopyright(document, text);
+    document = _appendBodyCopyright(
+      document,
+      MorpheClosingNotice.englishGrammar().blockText,
+    );
 
     var footerXml = _utf8Of(files[footerPart]);
     footerXml = _ensureCopyrightParagraph(footerXml, text);

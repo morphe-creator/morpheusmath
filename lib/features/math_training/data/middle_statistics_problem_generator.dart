@@ -250,9 +250,10 @@ class MiddleStatisticsProblemGenerator {
             '$lo 이상 $hi 미만의 도수는?',
         answer: '${frequencies[targetIndex]}',
         explanation:
-            '【히스토그램】 막대 높이(■ 개수)가 도수입니다.\n'
-            '$lo 이상 $hi 미만의 ■가 ${frequencies[targetIndex]}개이므로 '
-            '도수는 ${frequencies[targetIndex]}입니다.',
+            '【그래프 읽기】 히스토그램에서 직사각형의 가로 너비는 계급의 크기이고, '
+            '세로 높이(■의 개수)가 그 계급의 도수입니다.\n'
+            '【계산】 $lo 이상 $hi 미만 구간의 ■를 세면 ${frequencies[targetIndex]}개입니다.\n'
+            '【확인】 따라서 이 계급의 도수는 ${frequencies[targetIndex]}입니다.',
       );
     }
     final maxIdx = _onlyMaxIndex(frequencies);
@@ -263,9 +264,11 @@ class MiddleStatisticsProblemGenerator {
           '도수가 가장 큰 구간의 시작값(왼쪽 끝)은?',
       answer: '$lo',
       explanation:
-          '【가장 높은 막대】 ■가 가장 많은 구간이 '
-          '도수가 가장 큰 계급입니다.\n'
-          '$lo 이상 ${lo + width} 미만의 도수는 ${frequencies[maxIdx]}입니다.',
+          '【그래프 읽기】 도수가 가장 큰 계급은 막대(■)가 가장 높은 구간입니다. '
+          '그 막대의 왼쪽 끝이 계급의 시작값입니다.\n'
+          '【계산】 각 계급의 도수는 ${frequencies.join(', ')}이고, 그중 가장 큰 값은 ${frequencies[maxIdx]}입니다. '
+          '이 막대가 놓인 구간은 $lo 이상 ${lo + width} 미만입니다.\n'
+          '【확인】 도수가 가장 큰 구간의 시작값(왼쪽 끝)은 $lo입니다.',
     );
   }
 
@@ -896,8 +899,9 @@ class MiddleStatisticsProblemGenerator {
           options: ['도수분포다각형', '줄기와 잎 그림', '산점도', '상대도수'],
           correctIndex: 0,
           explanation:
-              '【도수분포다각형】 히스토그램 막대 위 중점을 선으로 이은 그림입니다.\n'
-              '양 끝은 도수가 0인 점을 붙여 닫습니다.',
+              '【뜻】 히스토그램의 각 직사각형 윗변의 중점(가로 위치는 계급값, 세로는 도수)을 잡아 선분으로 이은 그래프를 도수분포다각형이라고 합니다.\n'
+              '【적용】 보기 가운데 이 뜻에 맞는 이름은 도수분포다각형입니다. 양 끝에는 도수가 0인 점을 붙여 가로축까지 닫습니다.\n'
+              '【확인】 정답은 도수분포다각형입니다.',
           hint: '히스토그램을 선으로 옮긴 그림입니다.',
         );
       case 1:
@@ -906,8 +910,10 @@ class MiddleStatisticsProblemGenerator {
           options: ['0', '1', '계급의 폭', '전체 도수'],
           correctIndex: 0,
           explanation:
-              '【양 끝】 다각형이 가로축에서 시작해서 가로축으로 돌아가게\n'
-              '도수가 0인 점을 양 끝에 붙입니다.',
+              '【뜻】 도수분포다각형은 히스토그램 직사각형 윗변의 중점을 이은 뒤, '
+              '그래프가 가로축에서 시작해 가로축으로 돌아가도록 양 끝을 닫습니다.\n'
+              '【적용】 닫을 때 양 끝에 두는 점은 앞뒤 계급의 계급값 자리에 찍고, 그 점의 도수는 0입니다.\n'
+              '【확인】 따라서 양 끝 점의 도수는 0입니다.',
           hint: '막대 그래프를 닫힌 선으로 만듭니다.',
         );
       case 2:
@@ -916,8 +922,10 @@ class MiddleStatisticsProblemGenerator {
           options: ['계급값', '도수', '상대도수', '잎'],
           correctIndex: 0,
           explanation:
-              '【계급값】 가로축은 각 계급의 한가운데 값, 곧 계급값입니다.\n'
-              '세로는 그 계급의 도수입니다.',
+              '【뜻】 계급값은 계급의 양 끝 값을 더해 2로 나눈 한가운데 값입니다. '
+              '도수분포다각형의 점은 (계급값, 도수)에 찍습니다.\n'
+              '【적용】 따라서 가로축에 적는 값은 계급값이고, 세로축에는 그 계급의 도수를 적습니다.\n'
+              '【확인】 정답은 계급값입니다.',
           hint: '계급의 한가운데 값입니다.',
         );
       case 3:
@@ -926,8 +934,10 @@ class MiddleStatisticsProblemGenerator {
           options: ['상대도수 그래프', '줄기와 잎 그림', '산점도', '히스토그램'],
           correctIndex: 0,
           explanation:
-              '【상대도수】 세로만 도수에서 상대도수로 바꾼 그림입니다.\n'
-              '인원이 다른 집단도 모양으로 비교할 수 있습니다.',
+              '【뜻】 상대도수는 그 계급의 도수 ÷ 도수의 총합입니다. '
+              '도수분포다각형의 세로축만 도수에서 상대도수로 바꾸면 상대도수 그래프가 됩니다.\n'
+              '【적용】 가로축은 그대로 계급값이고, 세로만 비율이 되므로 인원이 다른 집단도 모양으로 비교할 수 있습니다.\n'
+              '【확인】 정답은 상대도수 그래프입니다.',
           hint: '세로가 비율입니다.',
         );
       default:
@@ -951,8 +961,10 @@ class MiddleStatisticsProblemGenerator {
               '도수가 가장 큰 계급값은?',
           answer: '${values[maxI]}',
           explanation:
-              '【계급값】 가로의 수는 계급의 한가운데 값입니다.\n'
-              '도수 ${freqs[maxI]}가 가장 크므로 계급값은 ${values[maxI]}입니다.',
+              '【그래프 읽기】 주어진 수는 도수분포다각형의 점입니다. '
+              '가로는 계급값(계급의 한가운데), 세로는 그 계급의 도수입니다.\n'
+              '【계산】 각 점의 도수는 ${freqs.join(', ')}이고, 그중 가장 큰 도수는 ${freqs[maxI]}입니다.\n'
+              '【확인】 도수가 가장 큰 점의 계급값은 ${values[maxI]}입니다.',
           hint: '세로는 도수, 가로는 계급값입니다.',
         );
     }

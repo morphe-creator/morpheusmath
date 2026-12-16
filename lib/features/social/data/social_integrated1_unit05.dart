@@ -1159,7 +1159,7 @@ final socialIntegrated1Unit05 = SocialIntegratedUnit(
         '경제적 편익이 생태계보다 언제나 우선한다고 본다.',
         '모든 인간 활동을 즉시 중단해야 한다고 본다.',
       ],
-      answerIndex: 0,
+      answerIndex: 2,
       explanation: '생태 중심주의는 생태계 전체와 자연의 고유한 가치를 중시한다.',
     ),
     SocialQuestion(
@@ -1244,7 +1244,7 @@ final socialIntegrated1Unit05 = SocialIntegratedUnit(
         '새의 휴식 공간은 인간에게 직접 수입을 주지 않으므로 고려할 필요가 없다.',
         '산책로 확장은 자연환경과 관계없는 문제이다.',
       ],
-      answerIndex: 0,
+      answerIndex: 2,
       explanation: '이용 필요와 생태 영향을 함께 확인할 수 있다.',
     ),
     SocialQuestion(
@@ -1272,7 +1272,7 @@ final socialIntegrated1Unit05 = SocialIntegratedUnit(
         '조명을 설치하면 생태계 영향은 없다고 본다.',
         '사람이 이용하는 장소이므로 다른 생물의 생활은 조사하지 않는다.',
       ],
-      answerIndex: 1,
+      answerIndex: 2,
       explanation: '조명의 조건을 조정하면서 안전과 생태 영향을 함께 살펴본다.',
     ),
     SocialQuestion(

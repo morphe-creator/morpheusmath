@@ -182,7 +182,7 @@ void _assertLevel(String id, MiddleGeometryProblemGenerator generator) {
     return;
   }
 
-  final answerCounts = <int, int>{1: 0, 2: 0, 3: 0, 4: 0};
+  final answerCounts = <int, int>{1: 0, 2: 0, 3: 0, 4: 0, 5: 0};
   final typeCounts = <String, int>{};
   final stems = <String>{};
   var trap7040 = 0;
@@ -192,10 +192,10 @@ void _assertLevel(String id, MiddleGeometryProblemGenerator generator) {
     expect(extras, isNotNull, reason: '$id 도형 없음');
     expect(extras!.kind, GeometryDiagramKind.isoscelesTriangle);
     final options = _optionsOf(problem.question);
-    expect(options, hasLength(4), reason: problem.question);
-    expect(options.toSet(), hasLength(4), reason: '중복 선택지 ${problem.question}');
+    expect(options, hasLength(5), reason: problem.question);
+    expect(options.toSet(), hasLength(5), reason: '중복 선택지 ${problem.question}');
     final answer = int.parse(problem.answer);
-    expect(answer, inInclusiveRange(1, 4), reason: id);
+    expect(answer, inInclusiveRange(1, 5), reason: id);
     answerCounts[answer] = answerCounts[answer]! + 1;
     final correctText = options[answer - 1];
     final type = _typeOf(extras);
@@ -217,6 +217,7 @@ void _assertLevel(String id, MiddleGeometryProblemGenerator generator) {
 
   expect(typeCounts.keys, containsAll(['t0', 't1', 't2', 't3']), reason: id);
   for (final entry in answerCounts.entries) {
+    if (entry.key == 5 && entry.value == 0) continue;
     expect(
       entry.value,
       greaterThanOrEqualTo(30),

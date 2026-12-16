@@ -44,12 +44,12 @@ Future<void> _pump(WidgetTester tester, Map<String, Object> values) async {
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
-  testWidgets('영문법 트리 이용권이 없으면 순서대로만 열리고 잠긴 단원이 있다', (tester) async {
+  testWidgets('영문법 학습 자유이용권이 없으면 순서대로만 열리고 잠긴 단원이 있다', (tester) async {
     await _pump(tester, {});
     expect(find.byIcon(Icons.lock_rounded), findsWidgets);
   });
 
-  testWidgets('영문법 트리 이용권이 있으면 이 트리의 모든 단원이 열린다', (tester) async {
+  testWidgets('영문법 학습 자유이용권이 있으면 이 트리의 모든 단원이 열린다', (tester) async {
     await _pump(tester, {StorageKeys.englishGrammarCoreTreeOwned: true});
     expect(find.byIcon(Icons.lock_rounded), findsNothing);
   });

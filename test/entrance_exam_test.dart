@@ -89,13 +89,22 @@ void main() {
       expect(entranceBandFor(LearnerGradeChoice.h1), EntranceBand.high);
     });
 
-    test('역사는 초등에서 숨김, 사회·과학은 준비 중', () {
+    test('역사는 초등에서 숨김, 사회는 초3부터, 과학은 초1부터', () {
       expect(EntranceSubject.history.isVisibleFor(EntranceBand.upperElementary), isFalse);
       expect(EntranceSubject.history.isAvailableFor(EntranceBand.middle), isTrue);
       expect(entranceSpecFor(EntranceSubject.history, EntranceBand.earlyElementary), isNull);
       for (final band in EntranceBand.values) {
-        expect(entranceSpecFor(EntranceSubject.social, band), isNull);
-        expect(entranceSpecFor(EntranceSubject.science, band), isNull);
+        // 초3 이상은 개정 교과의 검증된 사회 범위를 연다.
+        expect(
+          entranceSpecFor(EntranceSubject.social, band) != null,
+          band != EntranceBand.earlyElementary,
+        );
+        expect(EntranceSubject.social.isAvailableFor(band), band != EntranceBand.earlyElementary);
+        // 초1–2 기초 생활과학과 초3 이상 교과 과학.
+        expect(
+          entranceSpecFor(EntranceSubject.science, band) != null,
+          isTrue,
+        );
         expect(EntranceSubject.science.isVisibleFor(band), isTrue);
       }
     });
@@ -194,7 +203,12 @@ void main() {
       expect(st.withLetterRead(EntranceSubject.math).unreadLetters, isEmpty);
       expect(
         st.pendingDiagnosisSubjects(EntranceBand.middle),
-        [EntranceSubject.korean, EntranceSubject.english],
+        [
+          EntranceSubject.korean,
+          EntranceSubject.english,
+          EntranceSubject.social,
+          EntranceSubject.science,
+        ],
       );
     });
 

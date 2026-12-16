@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "mode": "append_after_development_review",
+  "existingCandidateCount": 181,
+  "candidateCountAfterMerge": 185,
+  "before": {
+    "EARTH22-01": 9,
+    "EARTH22-14": 9
+  },
+  "after": {
+    "EARTH22-01": 11,
+    "EARTH22-14": 11
+  },
+  "replaceExisting": false,
+  "runtimeVerified": false,
+  "records": [
+    {
+      "id": "earth22-general:EARTH22-01:DUEL-O01",
+      "sourceId": "DUEL-O01",
+      "sourceUnitId": "EARTH22-01",
+      "routeKey": "earth22-general:EARTH22-01",
+      "phase": "ox",
+      "sourceCard": null,
+      "standaloneCandidate": true,
+      "level": "핵심학습",
+      "prompt": "염분이 같은 두 바닷물이 같은 기압에서 공기와 충분히 접촉해 산소가 더 이상 늘거나 줄지 않는 상태라면, 10 °C인 바닷물에 20 °C인 바닷물보다 산소가 더 많이 녹아요.",
+      "choices": [
+        "O",
+        "X"
+      ],
+      "isTrue": true,
+      "correctIndex": 0,
+      "wrongPhrase": null,
+      "correction": null,
+      "explanation": "기체가 녹을 수 있는 양은 수온이 낮을수록 커져요. 염분과 기압을 같게 하고 공기와 산소를 주고받는 상태가 안정된 경우의 비교예요. 실제 바다에서는 광합성·호흡·해류가 산소량을 바꿀 수 있어요."
+    },
+    {
+      "id": "earth22-general:EARTH22-01:DUEL-X02",
+      "sourceId": "DUEL-X02",
+      "sourceUnitId": "EARTH22-01",
+      "routeKey": "earth22-general:EARTH22-01",
+      "phase": "ox",
+      "sourceCard": null,
+      "standaloneCandidate": true,
+      "level": "핵심학습",
+      "prompt": "바닷물 1 kg에 녹은 염류가 35 g이라면, 그 바닷물 전체 질량에서 염류가 차지하는 비율은 35%예요.",
+      "choices": [
+        "O",
+        "X"
+      ],
+      "isTrue": false,
+      "correctIndex": 1,
+      "wrongPhrase": "35%",
+      "correction": "3.5%",
+      "explanation": "1 kg은 1000 g이라서, 염류가 차지하는 비율은 35÷1000=0.035, 즉 3.5%예요. 염류 35 g은 바닷물의 전체 질량 1 kg에 포함된 양이에요."
+    },
+    {
+      "id": "earth22-general:EARTH22-14:DUEL-O01",
+      "sourceId": "DUEL-O01",
+      "sourceUnitId": "EARTH22-14",
+      "routeKey": "earth22-general:EARTH22-14",
+      "phase": "ox",
+      "sourceCard": null,
+      "standaloneCandidate": true,
+      "level": "핵심학습",
+      "prompt": "주변에서 새 물질을 공급받지 않는 보통의 백색 왜성은 남아 있던 열을 빛으로 내보내면서 시간이 지나면 식어요.",
+      "choices": [
+        "O",
+        "X"
+      ],
+      "isTrue": true,
+      "correctIndex": 0,
+      "wrongPhrase": null,
+      "correction": null,
+      "explanation": "백색 왜성이 빛난다고 중심에서 수소 핵융합을 한다는 뜻은 아니에요. 태어날 때 남아 있던 열에너지를 잃으며 시간이 지나면 식고 대체로 어두워져요."
+    },
+    {
+      "id": "earth22-general:EARTH22-14:DUEL-X02",
+      "sourceId": "DUEL-X02",
+      "sourceUnitId": "EARTH22-14",
+      "routeKey": "earth22-general:EARTH22-14",
+      "phase": "ox",
+      "sourceCard": null,
+      "standaloneCandidate": true,
+      "level": "핵심학습",
+      "prompt": "원시별은 중심에서 안정적인 수소 핵융합을 시작하기 전에는 빛을 내지 못해요.",
+      "choices": [
+        "O",
+        "X"
+      ],
+      "isTrue": false,
+      "correctIndex": 1,
+      "wrongPhrase": "빛을 내지 못해요",
+      "correction": "물질이 중력으로 모이고 수축하며 생긴 에너지로도 빛을 낼 수 있어요.",
+      "explanation": "원시별은 중력으로 물질이 모이고 수축하는 과정에서 나오는 에너지로 빛을 낼 수 있어요. 중심의 안정적인 수소 핵융합이 시작되는 때는 주계열의 시작을 구분하는 기준이지, 처음 빛나는 순간이 아니에요."
+    }
+  ]
+}

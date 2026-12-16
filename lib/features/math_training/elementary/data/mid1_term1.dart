@@ -79,6 +79,44 @@ int midPow(int a, int n) {
 
 int midSign(Random r) => r.nextBool() ? 1 : -1;
 
+/// 서로 다른 정수 4~5개를 배열하거나 n번째로 큰 수를 찾는 대소 비교 문항.
+ElemProblem _integerOrderOrRank(Random r) {
+  final values = <int>{};
+  while (values.length < (r.nextBool() ? 4 : 5)) {
+    values.add(rnd(r, -15, 15));
+  }
+  final listed = values.toList()..shuffle(r);
+  final sorted = [...listed]..sort();
+  if (r.nextBool()) {
+    final ascending = r.nextBool();
+    final ordered = ascending ? sorted : sorted.reversed.toList();
+    final answer = ordered.map(midMn).join(' → ');
+    final wrongs = <String>{};
+    while (wrongs.length < 3) {
+      final candidate = [...listed]..shuffle(r);
+      final text = candidate.map(midMn).join(' → ');
+      if (text != answer) wrongs.add(text);
+    }
+    final choices = [answer, ...wrongs]..shuffle(r);
+    return ElemProblem(
+      prompt: '다음 수를 ${ascending ? '작은' : '큰'} 수부터 차례대로 나열한 것은?\n${listed.map(midMn).join(', ')}',
+      answer: answer,
+      choices: choices,
+      explanation: '수직선에서 오른쪽에 있을수록 커요. ${ordered.map(midMn).join(ascending ? ' < ' : ' > ')}',
+    );
+  }
+  final descending = sorted.reversed.toList();
+  final rank = r.nextBool() ? 2 : 3;
+  final answer = midMn(descending[rank - 1]);
+  final choices = listed.map(midMn).toList()..shuffle(r);
+  return ElemProblem(
+    prompt: '${listed.map(midMn).join(', ')} 중에서 $rank번째로 큰 수는?',
+    answer: answer,
+    choices: choices,
+    explanation: '큰 수부터 ${descending.map(midMn).join(' > ')}이므로 $rank번째 수는 $answer입니다.',
+  );
+}
+
 
 /// 기약분수 (분모는 양수).
 (int, int) midSimp(int n, int d) {
@@ -165,7 +203,7 @@ final ElemTree _m1Prime1 = manuscriptTree(
         while (b == a) {
           b = _compositesPool[r.nextInt(_compositesPool.length)];
         }
-        return choiceQ(r, '다음 중 소수인 것은?', '$p', ['$a', '$b'],
+        return midChoiceQ(r, '다음 중 소수인 것은?', '$p', ['$a', '$b'],
             '$p의 약수는 1과 $p뿐이에요. ${_compNote(a)}, ${_compNote(b)}처럼 다른 약수가 있으면 합성수예요.');
       }
       if (i % 5 == 1) {
@@ -209,7 +247,7 @@ final ElemTree _m1Prime2 = manuscriptTree(
         default:
           final a = rnd(r, 1, 4), b = rnd(r, 1, 3);
           final n = midPow(2, a) * midPow(3, b);
-          return choiceQ(r, '$n을 소인수분해한 것은?', _fac(n),
+          return midChoiceQ(r, '$n을 소인수분해한 것은?', _fac(n),
               ['${_pw(2, a + 1)} × ${_pw(3, b)}', '${_pw(2, a)} × ${_pw(3, b + 1)}'], '$n = ${_fac(n)}');
       }
     }),
@@ -355,13 +393,7 @@ final ElemTree _m1Int1 = manuscriptTree(
           final n = rnd(r, 1, 15) * midSign(r);
           return intQ('${midMn(n)}의 절댓값은?', n.abs(), '${midMn(n)}은 0에서 ${n.abs()}칸 떨어져 있어요.');
         case 1:
-          final a = rnd(r, -9, 9);
-          var b = rnd(r, -9, 9);
-          while (b == a) {
-            b = rnd(r, -9, 9);
-          }
-          return choiceQ(r, '${waGwa(midMn(a))} ${midMn(b)} 중 더 큰 수는?', midMn(max(a, b)), [midMn(min(a, b))],
-              '수직선에서 오른쪽에 있는 수가 더 커요.', count: 2);
+          return _integerOrderOrRank(r);
         case 2:
           final a = rnd(r, -9, 9);
           var b = rnd(r, -9, 9);

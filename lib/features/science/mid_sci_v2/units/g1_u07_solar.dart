@@ -163,16 +163,16 @@ final g1u07 = UnitSpec(
       talks: [
         DataTalk(
           lead: '그래프는 해마다 관측한 흑점 수예요. 흑점 수는 늘었다 줄었다를 **주기적으로** 반복해요. 꼭대기(극대)를 찾아봐요.',
-          materials: [_spotGraph(4, 10, 140)],
+          materials: [_spotGraph(3, 11, 140)],
           ask: '흑점 수가 극대인 때와 다음 극대 사이는 몇 년일까요?',
-          choices: const ['5년', '10년', '20년'],
+          choices: const ['5년', '약 11년', '30년'],
           correct: 1,
-          hints: const {0: '5년은 극대에서 극소까지예요.', 2: '20년은 극대 세 번에 걸친 간격이에요.'},
-          explain: '4년 → 14년 → 24년, 극대가 **10년마다** 돌아와요. 실제 태양은 평균 약 11년 주기예요.',
+          hints: const {0: '5년은 극대에서 극소까지에 가까워요.', 2: '30년은 그래프 전체 구간에 가깝고, 극대와 극대 사이가 아니에요.'},
+          explain: '3년 → 14년 → 25년, 극대가 **약 11년마다** 돌아와요. 실제 태양의 흑점 주기는 약 9~14년이며, 평균 약 11년이에요.',
         ),
         DataTalk(
           lead: '흑점이 많은 때는 **태양 활동이 활발**한 시기예요. 이때 태양에서 나오는 입자가 지구에 많이 도달해요.',
-          materials: [_spotGraph(4, 10, 140, mark: true)],
+          materials: [_spotGraph(3, 11, 140, mark: true)],
           ask: '흑점 수가 많을 때 지구에서 늘어나는 현상은?',
           choices: const ['오로라', '일식', '월식'],
           correct: 0,
@@ -183,8 +183,8 @@ final g1u07 = UnitSpec(
       ],
       rule: VariantRule(
         typeLabel: '자료 해석 · 그래프',
-        params: const [ParamRange('p1', [2, 4]), ParamRange('per', [10, 12]), ParamRange('hs', [120, 140]), ParamRange('k', [0, 1])],
-        defaults: const {'p1': 2, 'per': 12, 'hs': 140, 'k': 0},
+        params: const [ParamRange('p1', [2, 4]), ParamRange('per', [11, 13]), ParamRange('hs', [120, 140]), ParamRange('k', [0, 1])],
+        defaults: const {'p1': 2, 'per': 11, 'hs': 140, 'k': 0},
         valid: (p) => true,
         build: (p) {
           final p1 = p['p1']!, per = p['per']!, hs = p['hs']!, k = p['k']!;

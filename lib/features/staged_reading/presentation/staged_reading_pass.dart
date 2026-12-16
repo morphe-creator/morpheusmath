@@ -1,5 +1,9 @@
 import 'package:flutter/material.dart';
+import 'package:morpheusmath/core/learning_pass/learning_pass_sheet.dart' show showLearningPassConfirmation;
+import 'package:morpheusmath/features/social/presentation/social_study_chrome.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:morpheusmath/core/widgets/star_shortage_sheet.dart';
+import 'package:morpheusmath/features/social/data/cloud_sync_service.dart';
 import 'package:morpheusmath/core/constants/star_economy.dart';
 import 'package:morpheusmath/features/nonfiction/data/nonfiction_labels.dart';
 import 'package:morpheusmath/core/services/settings_repository.dart';
@@ -23,30 +27,38 @@ Future<bool> stagedReadingBuyPass(WidgetRef ref, BuildContext context) async {
   }
   const cost = StarEconomy.nonfictionTreePassRedCost;
   final red = ref.read(gamificationRepositoryProvider).redStars;
-  final ok = await showDialog<bool>(
-    context: context,
-    builder: (context) => AlertDialog(
-      title: const Text(NonfictionLabels.treePass),
-      content: Text(
-        '${NonfictionLabels.treePassOffer(cost)}\n'
+  final ok = await showLearningPassConfirmation(
+    context,
+    title: NonfictionLabels.treePass,
+    details: '${NonfictionLabels.treePassOffer(cost)}\n'
         '지금 가진 만능별: $red개',
-      ),
-      actions: [
-        TextButton(
-          onPressed: () => Navigator.pop(context, false),
-          child: const Text('닫기'),
-        ),
-        FilledButton(
-          onPressed: () => Navigator.pop(context, true),
-          child: const Text('열기'),
-        ),
-      ],
-    ),
+    confirmLabel: '열기',
+    paper: SocialStudyChrome.paperCard,
+    ink: SocialStudyChrome.ink,
+    accent: SocialStudyChrome.seal,
+    line: SocialStudyChrome.line,
   );
   if (ok != true || !context.mounted) return false;
+  CloudSyncService? sync;
+  try {
+    sync = ref.read(cloudSyncServiceProvider);
+  } catch (_) {
+    sync = null;
+  }
+  if (ref.read(gamificationRepositoryProvider).redStars < cost) {
+    final filled = await showStarShortageSheet(
+      context: context,
+      ref: ref,
+      kind: StarKind.red,
+      needed: cost,
+    );
+    if (!filled || !context.mounted) return false;
+  }
   final bought = await ref
       .read(lessonMasteryStoreProvider)
       .purchaseNonfictionTree(ref.read(gamificationRepositoryProvider));
+  // 철학 단계별 독해도 비문학 학습 자유이용권을 같이 쓴다. 계정에 바로 올린다.
+  if (bought) sync?.pushTreePasses().ignore();
   ref.invalidate(gamificationRepositoryProvider);
   ref.invalidate(lessonMasteryStoreProvider);
   if (!context.mounted) return bought;

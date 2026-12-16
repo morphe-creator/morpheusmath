@@ -34,6 +34,7 @@ import 'package:morpheusmath/features/english/domain/analysis_data_utils.dart';
 import 'package:morpheusmath/features/english/domain/english_ai_json_utils.dart';
 import 'package:morpheusmath/features/english/domain/analysis_difficulty.dart';
 import 'package:morpheusmath/features/english/domain/english_models.dart';
+import 'package:morpheusmath/features/english/domain/english_passage_content_filter.dart';
 import 'package:morpheusmath/features/english/domain/english_option_translation_utils.dart';
 import 'package:morpheusmath/features/english/domain/translation_provider.dart';
 import 'package:morpheusmath/features/english/domain/insertion_quiz_utils.dart';
@@ -115,9 +116,18 @@ class _EnglishPassageProductionScreenState
 
   /// 문제 생산용 앞 15문장. 분석·번역·이어붙이기는 [_sentences] 전체.
   List<String> get _productionSentences =>
-      PassageAppendUtils.productionSentences(_sentences);
+      PassageAppendUtils.productionSentences(
+        EnglishPassageContentFilter.cleanSentences(_sentences),
+      );
 
-  String get _productionText => PassageAppendUtils.productionText(_sentences);
+  String get _productionText =>
+      PassageAppendUtils.textFromSentences(_productionSentences);
+
+  List<String> get _aiPassageSentences =>
+      EnglishPassageContentFilter.cleanSentences(_sentences);
+
+  String get _aiPassageText =>
+      PassageAppendUtils.textFromSentences(_aiPassageSentences);
 
   List<String> get _productionTranslations {
     final n = _productionSentences.length;
@@ -129,7 +139,7 @@ class _EnglishPassageProductionScreenState
   }
 
   EnglishPassage get _productionPassage => _passage.copyWith(
-    text: PassageAppendUtils.productionText(_sentences),
+    text: PassageAppendUtils.productionText(_productionSentences),
     koreanTranslations: _productionTranslations,
   );
 
@@ -932,8 +942,8 @@ class _EnglishPassageProductionScreenState
     await Navigator.of(context).push<bool>(
       MaterialPageRoute(
         builder: (_) => EnglishPassageAnalysisScreen(
-          passage: _passage,
-          sentences: _sentences,
+          passage: _passage.copyWith(text: _aiPassageText),
+          sentences: _aiPassageSentences,
           koreanTranslations: _koreanTranslations,
           translationProvider: _effectiveTranslationProvider,
           analysisDifficulty: _analysisDifficulty,
@@ -1081,23 +1091,15 @@ class _EnglishPassageProductionScreenState
       return;
     }
 
-    if (!await WalletStarGate.spendForExam(
-      context: context,
-      ref: ref,
-      actionLabel: l10n.retryWrongOnly,
-    )) {
-      return;
-    }
-
     await Navigator.of(context).push(
       MaterialPageRoute(
         builder: (_) => EnglishAIQuestionScreen(
           title: l10n.retryWrongOnly,
+          reviewingEnglishWrongs: true,
           passage: _productionPassage,
           questions: questions,
           questionType: 'practical_exam',
           trackWrongAnswers: true,
-          examStarCharged: true,
         ),
       ),
     );
@@ -2900,9 +2902,7 @@ $fullText
               ),
               if (EnglishProblemSetExporter.availableProblemSets(
                 banks,
-                sentences: _productionSentences.isNotEmpty
-                    ? _productionSentences
-                    : _passage.sentences,
+                sentences: _productionSentences,
               ).isNotEmpty)
                 FilledButton.icon(
                   onPressed: () {
@@ -3542,9 +3542,7 @@ ${current.take(6).map((e) => '- ${e['target']}').join('\n')}
     final banks = Map<String, dynamic>.from(_passage.aiProblemBanks ?? {});
     final available = EnglishProblemSetExporter.availableProblemSets(
       banks,
-      sentences: _productionSentences.isNotEmpty
-          ? _productionSentences
-          : _passage.sentences,
+      sentences: _productionSentences,
     );
     if (available.isEmpty) {
       ScaffoldMessenger.of(context).showSnackBar(
@@ -4166,12 +4164,12 @@ ${current.take(6).map((e) => '- ${e['target']}').join('\n')}
   Widget _buildProductionActionButtons(AppLocalizations l10n) {
     final hasWordExport = EnglishProblemSetExporter.availableProblemSets(
       _passage.aiProblemBanks,
-      sentences: _productionSentences.isNotEmpty
-          ? _productionSentences
-          : _passage.sentences,
+      sentences: _productionSentences,
     ).isNotEmpty;
     final problemButton = EnglishResponsiveOutlinedButton(
-      onPressed: _confirmAndShowProblemTypeDialog,
+      onPressed: _productionSentences.isEmpty
+          ? null
+          : _confirmAndShowProblemTypeDialog,
       icon: _hasAnyAiProblemDb
           ? Icons.check_circle_outline
           : Icons.radio_button_unchecked,
@@ -4181,7 +4179,7 @@ ${current.take(6).map((e) => '- ${e['target']}').join('\n')}
       style: _aiDbButtonStyle(context, _hasAnyAiProblemDb),
     );
     final analysisButton = EnglishResponsiveOutlinedButton(
-      onPressed: _sentences.isEmpty ? null : _handleAnalysisButton,
+      onPressed: _aiPassageSentences.isEmpty ? null : _handleAnalysisButton,
       icon: _hasAnalysisDb
           ? Icons.check_circle_outline
           : Icons.radio_button_unchecked,
@@ -4229,6 +4227,64 @@ ${current.take(6).map((e) => '- ${e['target']}').join('\n')}
           ],
         );
       },
+    );
+  }
+
+  Future<void> _showOriginalQuestionAndSolution() async {
+    if (!_passage.hasExtractionSolution) return;
+    await showDialog<void>(
+      context: context,
+      builder: (ctx) => CosmicDialogShell(
+        title: '사진 속 원문 문제·풀이',
+        accentColor: Colors.amberAccent,
+        maxWidth: 620,
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(maxHeight: 460),
+          child: SingleChildScrollView(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                if (_passage.extractionAnswer?.trim().isNotEmpty ?? false) ...[
+                  const Text(
+                    '정답',
+                    style: TextStyle(
+                      color: Colors.amberAccent,
+                      fontWeight: FontWeight.bold,
+                    ),
+                  ),
+                  const SizedBox(height: 6),
+                  SelectableText(
+                    _passage.extractionAnswer!.trim(),
+                    style: const TextStyle(color: Colors.white, height: 1.45),
+                  ),
+                  const SizedBox(height: 16),
+                ],
+                if (_passage.extractionExplanation?.trim().isNotEmpty ??
+                    false) ...[
+                  const Text(
+                    '원문 문제와 풀이',
+                    style: TextStyle(
+                      color: Colors.amberAccent,
+                      fontWeight: FontWeight.bold,
+                    ),
+                  ),
+                  const SizedBox(height: 6),
+                  SelectableText(
+                    _passage.extractionExplanation!.trim(),
+                    style: const TextStyle(color: Colors.white70, height: 1.55),
+                  ),
+                ],
+              ],
+            ),
+          ),
+        ),
+        actions: [
+          FilledButton(
+            onPressed: () => Navigator.pop(ctx),
+            child: const Text('닫기'),
+          ),
+        ],
+      ),
     );
   }
 
@@ -4332,6 +4388,18 @@ ${current.take(6).map((e) => '- ${e['target']}').join('\n')}
               SizedBox(height: scaledSpacing(context, 6)),
               // Word 문제지는 이 행(선택 문제 유형 / 분석과 함께) 하나만 유지
               _buildProductionActionButtons(l10n),
+              if (_passage.hasExtractionSolution) ...[
+                SizedBox(height: scaledSpacing(context, 8)),
+                EnglishResponsiveOutlinedButton(
+                  onPressed: _showOriginalQuestionAndSolution,
+                  icon: Icons.fact_check_outlined,
+                  label: '사진 속 원문 문제·풀이',
+                  style: OutlinedButton.styleFrom(
+                    foregroundColor: Colors.amberAccent,
+                    side: const BorderSide(color: Colors.amberAccent),
+                  ),
+                ),
+              ],
               SizedBox(height: scaledSpacing(context, 8)),
               Text(
                 l10n.productionFooterHint,

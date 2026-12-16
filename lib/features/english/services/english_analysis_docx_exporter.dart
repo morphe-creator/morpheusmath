@@ -3,6 +3,7 @@ import 'dart:io';
 import 'package:morpheusmath/features/english/domain/analysis_data_utils.dart';
 import 'package:morpheusmath/features/english/domain/direct_reading_utils.dart';
 import 'package:morpheusmath/features/english/domain/english_models.dart';
+import 'package:morpheusmath/core/docx/morphe_closing_notice.dart';
 import 'package:morpheusmath/features/english/services/english_docx_builder.dart';
 
 /// 지문 개념학습(분석) 데이터를 학습 순서대로 깔끔한 Word 정리본으로 내보낸다.
@@ -156,6 +157,9 @@ class EnglishAnalysisDocxExporter {
 
     final safeName =
         '${title.replaceAll(RegExp(r'[\\/:*?"<>|]'), '_')}_개념학습.docx';
+    doc.writeClosingNotice(
+      MorpheClosingNotice.englishConcept(unitTitle: title),
+    );
     return doc.save(fileName: fileName ?? safeName, directory: directory);
   }
 

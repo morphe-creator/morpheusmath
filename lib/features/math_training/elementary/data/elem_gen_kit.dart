@@ -17,16 +17,192 @@ String plus(int a, int b) => '$a + $b';
 String minus(int a, int b) => '$a $kMinus $b';
 
 /// 정답이 들어간, 겹치지 않는 보기 목록(섞음).
+/// [padComputed] 이면 부족한 칸을 계산 오답으로 채운다(중등 5지선다).
 List<String> choicesWith(Random r, String correct, Iterable<String> others,
-    {int count = 3}) {
+    {int count = 3, bool padComputed = false}) {
   final out = <String>[correct];
+  void add(String o) {
+    if (out.length >= count || o.isEmpty || out.contains(o)) return;
+    if (midChoicesEquivalent(correct, o)) return;
+    if (out.any((e) => e != correct && midChoicesEquivalent(e, o))) return;
+    out.add(o);
+  }
+
   for (final o in others) {
-    if (out.length >= count) break;
-    if (!out.contains(o)) out.add(o);
+    add(o);
+  }
+  if (padComputed && out.length < count && !midIsJudgmentChoice(correct)) {
+    for (final o in midComputedDistractors(correct)) {
+      add(o);
+      if (out.length >= count) break;
+    }
   }
   out.shuffle(r);
   return out;
 }
+
+/// 예/아니요·대소 비교처럼 보기 내용을 지어 넣으면 안 되는 답.
+bool midIsJudgmentChoice(String s) {
+  const words = {
+    '예', '아니요', 'O', 'X', '양수', '음수', '유리수', '무리수', '유한소수', '무한소수',
+    '평행하다', '평행하지 않다', '만들 수 있다', '만들 수 없다', '합동이다', '합동이라고 할 수 없다',
+    '직각삼각형이다', '직각삼각형이 아니다', '평행사변형이다', '평행사변형이라고 할 수 없다',
+    '중앙값', '평균', '1반', '2반', '예각삼각형', '둔각삼각형', '직각삼각형',
+    '양의 상관관계', '음의 상관관계', '상관관계가 없다', '직사각형', '마름모', '정사각형',
+  };
+  final t = s.trim();
+  if (words.contains(t)) return true;
+  if (t.startsWith('∠') && (t.contains('90') || t.contains('직각'))) return true;
+  // 한글만 있고 수식이 없으면 판단형으로 본다.
+  final hasMath = RegExp(r'[0-9π√^={}/⁄+\-−×÷]').hasMatch(t);
+  final onlyWords = RegExp(r'^[가-힣A-Za-z()△□\s·.,?]+$').hasMatch(t);
+  return !hasMath && onlyWords && t.length >= 2;
+}
+
+/// 두 보기가 같은 값이면 true. 해석할 수 없으면 글자가 같을 때만 true.
+bool midChoicesEquivalent(String a, String b) {
+  if (a == b) return true;
+  final x = midParseChoiceValue(a);
+  final y = midParseChoiceValue(b);
+  if (x == null || y == null) return false;
+  return (x - y).abs() < 1e-9;
+}
+
+double? midParseChoiceValue(String raw) {
+  var t = raw.trim().replaceAll('−', '-').replaceAll(' ', '').replaceAll('⁄', '/');
+  t = t.replaceAll(RegExp(r'(cm²|cm|°|개|각형)$'), '');
+  var mul = 1.0;
+  if (t.endsWith('π')) {
+    mul = pi;
+    t = t.substring(0, t.length - 1);
+    if (t.isEmpty || t == '-') t = '${t}1';
+  }
+  final stacked = RegExp(r'^\{√\{(\d+)\}/(\d+)\}$').firstMatch(t);
+  if (stacked != null) return sqrt(int.parse(stacked[1]!)) / int.parse(stacked[2]!) * mul;
+  if (t.startsWith('{') && t.endsWith('}') && !t.substring(1, t.length - 1).contains('{')) {
+    t = t.substring(1, t.length - 1);
+  }
+  if (RegExp(r'^-?\d+(\.\d+)?$').hasMatch(t)) return double.parse(t) * mul;
+  final fr = RegExp(r'^-?(-?\d+)/(\d+)$').firstMatch(t);
+  if (fr != null) return int.parse(fr[1]!) / int.parse(fr[2]!) * mul;
+  final rt = RegExp(r'^(-?)(\d*)√\{(\d+)\}$').firstMatch(t);
+  if (rt != null) {
+    final sign = rt[1] == '-' ? -1 : 1;
+    final c = rt[2]!.isEmpty ? 1 : int.parse(rt[2]!);
+    return sign * c * sqrt(int.parse(rt[3]!)) * mul;
+  }
+  return null;
+}
+
+String _midSigned(int n) => n < 0 ? '$kMinus${n.abs()}' : '$n';
+
+/// 전형적 실수를 계산해 만든 오답 후보(정답과 같지 않음).
+List<String> midComputedDistractors(String correct) {
+  final out = <String>[];
+  void add(String s) {
+    if (s.isEmpty || s == correct || out.contains(s) || midChoicesEquivalent(correct, s)) return;
+    out.add(s);
+  }
+
+  final norm = correct.trim().replaceAll('−', '-');
+  // integers
+  final n = int.tryParse(norm);
+  if (n != null) {
+    add(_midSigned(-n));
+    add(_midSigned(n + 1));
+    add(_midSigned(n - 1));
+    add(_midSigned(n + 2));
+    add(_midSigned(2 * n));
+    if (n != 0 && n.abs() % 2 == 0) add(_midSigned(n ~/ 2));
+    if (n.abs() > 1) add(_midSigned(n + 10));
+    add(_midSigned(n - 2));
+    if (n.abs() < 20 && n != 0) add(_midSigned(n * n));
+    return out;
+  }
+  // fractions n/d or {n/d}
+  final fr = RegExp(r'^\{?(-?\d+)/(\d+)\}?$').firstMatch(norm.replaceAll(' ', ''));
+  if (fr != null) {
+    final a = int.parse(fr[1]!), b = int.parse(fr[2]!);
+    add('{$b/$a}');
+    add('{${_midSigned(-a)}/$b}');
+    add('{${a + 1}/$b}');
+    add('{$a/${b + 1}}');
+    add('{${a + b}/$b}');
+    add('${a * b}'); // 나누기를 빼먹음
+    add('{$a/$b}'); // 표기만 다른 같은 값은 add()가 걸러 냄
+    if (a > b && b != 0) add('${a ~/ b}'); // 나머지를 버림
+    return out;
+  }
+  // coordinates (3, −2) — swap or sign error
+  final pt = RegExp(r'^\(\s*(-?\d+)\s*,\s*(-?\d+)\s*\)$').firstMatch(norm.replaceAll(' ', ''));
+  if (pt != null) {
+    final x = int.parse(pt[1]!), y = int.parse(pt[2]!);
+    add('(${_midSigned(y)}, ${_midSigned(x)})');
+    add('(${_midSigned(-x)}, ${_midSigned(y)})');
+    add('(${_midSigned(x)}, ${_midSigned(-y)})');
+    add('(${_midSigned(x + 1)}, ${_midSigned(y)})');
+    add('(${_midSigned(x)}, ${_midSigned(y + 1)})');
+  }
+  // sign flip on a leading minus (식 전체의 부호를 빼먹음)
+  if (norm.startsWith('-') && norm.length > 1) add(norm.substring(1));
+  if (!norm.startsWith('-')) add('$kMinus$norm');
+  // exponent mistakes: a^{m}의 지수를 하나 더하거나 곱함
+  final exp = RegExp(r'^(.*)\^\{(\d+)\}(.*)$').firstMatch(correct);
+  if (exp != null) {
+    final e = int.parse(exp[2]!);
+    add('${exp[1]}^{${e + 1}}${exp[3]}');
+    if (e > 1) add('${exp[1]}^{${e - 1}}${exp[3]}');
+    add('${exp[1]}^{${2 * e}}${exp[3]}');
+  }
+  // y = ax + b (일차함수 · 관계식): 기울기·절편 부호나 자리를 바꿈
+  final ylin = RegExp(r'^y\s*=\s*(-?\d*)([A-Za-z])\s*([+\-])\s*(-?\d+)$').firstMatch(norm);
+  if (ylin != null) {
+    final coef = ylin[1]!.isEmpty ? '' : (ylin[1] == '-' ? kMinus : ylin[1]!);
+    final x = ylin[2]!, op = ylin[3]!, b = ylin[4]!;
+    final bAbs = b.replaceAll('-', '');
+    add('y = $b$x $op ${coef.isEmpty ? x : coef}');
+    add('y = $coef$x${op == '+' ? ' $kMinus ' : ' + '}$bAbs');
+    add('y = $coef$x');
+    final ci = int.tryParse(ylin[1]!.isEmpty ? '1' : ylin[1]!);
+    if (ci != null && ci != 0) add('y = ${_midSigned(-ci)}$x $op $bAbs');
+  }
+  // linear ax+b : 절편 부호를 바꾸거나 계수를 빼먹음
+  final lin = RegExp(r'^(-?\d*)([A-Za-z])\s*([+\-])\s*(\d+)$').firstMatch(norm);
+  if (lin != null) {
+    final coef = lin[1]!.isEmpty ? '' : (lin[1] == '-' ? kMinus : lin[1]!);
+    final x = lin[2]!, op = lin[3]!, b = lin[4]!;
+    add('$coef$x${op == '+' ? ' $kMinus ' : ' + '}$b');
+    add('$x $op $b');
+    add('$coef$x');
+  }
+  // inequality x op k: flip, off-by-one, drop equals
+  final ineq = RegExp(r'^x\s*(≤|≥|<|>)\s*(-?\d+)$').firstMatch(norm);
+  if (ineq != null) {
+    const flip = {'<': '>', '>': '<', '≤': '≥', '≥': '≤'};
+    const loosen = {'<': '≤', '>': '≥', '≤': '<', '≥': '>'};
+    final op = ineq[1]!, k = int.parse(ineq[2]!);
+    add('x ${flip[op]} ${_midSigned(k)}');
+    add('x ${loosen[op]} ${_midSigned(k)}');
+    add('x $op ${_midSigned(-k == k ? k + 1 : -k)}');
+    add('x $op ${_midSigned(k + 1)}');
+    add('x $op ${_midSigned(k - 1)}');
+  }
+  // 식 안의 첫 정수를 바꿔 만든 오답(90°, 8πcm² 처럼 단위가 붙은 답)
+  final src = correct.trim();
+  final firstNum = RegExp(r'(-|−)?\d+').firstMatch(src);
+  if (firstNum != null && out.length < 8) {
+    final n = int.parse(firstNum[0]!.replaceAll('−', '-'));
+    final vs = <int>[n + 1, n - 1, n + 2, 2 * n, n == 0 ? 1 : -n];
+    if (n != 0 && n.abs() % 2 == 0) vs.add(n ~/ 2);
+    for (final v in vs) {
+      if (v == n) continue;
+      add(src.substring(0, firstNum.start) + _midSigned(v) + src.substring(firstNum.end));
+    }
+  }
+  return out;
+}
+
+
 
 /// 수 정답의 보기(가까운 수 2~3개).
 List<String> numberChoices(Random r, int answer,
@@ -355,20 +531,32 @@ ElemProblem numQ(String prompt, int answer, String explanation,
 /// 보기 고르기 문항.
 ElemProblem choiceQ(Random r, String prompt, String answer,
         Iterable<String> wrong, String explanation,
-        {ElemFigure? figure, int count = 3}) =>
+        {ElemFigure? figure, int count = 3, bool padComputed = false}) =>
     ElemProblem(
       prompt: prompt,
       answer: answer,
       explanation: explanation,
-      choices: choicesWith(r, answer, wrong, count: count),
+      choices: choicesWith(r, answer, wrong, count: count, padComputed: padComputed),
       figure: figure,
+    );
+
+/// O/X 3지 문항: 보기는 늘 「O · X · 잘 모르겠다」 순서(섞지 않음).
+/// 「잘 모르겠다」는 오답으로 세고 고른 즉시 오답노트에 남는다([ElemProblem.isUnsure]).
+/// [explanation]에는 왜 참/거짓인지(거짓이면 반례)를 쓴다.
+ElemProblem oxQ(String prompt, bool truth, String explanation, {ElemFigure? figure}) => ElemProblem(
+      prompt: prompt,
+      answer: truth ? ElemProblem.oxO : ElemProblem.oxX,
+      explanation: explanation,
+      choices: ElemProblem.oxChoices,
+      figure: figure,
+      ox: true,
     );
 
 /// 그림 객관식: 보기마다 [figureOf] 로 그린 그림을 단추에 보여 준다([answer] · [wrong] 글은 정답 비교용).
 ElemProblem figureChoiceQ(Random r, String prompt, String answer,
     Iterable<String> wrong, ElemFigure Function(String choice) figureOf, String explanation,
-    {ElemFigure? figure, int count = 3}) {
-  final choices = choicesWith(r, answer, wrong, count: count);
+    {ElemFigure? figure, int count = 3, bool padComputed = false}) {
+  final choices = choicesWith(r, answer, wrong, count: count, padComputed: padComputed);
   return ElemProblem(
     prompt: prompt,
     answer: answer,
@@ -501,7 +689,7 @@ int elemBlankDigit(String template, int div, {bool largest = false}) {
     final n = int.parse(template.replaceAll('□', '$d'));
     if (n % div == 0) return d;
   }
-  throw StateError('no digit for ' + template + ' / $div');
+  throw StateError('no digit for $template / $div');
 }
 
 bool elemHasBlankDigit(String template, int div) {
@@ -537,6 +725,18 @@ ElemProblem elemDivisibilityPractice(Random r, int index, {bool middle = false})
     }
     while (b % d == 0 || b == a) {
       b += 1;
+    }
+    if (middle) {
+      var c = yes + 2 * d + rnd(r, 1, d - 1);
+      var e = (yes > 3 * d ? yes - 2 * d : yes + 3 * d) + rnd(r, 1, d - 1);
+      while (c % d == 0 || c == a || c == b) {
+        c += 1;
+      }
+      while (e <= 0 || e % d == 0 || e == a || e == b || e == c) {
+        e += 1;
+      }
+      return choiceQ(r, '다음 중 $d의 배수인 것은?', '$yes', ['$a', '$b', '$c', '$e'],
+          '${_divWhy(yes, d)} 실제로 $yes ÷ $d = ${yes ~/ d}이에요.', count: 5, padComputed: true);
     }
     return choiceQ(r, '다음 중 $d의 배수인 것은?', '$yes', ['$a', '$b'],
         '${_divWhy(yes, d)} 실제로 $yes ÷ $d = ${yes ~/ d}이에요.');

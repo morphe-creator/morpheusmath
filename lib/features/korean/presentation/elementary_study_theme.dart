@@ -6,7 +6,8 @@ import 'package:morpheusmath/core/theme/app_typography.dart';
 /// 앱의 어두운 테마가 제목과 버튼 글자를 흰색으로 두지 않게 한다.
 ThemeData elementaryLightStudyTheme() {
   const ink = Color(0xFF12345B);
-  const primary = Color(0xFF287BC1);
+  // 흰 글자와 4.5:1 이상(이전 287BC1은 4.47:1이라 살짝 모자랐다).
+  const primary = Color(0xFF2272B5);
   final scheme =
       ColorScheme.fromSeed(
         seedColor: primary,

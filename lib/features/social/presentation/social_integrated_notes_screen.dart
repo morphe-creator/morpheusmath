@@ -1,22 +1,34 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
+import 'package:morpheusmath/core/router/app_router.dart';
 import 'package:morpheusmath/core/constants/star_economy.dart';
 import 'package:morpheusmath/core/services/lesson_chapters.dart';
 import 'package:morpheusmath/core/services/lesson_mastery_store.dart';
 import 'package:morpheusmath/core/services/lesson_star_policy.dart';
 import 'package:morpheusmath/core/widgets/achievement_star_row.dart';
+import 'package:morpheusmath/core/widgets/star_recharge_entry_button.dart';
 import 'package:morpheusmath/features/math_training/data/gamification_repository.dart';
 import 'package:morpheusmath/features/social/data/social_integrated_books.dart';
 import 'package:morpheusmath/features/social/data/social_integrated_unit2.dart';
+import 'package:morpheusmath/features/social/presentation/social_concept_dialogue.dart';
+import 'package:morpheusmath/features/social/domain/social_ox_bank.dart';
+import 'package:morpheusmath/features/social/presentation/social_ox_check_screen.dart';
 import 'package:morpheusmath/features/social/presentation/social_glossary_dialog.dart';
 import 'package:morpheusmath/features/social/presentation/social_study_chrome.dart';
 import 'package:morpheusmath/features/social/presentation/social_topic_notes.dart';
 
 /// 단원 개념 정리. 핵심이 있는 단원은 주제마다 왼쪽 핵심 · 오른쪽 설명으로 넘긴다.
 class SocialIntegratedNotesScreen extends StatefulWidget {
-  const SocialIntegratedNotesScreen({super.key, required this.unitId});
+  const SocialIntegratedNotesScreen({
+    super.key,
+    required this.unitId,
+    this.openDialogue = false,
+    this.openOx = false,
+  });
 
   final String unitId;
+  final bool openDialogue;
+  final bool openOx;
 
   @override
   State<SocialIntegratedNotesScreen> createState() =>
@@ -121,21 +133,72 @@ class _SocialIntegratedNotesScreenState
     );
   }
 
+  /// tool/sync_concepts.dart 가 만든 대화형 원고가 있으면 호롱 대화 화면을 띄운다(정리노트는 그대로 남는다).
+  void _openDialogue(BuildContext context, SocialIntegratedUnit unit) {
+    final plan = socialConceptPlan(unit.id);
+    if (plan == null) return;
+    Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        builder: (routeContext) => SocialConceptDialogueScreen(
+          title: '${unit.title} · 대화로 익히기',
+          plan: plan,
+          onFinish: () => Navigator.of(routeContext).pop(),
+        ),
+      ),
+    );
+  }
+
+  String get _returnLocation => widget.openDialogue
+      ? AppRoutes.socialIntegratedNew
+      : socialRouteBaseOf(unitId);
+
   void _leave(BuildContext context) {
     if (context.canPop()) {
       context.pop();
     } else {
-      context.go(socialRouteBaseOf(unitId));
+      context.go(_returnLocation);
     }
   }
 
   @override
   Widget build(BuildContext context) {
     final unit = socialIntegratedById(unitId);
+    if (widget.openDialogue && _ready && !_blocked) {
+      final plan = unit == null ? null : socialConceptPlan(unit.id);
+      return PopScope(
+        canPop: context.canPop(),
+        onPopInvokedWithResult: (didPop, _) {
+          if (!didPop) context.go(_returnLocation);
+        },
+        child:
+            widget.openOx &&
+                unit != null &&
+                socialOxAssetsByUnit.containsKey(unit.id)
+            ? SocialOxCheckScreen(
+                unitId: unit.id,
+                unitTitle: unit.title,
+                onBack: () => _leave(context),
+              )
+            : plan == null || unit == null
+            ? Scaffold(
+                appBar: AppBar(
+                  leading: BackButton(onPressed: () => _leave(context)),
+                  title: const Text('새 사회교실'),
+                ),
+                body: const Center(child: Text('이 단원의 대화 수업은 아직 준비 중이에요.')),
+              )
+            : SocialConceptDialogueScreen(
+                title: '${unit.title} · 대화로 익히기',
+                plan: plan,
+                finishLabel: '단원 선택으로',
+                onFinish: () => _leave(context),
+              ),
+      );
+    }
     return PopScope(
       canPop: context.canPop(),
       onPopInvokedWithResult: (didPop, _) {
-        if (!didPop) context.go(socialRouteBaseOf(unitId));
+        if (!didPop) context.go(_returnLocation);
       },
       child: Scaffold(
         backgroundColor: SocialStudyChrome.paper,
@@ -158,6 +221,21 @@ class _SocialIntegratedNotesScreenState
                   SocialLessonChargeNotice(cost: _entryCost!),
                   const SizedBox(height: 8),
                 ],
+                if (_ready &&
+                    !_blocked &&
+                    unit != null &&
+                    socialConceptPlan(unit.id) != null) ...[
+                  SizedBox(
+                    height: 44,
+                    child: FilledButton.tonalIcon(
+                      key: ValueKey('social-dialogue-${unit.id}'),
+                      onPressed: () => _openDialogue(context, unit),
+                      icon: const Icon(Icons.forum_outlined),
+                      label: const Text('호롱이와 대화로 개념 익히기'),
+                    ),
+                  ),
+                  const SizedBox(height: 8),
+                ],
                 Expanded(
                   child: DecoratedBox(
                     decoration: BoxDecoration(
@@ -169,16 +247,37 @@ class _SocialIntegratedNotesScreenState
                         ? Center(
                             child: Padding(
                               padding: const EdgeInsets.all(24),
-                              child: Text(
-                                _blocked
-                                    ? '하늘 별 ${StarEconomy.blueConceptEntryCost}개가 필요해요.\n만능별로 바꾸거나 충전한 뒤 다시 들어와 주세요.'
-                                    : '하늘 별을 확인하고 있어요.',
-                                textAlign: TextAlign.center,
-                                style: const TextStyle(
-                                  color: SocialStudyChrome.ink,
-                                  fontWeight: FontWeight.w800,
-                                  height: 1.45,
-                                ),
+                              child: Column(
+                                mainAxisSize: MainAxisSize.min,
+                                children: [
+                                  Text(
+                                    _blocked
+                                        ? '하늘 별 ${StarEconomy.blueConceptEntryCost}개가 필요해요.\n만능별로 바꾸거나 충전한 뒤 다시 들어와 주세요.'
+                                        : '하늘 별을 확인하고 있어요.',
+                                    textAlign: TextAlign.center,
+                                    style: const TextStyle(
+                                      color: SocialStudyChrome.ink,
+                                      fontWeight: FontWeight.w800,
+                                      height: 1.45,
+                                    ),
+                                  ),
+                                  if (_blocked) ...[
+                                    const SizedBox(height: 14),
+                                    StarRechargeEntryButton(
+                                      kind: StarKind.blue,
+                                      needed: StarEconomy.blueConceptEntryCost,
+                                      color: SocialStudyChrome.seal,
+                                      onResolved: () async {
+                                        if (!mounted) return;
+                                        setState(() {
+                                          _blocked = false;
+                                          _ready = false;
+                                        });
+                                        await _charge();
+                                      },
+                                    ),
+                                  ],
+                                ],
                               ),
                             ),
                           )

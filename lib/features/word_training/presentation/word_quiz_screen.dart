@@ -27,6 +27,9 @@ import 'package:morpheusmath/features/word_training/presentation/widgets/word_st
 import 'package:morpheusmath/features/word_training/data/cloze_surface_form.dart';
 import 'package:morpheusmath/features/word_training/data/word_repository.dart';
 import 'package:morpheusmath/features/word_training/data/word_score_repository.dart';
+import 'package:morpheusmath/features/horong_orb/data/grade_reward_policy.dart';
+import 'package:morpheusmath/features/horong_orb/data/horong_orb_wallet.dart';
+import 'package:morpheusmath/features/word_training/domain/word_theme_progression.dart';
 import 'package:morpheusmath/features/social/data/assignment_repository.dart';
 import 'package:morpheusmath/features/social/data/cloud_sync_service.dart';
 
@@ -114,6 +117,10 @@ class _WordQuizScreenState extends ConsumerState<WordQuizScreen> {
   var _starCharged = false;
   var _starRefunded = false;
   var _blockedNoStars = false;
+
+  /// 결과 화면에 보여 줄 호롱의 구슬 안내(S등급 보상 · 내 학년 안내).
+  String? _orbNotice;
+  var _orbEarned = false;
 
   bool get _isPracticeTest =>
       widget.themeId == 'practice_test' ||
@@ -560,6 +567,7 @@ class _WordQuizScreenState extends ConsumerState<WordQuizScreen> {
           .recordIfBest(themeKey, score.totalScore, grade: score.grade),
     );
     ref.read(cloudSyncServiceProvider).schedulePush();
+    unawaited(_awardWordSOrbIfEligible(score.grade));
     unawaited(
       ref
           .read(assignmentRepositoryProvider)
@@ -568,6 +576,68 @@ class _WordQuizScreenState extends ConsumerState<WordQuizScreen> {
             subject: 'word',
             score: score.totalScore,
           ),
+    );
+  }
+
+  /// S등급을 받으면 단어장 하나당 한 번 호롱의 구슬을 준다(내 학년 기준 단계만).
+  Future<void> _awardWordSOrbIfEligible(MathGrade grade) async {
+    if (grade != MathGrade.s || widget.isWrongPoolMode || !mounted) return;
+    final theme = _theme;
+    if (theme == null || _isPracticeTest || isUserOwnedWordTheme(theme.id)) return;
+    final tier = theme.gradeBand;
+    final prefs = ref.read(sharedPreferencesProvider);
+    if (!GradeRewardPolicy.wordTierEligible(prefs, tier)) {
+      setState(() {
+        _orbNotice = GradeRewardPolicy.wordTierNote;
+        _orbEarned = false;
+      });
+      return;
+    }
+    final earned = await ref
+        .read(horongOrbControllerProvider.notifier)
+        .earn(
+          HorongOrbRewards.wordSGrade,
+          reason: HorongOrbRewards.wordSGradeReason,
+          dedupeKey: GradeRewardPolicy.wordSOrbDedupeKey(tier, theme.id),
+        );
+    if (!earned || !mounted) return;
+    setState(() {
+      _orbNotice = '호롱의 구슬 +${HorongOrbRewards.wordSGrade} 획득!';
+      _orbEarned = true;
+    });
+  }
+
+  Widget _orbNoticeBanner() {
+    final color = _orbEarned ? Colors.amber : Colors.blueGrey;
+    return Container(
+      key: const ValueKey('word-orb-notice'),
+      width: double.infinity,
+      margin: const EdgeInsets.only(bottom: 14),
+      padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
+      decoration: BoxDecoration(
+        color: color.withValues(alpha: 0.18),
+        borderRadius: BorderRadius.circular(12),
+        border: Border.all(color: color.withValues(alpha: 0.55)),
+      ),
+      child: Row(
+        children: [
+          Icon(
+            _orbEarned ? Icons.auto_awesome : Icons.info_outline,
+            color: _orbEarned ? Colors.amberAccent : Colors.white70,
+          ),
+          const SizedBox(width: 10),
+          Expanded(
+            child: Text(
+              _orbNotice ?? '',
+              style: TextStyle(
+                color: Colors.white,
+                fontWeight: _orbEarned ? FontWeight.w800 : FontWeight.w600,
+                height: 1.35,
+              ),
+            ),
+          ),
+        ],
+      ),
     );
   }
 
@@ -834,6 +904,7 @@ class _WordQuizScreenState extends ConsumerState<WordQuizScreen> {
                           ),
                         ),
                       ],
+                      if (_orbNotice != null) _orbNoticeBanner(),
                       ChalkboardFrame(
                         padding: scaledInsetsAll(context, 18),
                         child: Column(

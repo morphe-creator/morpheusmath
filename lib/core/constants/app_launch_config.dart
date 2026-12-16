@@ -8,8 +8,8 @@ abstract final class AppLaunchConfig {
   static const storeDisplayNameEn = 'Morpheschool';
 
   /// [pubspec.yaml] version 과 동기화.
-  static const appVersion = '0.1.4';
-  static const buildNumber = 32;
+  static const appVersion = '0.1.6';
+  static const buildNumber = 38;
 
   static String get versionLabel => '$appVersion+$buildNumber';
 
@@ -27,7 +27,8 @@ abstract final class AppLaunchConfig {
   static const termsOfServiceUrl = '$_policyBaseUrl/terms-of-service.html';
 
   /// 출시 후 스토어 링크 (선택).
-  static const playStoreUrl = '';
+  static const playStoreUrl =
+      'https://play.google.com/store/apps/details?id=$packageId';
   static const appStoreUrl = '';
 
   static bool get hasSupportEmail => supportEmail.isNotEmpty;

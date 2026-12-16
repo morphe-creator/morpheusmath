@@ -92,7 +92,7 @@ void main() {
     );
   });
 
-  test('다시 풀어 맞히면 노트에서 빠진다', () async {
+  test('복습에서 3번 연속 맞혀야 노트에서 빠진다', () async {
     final store = await repo();
     await store.applyAnswers(
       classroom: HistoryWrongClassroom.foundation,
@@ -103,22 +103,21 @@ void main() {
     // labels derived may run; ensure they were saved even without explicit labels
     expect(store.countFor(HistoryWrongClassroom.foundation), 2);
 
-    await store.applyOne(
-      classroom: HistoryWrongClassroom.foundation,
-      item: item,
-      pickedIndex: item.correctIndex,
-      correct: true,
-      labels: labels,
-    );
+    for (var i = 0; i < 3; i++) {
+      await store.applyOne(
+        classroom: HistoryWrongClassroom.foundation,
+        item: item, pickedIndex: item.correctIndex, correct: true, labels: labels, review: true,
+      );
+      expect(store.countFor(HistoryWrongClassroom.foundation), i < 2 ? 2 : 1);
+    }
     final list = store.listFor(HistoryWrongClassroom.foundation);
     expect(list, hasLength(1));
     expect(list.single.itemId, other.id);
 
-    await store.applyAnswers(
-      classroom: HistoryWrongClassroom.foundation,
-      items: [other],
-      answers: [other.correctIndex],
-    );
+    for (var i = 0; i < 3; i++) {
+      await store.applyAnswers(classroom: HistoryWrongClassroom.foundation,
+        items: [other], answers: [other.correctIndex], review: true);
+    }
     expect(store.listFor(HistoryWrongClassroom.foundation), isEmpty);
     final prefs = await SharedPreferences.getInstance();
     expect(prefs.getString(StorageKeys.historyWrongPool), isNull);

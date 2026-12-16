@@ -149,7 +149,7 @@ void main() {
       expect(prefs.getInt(StorageKeys.redStars), 0);
     });
 
-    testWidgets('초등 고학년 트리 이용권은 3·4학년 단계의 파란별을 면제하지 않는다', (
+    testWidgets('초등 고학년 학습 자유이용권은 3·4학년 단계의 파란별을 면제하지 않는다', (
       tester,
     ) async {
       final prefs = await _walletPrefs(

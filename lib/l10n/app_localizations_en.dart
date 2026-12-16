@@ -725,6 +725,12 @@ class AppLocalizationsEn extends AppLocalizations {
   String get settingsSoundEffects => 'Sound effects (correct/wrong)';
 
   @override
+  String get settingsBackgroundMusicVolume => 'Background music volume';
+
+  @override
+  String get settingsSoundEffectsVolume => 'Sound effects volume';
+
+  @override
   String get settingsGeminiNotConfigured => 'Gemini: Not configured';
 
   @override

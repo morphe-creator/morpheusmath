@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:morpheusmath/core/layout/responsive_layout.dart';
-import 'package:morpheusmath/core/services/wallet_star_gate.dart';
 import 'package:morpheusmath/core/widgets/cosmic_dialog_shell.dart';
 import 'package:morpheusmath/core/widgets/starry_background.dart';
 import 'package:morpheusmath/core/widgets/star_burst_button.dart';
@@ -61,24 +60,16 @@ class _EnglishCompositeExamResultScreenState
     final wrongQs = RetryQuestionUtils.prepareForRetry(result.wrongQuestions);
     if (wrongQs.isEmpty) return;
 
-    if (!await WalletStarGate.spendForExam(
-      context: context,
-      ref: ref,
-      actionLabel: l10n.retryWrongOnly,
-    )) {
-      return;
-    }
-
     if (!mounted) return;
     await Navigator.of(context).pushReplacement(
       MaterialPageRoute(
         builder: (_) => EnglishAIQuestionScreen(
           title: l10n.retryWrongOnly,
+          reviewingEnglishWrongs: true,
           passage: result.fallbackPassage,
           questions: wrongQs,
           questionType: result.sessionMode,
           trackWrongAnswers: true,
-          examStarCharged: true,
         ),
       ),
     );

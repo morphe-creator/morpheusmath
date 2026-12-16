@@ -108,46 +108,79 @@ class EyPaperCard extends StatelessWidget {
   }
 }
 
-/// 개념 한 쪽: 왼쪽 요점, 오른쪽 학생–선생님 문답.
+/// 한 차시: 왼쪽의 근거 자료와 오른쪽의 단계별 호롱이 대화.
 class EyConceptPage extends StatelessWidget {
-  const EyConceptPage({super.key, required this.unit, required this.section});
+  const EyConceptPage({
+    super.key,
+    required this.unit,
+    required this.section,
+    required this.beat,
+  });
 
   final EyUnit unit;
   final EySection section;
+  final int beat;
 
   @override
   Widget build(BuildContext context) {
-    return Row(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        Expanded(
-          flex: 42,
-          child: EyPaperCard(
-            key: const ValueKey('ey-points'),
-            child: EyPointsPane(section: section),
+    EyFigure? visibleFigure;
+    String note = '';
+    for (final turn in section.turns.take(beat + 1)) {
+      if (turn.kind != EyTurnKind.figure) continue;
+      if (unit.figures[turn.figureId] case final figure?) {
+        visibleFigure = figure;
+        note = turn.text;
+      }
+    }
+    return LayoutBuilder(
+      builder: (context, constraints) {
+        final stacked = constraints.maxWidth < 570;
+        final points = EyPaperCard(
+          key: const ValueKey('ey-points'),
+          child: EyPointsPane(
+            section: section,
+            figure: visibleFigure,
+            figureNote: note,
+            showSummary: beat >= section.turns.length - 1,
           ),
-        ),
-        const SizedBox(width: 10),
-        Expanded(
-          flex: 58,
-          child: EyPaperCard(
-            key: const ValueKey('ey-dialogue'),
-            child: EyDialoguePane(unit: unit, section: section),
-          ),
-        ),
-      ],
+        );
+        final dialogue = EyPaperCard(
+          key: const ValueKey('ey-dialogue'),
+          child: EyDialoguePane(section: section, beat: beat),
+        );
+        return Flex(
+          direction: stacked ? Axis.vertical : Axis.horizontal,
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            Expanded(flex: 42, child: points),
+            SizedBox(width: stacked ? 0 : 10, height: stacked ? 8 : 0),
+            Expanded(flex: 58, child: dialogue),
+          ],
+        );
+      },
     );
   }
 }
 
 class EyPointsPane extends StatelessWidget {
-  const EyPointsPane({super.key, required this.section});
+  const EyPointsPane({
+    super.key,
+    required this.section,
+    this.figure,
+    this.figureNote = '',
+    this.showSummary = true,
+  });
 
   final EySection section;
+  final EyFigure? figure;
+  final String figureNote;
+  final bool showSummary;
 
   @override
   Widget build(BuildContext context) {
+    final illustration = figure;
     return ListView(
+      key: ValueKey('ey-lesson-material-${illustration?.id ?? 'none'}'),
       padding: EdgeInsets.zero,
       children: [
         Row(
@@ -168,10 +201,51 @@ class EyPointsPane extends StatelessWidget {
           ],
         ),
         const SizedBox(height: 8),
-        for (final b in section.points) ...[
-          EyPointBox(block: b),
-          const SizedBox(height: 8),
+        if (illustration != null) ...[
+          InkWell(
+            onTap: () => showEyFigure(context, illustration),
+            borderRadius: BorderRadius.circular(8),
+            child: Semantics(
+              button: true,
+              label: '도형 크게 보기',
+              child: Image.asset(
+                illustration.asset,
+                key: ValueKey('ey-lesson-figure-${illustration.id}'),
+                height: 150,
+                fit: BoxFit.contain,
+                errorBuilder: (_, _, _) => const Text('도형을 불러오지 못했어요.'),
+              ),
+            ),
+          ),
+          const SizedBox(height: 6),
+          if (figureNote.isNotEmpty)
+            EyMathText(
+              figureNote,
+              style: const TextStyle(
+                color: EyChrome.ink,
+                fontSize: 13,
+                height: 1.4,
+              ),
+            ),
+          Align(
+            alignment: Alignment.centerLeft,
+            child: EyFigureButton(figure: illustration),
+          ),
         ],
+        if (!showSummary && illustration == null)
+          const EyMathText(
+            '오른쪽 대화를 한 장면씩 읽어 보세요. 설명에 필요한 도형은 해당 장면에 나타나요.',
+            style: TextStyle(
+              color: EyChrome.inkSoft,
+              fontSize: 13,
+              height: 1.4,
+            ),
+          ),
+        if (showSummary)
+          for (final b in section.points) ...[
+            EyPointBox(block: b),
+            const SizedBox(height: 8),
+          ],
       ],
     );
   }
@@ -253,34 +327,75 @@ class EyPointBox extends StatelessWidget {
   }
 }
 
-class EyDialoguePane extends StatelessWidget {
-  const EyDialoguePane({super.key, required this.unit, required this.section});
+class EyDialoguePane extends StatefulWidget {
+  const EyDialoguePane({super.key, required this.section, required this.beat});
 
-  final EyUnit unit;
   final EySection section;
+  final int beat;
+
+  @override
+  State<EyDialoguePane> createState() => _EyDialoguePaneState();
+}
+
+class _EyDialoguePaneState extends State<EyDialoguePane> {
+  final ScrollController _scroll = ScrollController();
+
+  @override
+  void initState() {
+    super.initState();
+    _showLatest();
+  }
+
+  @override
+  void didUpdateWidget(covariant EyDialoguePane oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (oldWidget.beat != widget.beat) _showLatest();
+  }
+
+  void _showLatest() {
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted && _scroll.hasClients) {
+        _scroll.jumpTo(_scroll.position.maxScrollExtent);
+      }
+    });
+  }
+
+  @override
+  void dispose() {
+    _scroll.dispose();
+    super.dispose();
+  }
 
   @override
   Widget build(BuildContext context) {
+    final section = widget.section;
     return LayoutBuilder(
       builder: (context, c) {
-        final bubbleMax = c.maxWidth * 0.86;
+        final bubbleMax = c.maxWidth * 0.91;
         return ListView(
+          controller: _scroll,
           padding: EdgeInsets.zero,
           children: [
-            _PaneLabel(section.isSummary ? '단원 정리' : '문답'),
+            _PaneLabel(section.isSummary ? '단원 정리' : '호롱이와 대화'),
             const SizedBox(height: 8),
-            for (final t in section.turns) ...[
-              _turn(context, t, bubbleMax),
+            for (final (i, t)
+                in section.turns.take(widget.beat + 1).indexed) ...[
+              KeyedSubtree(
+                key: ValueKey('ey-dialogue-turn-$i'),
+                child: _turn(t, bubbleMax),
+              ),
               const SizedBox(height: 8),
             ],
-            if (section.formula != null) EyFormulaCard(note: section.formula!),
+            if (widget.beat >= section.turns.length - 1 &&
+                section.formula != null)
+              EyFormulaCard(note: section.formula!),
           ],
         );
       },
     );
   }
 
-  Widget _turn(BuildContext context, EyTurn t, double bubbleMax) {
+  Widget _turn(EyTurn t, double bubbleMax) {
     switch (t.kind) {
       case EyTurnKind.student:
       case EyTurnKind.teacher:
@@ -306,9 +421,11 @@ class EyDialoguePane extends StatelessWidget {
               mainAxisSize: MainAxisSize.min,
               children: [
                 Text(
-                  student ? '학생' : '선생님',
+                  student ? '학생' : '호롱이',
                   style: TextStyle(
-                    color: student ? EyChrome.studentName : EyChrome.teacherName,
+                    color: student
+                        ? EyChrome.studentName
+                        : EyChrome.teacherName,
                     fontSize: 12,
                     fontWeight: FontWeight.w800,
                   ),
@@ -328,11 +445,20 @@ class EyDialoguePane extends StatelessWidget {
           ),
         );
       case EyTurnKind.figure:
-        final fig = unit.figures[t.figureId];
-        if (fig == null) return const SizedBox.shrink();
         return Align(
-          alignment: Alignment.center,
-          child: EyFigureButton(figure: fig),
+          alignment: Alignment.centerRight,
+          child: SizedBox(
+            width: bubbleMax,
+            child: const EyMathText(
+              '그림을 보면서 설명과 연결해 볼까요?',
+              style: TextStyle(
+                color: EyChrome.teacherInk,
+                fontSize: 14,
+                height: 1.45,
+                fontWeight: FontWeight.w600,
+              ),
+            ),
+          ),
         );
       case EyTurnKind.summary:
         return EyPointBox(

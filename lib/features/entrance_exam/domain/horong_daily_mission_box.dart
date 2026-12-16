@@ -21,24 +21,29 @@ enum HorongMissionKind {
   vocab,
   nonfiction,
   recommended,
+  science,
+  social,
 }
 
 extension HorongMissionKindKo on HorongMissionKind {
   String get id => name;
 
   String get labelKo => switch (this) {
-        HorongMissionKind.arithmetic => '오늘의 연산',
-        HorongMissionKind.vocab => '어휘 훈련',
-        HorongMissionKind.nonfiction => '비문학 독해',
-        HorongMissionKind.recommended => '성적표 추천',
-      };
+    HorongMissionKind.arithmetic => '오늘의 연산',
+    HorongMissionKind.vocab => '어휘 훈련',
+    HorongMissionKind.nonfiction => '비문학 독해',
+    HorongMissionKind.recommended => '성적표 추천',
+    HorongMissionKind.science => '오늘의 과학',
+    HorongMissionKind.social => '오늘의 사회',
+  };
 
   String get defaultSubtitleKo => switch (this) {
-        HorongMissionKind.arithmetic => '10문제',
-        HorongMissionKind.vocab => '1세트',
-        HorongMissionKind.nonfiction => '1지문',
-        HorongMissionKind.recommended => '성적표 약한 단원 5문제',
-      };
+    HorongMissionKind.arithmetic => '10문제',
+    HorongMissionKind.vocab => '1세트',
+    HorongMissionKind.nonfiction => '1지문',
+    HorongMissionKind.recommended => '성적표 약한 단원 5문제',
+    HorongMissionKind.science || HorongMissionKind.social => '개정 학습소 5문제',
+  };
 
   bool get isKorean =>
       this == HorongMissionKind.vocab || this == HorongMissionKind.nonfiction;
@@ -53,11 +58,13 @@ abstract final class HorongMissionColors {
 }
 
 int horongMissionColorOf(HorongMissionKind kind) => switch (kind) {
-      HorongMissionKind.arithmetic => HorongMissionColors.arithmetic,
-      HorongMissionKind.vocab => HorongMissionColors.vocab,
-      HorongMissionKind.nonfiction => HorongMissionColors.nonfiction,
-      HorongMissionKind.recommended => HorongMissionColors.recommended,
-    };
+  HorongMissionKind.arithmetic => HorongMissionColors.arithmetic,
+  HorongMissionKind.vocab => HorongMissionColors.vocab,
+  HorongMissionKind.nonfiction => HorongMissionColors.nonfiction,
+  HorongMissionKind.recommended => HorongMissionColors.recommended,
+  HorongMissionKind.science => 0xFF355D83,
+  HorongMissionKind.social => 0xFF64528B,
+};
 
 /// 기기 날짜(연·월·일)로 돌리는 시드. 같은 날·같은 풀이면 같은 단원이 나온다.
 int horongDailyMissionSeed(DateTime day) =>
@@ -121,13 +128,13 @@ class HorongDailyMissionSlot {
   }
 
   Map<String, Object?> toMap() => {
-        'kind': kind.id,
-        'levelId': levelId,
-        'titleKo': titleKo,
-        'subtitleKo': subtitleKo,
-        if (subject != null) 'subjectId': subject!.id,
-        'done': done,
-      };
+    'kind': kind.id,
+    'levelId': levelId,
+    'titleKo': titleKo,
+    'subtitleKo': subtitleKo,
+    if (subject != null) 'subjectId': subject!.id,
+    'done': done,
+  };
 
   static HorongDailyMissionSlot? fromMap(
     Object? raw, {
@@ -142,15 +149,17 @@ class HorongDailyMissionSlot {
         .firstWhere((k) => k != null, orElse: () => null);
     if (kind == null) return null;
     final levelId = raw['levelId'] is String ? raw['levelId'] as String : '';
-    final subjectId =
-        raw['subjectId'] is String ? raw['subjectId'] as String : null;
+    final subjectId = raw['subjectId'] is String
+        ? raw['subjectId'] as String
+        : null;
     final known = levelId.isEmpty ? false : (isKnown?.call(levelId) ?? true);
     return HorongDailyMissionSlot(
       kind: kind,
       levelId: levelId,
       titleKo: raw['titleKo'] is String ? raw['titleKo'] as String : '',
-      subtitleKo:
-          raw['subtitleKo'] is String ? raw['subtitleKo'] as String : '',
+      subtitleKo: raw['subtitleKo'] is String
+          ? raw['subtitleKo'] as String
+          : '',
       subject: subjectId == null ? null : EntranceSubject.tryParse(subjectId),
       done: raw['done'] == true,
       known: known,
@@ -207,8 +216,9 @@ class HorongDailyMissionBox {
       dateKey: dateKey ?? this.dateKey,
       slots: slots ?? this.slots,
       orbCount: orbCount ?? this.orbCount,
-      orbAwardedOn:
-          clearOrbAwardedOn ? orbAwardedOn : (orbAwardedOn ?? this.orbAwardedOn),
+      orbAwardedOn: clearOrbAwardedOn
+          ? orbAwardedOn
+          : (orbAwardedOn ?? this.orbAwardedOn),
     );
   }
 
@@ -237,11 +247,11 @@ class HorongDailyMissionBox {
   }
 
   Map<String, Object?> toMap() => {
-        'date': dateKey,
-        'slots': [for (final s in slots) s.toMap()],
-        'orbCount': orbCount,
-        if (orbAwardedOn != null) 'orbAwardedOn': orbAwardedOn,
-      };
+    'date': dateKey,
+    'slots': [for (final s in slots) s.toMap()],
+    'orbCount': orbCount,
+    if (orbAwardedOn != null) 'orbAwardedOn': orbAwardedOn,
+  };
 
   static HorongDailyMissionBox fromMap(
     Object? raw, {
@@ -257,8 +267,9 @@ class HorongDailyMissionBox {
       dateKey: raw['date'] is String ? raw['date'] as String : '',
       slots: slots,
       orbCount: (raw['orbCount'] as num?)?.toInt() ?? 0,
-      orbAwardedOn:
-          raw['orbAwardedOn'] is String ? raw['orbAwardedOn'] as String : null,
+      orbAwardedOn: raw['orbAwardedOn'] is String
+          ? raw['orbAwardedOn'] as String
+          : null,
     );
   }
 }
@@ -268,17 +279,24 @@ class HorongMissionPools {
     this.math = const [],
     this.vocab = const [],
     this.nonfiction = const [],
+    this.science = const [],
+    this.social = const [],
   });
 
   final List<HorongMissionUnit> math;
   final List<HorongMissionUnit> vocab;
   final List<HorongMissionUnit> nonfiction;
 
+  final List<HorongMissionUnit> science;
+  final List<HorongMissionUnit> social;
+
   Set<String> get knownIds => {
-        for (final u in math) u.levelId,
-        for (final u in vocab) u.levelId,
-        for (final u in nonfiction) u.levelId,
-      };
+    for (final u in science) u.levelId,
+    for (final u in social) u.levelId,
+    for (final u in math) u.levelId,
+    for (final u in vocab) u.levelId,
+    for (final u in nonfiction) u.levelId,
+  };
 }
 
 HorongMissionUnit? horongPickUnit(
@@ -302,7 +320,8 @@ HorongMissionUnit? _recommendedUnit({
   required Set<String> exclude,
 }) {
   if (board.unlocked.isEmpty) return null;
-  final ranked = [...board.unlocked]..sort((a, b) => a.score.compareTo(b.score));
+  final ranked = [...board.unlocked]
+    ..sort((a, b) => a.score.compareTo(b.score));
   for (final item in ranked) {
     final id = item.firstMissionLevelId;
     if (id != null &&
@@ -321,6 +340,8 @@ HorongMissionUnit? _recommendedUnit({
     final pool = switch (item.subject) {
       EntranceSubject.math => pools.math,
       EntranceSubject.korean => [...pools.vocab, ...pools.nonfiction],
+      EntranceSubject.science => pools.science,
+      EntranceSubject.social => pools.social,
       _ => const <HorongMissionUnit>[],
     };
     final picked = horongPickUnit(pool, seed: item.score, exclude: exclude);
@@ -363,10 +384,7 @@ HorongDailyMissionBox generateHorongDailyMissionBox({
   final dateKey = horongMissionDateKey(day);
   final seed = horongDailyMissionSeed(day);
   final board = entranceDailyMissionBoard(state: state, band: band);
-  final known = {
-    ...pools.knownIds,
-    ...?knownIds,
-  };
+  final known = {...pools.knownIds, ...?knownIds};
   final diagnosed = state.unlockedDailySubjects.toSet();
   final slots = <HorongDailyMissionSlot>[];
   final exclude = <String>{};
@@ -391,7 +409,11 @@ HorongDailyMissionBox generateHorongDailyMissionBox({
     }
   }
   if (diagnosed.contains(EntranceSubject.korean)) {
-    final vocab = horongPickUnit(pools.vocab, seed: seed + 11, exclude: {...exclude, ...reserved});
+    final vocab = horongPickUnit(
+      pools.vocab,
+      seed: seed + 11,
+      exclude: {...exclude, ...reserved},
+    );
     final vocabSlot = _slot(
       HorongMissionKind.vocab,
       vocab == null
@@ -406,8 +428,11 @@ HorongDailyMissionBox generateHorongDailyMissionBox({
       slots.add(vocabSlot);
       exclude.add(vocabSlot.levelId);
     }
-    final nonfic =
-        horongPickUnit(pools.nonfiction, seed: seed + 23, exclude: {...exclude, ...reserved});
+    final nonfic = horongPickUnit(
+      pools.nonfiction,
+      seed: seed + 23,
+      exclude: {...exclude, ...reserved},
+    );
     final nonficSlot = _slot(
       HorongMissionKind.nonfiction,
       nonfic == null
@@ -424,6 +449,29 @@ HorongDailyMissionBox generateHorongDailyMissionBox({
     }
   }
 
+  // New short daily practice follows the current school grade. Only the
+  // recommended envelope depends on diagnostic results.
+  for (final (kind, pool, offset) in [
+    (HorongMissionKind.science, pools.science, 31),
+    (HorongMissionKind.social, pools.social, 43),
+  ]) {
+    final picked =
+        horongPickUnit(
+          pool,
+          seed: seed + offset,
+          exclude: {...exclude, ...reserved},
+        ) ??
+        horongPickUnit(pool, seed: seed + offset, exclude: exclude);
+    final slot = _slot(
+      kind,
+      picked,
+      subtitleKo: picked == null ? null : '개정 학습소 · 시작 단원 선택 · 5문제',
+    );
+    if (slot != null) {
+      slots.add(slot);
+      exclude.add(slot.levelId);
+    }
+  }
   if (diagnosed.isNotEmpty) {
     final rec = _recommendedUnit(
       board: board,
@@ -457,16 +505,20 @@ HorongDailyMissionBox mergeHorongDailyMissionBox({
   }
   final byKind = {for (final s in saved.slots) s.kind: s};
   final slots = <HorongDailyMissionSlot>[
+    // Keep completed envelopes and valid same-day selections. Replace only
+    // an uncompleted stale ID that can't open in today's catalog.
     for (final s in generated.slots)
-      if (byKind[s.kind] != null)
+      if (byKind[s.kind] case final old? when old.done || old.known)
         byKind[s.kind]!.copyWith(
-          known: s.known,
+          known: byKind[s.kind]!.known,
           titleKo: byKind[s.kind]!.titleKo.isNotEmpty
               ? byKind[s.kind]!.titleKo
               : s.titleKo,
         )
       else
         s,
+    for (final s in saved.slots)
+      if (s.done && generated.slotOf(s.kind) == null) s,
   ];
   return HorongDailyMissionBox(
     dateKey: generated.dateKey,
@@ -503,7 +555,8 @@ List<HorongMissionUnit> horongMathUnitsFor({
     return const [];
   }
   final result = state.statusOf(EntranceSubject.math).result;
-  final step = result?.startStep ??
+  final step =
+      result?.startStep ??
       EntranceStartStep(grade: grade ?? LearnerGradeChoice.none);
   if (collect != null) return collect(step);
   return const [];

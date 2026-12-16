@@ -9,6 +9,8 @@ import 'package:morpheusmath/features/science/mid_sci_v2/app/mid_sci_v2_rewards.
 import 'package:morpheusmath/features/science/mid_sci_v2/app/mid_sci_v2_unit_screen.dart';
 import 'package:morpheusmath/features/science/mid_sci_v2/quiz_bank.dart';
 import 'package:morpheusmath/features/science/mid_sci_v2/template/flow.dart';
+import 'package:morpheusmath/features/science/mid_sci_v2/template/math_nodes.dart';
+import 'package:morpheusmath/features/science/mid_sci_v2/template/prereq_screen.dart';
 import 'package:morpheusmath/features/science/mid_sci_v2/template/screens.dart';
 import 'package:morpheusmath/features/science/mid_sci_v2/template/shell.dart';
 import 'package:morpheusmath/features/science/mid_sci_v2/units/catalog.dart';
@@ -65,13 +67,49 @@ void main() {
   testWidgets('홈: 중1 7 · 중2 8 · 중3 8 카드, 이전 학습소 버튼', (t) async {
     await pumpApp(t, MidSciV2HomeScreen(legacyHomeBuilder: (_) => const Scaffold(body: Text('구 학습소'))));
     expect(find.byKey(const ValueKey('msciUnit0')), findsOneWidget);
-    expect(find.byKey(const ValueKey('msciUnit6')), findsOneWidget);
+    final lastFirstGrade = find.byKey(const ValueKey('msciUnit6'));
+    await t.scrollUntilVisible(
+      lastFirstGrade,
+      280,
+      scrollable: find.descendant(
+        of: find.byKey(const ValueKey('msciGrid1')),
+        matching: find.byType(Scrollable),
+      ),
+    );
+    expect(lastFirstGrade, findsOneWidget);
     await t.tap(find.byKey(const ValueKey('msciTab3')));
     await t.pumpAndSettle();
     expect(find.byKey(const ValueKey('msciUnit15')), findsOneWidget);
     await t.tap(find.byKey(const ValueKey('msciLegacy')));
     await t.pumpAndSettle();
     expect(find.text('구 학습소'), findsOneWidget);
+  });
+
+  testWidgets('대단원 오른쪽 첫 노드에서 단원 지도 없이 바로 학습하고 진도를 저장한다', (t) async {
+    final (_, prefs) = await pumpApp(t, const MidSciV2HomeScreen());
+    final first = find.byKey(const ValueKey('msci-map-node-0-0'));
+    final next = find.byKey(const ValueKey('msci-map-node-0-1'));
+    expect(find.text('학습 지도'), findsNothing);
+    expect(first, findsOneWidget);
+    expect(next, findsOneWidget);
+    expect(t.getTopLeft(first).dx, greaterThan(t.getTopLeft(find.byKey(const ValueKey('msciUnit0'))).dx));
+    await t.tap(first);
+    await t.pumpAndSettle();
+    final prereq = find.byType(MidSciPrereqScreen);
+    if (prereq.evaluate().isNotEmpty) {
+      t.widget<MidSciPrereqScreen>(prereq).onStart();
+      await t.pumpAndSettle();
+    }
+    expect(find.byType(UnitRoadmapScreen), findsNothing);
+    final concept = find.byType(MathConceptNodeScreen);
+    final content = concept.evaluate().isEmpty ? find.byType(ConceptStudyScreen) : concept;
+    expect(content, findsOneWidget);
+    UnitFlowScope.maybeOf(t.element(content))!.onComplete();
+    await t.pumpAndSettle();
+    expect(prefs.getInt(MidSciV2Keys.done(sciUnitId(0))), 1);
+    expect(first, findsOneWidget);
+    expect(next, findsOneWidget);
+    expect(t.takeException(), isNull);
   });
 
   testWidgets('홈 넘침 0 (2개 크기 × 글자 100/130%)', (t) async {

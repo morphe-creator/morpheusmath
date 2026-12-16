@@ -3,6 +3,7 @@ import 'dart:io';
 
 import 'package:archive/archive.dart';
 import 'package:flutter/material.dart';
+import 'package:morpheusmath/core/docx/morphe_closing_notice.dart';
 import 'package:morpheusmath/core/widgets/document_saved_dialog.dart';
 import 'package:morpheusmath/features/korean_grammar/data/korean_grammar_elementary.dart';
 import 'package:morpheusmath/features/math_training/services/math_worksheet_exporter.dart';
@@ -155,8 +156,12 @@ List<int> buildKoreanElementaryGrammarDocx() {
     }
     body.writeln(_pageBreak());
   }
+  body.writeln(
+    MorpheClosingNotice.koreanGrammar(unitTitle: '초등 국어 문법학습소').bodyTableXml(),
+  );
   return _zipDocx(body.toString());
 }
+
 
 String _paragraph(
   String text, {

@@ -18,6 +18,14 @@ abstract final class ShopCatalog {
       priceKrw: 10000,
       badge: 'BEST',
     ),
+    StarPack(id: 'stars_2200', starAmount: 2200, priceKrw: 33000),
+    StarPack(id: 'stars_4000', starAmount: 4000, priceKrw: 55000),
+    StarPack(
+      id: 'stars_8500',
+      starAmount: 8500,
+      priceKrw: 110000,
+      badge: 'MAX',
+    ),
   ];
 
   static StarPack? packById(String id) {

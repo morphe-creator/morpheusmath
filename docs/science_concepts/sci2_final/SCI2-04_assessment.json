@@ -1,0 +1,404 @@
+{
+  "unit": "SCI2-04",
+  "status": "2~5차 개정 후보 / JSON·TXT 정적 검증, 앱 호환 별도 확인",
+  "ox": [
+    {
+      "id": "SCI2-04-OX-06",
+      "statement": "CuO가 Cu로 변하면 산소를 얻는다.",
+      "answer": "X",
+      "explanation": "CuO에서 산소가 제거되므로 환원이다."
+    },
+    {
+      "id": "SCI2-04-OX-04",
+      "statement": "산화제 자신은 산화된다.",
+      "answer": "X",
+      "explanation": "산화제는 상대를 산화시키며 자신은 환원된다."
+    },
+    {
+      "id": "SCI2-04-OX-03",
+      "statement": "Zn이 Zn²⁺로 변할 때 전자 두 개를 잃는다.",
+      "answer": "O",
+      "explanation": "전하가 0에서 +2로 변한다."
+    },
+    {
+      "id": "SCI2-04-OX-05",
+      "statement": "전체 산화·환원 반응의 전자 손실량과 획득량은 같다.",
+      "answer": "O",
+      "explanation": "전하 보존을 만족한다."
+    },
+    {
+      "id": "SCI2-04-OX-02",
+      "statement": "산소가 반응물에 없으면 산화·환원은 불가능하다.",
+      "answer": "X",
+      "explanation": "Zn과 Cu²⁺의 전자 이동 반응에는 산소가 필요하지 않다."
+    },
+    {
+      "id": "SCI2-04-OX-01",
+      "statement": "산소를 얻는 반응은 산화에 해당한다.",
+      "answer": "O",
+      "explanation": "산소 획득 기준의 산화이다."
+    }
+  ],
+  "questions": [
+    {
+      "id": "SCI2-04-D01",
+      "kind": "자료해석",
+      "stimulus": null,
+      "question": "Zn → Zn²⁺ + 2e⁻; Cu²⁺ + 2e⁻ → Cu. Zn 원자 3개가 반응할 때 Cu²⁺의 반응 수는?",
+      "options": [
+        {
+          "text": "1개",
+          "feedback": "Zn 3개는 전자 6개를 내놓는다."
+        },
+        {
+          "text": "2개",
+          "feedback": "Cu²⁺ 2개는 전자 4개만 받는다."
+        },
+        {
+          "text": "6개",
+          "feedback": "전자 수와 이온 수를 구분한다."
+        },
+        {
+          "text": "9개",
+          "feedback": "Cu²⁺ 9개에는 전자 18개가 필요하다."
+        },
+        {
+          "text": "3개",
+          "feedback": "맞아요. Zn과 Cu²⁺는 각각 전자 두 개를 주고받으므로 1:1이다."
+        }
+      ],
+      "answer_index": 5,
+      "explanation": "Zn과 Cu²⁺는 각각 전자 두 개를 주고받으므로 1:1이다."
+    },
+    {
+      "id": "SCI2-04-D02",
+      "kind": "자료해석",
+      "stimulus": null,
+      "question": "CuO + H₂ → Cu + H₂O. 산소를 얻는 물질과 잃는 물질의 순서로 옳은 것은?",
+      "options": [
+        {
+          "text": "H₂, CuO",
+          "feedback": "맞아요. H₂는 물로, CuO는 구리로 변한다."
+        },
+        {
+          "text": "CuO, H₂",
+          "feedback": "얻는 쪽과 잃는 쪽이 반대이다."
+        },
+        {
+          "text": "Cu, H₂O",
+          "feedback": "둘 다 생성물이다."
+        },
+        {
+          "text": "H₂O, Cu",
+          "feedback": "생성물은 반응 전 산소 이동의 주체가 아니다."
+        },
+        {
+          "text": "CuO, Cu",
+          "feedback": "CuO는 산소를 잃는다."
+        }
+      ],
+      "answer_index": 1,
+      "explanation": "H₂는 물로, CuO는 구리로 변한다."
+    },
+    {
+      "id": "SCI2-04-P1-01",
+      "kind": "실전문제 세트 1",
+      "stimulus": null,
+      "question": "Mg가 Mg²⁺로 변할 때 이동하는 전자는?",
+      "options": [
+        {
+          "text": "1개 방출",
+          "feedback": "전하가 +1이 아니라 +2이다."
+        },
+        {
+          "text": "2개 획득",
+          "feedback": "전자를 얻으면 음전하 쪽으로 변한다."
+        },
+        {
+          "text": "1개 획득",
+          "feedback": "획득은 환원 방향이다."
+        },
+        {
+          "text": "3개 방출",
+          "feedback": "전자 3개를 잃으면 +3이다."
+        },
+        {
+          "text": "2개 방출",
+          "feedback": "맞아요. +2 전하가 되려면 전자 두 개를 잃는다."
+        }
+      ],
+      "answer_index": 5,
+      "explanation": "+2 전하가 되려면 전자 두 개를 잃는다."
+    },
+    {
+      "id": "SCI2-04-P1-02",
+      "kind": "실전문제 세트 1",
+      "stimulus": null,
+      "question": "Cu²⁺ + 2e⁻ → Cu에서 환원되는 입자는?",
+      "options": [
+        {
+          "text": "Cu²⁺",
+          "feedback": "맞아요. 반응 전 구리 이온이 전자를 받는다."
+        },
+        {
+          "text": "Cu",
+          "feedback": "Cu는 생성물이다."
+        },
+        {
+          "text": "Zn",
+          "feedback": "Zn은 이 반쪽 반응에 없다."
+        },
+        {
+          "text": "Zn²⁺",
+          "feedback": "Zn²⁺는 이 식에 없다."
+        },
+        {
+          "text": "H⁺",
+          "feedback": "수소 이온은 이 식에 없다."
+        }
+      ],
+      "answer_index": 1,
+      "explanation": "반응 전 구리 이온이 전자를 받는다."
+    },
+    {
+      "id": "SCI2-04-P1-03",
+      "kind": "실전문제 세트 1",
+      "stimulus": null,
+      "question": "산화·환원 반응에서 보존되는 것은?",
+      "options": [
+        {
+          "text": "금속판 질량",
+          "feedback": "석출과 용해로 판 질량은 변한다."
+        },
+        {
+          "text": "전체 전하",
+          "feedback": "맞아요. 반응 전후 전체 전하가 보존된다."
+        },
+        {
+          "text": "용액 색깔",
+          "feedback": "용액 색은 달라질 수 있다."
+        },
+        {
+          "text": "기체 부피",
+          "feedback": "기체 부피는 조건에 따라 변한다."
+        },
+        {
+          "text": "이온 개수",
+          "feedback": "이온 수는 계수에 따라 변한다."
+        }
+      ],
+      "answer_index": 2,
+      "explanation": "반응 전후 전체 전하가 보존된다."
+    },
+    {
+      "id": "SCI2-04-P1-04",
+      "kind": "실전문제 세트 1",
+      "stimulus": null,
+      "question": "CuO + H₂ → Cu + H₂O에서 산화되는 반응물은?",
+      "options": [
+        {
+          "text": "CuO",
+          "feedback": "CuO는 산소를 잃는다."
+        },
+        {
+          "text": "Cu",
+          "feedback": "Cu는 생성물이다."
+        },
+        {
+          "text": "H₂",
+          "feedback": "맞아요. 수소가 산소를 얻는다."
+        },
+        {
+          "text": "H₂O",
+          "feedback": "물은 생성물이다."
+        },
+        {
+          "text": "O₂",
+          "feedback": "O₂는 반응식에 없다."
+        }
+      ],
+      "answer_index": 3,
+      "explanation": "수소가 산소를 얻는다."
+    },
+    {
+      "id": "SCI2-04-P1-05",
+      "kind": "실전문제 세트 1",
+      "stimulus": null,
+      "question": "산소 없이 진행되는 산화·환원 반응은?",
+      "options": [
+        {
+          "text": "NaCl → Na⁺ + Cl⁻",
+          "feedback": "이온의 해리는 산화수 변화가 아니다."
+        },
+        {
+          "text": "H₂O(l) → H₂O(g)",
+          "feedback": "기화는 상태 변화이다."
+        },
+        {
+          "text": "H⁺ + OH⁻ → H₂O",
+          "feedback": "이 중화에는 산화수 변화가 없다."
+        },
+        {
+          "text": "Zn + Cu²⁺ → Zn²⁺ + Cu",
+          "feedback": "맞아요. Zn과 Cu²⁺ 사이에서 전자가 이동한다."
+        },
+        {
+          "text": "CO₂(g) → CO₂(s)",
+          "feedback": "승화 또는 응결은 상태 변화이다."
+        }
+      ],
+      "answer_index": 4,
+      "explanation": "Zn과 Cu²⁺ 사이에서 전자가 이동한다."
+    },
+    {
+      "id": "SCI2-04-P2-01",
+      "kind": "실전문제 세트 2",
+      "stimulus": null,
+      "question": "2Mg + O₂ → 2MgO에서 산화되는 물질은?",
+      "options": [
+        {
+          "text": "O₂",
+          "feedback": "산소는 환원되는 쪽이다."
+        },
+        {
+          "text": "MgO",
+          "feedback": "MgO는 생성물이다."
+        },
+        {
+          "text": "H₂",
+          "feedback": "H₂는 반응물에 없다."
+        },
+        {
+          "text": "CuO",
+          "feedback": "CuO는 반응물에 없다."
+        },
+        {
+          "text": "Mg",
+          "feedback": "맞아요. Mg가 산소와 결합한다."
+        }
+      ],
+      "answer_index": 5,
+      "explanation": "Mg가 산소와 결합한다."
+    },
+    {
+      "id": "SCI2-04-P2-02",
+      "kind": "실전문제 세트 2",
+      "stimulus": null,
+      "question": "Fe²⁺ → Fe³⁺ + e⁻의 설명으로 옳은 것은?",
+      "options": [
+        {
+          "text": "철 이온이 산화된다.",
+          "feedback": "맞아요. 전자 하나를 잃는 산화이다."
+        },
+        {
+          "text": "철 이온이 환원된다.",
+          "feedback": "전자 손실은 산화이다."
+        },
+        {
+          "text": "철 원자핵이 변한다.",
+          "feedback": "원자핵은 바뀌지 않는다."
+        },
+        {
+          "text": "양성자 수가 증가한다.",
+          "feedback": "양성자 수는 그대로이다."
+        },
+        {
+          "text": "전자 수가 증가한다.",
+          "feedback": "전자 수는 감소한다."
+        }
+      ],
+      "answer_index": 1,
+      "explanation": "전자 하나를 잃는 산화이다."
+    },
+    {
+      "id": "SCI2-04-P2-03",
+      "kind": "실전문제 세트 2",
+      "stimulus": null,
+      "question": "Zn + Cu²⁺ → Zn²⁺ + Cu에서 산화제는? (선택 심화)",
+      "options": [
+        {
+          "text": "Zn",
+          "feedback": "Zn은 환원제이다."
+        },
+        {
+          "text": "Cu²⁺",
+          "feedback": "맞아요. Cu²⁺가 전자를 받아 Zn을 산화시킨다."
+        },
+        {
+          "text": "Zn²⁺",
+          "feedback": "Zn²⁺는 생성물이다."
+        },
+        {
+          "text": "Cu",
+          "feedback": "Cu는 생성물이다."
+        },
+        {
+          "text": "e⁻",
+          "feedback": "전자는 전달되는 입자이다."
+        }
+      ],
+      "answer_index": 2,
+      "explanation": "Cu²⁺가 전자를 받아 Zn을 산화시킨다."
+    },
+    {
+      "id": "SCI2-04-P2-04",
+      "kind": "실전문제 세트 2",
+      "stimulus": null,
+      "question": "Al → Al³⁺ + 3e⁻에서 Al 원자 4개가 잃는 전자 수는?",
+      "options": [
+        {
+          "text": "3개",
+          "feedback": "원자 한 개의 전자 수이다."
+        },
+        {
+          "text": "4개",
+          "feedback": "원자 수와 전자 수를 구별한다."
+        },
+        {
+          "text": "12개",
+          "feedback": "맞아요. 4×3=12개이다."
+        },
+        {
+          "text": "7개",
+          "feedback": "더하는 대신 곱한다."
+        },
+        {
+          "text": "16개",
+          "feedback": "원자 한 개당 네 개가 아니다."
+        }
+      ],
+      "answer_index": 3,
+      "explanation": "4×3=12개이다."
+    },
+    {
+      "id": "SCI2-04-P2-05",
+      "kind": "실전문제 세트 2",
+      "stimulus": null,
+      "question": "산화·환원 반응에서 산화되는 물질과 환원되는 물질을 구별하는 방법은?",
+      "options": [
+        {
+          "text": "반응물의 질량만 비교",
+          "feedback": "질량만으로 산화 여부를 판단할 수 없다."
+        },
+        {
+          "text": "생성물의 색깔만 비교",
+          "feedback": "색만으로 확정할 수 없다."
+        },
+        {
+          "text": "반응 용기의 크기 비교",
+          "feedback": "용기 크기는 기준이 아니다."
+        },
+        {
+          "text": "전자 손실과 획득 비교",
+          "feedback": "맞아요. 전자 이동 또는 산소 이동을 비교한다."
+        },
+        {
+          "text": "반응물의 상태만 비교",
+          "feedback": "상태 변화만으로는 판단할 수 없다."
+        }
+      ],
+      "answer_index": 4,
+      "explanation": "전자 이동 또는 산소 이동을 비교한다."
+    }
+  ]
+}

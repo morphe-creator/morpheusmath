@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:morpheusmath/core/services/server_ai_proxy.dart';
 import 'package:morpheusmath/features/settings/presentation/gemini_api_key_screen.dart';
 
 enum PassageAnalysisMode { fast, precise }
@@ -102,4 +103,18 @@ class _ModeOption extends StatelessWidget {
       ),
     );
   }
+}
+
+const preciseAnalysisFallbackSnackMessage =
+    '정밀 분석 지연으로 빠른 분석으로 전환해 완료했습니다.';
+
+void beginPreciseAnalysisFallbackWatch() =>
+    ServerAiProxy.beginFallbackWatch();
+
+void showPreciseAnalysisFallbackSnackBarIfNeeded(BuildContext context) {
+  if (!context.mounted) return;
+  if (!ServerAiProxy.consumeOpenaiToGrokFallback()) return;
+  ScaffoldMessenger.of(context).showSnackBar(
+    const SnackBar(content: Text(preciseAnalysisFallbackSnackMessage)),
+  );
 }

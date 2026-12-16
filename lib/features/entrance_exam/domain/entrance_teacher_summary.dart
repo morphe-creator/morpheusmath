@@ -117,7 +117,13 @@ EntranceExamTeacherSummary buildEntranceExamTeacherSummary({
   final visibleBand = band ?? entranceBandFor(grade);
   final subjects = <EntranceExamTeacherSubject>[
     for (final subject in EntranceSubject.values)
-      if (!subject.isComingSoon &&
+      if (!(visibleBand == null
+              ? subject.isComingSoon ||
+                  ((subject == EntranceSubject.science ||
+                          subject == EntranceSubject.social) &&
+                      state.statusOf(subject).kind ==
+                          EntranceStatusKind.notStarted)
+              : subject.isComingSoonFor(visibleBand)) &&
           (visibleBand == null || subject.isVisibleFor(visibleBand)))
         _row(state, subject),
   ];

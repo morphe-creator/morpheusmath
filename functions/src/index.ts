@@ -1,3 +1,6 @@
+import {advanceLobbyStars, isLobbyRoom, pickLobbyStar} from "./lobby_stars";
+import {getSailPracticeRanking, sailRankingUid, submitSailPracticeResult} from "./sailPracticeRanking";
+import {finishReferralReward, getMyReferralStatus, referralUid, registerReferralCode, takeReferralReward} from "./referrals";
 import {createHash} from "crypto";
 import {initializeApp} from "firebase-admin/app";
 import {FieldValue, getFirestore} from "firebase-admin/firestore";
@@ -110,16 +113,47 @@ function requireAuth(request: CallableRequest): string {
   return request.auth.uid;
 }
 
-function softRateLimit(uid: string): void {
-  const now = Date.now();
-  const prev = lastCallByUid.get(uid);
-  if (prev != null && now - prev < MIN_INTERVAL_MS) {
-    throw new HttpsError(
-      "resource-exhausted",
-      "요청이 너무 빠릅니다. 잠시 후 다시 시도하세요.",
-    );
+function sleep(ms: number): Promise<void> {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+const TRANSIENT_HTTP_STATUSES = new Set([429, 500, 502, 503, 504]);
+
+function isTransientHttpStatus(status: number): boolean {
+  return TRANSIENT_HTTP_STATUSES.has(status);
+}
+
+function isTransientNetworkError(err: unknown): boolean {
+  if (err instanceof HttpsError) return false;
+  if (err instanceof TypeError) return true;
+  const msg = err instanceof Error ? err.message : String(err);
+  return /fetch failed|network|ECONNRESET|ETIMEDOUT|ENOTFOUND|EAI_AGAIN|socket|aborted|timeout/i.test(msg);
+}
+
+function httpStatusFromError(err: unknown): number | undefined {
+  const tagged = err as {httpStatus?: number};
+  if (typeof tagged.httpStatus === "number") return tagged.httpStatus;
+  const msg = err instanceof Error ? err.message : String(err);
+  const match = msg.match(/요청 실패 \((\d+)\)/);
+  return match ? Number(match[1]) : undefined;
+}
+
+function briefError(err: unknown, max = 200): string {
+  const msg = err instanceof Error ? err.message : String(err);
+  return msg.slice(0, max);
+}
+
+/** Keep a minimum interval, but wait instead of failing mid multi-step analysis. */
+async function softRateLimit(uid: string): Promise<void> {
+  while (true) {
+    const now = Date.now();
+    const prev = lastCallByUid.get(uid);
+    if (prev == null || now - prev >= MIN_INTERVAL_MS) {
+      lastCallByUid.set(uid, now);
+      return;
+    }
+    await sleep(MIN_INTERVAL_MS - (now - prev));
   }
-  lastCallByUid.set(uid, now);
 }
 
 function clampMaxTokens(value: unknown): number {
@@ -157,45 +191,83 @@ async function callOpenAiCompatibleChat(opts: {
     });
   };
 
-  let res = await attempt(opts.preferJsonObject);
-  if (!res.ok && opts.preferJsonObject) {
-    const errText = await res.text();
+  const isJsonFormatRejection = (status: number, errText: string): boolean => {
     const lower = errText.toLowerCase();
-    if (
+    return (
       lower.includes("response_format") ||
       lower.includes("json_object") ||
       lower.includes("json mode") ||
-      res.status === 400
-    ) {
-      res = await attempt(false);
-      if (!res.ok) {
-        throw new HttpsError(
-          "internal",
-          `${opts.label} 요청 실패 (${res.status}): ${errText.slice(0, 400)}`,
-        );
+      status === 400
+    );
+  };
+
+  const throwHttpFailure = (status: number, errText: string): never => {
+    const err = new HttpsError(
+      "internal",
+      `${opts.label} 요청 실패 (${status}): ${errText.slice(0, 400)}`,
+    ) as HttpsError & {httpStatus?: number};
+    err.httpStatus = status;
+    throw err;
+  };
+
+  const fetchAttempt = async (withJson: boolean): Promise<Response> => {
+    try {
+      return await attempt(withJson);
+    } catch (err) {
+      if (isTransientNetworkError(err)) {
+        const wrapped = new Error(
+          err instanceof Error ? err.message : String(err),
+        ) as Error & {transientNetwork?: boolean};
+        wrapped.transientNetwork = true;
+        throw wrapped;
       }
-    } else {
       throw new HttpsError(
         "internal",
-        `${opts.label} 요청 실패 (${res.status}): ${errText.slice(0, 400)}`,
+        `${opts.label} 요청 실패: ${briefError(err, 400)}`,
       );
     }
-  } else if (!res.ok) {
-    const errText = await res.text();
-    throw new HttpsError(
-      "internal",
-      `${opts.label} 요청 실패 (${res.status}): ${errText.slice(0, 400)}`,
-    );
-  }
-
-  const data = (await res.json()) as {
-    choices?: Array<{message?: {content?: string | null}}>;
   };
-  const text = data.choices?.[0]?.message?.content?.trim() ?? "";
-  if (!text) {
-    throw new HttpsError("internal", `${opts.label}가 빈 응답을 반환했습니다.`);
+
+  const runOnce = async (): Promise<string> => {
+    let res = await fetchAttempt(opts.preferJsonObject);
+    if (!res.ok && opts.preferJsonObject) {
+      const errText = await res.text();
+      if (isJsonFormatRejection(res.status, errText)) {
+        res = await fetchAttempt(false);
+        if (!res.ok) {
+          const retryText = await res.text();
+          throwHttpFailure(res.status, retryText || errText);
+        }
+      } else {
+        throwHttpFailure(res.status, errText);
+      }
+    } else if (!res.ok) {
+      const errText = await res.text();
+      throwHttpFailure(res.status, errText);
+    }
+
+    const data = (await res.json()) as {
+      choices?: Array<{message?: {content?: string | null}}>;
+    };
+    const text = data.choices?.[0]?.message?.content?.trim() ?? "";
+    if (!text) {
+      throw new HttpsError("internal", `${opts.label}가 빈 응답을 반환했습니다.`);
+    }
+    return text;
+  };
+
+  try {
+    return await runOnce();
+  } catch (err) {
+    const status = httpStatusFromError(err);
+    const transient =
+      (typeof status === "number" && isTransientHttpStatus(status)) ||
+      (err as {transientNetwork?: boolean}).transientNetwork === true ||
+      isTransientNetworkError(err);
+    if (!transient) throw err;
+    await sleep(1000);
+    return runOnce();
   }
-  return text;
 }
 
 function buildMessages(mode: Mode, prompt: string, images: VisionImage[]): ChatMessage[] {
@@ -274,7 +346,7 @@ export const aiComplete = onCall(
   },
   async (request) => {
     const uid = requireAuth(request);
-    softRateLimit(uid);
+    await softRateLimit(uid);
 
     const data = (request.data ?? {}) as AiCompleteRequest;
     const rawProvider = data.provider;
@@ -379,9 +451,44 @@ export const aiComplete = onCall(
     };
 
     if (provider === "openai") {
-      const text = await tryOpenAi();
-      console.info("[aiComplete] success", {uid, providerUsed: "openai", mode});
-      return {text, providerUsed: "openai"};
+      try {
+        const text = await tryOpenAi();
+        console.info("[aiComplete] success", {uid, providerUsed: "openai", mode});
+        return {text, providerUsed: "openai"};
+      } catch (openaiErr) {
+        if (!xaiKey) throw openaiErr;
+        console.warn("[aiComplete] openai failed; trying grok", {
+          uid,
+          mode,
+          error: briefError(openaiErr, 240),
+        });
+        try {
+          const text = await tryGrok();
+          console.info("[aiComplete] success", {
+            uid,
+            providerUsed: "grok",
+            fallbackFrom: "openai",
+            mode,
+          });
+          return {
+            text,
+            providerUsed: "grok",
+            fallbackFrom: "openai",
+            openaiError: briefError(openaiErr, 200),
+          };
+        } catch (grokErr) {
+          console.error("[aiComplete] both providers failed", {
+            uid,
+            mode,
+            openaiError: briefError(openaiErr, 180),
+            grokError: briefError(grokErr, 180),
+          });
+          throw new HttpsError(
+            "internal",
+            `GPT·Grok 모두 실패. GPT: ${briefError(openaiErr, 180)} / Grok: ${briefError(grokErr, 180)}`,
+          );
+        }
+      }
     }
     if (provider === "grok") {
       const text = await tryGrok();
@@ -437,6 +544,9 @@ const PURCHASE_PRODUCTS: Record<string, number> = {
   stars_150: 150,
   stars_300: 300,
   stars_600: 600,
+  stars_2200: 2200,
+  stars_4000: 4000,
+  stars_8500: 8500,
   teacher_monthly: 0,
   teacher_seats_10: 0,
 };
@@ -995,48 +1105,9 @@ export const claimStarReward = onCall(
 // 서버 기준 2시간 단위. Date.now()의 epoch 경계를 사용해 모든 디바이스가
 // 같은 시각에 같은 활성 별을 보도록 한다.
 const LOBBY_CYCLE_MS = 2 * 60 * 60 * 1000;
-const LOBBY_ROOMS = [
-  "main-lobby",
-  "floor2-lobby",
-  "floor3-lobby",
-  "dorm",
-  "teachers-office",
-  "classroom-math",
-  "classroom-english",
-  "classroom-science",
-  "classroom-korean",
-  "classroom-history",
-  "classroom-social",
-] as const;
-type LobbyRoomId = typeof LOBBY_ROOMS[number];
-
 /** 서버 시각 기준 2시간 주기 번호(epoch 기준). 클라이언트 시각은 쓰지 않는다. */
 function lobbyCycleNow(now = Date.now()): number {
   return Math.floor(now / LOBBY_CYCLE_MS);
-}
-
-type ActiveLobbyStar = {slot: number; roomId: LobbyRoomId} | null;
-
-function randomLobbyRoom(): LobbyRoomId {
-  return LOBBY_ROOMS[Math.floor(Math.random() * LOBBY_ROOMS.length)];
-}
-
-/** 같은 주기에는 하나의 활성 별과 하나의 방만 유지한다. */
-function activeLobbyStarAt(
-  state: Record<string, unknown> | undefined,
-  cycleNow: number,
-): ActiveLobbyStar {
-  if (state && state.activeHour === cycleNow) {
-    const slot = typeof state.activeSlot === "number" && Number.isInteger(state.activeSlot)
-      ? state.activeSlot
-      : null;
-    const room = typeof state.activeRoomId === "string" &&
-      (LOBBY_ROOMS as readonly string[]).includes(state.activeRoomId)
-      ? state.activeRoomId as LobbyRoomId
-      : null;
-    return slot !== null && room !== null ? {slot, roomId: room} : null;
-  }
-  return {slot: cycleNow, roomId: randomLobbyRoom()};
 }
 
 function shortMeta(value: unknown): string {
@@ -1058,7 +1129,7 @@ async function claimLobbyStar(
     ? data.slot as number
     : null;
   const requestedRoom = shortMeta(data?.roomId) || "main-lobby";
-  if (!(LOBBY_ROOMS as readonly string[]).includes(requestedRoom)) {
+  if (!isLobbyRoom(requestedRoom)) {
     throw new HttpsError("invalid-argument", "별 방 ID가 올바르지 않습니다.");
   }
   if (claim === "lobby-pick" && requested === null) {
@@ -1080,46 +1151,38 @@ async function claimLobbyStar(
     const red = readStar(progress, "redStars", 0);
     let blue = readStar(progress, "blueStars", 0);
     let yellow = readStar(progress, "yellowStars", 0);
-    const active = activeLobbyStarAt(
-      stateSnap.exists ? stateSnap.data() : undefined,
-      cycleNow,
-    );
-    const visibleSlots = active?.roomId === requestedRoom ? [active.slot] : [];
+    const supportsFloor5 = data?.lobbySlotsVersion === 2;
+    const next = advanceLobbyStars(stateSnap.data(), cycleNow, supportsFloor5);
+    let stars = next.stars;
+    const writeState = () => {
+      tx.set(stateRef, {lastCycle: next.lastCycle, stars, updatedAt: now}, {merge: true});
+    };
     const balances = () => ({
       redStars: red, blueStars: blue, yellowStars: yellow, redKnown, blueKnown, yellowKnown,
     });
-    const starState = () => ({
-      slots: visibleSlots,
-      hiddenStarCount: active === null ? 0 : 1,
-      activeRoomId: active?.roomId ?? null,
-    });
+    const starState = () => {
+      const visible = supportsFloor5 ? stars : stars.filter((star) => star.roomId !== "floor5-lobby");
+      return {
+        slots: visible.filter((star) => star.roomId === requestedRoom).map((star) => star.slot),
+        hiddenStarCount: visible.length,
+        activeRoomId: visible[0]?.roomId ?? null,
+      };
+    };
     if (claim === "lobby-status") {
-      tx.set(stateRef, {
-        activeHour: cycleNow,
-        activeSlot: active?.slot ?? null,
-        activeRoomId: active?.roomId ?? null,
-        updatedAt: now,
-      }, {merge: true});
+      writeState();
       return {status: "status", kind: "blue", amount: 0, ...starState(), ...balances()};
     }
-    const slot = claim === "lobby-pick" ? requested as number : active?.slot;
-    const isActivePick = active !== null && slot === active.slot &&
-      (claim !== "lobby-pick" || active.roomId === requestedRoom);
-    const grantRef = isActivePick && slot !== undefined
-      ? logCol.doc(`lobby_${slot}`)
-      : null;
+    const pick = pickLobbyStar(stars, requestedRoom, requested, cycleNow, claim === "lobby-hour");
+    const slot = pick?.slot;
+    const grantRef = slot === undefined ? null : logCol.doc(`lobby_${slot}`);
     const dupSnap = grantRef ? await tx.get(grantRef) : null;
-    if (grantRef === null || slot === undefined || !isActivePick || dupSnap?.exists) {
-      tx.set(stateRef, {
-        activeHour: cycleNow,
-        activeSlot: active?.slot ?? null,
-        activeRoomId: active?.roomId ?? null,
-        updatedAt: now,
-      }, {merge: true});
+    if (grantRef === null || dupSnap?.exists) {
+      if (dupSnap?.exists) stars = stars.filter((star) => star.slot !== slot);
+      writeState();
       tx.set(logCol.doc(), {
-        uid, claim, slot: slot ?? null, status: "rejected",
-        reason: slot === undefined ? "empty" : dupSnap?.exists ? "duplicate-slot" : "slot-not-available",
-        kind: null, amount: 0, available: active === null ? 0 : 1,
+        uid, claim, slot: slot ?? requested, status: "rejected",
+        reason: dupSnap?.exists ? "duplicate-slot" : "slot-not-available",
+        kind: null, amount: 0, available: stars.length,
         appVersion, platform, serverTime: FieldValue.serverTimestamp(), createdAt: now,
       });
       return {status: "none", kind: "blue", amount: 0, ...starState(), ...balances()};
@@ -1131,12 +1194,8 @@ async function claimLobbyStar(
     const grantedKnown = kind === "yellow" ? yellowKnown : blueKnown;
     if (kind === "yellow" && yellowKnown) yellow = clampStar(yellow + amount);
     if (kind === "blue" && blueKnown) blue = clampStar(blue + amount);
-    tx.set(stateRef, {
-      activeHour: cycleNow,
-      activeSlot: null,
-      activeRoomId: null,
-      updatedAt: now,
-    }, {merge: true});
+    stars = stars.filter((star) => star.slot !== slot);
+    writeState();
     // 같은 slot 문서는 한 번만 만들어진다(이미 있으면 위에서 거절됨).
     tx.set(grantRef, {
       uid, claim: "lobby-hour", via: claim, slot, status: "granted",
@@ -1156,9 +1215,7 @@ async function claimLobbyStar(
       kind,
       amount,
       slot,
-      slots: [],
-      hiddenStarCount: 0,
-      activeRoomId: null,
+      ...starState(),
       ...balances(),
     };
   });
@@ -1954,3 +2011,25 @@ export const listStarAnomalies = onCall(async (request) => {
   }));
   return {items: items.map((x) => ({...x, nickname: names[(x as {uid?: string}).uid ?? ""] ?? ""}))};
 });
+
+
+/** A friend ID can be registered once per verified account. */
+export const getMyReferralCode = onCall({region: REGION, invoker: "public"}, (request) =>
+  getMyReferralStatus(adminDb, referralUid(request)));
+
+export const redeemReferralCode = onCall({region: REGION, invoker: "public"}, (request) =>
+  registerReferralCode(adminDb, referralUid(request), request.data?.code));
+
+export const claimReferralReward = onCall({region: REGION, invoker: "public"}, (request) =>
+  takeReferralReward(adminDb, referralUid(request), request.data?.device));
+
+export const acknowledgeReferralReward = onCall({region: REGION, invoker: "public"}, (request) =>
+  finishReferralReward(adminDb, referralUid(request), request.data?.device, request.data?.receipt));
+
+
+/** Sail practice leaderboard. Client-reported; no rewards and no official verification. */
+export const submitSailPracticeScore = onCall({region: REGION, invoker: "public"}, (request) =>
+  submitSailPracticeResult(adminDb, sailRankingUid(request), request.data));
+
+export const listSailPracticeScores = onCall({region: REGION, invoker: "public"}, (request) =>
+  getSailPracticeRanking(adminDb, sailRankingUid(request)));

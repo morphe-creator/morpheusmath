@@ -5,6 +5,34 @@
 library;
 
 import 'package:morpheusmath/features/math_training/elementary/data/grade1_addsub.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/high1_fn.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/high1_circle.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/high1_movement.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/high1_line.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/high1_counting.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/high1_matrix.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/high1_equation.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/high1_polynomial.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/high1_remainder.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/high1_prop.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/high1_set.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/high2_diff.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/high1_absfn.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/high2_absfn.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/high2_explog.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/high2_trig.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/high2_seq.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/high2_integ.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/high3_comb.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/high3_prob.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/high3_stat.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/high3_space.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/high3_vec.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/high3_conic.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/high3_seqlim.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/high3_diff2.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/high3_integ2.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/high2_limit.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/grade1_numbers.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/grade1_shapes_measure.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/grade2_addsub.dart';
@@ -31,6 +59,19 @@ import 'package:morpheusmath/features/math_training/elementary/data/mid2_term2_p
 import 'package:morpheusmath/features/math_training/elementary/data/mid2_term2_quad.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/mid2_term2_similar.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/mid2_term2_triangle.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/mid3_term1_factor.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/mid3_term1_quadeq.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/mid3_term1_quadfn.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/mid3_term1_quadrel.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/mid3_term1_radical.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/mid3_term1_root.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/mid3_term2_circle.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/mid3_term2_stat.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/mid3_term2_trig.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/high3_ai_intro.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/high3_ai_data.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/high3_ai_pred.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/high3_ai_opt.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_course.dart';
 
 final ElemUnit unitAddSub1 = ElemUnit(
@@ -237,8 +278,99 @@ final ElemGradeCourse middle2Course = ElemGradeCourse(
   ],
 );
 
-/// 과정 제목. 1~6 은 초등 N학년, 7~9 는 중1~중3.
-String elemCourseTitle(int grade) => grade >= 7 ? '중${grade - 6} 수학' : '초등 $grade학년 수학';
+/// 중3(grade 9) 과정. 중1 · 중2와 같은 틀(개념 원고 + 연습 단계, 진행 키는 `중3-…` ID).
+/// 단원 구성안(2022 개정 [9수01-07]~[9수04-09], 8단원)은 docs/codex/math_edit_map.md 「중3 과정」에 있다.
+/// 2단원씩 만든다: 지금은 1학기 제곱근과 실수 · 근호를 포함한 식의 계산 · 다항식의 곱셈과 인수분해 · 이차방정식 · 이차함수와 그 그래프,
+/// 그리고 심화 단원 이차함수와 이차방정식의 관계(판별식 · 허수 맛보기, 교육과정 밖)까지 들어 있다.
+/// 2학기는 삼각비 · 원의 성질 · 통계(대푯값 · 산포도 · 상자그림 · 산점도와 상관관계).
+final ElemGradeCourse middle3Course = ElemGradeCourse(
+  grade: 9,
+  units: [
+    // 1학기
+    unitM3Root,
+    unitM3Radical,
+    unitM3Factor,
+    unitM3Quadeq,
+    unitM3Quadfn,
+    unitM3Quadrel,
+    // 2학기
+    unitM3Trig,
+    unitM3Circle,
+    unitM3Stat,
+  ],
+);
+
+/// 고1(grade 10) 과정. 중등과 같은 틀(개념 원고 + 연습 단계 + 심화 사다리 + 대단원 평가, 진행 키는 `고1-…` ID).
+/// 2학기(공통수학2) 단원을 한 단원씩 만든다. 지금은 평면좌표와 직선의 방정식 · 집합 · 명제 · 함수(개념 · 개념 이해 O/X · 연산 · Lv 2~4 · 대단원 평가).
+/// 2022 개정 공통수학2 순서(도형의 방정식 → 집합과 명제 → 함수)에 맞춰 직선 단원을 2학기 맨 앞에 둔다. 잠금은 단원별이라 기존 단원 진도에는 영향이 없다.
+/// 1학기: 나머지정리 시범 단원부터 연다.
+final ElemGradeCourse high1Course = ElemGradeCourse(
+  grade: 10,
+  units: [
+    // 1학기 시범 단원
+    unitH1Polynomial,
+    unitH1Equation,
+    unitH1Counting,
+    unitH1Matrix,
+    unitH1Remainder,
+    // 2학기
+    unitH1Line,
+    unitH1Circle,
+    unitH1Movement,
+    unitH1Set,
+    unitH1Prop,
+    unitH1Fn,
+    unitH1AbsFn,
+  ],
+);
+
+/// 고2(grade 11) 과정. 고1과 같은 틀(개념 원고 + 연습 단계 + 심화 사다리 + 대단원 평가, 진행 키는 `고2-…` ID).
+/// 1학기(대수) 지수함수와 로그함수 · 삼각함수 · 수열, 2학기(미적분Ⅰ) 함수의 극한과 연속 · 미분 · 적분 · 절댓값 함수의 미분과 적분(추가학습).
+final ElemGradeCourse high2Course = ElemGradeCourse(
+  grade: 11,
+  units: [
+    // 1학기
+    unitH2ExpLog,
+    unitH2Trig,
+    unitH2Seq,
+    // 2학기
+    unitH2Limit,
+    unitH2Diff,
+    unitH2Integ,
+    unitH2AbsFn,
+  ],
+);
+
+/// 고3(grade 12) 과정. 고1 · 고2와 같은 틀(개념 원고 + 연습 단계 + 심화 사다리 + 대단원 평가, 진행 키는 `고3-…` ID).
+/// 1학기 「확률과 통계」 경우의 수 · 확률 · 통계.
+final ElemGradeCourse high3Course = ElemGradeCourse(
+  grade: 12,
+  units: [
+    // 1학기(확률과 통계)
+    unitH3Comb,
+    unitH3Prob,
+    unitH3Stat,
+    // 2학기(미적분Ⅱ: 수열의 극한 → 여러 가지 미분법 → 여러 가지 적분법)
+    unitH3SeqLim,
+    unitH3Diff2,
+    unitH3Integ2,
+    unitH3Conic,
+    unitH3Vec,
+    unitH3Space,
+    // 2학기(인공지능 수학: 인공지능과 수학 → 자료의 표현 → 분류와 예측 → 최적화와 의사결정)
+    unitH3AiIntro,
+    unitH3AiData,
+    unitH3AiPred,
+    unitH3AiOpt,
+  ],
+);
+
+/// 과정 제목. 1~6 은 초등 N학년, 7~9 는 중1~중3, 10~12 는 고1~고3.
+String elemCourseTitle(int grade) => grade >= 10
+    ? '고${grade - 9} 수학'
+    : grade >= 7
+        ? '중${grade - 6} 수학'
+        : '초등 $grade학년 수학';
 
 abstract final class ElemCourses {
   /// 준비된 학년(초1~6, 중1=7, 중2=8). 아직 없는 학년은 null.
@@ -251,6 +383,10 @@ abstract final class ElemCourses {
         6 => grade6Course,
         7 => middle1Course,
         8 => middle2Course,
+        9 => middle3Course,
+        10 => high1Course,
+        11 => high2Course,
+        12 => high3Course,
         _ => null,
       };
 
@@ -263,6 +399,12 @@ abstract final class ElemCourses {
   /// 준비된 중등 학년(중1=7 …).
   static List<int> get middleGrades => [
         for (var g = 7; g <= 9; g++)
+          if (forGrade(g) != null) g,
+      ];
+
+  /// 준비된 고등 학년(고1=10 …).
+  static List<int> get highGrades => [
+        for (var g = 10; g <= 12; g++)
           if (forGrade(g) != null) g,
       ];
 }

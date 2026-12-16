@@ -12,6 +12,8 @@ import 'package:morpheusmath/core/services/purchase_recorder.dart';
 import 'package:morpheusmath/core/services/settings_repository.dart';
 import 'package:morpheusmath/features/math_training/data/gamification_repository.dart';
 import 'package:morpheusmath/features/social/data/cloud_sync_service.dart';
+import 'package:morpheusmath/features/horong_orb/data/horong_orb_wallet.dart';
+import 'package:morpheusmath/features/shop/data/shop_ad_orb_quota.dart';
 import 'package:morpheusmath/features/shop/data/shop_catalog.dart';
 import 'package:morpheusmath/features/shop/domain/star_pack.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -193,58 +195,50 @@ class ShopService {
   @visibleForTesting
   static Duration adClaimRetryDelay = const Duration(seconds: 21);
 
-  /// AdMob 리워드 광고 한 편 시청 후 별 지급. 서버가 서울 날짜 기준 하루 50회와
-  /// 최소 간격 20초를 확인한다. 연속 시청은 화면에서 한 편씩 사용자가 이어서 누른다.
-  /// 서버가 남은 횟수(remaining)를 알려 주면 [AdRewardResult.remaining]에 담는다.
-  Future<AdRewardResult> watchRewardedAd() async {
+  /// 리워드 광고만 재생한다. 보상 지급은 호출 쪽이 한다.
+  /// 성공(보상 조건 충족)이면 null, 실패면 이유.
+  Future<AdRewardFailure?> playRewardedAd() async {
     // 게스트는 광고 보상을 받을 수 없다. 광고를 보여 주기 전에 막는다.
     if (GamificationRepository.isGuest) {
-      return const AdRewardResult(
-        success: false,
-        reason: AdRewardFailure.notSupported,
-      );
+      return AdRewardFailure.notSupported;
     }
     // 오프라인이면 광고를 보여 주지 않는다(보고 나서 보상을 못 받는 일 방지).
     if (!await NetworkCheck.isOnline()) {
-      return const AdRewardResult(
-        success: false,
-        reason: AdRewardFailure.adFailed,
-      );
+      return AdRewardFailure.adFailed;
     }
 
     if (AdConfig.isMobileAdsSupported) {
       final showResult = await _ads.showRewardedAd();
       switch (showResult) {
         case AdShowResult.rewarded:
-          break;
+          return null;
         case AdShowResult.dismissedWithoutReward:
-          return const AdRewardResult(
-            success: false,
-            reason: AdRewardFailure.dismissedWithoutReward,
-          );
+          return AdRewardFailure.dismissedWithoutReward;
         case AdShowResult.loadFailed:
         case AdShowResult.showFailed:
-          return const AdRewardResult(
-            success: false,
-            reason: AdRewardFailure.adFailed,
-          );
+          return AdRewardFailure.adFailed;
         case AdShowResult.notSupported:
-          return const AdRewardResult(
-            success: false,
-            reason: AdRewardFailure.notSupported,
-          );
+          return AdRewardFailure.notSupported;
       }
     } else if (!kDebugMode) {
       // 웹·데스크톱 모의 보상은 디버그 빌드에서만.
-      return const AdRewardResult(
-        success: false,
-        reason: AdRewardFailure.notSupported,
-      );
+      return AdRewardFailure.notSupported;
     } else {
       debugPrint(
-        'ShopService.watchRewardedAd: non-mobile → simulated reward',
+        'ShopService.playRewardedAd: non-mobile → simulated reward',
       );
       await Future<void>.delayed(const Duration(seconds: 2));
+      return null;
+    }
+  }
+
+  /// AdMob 리워드 광고 한 편 시청 후 별 지급. 서버가 서울 날짜 기준 하루 50회와
+  /// 최소 간격 20초를 확인한다. 연속 시청은 화면에서 한 편씩 사용자가 이어서 누른다.
+  /// 서버가 남은 횟수(remaining)를 알려 주면 [AdRewardResult.remaining]에 담는다.
+  Future<AdRewardResult> watchRewardedAd() async {
+    final playFailure = await playRewardedAd();
+    if (playFailure != null) {
+      return AdRewardResult(success: false, reason: playFailure);
     }
 
     // 로그인 상태면 서버가 지급·횟수 제한을 정한다. 서버 잔액이 있으면 그 값에 맞춘다.
@@ -318,6 +312,50 @@ class ShopService {
     );
   }
 
+  /// 광고 한 편을 보고 호롱의 구슬 1개를 지급한다.
+  /// 서울 날짜 기준 하루 [ShopAdOrbQuota.dailyLimit]회까지.
+  Future<AdOrbRewardResult> watchRewardedAdForOrb({
+    required HorongOrbWallet wallet,
+    required HorongOrbGrant grant,
+    DateTime? now,
+  }) async {
+    final clock = now ?? DateTime.now();
+    final remaining = ShopAdOrbQuota.remainingToday(wallet, now: clock);
+    if (remaining <= 0) {
+      return const AdOrbRewardResult(
+        success: false,
+        reason: AdRewardFailure.dailyLimitReached,
+        remaining: 0,
+      );
+    }
+    final failure = await playRewardedAd();
+    if (failure != null) {
+      return AdOrbRewardResult(
+        success: false,
+        reason: failure,
+        remaining: remaining,
+      );
+    }
+    final used = ShopAdOrbQuota.usedToday(wallet, now: clock);
+    final ok = await grant(
+      ShopAdOrbQuota.orbsPerWatch,
+      reason: ShopAdOrbQuota.reason,
+      dedupeKey: ShopAdOrbQuota.dedupeKey(used + 1, now: clock),
+    );
+    if (!ok) {
+      return AdOrbRewardResult(
+        success: false,
+        reason: AdRewardFailure.adFailed,
+        remaining: remaining,
+      );
+    }
+    return AdOrbRewardResult(
+      success: true,
+      orbsGranted: ShopAdOrbQuota.orbsPerWatch,
+      remaining: remaining - 1,
+    );
+  }
+
   Future<GoogleSignInResult> signInWithGoogle() => _googleAuth.signIn();
 
   Future<void> signOutGoogle() => _googleAuth.signOut();
@@ -374,4 +412,25 @@ class AdRewardResult {
 
   /// 오늘 더 받을 수 있는 광고 보상 횟수. 서버가 알려 주지 않으면 null.
   final int? remaining;
+}
+
+/// 매점 구슬 광고 보상 지급 함수. [HorongOrbController.earn]과 같다.
+typedef HorongOrbGrant = Future<bool> Function(
+  int amount, {
+  required String reason,
+  String? dedupeKey,
+});
+
+class AdOrbRewardResult {
+  const AdOrbRewardResult({
+    required this.success,
+    this.orbsGranted = 0,
+    this.remaining = 0,
+    this.reason,
+  });
+
+  final bool success;
+  final int orbsGranted;
+  final int remaining;
+  final AdRewardFailure? reason;
 }

@@ -5,7 +5,19 @@
 /// 트리 칸의 단원 id·단계 id·진도 키(`elem_course_v1`)는 바꾸지 않는다.
 /// 앞 단계를 통과하지 않은 단계도 확인 뒤 열 수 있다(잠금은 안내만).
 /// 호롱 포인트(수수께끼·다음 유형 힌트·단원 축하)는 [ElemHollong.points] 로 끈다.
+///
+/// 심화 사다리가 등록된 대단원([ElemAdvancedRegistry])은 줄 오른쪽에
+/// `[응용 Lv 2] → [심화 Lv 3] → [최상위 Lv 4] → [대단원 평가]` 노드를 더 잇는다.
+/// 레벨 노드는 ① 개념정리(호롱이 풀이 요령) ② 문제풀이를 고르는 시트를, 대단원 평가는 난이도(하 · 중 · 상, 20문제) 선택을 연다.
+/// 기본 소단원 진도 · stage id · 하늘 별은 그대로이고, 심화 · 평가는 하늘 별을 쓰지 않는다.
+///
+/// 준비 개념([ElemPrereqChecklist])이 있는 대단원(초5~고2)은 노드 아래 「준비 n/m」 단추로 체크리스트를 연다.
+/// 아직 시작하지 않은 대단원이 있으면 맵 위에 안내 띠를 한 번 보인다. 체크 상태는 `elem_prereq_v1` 키에만 저장한다.
 library;
+
+import 'dart:math' show Random;
+
+import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
@@ -13,28 +25,53 @@ import 'package:morpheusmath/core/router/app_router.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:morpheusmath/core/constants/star_economy.dart';
 import 'package:morpheusmath/core/constants/star_ledger_category.dart';
+import 'package:morpheusmath/core/learning_pass/learning_pass_sheet.dart' show LearningPassDistributionNotice;
 import 'package:morpheusmath/core/services/content_progression.dart';
 import 'package:morpheusmath/core/services/lesson_mastery_store.dart';
 import 'package:morpheusmath/core/services/settings_repository.dart';
 import 'package:morpheusmath/core/services/wallet_star_gate.dart';
 import 'package:morpheusmath/features/math_training/data/gamification_repository.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/elem_final_shard_rewards.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/elem_lab_star.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/elem_prereq_checklist.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/elem_prereq_map.dart';
 import 'package:morpheusmath/features/social/data/cloud_sync_service.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:morpheusmath/features/horong_orb/data/starlight_crystal_wallet.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/h3_geo_unit_rewards.dart';
+import 'package:morpheusmath/features/horong_orb/data/horong_orb_wallet.dart';
+import 'package:morpheusmath/features/horong_orb/data/grade_reward_policy.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/elem_advanced_registry.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/elem_advanced_rewards.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/h3_ai_unit_rewards.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/h3_ai_core_exam.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/elem_unit_complete_rewards.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/elem_courses.dart';
+import 'package:morpheusmath/features/math_training/elementary/domain/elem_advanced.dart';
+import 'package:morpheusmath/features/math_training/elementary/domain/elem_unit_exam.dart';
+import 'package:morpheusmath/features/math_training/elementary/domain/math_mock_sampler.dart';
+import 'package:morpheusmath/features/math_training/elementary/domain/math_mock_short_answer.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/math_range_mock_setup.dart';
+import 'package:morpheusmath/core/exam/range_mock.dart';
+
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_advanced_ladder_view.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/h1_movement_bonus_screen.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/elem_drill_source.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/elem_progress_store.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_course.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_math_text.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_final_assessment.dart';
+import 'package:morpheusmath/features/math_training/elementary/domain/elem_stage_flow.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_concept_screen.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_drill_screen.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_hollong.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_practice_screen.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_prereq_checklist_sheet.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_subunit_chain.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_subunit_popup.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_widgets.dart';
 import 'package:morpheusmath/features/science/presentation/mech_energy/ey_chrome.dart';
+import 'package:morpheusmath/templates/prereq/prereq_review_ask.dart';
 
 class ElemCourseScreen extends ConsumerStatefulWidget {
   const ElemCourseScreen({
@@ -43,7 +80,18 @@ class ElemCourseScreen extends ConsumerStatefulWidget {
     this.store,
     this.enableSound = true,
     this.initialUnitId,
-  });
+    this.initialTreeId,
+    this.h3AiOnly = false,
+    this.mapHeader,
+    this.onMapBack,
+  }) : assert(!h3AiOnly || grade == 12);
+
+  /// 5층 정보교실의 보조 입구. 학습소 화면·시험 범위만 좁힌다.
+  final bool h3AiOnly;
+
+  /// Optional navigation supplied by the classroom hosting this map.
+  final Widget? mapHeader;
+  final VoidCallback? onMapBack;
 
   final int grade;
   final ElemProgressStore? store;
@@ -52,13 +100,14 @@ class ElemCourseScreen extends ConsumerStatefulWidget {
   /// 열자마자 이 대단원의 이어서 할 소단원 팝업을 연다(결과 화면 「아랫단계로」에서 온 경우).
   final String? initialUnitId;
 
+  /// [initialUnitId] 와 함께 주면 그 대단원의 이 소단원 팝업을 연다(준비 개념 「배우러 가기」에서 온 경우).
+  final String? initialTreeId;
+
   @override
   ConsumerState<ElemCourseScreen> createState() => _ElemCourseScreenState();
 }
 
 class _ElemCourseScreenState extends ConsumerState<ElemCourseScreen> {
-  static const _nodeW = 116.0;
-  static const _nodeStackH = 92.0;
 
   ElemProgressStore? _store;
   final _vScroll = ScrollController();
@@ -67,6 +116,18 @@ class _ElemCourseScreenState extends ConsumerState<ElemCourseScreen> {
   /// 한 회 문항 수(10·20·30). 기기에 저장한다.
   int get _count => _countOverride ?? _store?.questionCount ?? 10;
   int? _countOverride;
+  static const _riddleHiddenKey = 'math_course_riddle_hidden';
+  bool _riddleHidden = false;
+  bool _riddleToggled = false;
+
+  Future<void> _toggleRiddle() async {
+    setState(() {
+      _riddleToggled = true;
+      _riddleHidden = !_riddleHidden;
+    });
+    final prefs = _prefsCache ?? await _prefs();
+    await prefs.setBool(_riddleHiddenKey, _riddleHidden);
+  }
 
   void _setCount(int n) {
     setState(() => _countOverride = n);
@@ -74,6 +135,17 @@ class _ElemCourseScreenState extends ConsumerState<ElemCourseScreen> {
   }
 
   ElemGradeCourse? get _course => ElemCourses.forGrade(widget.grade);
+
+  // Do not use this projection for progress, gates or rewards: those still
+  // resolve against the canonical grade course, just like the main math entry.
+  ElemGradeCourse? get _visibleCourse {
+    final course = _course;
+    if (course == null || !widget.h3AiOnly) return course;
+    return ElemGradeCourse(
+      grade: course.grade,
+      units: [for (final unit in course.units) if (H3AiCoreExam.supports(unit.id)) unit],
+    );
+  }
 
   Future<SharedPreferences> _prefs() async {
     SharedPreferences? fromRef;
@@ -231,17 +303,39 @@ class _ElemCourseScreenState extends ConsumerState<ElemCourseScreen> {
     final confirmed = await showDialog<bool>(
       context: context,
       builder: (dialogContext) => AlertDialog(
-        title: Text('${tree.title} 트리 이용권'),
-        content: Text(
-          '만능별 $cost개로 이 소단원의 개념·연습·연산 연습·총괄평가를 별 소모 없이 이용할 수 있어요.\n\n'
-          '현재 보유: 만능별 ${ctx.wallet.redStars}개',
+        key: const ValueKey('mathTreePassDialog'),
+        backgroundColor: EyChrome.paperCard,
+        surfaceTintColor: Colors.transparent,
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.circular(18),
+          side: const BorderSide(color: EyChrome.line),
+        ),
+        scrollable: true,
+        title: elemMathText(
+          '${tree.title} 학습 자유이용권',
+          style: const TextStyle(color: EyChrome.ink, fontSize: 19, fontWeight: FontWeight.w900),
+        ),
+        content: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text(
+              '만능별 $cost개로 이 소단원의 개념·연습·연산 연습·총괄평가를 별 소모 없이 이용할 수 있어요.\n\n'
+              '현재 보유: 만능별 ${ctx.wallet.redStars}개',
+              style: const TextStyle(color: EyChrome.ink, height: 1.45),
+            ),
+            const SizedBox(height: 10),
+            const LearningPassDistributionNotice(ink: EyChrome.ink),
+          ],
         ),
         actions: [
-          TextButton(
+          OutlinedButton(
+            style: elemOutlined(),
             onPressed: () => Navigator.of(dialogContext).pop(false),
             child: const Text('취소'),
           ),
           FilledButton(
+            style: elemFilled(),
             onPressed: () => Navigator.of(dialogContext).pop(true),
             child: Text('만능별 $cost개로 열기'),
           ),
@@ -295,9 +389,20 @@ class _ElemCourseScreenState extends ConsumerState<ElemCourseScreen> {
     return bought;
   }
 
+  /// 맵을 그릴 때 쓰는 prefs(개발자 여부 · 학년 보상 판정). 처음 한 번 읽어 둔다.
+  SharedPreferences? _prefsCache;
+
   @override
   void initState() {
     super.initState();
+    _prefs().then((p) {
+      if (mounted) {
+        setState(() {
+          _prefsCache = p;
+          if (!_riddleToggled) _riddleHidden = p.getBool(_riddleHiddenKey) ?? false;
+        });
+      }
+    });
     _store = widget.store;
     if (_store == null) {
       ElemProgressStore.open().then((s) {
@@ -324,7 +429,7 @@ class _ElemCourseScreenState extends ConsumerState<ElemCourseScreen> {
     if (unit == null) return;
     final target = unit;
     WidgetsBinding.instance.addPostFrameCallback((_) {
-      if (mounted) _openSubunit(target, _nextSubunit(target));
+      if (mounted) _openSubunit(target, _treeOrNext(target, widget.initialTreeId));
     });
   }
 
@@ -352,50 +457,33 @@ class _ElemCourseScreenState extends ConsumerState<ElemCourseScreen> {
     return 1;
   }
 
-  Future<bool> _confirmLocked(String why) async {
-    final ok = await showDialog<bool>(
-      context: context,
-      builder: (ctx) => Theme(
-        data: EyChrome.theme(Theme.of(ctx)),
-        child: AlertDialog(
-          backgroundColor: EyChrome.paperCard,
-          content: Text(why, style: const TextStyle(color: EyChrome.ink, fontSize: 18, fontWeight: FontWeight.w700)),
-          actions: [
-            Row(
-              mainAxisAlignment: MainAxisAlignment.end,
-              children: [
-                OutlinedButton(
-                  key: const ValueKey('elem-lock-cancel'),
-                  style: elemOutlined(),
-                  onPressed: () => Navigator.of(ctx).pop(false),
-                  child: const Text('돌아가기'),
-                ),
-                const SizedBox(width: 10),
-                FilledButton(
-                  key: const ValueKey('elem-lock-go'),
-                  style: elemFilled(),
-                  onPressed: () => Navigator.of(ctx).pop(true),
-                  child: const Text('그래도 해 보기'),
-                ),
-              ],
-            ),
-          ],
-        ),
-      ),
-    );
-    return ok ?? false;
-  }
-
   Future<bool> _push(Widget screen) async {
     final r = await Navigator.of(context).push<Object?>(MaterialPageRoute<Object?>(builder: (_) => screen));
     if (mounted) setState(() {});
     return r == true;
   }
 
+  void _rememberLast({ElemUnit? unit, ElemTree? tree, String activity = ''}) {
+    final store = _store;
+    if (store == null) return;
+    final u = unit ?? (tree == null ? null : _course?.unitOfTree(tree.id));
+    unawaited(
+      store.saveLastLab(
+        ElemLabRecent(
+          grade: widget.grade,
+          unitId: u?.id ?? '',
+          treeId: tree?.id ?? '',
+          activity: activity,
+        ),
+      ),
+    );
+  }
+
   /// 개념정리 → (유형 예제) → 연산 반복 첫 단계.
   Future<void> _openConcept(ElemTree tree) async {
     if (!await _gate(tree, ElemLabEntryKind.concept, label: '${tree.title} 개념 보기')) return;
     if (!mounted) return;
+    _rememberLast(tree: tree, activity: '개념정리');
     final done = await _push(ElemConceptScreen(
       title: tree.title,
       screens: tree.screens,
@@ -413,6 +501,7 @@ class _ElemCourseScreenState extends ConsumerState<ElemCourseScreen> {
   Future<void> _openExamples(ElemTree tree) async {
     if (!await _gate(tree, ElemLabEntryKind.concept, label: '${tree.title} 유형 예제')) return;
     if (!mounted) return;
+    _rememberLast(tree: tree, activity: '유형 예제');
     final done = await _push(ElemConceptScreen(
       title: '${tree.title} 유형 예제',
       screens: tree.examples,
@@ -425,6 +514,7 @@ class _ElemCourseScreenState extends ConsumerState<ElemCourseScreen> {
   Future<void> _runPractice(ElemTree tree, int first) async {
     final unit = _course?.unitOfTree(tree.id);
     final wasDone = unit != null && _foundationDone(unit) && _treeDone(unit.applied);
+    var goFinal = false;
     int? next = first;
     while (next != null && mounted) {
       final idx = next;
@@ -438,6 +528,7 @@ class _ElemCourseScreenState extends ConsumerState<ElemCourseScreen> {
         return;
       }
       if (!mounted) return;
+      _rememberLast(tree: tree, activity: stage.title);
       final r = await Navigator.of(context).push<Object?>(
         MaterialPageRoute<Object?>(
           builder: (_) => ElemPracticeScreen(
@@ -446,17 +537,24 @@ class _ElemCourseScreenState extends ConsumerState<ElemCourseScreen> {
             store: _store,
             enableSound: widget.enableSound,
             questionCount: _count,
+            offerFinalWhenDone: ElemFinalAssessment.exists(tree),
           ),
         ),
       );
       _countOverride = null;
       if (mounted) setState(() {});
       next = r is int ? r : null;
+      if (r is ElemGoFinal) {
+        goFinal = true;
+        break;
+      }
       if (r is ElemGoUnit) {
         await _goUnit(r);
         return;
       }
     }
+    // 유형을 모두 통과해 결과 화면에서 「총괄평가로」를 고르면 바로 이어서 연다.
+    if (goFinal && mounted) await _openFinal(tree);
     if (!mounted || unit == null || wasDone || !ElemHollong.points) return;
     if (_foundationDone(unit) && _treeDone(unit.applied)) {
       await _showUnitDone(unit);
@@ -497,45 +595,27 @@ class _ElemCourseScreenState extends ConsumerState<ElemCourseScreen> {
     );
   }
 
-  String? _lockReason(ElemUnit unit, ElemTree tree, int i) {
-    if (tree.cycle == ElemCycle.applied && !_foundationDone(unit)) {
-      return '「${unit.title}」 기초 연산(1순환)을 다 통과하면 열리는 응용·심화예요. 그래도 해 볼까요?';
-    }
-    if (i > 0 && !_passed(tree.stages[i - 1])) {
-      return '앞 단계 「${tree.stages[i - 1].title}」를 아직 통과하지 않았어요. 그래도 해 볼까요?';
-    }
-    return null;
-  }
-
-  /// 유형 하나를 연다. 잠겨 있으면 확인을 받고, 확인에서 돌아섰으면 true.
-  Future<bool> _openStage(ElemUnit unit, ElemTree tree, int i) async {
-    final why = _lockReason(unit, tree, i);
-    if (why != null && !await _confirmLocked(why)) return true;
-    if (!mounted) return false;
+  /// 유형은 앞선 유형의 통과 여부와 관계없이 시작할 수 있다.
+  Future<void> _openStage(ElemTree tree, int i) async {
+    if (!mounted) return;
     await _runPractice(tree, i);
-    return false;
   }
-
-  bool _finalOpen(ElemTree t) => ElemFinalAssessment.unlocked(t, (id) => _store?.passed(id) ?? false);
 
   ElemFinalState _finalState(ElemTree t) {
     if (!ElemFinalAssessment.exists(t)) return ElemFinalState.none;
     if (_store?.passed(ElemFinalAssessment.stageId(t)) ?? false) return ElemFinalState.passed;
-    return _finalOpen(t) ? ElemFinalState.open : ElemFinalState.locked;
+    return ElemFinalState.open;
   }
 
-  /// 소단원 총괄평가: 그 소단원 유형을 모두 통과하면 열린다(잠금은 안내만).
+  /// 소단원 총괄평가도 유형 완료와 관계없이 도전할 수 있다.
   Future<void> _openFinal(ElemTree tree) async {
-    if (!ElemFinalAssessment.exists(tree)) return;
-    if (!_finalOpen(tree) &&
-        !await _confirmLocked('「${tree.title}」 유형을 모두 통과하면 열리는 총괄평가예요. 그래도 해 볼까요?')) {
-      return;
-    }
-    if (!mounted) return;
+    if (!ElemFinalAssessment.exists(tree) || !mounted) return;
+    _rememberLast(tree: tree, activity: '총괄평가');
     final r = await Navigator.of(context).push<Object?>(
       MaterialPageRoute<Object?>(
         builder: (_) => ElemPracticeScreen(
           tree: ElemFinalAssessment.treeFor(tree),
+          subunitShardContentGrade: widget.grade,
           stageIndex: 0,
           store: _store,
           enableSound: widget.enableSound,
@@ -557,7 +637,7 @@ class _ElemCourseScreenState extends ConsumerState<ElemCourseScreen> {
       for (final u in _course?.units ?? const <ElemUnit>[]) {
         if (u.id == go.unitId) unit = u;
       }
-      if (unit != null) await _openSubunit(unit, _nextSubunit(unit));
+      if (unit != null) await _openSubunit(unit, _treeOrNext(unit, go.treeId));
       return;
     }
     await Navigator.of(context).push<void>(
@@ -567,6 +647,7 @@ class _ElemCourseScreenState extends ConsumerState<ElemCourseScreen> {
           store: _store,
           enableSound: widget.enableSound,
           initialUnitId: go.unitId,
+          initialTreeId: go.treeId,
         ),
       ),
     );
@@ -600,6 +681,7 @@ class _ElemCourseScreenState extends ConsumerState<ElemCourseScreen> {
       if (!await _gate(tree, ElemLabEntryKind.drill, label: '$title 연산 연습')) return;
     }
     if (!mounted) return;
+    _rememberLast(unit: unit, tree: tree, activity: '연산 연습');
     await Navigator.of(context).push<Object?>(
       MaterialPageRoute<Object?>(
         builder: (_) => ElemDrillScreen(
@@ -615,6 +697,100 @@ class _ElemCourseScreenState extends ConsumerState<ElemCourseScreen> {
     _countOverride = null;
     if (mounted) setState(() {});
   }
+  /// [treeId] 소단원(이 대단원에 있을 때), 없으면 이어서 할 소단원.
+  ElemTree _treeOrNext(ElemUnit u, String? treeId) {
+    if (treeId != null) {
+      for (final t in u.allTrees) {
+        if (t.id == treeId) return t;
+      }
+    }
+    return _nextSubunit(u);
+  }
+
+  // ── 준비 개념 체크리스트 ──────────────────────────────────────────
+
+  ElemPrereqChecklistStore? get _prereqStore {
+    final p = _prefsCache;
+    return p == null ? null : ElemPrereqChecklistStore(p);
+  }
+
+  /// 준비 개념 체크리스트를 연다. 「배우러 가기」는 그 소단원으로, 「이 단원 시작하기」는 이어서 할 소단원 팝업으로.
+  Future<void> _openPrereq(ElemUnit unit) async {
+    _prefsCache ??= await _prefs();
+    if (!mounted) return;
+    final pre = ElemPrereqChecklistStore(_prefsCache!);
+    await pre.markBannerDone(unit.id);
+    await PrereqAskStore(_prefsCache!).markAsked(unit.id);
+    if (!mounted) return;
+    final choice = await showElemPrereqChecklist(
+      context: context,
+      unit: unit,
+      grade: widget.grade,
+      store: pre,
+    );
+    if (!mounted) return;
+    setState(() {});
+    switch (choice) {
+      case ElemPrereqGo(:final target):
+        _rememberLast(unit: unit, activity: '준비 개념');
+        await _goUnit(target.go);
+      case ElemPrereqStart():
+        await _openSubunit(unit, _nextSubunit(unit));
+      case null:
+        break;
+    }
+  }
+
+  Widget? _prereqChip(ElemUnit unit) {
+    final total = ElemPrereqChecklist.forUnit(unit.id).length;
+    if (total == 0) return null;
+    return ElemPrereqChip(
+      unit: unit,
+      known: _prereqStore?.knownCount(unit.id) ?? 0,
+      total: total,
+      onTap: () => _openPrereq(unit),
+    );
+  }
+
+  /// 개념정리 「시작」: 준비 개념이 있는 대단원이면 호롱이가 먼저 「관련 개념을 복습하고 갈까요?」를 O/X 로 묻는다
+  /// (대단원마다 한 번, 공용 템플릿 lib/templates/prereq). 예전 맵 위 노란 안내 띠를 대신한다.
+  /// O → 준비 개념 체크리스트 → 「이 단원 시작하기」 · 닫기면 개념정리, 「배우러 가기」면 그 소단원으로(true 를 돌려준다).
+  /// X → 바로 개념정리. 창 바깥을 누르면 아무것도 하지 않는다(다음에 다시 묻는다).
+  Future<bool> _conceptWithPrereqAsk(ElemUnit unit, ElemTree tree) async {
+    _prefsCache ??= await _prefs();
+    if (!mounted) return true;
+    final prefs = _prefsCache!;
+    final pre = ElemPrereqChecklistStore(prefs);
+    final ask = PrereqAskStore(prefs);
+    final count = ElemPrereqChecklist.forUnit(unit.id).length;
+    if (count == 0 || ask.asked(unit.id) || pre.allKnown(unit.id)) {
+      await _openConcept(tree);
+      return false;
+    }
+    final review = await showPrereqReviewAsk(context: context, unitId: unit.id, unitTitle: unit.title, count: count);
+    if (!mounted || review == null) return false;
+    await ask.markAsked(unit.id);
+    await pre.markBannerDone(unit.id);
+    if (!mounted) return true;
+    if (!review) {
+      await _openConcept(tree);
+      return false;
+    }
+    final choice = await showElemPrereqChecklist(context: context, unit: unit, grade: widget.grade, store: pre);
+    if (!mounted) return true;
+    setState(() {});
+    switch (choice) {
+      case ElemPrereqGo(:final target):
+        _rememberLast(unit: unit, activity: '준비 개념');
+        await _goUnit(target.go);
+        return true;
+      case ElemPrereqStart():
+      case null:
+        await _openConcept(tree);
+        return false;
+    }
+  }
+
   /// 대단원 노드를 눌렀을 때 이어서 열 소단원: 아직 다 못 한 첫 소단원, 없으면 응용·심화.
   ElemTree _nextSubunit(ElemUnit u) {
     for (final t in u.trees) {
@@ -623,10 +799,282 @@ class _ElemCourseScreenState extends ConsumerState<ElemCourseScreen> {
     return u.applied;
   }
 
+  bool _passedId(String id) => _store?.passed(id) ?? false;
+
+  bool get _adminNow {
+    final p = _prefsCache;
+    return p != null && ContentProgression.unlockAll(p);
+  }
+
+  StarlightCrystalWallet? _crystalWalletOrNull() {
+    try {
+      return ref.read(starlightCrystalControllerProvider);
+    } catch (_) {
+      // ProviderScope에 prefs가 없으면(일부 테스트) 받음 표시만 생략한다.
+      return null;
+    }
+  }
+
+  /// 대단원 [unit]의 심화 노드(Lv 2~4) 칸.
+  List<ElemAdvancedRow> _advancedRowsFor(ElemUnit unit, ElemAdvancedLadder ladder) {
+    final crystals = _crystalWalletOrNull();
+    return elemAdvancedRows(
+      grade: widget.grade,
+      unit: unit,
+      ladder: ladder,
+      passed: _passedId,
+      admin: _adminNow,
+      allowDirectEntry: true,
+      claimed: (lv) =>
+          crystals?.hasClaimed(StarlightCrystalRewards.advancedDedupeKey(lv, ladder.treeId)) ?? false,
+      rewardEligible: GradeRewardPolicy.eligibleForId(_prefsCache, ladder.treeId),
+      bestGrade: (lv) => _store?.bestGrade(ElemAdvanced.stageId(ladder.treeId, lv))?.label,
+    );
+  }
+
+  /// 심화 레벨 노드: ① 개념정리(호롱이 풀이 요령) ② 문제풀이를 고르게 한다.
+  /// 먼저 풀어야 하는 레벨은 없고 보상 기준은 바꾸지 않는다.
+  Future<void> _openAdvancedLevel(ElemUnit unit, ElemAdvancedLadder ladder, int level) async {
+    final step = ladder.step(level);
+    final base = _course?.treeById(ladder.treeId);
+    if (step == null || base == null || !mounted) return;
+    _prefsCache ??= await _prefs();
+    if (!mounted) return;
+    final row = _advancedRowsFor(unit, ladder).firstWhere((r) => r.level.number == level);
+    final guide = step.guideScreens;
+    final pick = await showElemAdvancedLevelSheet(
+      context: context,
+      unitTitle: unit.title,
+      row: row,
+      step: step,
+      lockedWhy: '',
+      hasGuide: guide.isNotEmpty,
+    );
+    if (pick == null || !mounted) return;
+    _rememberLast(unit: unit, tree: base, activity: step.level.badge);
+    if (pick == ElemAdvancedEntry.concept) {
+      final go = await _push(ElemConceptScreen(
+        title: '${unit.title} · ${step.level.badge} 개념정리',
+        screens: guide,
+        finishLabel: row.locked ? '닫기' : '문제풀이 시작',
+      ));
+      if (!go || row.locked || !mounted) return;
+    }
+    await _runAdvancedPractice(unit, base, ladder, step);
+  }
+
+  Future<void> _runAdvancedPractice(
+    ElemUnit unit,
+    ElemTree base,
+    ElemAdvancedLadder ladder,
+    ElemAdvancedStep step,
+  ) async {
+    final level = step.level.number;
+    final nextStep = ladder.step(level + 1);
+    final r = await Navigator.of(context).push<Object?>(
+      MaterialPageRoute<Object?>(
+        builder: (_) => ElemPracticeScreen(
+          tree: ElemAdvanced.treeFor(base, step),
+          stageIndex: 0,
+          store: _store,
+          enableSound: widget.enableSound,
+          questionCount: _count,
+          onRunReward: (ok) => _claimAdvancedReward(ladder.treeId, level, ok),
+          nextLevel: nextStep?.level.number,
+          nextLevelLabel: nextStep == null ? null : '다음: ${nextStep.level.badgeForGrade(widget.grade)}',
+        ),
+      ),
+    );
+    _countOverride = null;
+    if (mounted) setState(() {});
+    if (r is ElemGoUnit && mounted) await _goUnit(r);
+    // 통과 후 「다음 레벨」을 고르면 그 레벨 시트(개념정리 · 문제풀이)를 이어서 연다.
+    if (r is ElemGoNextLevel && mounted) await _openAdvancedLevel(unit, ladder, r.level);
+  }
+
+  /// 심화 Lv 3·4 최초 클리어 보상(별빛 결정). 받았으면 결과 화면 배지 글을 돌려준다.
+  /// 내 학년보다 아래 학년 콘텐츠면 지급하지 않고 「복습 전용」 안내를 돌려준다.
+  Future<String?> _claimAdvancedReward(String treeId, int level, bool passed) async {
+    try {
+      final prefs = await _prefs();
+      return await ElemAdvancedRewards.claim(
+        prefs: prefs,
+        crystals: ref.read(starlightCrystalControllerProvider.notifier),
+        treeId: treeId,
+        level: level,
+        passed: passed,
+      );
+    } catch (_) {
+      return null;
+    }
+  }
+
+  Set<ElemExamDifficulty> _examPassed(ElemAdvancedLadder ladder) => {
+        for (final d in ElemExamDifficulty.values)
+          if (_passedId(ElemUnitExam.stageId(ladder.treeId, d))) d,
+      };
+
+  /// 대단원 평가는 난이도(하 · 중 · 상)를 고르면 바로 시작한다.
+  Future<void> _openUnitExam(ElemUnit unit, ElemAdvancedLadder ladder) async {
+    final base = _course?.treeById(ladder.treeId);
+    if (base == null || !mounted) return;
+    _prefsCache ??= await _prefs();
+    if (!mounted) return;
+    if (H3AiCoreExam.supports(unit.id)) {
+      final corePassed = _passedId(H3AiCoreExam.stageId(base.id));
+      final core = await showDialog<bool>(
+        context: context,
+        builder: (ctx) => AlertDialog(
+          key: const ValueKey('h3-ai-assessment-picker'),
+          title: Text('${unit.title} · 대단원 평가'),
+          content: SingleChildScrollView(
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                FilledButton(
+                  key: const ValueKey('h3-ai-pick-core'),
+                  onPressed: () => Navigator.of(ctx).pop(true),
+                  child: Text(corePassed ? '내신 필수 · 통과' : '내신 필수 · 20문제'),
+                ),
+                const Text('2022 개정 핵심 범위로 출제해요. 별빛 보상은 없어요.'),
+                const SizedBox(height: 12),
+                OutlinedButton(
+                  key: const ValueKey('h3-ai-pick-enrichment'),
+                  onPressed: () => Navigator.of(ctx).pop(false),
+                  child: const Text('선택 심화 · 하 · 중 · 상'),
+                ),
+                const Text('기존 대단원 평가예요. 필수·응용이 섞이며 기존 진도와 보상은 그대로예요.'),
+              ],
+            ),
+          ),
+          actions: [
+            TextButton(onPressed: () => Navigator.of(ctx).pop(), child: const Text('닫기')),
+          ],
+        ),
+      );
+      if (core == null || !mounted) return;
+      if (core) {
+        _rememberLast(unit: unit, tree: base, activity: H3AiCoreExam.title);
+        final result = await Navigator.of(context).push<Object?>(
+          MaterialPageRoute<Object?>(
+            builder: (_) => ElemPracticeScreen(
+              tree: H3AiCoreExam.treeFor(unit, base),
+              stageIndex: 0,
+              store: _store,
+              enableSound: widget.enableSound,
+              questionCount: H3AiCoreExam.questionCount,
+            ),
+          ),
+        );
+        if (mounted) setState(() {});
+        if (result is ElemGoUnit && mounted) await _goUnit(result);
+        return;
+      }
+    }
+    final crystals = _crystalWalletOrNull();
+    final passed = _examPassed(ladder);
+    final picked = await showElemUnitExamPicker(
+      context: context,
+      unitTitle: unit.title,
+      locked: false,
+      rewardBlocked: !GradeRewardPolicy.eligibleForId(_prefsCache, ladder.treeId),
+      options: [
+        for (final d in ElemExamDifficulty.values)
+          ElemExamOption(
+            difficulty: d,
+            passed: passed.contains(d),
+            claimed: crystals?.hasClaimed(StarlightCrystalRewards.unitExamDedupeKey(d.id, ladder.treeId)) ?? false,
+          ),
+      ],
+    );
+    if (picked == null || !mounted) return;
+    final d = picked;
+    _rememberLast(unit: unit, tree: base, activity: '${ElemUnitExam.title} ${d.labelKo}');
+    final r = await Navigator.of(context).push<Object?>(
+      MaterialPageRoute<Object?>(
+        builder: (_) => ElemPracticeScreen(
+          tree: ElemUnitExam.treeFor(unit, ladder, base, d),
+          stageIndex: 0,
+          store: _store,
+          enableSound: widget.enableSound,
+          questionCount: ElemUnitExam.questionCount,
+          onRunReward: (ok) => _claimExamRewardWithAi(ladder.treeId, d, ok),
+        ),
+      ),
+    );
+    if (mounted) setState(() {});
+    if (r is ElemGoUnit && mounted) await _goUnit(r);
+  }
+
+  /// 고3 기하 단원 완료 보상 훅(h3_geo_unit_rewards.dart): 기존 대단원 평가 보상을 그대로 받은 뒤,
+  /// 기하 단원(이차곡선 · 평면벡터 · 공간도형과 공간좌표)을 중 · 상으로 처음 통과하면 호롱의 구슬을 더 준다(단원별 한 번).
+  Future<String?> _claimExamRewardWithGeo(String treeId, ElemExamDifficulty d, bool passed) async {
+    final base = await _claimExamReward(treeId, d, passed);
+    if (!H3GeoUnitRewards.covers(treeId) || !mounted) return base;
+    try {
+      final prefs = await _prefs();
+      if (!mounted) return base;
+      final geoNote = await H3GeoUnitRewards.claimUnitClear(
+        treeId: treeId,
+        passed: passed && d != ElemExamDifficulty.low,
+        earnOrb: ref.read(horongOrbControllerProvider.notifier).earn,
+        eligible: GradeRewardPolicy.eligible(prefs, GradeRewardPolicy.contentGradeOfId(treeId)),
+      );
+      return H3GeoUnitRewards.join(base, geoNote);
+    } catch (_) {
+      return base;
+    }
+  }
+  /// 고3 인공지능 수학 단원 완료 보상 훅(h3_ai_unit_rewards.dart): 기존 대단원 평가 보상(미적분Ⅱ · 기하 훅 포함)을 그대로 받은 뒤,
+  /// 인공지능 수학 단원을 중 · 상으로 처음 통과하면 호롱의 구슬(+ 공용 플레이 아이템, 인벤토리가 생기면)을 더 준다(단원별 한 번).
+  Future<String?> _claimExamRewardWithAi(String treeId, ElemExamDifficulty d, bool passed) async {
+    final base = await _claimExamRewardWithGeo(treeId, d, passed);
+    if (!H3AiUnitRewards.covers(treeId) || !mounted) return base;
+    try {
+      final prefs = await _prefs();
+      if (!mounted) return base;
+      final aiNote = await H3AiUnitRewards.claimUnitClear(
+        treeId: treeId,
+        passed: passed && d != ElemExamDifficulty.low,
+        earnOrb: ref.read(horongOrbControllerProvider.notifier).earn,
+        eligible: GradeRewardPolicy.eligible(prefs, GradeRewardPolicy.contentGradeOfId(treeId)),
+      );
+      return H3AiUnitRewards.join(base, aiNote);
+    } catch (_) {
+      return base;
+    }
+  }
+
+  Future<String?> _claimExamReward(String treeId, ElemExamDifficulty d, bool passed) async {
+    try {
+      final prefs = await _prefs();
+      final base = await ElemAdvancedRewards.claimExam(
+        prefs: prefs,
+        crystals: ref.read(starlightCrystalControllerProvider.notifier),
+        treeId: treeId,
+        difficulty: d,
+        passed: passed,
+      );
+      // 대단원 완료(평가 중 · 상 첫 통과) → 호롱의 구슬 + 공용 플레이 아이템 드랍(미적분Ⅱ 단원만, elem_unit_complete_rewards.dart).
+      final extra = await ElemUnitCompleteRewards.onExamFinished(
+        treeId: treeId,
+        difficultyId: d.id,
+        passed: passed,
+        eligible: (id) => GradeRewardPolicy.eligibleForId(prefs, id),
+        earnOrb: ref.read(horongOrbControllerProvider.notifier).earn,
+      );
+      return ElemUnitCompleteRewards.merge(base, extra);
+    } catch (_) {
+      return null;
+    }
+  }
+
   /// 소단원 팝업을 열고, 고른 유형을 하고 오면 다시 팝업으로 돌아온다(닫기를 누를 때까지).
   Future<void> _openSubunit(ElemUnit unit, ElemTree tree) async {
     while (true) {
       if (!mounted) return;
+      _rememberLast(unit: unit, tree: tree);
       final offer = await _offerFor(tree);
       if (!mounted) return;
       final choice = await showElemSubunitPopup(
@@ -634,22 +1082,23 @@ class _ElemCourseScreenState extends ConsumerState<ElemCourseScreen> {
         unit: unit,
         tree: tree,
         store: _store,
-        stageLocked: (i) => _stageLocked(unit, tree, i),
         unitDone: _foundationDone(unit) && _treeDone(unit.applied),
-        showHint: _firstHintTreeId(unit) == tree.id,
         drillAvailable: _drillIdsOfTree(tree).isNotEmpty,
         starOffer: offer,
+        finalShardNote: ElemFinalAssessment.exists(tree)
+            ? ElemFinalShardRewards.mapNote(_prefsCache, widget.grade, ElemFinalAssessment.stageId(tree))
+            : null,
       );
       if (choice == null || !mounted) return;
       await Future<void>.delayed(Duration.zero);
       if (!mounted) return;
       switch (choice.step) {
         case ElemSubunitStep.concept:
-          await _openConcept(tree);
+          if (await _conceptWithPrereqAsk(unit, tree)) return;
         case ElemSubunitStep.examples:
           await _openExamples(tree);
         case ElemSubunitStep.stage:
-          await _openStage(unit, tree, choice.index);
+          await _openStage(tree, choice.index);
         case ElemSubunitStep.finalTest:
           await _openFinal(tree);
         case ElemSubunitStep.legacy:
@@ -662,7 +1111,7 @@ class _ElemCourseScreenState extends ConsumerState<ElemCourseScreen> {
 
   @override
   Widget build(BuildContext context) {
-    final course = _course;
+    final course = _visibleCourse;
     if (course == null) {
       return ElemPageScaffold(
         title: elemCourseTitle(widget.grade),
@@ -671,50 +1120,140 @@ class _ElemCourseScreenState extends ConsumerState<ElemCourseScreen> {
         ),
       );
     }
+    final riddle = ElemHollong.points && !widget.h3AiOnly
+        ? elemTodaysRiddle(course, passed: (id) => _store?.passed(id) ?? false)
+        : null;
     return ElemPageScaffold(
-      title: '${elemCourseTitle(course.grade)} · 개념정리와 연산',
-      right: '1순환 기초 → 2순환 응용·심화',
+      title: widget.h3AiOnly
+          ? '고3 인공지능 수학'
+          : '${elemCourseTitle(course.grade)} · 개념정리와 연산',
+      onBack: widget.onMapBack,
+      trailing: TextButton.icon(
+        key: const ValueKey('math-range-mock-open'),
+        onPressed: course.units.isEmpty ? null : () => _openRangeMock(course),
+        icon: const Icon(Icons.assignment_outlined, size: 18),
+        label: const Text('모의시험'),
+      ),
       body: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          _toolbar(),
-          if (ElemHollong.points) _riddleBanner(),
+          if (widget.mapHeader case final header?) header,
+          _toolbar(hasRiddle: riddle != null),
+          if (!_riddleHidden && riddle != null)
+            Padding(
+              padding: const EdgeInsets.only(bottom: 8),
+              child: ElemRiddleBanner(
+                pick: riddle,
+                onStart: () => _openStage(riddle.tree, riddle.stageIndex),
+              ),
+            ),
           Expanded(child: _treeMap(course)),
         ],
       ),
     );
   }
 
-  Widget _toolbar() {
-    return Padding(
-      padding: const EdgeInsets.fromLTRB(2, 0, 2, 8),
-      child: Row(
-        children: [
-          ElemCountPicker(value: _count, onChanged: _setCount),
-          const SizedBox(width: 10),
-          Expanded(
-            child: Text(
-              '90% 이상 맞히면 통과(${[for (final n in ElemCountPicker.options) '$n문제 ${ElemPassPolicy.needFor(n)}개'].join(' · ')})',
-              maxLines: 1,
-              overflow: TextOverflow.ellipsis,
-              style: const TextStyle(color: EyChrome.inkSoft, fontSize: 14, fontWeight: FontWeight.w700),
+  Future<void> _openRangeMock(ElemGradeCourse course) async {
+    final pools = <String, MathMockPool>{};
+    final seed = Random().nextInt(1 << 30);
+    MathMockPool poolFor(Set<String> ids, MathMockFormat format) {
+      final idKey = '${format.name}:${(ids.toList()..sort()).join('|')}';
+      // Long range editing should not retain a separate bank for every earlier combination.
+      if (pools.length >= 10 && !pools.containsKey(idKey)) pools.remove(pools.keys.first);
+      return pools.putIfAbsent(
+        idKey,
+        () => MathMockPool.sample(
+          units: course.units,
+          unitIds: {for (final unit in course.units)
+            if (unit.trees.any((tree) => ids.contains(tree.id))) unit.id},
+          treeIds: ids,
+          random: Random(seed),
+          selectItem: format == MathMockFormat.written
+              ? mathMockShortAnswer
+              : (item) => item.choices != null && !item.isOx ? item : null,
+        ),
+      );
+    }
+    final selection = await showMathRangeMockSetup(
+      context,
+      groups: [
+        for (final unit in course.units)
+          if (unit.trees.any((tree) => tree.stages.isNotEmpty))
+            MathMockScopeGroup(
+              id: unit.id,
+              label: '${unit.term}학기 · ${unit.title}',
+              subunits: [
+                for (final tree in unit.trees)
+                  if (tree.stages.isNotEmpty) MockUnit(id: tree.id, label: tree.title),
+              ],
             ),
-          ),
-        ],
+      ],
+      capacity: (ids, format) => poolFor(ids, format).capacity,
+    );
+    if (!mounted || selection == null) return;
+    final quota = selection.quota;
+    final items = poolFor(selection.treeIds, selection.format).pick({
+      for (final band in MockBand.values) band: quota.forBand(band),
+    });
+    if (items == null) {
+      ScaffoldMessenger.of(context).showSnackBar(const SnackBar(
+        content: Text('선택한 난이도별 문항 수를 중복 없이 채울 수 없어요. 범위를 넓히거나 문항 수를 줄여 주세요.'),
+      ));
+      return;
+    }
+
+    final prefix = course.grade <= 6 ? '초' : course.grade <= 9 ? '중' : '고';
+    final id = '$prefix-range-mock-${course.grade}';
+    final tree = ElemTree(
+      id: id,
+      title: elemCourseTitle(course.grade),
+      cycle: ElemCycle.foundation,
+      achievementCodes: const [],
+      summary: '선택한 범위의 모의시험',
+      screens: const [],
+      stages: [MathMockStage(
+        id: '$id/exam',
+        items: items,
+        secondsPerQuestion: 60,
+      )],
+    );
+    await Navigator.of(context).push<void>(
+      MaterialPageRoute<void>(
+        builder: (_) => ElemPracticeScreen(
+          tree: tree,
+          stageIndex: 0,
+          questionCount: items.length,
+          mockGrade: course.grade,
+          enableSound: false,
+        ),
       ),
     );
   }
 
-  Widget _riddleBanner() {
-    final course = _course;
-    if (course == null) return const SizedBox.shrink();
-    final pick = elemTodaysRiddle(course, passed: (id) => _store?.passed(id) ?? false);
-    if (pick == null) return const SizedBox.shrink();
+  Widget _toolbar({required bool hasRiddle}) {
     return Padding(
-      padding: const EdgeInsets.only(bottom: 8),
-      child: ElemRiddleBanner(
-        pick: pick,
-        onStart: () => _openStage(pick.unit, pick.tree, pick.stageIndex),
+      padding: const EdgeInsets.fromLTRB(2, 0, 2, 8),
+      child: Wrap(
+        spacing: 8,
+        runSpacing: 2,
+        crossAxisAlignment: WrapCrossAlignment.center,
+        children: [
+          ElemCountPicker(value: _count, onChanged: _setCount, compact: true),
+          if (hasRiddle)
+            TextButton(
+              key: const ValueKey('elem-riddle-toggle'),
+              onPressed: _toggleRiddle,
+              child: Text(_riddleHidden ? '수수께끼 보이기' : '수수께끼 숨기기'),
+            ),
+          Text(
+            '90% 이상 맞히면 통과(${[for (final n in ElemCountPicker.options) '$n문제 ${ElemPassPolicy.needFor(n)}개'].join(' · ')})',
+            style: const TextStyle(
+              color: EyChrome.inkSoft,
+              fontSize: 14,
+              fontWeight: FontWeight.w700,
+            ),
+          ),
+        ],
       ),
     );
   }
@@ -771,9 +1310,16 @@ class _ElemCourseScreenState extends ConsumerState<ElemCourseScreen> {
   /// 대단원 한 줄의 너비: 대단원 노드 + (소단원 노드 + 응용·심화 노드) 줄.
   double _unitRowWidth(ElemUnit u) =>
       16 +
-      _nodeW +
+      ElemUnitMapNode.width +
       (u.trees.length + 1) * (ElemChainLink.width + ElemSubunitNode.width) +
-      (_drillIdsOfUnit(u).isEmpty ? 0 : ElemChainLink.width + ElemSubunitNode.width);
+      (_drillIdsOfUnit(u).isEmpty ? 0 : ElemChainLink.width + ElemSubunitNode.width) +
+      _advancedNodeCount(u) * (ElemChainLink.width + ElemSubunitNode.width);
+
+  /// 대단원 줄 오른쪽에 붙는 심화 노드 수(Lv 2~4 + 대단원 평가). 사다리가 없으면 0.
+  int _advancedNodeCount(ElemUnit u) {
+    final ladder = ElemAdvancedRegistry.forUnit(u.id);
+    return ladder == null ? 0 : ladder.steps.length + 1 + (u.id == 'h1-movement' ? 1 : 0);
+  }
 
   double _termWidthOf(List<ElemUnit> units) =>
       units.fold<double>(0, (m, u) => _unitRowWidth(u) > m ? _unitRowWidth(u) : m);
@@ -793,30 +1339,71 @@ class _ElemCourseScreenState extends ConsumerState<ElemCourseScreen> {
 
   /// 대단원 노드 → 소단원 노드 … → 응용·심화 노드를 한 줄로 잇는다.
   Widget _unitRow(ElemUnit unit, int index) {
+    final ladder = ElemAdvancedRegistry.forUnit(unit.id);
     return Padding(
       key: ValueKey('elem-unit-row-${unit.id}'),
       padding: const EdgeInsets.fromLTRB(8, 0, 8, 8),
       child: Row(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          _UnitNode(
-            unit: unit,
+          ElemUnitMapNode(
+            id: unit.id,
+            title: unit.title,
             index: index,
             stars: _unitStars(unit),
             onTap: () => _openSubunit(unit, _nextSubunit(unit)),
+            prereq: _prereqChip(unit),
           ),
           for (var i = 0; i < unit.trees.length; i++) ...[
             const ElemChainLink(),
             _subunitNode(unit, unit.trees[i], '${i + 1}'),
           ],
           const ElemChainLink(),
-          _subunitNode(unit, unit.applied, '심화'),
+          _subunitNode(unit, unit.applied, ladder == null ? '심화' : '2순환'),
           if (_drillIdsOfUnit(unit).isNotEmpty) ...[
             const ElemChainLink(),
             ElemDrillNode(
               nodeKey: ValueKey('elem-drill-${unit.id}'),
               subtitle: _drillSubtitle(unit.id),
               onTap: () => _openDrill(unit.id, unit.title, _drillIdsOfUnit(unit)),
+            ),
+          ],
+          if (ladder != null) ...[
+            for (final row in _advancedRowsFor(unit, ladder)) ...[
+              const ElemChainLink(),
+              ElemAdvancedMapNode(
+                unitId: unit.id,
+                row: row,
+                onTap: () => _openAdvancedLevel(unit, ladder, row.level.number),
+              ),
+              if (unit.id == 'h1-movement' && row.level == ElemAdvancedLevel.top) ...[
+                const ElemChainLink(),
+                SizedBox(
+                  width: ElemSubunitNode.width,
+                  child: TextButton(
+                    key: const ValueKey('elem-bonus-h1-movement'),
+                    onPressed: !row.passed ? null : () => Navigator.of(context).push<void>(
+                      MaterialPageRoute<void>(builder: (_) => const H1MovementBonusScreen()),
+                    ),
+                    child: Column(
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        Icon(row.passed ? Icons.games_outlined : Icons.lock_outline),
+                        const Text('보너스 게임', textAlign: TextAlign.center),
+                        Text(row.passed ? '선택 활동' : '심화 Lv2 통과 후', textAlign: TextAlign.center),
+                      ],
+                    ),
+                  ),
+                ),
+              ],
+            ],
+            const ElemChainLink(),
+            ElemUnitExamMapNode(
+              unitId: unit.id,
+              locked: false,
+              splitAiCore: H3AiCoreExam.supports(unit.id),
+              passed: _examPassed(ladder),
+              onTap: () => _openUnitExam(unit, ladder),
             ),
           ],
         ],
@@ -834,7 +1421,7 @@ class _ElemCourseScreenState extends ConsumerState<ElemCourseScreen> {
     return ElemSubunitNode(
       nodeKey: ValueKey('elem-subunit-${tree.id}'),
       label: label,
-      title: applied ? '응용·심화' : tree.title,
+      title: applied ? (ElemAdvancedRegistry.hasUnit(unit.id) ? '기본 마무리' : '응용·심화') : tree.title,
       passed: tree.stages.where(_passed).length,
       total: tree.stages.length,
       finalState: _finalState(tree),
@@ -843,119 +1430,7 @@ class _ElemCourseScreenState extends ConsumerState<ElemCourseScreen> {
     );
   }
 
-  bool _stageLocked(ElemUnit unit, ElemTree tree, int i) {
-    return (tree.cycle == ElemCycle.applied && !_foundationDone(unit)) ||
-        (i > 0 && !_passed(tree.stages[i - 1]));
-  }
 
-  bool _showNextHint(ElemUnit unit, ElemTree tree) {
-    if (tree.stages.isEmpty) return false;
-    if (tree.cycle == ElemCycle.applied && !_foundationDone(unit)) return true;
-    return tree.stages.asMap().keys.any((i) => !_passed(tree.stages[i]) && _stageLocked(unit, tree, i));
-  }
-
-  String? _firstHintTreeId(ElemUnit unit) {
-    for (final t in unit.allTrees) {
-      if (_showNextHint(unit, t)) return t.id;
-    }
-    return null;
-  }
-
-}
-
-class _UnitNode extends StatelessWidget {
-  const _UnitNode({
-    required this.unit,
-    required this.index,
-    required this.stars,
-    required this.onTap,
-  });
-
-  final ElemUnit unit;
-  final int index;
-  final int? stars;
-  final VoidCallback onTap;
-
-  @override
-  Widget build(BuildContext context) {
-    final filled = stars ?? 0;
-    final done = stars == 3;
-    final ring = done ? EyChrome.seal : EyChrome.line;
-    return SizedBox(
-      width: _ElemCourseScreenState._nodeW,
-      child: Material(
-        color: Colors.transparent,
-        child: InkWell(
-          key: ValueKey('elem-unit-${unit.id}'),
-          onTap: onTap,
-          borderRadius: BorderRadius.circular(16),
-          child: Column(
-            children: [
-              SizedBox(
-                width: _ElemCourseScreenState._nodeW,
-                height: _ElemCourseScreenState._nodeStackH,
-                child: Stack(
-                  alignment: Alignment.center,
-                  clipBehavior: Clip.none,
-                  children: [
-                    Container(
-                      key: ValueKey('elem-unit-circle-${unit.id}'),
-                      width: 58,
-                      height: 58,
-                      alignment: Alignment.center,
-                      decoration: BoxDecoration(
-                        shape: BoxShape.circle,
-                        color: EyChrome.paperCard.withValues(alpha: done ? 0.7 : 1),
-                        border: Border.all(color: ring, width: done ? 3 : 1.5),
-                      ),
-                      child: done
-                          ? const Icon(Icons.check_rounded, color: EyChrome.seal, size: 30)
-                          : Text(
-                              '$index',
-                              style: const TextStyle(
-                                color: EyChrome.seal,
-                                fontWeight: FontWeight.w900,
-                                fontSize: 20,
-                              ),
-                            ),
-                    ),
-                    Positioned(
-                      top: 0,
-                      child: Row(
-                        key: ValueKey('elem-unit-stars-${unit.id}'),
-                        mainAxisAlignment: MainAxisAlignment.center,
-                        children: [
-                          for (var i = 0; i < 3; i++)
-                            Icon(
-                              i < filled ? Icons.star_rounded : Icons.star_border_rounded,
-                              size: 13,
-                              color: const Color(0xFFE0A106),
-                            ),
-                        ],
-                      ),
-                    ),
-                  ],
-                ),
-              ),
-              const SizedBox(height: 4),
-              Text(
-                unit.title,
-                maxLines: 2,
-                overflow: TextOverflow.ellipsis,
-                textAlign: TextAlign.center,
-                style: const TextStyle(
-                  color: EyChrome.ink,
-                  fontSize: 12,
-                  fontWeight: FontWeight.w800,
-                  height: 1.25,
-                ),
-              ),
-            ],
-          ),
-        ),
-      ),
-    );
-  }
 }
 
 class _StarCtx {

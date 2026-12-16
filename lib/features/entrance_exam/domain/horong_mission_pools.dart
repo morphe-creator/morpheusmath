@@ -1,4 +1,5 @@
 import 'package:morpheusmath/features/entrance_exam/domain/entrance_exam_models.dart';
+import 'package:morpheusmath/features/horong_mission/domain/daily_subject_mission_bank.dart';
 import 'package:morpheusmath/features/entrance_exam/domain/entrance_korean_selection.dart';
 import 'package:morpheusmath/features/entrance_exam/domain/entrance_math_selection.dart';
 import 'package:morpheusmath/features/entrance_exam/domain/horong_daily_mission_box.dart';
@@ -56,7 +57,19 @@ Future<HorongMissionPools> loadHorongMissionPools({
     ]);
   }
 
-  return HorongMissionPools(math: math, vocab: vocab, nonfiction: nonfiction);
+  return HorongMissionPools(
+    math: math,
+    vocab: vocab,
+    nonfiction: nonfiction,
+    science: [
+      for (final u in subjectMissionUnits(grade, EntranceSubject.science))
+        u.descriptor,
+    ],
+    social: [
+      for (final u in subjectMissionUnits(grade, EntranceSubject.social))
+        u.descriptor,
+    ],
+  );
 }
 
 Future<List<HorongMissionUnit>> _vocabUnits(

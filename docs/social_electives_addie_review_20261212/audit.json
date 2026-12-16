@@ -1,0 +1,82 @@
+{
+  "SAC": {
+    "AfterPositions": [
+      35,
+      26,
+      16
+    ],
+    "Units": 15,
+    "StudentAdded": 0,
+    "AfterLong": 11,
+    "Edits": 42,
+    "BeforeLongest": 44,
+    "BeforePositions": [
+      35,
+      26,
+      16
+    ],
+    "AfterLongest": 9,
+    "BeforeLong": 11,
+    "Questions": 77
+  },
+  "WHI": {
+    "AfterPositions": [
+      24,
+      19,
+      9
+    ],
+    "Units": 13,
+    "StudentAdded": 0,
+    "AfterLong": 0,
+    "Edits": 29,
+    "BeforeLongest": 29,
+    "BeforePositions": [
+      24,
+      19,
+      9
+    ],
+    "AfterLongest": 7,
+    "BeforeLong": 34,
+    "Questions": 52
+  },
+  "EAH": {
+    "AfterPositions": [
+      18,
+      19,
+      11
+    ],
+    "Units": 12,
+    "StudentAdded": 0,
+    "AfterLong": 7,
+    "Edits": 31,
+    "BeforeLongest": 32,
+    "BeforePositions": [
+      18,
+      19,
+      11
+    ],
+    "AfterLongest": 4,
+    "BeforeLong": 7,
+    "Questions": 48
+  },
+  "ECO": {
+    "AfterPositions": [
+      19,
+      18,
+      17
+    ],
+    "Units": 12,
+    "StudentAdded": 16,
+    "AfterLong": 10,
+    "Edits": 21,
+    "BeforeLongest": 22,
+    "BeforePositions": [
+      37,
+      11,
+      6
+    ],
+    "AfterLongest": 5,
+    "BeforeLong": 10,
+    "Questions": 54
+  }
+}

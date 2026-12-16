@@ -3,6 +3,7 @@ import 'dart:io';
 import 'dart:typed_data';
 
 import 'package:archive/archive.dart';
+import 'package:morpheusmath/core/docx/morphe_closing_notice.dart';
 import 'package:morpheusmath/features/math_training/data/math_theory_pages_catalog.dart';
 import 'package:morpheusmath/features/math_training/domain/dual_pane_text.dart';
 import 'package:morpheusmath/features/math_training/domain/theory_chat_page.dart';
@@ -325,6 +326,12 @@ class MathWorksheetExporter {
         );
       }
     }
+
+    buf.writeln(MorpheClosingNotice.math(
+      elementary: elementary,
+      levelId: levelId,
+      unitTitle: title,
+    ).bodyTableXml());
 
     // 마지막 섹션(문제와 풀이)은 실제 2단. 가운데 구분선을 Word가 그린다.
     buf.writeln('''

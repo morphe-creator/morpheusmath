@@ -706,7 +706,7 @@ class _RedoxLabScreenState extends State<RedoxLabScreen>
     required VoidCallback? onTap,
   }) {
     return Material(
-      color: selected ? LabChrome.teal : LabChrome.navy.withValues(alpha: 0.7),
+      color: selected ? LabChrome.tealFill : LabChrome.navy.withValues(alpha: 0.7),
       borderRadius: BorderRadius.circular(999),
       child: InkWell(
         onTap: onTap,

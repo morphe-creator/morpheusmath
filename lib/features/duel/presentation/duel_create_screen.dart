@@ -4,6 +4,7 @@ import 'package:go_router/go_router.dart';
 import 'package:morpheusmath/core/layout/responsive_layout.dart';
 import 'package:morpheusmath/core/router/app_router.dart';
 import 'package:morpheusmath/core/widgets/starry_background.dart';
+import 'package:morpheusmath/features/duel/data/duel_question_factory.dart';
 import 'package:morpheusmath/features/duel/data/duel_repository.dart';
 import 'package:morpheusmath/features/duel/data/duel_stage_trees.dart';
 import 'package:morpheusmath/features/duel/domain/duel_answer_mode.dart';
@@ -30,6 +31,34 @@ class _DuelCreateScreenState extends ConsumerState<DuelCreateScreen> {
   String? _error;
   int _maxPlayers = 4;
   int _questionCount = 20;
+  int? _subjectCapacity;
+
+  int? get _selectedQuestionCount {
+    final available = _subjectCapacity;
+    if (available == null || _questionCount <= available) return _questionCount;
+    final usable = DuelRepository.questionCountOptions.where(
+      (count) => count <= available,
+    );
+    return usable.isEmpty ? null : usable.last;
+  }
+
+  void _updateStages(Set<String> ids) {
+    final hasFixedBank =
+        _subject == HomeworkSubject.science ||
+        _subject == HomeworkSubject.social;
+    final capacity = hasFixedBank && ids.isNotEmpty
+        ? DuelQuestionFactory.build(
+            subject: _subject,
+            stageIds: ids.toList(),
+            count: DuelRepository.maxQuestionCount,
+          ).length
+        : null;
+    setState(() {
+      _stageIds = ids;
+      _subjectCapacity = capacity;
+    });
+  }
+
   int _timeLimitMinutes = 5;
   DuelAnswerMode _answerMode = DuelAnswerMode.choice;
 
@@ -52,6 +81,7 @@ class _DuelCreateScreenState extends ConsumerState<DuelCreateScreen> {
     setState(() {
       _loading = true;
       _stageIds = {};
+      _subjectCapacity = null;
       _error = null;
     });
     try {
@@ -80,6 +110,7 @@ class _DuelCreateScreenState extends ConsumerState<DuelCreateScreen> {
       setState(() => _error = '문제 범위를 고르세요.');
       return;
     }
+    if (_selectedQuestionCount == null) return;
     setState(() {
       _busy = true;
       _error = null;
@@ -94,7 +125,7 @@ class _DuelCreateScreenState extends ConsumerState<DuelCreateScreen> {
             stageIds: _stageIds.toList(),
             stageTitles: titles,
             maxPlayers: _maxPlayers,
-            questionCount: _questionCount,
+            questionCount: _selectedQuestionCount!,
             timeLimitMinutes: _timeLimitMinutes,
             answerMode: DuelAnswerMode.effective(_subject, _answerMode),
             characterId: profile.effectiveCharacterId,
@@ -267,7 +298,7 @@ class _DuelCreateScreenState extends ConsumerState<DuelCreateScreen> {
             children: [
               for (final s in _allowed) ...[
                 ChoiceChip(
-                  label: Text(s.labelKo),
+                  label: Text(s == HomeworkSubject.social ? '사회' : s.labelKo),
                   selected: _subject == s,
                   selectedColor: DuelTheme.gold,
                   backgroundColor: DuelTheme.slotEmpty,
@@ -348,6 +379,17 @@ class _DuelCreateScreenState extends ConsumerState<DuelCreateScreen> {
         ),
         const SizedBox(height: 10),
         _SettingLabel('문제 수', '모든 참가자에게 같은 문항이 출제됩니다'),
+        if (_subjectCapacity case final available?) ...[
+          const SizedBox(height: 4),
+          Text(
+            available < DuelRepository.minQuestionCount
+                ? '이 범위는 ${available}문항만 출제할 수 있어요. 단원을 더 선택해 주세요.'
+                : _selectedQuestionCount != _questionCount
+                ? '선택 범위에서 ${_selectedQuestionCount}문항으로 조정했어요. 단원을 더 고르면 문항 수를 늘릴 수 있어요.'
+                : '현재 선택한 범위에서 최대 ${available}문항까지 출제할 수 있어요.',
+            style: const TextStyle(color: DuelTheme.ink),
+          ),
+        ],
         Wrap(
           spacing: 8,
           runSpacing: 8,
@@ -355,12 +397,17 @@ class _DuelCreateScreenState extends ConsumerState<DuelCreateScreen> {
             for (final count in DuelRepository.questionCountOptions)
               ChoiceChip(
                 label: Text('$count문제'),
-                selected: _questionCount == count,
-                onSelected: (_) => setState(() => _questionCount = count),
+                selected: _selectedQuestionCount == count,
+                onSelected:
+                    _subjectCapacity != null && count > _subjectCapacity!
+                    ? null
+                    : (_) => setState(() => _questionCount = count),
                 selectedColor: DuelTheme.gold,
                 backgroundColor: DuelTheme.slotEmpty,
                 labelStyle: TextStyle(
-                  color: _questionCount == count ? DuelTheme.bg : DuelTheme.ink,
+                  color: _selectedQuestionCount == count
+                      ? DuelTheme.bg
+                      : DuelTheme.ink,
                   fontWeight: FontWeight.w800,
                 ),
               ),
@@ -431,12 +478,15 @@ class _DuelCreateScreenState extends ConsumerState<DuelCreateScreen> {
                 ),
                 iconTheme: theme.iconTheme.copyWith(color: DuelTheme.ink),
               ),
-              child: HomeworkStageTreePicker(
-                key: ValueKey('${_subject.name}:${_mathScope.name}'),
-                roots: _roots,
-                selectedIds: _stageIds,
-                accentColor: DuelTheme.gold,
-                onChanged: (v) => setState(() => _stageIds = v),
+              child: Material(
+                type: MaterialType.transparency,
+                child: HomeworkStageTreePicker(
+                  key: ValueKey('${_subject.name}:${_mathScope.name}'),
+                  roots: _roots,
+                  selectedIds: _stageIds,
+                  accentColor: DuelTheme.gold,
+                  onChanged: _updateStages,
+                ),
               ),
             ),
     );
@@ -453,7 +503,7 @@ class _DuelCreateScreenState extends ConsumerState<DuelCreateScreen> {
           side: const BorderSide(color: DuelTheme.gold, width: 1.2),
         ),
       ),
-      onPressed: _busy ? null : _create,
+      onPressed: _busy || _selectedQuestionCount == null ? null : _create,
       icon: const Icon(Icons.meeting_room_outlined),
       label: Text(
         _busy ? '대기실을 여는 중…' : '이 범위로 대결방 만들기',

@@ -1,10 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-import 'package:morpheusmath/core/services/quiz_sound_service.dart';
+import 'package:morpheusmath/core/services/app_sound_apply.dart';
 import 'package:morpheusmath/core/services/settings_repository.dart';
+import 'package:morpheusmath/core/widgets/sound_toggle_volume_tile.dart';
 
-/// 초등 학습소 상단에서 배경음만 켜고 끈다.
+/// 초등 학습소 상단에서 배경음·효과음을 켜고 끄고 크기를 조절한다.
 Future<void> showElementarySoundSettings(BuildContext context) {
   return _showSoundSettings(context, choicePreview: false);
 }
@@ -52,7 +53,13 @@ class ElementarySoundSettingsSheet extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
+    const ink = Color(0xFF173D67);
+    const inkSoft = Color(0xFF52708C);
+    const accent = Color(0xFF287BC1);
     final enabled = ref.watch(backgroundMusicEnabledProvider);
+    final bgmVol = ref.watch(backgroundMusicVolumeProvider);
+    final sfx = ref.watch(soundEffectsEnabledProvider);
+    final sfxVol = ref.watch(soundEffectsVolumeProvider);
     final preview = showChoicePreview
         ? ref.watch(hangulChoicePreviewEnabledProvider)
         : true;
@@ -70,29 +77,33 @@ class ElementarySoundSettingsSheet extends ConsumerWidget {
               ),
             ),
             const SizedBox(height: 8),
-            SwitchListTile(
-              contentPadding: EdgeInsets.zero,
-              title: const Text(
-                '배경음',
-                style: TextStyle(
-                  color: Color(0xFF173D67),
-                  fontWeight: FontWeight.w800,
-                ),
-              ),
-              subtitle: Text(enabled ? '켜짐' : '꺼짐'),
-              value: enabled,
-              activeTrackColor: const Color(0xFF287BC1),
-              onChanged: (value) async {
-                await ref
-                    .read(backgroundMusicEnabledProvider.notifier)
-                    .setEnabled(value);
-                final sound = ref.read(quizSoundServiceProvider);
-                if (value) {
-                  await sound.startBackground();
-                } else {
-                  await sound.stopBackground();
-                }
-              },
+            SoundToggleVolumeTile(
+              toggleKey: const ValueKey('elementary-sound-bgm'),
+              sliderKey: const ValueKey('elementary-sound-bgm-volume'),
+              toggleLabel: '배경음',
+              volumeLabel: '배경음 크기',
+              enabled: enabled,
+              volume: bgmVol,
+              onEnabledChanged: (value) => applyBackgroundMusicEnabled(ref, value),
+              onVolumeChanged: (value) => applyBackgroundMusicVolume(ref, value),
+              ink: ink,
+              inkSoft: inkSoft,
+              activeTrack: accent,
+              activeSlider: accent,
+            ),
+            SoundToggleVolumeTile(
+              toggleKey: const ValueKey('elementary-sound-sfx'),
+              sliderKey: const ValueKey('elementary-sound-sfx-volume'),
+              toggleLabel: '효과음',
+              volumeLabel: '효과음 크기',
+              enabled: sfx,
+              volume: sfxVol,
+              onEnabledChanged: (value) => applySoundEffectsEnabled(ref, value),
+              onVolumeChanged: (value) => applySoundEffectsVolume(ref, value),
+              ink: ink,
+              inkSoft: inkSoft,
+              activeTrack: accent,
+              activeSlider: accent,
             ),
             if (showChoicePreview)
               SwitchListTile(

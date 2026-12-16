@@ -67,7 +67,12 @@ double _r6(double v) => double.parse(v.toStringAsFixed(6));
 String? _verify(ElemProblem p) {
   final s = p.prompt;
   RegExpMatch? m(String re) => RegExp(re).firstMatch(s);
-  String? numIs(num v) => (v - double.parse(p.answer)).abs() < 1e-6 ? null : '계산 $v';
+  // 답은 자연수 또는 기약분수 `a/b`.
+  double ans() {
+    final f = RegExp(r'^(\d+)/(\d+)$').firstMatch(p.answer);
+    return f == null ? double.parse(p.answer) : int.parse(f[1]!) / int.parse(f[2]!);
+  }
+  String? numIs(num v) => (v - ans()).abs() < 1e-6 ? null : '계산 $v';
   String? strIs(String v) => p.answer == v ? null : '판별 $v';
   RegExpMatch? x;
 
@@ -411,7 +416,15 @@ void main() {
         expect(p.choices, contains(p.answer));
         expect(p.choices!.toSet().length, p.choices!.length, reason: '${s.id} ${p.choices}');
       } else {
-        expect(RegExp(r'^\d{1,4}$').hasMatch(p.answer), isTrue, reason: '${s.id} 자연수 답 ${p.answer}');
+        final f = RegExp(r'^(\d{1,3})/(\d{1,2})$').firstMatch(p.answer);
+        if (f == null) {
+          expect(RegExp(r'^\d{1,4}$').hasMatch(p.answer), isTrue, reason: '${s.id} 자연수 답 ${p.answer}');
+        } else {
+          // 기약분수 답: 분모 2~9, 분자 50 이하, 약분이 끝난 꼴.
+          final a = int.parse(f[1]!), b = int.parse(f[2]!);
+          int gcd(int x, int y) => y == 0 ? x : gcd(y, x % y);
+          expect(gcd(a, b) == 1 && b >= 2 && b <= 9 && a <= 50, isTrue, reason: '${s.id} 분수 답 ${p.answer}');
+        }
       }
       String? why;
       try {

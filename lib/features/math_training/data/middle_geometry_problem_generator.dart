@@ -2734,7 +2734,7 @@ class MiddleGeometryProblemGenerator {
             '(참고도형: r, h 표시)',
         answer: 1,
         options: _numberOptions(coefficient),
-        explanation: '원뿔의 부피는 (1/3)πr²h야. (1/3)×π×${r * r}×$h=${coefficient}π라서 답은 ${_iya(coefficient)}.',
+        explanation: '원뿔의 부피는 (1⁄3)πr²h야. (1⁄3)×π×${r * r}×$h=${coefficient}π라서 답은 ${_iya(coefficient)}.',
         kind: GeometryDiagramKind.middleSolid,
         labels: const ['cone'],
         markedSides: ['$r', '$h'],
@@ -2862,7 +2862,7 @@ class MiddleGeometryProblemGenerator {
 
   /// M-GEO-56 구
   MathProblem _sphereProblem() {
-    const radiusPool = [2, 3, 4, 5, 6, 7, 8, 9, 10, 12];
+    const radiusPool = [2, 3, 4, 5, 6, 9];
     final r = radiusPool[_random.nextInt(radiusPool.length)];
     final t = _random.nextInt(3);
     switch (t) {
@@ -2886,11 +2886,11 @@ class MiddleGeometryProblemGenerator {
           options: _textOptions(volume, [
             _fractionPi(cube, 3),
             '${4 * cube}π',
-            _fractionPi(4 * r * r, 3),
+            _fractionPi(2 * cube, 3),
             _fractionPi(3 * cube, 4),
           ]),
           explanation:
-              '구의 부피는 ⅓×4πr³이야. r=$r을 넣으면 ⅓×4π×$cube=$volume야.',
+              '구의 부피는 (4⁄3)πr³이야. r=$r을 넣으면 (4⁄3)π×$cube=$volume야.',
           kind: GeometryDiagramKind.middleSolid,
           labels: const ['sphere'],
           markedSides: ['$r'],
@@ -2899,13 +2899,13 @@ class MiddleGeometryProblemGenerator {
         return _diagramMc(
           question: '구의 겉넓이·부피 공식으로 옳은 짝은? (반지름 r)',
           answer: 1,
-          options: _textOptions('S=4πr², V=⅓×4πr³', [
+          options: _textOptions('S=4πr², V=(4⁄3)πr³', [
             'S=2πr, V=πr²',
-            'S=πr², V=⅓πr²h',
+            'S=πr², V=(1⁄3)πr²h',
             'S=4πr, V=4πr³',
             'S=πr³, V=4πr²',
           ]),
-          explanation: '겉넓이는 4πr², 부피는 ⅓×4πr³이야.',
+          explanation: '겉넓이는 4πr², 부피는 (4⁄3)πr³이야.',
           kind: GeometryDiagramKind.middleSolid,
           labels: const ['sphere'],
         );
@@ -2945,15 +2945,62 @@ class MiddleGeometryProblemGenerator {
     return '$reducedNumerator⁄$reducedDenominatorπ';
   }
 
+  /// 고정 번호 보기를 5개로 맞춘다. 끝에만 덧대어 기존 정답 번호를 유지한다.
+  List<String> _ensureFiveOptions(List<String> options, int answer) {
+    final opts = [...options];
+    if (opts.length < 5) {
+      final correct = (answer >= 1 && answer <= opts.length) ? opts[answer - 1] : opts.first;
+      for (final extra in _textOptionPad(correct, opts)) {
+        if (opts.length >= 5) break;
+        opts.add(extra);
+      }
+    }
+    return opts;
+  }
+
+  /// 보기 글이 모자랄 때: 숫자가 있으면 전형적 계산 실수(±1, 2배, 부호), 아니면 분명한 오답 한 줄.
+  List<String> _textOptionPad(String correct, List<String> already) {
+    final out = <String>[];
+    void add(String s) {
+      if (s.isEmpty || s == correct || already.contains(s) || out.contains(s)) return;
+      out.add(s);
+    }
+
+    final src = correct.trim();
+    final first = RegExp(r'(-|−)?\d+').firstMatch(src);
+    if (first != null) {
+      final n = int.parse(first[0]!.replaceAll('−', '-'));
+      for (final v in [n + 1, n - 1, 2 * n, n == 0 ? 1 : -n, n + 2]) {
+        if (v == n) continue;
+        final signed = v < 0 ? '−${v.abs()}' : '$v';
+        add(src.substring(0, first.start) + signed + src.substring(first.end));
+      }
+    }
+    const fillers = [
+      '이것으로는 알 수 없다',
+      '항상 그렇다',
+      '항상 그렇지 않다',
+      '값을 구할 수 없다',
+    ];
+    for (final f in fillers) {
+      add(f);
+    }
+    return out;
+  }
+
   List<String> _numberOptions(int correct, {String unit = ''}) {
     final values = <int>{correct};
     var delta = 1;
-    while (values.length < 4) {
+    while (values.length < 5) {
       values.add(max(1, correct + delta));
-      values.add(max(1, correct - delta));
+      if (correct - delta >= 1) {
+        values.add(correct - delta);
+      } else {
+        values.add(correct + delta + 5);
+      }
       delta += 1 + _random.nextInt(4);
     }
-    final options = values.take(4).map((v) => '$v$unit').toList()
+    final options = values.take(5).map((v) => '$v$unit').toList()
       ..shuffle(_random);
     final correctText = '$correct$unit';
     final idx = options.indexOf(correctText);
@@ -2970,7 +3017,13 @@ class MiddleGeometryProblemGenerator {
     final candidates = <String>{...pool}
       ..remove(correct);
     final shuffledCandidates = candidates.toList()..shuffle(_random);
-    values.addAll(shuffledCandidates.take(3));
+    values.addAll(shuffledCandidates.take(4));
+    if (values.length < 5) {
+      for (final extra in _textOptionPad(correct, values)) {
+        if (values.length >= 5) break;
+        values.add(extra);
+      }
+    }
     values.shuffle(_random);
     final idx = values.indexOf(correct);
     if (idx != 0) {
@@ -3090,13 +3143,13 @@ class MiddleGeometryProblemGenerator {
       if (hint != correct && hint > 0 && hint < 180) values.add(hint);
     }
     var step = 10;
-    while (values.length < 4) {
+    while (values.length < 5) {
       if (correct + step < 180) values.add(correct + step);
-      if (values.length >= 4) break;
+      if (values.length >= 5) break;
       if (correct - step > 0) values.add(correct - step);
       step += 10;
     }
-    final options = values.take(4).map((v) => '$v°').toList();
+    final options = values.take(5).map((v) => '$v°').toList();
     final idx = options.indexOf('$correct°');
     if (idx > 0) {
       final temp = options[0];
@@ -4886,6 +4939,7 @@ class MiddleGeometryProblemGenerator {
                   '반드시 여섯 장이 한 줄로만 이어져 있어야 정육면체가 된다',
                   '정삼각형 여섯 장이면 접어서 정육면체 상자가 되어야 한다',
                   '면이 일곱 장이어도 접으면 정육면체 상자가 되어야 한다',
+                  '정사각형 다섯 장으로 접어도 구멍이 없으면 정육면체가 된다',
                 ],
                 explanation:
                     '정육면체는 정사각형 여섯 장이야. 접었을 때 면이 겹치거나 구멍이 나면 전개도가 아니야.',
@@ -4896,6 +4950,7 @@ class MiddleGeometryProblemGenerator {
                   '마주 보는 두 면은 전개도에서 항상 한 변으로 붙는다',
                   '직사각형 여섯 장이면 접어 정육면체 상자가 되어야 한다',
                   '원 여섯 장으로 접으면 모서리 없는 정육면체가 된다',
+                  '합동인 정삼각형 여섯 장으로 닫힌 상자가 되어야 한다',
                 ],
                 explanation:
                     '여섯 면은 합동인 정사각형이고, 접으면 닫힌 상자가 되어야 해.',
@@ -4906,6 +4961,7 @@ class MiddleGeometryProblemGenerator {
                   '여섯 장이 두 줄로만 놓여야 접어 상자가 된다',
                   '정사각형 여섯 장이고 접으면 항상 구가 되어야 한다',
                   '구멍이 남아도 여섯 장이면 정육면체 전개도가 된다',
+                  '접으면 면이 겹쳐도 여섯 장이면 전개도가 된다',
                 ],
                 explanation:
                     '십자 모양만 전개도가 되는 것은 아니야. 접어 겹치거나 구멍이 없으면 돼.',
@@ -4916,6 +4972,7 @@ class MiddleGeometryProblemGenerator {
                   '삼각형 두 장과 정사각형 네 장이면 정육면체가 된다',
                   '반드시 열십자 모양으로만 놓아야 정육면체 전개도가 된다',
                   '원 여섯 장과 정사각형 한 장이면 정육면체 전개도가 된다',
+                  '면이 다섯 장이어도 구멍이 없으면 정육면체 전개도가 된다',
                 ],
                 explanation:
                     '같은 자리를 두 장이 덮거나 구멍이 남으면 정육면체 전개도가 아니야.',
@@ -5707,7 +5764,7 @@ class MiddleGeometryProblemGenerator {
         question: '밑면 반지름이 ${big}cm인 원과 ${small}cm인 원으로 이루어지고 높이가 ${height}cm인 원뿔대의 부피는 몇 π일까?',
         answer: 1,
         options: _numberOptions(coefficient),
-        explanation: '원뿔대 부피는 (1/3)π(R²+Rr+r²)h야. 계산하면 ${coefficient}π가 돼.',
+        explanation: '원뿔대 부피는 (1⁄3)π(R²+Rr+r²)h야. 계산하면 ${coefficient}π가 돼.',
         kind: GeometryDiagramKind.middleSolid,
         labels: const ['frustum'],
         markedSides: ['$big', '$small', '$height'],
@@ -5762,7 +5819,7 @@ class MiddleGeometryProblemGenerator {
         question: '반지름 ${radius}cm인 반구의 부피는 몇 π일까?',
         answer: 1,
         options: _numberOptions(coefficient),
-        explanation: '구의 부피가 (4/3)πr³이므로 반구는 (2/3)πr³이야. 답은 ${coefficient}π야.',
+        explanation: '구의 부피가 (4⁄3)πr³이므로 반구는 (2⁄3)πr³이야. 답은 ${coefficient}π야.',
         kind: GeometryDiagramKind.middleSolid,
         labels: const ['hemisphere'],
         markedSides: ['$radius'],
@@ -7157,11 +7214,19 @@ class MiddleGeometryProblemGenerator {
     List<String> options, {
     GeometryDiagramExtras? extras,
   }) {
+    final opts = [...options];
+    if (opts.length < 5) {
+      final correct = (answer >= 1 && answer <= opts.length) ? opts[answer - 1] : opts.first;
+      for (final extra in _textOptionPad(correct, opts)) {
+        if (opts.length >= 5) break;
+        opts.add(extra);
+      }
+    }
     final stem = StringBuffer()
       ..writeln(question)
-      ..writeln('(답: 번호 1~4)\n');
-    for (var i = 0; i < options.length; i++) {
-      stem.writeln('${i + 1}. ${options[i]}');
+      ..writeln('(답: 번호 1~5)\n');
+    for (var i = 0; i < opts.length; i++) {
+      stem.writeln('${i + 1}. ${opts[i]}');
     }
     return MathProblem(
       question: stem.toString().trim(),
@@ -8735,9 +8800,10 @@ class MiddleGeometryProblemGenerator {
     List<String> sides = const [],
     List<String> angles = const [],
   }) {
+    final opts = _ensureFiveOptions(options, answer);
     final stem = StringBuffer()..writeln(question);
-    for (var i = 0; i < options.length; i++) {
-      stem.writeln('${i + 1}. ${options[i]}');
+    for (var i = 0; i < opts.length; i++) {
+      stem.writeln('${i + 1}. ${opts[i]}');
     }
     return MathProblem(
       question: stem.toString().trim(),
@@ -8761,9 +8827,10 @@ class MiddleGeometryProblemGenerator {
     List<String> angles = const [],
     GeometryDiagramKind kind = GeometryDiagramKind.triangleCongruence,
   }) {
+    final opts = _ensureFiveOptions(options, answer);
     final stem = StringBuffer()..writeln('그림과 같이 두 삼각형이 주어졌을 때,\n$question');
-    for (var i = 0; i < options.length; i++) {
-      stem.writeln('${i + 1}. ${options[i]}');
+    for (var i = 0; i < opts.length; i++) {
+      stem.writeln('${i + 1}. ${opts[i]}');
     }
     return MathProblem(
       question: stem.toString().trim(),
@@ -8807,14 +8874,15 @@ class MiddleGeometryProblemGenerator {
       GeometryDiagramKind.elementaryCircle => true,
       _ => false,
     };
+    final padded = _ensureFiveOptions(options, answer);
     final indexedOptions = shouldShuffle
         ? (<({String text, int original})>[
-            for (var i = 0; i < options.length; i++)
-              (text: options[i], original: i + 1),
+            for (var i = 0; i < padded.length; i++)
+              (text: padded[i], original: i + 1),
           ]..shuffle(_random))
         : null;
     final orderedOptions = indexedOptions == null
-        ? options
+        ? padded
         : [for (final item in indexedOptions) item.text];
     final effectiveAnswer = indexedOptions == null
         ? answer
@@ -8875,9 +8943,10 @@ class MiddleGeometryProblemGenerator {
     List<String> markedAngles = const [],
     bool showHeightLine = false,
   }) {
+    final padded = _ensureFiveOptions(options, answer);
     final indexed = <({String text, int original})>[
-      for (var i = 0; i < options.length; i++)
-        (text: options[i], original: i + 1),
+      for (var i = 0; i < padded.length; i++)
+        (text: padded[i], original: i + 1),
     ]..shuffle(_random);
     final shuffledAnswer =
         indexed.indexWhere((item) => item.original == answer) + 1;

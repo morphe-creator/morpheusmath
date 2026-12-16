@@ -23,6 +23,8 @@ class ElemConceptLesson {
     this.checkLines = const [],
     this.checkFigures = const [],
     this.plan,
+    this.recapLines,
+    this.recapStartLine = 0,
   });
 
   final String unitId;
@@ -37,6 +39,13 @@ class ElemConceptLesson {
   final List<ElemLine> checkLines;
   final List<ElemFigure> checkFigures;
   final ElemLessonPlan? plan;
+
+  /// 트리 끝 `## 마지막 정리` 구역의 줄들(제목 줄 제외). 없으면 null.
+  /// 본편 Step 에는 넣지 않는다. 공용 템플릿 `templates/concept_recap` 의 `parseConceptRecap` 으로 읽는다.
+  final List<String>? recapLines;
+
+  /// [recapLines] 첫 줄의 원본 줄 번호(1부터, 검사 메시지용).
+  final int recapStartLine;
 
   List<ElemScreen> toScreens() {
     if (plan != null && plan!.steps.isNotEmpty) return plan!.toScreens();
@@ -134,6 +143,8 @@ class ElemConceptMarkdown {
           supplements: supplements,
           supplementAfter: after,
         ),
+        recapLines: chunk.recap,
+        recapStartLine: chunk.recapStartLine,
       );
     }
     final sections = _splitSections(chunk.body);
@@ -167,12 +178,16 @@ class ElemConceptMarkdown {
         if (prompt.isNotEmpty) ElemLine(ElemLineKind.teacher, prompt),
       ],
       checkFigures: checkSpoken.figures,
+      recapLines: chunk.recap,
+      recapStartLine: chunk.recapStartLine,
     );
   }
 
   static final _stepHeading = RegExp(r'^##\s+(?:Step|스텝)\s*(\d+)\s*(.*)$');
   static final _supplementHeading = RegExp(r'^##\s+보충(?:학습)?(?:\s+(?:Step|스텝)?\s*\d+)?\s*(.*)$');
   static final _introHeading = RegExp('^##\\s+(${ElemPageTypes.introHeadings.join('|')})(?:\\s+(.*))?\$');
+  /// 트리 끝 정리 구역 제목(공용 `templates/concept_recap` 의 `## 마지막 정리` 와 같은 문법).
+  static final _recapHeading = RegExp(r'^##\s*마지막\s*정리\s*$');
   static final _pageTag = RegExp(r'^([가-힣A-Za-z0-9]+)\s*[:：]\s*(.*)$');
 
   /// `## Step N 제목` 또는 `## 인트로` 한 덩어리가 페이지 하나다.
@@ -322,7 +337,8 @@ class ElemConceptMarkdown {
         beats.add(d);
         return d;
       }();
-      final tagged = RegExp(r'^([가-힣A-Za-z0-9 ]+?)\s*[:：]\s*(.*)$').firstMatch(line);
+      final tagged = RegExp(r'^(반응\s+[^:：]+?)\s*[:：]\s*(.*)$').firstMatch(line) ??
+          RegExp(r'^([가-힣A-Za-z0-9 ]+?)\s*[:：]\s*(.*)$').firstMatch(line);
       if (tagged == null) continue;
       final tag = tagged.group(1)!.trim();
       final value = tagged.group(2)!.trim();
@@ -344,6 +360,12 @@ class ElemConceptMarkdown {
         cur!.choices = value.split(RegExp(r'\s*\|\s*')).map((s) => s.trim()).where((s) => s.isNotEmpty).toList();
       } else if (tag == '정답') {
         cur!.answerRaw = value;
+      } else if (tag == '시도 횟수') {
+        final tries = int.tryParse(value);
+        if (tries == null || tries < 1 || tries > 3) {
+          throw const FormatException('시도 횟수는 1~3이어야 해요.');
+        }
+        cur!.maxTries = tries;
       } else if (tag == '힌트') {
         cur!.hint = value;
       } else if (tag == '풀이') {
@@ -384,17 +406,31 @@ class ElemConceptMarkdown {
     var docTitle = '';
     String? treeId;
     final buf = StringBuffer();
+    // `## 마지막 정리` 구역: 본편(Step)에 섞이지 않게 따로 모은다(트리마다 하나, 다음 `# ` · `@tree` 앞까지).
+    List<String>? recap;
+    var recapStart = 0;
 
     void flush() {
       final id = treeId;
       if (id == null) return;
-      chunks.add(_TreeChunk(unitId: unitId, treeId: id, title: title, body: buf.toString(), docTitle: docTitle));
+      chunks.add(_TreeChunk(
+        unitId: unitId,
+        treeId: id,
+        title: title,
+        body: buf.toString(),
+        docTitle: docTitle,
+        recap: recap,
+        recapStartLine: recapStart,
+      ));
       buf.clear();
       treeId = null;
       title = '';
+      recap = null;
+      recapStart = 0;
     }
 
-    for (final rawLine in lines) {
+    for (var i = 0; i < lines.length; i++) {
+      final rawLine = lines[i];
       final line = rawLine.trimRight();
       final trimmed = line.trim();
       if (trimmed.startsWith('# ') && !trimmed.startsWith('##')) {
@@ -418,7 +454,19 @@ class ElemConceptMarkdown {
         title = trimmed.substring(7).trim();
         continue;
       }
-      if (treeId != null) buf.writeln(line);
+      if (treeId != null && recap == null && _recapHeading.hasMatch(trimmed)) {
+        recap = <String>[];
+        recapStart = i + 2;
+        continue;
+      }
+      if (treeId != null) {
+        final r = recap;
+        if (r != null) {
+          r.add(line);
+        } else {
+          buf.writeln(line);
+        }
+      }
     }
     flush();
     return chunks;
@@ -585,6 +633,7 @@ class _BeatDraft {
   String boardFill = '';
   String question = '';
   String? answerRaw;
+  int maxTries = 3;
   List<String> choices = const [];
   String hint = '';
   String reveal = '';
@@ -633,6 +682,7 @@ class _BeatDraft {
         reveal: reveal,
         reactions: Map<String, String>.from(reactions),
         boardFill: boardFill,
+        maxTries: maxTries,
         aid: _aid(),
       );
     } else if (workedFlag || workedSteps.isNotEmpty || refLines.isNotEmpty || refFigure != null || hintFigure != null) {
@@ -657,8 +707,12 @@ class _TreeChunk {
     required this.title,
     required this.body,
     this.docTitle = '',
+    this.recap,
+    this.recapStartLine = 0,
   });
   final String docTitle;
+  final List<String>? recap;
+  final int recapStartLine;
   final String unitId;
   final String treeId;
   final String title;

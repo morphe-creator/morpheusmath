@@ -82,7 +82,7 @@ void main() {
         expect(stem.contains('원주'), isFalse, reason: stem);
       }
       final answerPosition = int.parse(problem.answer);
-      expect(answerPosition, inInclusiveRange(1, 4));
+      expect(answerPosition, inInclusiveRange(1, 5));
       expect(lines[answerPosition], '$answerPosition. $name');
       answerPositions.add(problem.answer);
       expect(problem.question.contains('탈레스'), isFalse);

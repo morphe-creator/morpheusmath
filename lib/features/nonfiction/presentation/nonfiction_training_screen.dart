@@ -1,6 +1,9 @@
 import 'dart:async';
 import 'package:flutter/material.dart';
+import 'package:morpheusmath/core/learning_pass/learning_pass_sheet.dart' show showLearningPassConfirmation;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:morpheusmath/core/widgets/star_shortage_sheet.dart';
+import 'package:morpheusmath/features/social/data/cloud_sync_service.dart';
 import 'package:go_router/go_router.dart';
 import 'package:morpheusmath/features/nonfiction/data/nonfiction_labels.dart';
 import 'package:morpheusmath/core/constants/star_economy.dart';
@@ -46,30 +49,34 @@ class _NonfictionTrainingScreenState
     }
     const cost = StarEconomy.nonfictionTreePassRedCost;
     final red = ref.read(gamificationRepositoryProvider).redStars;
-    final ok = await showDialog<bool>(
-      context: context,
-      builder: (context) => AlertDialog(
-        title: const Text(NonfictionLabels.treePass),
-        content: Text(
-          '${NonfictionLabels.treePassOffer(cost)}\n'
+    final ok = await showLearningPassConfirmation(
+      context,
+      title: NonfictionLabels.treePass,
+      details: '${NonfictionLabels.treePassOffer(cost)}\n'
           '지금 가진 만능별: $red개',
-        ),
-        actions: [
-          TextButton(
-            onPressed: () => Navigator.pop(context, false),
-            child: const Text('닫기'),
-          ),
-          FilledButton(
-            onPressed: () => Navigator.pop(context, true),
-            child: const Text('열기'),
-          ),
-        ],
-      ),
+      confirmLabel: '열기',
+      paper: SocialStudyChrome.paperCard,
+      ink: SocialStudyChrome.ink,
+      accent: SocialStudyChrome.seal,
+      line: SocialStudyChrome.line,
     );
     if (ok != true || !mounted) return;
+    // await 뒤에 화면이 닫혀도 업로드되도록 동기화 서비스를 먼저 잡는다.
+    final sync = _cloudSyncOrNull();
+    if (ref.read(gamificationRepositoryProvider).redStars < cost) {
+      final filled = await showStarShortageSheet(
+        context: context,
+        ref: ref,
+        kind: StarKind.red,
+        needed: cost,
+      );
+      if (!filled || !mounted) return;
+    }
     final store = ref.read(lessonMasteryStoreProvider);
     final wallet = ref.read(gamificationRepositoryProvider);
     final bought = await store.purchaseNonfictionTree(wallet);
+    // 비문학 학습 자유이용권을 계정(Firestore)에 올린다. 실패해도 기기에 남고 다음 동기화 때 올린다.
+    if (bought) sync?.pushTreePasses().ignore();
     ref.invalidate(gamificationRepositoryProvider);
     ref.invalidate(lessonMasteryStoreProvider);
     if (!mounted) return;
@@ -83,6 +90,14 @@ class _NonfictionTrainingScreenState
       ),
     );
     setState(() {});
+  }
+
+  CloudSyncService? _cloudSyncOrNull() {
+    try {
+      return ref.read(cloudSyncServiceProvider);
+    } catch (_) {
+      return null;
+    }
   }
 
   void _openQuiz(NonfictionUnit unit, {String? layer}) {
@@ -99,7 +114,7 @@ class _NonfictionTrainingScreenState
           final buy = await StudyLockDialog.show(
             context,
             title: '파일 받기',
-            message: '3단원부터의 원고는 트리자유이용권이 있으면 받을 수 있어요.',
+            message: '3단원부터의 원고는 학습 자유이용권이 있으면 받을 수 있어요.',
             confirmLabel: '닫기',
             actionLabel: '별로 열기',
           );
@@ -222,7 +237,7 @@ class _NonfictionTrainingScreenState
                             foregroundColor: const Color(0xFFFFF1C4),
                             visualDensity: VisualDensity.compact,
                           ),
-                          child: Text(_passOwned ? '이용권 이용 중' : '트리자유이용권'),
+                          child: Text(_passOwned ? '이용권 이용 중' : '학습 자유이용권'),
                         ),
                         const WalletStarAppBarAction(),
                       ];

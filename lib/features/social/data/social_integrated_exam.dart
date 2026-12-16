@@ -11,9 +11,24 @@ abstract final class SocialIntegratedExam {
   SocialIntegratedExam._();
 
   static SciencePredictItem toPredictItem(SocialQuestion question) {
+    final source = question.source?.trim() ?? '';
+    final prompt = question.prompt.trim();
+    final sourceRows = question.sourceTable;
     return SciencePredictItem(
       id: question.id,
-      question: question.prompt,
+      question: source.isEmpty || prompt.contains(source)
+          ? prompt
+          : '$source\n\n$prompt',
+      tables: [
+        if (sourceRows.isNotEmpty)
+          ScienceTheoryTable(
+            headers: List.unmodifiable(sourceRows.first),
+            rows: sourceRows
+                .skip(1)
+                .map((r) => List<String>.unmodifiable(r))
+                .toList(growable: false),
+          ),
+      ],
       choices: question.choices,
       correctIndex: question.answerIndex,
       why: question.explanation,

@@ -232,6 +232,7 @@ class ElemHintInkSurface extends StatelessWidget {
                     for (final p in st.points) Offset(p.dx * w, p.dy * h),
                   ],
                   eraser: st.eraser,
+                  pen: st.pen,
                 ),
             ];
             return GestureDetector(

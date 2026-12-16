@@ -142,6 +142,11 @@ class KoreanExamWrongRepository {
     );
   }
 
+  bool containsExamQuestion(String examQuestionId) {
+    if (examQuestionId.isEmpty) return false;
+    return loadAll().any((r) => r.examQuestionId == examQuestionId);
+  }
+
   List<KoreanExamWrongRecord> loadForPassage(String passageId) {
     if (passageId.isEmpty) return [];
     return loadAll().where((r) => r.passageId == passageId).toList();

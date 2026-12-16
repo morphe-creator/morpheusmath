@@ -5,6 +5,8 @@ import 'package:morpheusmath/features/history/data/history_forest.dart';
 import 'package:morpheusmath/features/korean_grammar/data/korean_grammar_forest.dart';
 import 'package:morpheusmath/features/word_training/data/word_repository.dart';
 import 'package:flutter/material.dart';
+import 'package:morpheusmath/features/science/integration/revised_science_3f.dart';
+import 'package:morpheusmath/features/social/integration/revised_social_3f.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:morpheusmath/core/services/google_auth_service.dart';
 import 'package:morpheusmath/core/services/purchase_recorder.dart';
@@ -69,7 +71,13 @@ class _ResendDeadlineDialogState extends State<_ResendDeadlineDialog> {
     );
     if (!mounted || time == null) return;
     setState(() {
-      _deadline = DateTime(date.year, date.month, date.day, time.hour, time.minute);
+      _deadline = DateTime(
+        date.year,
+        date.month,
+        date.day,
+        time.hour,
+        time.minute,
+      );
     });
   }
 
@@ -97,7 +105,10 @@ class _ResendDeadlineDialogState extends State<_ResendDeadlineDialog> {
         ],
       ),
       actions: [
-        TextButton(onPressed: () => Navigator.pop(context), child: const Text('취소')),
+        TextButton(
+          onPressed: () => Navigator.pop(context),
+          child: const Text('취소'),
+        ),
         FilledButton(
           onPressed: () => Navigator.pop(context, _deadline),
           child: const Text('전송'),
@@ -172,12 +183,12 @@ class _SchoolRecordPageState extends ConsumerState<SchoolRecordPage> {
   Future<void> _resend(HomeworkAssignment task) async {
     final deadline = await showDialog<DateTime>(
       context: context,
-      builder: (_) => _ResendDeadlineDialog(
-        initialDeadline: defaultHomeworkDeadline(),
-      ),
+      builder: (_) =>
+          _ResendDeadlineDialog(initialDeadline: defaultHomeworkDeadline()),
     );
     if (deadline == null || !mounted) return;
-    final email = ref.read(googleAccountProvider)?.email ??
+    final email =
+        ref.read(googleAccountProvider)?.email ??
         ref.read(googleAuthServiceProvider).currentAccount?.email;
     final teacherPaid = TeacherEntitlement.homeworkSendSkipsStars(
       email,
@@ -197,24 +208,22 @@ class _SchoolRecordPageState extends ConsumerState<SchoolRecordPage> {
     if (spent < 0) {
       messenger.showSnackBar(
         SnackBar(
-          content: Text(
-            '노란별이 모자랍니다. 1개가 필요한데 지금 ${wallet.yellowStars}개 있습니다.',
-          ),
+          content: Text('노란별이 모자랍니다. 1개가 필요한데 지금 ${wallet.yellowStars}개 있습니다.'),
         ),
       );
       return;
     }
     setState(() => _busy = true);
     try {
-      final error = await ref.read(assignmentRepositoryProvider).resendHomework(
-        task,
-        deadlineAt: deadline,
-      );
+      final error = await ref
+          .read(assignmentRepositoryProvider)
+          .resendHomework(task, deadlineAt: deadline);
       if (error != null) {
         await HomeworkStarCharge.refund(wallet, spent);
       } else {
-        await PurchaseRecorder(ref.read(sharedPreferencesProvider))
-            .recordHomeworkSend(studentCount: 1, starsCharged: spent);
+        await PurchaseRecorder(
+          ref.read(sharedPreferencesProvider),
+        ).recordHomeworkSend(studentCount: 1, starsCharged: spent);
         ref.read(cloudSyncServiceProvider).flushPushNow(reason: 'homework');
       }
       if (mounted) {
@@ -270,7 +279,8 @@ class _SchoolRecordPageState extends ConsumerState<SchoolRecordPage> {
                   );
                 }
                 final progress = profile.data?.progress ?? friend.progress;
-                final name = widget.displayNameOverride?.trim().isNotEmpty == true
+                final name =
+                    widget.displayNameOverride?.trim().isNotEmpty == true
                     ? widget.displayNameOverride!.trim()
                     : profile.data?.displayName ?? friend.displayName;
                 return ListView(
@@ -366,7 +376,10 @@ class _SchoolRecordPageState extends ConsumerState<SchoolRecordPage> {
                       ),
                     ),
                     const SizedBox(height: 16),
-                    _entranceExamPaper(progress.entranceExam, memoryOrbCount: progress.memoryOrbCount),
+                    _entranceExamPaper(
+                      progress.entranceExam,
+                      memoryOrbCount: progress.memoryOrbCount,
+                    ),
                     const SizedBox(height: 16),
                     _paper(
                       '02  과목별 학습 기록',
@@ -391,7 +404,14 @@ class _SchoolRecordPageState extends ConsumerState<SchoolRecordPage> {
                                   ListTile(
                                     dense: true,
                                     title: Text(
-                                      _titles[record.levelId] ?? record.levelId,
+                                      _titles[record.levelId] ??
+                                          RevisedScience3F.titleFor(
+                                            record.levelId,
+                                          ) ??
+                                          RevisedSocial3F.titleFor(
+                                            record.levelId,
+                                          ) ??
+                                          record.levelId,
                                     ),
                                     subtitle: record.at == null
                                         ? null
@@ -435,11 +455,15 @@ class _SchoolRecordPageState extends ConsumerState<SchoolRecordPage> {
                           }
                           final tasks = snapshot.data!;
                           final completed = tasks
-                              .where((task) => task.status == HomeworkStatus.completed)
+                              .where(
+                                (task) =>
+                                    task.status == HomeworkStatus.completed,
+                              )
                               .length;
                           final failed = tasks
                               .where(
-                                (task) => task.status == HomeworkStatus.missing ||
+                                (task) =>
+                                    task.status == HomeworkStatus.missing ||
                                     (task.status == HomeworkStatus.completed &&
                                         task.minScore != null &&
                                         task.completedScore != null &&
@@ -473,17 +497,24 @@ class _SchoolRecordPageState extends ConsumerState<SchoolRecordPage> {
                                         trailing: Wrap(
                                           spacing: 4,
                                           children: [
-                                            if (task.status == HomeworkStatus.completed &&
+                                            if (task.status ==
+                                                    HomeworkStatus.completed &&
                                                 task.minScore != null &&
                                                 task.completedScore != null &&
-                                                task.completedScore! < task.minScore!)
+                                                task.completedScore! <
+                                                    task.minScore!)
                                               TextButton(
-                                                onPressed: _busy ? null : () => _resend(task),
+                                                onPressed: _busy
+                                                    ? null
+                                                    : () => _resend(task),
                                                 child: const Text('숙제 재전송'),
                                               ),
-                                            if (task.status == HomeworkStatus.assigned)
+                                            if (task.status ==
+                                                HomeworkStatus.assigned)
                                               TextButton(
-                                                onPressed: _busy ? null : () => _cancel(task),
+                                                onPressed: _busy
+                                                    ? null
+                                                    : () => _cancel(task),
                                                 child: const Text('취소'),
                                               ),
                                           ],
@@ -505,7 +536,10 @@ class _SchoolRecordPageState extends ConsumerState<SchoolRecordPage> {
     );
   }
 
-  Widget _entranceExamPaper(EntranceExamTeacherSummary? summary, {int memoryOrbCount = 0}) {
+  Widget _entranceExamPaper(
+    EntranceExamTeacherSummary? summary, {
+    int memoryOrbCount = 0,
+  }) {
     final rows = summary?.subjects ?? const <EntranceExamTeacherSubject>[];
     return _paper(
       '입학시험',
@@ -538,7 +572,7 @@ class _SchoolRecordPageState extends ConsumerState<SchoolRecordPage> {
                     Text(
                       row.completed
                           ? '${row.score}점 · ${row.verdictLabel ?? ''}'
-                              '${row.completedAt == null ? '' : ' · ${_date(row.completedAt!)}'}'
+                                '${row.completedAt == null ? '' : ' · ${_date(row.completedAt!)}'}'
                           : '진단 전',
                     ),
                     if (row.completed && row.weakAreas.isNotEmpty)

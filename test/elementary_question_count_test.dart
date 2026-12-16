@@ -69,7 +69,8 @@ void main() {
         c10 += s.buildSet(Random(seed), count: 10).where((p) => p.isChoice).length;
         c30 += s.buildSet(Random(seed + 50), count: 30).where((p) => p.isChoice).length;
       }
-      expect((c30 / 10 - 3 * c10 / 10).abs(), lessThanOrEqualTo(3), reason: s.id);
+      // 한 유형의 고유 문항이 모자라면(예: 도형 5가지) 중복 출제 대신 다른 유형으로 채우므로 비율이 조금 달라질 수 있다.
+      expect((c30 / 10 - 3 * c10 / 10).abs(), lessThanOrEqualTo(4.5), reason: s.id);
     }
   });
 

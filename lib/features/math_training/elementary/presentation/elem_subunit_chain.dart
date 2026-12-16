@@ -5,6 +5,7 @@
 library;
 
 import 'package:flutter/material.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_math_text.dart';
 import 'package:morpheusmath/features/science/presentation/mech_energy/ey_chrome.dart';
 
 /// 총괄평가 상태.
@@ -27,6 +28,8 @@ class ElemSubunitNode extends StatelessWidget {
     required this.finalState,
     required this.onTap,
     this.applied = false,
+    this.available = true,
+    this.statusText,
   });
 
   static const double width = 108;
@@ -42,6 +45,8 @@ class ElemSubunitNode extends StatelessWidget {
   final int total;
   final ElemFinalState finalState;
   final bool applied;
+  final bool available;
+  final String? statusText;
   final VoidCallback onTap;
 
   @override
@@ -59,7 +64,7 @@ class ElemSubunitNode extends StatelessWidget {
         color: Colors.transparent,
         child: InkWell(
           key: nodeKey,
-          onTap: onTap,
+          onTap: available ? onTap : null,
           borderRadius: BorderRadius.circular(14),
           child: Column(
             children: [
@@ -73,7 +78,9 @@ class ElemSubunitNode extends StatelessWidget {
                       width: circle,
                       height: circle,
                       child: CircularProgressIndicator(
-                        value: total == 0 ? 0 : (passed / total).clamp(0.0, 1.0),
+                        value: total == 0
+                            ? 0
+                            : (passed / total).clamp(0.0, 1.0),
                         strokeWidth: 4,
                         backgroundColor: EyChrome.line,
                         color: EyChrome.seal,
@@ -85,15 +92,32 @@ class ElemSubunitNode extends StatelessWidget {
                       alignment: Alignment.center,
                       decoration: BoxDecoration(
                         shape: BoxShape.circle,
-                        color: EyChrome.paperCard,
-                        border: Border.all(color: ring, width: done ? 2.5 : 1.2),
+                        color: available
+                            ? EyChrome.paperCard
+                            : EyChrome.disabledFill,
+                        border: Border.all(
+                          color: ring,
+                          width: done ? 2.5 : 1.2,
+                        ),
                       ),
-                      child: done
-                          ? const Icon(Icons.check_rounded, color: EyChrome.seal, size: 24)
+                      child: !available
+                          ? const Icon(
+                              Icons.lock_outline,
+                              color: EyChrome.disabledInk,
+                              size: 20,
+                            )
+                          : done
+                          ? const Icon(
+                              Icons.check_rounded,
+                              color: EyChrome.seal,
+                              size: 24,
+                            )
                           : Text(
                               label,
                               style: TextStyle(
-                                color: EyChrome.seal,
+                                color: available
+                                    ? EyChrome.seal
+                                    : EyChrome.disabledInk,
                                 fontWeight: FontWeight.w900,
                                 fontSize: applied ? 13 : 18,
                               ),
@@ -103,16 +127,12 @@ class ElemSubunitNode extends StatelessWidget {
                       Positioned(
                         right: 14,
                         bottom: 10,
-                        child: Icon(
-                          Icons.flag_rounded,
-                                          size: 20,
-                          color: flag,
-                        ),
+                        child: Icon(Icons.flag_rounded, size: 20, color: flag),
                       ),
                   ],
                 ),
               ),
-              Text(
+              elemMathText(
                 title,
                 maxLines: 2,
                 overflow: TextOverflow.ellipsis,
@@ -126,13 +146,149 @@ class ElemSubunitNode extends StatelessWidget {
               ),
               const SizedBox(height: 2),
               Text(
-                '유형 $passed/$total',
-                style: const TextStyle(color: EyChrome.inkSoft, fontSize: 11, fontWeight: FontWeight.w700),
+                statusText ?? '유형 $passed/$total',
+                style: const TextStyle(
+                  color: EyChrome.inkSoft,
+                  fontSize: 11,
+                  fontWeight: FontWeight.w700,
+                ),
               ),
             ],
           ),
         ),
       ),
+    );
+  }
+}
+
+class ElemUnitMapNode extends StatelessWidget {
+  const ElemUnitMapNode({
+    super.key,
+    required this.id,
+    required this.title,
+    this.keyPrefix = 'elem-unit',
+    this.showStars = true,
+    required this.index,
+    required this.stars,
+    required this.onTap,
+    this.prereq,
+  });
+
+  static const width = 116.0;
+  static const stackHeight = 92.0;
+
+  final String id;
+  final String title;
+  final String keyPrefix;
+  final bool showStars;
+  final int index;
+  final int? stars;
+  final VoidCallback onTap;
+
+  /// 노드 아래 「준비 개념」 단추(준비 개념이 있는 대단원만).
+  final Widget? prereq;
+
+  @override
+  Widget build(BuildContext context) {
+    final filled = stars ?? 0;
+    final done = stars == 3;
+    final ring = done ? EyChrome.seal : EyChrome.line;
+    final node = Material(
+      color: Colors.transparent,
+      child: InkWell(
+        key: ValueKey('${keyPrefix}-$id'),
+        onTap: onTap,
+        borderRadius: BorderRadius.circular(16),
+        child: Column(
+          children: [
+            SizedBox(
+              width: width,
+              height: stackHeight,
+              child: Stack(
+                alignment: Alignment.center,
+                clipBehavior: Clip.none,
+                children: [
+                  Container(
+                    key: ValueKey('${keyPrefix}-circle-$id'),
+                    width: 58,
+                    height: 58,
+                    alignment: Alignment.center,
+                    decoration: BoxDecoration(
+                      shape: BoxShape.circle,
+                      color: EyChrome.paperCard.withValues(
+                        alpha: done ? 0.7 : 1,
+                      ),
+                      border: Border.all(color: ring, width: done ? 3 : 1.5),
+                    ),
+                    child: done
+                        ? const Icon(
+                            Icons.check_rounded,
+                            color: EyChrome.seal,
+                            size: 30,
+                          )
+                        : Text(
+                            '$index',
+                            style: const TextStyle(
+                              color: EyChrome.seal,
+                              fontWeight: FontWeight.w900,
+                              fontSize: 20,
+                            ),
+                          ),
+                  ),
+                  if (showStars)
+                    Positioned(
+                      top: 0,
+                      child: Row(
+                        key: ValueKey('${keyPrefix}-stars-$id'),
+                        mainAxisAlignment: MainAxisAlignment.center,
+                        children: [
+                          for (var i = 0; i < 3; i++)
+                            Icon(
+                              i < filled
+                                  ? Icons.star_rounded
+                                  : Icons.star_border_rounded,
+                              size: 13,
+                              color: const Color(0xFFE0A106),
+                            ),
+                        ],
+                      ),
+                    ),
+                ],
+              ),
+            ),
+            const SizedBox(height: 4),
+            Text(
+              title,
+              maxLines: 2,
+              overflow: TextOverflow.ellipsis,
+              textAlign: TextAlign.center,
+              style: const TextStyle(
+                color: EyChrome.ink,
+                fontSize: 12,
+                fontWeight: FontWeight.w800,
+                height: 1.25,
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+    final chip = prereq;
+    return SizedBox(
+      width: width,
+      child: chip == null
+          ? node
+          : Column(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                node,
+                const SizedBox(height: 4),
+                Padding(
+                  padding: const EdgeInsets.symmetric(horizontal: 6),
+                  child: chip,
+                ),
+              ],
+            ),
     );
   }
 }
@@ -148,7 +304,9 @@ class ElemChainLink extends StatelessWidget {
     return const SizedBox(
       width: width,
       height: ElemSubunitNode.stackH,
-      child: Center(child: SizedBox(height: 2, child: ColoredBox(color: EyChrome.line))),
+      child: Center(
+        child: SizedBox(height: 2, child: ColoredBox(color: EyChrome.line)),
+      ),
     );
   }
 }
@@ -189,21 +347,33 @@ class ElemDrillNode extends StatelessWidget {
                       color: EyChrome.seal,
                       border: Border.all(color: EyChrome.line, width: 1.5),
                     ),
-                    child: const Icon(Icons.bolt_rounded, color: Colors.white, size: 30),
+                    child: const Icon(
+                      Icons.bolt_rounded,
+                      color: Colors.white,
+                      size: 30,
+                    ),
                   ),
                 ),
               ),
               const Text(
                 '연산 연습',
                 maxLines: 1,
-                style: TextStyle(color: EyChrome.ink, fontSize: 12, fontWeight: FontWeight.w800),
+                style: TextStyle(
+                  color: EyChrome.ink,
+                  fontSize: 12,
+                  fontWeight: FontWeight.w800,
+                ),
               ),
               const SizedBox(height: 2),
               Text(
                 subtitle,
                 maxLines: 1,
                 overflow: TextOverflow.ellipsis,
-                style: const TextStyle(color: EyChrome.inkSoft, fontSize: 11, fontWeight: FontWeight.w700),
+                style: const TextStyle(
+                  color: EyChrome.inkSoft,
+                  fontSize: 11,
+                  fontWeight: FontWeight.w700,
+                ),
               ),
             ],
           ),

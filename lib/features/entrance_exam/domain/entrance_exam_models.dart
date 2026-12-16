@@ -27,8 +27,7 @@ EntranceBand? entranceBandFor(LearnerGradeChoice? grade) {
   return switch (grade) {
     LearnerGradeChoice.m1 ||
     LearnerGradeChoice.m2 ||
-    LearnerGradeChoice.m3 =>
-      EntranceBand.middle,
+    LearnerGradeChoice.m3 => EntranceBand.middle,
     _ => EntranceBand.high,
   };
 }
@@ -41,17 +40,21 @@ enum EntranceArea {
   englishVocab,
   englishGrammar,
   englishReading,
-  history;
+  history,
+  science,
+  social;
 
   String get labelKo => switch (this) {
-        EntranceArea.mathCore => '수학',
-        EntranceArea.koreanVocab => '어휘력',
-        EntranceArea.koreanNonfiction => '비문학',
-        EntranceArea.englishVocab => '단어',
-        EntranceArea.englishGrammar => '문법',
-        EntranceArea.englishReading => '독해',
-        EntranceArea.history => '역사',
-      };
+    EntranceArea.mathCore => '수학',
+    EntranceArea.koreanVocab => '어휘력',
+    EntranceArea.koreanNonfiction => '비문학',
+    EntranceArea.englishVocab => '단어',
+    EntranceArea.englishGrammar => '문법',
+    EntranceArea.englishReading => '독해',
+    EntranceArea.history => '역사',
+    EntranceArea.science => '과학',
+    EntranceArea.social => '사회',
+  };
 
   /// 자리만 남겨 둔 영역. 문항을 배정하지 않는다.
   bool get isFutureSlot => this == EntranceArea.englishReading;
@@ -68,17 +71,20 @@ enum EntranceSubject {
   String get id => name;
 
   String get labelKo => switch (this) {
-        EntranceSubject.math => '수학',
-        EntranceSubject.korean => '국어',
-        EntranceSubject.english => '영어',
-        EntranceSubject.history => '역사',
-        EntranceSubject.social => '사회',
-        EntranceSubject.science => '과학',
-      };
+    EntranceSubject.math => '수학',
+    EntranceSubject.korean => '국어',
+    EntranceSubject.english => '영어',
+    EntranceSubject.history => '역사',
+    EntranceSubject.social => '사회',
+    EntranceSubject.science => '과학',
+  };
 
-  /// 사회·과학은 콘텐츠가 채워질 때까지 「준비 중」.
-  bool get isComingSoon =>
-      this == EntranceSubject.social || this == EntranceSubject.science;
+  bool get isComingSoon => false;
+
+  /// 초1–2에는 정규 초등 사회 별도 범위가 없어 임의의 진단을 만들지 않는다.
+  bool isComingSoonFor(EntranceBand band) =>
+      isComingSoon ||
+      (this == EntranceSubject.social && band == EntranceBand.earlyElementary);
 
   /// 역사는 선택 과목.
   bool get isOptional => this == EntranceSubject.history;
@@ -90,18 +96,30 @@ enum EntranceSubject {
   }
 
   /// 진단을 볼 수 있는 과목인지(보이고, 준비 중이 아님).
-  bool isAvailableFor(EntranceBand band) => !isComingSoon && isVisibleFor(band);
+  bool isAvailableFor(EntranceBand band) =>
+      !isComingSoonFor(band) && isVisibleFor(band);
 
   String subtitleFor(EntranceBand band) => switch (this) {
-        EntranceSubject.math => band.isElementary ? '연산 · 개념' : '진단 본과정',
-        EntranceSubject.korean =>
-          band == EntranceBand.earlyElementary ? '어휘력 · 짧은 글' : '비문학 · 어휘력',
-        EntranceSubject.english =>
-          band == EntranceBand.earlyElementary ? '단어' : '단어 · 문법',
-        EntranceSubject.history =>
-          band == EntranceBand.high ? '고등 한국사' : '중등 한국사 · 세계사',
-        EntranceSubject.social || EntranceSubject.science => '곧 열릴 예정',
-      };
+    EntranceSubject.math => band.isElementary ? '연산 · 개념' : '진단 본과정',
+    EntranceSubject.korean =>
+      band == EntranceBand.earlyElementary ? '어휘력 · 짧은 글' : '비문학 · 어휘력',
+    EntranceSubject.english =>
+      band == EntranceBand.earlyElementary ? '단어' : '단어 · 문법',
+    EntranceSubject.history =>
+      band == EntranceBand.high ? '고등 한국사' : '중등 한국사 · 세계사',
+    EntranceSubject.science => switch (band) {
+      EntranceBand.middle => '중등 과학 · 23단원',
+      EntranceBand.high => '통합과학 1·2 공통 기초',
+      EntranceBand.earlyElementary => '관찰과 생활 과학 · 기초',
+      EntranceBand.upperElementary => '해당 학년 과학 · 6단원',
+    },
+    EntranceSubject.social => switch (band) {
+      EntranceBand.middle => '중등 사회①·② · 20단원',
+      EntranceBand.high => '통합사회 1·2 공통 기초',
+      EntranceBand.earlyElementary => '정규 사회는 초3부터',
+      EntranceBand.upperElementary => '해당 학년 사회 · 6단원',
+    },
+  };
 
   static EntranceSubject? tryParse(Object? raw) {
     for (final v in EntranceSubject.values) {
@@ -129,7 +147,10 @@ class EntranceSubjectSpec {
 }
 
 /// 구성안 3절 표. 준비 중·숨김 과목은 null.
-EntranceSubjectSpec? entranceSpecFor(EntranceSubject subject, EntranceBand band) {
+EntranceSubjectSpec? entranceSpecFor(
+  EntranceSubject subject,
+  EntranceBand band,
+) {
   if (!subject.isAvailableFor(band)) return null;
   switch (subject) {
     case EntranceSubject.math:
@@ -169,29 +190,29 @@ EntranceSubjectSpec? entranceSpecFor(EntranceSubject subject, EntranceBand band)
     case EntranceSubject.english:
       return switch (band) {
         EntranceBand.earlyElementary => const EntranceSubjectSpec(
-            subject: EntranceSubject.english,
-            questionCount: 10,
-            minutes: 7,
-            areaCounts: {EntranceArea.englishVocab: 10},
-          ),
+          subject: EntranceSubject.english,
+          questionCount: 10,
+          minutes: 7,
+          areaCounts: {EntranceArea.englishVocab: 10},
+        ),
         EntranceBand.upperElementary => const EntranceSubjectSpec(
-            subject: EntranceSubject.english,
-            questionCount: 12,
-            minutes: 8,
-            areaCounts: {
-              EntranceArea.englishVocab: 8,
-              EntranceArea.englishGrammar: 4,
-            },
-          ),
+          subject: EntranceSubject.english,
+          questionCount: 12,
+          minutes: 8,
+          areaCounts: {
+            EntranceArea.englishVocab: 8,
+            EntranceArea.englishGrammar: 4,
+          },
+        ),
         EntranceBand.middle || EntranceBand.high => const EntranceSubjectSpec(
-            subject: EntranceSubject.english,
-            questionCount: 12,
-            minutes: 8,
-            areaCounts: {
-              EntranceArea.englishVocab: 6,
-              EntranceArea.englishGrammar: 6,
-            },
-          ),
+          subject: EntranceSubject.english,
+          questionCount: 12,
+          minutes: 8,
+          areaCounts: {
+            EntranceArea.englishVocab: 6,
+            EntranceArea.englishGrammar: 6,
+          },
+        ),
       };
     case EntranceSubject.history:
       return const EntranceSubjectSpec(
@@ -200,9 +221,22 @@ EntranceSubjectSpec? entranceSpecFor(EntranceSubject subject, EntranceBand band)
         minutes: 8,
         areaCounts: {EntranceArea.history: 12},
       );
-    case EntranceSubject.social:
     case EntranceSubject.science:
-      return null;
+      // 초·중등은 학년별, 고등은 통합과학 공통 기초에서 고른다.
+      return const EntranceSubjectSpec(
+        subject: EntranceSubject.science,
+        questionCount: 12,
+        minutes: 8,
+        areaCounts: {EntranceArea.science: 12},
+      );
+    case EntranceSubject.social:
+      // 초3–6은 학년별, 중등은 사회①·②, 고등은 통합사회 1·2에서 고른다.
+      return const EntranceSubjectSpec(
+        subject: EntranceSubject.social,
+        questionCount: 12,
+        minutes: 8,
+        areaCounts: {EntranceArea.social: 12},
+      );
   }
 }
 
@@ -213,10 +247,10 @@ enum EntranceVerdict {
   ahead;
 
   String get labelKo => switch (this) {
-        EntranceVerdict.below => '한 학년 아래 개념 보완',
-        EntranceVerdict.onLevel => '네 학년 수준',
-        EntranceVerdict.ahead => '선행 가능',
-      };
+    EntranceVerdict.below => '한 학년 아래 개념 보완',
+    EntranceVerdict.onLevel => '네 학년 수준',
+    EntranceVerdict.ahead => '선행 가능',
+  };
 
   static EntranceVerdict? tryParse(Object? raw) {
     for (final v in EntranceVerdict.values) {
@@ -319,10 +353,10 @@ class EntranceStartStep {
   }
 
   Map<String, Object?> toJson() => {
-        'grade': grade.id,
-        if (semester != null) 'semester': semester,
-        if (applied) 'applied': true,
-      };
+    'grade': grade.id,
+    if (semester != null) 'semester': semester,
+    if (applied) 'applied': true,
+  };
 
   static EntranceStartStep? fromJson(Object? raw) {
     if (raw is! Map) return null;
@@ -362,11 +396,11 @@ class EntranceAreaResult {
   final EntranceVerdict verdict;
 
   Map<String, Object?> toJson() => {
-        'area': area.name,
-        'correct': correct,
-        'total': total,
-        'verdict': verdict.name,
-      };
+    'area': area.name,
+    'correct': correct,
+    'total': total,
+    'verdict': verdict.name,
+  };
 
   static EntranceAreaResult? fromJson(Object? raw) {
     if (raw is! Map) return null;
@@ -389,7 +423,6 @@ class EntranceAreaResult {
   }
 }
 
-
 /// 수학 문항 한 개의 결과. 레벨 ID는 트리가 바뀌어도 문자열 그대로 둔다.
 class EntranceMathItemScore {
   const EntranceMathItemScore({
@@ -407,12 +440,12 @@ class EntranceMathItemScore {
   final String? tabName;
 
   Map<String, Object?> toJson() => {
-        'levelId': levelId,
-        'correct': correct,
-        if (laneTitle.isNotEmpty) 'laneTitle': laneTitle,
-        if (titleKo.isNotEmpty) 'titleKo': titleKo,
-        if (tabName != null) 'tabName': tabName,
-      };
+    'levelId': levelId,
+    'correct': correct,
+    if (laneTitle.isNotEmpty) 'laneTitle': laneTitle,
+    if (titleKo.isNotEmpty) 'titleKo': titleKo,
+    if (tabName != null) 'tabName': tabName,
+  };
 
   /// 없는 레벨 ID도 그대로 읽는다. levelId가 비면 null.
   static EntranceMathItemScore? fromJson(Object? raw) {
@@ -457,9 +490,9 @@ class EntranceSubjectResult {
   bool get offersPromotion => shouldOfferEntrancePromotion(score);
 
   List<EntranceMathItemScore> get weakItemScores => [
-        for (final i in itemScores)
-          if (!i.correct) i,
-      ];
+    for (final i in itemScores)
+      if (!i.correct) i,
+  ];
 
   EntranceSubjectResult copyWith({
     int? score,
@@ -484,17 +517,16 @@ class EntranceSubjectResult {
   }
 
   Map<String, Object?> toJson() => {
-        'score': score,
-        'verdict': verdict.name,
-        'areas': [for (final a in areas) a.toJson()],
-        'startStep': startStep.toJson(),
-        'completedAt': completedAt.toIso8601String(),
-        'promotionsPassed': promotionsPassed,
-        if (itemScores.isNotEmpty)
-          'itemScores': [for (final i in itemScores) i.toJson()],
-        if (firstMissionLevelId != null)
-          'firstMissionLevelId': firstMissionLevelId,
-      };
+    'score': score,
+    'verdict': verdict.name,
+    'areas': [for (final a in areas) a.toJson()],
+    'startStep': startStep.toJson(),
+    'completedAt': completedAt.toIso8601String(),
+    'promotionsPassed': promotionsPassed,
+    if (itemScores.isNotEmpty)
+      'itemScores': [for (final i in itemScores) i.toJson()],
+    if (firstMissionLevelId != null) 'firstMissionLevelId': firstMissionLevelId,
+  };
 
   static EntranceSubjectResult? fromJson(Object? raw) {
     if (raw is! Map) return null;
@@ -524,7 +556,9 @@ class EntranceSubjectResult {
         if (itemsRaw is List)
           for (final i in itemsRaw) ?EntranceMathItemScore.fromJson(i),
       ],
-      firstMissionLevelId: mission is String && mission.isNotEmpty ? mission : null,
+      firstMissionLevelId: mission is String && mission.isNotEmpty
+          ? mission
+          : null,
     );
   }
 }
@@ -548,12 +582,12 @@ class EntranceProgress {
   final List<Map<String, Object?>> sessionItems;
 
   Map<String, Object?> toJson() => {
-        'nextIndex': nextIndex,
-        'answers': answers,
-        if (seed != null) 'seed': seed,
-        if (isPromotion) 'isPromotion': true,
-        if (sessionItems.isNotEmpty) 'sessionItems': sessionItems,
-      };
+    'nextIndex': nextIndex,
+    'answers': answers,
+    if (seed != null) 'seed': seed,
+    if (isPromotion) 'isPromotion': true,
+    if (sessionItems.isNotEmpty) 'sessionItems': sessionItems,
+  };
 
   static EntranceProgress? fromJson(Object? raw) {
     if (raw is! Map) return null;
@@ -586,13 +620,13 @@ class EntranceSubjectStatus {
   const EntranceSubjectStatus._(this.kind, {this.progress, this.result});
 
   const EntranceSubjectStatus.notStarted()
-      : this._(EntranceStatusKind.notStarted);
+    : this._(EntranceStatusKind.notStarted);
 
   const EntranceSubjectStatus.inProgress(EntranceProgress progress)
-      : this._(EntranceStatusKind.inProgress, progress: progress);
+    : this._(EntranceStatusKind.inProgress, progress: progress);
 
   const EntranceSubjectStatus.completed(EntranceSubjectResult result)
-      : this._(EntranceStatusKind.completed, result: result);
+    : this._(EntranceStatusKind.completed, result: result);
 
   final EntranceStatusKind kind;
   final EntranceProgress? progress;
@@ -602,10 +636,10 @@ class EntranceSubjectStatus {
   bool get isInProgress => kind == EntranceStatusKind.inProgress;
 
   Map<String, Object?> toJson() => {
-        'kind': kind.name,
-        if (progress != null) 'progress': progress!.toJson(),
-        if (result != null) 'result': result!.toJson(),
-      };
+    'kind': kind.name,
+    if (progress != null) 'progress': progress!.toJson(),
+    if (result != null) 'result': result!.toJson(),
+  };
 
   static EntranceSubjectStatus fromJson(Object? raw) {
     if (raw is! Map) return const EntranceSubjectStatus.notStarted();
@@ -644,21 +678,19 @@ class EntranceExamState {
 
   /// 매일 학습·3+1 미션에 넣을 과목. 진단을 끝낸 과목만(준비 중 제외).
   List<EntranceSubject> get unlockedDailySubjects => [
-        for (final s in EntranceSubject.values)
-          if (!s.isComingSoon && statusOf(s).isCompleted) s,
-      ];
+    for (final s in EntranceSubject.values)
+      if (!s.isComingSoon && statusOf(s).isCompleted) s,
+  ];
 
   bool isDailyUnlocked(EntranceSubject subject) =>
       unlockedDailySubjects.contains(subject);
 
   /// 로비에 「진단 보러 가기」를 띄울 과목. 선택 과목(역사)은 넣지 않는다.
   List<EntranceSubject> pendingDiagnosisSubjects(EntranceBand band) => [
-        for (final s in EntranceSubject.values)
-          if (s.isAvailableFor(band) &&
-              !s.isOptional &&
-              !statusOf(s).isCompleted)
-            s,
-      ];
+    for (final s in EntranceSubject.values)
+      if (s.isAvailableFor(band) && !s.isOptional && !statusOf(s).isCompleted)
+        s,
+  ];
 
   /// 이어 풀 문항 위치. 완료면 null, 진단 전이면 0.
   int? resumeIndexOf(EntranceSubject subject) {
@@ -736,9 +768,7 @@ class EntranceExamState {
       subject,
       EntranceSubjectStatus.completed(result),
       episode1: true,
-      letters: grantFirstRewards
-          ? {...unreadLetters, subject}
-          : unreadLetters,
+      letters: grantFirstRewards ? {...unreadLetters, subject} : unreadLetters,
     );
   }
 
@@ -783,13 +813,11 @@ class EntranceExamState {
   }
 
   Map<String, Object?> toJson() => {
-        'v': 1,
-        'subjects': {
-          for (final e in subjects.entries) e.key.id: e.value.toJson(),
-        },
-        'storyEpisode1Unlocked': storyEpisode1Unlocked,
-        'unreadLetters': [for (final s in unreadLetters) s.id],
-      };
+    'v': 1,
+    'subjects': {for (final e in subjects.entries) e.key.id: e.value.toJson()},
+    'storyEpisode1Unlocked': storyEpisode1Unlocked,
+    'unreadLetters': [for (final s in unreadLetters) s.id],
+  };
 
   static EntranceExamState fromJson(Object? raw) {
     if (raw is! Map) return const EntranceExamState();

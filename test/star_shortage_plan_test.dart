@@ -27,7 +27,13 @@ void main() {
     expect(smallestPackCovering(300)?.id, 'stars_300');
     expect(smallestPackCovering(301)?.id, 'stars_600');
     expect(smallestPackCovering(600)?.id, 'stars_600');
-    expect(smallestPackCovering(601)?.id, 'stars_600');
+    expect(smallestPackCovering(601)?.id, 'stars_2200');
+    expect(smallestPackCovering(2200)?.id, 'stars_2200');
+    expect(smallestPackCovering(2201)?.id, 'stars_4000');
+    expect(smallestPackCovering(4000)?.id, 'stars_4000');
+    expect(smallestPackCovering(4001)?.id, 'stars_8500');
+    expect(smallestPackCovering(8500)?.id, 'stars_8500');
+    expect(smallestPackCovering(8501)?.id, 'stars_8500');
   });
 
   test('만능이 충분하면 필요한 만큼만 교환한다', () {

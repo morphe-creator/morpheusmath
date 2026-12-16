@@ -117,7 +117,7 @@ void main() {
   );
 
   testWidgets(
-    'Info landscape large-text exam keeps full option accessible without revealing answer',
+    'Info landscape large-text practice keeps full option readable and explains after confirming',
     (tester) async {
       _size(tester, const Size(760, 390));
       await tester.pumpWidget(
@@ -130,47 +130,62 @@ void main() {
         ),
       );
       await tester.pumpAndSettle();
-      final short = key('informatics-choice-0');
-      final long = key('informatics-choice-2');
+      // 낮은 가로 화면에서는 문제 → 탭 → 보기를 한 줄로 스크롤하므로 보기가 처음엔 화면 밖에 있다.
+      await tester.dragUntilVisible(
+        key('assessment-choice-2'),
+        key('assessment-scroll'),
+        const Offset(0, -120),
+      );
+      await tester.pumpAndSettle();
+      final short = key('assessment-choice-0');
+      final long = key('assessment-choice-2');
+      // 긴 보기가 화면보다 커서 짧은 보기는 따로 스크롤해 높이를 잰다.
+      await tester.dragUntilVisible(
+        short,
+        key('assessment-scroll'),
+        const Offset(0, 60),
+      );
+      await tester.pumpAndSettle();
+      final shortHeight = tester.getSize(short).height;
+      await tester.dragUntilVisible(
+        long,
+        key('assessment-scroll'),
+        const Offset(0, -60),
+      );
+      await tester.pumpAndSettle();
       expect(
         tester.getSize(long).height,
-        greaterThan(tester.getSize(short).height + 28),
+        greaterThan(shortHeight + 28),
       );
-      final label = tester.widget<Text>(
-        find.descendant(of: long, matching: find.text(_long)),
+      final label = find.descendant(of: long, matching: find.text(_long));
+      expect(label, findsOneWidget);
+      expect(
+        MediaQuery.textScalerOf(tester.element(label)).scale(16),
+        closeTo(25.6, 0.01),
       );
-      expect(label.textScaler?.scale(16), closeTo(25.6, 0.01));
       expect(
         (const Color(0xFFFFFBF4).computeLuminance() + 0.05) /
-            (label.style!.color!.computeLuminance() + 0.05),
+            (tester.widget<Text>(label).style!.color!.computeLuminance() +
+                0.05),
         greaterThanOrEqualTo(4.5),
       );
-      expect(label.maxLines, 3);
-      final open = find.byTooltip('보기 전체 읽기').last;
-      await tester.ensureVisible(open);
-      await tester.pumpAndSettle();
-      await tester.tap(open);
-      await tester.pumpAndSettle();
-      expect(
-        tester.widget<SelectableText>(find.byType(SelectableText)).data,
-        _long,
-      );
-      await tester.tap(find.text('닫기'));
-      await tester.pumpAndSettle();
-      final submit = key('informatics-next');
+      expect(tester.widget<Text>(label).maxLines, isNull);
+      final submit = key('assessment-next');
       expect(tester.widget<FilledButton>(submit).onPressed, isNull);
       expect(find.textContaining('정답:'), findsNothing);
-      await tester.ensureVisible(long);
-      await tester.pumpAndSettle();
-      await tester.tap(long);
-      await tester.pumpAndSettle();
-      expect(find.textContaining('정답:'), findsNothing);
+      for (var i = 0; i < 2; i++) {
+        await tester.ensureVisible(long);
+        await tester.pumpAndSettle();
+        await tester.tap(long);
+        await tester.pumpAndSettle();
+      }
+      expect(find.textContaining('정답:'), findsOneWidget);
       await tester.ensureVisible(submit);
       await tester.pumpAndSettle();
       await tester.tap(submit);
       await tester.pumpAndSettle();
-      expect(key('informatics-results'), findsOneWidget);
-      expect(find.text('1 / 1문항 정답'), findsOneWidget);
+      expect(key('assessment-result'), findsOneWidget);
+      expect(find.text('1 / 1'), findsOneWidget);
       await tester.tap(find.byType(ExpansionTile));
       await tester.pumpAndSettle();
       expect(find.textContaining('정답:'), findsWidgets);

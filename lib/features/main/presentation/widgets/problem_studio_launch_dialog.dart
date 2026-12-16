@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:morpheusmath/core/widgets/cosmic_dialog_shell.dart';
 import 'package:morpheusmath/features/english/presentation/english_maker_screen.dart';
+import 'package:morpheusmath/features/english/presentation/english_quick_ai_studio_screen.dart';
 import 'package:morpheusmath/l10n/app_localizations.dart';
 
 /// 영어교실 「영어문제 제작소」 진입 팝업.
@@ -46,6 +47,19 @@ class ProblemStudioLaunchDialog extends StatelessWidget {
               Navigator.of(context).pop();
               Navigator.of(context).push(
                 MaterialPageRoute(builder: (_) => const EnglishMakerScreen()),
+              );
+            },
+          ),
+          const SizedBox(height: 12),
+          _StudioOptionCard(
+            title: '⚡ 빠른 AI 분석소',
+            description: '지문만 붙여넣으면 분석 + 문제세트·학원형 워크북 + Word를 한 번에',
+            icon: Icons.bolt,
+            accentColor: const Color(0xFFFFD54F),
+            onTap: () {
+              Navigator.of(context).pop();
+              Navigator.of(context).push(
+                MaterialPageRoute(builder: (_) => const EnglishQuickAiStudioScreen()),
               );
             },
           ),

@@ -1,4 +1,5 @@
 import 'package:morpheusmath/features/duel/data/duel_question_factory.dart';
+import 'revised_duel_electives.dart';
 import 'package:morpheusmath/features/duel/data/duel_word_question_factory.dart';
 import 'package:morpheusmath/features/english_grammar/data/grammar_basic_unit1.dart';
 import 'package:morpheusmath/features/english_grammar/data/grammar_map_tabs.dart';
@@ -7,12 +8,15 @@ import 'package:morpheusmath/features/history/data/history_forest.dart';
 import 'package:morpheusmath/features/korean_grammar/data/korean_grammar_forest.dart';
 import 'package:morpheusmath/features/math_training/data/high_function_levels.dart';
 import 'package:morpheusmath/features/math_training/data/skill_levels.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/elem_courses.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/elem_homework.dart';
+import 'package:morpheusmath/features/math_training/elementary/domain/elem_course.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/elem_legacy_links.dart';
 import 'package:morpheusmath/features/math_training/domain/grade_band.dart';
 import 'package:morpheusmath/features/math_training/domain/grading_calculator.dart';
-import 'package:morpheusmath/features/science/data/physics_forest.dart';
-import 'package:morpheusmath/features/social/data/social_integrated1_catalog.dart';
-import 'package:morpheusmath/features/social/data/social_integrated2_catalog.dart';
+
 import 'package:morpheusmath/features/social/domain/homework_models.dart';
+
 import 'package:morpheusmath/features/social/presentation/homework_stage_tree_picker.dart';
 import 'package:morpheusmath/features/word_training/data/word_repository.dart';
 
@@ -60,6 +64,16 @@ class DuelStageTrees {
     };
   }
 
+  /// 지금 생성기로는 대결 문항이 하나도 나오지 않는 레벨(동물 세기·터치 활동 등).
+  /// 고르면 빈 대결이 되므로 대결 트리에서만 숨긴다. 레벨·숙제·진도는 그대로다.
+  static const noQuestionHoldIds = <String>{
+    'add_01',
+    'add_02',
+    'E-EX-15',
+    'E-GEO-02',
+    'M-GEO-15',
+  };
+
   /// 숙제 트리는 범주 enum별로 폴더를 나누어, 표시 이름이 같은 칸이
   /// 두 번 나온다(유리식·유리함수, 곱셈공식&인수분해 등). 대결은 이름 기준으로 합친다.
   static List<HomeworkTreeNode> mathTree({
@@ -70,6 +84,7 @@ class DuelStageTrees {
           (level) =>
               level.implemented &&
               !highRationalDuelHoldIds.contains(level.id) &&
+              !noQuestionHoldIds.contains(level.id) &&
               switch (scope) {
                 DuelMathScope.basic => !level.isAdvanced,
                 DuelMathScope.advanced => level.isAdvanced,
@@ -112,7 +127,67 @@ class DuelStageTrees {
         ),
       );
     }
-    return roots;
+    return [...elemLabMathTree(scope: scope), ...roots];
+  }
+
+  /// 기존 연산 레벨이 없는 새 학습소 트리. 구 연산학습소 항목은 그대로 뒤에 둔다.
+  /// 대결의 기본/심화 범위는 학습소의 기초 순환과 응용·심화 순환에 맞춘다.
+  static List<HomeworkTreeNode> elemLabMathTree({
+    DuelMathScope scope = DuelMathScope.mixed,
+  }) {
+    final grades = <int, Map<String, List<HomeworkTreeNode>>>{};
+    final unitOrder = <int, List<String>>{};
+    for (final row in ElemHomework.unlinkedTrees()) {
+      final advanced = row.tree.cycle == ElemCycle.applied;
+      final include = switch (scope) {
+        DuelMathScope.basic => !advanced,
+        DuelMathScope.advanced => advanced,
+        DuelMathScope.mixed => true,
+      };
+      if (!include) continue;
+      final unitTitle =
+          '${row.unit.term}학기 · ${plainMathTitle(row.unit.title)}';
+      final units = grades.putIfAbsent(row.grade, () => {});
+      final order = unitOrder.putIfAbsent(row.grade, () => []);
+      if (!units.containsKey(unitTitle)) {
+        units[unitTitle] = [];
+        order.add(unitTitle);
+      }
+      units[unitTitle]!.add(
+        HomeworkTreeNode(
+          id: ElemHomework.stageIdOf(row.tree.id),
+          titleKo: plainMathTitle(row.tree.title),
+        ),
+      );
+    }
+    const bands = <({String title, List<int> grades})>[
+      (title: '초등 학습소', grades: [1, 2, 3, 4, 5, 6]),
+      (title: '중등 수학학습소', grades: [7, 8, 9]),
+    ];
+    return [
+      for (final band in bands)
+        if (band.grades.any(grades.containsKey))
+          HomeworkTreeNode(
+            id: 'duel-elem:${band.title}',
+            titleKo: band.title,
+            children: [
+              for (final g in band.grades)
+                if (grades[g] != null)
+                  HomeworkTreeNode(
+                    id: 'duel-elem-grade:$g',
+                    titleKo: elemCourseTitle(g),
+                    children: [
+                      for (final unit in unitOrder[g]!)
+                        HomeworkTreeNode(
+                          id: 'duel-elem-unit:$g:$unit',
+                          titleKo: unit,
+                          children: grades[g]![unit]!,
+                        ),
+                    ],
+                  ),
+            ],
+          ),
+    ];
   }
 
   static List<HomeworkTreeNode> _mathLeaves(List<SkillLevelDefinition> levels) {
@@ -124,18 +199,28 @@ class DuelStageTrees {
       final t = titleOf(l);
       if (!seen.add(t)) dup.add(t);
     }
+    final unnamed = <String, int>{};
+    String dupTitle(SkillLevelDefinition l) {
+      final t = titleOf(l);
+      final family = _mathFamily(l.id);
+      if (family != null) return '$family · $t';
+      // 이름 붙일 계열이 없으면 내부 ID 대신 차례 번호를 붙인다.
+      final n = (unnamed[t] ?? 0) + 1;
+      unnamed[t] = n;
+      return '$t ($n)';
+    }
+
     return [
       for (final l in levels)
         HomeworkTreeNode(
           id: l.id,
-          titleKo: dup.contains(titleOf(l))
-              ? '${_mathFamily(l.id)} · ${titleOf(l)}'
-              : titleOf(l),
+          titleKo: dup.contains(titleOf(l)) ? dupTitle(l) : titleOf(l),
         ),
     ];
   }
 
-  static String _mathFamily(String id) {
+  /// 같은 이름 칸 앞에 붙일 계열 이름. 학생에게 보이므로 내부 ID는 쓰지 않는다.
+  static String? _mathFamily(String id) {
     final head = id.split('-').take(2).join('-');
     return switch (head) {
       'E-QUAD' => '사각형',
@@ -148,7 +233,11 @@ class DuelStageTrees {
       'E-CMP' => '비교',
       'E-TIME' => '시각',
       'E-UNIT' => '단위',
-      _ => id,
+      'M-ADD' => '덧셈',
+      'M-SUB' => '뺄셈',
+      'M-MUL' => '곱셈',
+      'M-DIV' => '나눗셈',
+      _ => null,
     };
   }
 
@@ -215,68 +304,34 @@ class DuelStageTrees {
     usable: (id) => DuelQuestionFactory.koreanItemsFor(id).isNotEmpty,
   );
 
-  /// 대결에서 고르는 통합사회. 학습소와 같이 1·2를 두고, 숙제 나무와는 따로 간다.
-  static List<HomeworkTreeNode> socialTree() {
-    final books = <HomeworkTreeNode>[
-      _socialBook('int1', '통합사회1', socialIntegrated1Areas),
-      _socialBook('int2', '통합사회2', socialIntegrated2Areas),
-    ];
-    return [
-      for (final book in books)
-        if (book.children.isNotEmpty) book,
-    ];
-  }
+  static List<HomeworkTreeNode> socialTree() => [
+    ...HomeworkCurriculumTrees.socialTree(),
+    ..._reviewedElectiveZones(HomeworkSubject.social),
+  ];
 
-  static HomeworkTreeNode _socialBook(
-    String id,
-    String title,
-    List<SocialIntegratedArea> areas,
-  ) {
-    final areaNodes = <HomeworkTreeNode>[];
-    for (final area in areas) {
-      final units = <HomeworkTreeNode>[
-        for (final unit in area.units)
-          if (_socialUnitUsable(unit.id))
-            HomeworkTreeNode(
-              id: unit.id,
-              titleKo: '${unit.number}단원 · ${unit.title}',
-            ),
-      ];
-      if (units.isEmpty) continue;
-      areaNodes.add(
-        HomeworkTreeNode(
-          id: 'social:${area.id}',
-          titleKo: area.title,
-          children: units,
-        ),
-      );
-    }
-    return HomeworkTreeNode(
-      id: 'social:$id',
-      titleKo: title,
-      children: areaNodes,
-    );
-  }
+  /// 새 과제와 대결은 기존 개정 과학 단원 ID를 같이 사용한다.
+  /// 선택 고교 과목은 개인/친구 대결에만 추가하고 숙제 범위는 유지한다.
+  static List<HomeworkTreeNode> scienceTree() => [
+    ..._filterByTopic(
+      HomeworkCurriculumTrees.scienceTree(),
+      topicOf: (id) => id,
+      usable: (id) => DuelQuestionFactory.scienceItemsFor(id).isNotEmpty,
+    ),
+    ..._reviewedElectiveZones(HomeworkSubject.science),
+  ];
 
-  static bool _socialUnitUsable(String id) {
-    for (final item in DuelQuestionFactory.socialItemsFor(id)) {
-      if (item.choices.length >= 2 &&
-          item.answerIndex >= 0 &&
-          item.answerIndex < item.choices.length) {
-        return true;
-      }
-    }
-    return false;
-  }
-
-  static List<HomeworkTreeNode> scienceTree() => _filterByTopic(
-    HomeworkCurriculumTrees.scienceTree(),
-    topicOf: (id) {
-      final topic = PhysicsForest.topicIdOf(id);
-      return id.endsWith('-A') ? '$topic-A' : topic;
-    },
-    usable: (id) => DuelQuestionFactory.scienceItemsFor(id).isNotEmpty,
-  );
+  static List<HomeworkTreeNode> _reviewedElectiveZones(HomeworkSubject subject) => [
+    for (final course in RevisedDuelElectives.coursesFor(subject).entries)
+      HomeworkTreeNode(
+        id: 'duel-elective:${subject.name}:${course.key}',
+        titleKo: course.key,
+        detailKo: '개정 선택 과목',
+        children: [
+          for (final (id,title) in course.value)
+            HomeworkTreeNode(id: id, titleKo: title),
+        ],
+      ),
+  ];
 
   static List<HomeworkTreeNode> historyTree() => _filterByTopic(
     HomeworkCurriculumTrees.historyTree(),

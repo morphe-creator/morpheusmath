@@ -1,0 +1,7 @@
+# 생물의 유전 BG22-13~15 검수
+
+- [교육부 고시 제2022-33호, 과학과 교육과정 별책 9](https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0&m=040401), [12유전03-01~03]: 생명공학 역사 발표, 공개된 적용 사례와 전망 토의, 생활·산업 활용과 관련 분야 소개를 차례로 다룬다. 원리나 방법이 아닌 관련 사례와 직업 조사라는 고시 해설을 따랐다.
+- 13: [1953년 Nature 호](https://www.nature.com/nature/volumes/171/issues/4356), [NHGRI 인간 게놈 프로젝트 연표](https://www.genome.gov/human-genome-project/timeline), [NHGRI 2022년 참조 보도](https://www.genome.gov/about-genomics/telomere-to-telomere)로 날짜와 성과 구분을 확인했다. 사업 완료와 참조 지도 공백 해소, 단일 참조와 모든 개인의 차이를 같은 것으로 설명하지 않았다.
+- 14: [FDA 트라스투주맙 승인일](https://purplebooksearch.fda.gov/index.cfm?blaNo=103792&event=productdetails), [FDA 카스게비 보도](https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease), [FDA Ryoncil 보도](https://www.fda.gov/news-events/press-announcements/fda-approves-first-mesenchymal-stromal-cell-therapy-treat-steroid-refractory-acute-graft-versus-host)에서 역사적 사례만 확인했다. 특정 승인 범위에 관한 자료 읽기이며 개인 판단·의료 조언 또는 치료 방법은 다루지 않는다. 비교 연습의 수치 및 부작용 기록은 실제 승인 자료와 무관한 가상 수치다. 9/12=75%, 12/24=50%, 14/20=70%, 24/40=60%를 검산했다.
+- 15: 공개 생명자료의 범위와 단위 통일, 발효식품 표시와 품질기록 검토를 비교했다. 제조 조건이나 규제 적용 조언은 제공하지 않으며 내용량/단백질 수치는 가상 표기값이다. 6 g/200 g=3 g/100 g, 9 g/150 g=6 g/100 g을 검산했다.
+- 여섯 단계·확인 네 문항·평가 열여섯 문항(OX 5:5, 자료해석/실전1/실전2 각 2), 장면 표 네 개와 정리 표 하나, 평가 WebP 하나를 차시마다 작성했다. 기술·시술 절차, 서열, 설계·대상·전달·최적화·실험 지침은 포함하지 않는다.

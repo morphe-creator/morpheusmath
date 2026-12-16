@@ -145,4 +145,36 @@ $body''').first.plan!.steps.single;
     expect(unitG5Mix.applied.id, '초5-혼합-응용');
     expect(unitG5Mix.id, 'g5-mix');
   });
+
+  test('한 원고에 소단원이 이어질 때 각 트리 인트로의 왼쪽 제목은 자기 `# 제목`이다', () {
+    final lessons = ElemConceptMarkdown.parseDocument(r'''
+# 다각형의 내각과 외각
+@unit m1-plane
+@tree 중1-평면-01
+@title 다각형의 내각과 외각
+## 인트로
+질문: 육각형의 내각의 합은 얼마일까?
+
+# 원과 부채꼴
+@unit m1-plane
+@tree 중1-평면-02
+@title 원과 부채꼴
+## 인트로
+질문: 피자 한 조각의 크기는 어떻게 정할까?
+''');
+    expect(lessons.map((l) => l.treeId), ['중1-평면-01', '중1-평면-02']);
+    expect(lessons[0].plan!.steps.first.fields['unitTitle'], '다각형의 내각과 외각');
+    expect(lessons[1].plan!.steps.first.fields['unitTitle'], '원과 부채꼴');
+  });
+
+  test('중1 평면도형 원고에서 다각형 인트로 왼쪽 제목은 원과 부채꼴이 아니다', () {
+    final plane = File('docs/elementary_concepts/m1-plane.md');
+    expect(plane.existsSync(), isTrue);
+    final lessons = ElemConceptMarkdown.parseDocument(plane.readAsStringSync());
+    expect(lessons.map((l) => l.treeId), ['중1-평면-01', '중1-평면-02', '중1-평면-03', '중1-평면-04']);
+    expect(lessons[0].plan!.steps.first.fields['unitTitle'], '다각형의 내각과 외각');
+    expect(lessons[1].plan!.steps.first.fields['unitTitle'], '원과 부채꼴');
+    expect(lessons[2].plan!.steps.first.fields['unitTitle'], '다면체와 회전체');
+    expect(lessons[3].plan!.steps.first.fields['unitTitle'], '입체도형의 겉넓이와 부피');
+  });
 }

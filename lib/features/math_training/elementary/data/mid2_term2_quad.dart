@@ -151,6 +151,7 @@ final ElemTree _m2Quad1 = manuscriptTree(
 const _isPara = '평행사변형이다';
 const _notPara = '평행사변형이라고 할 수 없다';
 const _whyNames = ['두 쌍의 대변의 길이가 각각 같다', '두 쌍의 대각의 크기가 각각 같다', '두 대각선이 서로 다른 것을 이등분한다', '한 쌍의 대변이 평행하고 그 길이가 같다'];
+const _whyExtra = '한 쌍의 대각만 같다'; // 평행사변형 조건이 아님
 
 /// 평행사변형이 되는 조건 글(kind 0~3)과 되지 않는 글(kind 4~7).
 (String, String) _condText(Random r, int kind) {
@@ -211,7 +212,8 @@ final ElemTree _m2Quad2 = manuscriptTree(
           pts['F'] = gLerp(pts['B']!, pts['D']!, 0.75);
           return numQ('평행사변형 ABCD의 대각선 BD 위에 BE와 DF의 길이가 같도록 두 점 E, F를 잡았어요. AE = $p cm, AF = $q cm일 때, □AECF의 둘레의 길이는 몇 cm일까요?', 2 * (p + q),
               'OA = OC이고 OE = OB − BE = OD − DF = OF라서 □AECF는 두 대각선이 서로 다른 것을 이등분하는 평행사변형이에요. 둘레 = ($p + $q) × 2 = ${2 * (p + q)} (cm)',
-              figure: geoFig(pts, poly: 'ABCD', seg: const ['AE', 'EC', 'CF', 'FA'], dash: const ['BD', 'AC'], tick: const [('BE', 1), ('DF', 1)], dot: const ['E', 'F']));
+                              figure: geoUsed(geoFig(pts, poly: 'ABCD', seg: const ['AE', 'EC', 'CF', 'FA'], dash: const ['BD'], tick: const [('BE', 1), ('DF', 1)], dot: const ['E', 'F'])))
+            .withSolution(geoFig(pts, poly: 'ABCD', seg: const ['AE', 'EC', 'CF', 'FA'], dash: const ['BD', 'AC'], tick: const [('BE', 1), ('DF', 1)], dot: const ['E', 'F']));
         case 1:
           final p = rnd(r, 4, 13), q = rnd(r, 3, 10);
           final pts = _para(geoShape(p * q, 50, 75), 10, 7);
@@ -223,8 +225,8 @@ final ElemTree _m2Quad2 = manuscriptTree(
         case 2:
           final kind = r.nextInt(4);
           final (cond, _) = _condText(r, kind);
-          return choiceQ(r, '$cond예요. □ABCD가 평행사변형인 까닭으로 알맞은 것은?', _whyNames[kind], [for (var k = 0; k < 4; k++) if (k != kind) _whyNames[k]],
-              '주어진 것은 「${_whyNames[kind]}」예요.', count: 4);
+          return midChoiceQ(r, '$cond예요. □ABCD가 평행사변형인 까닭으로 알맞은 것은?', _whyNames[kind], [for (var k = 0; k < 4; k++) if (k != kind) _whyNames[k], _whyExtra],
+              '주어진 것은 「${_whyNames[kind]}」예요.');
         default:
           while (true) {
             final p = rnd(r, 3, 10), q = rnd(r, 5, 15);
@@ -278,11 +280,11 @@ final ElemTree _m2Quad3 = manuscriptTree(
           if (r.nextBool()) {
             return numQ('마름모 ABCD에서 ∠ABC = $b°일 때, ∠BAC의 크기는?', (180 - b) ~/ 2,
                 'AB = BC이므로 △ABC는 이등변삼각형이에요. ∠BAC = (180° − $b°) ÷ 2 = ${(180 - b) ~/ 2}°',
-                figure: geoFig(pts, poly: 'ABCD', seg: const ['AC'], tick: const [('AB', 1), ('BC', 1), ('CD', 1), ('DA', 1)], ang: [('ABC', '$b°'), ('BAC', '?')]));
+                figure: geoUsed(geoFig(pts, poly: 'ABCD', seg: const ['AC'], tick: const [('AB', 1), ('BC', 1), ('CD', 1), ('DA', 1)], ang: [('ABC', '$b°'), ('BAC', '?')])));
           }
           return numQ('마름모 ABCD에서 ∠ABC = $b°일 때, ∠ABD의 크기는?', b ~/ 2,
               '마름모의 대각선은 꼭지각을 이등분해요(△ABD ≡ △CBD). ∠ABD = $b° ÷ 2 = ${b ~/ 2}°',
-              figure: geoFig(pts, poly: 'ABCD', seg: const ['BD'], tick: const [('AB', 1), ('BC', 1), ('CD', 1), ('DA', 1)], ang: [('ABC', '$b°'), ('ABD', '?')]));
+              figure: geoUsed(geoFig(pts, poly: 'ABCD', seg: const ['BD'], tick: const [('AB', 1), ('BC', 1), ('CD', 1), ('DA', 1)], ang: [('ABC', '$b°'), ('ABD', '?')])));
         default:
           while (true) {
             final p = rnd(r, 4, 16), q = rnd(r, 4, 16);
@@ -307,7 +309,8 @@ final ElemTree _m2Quad3 = manuscriptTree(
           final pts = _rect(10, 10)..['O'] = (5, 5);
           return numQ('정사각형 ABCD의 대각선 AC의 길이가 ${2 * n} cm일 때, 정사각형의 넓이는 몇 cm²일까요?', 2 * n * n,
               '정사각형은 마름모이기도 해서 넓이 = (대각선) × (대각선) ÷ 2 = ${2 * n} × ${2 * n} ÷ 2 = ${2 * n * n} (cm²)',
-              figure: geoFig(pts, poly: 'ABCD', seg: const ['AC', 'BD'], right: const ['ABC', 'AOB'], side: [('AC', '${2 * n} cm')]));
+                              figure: geoUsed(geoFig(pts, poly: 'ABCD', seg: const ['AC'], right: const ['ABC'], side: [('AC', '${2 * n} cm')])))
+            .withSolution(geoFig(pts, poly: 'ABCD', seg: const ['AC', 'BD'], right: const ['ABC', 'AOB'], side: [('AC', '${2 * n} cm')]));
         case 2:
           final b = rnd(r, 50, 85), askD = r.nextBool();
           final l = 6 / sin(b * geoDeg);
@@ -382,7 +385,7 @@ final ElemTree _m2Quad4 = manuscriptTree(
         pts['H'] = gMid(pts['D']!, pts['A']!);
         return numQ('두 대각선의 길이가 각각 $p cm, $q cm인 마름모의 네 변의 중점을 차례로 이어 만든 사각형의 넓이는 몇 cm²일까요?', p * q ~/ 4,
             '네 변의 중점을 이은 사각형은 가로 $p의 절반, 세로 $q의 절반인 직사각형이에요. 넓이 = $p ÷ 2 × $q ÷ 2 = ${p * q ~/ 4} (cm²)',
-            figure: geoFig(pts, poly: 'ABCD', seg: const ['EF', 'FG', 'GH', 'HE'], dash: const ['AC', 'BD'], side: [('AC', '$p cm'), ('BD', '$q cm')]));
+            figure: geoUsed(geoFig(pts, poly: 'ABCD', seg: const ['EF', 'FG', 'GH', 'HE'], dash: const ['AC', 'BD'], side: [('AC', '$p cm'), ('BD', '$q cm')])));
       }
     }),
     stage('중2-사각형-04', 'compute2', _c, '평행선과 넓이', 14, 'M2-QUAD-04-C2', (r, i) {
@@ -443,7 +446,7 @@ final ElemTree _m2QuadApplied = appliedTree(
     final pts = _rhombus(10 * cos(a * geoDeg), 10 * sin(a * geoDeg));
     return numQ('마름모 ABCD에서 ∠BAC = $a°일 때, ∠ABC = □°예요. □에 알맞은 수는?', 180 - 2 * a,
         'AB = BC라서 ∠BCA = ∠BAC = $a°예요. ∠ABC = 180° − $a° × 2 = ${180 - 2 * a}°',
-        figure: geoFig(pts, poly: 'ABCD', seg: const ['AC'], tick: const [('AB', 1), ('BC', 1), ('CD', 1), ('DA', 1)], ang: [('BAC', '$a°'), ('ABC', '□°')]));
+        figure: geoUsed(geoFig(pts, poly: 'ABCD', seg: const ['AC'], tick: const [('AB', 1), ('BC', 1), ('CD', 1), ('DA', 1)], ang: [('BAC', '$a°'), ('ABC', '□°')])));
   },
   reverse: (r, i) {
     final (x, a, b, c, d) = _linPair(r);
@@ -478,7 +481,8 @@ final ElemTree _m2QuadApplied = appliedTree(
         final pts = _para(geoShape(s, 55, 75), 2.0 * (m + n), 6)..['E'] = (2.0 * m, 0);
         return numQ('넓이가 $s cm²인 평행사변형 ABCD의 변 BC 위에 BE와 EC의 길이의 비가 $m : $n${_ig(n)} 되도록 점 E를 잡을 때, △ABE의 넓이는 몇 cm²일까요?', m * k,
             '△ABC = 평행사변형의 절반 = ${s ~/ 2} cm². △ABE는 △ABC와 높이가 같고 밑변이 {$m/${m + n}}배라서 ${s ~/ 2} × {$m/${m + n}} = ${m * k} (cm²)',
-            figure: geoFig(pts, poly: 'ABCD', seg: const ['AE', 'AC'], dot: const ['E']));
+                            figure: geoFig(pts, poly: 'ABCD', seg: const ['AE'], dot: const ['E']))
+            .withSolution(geoFig(pts, poly: 'ABCD', seg: const ['AE', 'AC'], dot: const ['E']));
       }
       final p = rnd(r, 3, 10), q = rnd(r, 6, 16), h = rnd(r, 3, 10);
       if (q <= p || q * h % 2 != 0) continue;

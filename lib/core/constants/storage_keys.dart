@@ -2,11 +2,19 @@ abstract final class StorageKeys {
   static const localeCode = 'locale_code';
   static const vibrationEnabled = 'vibration_enabled';
   static const backgroundMusicEnabled = 'background_music_enabled';
+  static const backgroundMusicVolume = 'background_music_volume';
+  static const hollongTtsVolume = 'hollong_tts_volume';
+  static const studentTtsVolume = 'student_tts_volume';
+  static const narratorTtsVolume = 'narrator_tts_volume';
+
+  /// 초등 학습소 읽어주기. 기존 `ElemProgressStore` 키 이름을 그대로 쓴다.
+  static const elemReadAloudEnabled = 'elem_course_v1:read_aloud';
 
   /// 발음 연습에서 보기를 처음 누를 때 그 소리를 들을지.
   static const hangulChoicePreview = 'hangul_choice_preview';
   static const hangulSpeechRate = 'hangul_speech_rate';
   static const soundEffectsEnabled = 'sound_effects_enabled';
+  static const soundEffectsVolume = 'sound_effects_volume';
   static const contentFontScale = 'content_font_scale';
   static const passagePanelFontScale = 'passage_panel_font_scale';
   static const optionPanelFontScale = 'option_panel_font_scale';
@@ -152,12 +160,14 @@ abstract final class StorageKeys {
   static const koreanVocabTreeHigh2Owned = 'korean_vocab_tree_high2_owned';
   static const koreanVocabTreeHigh3Owned = 'korean_vocab_tree_high3_owned';
 
+  /// 중등 국어문법(KG-) 학습 자유이용권을 연 뒤인지 (2026-12-04 추가).
+  static const koreanGrammarMiddleTreeOwned = 'korean_grammar_middle_tree_owned';
+
   /// 수학학습소(초등·중등) 소단원 트리 이용권 id 목록.
   static const elemLabTreeOwnedIds = 'elem_lab_tree_owned_ids_v1';
 
   /// 개념 보기에 하늘 별을 이미 낸 소단원 id 목록. 진도 키(elem_course_v1)와 별개.
-  static const elemLabConceptChargedIds =
-      'elem_lab_concept_charged_ids_v1';
+  static const elemLabConceptChargedIds = 'elem_lab_concept_charged_ids_v1';
 
   /// 국어 어휘 순차 해금을 넣기 전에 이미 공부한 묶음을 열어 두는 작업을 마쳤는지.
   static const koreanVocabSequentialMigratedV1 =
@@ -322,11 +332,48 @@ abstract final class StorageKeys {
   /// 호롱 매일 미션함(오늘 봉투·완료)과 기억의 구슬 개수.
   static const horongDailyMissions = 'horong_daily_missions_v1';
 
+  /// 호롱의 구슬 지갑(받은·쓴 구슬, 중복 보상 방지 키). 4층 이야기·휴게실과 같이 쓴다.
+  static const horongOrbWallet = 'horong_orb_wallet_v1';
+
+  /// 별빛 결정 지갑(초등 심화 Lv 3·4 최초 클리어 보상, 4층 타일·스킬 Lv 4~5 고레벨 강화에 사용).
+  static const starlightCrystalWalletV1 = 'starlight_crystal_wallet_v1';
+
+  /// 별빛 파편 지갑(공용 강화 재료). 기본 문제 풀이 때 랜덤 획득(등급이 좋을수록 잘 나옴),
+  /// 블록게임 능력치 강화·시뮬레이션 강화에 쓴다. 호롱의 구슬은 플레이 입장 전용.
+  static const starlightShardWalletV1 = 'starlight_shard_wallet_v1';
+
+  /// 중등 오늘의 미션함: 오늘 매일학습 횟수·오답복습 완료.
+  static const midMissionDaily = 'mid_mission_v1:daily';
+
+  /// 중등 오늘의 미션함: 과목별 시작 위치(뒤에 과목 ID를 붙인다).
+  static const midMissionPlacementPrefix = 'mid_mission_v1:start:';
+
+  /// 새 학습소(초·중등 개념 과정) 연습 단계 오답 묶음.
+  static const midMissionWrongs = 'mid_mission_v1:wrongs';
+
   /// 호롱 이야기 1화 읽기 스크롤 위치.
   static const horongStoryEpisode1Offset = 'horong_story_episode1_offset_v1';
 
   /// 호롱 이야기 1화 읽기 묶음 위치.
   static const horongStoryEpisode1Beat = 'horong_story_episode1_beat_v1';
+
+  /// 호롱 이야기 2화 읽기 묶음 위치.
+  static const horongStoryEpisode2Beat = 'horong_story_episode2_beat_v1';
+
+  /// 호롱 이야기: 호롱의 구슬로 연 배경 장면 목록(JSON, `이야기ID::장면번호`). 다시보기는 무료.
+  static const horongStorySceneUnlocks = 'horong_story_scene_unlocks_v1';
+
+  /// 4층 휴게실 블록깨기 강화 단계 JSON({id: level}).
+  static const loungeBlockUpgradesV1 = 'lounge_block_upgrades_v1';
+
+  /// 4층 휴게실 블록깨기 스킬 해금·레벨·장착 JSON({levels:{id:lv}, equipped:[id]}).
+  static const loungeBlockSkillsV1 = 'lounge_block_skills_v1';
+
+  /// 4층 휴게실 블록깨기 무한 모드 내 최고 기록·마지막 랭킹보드 JSON.
+  static const loungeBlockRankingV1 = 'lounge_block_ranking_v1';
+
+  /// 4층 휴게실 블록깨기 초기 무료 입장 사용 횟수(0~3). 키가 없으면 0으로 보고 3회가 남는다.
+  static const loungeBlockFreePlaysUsed = 'lounge_block_free_plays_used_v1';
 
   /// 입학시험 초등·중등 국어 비문학에 사용한 단계별 훈련 문항 ID 목록.
   static const stagedReadingDiagnosticUsedV1 =

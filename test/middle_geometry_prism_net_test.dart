@@ -30,8 +30,8 @@ void main() {
     final seen = <String>{};
     for (final problem in asked) {
       final options = optionsOf(problem.question);
-      expect(options, hasLength(4));
-      expect(options.toSet(), hasLength(4));
+      expect(options, hasLength(5));
+      expect(options.toSet(), hasLength(5));
       final picked = options[int.parse(problem.answer) - 1];
       expect(corrects, contains(picked));
       seen.add(picked);

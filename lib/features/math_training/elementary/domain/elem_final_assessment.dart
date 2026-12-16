@@ -34,7 +34,7 @@ abstract final class ElemFinalAssessment {
       title: title,
       seconds: seconds,
       typeId: stageId(t),
-      gen: (random, index) => src[index % src.length].gen(random, index),
+      gen: (random, index) => src[index % src.length].gen(random, index ~/ src.length),
     );
     return ElemTree(
       id: stageId(t),

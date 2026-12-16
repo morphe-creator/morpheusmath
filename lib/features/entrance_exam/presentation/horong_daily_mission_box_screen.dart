@@ -3,6 +3,8 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import 'package:morpheusmath/core/router/app_router.dart';
+import 'package:morpheusmath/core/services/settings_repository.dart';
+import 'package:morpheusmath/features/entrance_exam/data/entrance_exam_repository.dart';
 import 'package:morpheusmath/features/entrance_exam/data/horong_daily_mission_repository.dart';
 import 'package:morpheusmath/features/entrance_exam/domain/entrance_exam_models.dart';
 import 'package:morpheusmath/features/entrance_exam/domain/horong_daily_mission_box.dart';
@@ -11,6 +13,11 @@ import 'package:morpheusmath/features/entrance_exam/presentation/entrance_subjec
 import 'package:morpheusmath/features/entrance_exam/presentation/entrance_cloud_push.dart';
 import 'package:morpheusmath/features/entrance_exam/presentation/horong_memory_orb_plate.dart';
 import 'package:morpheusmath/features/entrance_exam/presentation/horong_owl_badge.dart';
+import 'package:morpheusmath/features/horong_mission/domain/mid_daily_mission.dart';
+import 'package:morpheusmath/features/horong_mission/domain/daily_subject_mission_bank.dart';
+import 'package:morpheusmath/features/horong_mission/presentation/daily_subject_mission_screen.dart';
+import 'package:morpheusmath/features/horong_mission/presentation/mid_daily_mission_panel.dart';
+import 'package:morpheusmath/features/horong_orb/data/horong_orb_wallet.dart';
 import 'package:morpheusmath/features/math_diagnostic/data/learner_grade_repository.dart';
 import 'package:morpheusmath/features/math_diagnostic/domain/learner_grade_preference.dart';
 import 'package:morpheusmath/features/math_diagnostic/presentation/math_diagnostic_paper.dart';
@@ -39,6 +46,7 @@ class _HorongDailyMissionBoxScreenState
     extends ConsumerState<HorongDailyMissionBoxScreen> {
   var _ready = false;
   int _lastOrbCount = 0;
+  bool _openingSubjectMission = false;
 
   @override
   void initState() {
@@ -51,11 +59,16 @@ class _HorongDailyMissionBoxScreenState
         .read(horongDailyMissionControllerProvider.notifier)
         .refreshToday();
     if (!mounted) return;
+    // 예전 기억의 구슬이 늘었으면 호롱의 구슬 지갑에도 옮긴다(한 번씩만).
+    await ref
+        .read(horongOrbControllerProvider.notifier)
+        .syncLegacyMemoryOrbs(box.orbCount);
+    if (!mounted) return;
     if (_ready && box.orbCount > _lastOrbCount) {
       scheduleEntranceExamCloudPush(ref);
-      ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text('기억의 구슬을 하나 달아 두었어.')),
-      );
+      ScaffoldMessenger.of(
+        context,
+      ).showSnackBar(const SnackBar(content: Text('기억의 구슬을 하나 달아 두었어.')));
     }
     setState(() {
       _ready = true;
@@ -67,28 +80,68 @@ class _HorongDailyMissionBoxScreenState
     final grade = ref.read(learnerGradeRepositoryProvider).load();
     if (!mounted) return;
     if (grade == null || grade == LearnerGradeChoice.none) {
-      await Navigator.of(context).push(
-        EntranceApplicationScreen.route(firstVisit: true),
-      );
+      await Navigator.of(
+        context,
+      ).push(EntranceApplicationScreen.route(firstVisit: true));
     } else {
       await Navigator.of(context).push(EntranceSubjectSelectScreen.route());
     }
     if (mounted) await _refresh();
   }
 
+  /// 중등: 오른쪽 위 진단평가. 다녀오면 결과에 맞춰 과목 시작 위치를 바꾼다.
+  Future<void> _openMidDiagnostic() async {
+    await _openExam();
+    if (!mounted) return;
+    await applyMidDiagnosticResults(
+      prefs: ref.read(sharedPreferencesProvider),
+      entrance: ref.read(entranceExamControllerProvider),
+    );
+  }
+
   Future<void> _openSlot(HorongDailyMissionSlot slot) async {
     if (slot.done) return;
     if (!slot.known || slot.levelId.isEmpty) {
-      ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text('이 단원은 아직 열 수 없어요.')),
-      );
+      ScaffoldMessenger.of(
+        context,
+      ).showSnackBar(const SnackBar(content: Text('이 단원은 아직 열 수 없어요.')));
+      return;
+    }
+    final subject = slot.subject;
+    if (subject != null && supportsSubjectMission(subject)) {
+      if (_openingSubjectMission) return;
+      _openingSubjectMission = true;
+      try {
+        final day = DateTime.now();
+        final grade = ref.read(learnerGradeRepositoryProvider).load();
+        final completed = await openSubjectMissionSequence(
+          context,
+          ref,
+          grade: grade,
+          subject: subject,
+          day: day,
+          suggestedId: slot.kind == HorongMissionKind.recommended
+              ? slot.levelId
+              : null,
+        );
+        if (completed != null &&
+            mounted &&
+            horongSameDay(day, DateTime.now())) {
+          await ref
+              .read(horongDailyMissionControllerProvider.notifier)
+              .markSlotDone(slot.kind);
+        }
+        if (mounted) await _refresh();
+      } finally {
+        _openingSubjectMission = false;
+      }
       return;
     }
     final opened = await openHorongMissionSlot(context, slot);
     if (!opened && mounted) {
-      ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text('이 단원은 아직 열 수 없어요.')),
-      );
+      ScaffoldMessenger.of(
+        context,
+      ).showSnackBar(const SnackBar(content: Text('이 단원은 아직 열 수 없어요.')));
       return;
     }
     if (mounted) await _refresh();
@@ -98,6 +151,24 @@ class _HorongDailyMissionBoxScreenState
   Widget build(BuildContext context) {
     final box = ref.watch(horongDailyMissionControllerProvider);
     final empty = box.needsEntranceExam;
+    final middle = isMidMissionLearner(
+      ref.watch(learnerGradeRepositoryProvider).load(),
+    );
+    if (middle) {
+      // 중등: 새 중등 과정 기준 매일학습하기 3회 · 오답복습하기 · 호롱의 구슬.
+      return MathDiagnosticPaperScaffold(
+        title: '오늘의 미션함',
+        actions: [MidDiagnosticButton(onPressed: _openMidDiagnostic)],
+        bottom: SizedBox(
+          width: double.infinity,
+          child: FilledButton(
+            onPressed: () => Navigator.of(context).maybePop(),
+            child: const Text('닫기'),
+          ),
+        ),
+        body: MidDailyMissionPanel(onOpenDiagnostic: _openMidDiagnostic),
+      );
+    }
     return MathDiagnosticPaperScaffold(
       title: '오늘의 미션함',
       bottom: Row(
@@ -139,8 +210,8 @@ class _HorongDailyMissionBoxScreenState
                     empty
                         ? '아직 입학 진단을 한 과목이 없어. 원서를 내고 한 과목만 먼저 진단해 볼래?'
                         : (box.allComplete
-                            ? '오늘 편지를 다 열어 주었네. 기억의 구슬을 가지 끝에 달아 두었어.'
-                            : '있잖아, 오늘 편지 왔어. 봉투를 하나씩 열어 볼래?'),
+                              ? '오늘 편지를 다 열어 주었네. 기억의 구슬을 가지 끝에 달아 두었어.'
+                              : '있잖아, 오늘 편지 왔어. 봉투를 하나씩 열어 볼래?'),
                     style: const TextStyle(
                       color: SocialStudyChrome.ink,
                       height: 1.45,
@@ -156,7 +227,7 @@ class _HorongDailyMissionBoxScreenState
           const SizedBox(height: 14),
           if (empty)
             const Text(
-              '진단을 끝낸 과목의 연산·어휘·비문학과, 통지표에서 약한 단원 추천이 미션함에 담긴다.',
+              '학년을 선택하면 과학·사회 복습을 시작할 수 있어. 진단 후에는 연산·어휘·비문학과 약한 단원 추천도 열려.',
               style: TextStyle(color: SocialStudyChrome.inkSoft, height: 1.45),
             )
           else
@@ -167,7 +238,7 @@ class _HorongDailyMissionBoxScreenState
                 for (final slot in box.slots)
                   SizedBox(
                     width: 160,
-                    child: _EnvelopeCard(
+                    child: HorongMissionEnvelopeCard(
                       slot: slot,
                       onOpen: () => _openSlot(slot),
                       onDone: () async {
@@ -186,8 +257,8 @@ class _HorongDailyMissionBoxScreenState
   }
 }
 
-class _EnvelopeCard extends StatelessWidget {
-  const _EnvelopeCard({
+class HorongMissionEnvelopeCard extends StatelessWidget {
+  const HorongMissionEnvelopeCard({
     required this.slot,
     required this.onOpen,
     required this.onDone,
@@ -207,11 +278,12 @@ class _EnvelopeCard extends StatelessWidget {
       child: InkWell(
         onTap: slot.done ? null : onOpen,
         borderRadius: BorderRadius.circular(12),
-        child: SizedBox(
-          height: 190,
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(minHeight: 164),
           child: Padding(
             padding: const EdgeInsets.fromLTRB(12, 12, 12, 10),
             child: Column(
+              mainAxisSize: MainAxisSize.min,
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 const SizedBox(
@@ -222,8 +294,6 @@ class _EnvelopeCard extends StatelessWidget {
                 const SizedBox(height: 8),
                 Text(
                   slot.envelopeTitleKo,
-                  maxLines: 2,
-                  overflow: TextOverflow.ellipsis,
                   style: const TextStyle(
                     color: Colors.white,
                     fontWeight: FontWeight.w900,
@@ -234,27 +304,28 @@ class _EnvelopeCard extends StatelessWidget {
                 const SizedBox(height: 6),
                 Text(
                   slot.envelopeSubtitleKo,
-                  maxLines: 2,
-                  overflow: TextOverflow.ellipsis,
                   style: const TextStyle(
                     color: Colors.white,
                     fontSize: 13,
                     height: 1.3,
                   ),
                 ),
-                const Spacer(),
+                const SizedBox(height: 10),
                 Text(
                   slot.done
                       ? '✓ 완료'
                       : (slot.kind == HorongMissionKind.recommended
-                          ? '성적표 추천'
-                          : '열어 보기 ▸'),
+                            ? '성적표 추천'
+                            : '열어 보기 ▸'),
                   style: const TextStyle(
                     color: Colors.white,
                     fontWeight: FontWeight.w800,
                   ),
                 ),
-                if (!slot.done) ...[
+                if (!slot.done &&
+                    !supportsSubjectMission(
+                      slot.subject ?? EntranceSubject.math,
+                    )) ...[
                   const SizedBox(height: 4),
                   Align(
                     alignment: Alignment.centerLeft,
@@ -313,9 +384,10 @@ Future<bool> openHorongMissionSlot(
     return true;
   }
   final area = switch (slot.subject) {
-    EntranceSubject.korean => slot.kind == HorongMissionKind.nonfiction
-        ? EntranceArea.koreanNonfiction
-        : EntranceArea.koreanVocab,
+    EntranceSubject.korean =>
+      slot.kind == HorongMissionKind.nonfiction
+          ? EntranceArea.koreanNonfiction
+          : EntranceArea.koreanVocab,
     EntranceSubject.english => EntranceArea.englishVocab,
     _ => null,
   };

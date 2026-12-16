@@ -43,11 +43,12 @@ Set<(int next, int cost, String rule)> _simpleNexts(List<int> seq) {
   if (seq.length < 3) return out;
 
   final ops = <(int Function(int), int cost, String name)>[
-    for (var n = -10; n <= 12; n++) ( (int x) => x + n, n.abs() <= 1 ? 1 : 2, 'add_$n' ),
-    for (var k = 2; k <= 4; k++) ( (int x) => x * k, 2, 'mul_$k' ),
+    for (var n = -10; n <= 12; n++)
+      ((int x) => x + n, n.abs() <= 1 ? 1 : 2, 'add_$n'),
+    for (var k = 2; k <= 4; k++) ((int x) => x * k, 2, 'mul_$k'),
     for (var k = 2; k <= 3; k++)
       for (var b = -5; b <= 8; b++)
-        if (b != 0) ( (int x) => x * k + b, 2, 'mul_${k}_$b' ),
+        if (b != 0) ((int x) => x * k + b, 2, 'mul_${k}_$b'),
   ];
 
   bool applies(int Function(int) op, int a, int b) => op(a) == b;
@@ -137,14 +138,21 @@ String? _auditOddOne(IqItem item) {
     final fills = group.map((g) => g!.fill).toSet();
     final dirs = group.map(iqGlyphAppearKey).toSet();
     final turns = group.map((g) => g!.turns % 4).toList()..sort();
-    final rotSeq = turns[1] == (turns[0] + 1) % 4 &&
+    final rotSeq =
+        turns[1] == (turns[0] + 1) % 4 &&
         turns[2] == (turns[0] + 2) % 4 &&
         fills.length == 1 &&
         shapes.length == 1;
-    return shapes.length == 1 || fills.length == 1 || dirs.length == 1 || rotSeq;
+    return shapes.length == 1 ||
+        fills.length == 1 ||
+        dirs.length == 1 ||
+        rotSeq;
   }
 
-  final others = [for (var i = 0; i < 4; i++) if (i != item.answerIndex) cells[i]];
+  final others = [
+    for (var i = 0; i < 4; i++)
+      if (i != item.answerIndex) cells[i],
+  ];
   if (!threeCoherent(others)) {
     return '정답을 뺀 세 칸이 한 규칙으로 안 묶임';
   }
@@ -155,14 +163,17 @@ String? _auditOddOne(IqItem item) {
 }
 
 String? _auditRotation(IqItem item) {
-  final src = item.visual?.cells.isNotEmpty == true ? item.visual!.cells.first : null;
+  final src = item.visual?.cells.isNotEmpty == true
+      ? item.visual!.cells.first
+      : null;
   if (src == null) return '원본 도형 없음';
   final degMatch = RegExp(r'시계 방향으로 (\d+)도').firstMatch(item.stem);
   if (degMatch == null) return '회전 각을 읽지 못함';
   final quarter = int.parse(degMatch.group(1)!) ~/ 90;
   final flip = item.stem.contains('뒤집');
-  final expected =
-      flip ? src.rotated(quarter).flippedHorizontal() : src.rotated(quarter);
+  final expected = flip
+      ? src.rotated(quarter).flippedHorizontal()
+      : src.rotated(quarter);
   final ans = iqDisplayChoiceVisuals(item)?[item.answerIndex]?.cells.first;
   if (ans == null) return '정답 보기 도형 없음';
   if (!iqGlyphLooksSame(expected, ans)) {
@@ -191,7 +202,10 @@ String? _auditFolding(IqItem item) {
   for (var i = 0; i < stem.cells.length; i++) {
     if ((stem.cells[i]?.mark ?? 0) != 0) holes.add(i);
   }
-  final expected = <int>{for (final h in holes) h, for (final h in holes) pairOf(h)};
+  final expected = <int>{
+    for (final h in holes) h,
+    for (final h in holes) pairOf(h),
+  };
   final ans = item.choiceVisuals?[item.answerIndex];
   if (ans == null) return '정답 격자 없음';
   final got = <int>{
@@ -233,7 +247,7 @@ String? _auditSymmetry(IqItem item) {
   }
   final src = stem.cells.first;
   if (src == null) return '원본 없음';
-  final expected = item.stem.startsWith('가로')
+  final expected = item.stem.contains('아래쪽에 좌우로 긴 거울')
       ? src.flippedVertical()
       : src.flippedHorizontal();
   if (!iqGlyphLooksSame(expected, ansSpec.cells.first)) {
@@ -263,6 +277,37 @@ String? _auditItem(IqItem item) {
 }
 
 void main() {
+  test('회전된 도형의 거울상과 화면상 중복을 정확히 구분한다', () {
+    const rightArrow = IqGlyph(shape: 'arrow', fill: 0, turns: 1);
+    final reflectedArrow = rightArrow.flippedHorizontal();
+    expect(
+      iqGlyphAppearKey(reflectedArrow),
+      iqGlyphAppearKey(const IqGlyph(shape: 'arrow', fill: 0, turns: 3)),
+    );
+    expect(
+      iqGlyphAppearKey(reflectedArrow),
+      isNot(iqGlyphAppearKey(rightArrow)),
+    );
+
+    const lBlock = IqGlyph(shape: 'lblock', fill: 1, turns: 0);
+    const sameLookingLBlock = IqGlyph(
+      shape: 'lblock',
+      fill: 1,
+      turns: 3,
+      mirrored: true,
+    );
+    expect(iqGlyphAppearKey(lBlock), iqGlyphAppearKey(sameLookingLBlock));
+
+    final unique = iqDistinctGlyphs([
+      lBlock,
+      sameLookingLBlock,
+      lBlock.rotated(1),
+      lBlock.rotated(2),
+      lBlock.rotated(3),
+    ], 4);
+    expect(unique.map(iqGlyphAppearKey).toSet().length, unique.length);
+  });
+
   test('고정문항의 정답·규칙이 타당하다', () {
     final issues = <String>[];
     for (final item in IqCuratedItems.all()) {
@@ -272,11 +317,11 @@ void main() {
     expect(issues, isEmpty, reason: issues.join('\n'));
   });
 
-  test('생성기 전수(8유형 × 5단계 × seed 1..400)의 정답·규칙이 타당하다', () {
+  test('생성기 전수(8유형 × 8단계 × seed 1..400)의 정답·규칙이 타당하다', () {
     final issues = <String>[];
     var checked = 0;
     for (final gen in iqAllGenerators) {
-      for (var level = 1; level <= 5; level++) {
+      for (var level = 1; level <= 8; level++) {
         for (var seed = 1; seed <= 400; seed++) {
           final item = gen.generate(seed: seed, difficulty: level);
           checked++;
@@ -287,7 +332,7 @@ void main() {
         }
       }
     }
-    expect(checked, 8 * 5 * 400);
+    expect(checked, 8 * 8 * 400);
     expect(issues, isEmpty, reason: issues.join('\n'));
   });
 }

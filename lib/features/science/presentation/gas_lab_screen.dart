@@ -258,7 +258,7 @@ class _GasLabScreenState extends State<GasLabScreen>
           actions: [
             FilledButton(
               style: FilledButton.styleFrom(
-                backgroundColor: LabChrome.teal,
+                backgroundColor: LabChrome.tealFill,
                 foregroundColor: LabChrome.creamSoft,
               ),
               onPressed: () {
@@ -441,7 +441,7 @@ class _GasLabScreenState extends State<GasLabScreen>
                 }),
                 backgroundColor: WidgetStateProperty.resolveWith((s) {
                   return s.contains(WidgetState.selected)
-                      ? LabChrome.teal
+                      ? LabChrome.tealFill
                       : LabChrome.navy.withValues(alpha: 0.55);
                 }),
               ),

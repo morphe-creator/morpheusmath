@@ -18,6 +18,28 @@ void main() {
     expect(p.legacyCourse, '수학Ⅱ');
   });
 
+  test('2022 개정: 공통수학1은 다항식 · 방정식과 부등식 · 경우의 수 · 행렬, 집합 · 함수는 공통수학2, 삼각 · 지수 · 수열은 대수', () {
+    expect(curriculumPlacementFor('H-POLY-01')!.course, '공통수학1');
+    expect(curriculumPlacementFor('H-EQ-18')!.course, '공통수학1');
+    expect(curriculumPlacementFor('H-EQ-18')!.topic, '복소수와 이차방정식');
+    expect(curriculumPlacementFor('H-CPX-01')!.course, '공통수학1');
+    expect(curriculumPlacementFor('H-CPX-01')!.unit, contains('방정식과 부등식'));
+    expect(curriculumPlacementFor('H-MAT-03')!.course, '공통수학1');
+    expect(curriculumPlacementFor('H-MAT-03')!.unit, '행렬');
+    expect(curriculumPlacementFor('H-MAT-10')!.course, contains('교육과정 밖'));
+    expect(curriculumPlacementFor('H-EQ-16')!.unit, '다항식');
+    expect(curriculumPlacementFor('H-SET-01')!.course, '공통수학2');
+    expect(curriculumPlacementFor('H-PROP-01')!.course, '공통수학2');
+    expect(curriculumPlacementFor('H-FN-23')!.course, '공통수학2');
+    expect(curriculumPlacementFor('H-FN-47')!.course, '공통수학2');
+    expect(curriculumPlacementFor('H-FN-31')!.course, '대수');
+    expect(curriculumPlacementFor('H-GEO-01')!.course, '대수');
+    expect(curriculumPlacementFor('H-GEO-22')!.course, '공통수학2');
+    expect(curriculumPlacementFor('SEQ-01')!.course, '대수');
+    expect(curriculumPlacementFor('H-PE-09')!.course, '확률과 통계');
+    expect(curriculumPlacementFor('H-CB-11')!.topic, '이항정리');
+  });
+
   test('순열·조합은 공통수학1 경우의 수에 배치한다', () {
     expect(curriculumPlacementFor('H-PR-01')!.course, '공통수학1');
     expect(curriculumPlacementFor('H-PE-01')!.course, '공통수학1');

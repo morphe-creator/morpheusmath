@@ -1,7 +1,5 @@
-import 'dart:convert';
 import 'dart:io';
 
-import 'package:archive/archive.dart';
 import 'dart:math';
 
 import 'package:morpheusmath/features/english/domain/ai_bank_question_resolver.dart';
@@ -15,8 +13,8 @@ import 'package:morpheusmath/features/english/domain/insertion_quiz_utils.dart';
 import 'package:morpheusmath/features/english/domain/reorder_quiz_utils.dart';
 import 'package:morpheusmath/features/english/domain/vocab_transform_quiz_utils.dart';
 import 'package:morpheusmath/features/english/domain/word_arrangement_quiz_utils.dart';
+import 'package:morpheusmath/core/docx/morphe_closing_notice.dart';
 import 'package:morpheusmath/features/english/services/english_docx_builder.dart';
-import 'package:path_provider/path_provider.dart';
 
 /// Simple config for one passage in a multi-passage test paper export.
 /// problemSets: same shape as before (e.g. {'title': [q1, q2, ...], 'grammar': ...}).
@@ -36,6 +34,21 @@ class PassageTestConfig {
 /// Layout options for the generated exam paper.
 /// twoColumnExam: attempts real "시험지처럼 한 페이지 좌우 2단" using OOXML sectPr + cols (plus hybrid table support possible in future).
 enum LayoutMode { singleColumn, twoColumnExam }
+
+/// 시험지 연속 번호와 정답 표 행.
+class _ExamSink {
+  _ExamSink(this.doc);
+
+  final EnglishDocxBuilder doc;
+  int _next = EnglishProblemSetExporter.firstExamItemNumber;
+  final List<({int no, String answer, String explain})> answers = [];
+
+  int takeNo() => _next++;
+
+  void add(int no, String answer, String explain) {
+    answers.add((no: no, answer: answer, explain: explain));
+  }
+}
 
 /// Exports configured English problem set(s) as .docx for transmission or printing.
 ///
@@ -62,11 +75,13 @@ enum LayoutMode { singleColumn, twoColumnExam }
 /// );
 /// share_plus...
 class EnglishProblemSetExporter {
-  /// 문제지 맨 끝 저작권 안내 (문법학습소 문서와 같은 문구).
+  /// 시험지 문항 번호의 시작값. (수능 문항처럼 18부터 세지 않는다.)
+  static const firstExamItemNumber = 1;
+
+  /// 예전 3줄 저작권 문구. 새 문서는 [MorpheClosingNotice]를 쓴다.
   static const copyrightBlockText =
-      '이 자료는 모페스쿨(MorpheusMath)에서 작성한 학습 자료입니다.\n'
-      '© 2026 모페스쿨 (MorpheusMath). All rights reserved.\n'
-      '무단 복제·배포·게시·수정을 금지합니다.';
+      '이 자료는 모페스쿨에서 만든 학습 자료입니다.\n'
+      '© 2026 모페스쿨 (MorpheusMath). 무단 복제·배포를 금지합니다.';
 
   /// AI 뱅크 유형
   static const exportableAiTypeKeys = <String>[
@@ -307,21 +322,29 @@ class EnglishProblemSetExporter {
     Directory? directory,
   }) async {
     final title = passage.title.trim().isEmpty ? '영어 문제' : passage.title.trim();
-    final doc = EnglishDocxBuilder(title: title);
+    final exam = layout == LayoutMode.twoColumnExam;
+    final doc = EnglishDocxBuilder(
+      title: title,
+      header: exam ? '모페스쿨 영어 실전 문제지' : '',
+      headerRight: exam ? '영어 영역' : '',
+      examPageFooter: exam,
+      omitBodyFooterCredit: true,
+    );
     final keys = selectedKeys ?? problemSets.keys.toList();
     final bankMap = banks ?? const <String, dynamic>{};
     final sentences = passage.sentences;
     final answerLines = <String>[];
     final explanationLines = <String>[];
     var setNo = 0;
+    final sink = exam ? _ExamSink(doc) : null;
 
-    doc.heading1('영어 문제지');
-    doc.paragraph(title, bold: true, size: 24);
-    doc.blank();
-
-    // Title stays 1-column; body flows in 2 columns when requested (same as grammar worksheet).
-    if (layout == LayoutMode.twoColumnExam) {
+    if (exam) {
+      doc.writeExamCover();
       doc.beginTwoColumnBody();
+    } else {
+      doc.heading1('영어 문제지');
+      doc.paragraph(title, bold: true, size: 24);
+      doc.blank();
     }
 
     // Shared sentence base: grammar-trap text when grammar selected, else clean original.
@@ -348,7 +371,7 @@ class EnglishProblemSetExporter {
     if (hasGrammar) {
       for (final q in grammarQs) {
         setNo++;
-        _writeGrammarSet(doc, setNo, q, answerLines, explanationLines);
+        _writeGrammarSet(doc, setNo, q, answerLines, explanationLines, sink: sink);
       }
       doc.divider();
     }
@@ -356,6 +379,46 @@ class EnglishProblemSetExporter {
     // ── SET: 제목 + 내용 (지문 공유, O/X) ──
     if (titleKeys.isNotEmpty || contentKeys.isNotEmpty) {
       setNo++;
+      if (sink != null) {
+        doc.paragraph('※ 지문을 읽고, 각 항목이 적절/일치하면 O, 아니면 X를 쓰세요.');
+        if (includePassage) {
+          doc.beginPassageBox();
+          _writeContinuousPassage(
+            doc,
+            sharedSentences,
+            fallbackDisplayText: passage.displayText,
+          );
+          doc.endPassageBox();
+        }
+        void writeTf(String stemPrefix, List<(String, bool, String)> tf) {
+          for (final item in tf) {
+            final ox = item.$2 ? 'O' : 'X';
+            _writeExamMcq(
+              sink,
+              stem: '$stemPrefix ${item.$1}     (   )',
+              answer: ox,
+              explain: item.$3,
+            );
+          }
+        }
+        for (final k in titleKeys) {
+          final tf = _titleTfItems(
+            bankMap[k] ?? problemSets[k],
+            seed: _stableSeed('$title|$k'),
+          );
+          if (tf.isEmpty) continue;
+          writeTf('제목이 지문에 적절한가? (O/X)', tf);
+        }
+        for (final k in contentKeys) {
+          final tf = _contentTfItems(
+            bankMap[k] ?? problemSets[k],
+            seed: _stableSeed('$title|$k'),
+          );
+          if (tf.isEmpty) continue;
+          final label = k == 'content_ko' ? '내용 일치 (한글)' : '내용 일치 (영어)';
+          writeTf('$label — 지문과 일치하는가? (O/X)', tf);
+        }
+      } else {
       doc.heading2('SET $setNo  제목·내용 판단 (O/X)');
       doc.paragraph(
         '※ 지문을 읽고, 각 항목이 적절/일치하면 O, 아니면 X를 쓰세요.',
@@ -416,6 +479,7 @@ class EnglishProblemSetExporter {
         answerLines.add('SET $setNo $label: ${ans.join('  ')}');
       }
       doc.divider();
+      }
     }
 
     // ── SET: 어휘 변형 (밑줄 선택) ──
@@ -430,7 +494,9 @@ class EnglishProblemSetExporter {
           : (problemSets['vocab_transform'] ?? const <Map<String, dynamic>>[]);
       if (list.isNotEmpty) {
         setNo++;
-        doc.heading2('SET $setNo  어휘 변형 (문맥상 부적절 낱말)');
+        if (sink == null) {
+          doc.heading2('SET $setNo  어휘 변형 (문맥상 부적절 낱말)');
+        }
         doc.paragraph(
           '※ 밑줄 친 부분 중 문맥상 쓰임이 적절하지 않은 것을 고르세요.',
         );
@@ -438,6 +504,40 @@ class EnglishProblemSetExporter {
         final ans = <String>[];
         for (var i = 0; i < list.length; i++) {
           final q = list[i];
+          if (sink != null) {
+            final opts = _optionsOf(q);
+            final ci = _correctIndex(q, opts.isEmpty ? 5 : opts.length);
+            final mark = VocabTransformQuizUtils.markers[ci.clamp(0, 4)];
+            _writeExamMcq(
+              sink,
+              stem: VocabTransformQuizUtils.defaultQuestion,
+              answer: mark,
+              explain: _explainOf(q),
+              score: _scoreOf(q),
+              writePassage: (d) {
+                if (_writeSpannedPassage(d, q)) return;
+                final passageText = (q['displayPassage'] ?? q['question'] ?? '')
+                    .toString()
+                    .trim();
+                if (passageText.isNotEmpty &&
+                    passageText != VocabTransformQuizUtils.defaultQuestion) {
+                  for (final line in passageText.split('\n')) {
+                    if (line.trim().isNotEmpty) d.paragraph(line.trim());
+                  }
+                } else {
+                  _writeContinuousPassage(
+                    d,
+                    sharedSentences,
+                    fallbackDisplayText: passage.displayText,
+                  );
+                }
+              },
+              options: opts.isEmpty
+                  ? VocabTransformQuizUtils.markers
+                  : opts,
+            );
+            continue;
+          }
           doc.heading3('문제 ${i + 1}');
           if (!_writeSpannedPassage(doc, q)) {
             final passageText = (q['displayPassage'] ?? q['question'] ?? '')
@@ -495,6 +595,7 @@ class EnglishProblemSetExporter {
         problemSets['writing_card'] ??
             AiProblemBankUtils.questionsFromBank(bankMap['writing_card']),
         passage: passage,
+        sink: sink,
       );
     }
 
@@ -506,12 +607,35 @@ class EnglishProblemSetExporter {
       );
       if (maps.isNotEmpty) {
         setNo++;
-        doc.heading2('SET $setNo  문장 순서');
+        if (sink == null) {
+          doc.heading2('SET $setNo  문장 순서');
+        }
         doc.paragraph('※ ①~④ 문장의 올바른 순서를 고르세요. (앞·뒤 문장은 맥락)');
         doc.blank();
         final ans = <String>[];
         for (var i = 0; i < maps.length; i++) {
           final q = maps[i];
+          final opts = _optionsOf(q);
+          if (sink != null) {
+            final ci = _correctIndex(q, opts.length);
+            final mark = EnglishDocxBuilder.choiceMarker(ci.clamp(0, 4));
+            _writeExamMcq(
+              sink,
+              stem: (q['question'] ?? '①~④ 문장의 올바른 순서는?').toString(),
+              answer: mark,
+              explain: _explainOf(q),
+              score: _scoreOf(q),
+              writePassage: (d) {
+                if (_writeSpannedPassage(d, q)) return;
+                final display = (q['displayPassage'] ?? '').toString();
+                for (final line in display.split('\n')) {
+                  if (line.trim().isNotEmpty) d.paragraph(line.trim());
+                }
+              },
+              options: opts,
+            );
+            continue;
+          }
           doc.heading3('문제 ${i + 1}');
           if (!_writeSpannedPassage(doc, q)) {
             final display = (q['displayPassage'] ?? '').toString();
@@ -520,9 +644,8 @@ class EnglishProblemSetExporter {
             }
           }
           doc.paragraph((q['question'] ?? '①~④ 문장의 올바른 순서는?').toString());
-          final opts = _optionsOf(q);
           for (var j = 0; j < opts.length; j++) {
-            doc.paragraph('   ${String.fromCharCode(65 + j)}. ${opts[j]}');
+            doc.paragraph('   ${EnglishDocxBuilder.choiceMarker(j)} ${opts[j]}');
           }
           doc.blank();
           final ci = _correctIndex(q, opts.length);
@@ -547,12 +670,39 @@ class EnglishProblemSetExporter {
       );
       if (maps.isNotEmpty) {
         setNo++;
-        doc.heading2('SET $setNo  문장 삽입');
+        if (sink == null) {
+          doc.heading2('SET $setNo  문장 삽입');
+        }
         doc.paragraph(InsertionQuizUtils.defaultQuestion);
         doc.blank();
         final ans = <String>[];
         for (var i = 0; i < maps.length; i++) {
           final q = maps[i];
+          if (sink != null) {
+            final insert = (q['insertSentence'] ?? '').toString().trim();
+            final opts = _optionsOf(q);
+            final ci = _correctIndex(q, 5);
+            final mark = InsertionQuizUtils.positionLabels[ci.clamp(0, 4)];
+            _writeExamMcq(
+              sink,
+              stem: InsertionQuizUtils.defaultQuestion,
+              answer: mark,
+              explain: _explainOf(q),
+              score: _scoreOf(q),
+              writePassage: (d) {
+                if (insert.isNotEmpty) {
+                  d.paragraph('주어진 문장: $insert', bold: true);
+                }
+                if (_writeSpannedPassage(d, q)) return;
+                final display = (q['displayPassage'] ?? '').toString();
+                for (final line in display.split('\n')) {
+                  if (line.trim().isNotEmpty) d.paragraph(line.trim());
+                }
+              },
+              options: opts.isEmpty ? InsertionQuizUtils.positionLabels : opts,
+            );
+            continue;
+          }
           doc.heading3('문제 ${i + 1}');
           final insert = (q['insertSentence'] ?? '').toString().trim();
           if (insert.isNotEmpty) {
@@ -597,15 +747,35 @@ class EnglishProblemSetExporter {
       final maps = _buildWordArrangementQuestions(sharedSentences, maxCount: 4);
       if (maps.isNotEmpty) {
         setNo++;
-        doc.heading2('SET $setNo  작문 배열');
+        if (sink == null) {
+          doc.heading2('SET $setNo  작문 배열');
+        }
         doc.paragraph('※ 아래 한국어 해석에 맞는 영어 문장을 쓰세요. (영어 보기·원문은 정답란에만)');
         doc.blank();
         final ans = <String>[];
         for (var i = 0; i < maps.length; i++) {
           final q = maps[i];
-          doc.heading3('문제 ${i + 1}');
           final idx = (q['sentenceIndex'] as num?)?.toInt();
           final ko = _koreanMeaningFor(passage, q, sentenceIndex: idx);
+          if (sink != null) {
+            final no = sink.takeNo();
+            final meaning = ko.isNotEmpty ? ko : '(한국어 해석을 보고 영어 문장을 쓰세요)';
+            doc.beginKeepBlock();
+            doc.writeItemStem(no, '아래 해석에 맞는 영어 문장을 쓰세요.', score: _scoreOf(q));
+            doc.paragraph('해석: $meaning');
+            doc.paragraph('답: ______________________________');
+            doc.endKeepBlock();
+            final opts = _optionsOf(q);
+            final ci = _correctIndex(q, opts.isEmpty ? 1 : opts.length);
+            final english = opts.isNotEmpty
+                ? opts[ci.clamp(0, opts.length - 1)]
+                : (idx != null && idx >= 0 && idx < sharedSentences.length
+                    ? sharedSentences[idx]
+                    : '');
+            sink.add(no, english, _explainOf(q));
+            continue;
+          }
+          doc.heading3('문제 ${i + 1}');
           if (ko.isNotEmpty) {
             doc.paragraph('해석: $ko');
           } else {
@@ -650,12 +820,35 @@ class EnglishProblemSetExporter {
                 : <Map<String, dynamic>>[]);
       if (maps.isNotEmpty) {
         setNo++;
-        doc.heading2('SET $setNo  무관한 문장');
+        if (sink == null) {
+          doc.heading2('SET $setNo  무관한 문장');
+        }
         doc.paragraph('※ 글의 흐름과 관계 없는 문장을 고르세요.');
         doc.blank();
         final ans = <String>[];
         for (var i = 0; i < maps.length; i++) {
           final q = maps[i];
+          if (sink != null) {
+            final optCount = _optionsOf(q).length.clamp(2, 5);
+            final ci = _correctIndex(q, optCount);
+            final mark = GrammarQuizUtils.markers[ci.clamp(0, optCount - 1)];
+            _writeExamMcq(
+              sink,
+              stem: '글의 흐름과 관계 없는 문장을 고르세요.',
+              answer: mark,
+              explain: _explainOf(q),
+              score: _scoreOf(q),
+              writePassage: (d) {
+                if (_writeSpannedPassage(d, q)) return;
+                final display = (q['displayPassage'] ?? '').toString();
+                for (final line in display.split('\n')) {
+                  if (line.trim().isNotEmpty) d.paragraph(line.trim());
+                }
+              },
+              options: GrammarQuizUtils.markers.take(optCount).toList(),
+            );
+            continue;
+          }
           doc.heading3('문제 ${i + 1}');
           doc.paragraph('【지문】', bold: true);
           if (!_writeSpannedPassage(doc, q)) {
@@ -708,8 +901,10 @@ class EnglishProblemSetExporter {
       if (qs.isEmpty) continue;
 
       setNo++;
-      doc.heading2('SET $setNo  ${_typeLabel(k)}');
-      if (includePassage) {
+      if (sink == null) {
+        doc.heading2('SET $setNo  ${_typeLabel(k)}');
+      }
+      if (includePassage && sink == null) {
         _writePassageBlock(
                 doc,
                 passage,
@@ -721,6 +916,33 @@ class EnglishProblemSetExporter {
       final ans = <String>[];
       for (var i = 0; i < qs.length; i++) {
         final q = qs[i];
+        if (sink != null) {
+          final opts = _optionsOf(q);
+          final answer = opts.isEmpty
+              ? ''
+              : EnglishDocxBuilder.choiceMarker(_correctIndex(q, opts.length).clamp(0, 4));
+          _writeExamMcq(
+            sink,
+            stem: _questionText(q),
+            answer: answer,
+            explain: _explainOf(q),
+            score: _scoreOf(q),
+            writePassage: (d) {
+              if (_writeSpannedPassage(d, q)) return;
+              final display = (q['displayPassage'] ?? '').toString().trim();
+              if (display.isNotEmpty && display != _questionText(q)) {
+                for (final line in display.split('\n')) {
+                  if (line.trim().isNotEmpty) d.paragraph(line.trim());
+                }
+              }
+            },
+            options: opts,
+          );
+          if (opts.isEmpty) {
+            // fill-in already handled if we add trailing; write a blank after
+          }
+          continue;
+        }
         doc.paragraph('${i + 1}. ${_questionText(q)}', bold: true);
         if (!_writeSpannedPassage(doc, q)) {
           final display = (q['displayPassage'] ?? '').toString().trim();
@@ -761,27 +983,86 @@ class EnglishProblemSetExporter {
       doc.divider();
     }
 
-    if (includeAnswers && answerLines.isNotEmpty) {
+    if (includeAnswers && sink != null && sink.answers.isNotEmpty) {
+      _writeExamAnswerSection(doc, sink);
+    } else if (includeAnswers && answerLines.isNotEmpty) {
       doc.heading2('정답');
       for (final line in answerLines) {
         doc.paragraph(line);
       }
-    }
-
-    if (includeAnswers && explanationLines.isNotEmpty) {
-      doc.blank();
-      doc.heading2('해설');
-      for (final line in explanationLines) {
-        doc.paragraph(line);
+      if (explanationLines.isNotEmpty) {
         doc.blank();
+        doc.heading2('해설');
+        for (final line in explanationLines) {
+          doc.paragraph(line);
+          doc.blank();
+        }
       }
     }
 
-    doc.copyrightBlock(copyrightBlockText);
+    doc.writeClosingNotice(
+      MorpheClosingNotice.englishProblem(unitTitle: title),
+    );
 
     final safe =
         fileName ?? '${title.replaceAll(RegExp(r'[\\/:*?"<>|]'), '_')}_문제지.docx';
     return doc.save(fileName: safe, directory: directory);
+  }
+
+  static int? _scoreOf(Map<String, dynamic>? q) {
+    if (q == null) return null;
+    for (final key in ['score', 'points', '배점']) {
+      final v = q[key];
+      if (v is int && v > 0) return v;
+      if (v is num && v.toDouble() > 0) return v.round();
+      final parsed = int.tryParse('${v ?? ''}'.trim());
+      if (parsed != null && parsed > 0) return parsed;
+    }
+    return null;
+  }
+
+  static String _explainOf(Map<String, dynamic> q, [String fallback = '']) {
+    final expl = (q['explanation'] ?? q['reason'] ?? '').toString().trim();
+    return expl.isEmpty ? fallback : expl;
+  }
+
+  static void _writeExamMcq(
+    _ExamSink sink, {
+    required String stem,
+    required String answer,
+    String explain = '',
+    int? score,
+    void Function(EnglishDocxBuilder doc)? writePassage,
+    List<String> options = const [],
+  }) {
+    final no = sink.takeNo();
+    final doc = sink.doc;
+    doc.beginKeepBlock();
+    doc.writeItemStem(no, stem, score: score);
+    if (writePassage != null) {
+      doc.beginPassageBox();
+      writePassage(doc);
+      doc.endPassageBox();
+    }
+    if (options.isNotEmpty) doc.writeChoices(options);
+    doc.endKeepBlock();
+    sink.add(no, answer, explain);
+  }
+
+  static void _writeExamAnswerSection(EnglishDocxBuilder doc, _ExamSink sink) {
+    doc.endTwoColumnForSingleColumn();
+    doc.heading2('정답 및 해설');
+    doc.beginAnswerTable();
+    for (var i = 0; i < sink.answers.length; i++) {
+      final row = sink.answers[i];
+      doc.answerTableRow(
+        '${row.no}',
+        row.answer,
+        row.explain,
+        alt: i.isOdd,
+      );
+    }
+    doc.endAnswerTable();
   }
 
   /// Shared reading passage: continuous clean paragraph(s), never Arabic 1. 2. 3.
@@ -1090,71 +1371,87 @@ class EnglishProblemSetExporter {
     explanationLines.add('$prefix: $expl');
   }
 
+  static void _writeGrammarPassage(EnglishDocxBuilder doc, Map<String, dynamic> q) {
+    if (_writeSpannedPassage(doc, q)) return;
+    // passageSpans 없을 때: displayPassage + errorPhrase로 트랩 구 밑줄 폴백
+    final display = (q['displayPassage'] ?? '').toString().trim();
+    final errorPhrase = (q['errorPhrase'] ?? '').toString().trim();
+    final trapPos = (q['correctIndex'] as num?)?.toInt() ?? 0;
+    if (display.isNotEmpty) {
+      final trapMarker = GrammarQuizUtils.markers[trapPos.clamp(0, 4)];
+      for (final line in display.split('\n')) {
+        final t = line.trim();
+        if (t.isEmpty) continue;
+        if (errorPhrase.isNotEmpty &&
+            (t.startsWith(trapMarker) ||
+                t.toLowerCase().contains(errorPhrase.toLowerCase()))) {
+          _writeLineWithUnderline(doc, t, errorPhrase);
+        } else {
+          doc.paragraph(t);
+        }
+      }
+    } else {
+      final indices = (q['orderedSentenceIndices'] as List?)
+              ?.map((e) => (e as num).toInt())
+              .toList() ??
+          const <int>[];
+      final wrong = (q['wrongSentence'] ?? '').toString();
+      final original = (q['originalSentence'] ?? '').toString();
+      if (indices.isNotEmpty) {
+        for (var m = 0; m < indices.length; m++) {
+          final marker = GrammarQuizUtils.markers[m.clamp(0, 4)];
+          final line = (m == trapPos && wrong.isNotEmpty)
+              ? wrong
+              : (m == trapPos ? original : '');
+          if (line.isNotEmpty) {
+            if (m == trapPos &&
+                errorPhrase.isNotEmpty &&
+                line.toLowerCase().contains(errorPhrase.toLowerCase())) {
+              _writeLineWithUnderline(doc, '$marker $line', errorPhrase);
+            } else {
+              doc.paragraph('$marker $line');
+            }
+          } else {
+            doc.paragraph('$marker (문장 ${indices[m] + 1})');
+          }
+        }
+      }
+    }
+  }
+
   static void _writeGrammarSet(
     EnglishDocxBuilder doc,
     int setNo,
     Map<String, dynamic> q,
     List<String> answerLines,
-    List<String> explanationLines,
-  ) {
+    List<String> explanationLines, {
+    _ExamSink? sink,
+  }) {
+    final ci = (q['correctIndex'] as num?)?.toInt() ?? 0;
+    final mark = GrammarQuizUtils.markers[ci.clamp(0, 4)];
+    if (sink != null) {
+      _writeExamMcq(
+        sink,
+        stem: GrammarQuizUtils.defaultQuestion,
+        answer: mark,
+        explain: _explainOf(q),
+        score: _scoreOf(q),
+        writePassage: (d) => _writeGrammarPassage(d, q),
+        options: GrammarQuizUtils.markers,
+      );
+      return;
+    }
     doc.heading2('SET $setNo  문법 오류');
     doc.blank();
     doc.paragraph('【지문】', bold: true);
 
-    if (!_writeSpannedPassage(doc, q)) {
-      // passageSpans 없을 때: displayPassage + errorPhrase로 트랩 구 밑줄 폴백
-      final display = (q['displayPassage'] ?? '').toString().trim();
-      final errorPhrase = (q['errorPhrase'] ?? '').toString().trim();
-      final trapPos = (q['correctIndex'] as num?)?.toInt() ?? 0;
-      if (display.isNotEmpty) {
-        final trapMarker = GrammarQuizUtils.markers[trapPos.clamp(0, 4)];
-        for (final line in display.split('\n')) {
-          final t = line.trim();
-          if (t.isEmpty) continue;
-          if (errorPhrase.isNotEmpty &&
-              (t.startsWith(trapMarker) ||
-                  t.toLowerCase().contains(errorPhrase.toLowerCase()))) {
-            _writeLineWithUnderline(doc, t, errorPhrase);
-          } else {
-            doc.paragraph(t);
-          }
-        }
-      } else {
-        final indices = (q['orderedSentenceIndices'] as List?)
-                ?.map((e) => (e as num).toInt())
-                .toList() ??
-            const <int>[];
-        final wrong = (q['wrongSentence'] ?? '').toString();
-        final original = (q['originalSentence'] ?? '').toString();
-        if (indices.isNotEmpty) {
-          for (var m = 0; m < indices.length; m++) {
-            final marker = GrammarQuizUtils.markers[m.clamp(0, 4)];
-            final line = (m == trapPos && wrong.isNotEmpty)
-                ? wrong
-                : (m == trapPos ? original : '');
-            if (line.isNotEmpty) {
-              if (m == trapPos &&
-                  errorPhrase.isNotEmpty &&
-                  line.toLowerCase().contains(errorPhrase.toLowerCase())) {
-                _writeLineWithUnderline(doc, '$marker $line', errorPhrase);
-              } else {
-                doc.paragraph('$marker $line');
-              }
-            } else {
-              doc.paragraph('$marker (문장 ${indices[m] + 1})');
-            }
-          }
-        }
-      }
-    }
+    _writeGrammarPassage(doc, q);
 
     doc.blank();
     doc.paragraph('【문제: ${GrammarQuizUtils.defaultQuestion}】', bold: true);
     doc.paragraph('【번호】 ①  ②  ③  ④  ⑤');
     doc.blank();
 
-    final ci = (q['correctIndex'] as num?)?.toInt() ?? 0;
-    final mark = GrammarQuizUtils.markers[ci.clamp(0, 4)];
     answerLines.add('SET $setNo 문법: $mark');
     _appendExplanation(explanationLines, 'SET $setNo 문법 ($mark)', q);
   }
@@ -1194,12 +1491,15 @@ class EnglishProblemSetExporter {
     List<String> explanationLines,
     List<Map<String, dynamic>> wqs, {
     EnglishPassage? passage,
+    _ExamSink? sink,
   }) {
     if (wqs.isEmpty) return setNo;
     setNo++;
-    doc.heading2('SET $setNo  작문 카드');
-    doc.paragraph('※ 한국어 해석만 보고 영어 구/절을 쓰세요. (영어 정답·카드는 정답란)');
-    doc.blank();
+    if (sink == null) {
+      doc.heading2('SET $setNo  작문 카드');
+      doc.paragraph('※ 한국어 해석만 보고 영어 구/절을 쓰세요. (영어 정답·카드는 정답란)');
+      doc.blank();
+    }
     final ans = <String>[];
     for (var i = 0; i < wqs.length; i++) {
       final q = wqs[i];
@@ -1233,6 +1533,16 @@ class EnglishProblemSetExporter {
         if (_looksMostlyKorean(prompt)) meaning = prompt;
       }
 
+      if (sink != null) {
+        final no = sink.takeNo();
+        doc.beginKeepBlock();
+        doc.writeItemStem(no, '아래 해석에 맞는 영어 구/절을 쓰세요.', score: _scoreOf(q));
+        doc.paragraph('해석: ${meaning.isNotEmpty ? meaning : '(한국어 해석을 보고 영어를 쓰세요)'}');
+        doc.paragraph('답: ______________________________');
+        doc.endKeepBlock();
+        sink.add(no, target, _explainOf(q));
+        continue;
+      }
       doc.heading3('문제 ${i + 1}');
       if (meaning.isNotEmpty) {
         doc.paragraph('해석: $meaning');
@@ -1379,207 +1689,127 @@ class EnglishProblemSetExporter {
     );
   }
 
-  /// New primary entry for the ultimate goal: multi-passage custom exam paper.
-  /// Handles main + 부가지문, 2단 layout, headers, etc.
+  /// 여러 지문을 한 시험지로 묶는다. [layout]이 2단이면 수능형 표지·양단·정답표를 쓴다.
   static Future<File> exportMulti({
     required List<PassageTestConfig> configs,
     LayoutMode layout = LayoutMode.twoColumnExam,
     Map<String, String>? headerInfo,
     bool studentVersion = true,
     String? fileName,
+    Directory? directory,
   }) async {
     if (configs.isEmpty) {
       throw ArgumentError('At least one passage config is required');
     }
 
     final firstTitle = configs.first.passage.title;
-    final safeFileName = fileName ?? '${firstTitle.replaceAll(RegExp(r'[\\/:*?"<>|]'), '_')}_시험지.docx';
-
-    final headerInfoMap = headerInfo ?? const {};
-    final documentXml = _buildDocumentXmlMulti(
-      configs: configs,
-      layout: layout,
-      headerInfo: headerInfoMap,
-      studentVersion: studentVersion,
+    final exam = layout == LayoutMode.twoColumnExam;
+    final unit = configs.length == 1 ? firstTitle.trim() : '';
+    final school = (headerInfo ?? const {})['school']?.trim() ?? '';
+    final doc = EnglishDocxBuilder(
+      title: firstTitle.trim().isEmpty ? '영어 시험지' : firstTitle.trim(),
+      header: exam
+          ? '모페스쿨 영어 실전 문제지'
+          : (school.isEmpty ? '모페스쿨 영어 시험지' : school),
+      headerRight: exam ? '영어 영역' : '',
+      examPageFooter: exam,
+      omitBodyFooterCredit: true,
     );
-
-    // Header and footer XML for repeating "시험지" design (school header on every page, page numbers)
-    final headerXml = _buildHeaderXml(headerInfoMap);
-    final footerXml = _buildFooterXml();
-
-    final archive = Archive();
-
-    // [Content_Types].xml
-    archive.addFile(ArchiveFile(
-      '[Content_Types].xml',
-      0,
-      _utf8Bytes('''<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types">
-  <Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/>
-  <Default Extension="xml" ContentType="application/xml"/>
-  <Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/>
-  <Override PartName="/word/header1.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.header+xml"/>
-  <Override PartName="/word/footer1.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.footer+xml"/>
-</Types>'''),
-    ));
-
-    // _rels/.rels (main doc)
-    archive.addFile(ArchiveFile(
-      '_rels/.rels',
-      0,
-      _utf8Bytes('''<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">
-  <Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/>
-</Relationships>'''),
-    ));
-
-    // word/_rels/document.xml.rels (now includes header and footer)
-    archive.addFile(ArchiveFile(
-      'word/_rels/document.xml.rels',
-      0,
-      _utf8Bytes('''<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">
-  <Relationship Id="rIdHeader" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/header" Target="header1.xml"/>
-  <Relationship Id="rIdFooter" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/footer" Target="footer1.xml"/>
-</Relationships>'''),
-    ));
-
-    archive.addFile(ArchiveFile('word/document.xml', 0, _utf8Bytes(documentXml)));
-    archive.addFile(ArchiveFile('word/header1.xml', 0, _utf8Bytes(headerXml)));
-    archive.addFile(ArchiveFile('word/footer1.xml', 0, _utf8Bytes(footerXml)));
-
-    final zipBytes = ZipEncoder().encode(archive)!;
-    final dir = await getApplicationDocumentsDirectory();
-    final file = File('${dir.path}/$safeFileName');
-    await file.writeAsBytes(zipBytes);
-    return file;
-  }
-
-  // Internal multi builder (called by both export and exportMulti)
-  static String _buildDocumentXmlMulti({
-    required List<PassageTestConfig> configs,
-    required LayoutMode layout,
-    required Map<String, String> headerInfo,
-    required bool studentVersion,
-  }) {
-    final buffer = StringBuffer();
-    buffer.writeln('<?xml version="1.0" encoding="UTF-8" standalone="yes"?>');
-    buffer.writeln('<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" '
-        'xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">');
-    buffer.writeln('<w:body>');
-
-    // Title in body (header will repeat school info on pages via header1.xml)
-    buffer.writeln(_p('영어 시험지', bold: true));
-    buffer.writeln(_p(''));
-
-    // Process each passage/config (main vs aux)
-    bool hasAux = configs.any((c) => c.isAuxiliary);
-    if (hasAux) {
-      buffer.writeln(_p('【주요 지문】', bold: true));
+    if (exam) {
+      doc.writeExamCover();
+      doc.beginTwoColumnBody();
+    } else {
+      doc.heading1('영어 시험지');
+      doc.blank();
     }
+
+    final sink = _ExamSink(doc);
+    final hasAux = configs.any((c) => c.isAuxiliary);
 
     for (final cfg in configs) {
       final passage = cfg.passage;
-      final sets = cfg.problemSets;
-
+      final sentences = passage.sentences;
       if (cfg.isAuxiliary) {
-        buffer.writeln(_p('【부가 지문】 ${passage.title}', bold: true));
-        buffer.writeln(_p('(보조 자료 — 문제에서 별도로 지칭됨)'));
+        doc.paragraph('【부가 지문】 ${passage.title}', bold: true);
+        doc.paragraph('(보조 자료 — 문제에서 별도로 지칭됨)');
       } else if (hasAux) {
-        buffer.writeln(_p('【지문】 ${passage.title}', bold: true));
-      } else {
-        buffer.writeln(_p('지문: ${passage.title}', bold: true));
+        doc.paragraph('【지문】 ${passage.title}', bold: true);
+      } else if (!exam && passage.title.trim().isNotEmpty) {
+        doc.heading2(passage.title);
       }
 
-      buffer.writeln(_p(passage.displayText.replaceAll('\n', ' ')));
-      buffer.writeln(_p(''));
-
-      // Per-type problems
-      sets.forEach((type, questions) {
-        final label = _typeLabel(type);
-        buffer.writeln(_p(label, bold: true));
-        buffer.writeln(_p(''));
-
-        for (int i = 0; i < questions.length; i++) {
-          final q = questions[i];
-          final qText = (q['question'] ?? '').toString();
-          final opts = (q['options'] as List? ?? <String>[]).cast<String>();
-          final expl = studentVersion ? '' : (q['explanation'] ?? '').toString(); // hide in student version
-
-          buffer.writeln(_p('${i + 1}. $qText'));
-          for (int j = 0; j < opts.length; j++) {
-            buffer.writeln(_p('   ${String.fromCharCode(65 + j)}. ${opts[j]}'));
-          }
-          if (expl.isNotEmpty) {
-            buffer.writeln(_p('   해설: $expl'));
-          }
-          buffer.writeln(_p(''));
-        }
-        buffer.writeln(_p('---'));
-      });
-    }
-
-    // Answer key (always at end, useful for teacher)
-    buffer.writeln(_p('정답 키 (Answer Key)', bold: true));
-    for (final cfg in configs) {
+      var wroteSharedPassage = false;
       cfg.problemSets.forEach((type, questions) {
-        final label = _typeLabel(type);
-        final answers = <String>[];
-        for (int i = 0; i < questions.length; i++) {
-          final idx = (questions[i]['correctIndex'] as int? ?? 0);
-          answers.add('${i + 1}.${String.fromCharCode(65 + idx)}');
+        for (final q in questions) {
+          final opts = _optionsOf(q);
+          final stemRaw = _questionText(q);
+          final stem = stemRaw.isEmpty ? _typeLabel(type) : stemRaw;
+          final hasOwnPassage = (q['passageSpans'] is List &&
+                  (q['passageSpans'] as List).isNotEmpty) ||
+              (q['displayPassage'] ?? '').toString().trim().isNotEmpty;
+          if (!wroteSharedPassage && !hasOwnPassage && sentences.isNotEmpty) {
+            doc.beginPassageBox();
+            _writeContinuousPassage(
+              doc,
+              sentences,
+              fallbackDisplayText: passage.displayText,
+            );
+            doc.endPassageBox();
+            wroteSharedPassage = true;
+          }
+          final answer = opts.isEmpty
+              ? ''
+              : EnglishDocxBuilder.choiceMarker(
+                  _correctIndex(q, opts.length).clamp(0, 4),
+                );
+          _writeExamMcq(
+            sink,
+            stem: stem,
+            answer: answer,
+            explain: _explainOf(q),
+            score: _scoreOf(q),
+            writePassage: hasOwnPassage
+                ? (d) {
+                    if (_writeSpannedPassage(d, q)) return;
+                    final display =
+                        (q['displayPassage'] ?? '').toString().trim();
+                    if (display.isNotEmpty && display != stem) {
+                      for (final line in display.split('\n')) {
+                        if (line.trim().isNotEmpty) d.paragraph(line.trim());
+                      }
+                    }
+                  }
+                : null,
+            options: opts,
+          );
         }
-        buffer.writeln(_p('$label: ${answers.join(" ")}'));
       });
     }
 
-    // Layout + header/footer references (full OOXML for repeating "시험지" design on every page)
-    final headerRef = '<w:headerReference r:id="rIdHeader" w:type="default"/>';
-    final footerRef = '<w:footerReference r:id="rIdFooter" w:type="default"/>';
-
-    if (layout == LayoutMode.twoColumnExam) {
-      buffer.writeln('''
-<w:sectPr>
-  <w:pgSz w:w="11906" w:h="16838"/>
-  <w:pgMar w:top="1134" w:right="1134" w:bottom="1134" w:left="1134" w:header="720" w:footer="720" w:gutter="0"/>
-  <w:cols w:num="2" w:space="720" w:equalWidth="1"/>
-  $headerRef
-  $footerRef
-</w:sectPr>''');
-    } else {
-      buffer.writeln('''
-<w:sectPr>
-  <w:pgSz w:w="11906" w:h="16838"/>
-  <w:pgMar w:top="1134" w:right="1134" w:bottom="1134" w:left="1134" w:header="720" w:footer="720" w:gutter="0"/>
-  $headerRef
-  $footerRef
-</w:sectPr>''');
+    if (sink.answers.isNotEmpty) {
+      if (exam) {
+        _writeExamAnswerSection(doc, sink);
+      } else {
+        doc.pageBreak();
+        doc.heading2('정답 및 해설');
+        doc.beginAnswerTable();
+        for (var i = 0; i < sink.answers.length; i++) {
+          final row = sink.answers[i];
+          doc.answerTableRow('${row.no}', row.answer, row.explain, alt: i.isOdd);
+        }
+        doc.endAnswerTable();
+      }
     }
 
-    buffer.writeln('</w:body>');
-    buffer.writeln('</w:document>');
-    return buffer.toString();
+    doc.writeClosingNotice(
+      MorpheClosingNotice.englishExamSheet(
+        unitTitle: unit.isEmpty ? null : unit,
+      ),
+    );
+    final safeFileName = fileName ??
+        '${firstTitle.replaceAll(RegExp(r'[\\/:*?"<>|]'), '_')}_시험지.docx';
+    return doc.save(fileName: safeFileName, directory: directory);
   }
-
-  // --- Helpers for the modern multi + layout exporter (2단, header/footer, aux, etc.) ---
-  static String _rFonts() =>
-      '<w:rFonts w:ascii="Malgun Gothic" w:hAnsi="Malgun Gothic" '
-      'w:eastAsia="Malgun Gothic" w:cs="Malgun Gothic"/>';
-
-  static String _run(String text, {bool bold = false}) {
-    final rPr = StringBuffer('<w:rPr>');
-    if (bold) rPr.write('<w:b/>');
-    rPr.write('<w:sz w:val="20"/><w:szCs w:val="20"/>');
-    rPr.write(_rFonts());
-    rPr.write('</w:rPr>');
-    return '<w:r>$rPr<w:t xml:space="preserve">${EnglishDocxBuilder.escape(text)}</w:t></w:r>';
-  }
-
-  /// Paragraph with Malgun Gothic (plain text only — do not nest run XML).
-  static String _p(String text, {bool bold = false}) =>
-      '<w:p>${_run(text, bold: bold)}</w:p>';
-
-  static String _rBold(String text) => _run(text, bold: true);
 
   static String _typeLabel(String key) {
     switch (key) {
@@ -1614,46 +1844,4 @@ class EnglishProblemSetExporter {
     }
   }
 
-  /// Builds repeating header (school info on every page for "시험지" feel).
-  static String _buildHeaderXml(Map<String, String> headerInfo) {
-    final school = headerInfo['school'] ?? 'OO고등학교';
-    final subject = headerInfo['subject'] ?? '영어';
-    final date = headerInfo['date'] ?? '';
-    final total = headerInfo['total'] ?? '';
-    final time = headerInfo['time'] ?? '';
-
-    final runs = <String>[
-      _rBold('$school  $subject'),
-    ];
-    if (date.isNotEmpty || total.isNotEmpty || time.isNotEmpty) {
-      runs.add(_run('날짜: $date  |  총점: $total점  |  시간: $time분'));
-    }
-    runs.add(_run('이름 ________________  반 ____  번 ____'));
-
-    final inner = runs.join('');
-    return '''<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<w:hdr xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">
-  <w:p>
-    $inner
-  </w:p>
-</w:hdr>''';
-  }
-
-  /// Simple footer with page number.
-  static String _buildFooterXml() {
-    return '''<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<w:ftr xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">
-  <w:p>
-    <w:r><w:fldSimple w:instr=" PAGE "/></w:r>
-    <w:r><w:t> / </w:t></w:r>
-    <w:r><w:fldSimple w:instr=" NUMPAGES "/></w:r>
-  </w:p>
-  <w:p>
-    <w:pPr><w:jc w:val="center"/></w:pPr>
-    <w:r><w:rPr><w:sz w:val="16"/></w:rPr><w:t>© 2026 모페스쿨 (MorpheusMath). 무단 복제·배포 금지</w:t></w:r>
-  </w:p>
-</w:ftr>''';
-  }
-
-  static List<int> _utf8Bytes(String s) => utf8.encode(s);  // proper UTF-8 for Korean/English text in .docx
 }

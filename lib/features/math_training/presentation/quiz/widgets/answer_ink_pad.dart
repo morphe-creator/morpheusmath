@@ -5,6 +5,9 @@ import 'package:morpheusmath/core/services/digital_ink_service.dart';
 import 'package:morpheusmath/features/math_training/presentation/quiz/widgets/answer_ink_control_bar.dart';
 import 'package:morpheusmath/l10n/app_localizations.dart';
 
+typedef AnswerInkCandidatesRecognizer =
+    Future<List<String>> Function(List<List<Offset>> strokes, Size padSize);
+
 class AnswerInkPad extends StatefulWidget {
   const AnswerInkPad({
     super.key,
@@ -19,6 +22,9 @@ class AnswerInkPad extends StatefulWidget {
     this.onRecognizedCandidates,
     this.recognitionMode = InkRecognitionMode.math,
     this.strokeColor = Colors.white,
+    this.autoRecognize = true,
+    this.onStrokesEdited,
+    this.recognizeCandidatesOverride,
   });
 
   final bool enabled;
@@ -36,6 +42,9 @@ class AnswerInkPad extends StatefulWidget {
   final ValueChanged<List<String>>? onRecognizedCandidates;
   final InkRecognitionMode recognitionMode;
   final Color strokeColor;
+  final bool autoRecognize;
+  final VoidCallback? onStrokesEdited;
+  final AnswerInkCandidatesRecognizer? recognizeCandidatesOverride;
 
   @override
   State<AnswerInkPad> createState() => AnswerInkPadState();
@@ -46,6 +55,8 @@ class AnswerInkPadState extends State<AnswerInkPad> {
   List<Offset>? _current;
   Timer? _recognizeDebounce;
   var _recognizing = false;
+  var _revision = 0;
+  var _request = 0;
   Size _padSize = Size.zero;
 
   bool get hasInk =>
@@ -55,11 +66,14 @@ class AnswerInkPadState extends State<AnswerInkPad> {
 
   void clear() {
     _recognizeDebounce?.cancel();
+    _revision++;
+    _request++;
     setState(() {
       _strokes.clear();
       _current = null;
       _recognizing = false;
     });
+    widget.onStrokesEdited?.call();
     widget.onInkChanged?.call();
   }
 
@@ -134,6 +148,7 @@ class AnswerInkPadState extends State<AnswerInkPad> {
               onPanStart: widget.enabled ? _onStart : null,
               onPanUpdate: widget.enabled ? _onUpdate : null,
               onPanEnd: widget.enabled ? _onEnd : null,
+              onPanCancel: widget.enabled ? _finishStroke : null,
               child: CustomPaint(
                 painter: _InkPainter(
                   strokes: _strokes,
@@ -154,9 +169,11 @@ class AnswerInkPadState extends State<AnswerInkPad> {
     // 한 번에 다시 인식합니다.
     _recognizeDebounce?.cancel();
     setState(() {
+      _revision++;
       _current = [details.localPosition];
       _strokes.add(_current!);
     });
+    widget.onStrokesEdited?.call();
     widget.onInkChanged?.call();
   }
 
@@ -166,10 +183,13 @@ class AnswerInkPadState extends State<AnswerInkPad> {
     });
   }
 
-  void _onEnd(DragEndDetails details) {
+  void _onEnd(DragEndDetails details) => _finishStroke();
+
+  void _finishStroke() {
+    if (_current == null) return;
     _current = null;
     widget.onInkChanged?.call();
-    _scheduleRecognize();
+    if (widget.autoRecognize) _scheduleRecognize();
   }
 
   void _scheduleRecognize() {
@@ -178,14 +198,24 @@ class AnswerInkPadState extends State<AnswerInkPad> {
   }
 
   Future<void> _recognize() async {
-    if (!widget.enabled || !hasInk || _recognizing) return;
+    if (!widget.enabled || !hasInk || _recognizing || _current != null) return;
+    _recognizeDebounce?.cancel();
+    final revision = _revision;
+    final request = ++_request;
     setState(() => _recognizing = true);
     widget.onInkChanged?.call();
     try {
       final ink = buildInkFromStrokes(_strokes);
       var candidates = const <String>[];
       String? text;
-      if (widget.onRecognizedCandidates != null) {
+      final override = widget.recognizeCandidatesOverride;
+      if (override != null) {
+        candidates = await override(
+          _strokes.map((s) => List<Offset>.of(s)).toList(),
+          _padSize,
+        );
+        if (candidates.isNotEmpty) text = candidates.first;
+      } else if (widget.onRecognizedCandidates != null) {
         candidates = await DigitalInkService.instance.recognizeCandidates(
           ink: ink,
           writingWidth: _padSize.width,
@@ -201,7 +231,11 @@ class AnswerInkPadState extends State<AnswerInkPad> {
           mode: widget.recognitionMode,
         );
       }
-      if (!mounted) return;
+      if (!mounted ||
+          request != _request ||
+          revision != _revision ||
+          !widget.enabled)
+        return;
       if (text != null && text.isNotEmpty) {
         widget.onRecognized(text);
         widget.onRecognizedCandidates?.call(candidates);
@@ -214,6 +248,8 @@ class AnswerInkPadState extends State<AnswerInkPad> {
               reason == null
                   ? (widget.recognitionMode == InkRecognitionMode.korean
                         ? '필기를 인식하지 못했어. 낱말을 조금 크게 다시 써 보자.'
+                        : widget.recognitionMode == InkRecognitionMode.letters
+                        ? '필기를 인식하지 못했어요. 글자를 조금 크게 써 주세요.'
                         : '필기를 인식하지 못했어요. 숫자를 조금 크게 다시 써 주세요.')
                   : '필기 모델을 준비하지 못했어요. 인터넷 연결 후 다시 시도해 주세요.',
             ),
@@ -223,7 +259,10 @@ class AnswerInkPadState extends State<AnswerInkPad> {
       }
     } catch (error) {
       debugPrint('AnswerInkPad: recognize failed: $error');
-      if (mounted) {
+      if (mounted &&
+          request == _request &&
+          revision == _revision &&
+          widget.enabled) {
         ScaffoldMessenger.maybeOf(context)?.showSnackBar(
           const SnackBar(
             content: Text('필기 인식을 준비하지 못했어요. 잠시 후 다시 써 주세요.'),
@@ -232,9 +271,17 @@ class AnswerInkPadState extends State<AnswerInkPad> {
         );
       }
     } finally {
-      if (mounted) {
+      if (mounted && request == _request) {
         setState(() => _recognizing = false);
         widget.onInkChanged?.call();
+        if (revision != _revision &&
+            widget.enabled &&
+            widget.autoRecognize &&
+            _current == null &&
+            hasInk &&
+            !(_recognizeDebounce?.isActive ?? false)) {
+          _scheduleRecognize();
+        }
       }
     }
   }

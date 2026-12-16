@@ -17,7 +17,7 @@ class ProjectileLabScene extends StatelessWidget {
   static const standAsset = 'assets/science/eunseol_sd_stand_keyed.webp';
   static const schoolAsset = 'assets/science/projectile_school.webp';
   static const schoolBrokenAsset = 'assets/science/projectile_school_broken.webp';
-  static const skyAsset = 'assets/science/projectile_sky.jpg';
+  static const skyAsset = 'assets/science/projectile_sky.webp';
 
   @override
   Widget build(BuildContext context) {

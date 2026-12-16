@@ -95,7 +95,7 @@ class StagedReadingUnitListScreen extends ConsumerWidget {
         key: ValueKey('staged-reading-unit-list-$fieldId-$stage'),
         padding: const EdgeInsets.fromLTRB(16, 8, 16, 28),
         children: [
-          if (daily.offersDiagnostic) ...[
+          if (fieldId == 'philosophy' && daily.offersDiagnostic) ...[
             StagedReadingNextDiagnosticCard(
               message: daily.studentMessage,
               onTap: () => context.push(
@@ -108,7 +108,8 @@ class StagedReadingUnitListScreen extends ConsumerWidget {
             ),
             const SizedBox(height: 14),
           ],
-          if (daily.kind == StagedReadingDailyKind.allDone) ...[
+          if (fieldId == 'philosophy' &&
+              daily.kind == StagedReadingDailyKind.allDone) ...[
             StagedReadingTrackHandoffCard.toHighSchool(
               onTap: () => context.push(
                 StagedReadingTrackHandoffCard.highSchoolLineagePath(),
@@ -255,7 +256,9 @@ class _TrackReadingMap extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final items = <StagedReadingUnit>[...units, ...exams];
-    final stages = track.stages.toList()..sort();
+    final stages = StagedReadingCatalog.stagesFor(fieldId)
+        .where(track.containsStage)
+        .toList();
 
     return Column(
       key: ValueKey('staged-reading-track-layout-$fieldId-$stage'),
@@ -270,7 +273,7 @@ class _TrackReadingMap extends StatelessWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
-                  if (daily.offersDiagnostic) ...[
+                  if (fieldId == 'philosophy' && daily.offersDiagnostic) ...[
                     StagedReadingNextDiagnosticCard(
                       message: daily.studentMessage,
                       onTap: () => context.push(
@@ -283,7 +286,8 @@ class _TrackReadingMap extends StatelessWidget {
                     ),
                     const SizedBox(height: 8),
                   ],
-                  if (daily.kind == StagedReadingDailyKind.allDone) ...[
+                  if (fieldId == 'philosophy' &&
+              daily.kind == StagedReadingDailyKind.allDone) ...[
                     StagedReadingTrackHandoffCard.toHighSchool(
                       onTap: () => context.push(
                         StagedReadingTrackHandoffCard.highSchoolLineagePath(),
@@ -402,6 +406,7 @@ class _TrackReadingMap extends StatelessWidget {
                           key: ValueKey('staged-reading-track-zone-$stage'),
                           stage: stage,
                           unitCount: units.length,
+                          fieldLabel: StagedReadingField.byId(fieldId)?.labelKo ?? fieldId,
                         ),
                       ),
                       if (items.isEmpty)
@@ -456,10 +461,12 @@ class _ElementaryZoneBanner extends StatelessWidget {
     super.key,
     required this.stage,
     required this.unitCount,
+    required this.fieldLabel,
   });
 
   final int stage;
   final int unitCount;
+  final String fieldLabel;
 
   @override
   Widget build(BuildContext context) {
@@ -490,7 +497,7 @@ class _ElementaryZoneBanner extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  '철학 · $stage단계',
+                  '$fieldLabel · $stage단계',
                   style: const TextStyle(
                     color: SocialStudyChrome.ink,
                     fontWeight: FontWeight.w900,

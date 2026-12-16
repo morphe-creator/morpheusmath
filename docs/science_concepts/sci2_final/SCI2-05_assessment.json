@@ -1,0 +1,404 @@
+{
+  "unit": "SCI2-05",
+  "status": "2~5차 개정 후보 / JSON·TXT 정적 검증, 앱 호환 별도 확인",
+  "ox": [
+    {
+      "id": "SCI2-05-OX-01",
+      "statement": "금속이 묽은 비산화성 산에서 수소 기체를 내는지 판단할 때, 금속과 수소의 반응성 순서를 참고할 수 있다.",
+      "answer": "O",
+      "explanation": "수소보다 반응성이 큰 금속은 산의 수소 이온을 환원해 수소 기체를 만들 수 있어요. 다만 산화 피막이 있으면 반응이 느려질 수 있어요."
+    },
+    {
+      "id": "SCI2-05-OX-02",
+      "statement": "Zn판을 Cu²⁺ 용액에 넣으면 구리가 석출될 수 있다.",
+      "answer": "O",
+      "explanation": "Zn이 산화되고 Cu²⁺가 환원된다."
+    },
+    {
+      "id": "SCI2-05-OX-03",
+      "statement": "알루미늄의 산화 피막은 금속의 반응성을 없앤다.",
+      "answer": "X",
+      "explanation": "표면 반응 속도를 제한하지만 산화되기 쉬운 경향 자체를 없애지 않는다."
+    },
+    {
+      "id": "SCI2-05-OX-04",
+      "statement": "묽은 비산화성 산에서 구리는 일반적으로 수소를 발생시킨다.",
+      "answer": "X",
+      "explanation": "Cu는 H보다 반응성 순서에서 뒤에 있다."
+    },
+    {
+      "id": "SCI2-05-OX-05",
+      "statement": "Fe²⁺가 전자 하나를 잃으면 Fe³⁺가 된다.",
+      "answer": "O",
+      "explanation": "양전하가 하나 증가한다."
+    },
+    {
+      "id": "SCI2-05-OX-06",
+      "statement": "Al 원자 두 개가 산화되어 Al³⁺가 되면 전자 세 개를 내놓는다.",
+      "answer": "X",
+      "explanation": "각각 세 개씩 총 여섯 개를 내놓는다."
+    }
+  ],
+  "questions": [
+    {
+      "id": "SCI2-05-D01",
+      "kind": "자료해석",
+      "stimulus": null,
+      "question": "가상 실험: X판+Y²⁺에서 Y 석출, Y판+Z²⁺에서 Z 석출. 같은 조건에서 산화 경향 순서는?",
+      "options": [
+        {
+          "text": "X > Y > Z",
+          "feedback": "맞아요. 치환을 일으키는 금속이 상대보다 산화되기 쉽다."
+        },
+        {
+          "text": "X > Z > Y",
+          "feedback": "Y가 Z보다 산화되기 쉽다."
+        },
+        {
+          "text": "Y > X > Z",
+          "feedback": "X가 Y보다 산화되기 쉽다."
+        },
+        {
+          "text": "Z > Y > X",
+          "feedback": "Z는 Y에 의해 치환된다."
+        },
+        {
+          "text": "Z > X > Y",
+          "feedback": "Z는 가장 뒤에 온다."
+        }
+      ],
+      "answer_index": 1,
+      "explanation": "치환을 일으키는 금속이 상대보다 산화되기 쉽다."
+    },
+    {
+      "id": "SCI2-05-D02",
+      "kind": "자료해석",
+      "stimulus": null,
+      "question": "2Al + 3Cu²⁺ → 2Al³⁺ + 3Cu에서 Cu²⁺ 9N개가 모두 반응했다. Al³⁺ 생성 수는?",
+      "options": [
+        {
+          "text": "3N개",
+          "feedback": "9N을 3으로 나눈 뒤 2를 곱해야 한다."
+        },
+        {
+          "text": "6N개",
+          "feedback": "맞아요. 계수비 2:3이므로 9N×2/3=6N이다."
+        },
+        {
+          "text": "9N개",
+          "feedback": "계수비가 1:1이 아니다."
+        },
+        {
+          "text": "12N개",
+          "feedback": "2:3의 비를 거꾸로 적용하지 않는다."
+        },
+        {
+          "text": "18N개",
+          "feedback": "전자 수와 생성 이온 수는 다르다."
+        }
+      ],
+      "answer_index": 2,
+      "explanation": "계수비 2:3이므로 9N×2/3=6N이다."
+    },
+    {
+      "id": "SCI2-05-P1-01",
+      "kind": "실전문제 세트 1",
+      "stimulus": null,
+      "question": "제시된 반응성 순서 Mg > Zn > H > Cu > Ag에서 가장 산화되기 쉬운 금속은?",
+      "options": [
+        {
+          "text": "Mg",
+          "feedback": "맞아요. Mg가 가장 앞에 있으며 H는 금속이 아니다."
+        },
+        {
+          "text": "Zn",
+          "feedback": "Zn은 Mg보다 뒤이다."
+        },
+        {
+          "text": "Cu",
+          "feedback": "Cu는 H보다 뒤이다."
+        },
+        {
+          "text": "Ag",
+          "feedback": "Ag는 가장 뒤이다."
+        },
+        {
+          "text": "H",
+          "feedback": "H는 금속이 아니다."
+        }
+      ],
+      "answer_index": 1,
+      "explanation": "Mg가 가장 앞에 있으며 H는 금속이 아니다."
+    },
+    {
+      "id": "SCI2-05-P1-02",
+      "kind": "실전문제 세트 1",
+      "stimulus": null,
+      "question": "Zn판과 Cu²⁺의 반응에서 용액으로 들어가는 새 금속 이온은?",
+      "options": [
+        {
+          "text": "Cu²⁺",
+          "feedback": "Cu²⁺는 감소한다."
+        },
+        {
+          "text": "Zn²⁺",
+          "feedback": "맞아요. Zn이 전자를 잃어 Zn²⁺가 된다."
+        },
+        {
+          "text": "Ag⁺",
+          "feedback": "은은 반응에 없다."
+        },
+        {
+          "text": "Mg²⁺",
+          "feedback": "마그네슘은 반응에 없다."
+        },
+        {
+          "text": "Al³⁺",
+          "feedback": "알루미늄은 반응에 없다."
+        }
+      ],
+      "answer_index": 2,
+      "explanation": "Zn이 전자를 잃어 Zn²⁺가 된다."
+    },
+    {
+      "id": "SCI2-05-P1-03",
+      "kind": "실전문제 세트 1",
+      "stimulus": null,
+      "question": "Mg + 2H⁺ → Mg²⁺ + H₂에서 기체 생성물은?",
+      "options": [
+        {
+          "text": "O₂",
+          "feedback": "산소가 생성되는 식이 아니다."
+        },
+        {
+          "text": "CO₂",
+          "feedback": "탄소가 반응물에 없다."
+        },
+        {
+          "text": "H₂",
+          "feedback": "맞아요. 수소 이온이 환원되어 수소 기체가 된다."
+        },
+        {
+          "text": "N₂",
+          "feedback": "질소가 반응물에 없다."
+        },
+        {
+          "text": "Cl₂",
+          "feedback": "염소 기체가 생성되지 않는다."
+        }
+      ],
+      "answer_index": 3,
+      "explanation": "수소 이온이 환원되어 수소 기체가 된다."
+    },
+    {
+      "id": "SCI2-05-P1-04",
+      "kind": "실전문제 세트 1",
+      "stimulus": null,
+      "question": "알루미늄 표면의 산화 피막이 하는 역할은?",
+      "options": [
+        {
+          "text": "금속 원자핵 분해",
+          "feedback": "원자핵은 변하지 않는다."
+        },
+        {
+          "text": "금속 전하의 소멸",
+          "feedback": "전하는 소멸하지 않는다."
+        },
+        {
+          "text": "수소 이온의 생성",
+          "feedback": "피막은 수소 이온 생성이 목적이 아니다."
+        },
+        {
+          "text": "내부 금속 보호",
+          "feedback": "맞아요. 치밀한 막이 내부 금속과 반응물의 접촉을 제한한다."
+        },
+        {
+          "text": "금속 질량의 소멸",
+          "feedback": "질량이 소멸하지 않는다."
+        }
+      ],
+      "answer_index": 4,
+      "explanation": "치밀한 막이 내부 금속과 반응물의 접촉을 제한한다."
+    },
+    {
+      "id": "SCI2-05-P1-05",
+      "kind": "실전문제 세트 1",
+      "stimulus": null,
+      "question": "Zn + 2Ag⁺ → Zn²⁺ + 2Ag에서 Ag⁺ 10N개가 반응하면 Zn 원자 몇 개가 반응하는가?",
+      "options": [
+        {
+          "text": "2N개",
+          "feedback": "계수 2는 Ag⁺와 Zn의 비이다."
+        },
+        {
+          "text": "10N개",
+          "feedback": "1:1이 아니라 2:1이다."
+        },
+        {
+          "text": "15N개",
+          "feedback": "반응한 은 이온보다 Zn 수가 적다."
+        },
+        {
+          "text": "20N개",
+          "feedback": "비를 반대로 적용했다."
+        },
+        {
+          "text": "5N개",
+          "feedback": "맞아요. Ag⁺ 두 개당 Zn 원자 한 개이다."
+        }
+      ],
+      "answer_index": 5,
+      "explanation": "Ag⁺ 두 개당 Zn 원자 한 개이다."
+    },
+    {
+      "id": "SCI2-05-P2-01",
+      "kind": "실전문제 세트 2",
+      "stimulus": null,
+      "question": "일반적인 조건에서 Cu판을 Zn²⁺ 수용액에 넣었다. 예상되는 결과는?",
+      "options": [
+        {
+          "text": "Zn 석출이 어렵다.",
+          "feedback": "맞아요. Cu는 Zn보다 산화되기 어려워 Zn²⁺의 환원이 어렵다."
+        },
+        {
+          "text": "Zn 석출이 빠르다.",
+          "feedback": "Cu는 Zn보다 뒤에 있다."
+        },
+        {
+          "text": "Cu²⁺가 계속 감소한다.",
+          "feedback": "처음 Cu²⁺를 넣지 않았다."
+        },
+        {
+          "text": "Zn²⁺가 모두 사라진다.",
+          "feedback": "Zn²⁺ 환원이 일반적으로 어렵다."
+        },
+        {
+          "text": "Cu가 Zn으로 바뀐다.",
+          "feedback": "원소 자체가 바뀌지 않는다."
+        }
+      ],
+      "answer_index": 1,
+      "explanation": "Cu는 Zn보다 산화되기 어려워 Zn²⁺의 환원이 어렵다."
+    },
+    {
+      "id": "SCI2-05-P2-02",
+      "kind": "실전문제 세트 2",
+      "stimulus": null,
+      "question": "Al의 반응을 비교할 때 표면 상태를 통제하는 이유는?",
+      "options": [
+        {
+          "text": "원자 번호를 바꾸기 위해",
+          "feedback": "원자 번호는 고정이다."
+        },
+        {
+          "text": "피막의 영향을 줄이기 위해",
+          "feedback": "맞아요. 산화 피막은 관찰되는 반응 속도에 영향을 준다."
+        },
+        {
+          "text": "양성자 수를 맞추기 위해",
+          "feedback": "양성자 수는 바뀌지 않는다."
+        },
+        {
+          "text": "용액 색을 맞추기 위해",
+          "feedback": "색 통제가 핵심이 아니다."
+        },
+        {
+          "text": "금속 종류를 바꾸기 위해",
+          "feedback": "금속 종류는 독립적으로 비교한다."
+        }
+      ],
+      "answer_index": 2,
+      "explanation": "산화 피막은 관찰되는 반응 속도에 영향을 준다."
+    },
+    {
+      "id": "SCI2-05-P2-03",
+      "kind": "실전문제 세트 2",
+      "stimulus": null,
+      "question": "Fe³⁺ + e⁻ → Fe²⁺에서 일어나는 변화는?",
+      "options": [
+        {
+          "text": "산화",
+          "feedback": "전자 획득은 환원이다."
+        },
+        {
+          "text": "중화",
+          "feedback": "산·염기 중화가 아니다."
+        },
+        {
+          "text": "환원",
+          "feedback": "맞아요. 전자를 받는 변화이다."
+        },
+        {
+          "text": "승화",
+          "feedback": "고체에서 기체로 변하지 않는다."
+        },
+        {
+          "text": "응결",
+          "feedback": "기체에서 액체로 변하지 않는다."
+        }
+      ],
+      "answer_index": 3,
+      "explanation": "전자를 받는 변화이다."
+    },
+    {
+      "id": "SCI2-05-P2-04",
+      "kind": "실전문제 세트 2",
+      "stimulus": null,
+      "question": "Zn + 2Ag⁺ → Zn²⁺ + 2Ag에서 Ag⁺ 6N개가 반응할 때 반응에 참여한 용액 속 금속 이온 수의 순변화는?",
+      "options": [
+        {
+          "text": "6N개 감소",
+          "feedback": "생성된 Zn²⁺를 포함해야 한다."
+        },
+        {
+          "text": "3N개 증가",
+          "feedback": "새 이온은 생기지만 감소량이 더 크다."
+        },
+        {
+          "text": "6N개 증가",
+          "feedback": "6N은 사라지는 Ag⁺ 수이다."
+        },
+        {
+          "text": "3N개 감소",
+          "feedback": "맞아요. 6N개가 사라지고 Zn²⁺ 3N개가 생긴다."
+        },
+        {
+          "text": "변화 없음",
+          "feedback": "계수 때문에 전체 금속 이온 수가 달라진다."
+        }
+      ],
+      "answer_index": 4,
+      "explanation": "6N개가 사라지고 Zn²⁺ 3N개가 생긴다."
+    },
+    {
+      "id": "SCI2-05-P2-05",
+      "kind": "실전문제 세트 2",
+      "stimulus": null,
+      "question": "2Al + 3Cu²⁺ → 2Al³⁺ + 3Cu에서 반응식 한 묶음의 이동 전자 수는?",
+      "options": [
+        {
+          "text": "2개",
+          "feedback": "Al 원자 수이다."
+        },
+        {
+          "text": "3개",
+          "feedback": "Al 한 개의 방출 전자 수이다."
+        },
+        {
+          "text": "5개",
+          "feedback": "계수를 더하면 안 된다."
+        },
+        {
+          "text": "9개",
+          "feedback": "Cu²⁺ 한 개당 전자 두 개이다."
+        },
+        {
+          "text": "6개",
+          "feedback": "맞아요. Al 두 개가 각각 3개씩 잃는다."
+        }
+      ],
+      "answer_index": 5,
+      "explanation": "Al 두 개가 각각 3개씩 잃는다."
+    }
+  ]
+}

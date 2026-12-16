@@ -29,6 +29,8 @@ class SciencePracticeBook extends StatelessWidget {
     this.onShowResult,
     this.favorite = false,
     this.onToggleFavorite,
+    this.revealAnswers = true,
+    this.choicesInSecondPane = false,
   });
 
   final String title;
@@ -50,6 +52,8 @@ class SciencePracticeBook extends StatelessWidget {
   final VoidCallback? onShowResult;
   final bool favorite;
   final VoidCallback? onToggleFavorite;
+  final bool revealAnswers;
+  final bool choicesInSecondPane;
 
   @override
   Widget build(BuildContext context) {
@@ -120,11 +124,13 @@ class SciencePracticeBook extends StatelessWidget {
                   itemIndex: itemIndex,
                   selected: selected,
                   answered: answered,
+                  revealAnswers: revealAnswers,
                   onSelect: onSelect,
+                  includeChoices: !choicesInSecondPane,
                 );
                 final tutor = ScienceAnswerTutor(
                   itemIndex: itemIndex,
-                  answered: answered,
+                  answered: answered && revealAnswers,
                   correct: selected == item.correctIndex,
                   correctChoice: correctChoice,
                   why: item.why,
@@ -136,13 +142,77 @@ class SciencePracticeBook extends StatelessWidget {
                   materials: item.materials,
                   wrongReasons: scienceWrongReasonsOf(item),
                 );
+                final picked = selected;
+                final reasons = item.wrongReasons;
+                final ownReason =
+                    picked != null &&
+                        picked != item.correctIndex &&
+                        reasons != null &&
+                        picked < reasons.length
+                    ? reasons[picked]
+                    : null;
+                final answerPane = choicesInSecondPane
+                    ? ScienceTopScroll(
+                        key: const ValueKey('reviewed-exam-choice-pane'),
+                        resetKey: '${item.id}#$itemIndex',
+                        builder: (context, controller) => SingleChildScrollView(
+                          controller: controller,
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.stretch,
+                            children: [
+                              Text(
+                                '보기',
+                                style: AppTypography.chalkLabel(context),
+                              ),
+                              const SizedBox(height: 8),
+                              _ChoiceList(
+                                item: item,
+                                selected: selected,
+                                answered: answered,
+                                revealAnswers: revealAnswers,
+                                onSelect: onSelect,
+                              ),
+                              if (answered && revealAnswers) ...[
+                                const SizedBox(height: 12),
+                                Text(
+                                  '정답: $correctChoice',
+                                  key: const ValueKey(
+                                    'reviewed-practice-answer',
+                                  ),
+                                  style: AppTypography.chalkLabel(context),
+                                ),
+                                if (ownReason != null &&
+                                    ownReason.trim().isNotEmpty)
+                                  Text(
+                                    ownReason,
+                                    key: const ValueKey(
+                                      'reviewed-practice-wrong-reason',
+                                    ),
+                                    style: const TextStyle(
+                                      color: Colors.white,
+                                      height: 1.45,
+                                    ),
+                                  ),
+                                Text(
+                                  item.why,
+                                  style: const TextStyle(
+                                    color: Colors.white,
+                                    height: 1.45,
+                                  ),
+                                ),
+                              ],
+                            ],
+                          ),
+                        ),
+                      )
+                    : tutor;
                 if (sideBySide) {
                   return Row(
                     crossAxisAlignment: CrossAxisAlignment.stretch,
                     children: [
                       Expanded(flex: 3, child: question),
                       SizedBox(width: scaledSpacing(context, 8)),
-                      Expanded(flex: 2, child: tutor),
+                      Expanded(flex: 2, child: answerPane),
                     ],
                   );
                 }
@@ -150,7 +220,7 @@ class SciencePracticeBook extends StatelessWidget {
                   children: [
                     Expanded(flex: 3, child: question),
                     SizedBox(height: scaledSpacing(context, 6)),
-                    Expanded(flex: 2, child: tutor),
+                    Expanded(flex: 2, child: answerPane),
                   ],
                 );
               },
@@ -214,18 +284,23 @@ class _QuestionPane extends StatelessWidget {
     required this.itemIndex,
     required this.selected,
     required this.answered,
+    required this.revealAnswers,
     required this.onSelect,
+    required this.includeChoices,
   });
 
+  final bool includeChoices;
   final SciencePredictItem item;
   final int itemIndex;
   final int? selected;
   final bool answered;
+  final bool revealAnswers;
   final ValueChanged<int> onSelect;
 
   @override
   Widget build(BuildContext context) {
-    final showCircle = answered && selected == item.correctIndex;
+    final showCircle =
+        answered && revealAnswers && selected == item.correctIndex;
     return Stack(
       children: [
         // 다음 문제로 넘어가면 스크롤이 맨 위로 돌아온다(문항 id·문항 번호가 바뀔 때).
@@ -247,7 +322,11 @@ class _QuestionPane extends StatelessWidget {
                 ),
                 for (final (tableIndex, table) in item.tables.indexed)
                   ScienceChalkTable(
-                    key: ValueKey(tableIndex == 0 ? 'science-question-table' : 'science-question-table-$tableIndex'),
+                    key: ValueKey(
+                      tableIndex == 0
+                          ? 'science-question-table'
+                          : 'science-question-table-$tableIndex',
+                    ),
                     table: table,
                   ),
                 if (item.imageAsset != null || item.sceneAsset != null) ...[
@@ -257,13 +336,16 @@ class _QuestionPane extends StatelessWidget {
                     height: 200,
                   ),
                 ],
-                SizedBox(height: scaledSpacing(context, 10)),
-                _ChoiceList(
-                  item: item,
-                  selected: selected,
-                  answered: answered,
-                  onSelect: onSelect,
-                ),
+                if (includeChoices) ...[
+                  SizedBox(height: scaledSpacing(context, 10)),
+                  _ChoiceList(
+                    item: item,
+                    selected: selected,
+                    answered: answered,
+                    revealAnswers: revealAnswers,
+                    onSelect: onSelect,
+                  ),
+                ],
               ],
             ),
           ),
@@ -284,12 +366,14 @@ class _ChoiceList extends StatelessWidget {
     required this.item,
     required this.selected,
     required this.answered,
+    required this.revealAnswers,
     required this.onSelect,
   });
 
   final SciencePredictItem item;
   final int? selected;
   final bool answered;
+  final bool revealAnswers;
   final ValueChanged<int> onSelect;
 
   bool get _grid {
@@ -303,7 +387,7 @@ class _ChoiceList extends StatelessWidget {
       index: i,
       text: item.choices[i],
       selected: selected == i,
-      answered: answered,
+      answered: answered && revealAnswers,
       correct: i == item.correctIndex,
       onTap: answered ? null : () => onSelect(i),
       compact: _grid,

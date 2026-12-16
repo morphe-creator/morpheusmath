@@ -58,7 +58,7 @@ void _dashed(Canvas canvas, Offset a, Offset b, Paint p, {double dash = 8, doubl
 Widget? elemUpperFigure(ElemFigure f) => switch (f) {
       ElemFractionFigure() => _FractionView(f),
       ElemPolyFigure() => _paint(360, 270, _PolyPainter(f)),
-      ElemLinesFigure() => _paint(380, f.kind == 'foot' ? 280 : 200, _LinesPainter(f)),
+      ElemLinesFigure() => _paint(380, (f.kind == 'foot' || f.kind == 'intersect') ? 280 : 200, _LinesPainter(f)),
       ElemAngleFigure() => _paint(320, 260, _AnglePainter(f)),
       ElemCircleFigure() => _paint(300, 300, _CirclePainter(f)),
       ElemBarGraphFigure() => _paint(math.max(300, 90.0 * f.values.length + 80), 300, _BarGraphPainter(f)),
@@ -253,6 +253,20 @@ class _LinesPainter extends CustomPainter {
       case 'parallel':
         canvas.drawLine(Offset(30, y - 40), Offset(s.width - 30, y - 40), p);
         canvas.drawLine(Offset(30, y + 40), Offset(s.width - 30, y + 40), p);
+        return;
+      case 'intersect':
+        // 한 점에서 만나는 두 직선. labels 4개는 시계 방향
+        // 왼위(a) · 오른위(b) · 오른아래(c) · 왼아래(d) — a와 c, b와 d가 맞꼭지각.
+        // 각의 크기나 보조선은 그리지 않는다.
+        final c = Offset(s.width / 2, s.height / 2);
+        final dx = s.width * 0.42;
+        final dy = s.height * 0.32;
+        canvas.drawLine(Offset(c.dx - dx, c.dy - dy), Offset(c.dx + dx, c.dy + dy), p);
+        canvas.drawLine(Offset(c.dx + dx, c.dy - dy), Offset(c.dx - dx, c.dy + dy), p);
+        const iOffs = [Offset(-38, -20), Offset(32, -20), Offset(32, 24), Offset(-38, 24)];
+        for (var i = 0; i < f.labels.length && i < 4; i++) {
+          _text(canvas, f.labels[i], c + iOffs[i], size: 19, color: _red);
+        }
         return;
       case 'transversal':
         // 평행한 두 직선과 그것을 가로지르는 직선. labels 8개는 위 교점의 왼위·오른위·왼아래·오른아래,

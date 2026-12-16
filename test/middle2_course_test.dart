@@ -9,6 +9,7 @@ import 'package:morpheusmath/features/math_training/elementary/domain/elem_cours
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_speech.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_math_text.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/mid_lab_entry_screen.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_lab_grade_picker.dart';
 
 import 'elementary_upper_kit.dart';
 
@@ -212,7 +213,7 @@ void main() {
   test('중2 과정 구조: grade 8, 중2-… ID, 초등·중1 ID와 겹치지 않음', () {
     final course = ElemCourses.forGrade(8)!;
     expect(course.grade, 8);
-    expect(ElemCourses.middleGrades, [7, 8]);
+    expect(ElemCourses.middleGrades, [7, 8, 9]);
     expect(elemCourseTitle(8), '중2 수학');
     expect(course.units.map((u) => u.id), ['m2-rational', 'm2-expr', 'm2-ineq', 'm2-system', 'm2-linfn', 'm2-fneq', 'm2-triangle', 'm2-quad', 'm2-similar', 'm2-pyth', 'm2-prob']);
     const codes = {
@@ -387,12 +388,12 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
-  testWidgets('중등 수학학습소 입구: 중1·중2가 열리고 중3은 준비 중', (tester) async {
+  testWidgets('중등 수학학습소 입구: 중1·중2·중3이 열린다', (tester) async {
     await setLandscape(tester);
     await tester.pumpWidget(elemTestApp(const MidLabEntryScreen(enableSound: false)));
     await tester.pumpAndSettle();
-    final m3 = tester.widget<FilledButton>(find.byKey(const ValueKey('mid-lab-grade-3')));
-    expect(m3.onPressed, isNull);
+    final m3 = tester.widget<ElemLabGradeCard>(find.byKey(const ValueKey('mid-lab-grade-3')));
+    expect(m3.onPressed, isNotNull);
     await tester.tap(find.byKey(const ValueKey('mid-lab-grade-2')));
     await tester.pumpAndSettle();
     expect(find.textContaining('중2 수학'), findsWidgets);

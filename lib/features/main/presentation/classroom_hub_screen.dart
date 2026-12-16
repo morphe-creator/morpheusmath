@@ -13,14 +13,20 @@ import 'package:morpheusmath/core/theme/app_typography.dart';
 import 'package:morpheusmath/features/main/data/classroom_lobby.dart';
 import 'package:morpheusmath/features/main/data/classroom_teachers.dart';
 import 'package:morpheusmath/features/main/presentation/main_hub_screen.dart';
+import 'package:morpheusmath/features/main/presentation/widgets/classroom_door_chooser.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/hub_tap_object.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/lobby_star_claim.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/school_nameplate.dart';
+import 'package:morpheusmath/features/main/presentation/widgets/subject_lab_entry_screen.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/problem_studio_launch_dialog.dart';
 import 'package:morpheusmath/features/korean/presentation/korean_passage_studio_launch_dialog.dart';
+import 'package:morpheusmath/features/korean/elementary_v2/elem_ko_lab_entry_screen.dart';
+import 'package:morpheusmath/features/korean/presentation/korean_vocabulary_tree_screen.dart';
 import 'package:morpheusmath/features/math_diagnostic/presentation/math_auto_recommend_lobby_card.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_lab_entry_screen.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/mid_lab_entry_screen.dart';
+import 'package:morpheusmath/features/science/elementary/presentation/elem_science_lab_entry_screen.dart';
+import 'package:morpheusmath/features/social/elementary/presentation/elem_social_course_screen.dart';
 import 'package:morpheusmath/features/study_plan/data/steady_plan_courses.dart';
 import 'package:morpheusmath/features/study_plan/presentation/steady_plan_lobby_card.dart';
 import 'package:morpheusmath/features/nonfiction/data/nonfiction_labels.dart';
@@ -187,11 +193,131 @@ class _ClassroomHubScreenState extends State<ClassroomHubScreen>
     );
   }
 
+  /// 고르는 창이 열린 칸은 문 열림 연출(0.7초) 없이 바로 창을 띄운다.
+  Future<void> _openChooserAction(Future<void> Function() open) async {
+    if (_announcing || _leaving) return;
+    setState(() => _announcing = true);
+    try {
+      await open();
+    } finally {
+      if (mounted && _announcing) setState(() => _announcing = false);
+    }
+  }
+
+  Future<void> _openElementaryKoreanChooser() async {
+    final pick = await ClassroomDoorChooser.show<_ElemKoreanDoor>(
+      context,
+      title: '초등 국어학습소',
+      subtitle: '오늘은 무엇을 공부할까요?',
+      options: const [
+        ClassroomDoorOption(
+          key: ValueKey('korean-door-elem-main'),
+          value: _ElemKoreanDoor.main,
+          label: '메인 학습',
+          caption: '초1~6 국어 코스',
+          icon: Icons.auto_stories_outlined,
+        ),
+        ClassroomDoorOption(
+          key: ValueKey('korean-door-elem-reading'),
+          value: _ElemKoreanDoor.reading,
+          label: '초등 독해',
+          caption: '단계별 비문학 읽기',
+          icon: Icons.menu_book_outlined,
+        ),
+        ClassroomDoorOption(
+          key: ValueKey('korean-door-elem-vocab'),
+          value: _ElemKoreanDoor.vocabulary,
+          label: '초등 어휘',
+          caption: '3·4학년 · 고학년 낱말',
+          icon: Icons.translate_rounded,
+        ),
+      ],
+    );
+    if (pick == null || !mounted) return;
+    switch (pick) {
+      case _ElemKoreanDoor.main:
+        await Navigator.of(context).push(
+          MaterialPageRoute<void>(builder: (_) => const ElemKoLabEntryScreen()),
+        );
+      case _ElemKoreanDoor.reading:
+        context.go(
+          StagedReadingRoutes.trainingOf(track: StagedReadingTrack.elementary),
+        );
+      case _ElemKoreanDoor.vocabulary:
+        context.go(KoreanVocabularyScope.elementary.location);
+    }
+  }
+
+  Future<void> _openNonfictionTrainingChooser() async {
+    final pick = await ClassroomDoorChooser.show<_NonfictionDoor>(
+      context,
+      title: '비문학 훈련소',
+      subtitle: '학년을 골라 주세요. 하던 곳부터 이어져요.',
+      options: const [
+        ClassroomDoorOption(
+          key: ValueKey('korean-door-nonfiction-elementary'),
+          value: _NonfictionDoor.elementary,
+          label: '초등',
+          caption: '초등 독해 훈련',
+          icon: Icons.menu_book_outlined,
+        ),
+        ClassroomDoorOption(
+          key: ValueKey('korean-door-nonfiction-middle'),
+          value: _NonfictionDoor.middle,
+          label: '중등',
+          caption: '중등 독해 훈련',
+          icon: Icons.auto_stories_outlined,
+        ),
+        ClassroomDoorOption(
+          key: ValueKey('korean-door-nonfiction-high'),
+          value: _NonfictionDoor.high,
+          label: '고등',
+          caption: NonfictionLabels.highSchoolTraining,
+          icon: Icons.account_tree_outlined,
+        ),
+      ],
+    );
+    if (pick == null || !mounted) return;
+    switch (pick) {
+      case _NonfictionDoor.elementary:
+        context.go(
+          StagedReadingRoutes.trainingOf(track: StagedReadingTrack.elementary),
+        );
+      case _NonfictionDoor.middle:
+        context.go(
+          StagedReadingRoutes.trainingOf(track: StagedReadingTrack.middle),
+        );
+      case _NonfictionDoor.high:
+        context.go(AppRoutes.nonfictionLineage);
+    }
+  }
+
+  List<_BoardAction> _subjectEntryActions(
+    SubjectLabKind kind,
+    List<_BoardAction> existing,
+  ) {
+    return [
+      ...existing,
+      _BoardAction(
+        label: '중고등 ${kind.label}학습소',
+        icon: Icons.school_outlined,
+        onPressed: () async {
+          await Navigator.of(context).push(
+            MaterialPageRoute<void>(
+              builder: (_) => SubjectLabEntryScreen(kind: kind),
+            ),
+          );
+        },
+      ),
+    ];
+  }
+
+
   @override
   Widget build(BuildContext context) {
     final content = contentSizeOf(context);
 
-    final destinations = switch (widget.subject) {
+    final existingDestinations = switch (widget.subject) {
       ClassroomSubject.math => [
         _BoardAction(
           label: '초등 학습소',
@@ -205,7 +331,7 @@ class _ClassroomHubScreenState extends State<ClassroomHubScreen>
           },
         ),
         _BoardAction(
-          label: '연산학습소',
+          label: '구 연산학습소',
           icon: Icons.calculate_outlined,
           onPressed: () async {
             context.go(AppRoutes.mathTraining);
@@ -240,7 +366,7 @@ class _ClassroomHubScreenState extends State<ClassroomHubScreen>
           },
         ),
         _BoardAction(
-          label: '중등 수학학습소',
+          label: '중고등 수학학습소',
           icon: Icons.school_outlined,
           onPressed: () async {
             await Navigator.of(context).push(
@@ -283,10 +409,14 @@ class _ClassroomHubScreenState extends State<ClassroomHubScreen>
       ],
       ClassroomSubject.science => [
         _BoardAction(
-          label: '과학학습소',
-          icon: Icons.menu_book_outlined,
+          label: '초등 과학학습소',
+          icon: Icons.auto_stories_outlined,
           onPressed: () async {
-            context.go(AppRoutes.scienceTraining);
+            await Navigator.of(context).push(
+              MaterialPageRoute<void>(
+                builder: (_) => const ElemScienceLabEntryScreen(),
+              ),
+            );
           },
         ),
         _BoardAction(
@@ -299,30 +429,23 @@ class _ClassroomHubScreenState extends State<ClassroomHubScreen>
       ],
       ClassroomSubject.korean => [
         _BoardAction(
-          label: '초등독해 훈련소',
+          label: '초등 국어학습소',
+          icon: Icons.auto_stories_outlined,
+          opensChooser: true,
+          onPressed: _openElementaryKoreanChooser,
+        ),
+        _BoardAction(
+          label: '비문학 훈련소',
           icon: Icons.menu_book_outlined,
-          onPressed: () async {
-            context.go(
-              StagedReadingRoutes.trainingOf(
-                track: StagedReadingTrack.elementary,
-              ),
-            );
-          },
+          opensChooser: true,
+          onPressed: _openNonfictionTrainingChooser,
         ),
         _BoardAction(
           label: '어휘훈련소',
           icon: Icons.translate_rounded,
           onPressed: () async {
-            context.go(AppRoutes.koreanVocabulary);
-          },
-        ),
-        _BoardAction(
-          label: '중등독해 훈련소',
-          icon: Icons.auto_stories_outlined,
-          onPressed: () async {
-            context.go(
-              StagedReadingRoutes.trainingOf(track: StagedReadingTrack.middle),
-            );
+            // 중·고등 어휘만 보인다. 초3~6 어휘는 「초등 국어학습소 → 초등 어휘」에서 연다.
+            context.go(KoreanVocabularyScope.secondary.location);
           },
         ),
         _BoardAction(
@@ -330,13 +453,6 @@ class _ClassroomHubScreenState extends State<ClassroomHubScreen>
           icon: Icons.menu_book_outlined,
           onPressed: () async {
             context.go(AppRoutes.koreanGrammar);
-          },
-        ),
-        _BoardAction(
-          label: NonfictionLabels.highSchoolTraining,
-          icon: Icons.account_tree_outlined,
-          onPressed: () async {
-            context.go(AppRoutes.nonfictionLineage);
           },
         ),
         _BoardAction(
@@ -365,14 +481,26 @@ class _ClassroomHubScreenState extends State<ClassroomHubScreen>
       ],
       ClassroomSubject.social => [
         _BoardAction(
-          label: '고등 통합사회',
-          icon: Icons.public_outlined,
+          label: '초등 사회학습소',
+          icon: Icons.map_outlined,
           onPressed: () async {
-            context.go(AppRoutes.socialIntegrated);
+            await Navigator.of(context).push(
+              MaterialPageRoute<void>(
+                builder: (_) => const ElemSocialCourseScreen(),
+              ),
+            );
           },
         ),
       ],
     };
+
+    final destinations = switch (widget.subject) {
+      ClassroomSubject.science => _subjectEntryActions(SubjectLabKind.science, existingDestinations),
+      ClassroomSubject.social => _subjectEntryActions(SubjectLabKind.social, existingDestinations),
+      _ => existingDestinations,
+    };
+
+
 
     final plateW = (content.width * 0.26).clamp(176.0, 248.0) * 0.7;
     final recommendationW = (plateW * 1.03).clamp(132.0, 184.0);
@@ -429,7 +557,7 @@ class _ClassroomHubScreenState extends State<ClassroomHubScreen>
                   imageSize: ClassroomHubScreen.imageSize,
                 );
                 final board = _mapNormRect(painted, widget.activeBoardNorm);
-                // 국어 칠판은 칸이 여섯 개라, 커버 크롭된 좁은 폰에서도 글자가 화면 안에 남게 보이는 칠판 영역만 쓴다.
+                // 국어 칠판은 칸이 다섯 개(맨 위 초등 국어학습소 + 2×2)라, 커버 크롭된 좁은 폰에서도 글자가 화면 안에 남게 보이는 칠판 영역만 쓴다.
                 var menuRect = board;
                 if (widget.subject == ClassroomSubject.korean) {
                   final visible = Rect.fromLTWH(
@@ -453,8 +581,11 @@ class _ClassroomHubScreenState extends State<ClassroomHubScreen>
                         padding: EdgeInsets.fromLTRB(padL, padT, padR, padB),
                         child: _ChalkBoardMenu(
                           actions: destinations,
+                          featuredFirst: widget.subject == ClassroomSubject.korean && destinations.length >= 5,
                           enabled: !_announcing && !_leaving,
-                          onTap: (action) => _announceThenGo(action.onPressed),
+                          onTap: (action) => action.opensChooser
+                              ? _openChooserAction(action.onPressed)
+                              : _announceThenGo(action.onPressed),
                         ),
                       ),
                     ),
@@ -717,29 +848,40 @@ class _ClassroomNameplate extends StatelessWidget {
   }
 }
 
+enum _ElemKoreanDoor { main, reading, vocabulary }
+
+enum _NonfictionDoor { elementary, middle, high }
+
 class _BoardAction {
   const _BoardAction({
     required this.label,
     required this.icon,
     required this.onPressed,
     this.badge,
+    this.opensChooser = false,
   });
 
   final String label;
   final String? badge;
+
+  /// true면 문 열림 연출 없이 바로 고르는 창을 띄운다.
+  final bool opensChooser;
   final IconData icon;
   final Future<void> Function() onPressed;
 }
 
 /// Lays lesson lines on the wide chalkboard: 1 centered, 2 stacked, 3 as 2+1, 4 as 2×2, 5 as 2×2 plus a full-width last row.
+/// [featuredFirst]가 켜지고 칸이 5개 이상이면 첫 칸을 가로 전체로 두고, 나머지는 기존 격자(국어는 초등 국어학습소 + 2×2)로 둔다.
 class _ChalkBoardMenu extends StatelessWidget {
   const _ChalkBoardMenu({
     required this.actions,
     required this.enabled,
     required this.onTap,
+    this.featuredFirst = false,
   });
 
   final List<_BoardAction> actions;
+  final bool featuredFirst;
   final bool enabled;
   final ValueChanged<_BoardAction> onTap;
 
@@ -747,29 +889,49 @@ class _ChalkBoardMenu extends StatelessWidget {
   Widget build(BuildContext context) {
     return LayoutBuilder(
       builder: (context, constraints) {
-        final n = actions.length;
-        if (n == 0) return const SizedBox.shrink();
+        final raw = actions;
+        final lead = featuredFirst && raw.length >= 5 ? raw.first : null;
+        final gridActions = lead == null ? raw : raw.sublist(1);
+        final n = gridActions.length;
+        if (raw.isEmpty) return const SizedBox.shrink();
 
         // 역사 2칸은 위·아래(학습소 → 연표)
         final cols = n <= 2 ? 1 : 2;
-        final rows = (n + cols - 1) ~/ cols;
+        final rows = n == 0 ? 0 : (n + cols - 1) ~/ cols;
         final gapX = math.max(8.0, constraints.maxWidth * 0.03);
         final gapY = math.max(6.0, constraints.maxHeight * 0.07);
         final cellW = cols == 1
             ? constraints.maxWidth
             : (constraints.maxWidth - gapX * (cols - 1)) / cols;
-        final rawCellH = (constraints.maxHeight - gapY * (rows - 1)) / rows;
+        final totalRows = rows + (lead != null ? 1 : 0);
+        final rawCellH = totalRows == 0
+            ? constraints.maxHeight
+            : (constraints.maxHeight - gapY * (totalRows - 1)) / totalRows;
         final lineH = math.min(rawCellH, 76.0);
         final iconSize = (lineH * 0.42).clamp(14.0, 26.0);
         final fontSize = (lineH * 0.36).clamp(13.0, 22.0);
 
         Widget cell(int i) {
           return _ChalkLessonLine(
-            action: actions[i],
+            action: gridActions[i],
             iconSize: iconSize,
             fontSize: fontSize,
             enabled: enabled,
-            onTap: () => onTap(actions[i]),
+            onTap: () => onTap(gridActions[i]),
+          );
+        }
+
+        Widget featuredLine(_BoardAction action) {
+          return SizedBox(
+            height: lineH,
+            width: double.infinity,
+            child: _ChalkLessonLine(
+              action: action,
+              iconSize: iconSize,
+              fontSize: fontSize,
+              enabled: enabled,
+              onTap: () => onTap(action),
+            ),
           );
         }
 
@@ -792,7 +954,7 @@ class _ChalkBoardMenu extends StatelessWidget {
           final take = math.min(cols, n - i);
           if (rowIndex > 0) rowWidgets.add(SizedBox(height: gapY));
           if (take < cols && n >= 5) {
-            // 마지막 한 칸은 칠판 가로를 다 써서, '중등 수학학습소'처럼 긴 이름도 글자 크기를 유지한다.
+            // 마지막 한 칸은 칠판 가로를 다 써서, '중고등 수학학습소'처럼 긴 이름도 글자 크기를 유지한다.
             rowWidgets.add(SizedBox(height: lineH, width: double.infinity, child: cell(i)));
           } else if (take < cols) {
             rowWidgets.add(
@@ -823,6 +985,10 @@ class _ChalkBoardMenu extends StatelessWidget {
           }
           i += take;
           rowIndex++;
+        }
+
+        if (lead != null) {
+          rowWidgets.insertAll(0, [featuredLine(lead), SizedBox(height: gapY)]);
         }
 
         return Center(

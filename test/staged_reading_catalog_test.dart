@@ -9,11 +9,25 @@ import 'package:morpheusmath/features/staged_reading/data/staged_reading_routes.
 void main() {
   group('StagedReadingCatalog philosophy', () {
     test('단원·평가·문항 수가 맞다', () {
-      expect(StagedReadingCatalog.fields, [StagedReadingField.philosophy]);
-      expect(StagedReadingCatalog.unitCount, 84);
+      expect(StagedReadingCatalog.fields, [
+        StagedReadingField.philosophy,
+        StagedReadingField.science,
+        StagedReadingField.people,
+        StagedReadingField.arts,
+        StagedReadingField.socialScience,
+      ]);
+      expect(StagedReadingCatalog.unitCount, 97);
       expect(StagedReadingCatalog.examCount, 14);
-      expect(StagedReadingCatalog.questionCount, 692);
-      expect(StagedReadingCatalog.stagesFor('philosophy'), [1, 2, 3, 4, 5, 6, 7]);
+      expect(StagedReadingCatalog.questionCount, 757);
+      expect(StagedReadingCatalog.stagesFor('philosophy'), [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+      ]);
     });
 
     test('단계마다 단원 12개와 통합 평가 2개가 있다', () {
@@ -27,20 +41,21 @@ void main() {
         7: 116,
       };
       for (var stage = 1; stage <= 7; stage++) {
-        final units =
-            StagedReadingCatalog.regularUnits('philosophy', stage);
+        final units = StagedReadingCatalog.regularUnits('philosophy', stage);
         final exams = StagedReadingCatalog.exams('philosophy', stage);
         expect(units.length, 12, reason: '$stage단계 단원');
         expect(exams.length, 2, reason: '$stage단계 평가');
-        final questions = [...units, ...exams]
-            .fold<int>(0, (sum, unit) => sum + unit.questions.length);
+        final questions = [
+          ...units,
+          ...exams,
+        ].fold<int>(0, (sum, unit) => sum + unit.questions.length);
         expect(questions, expectedQuestions[stage], reason: '$stage단계 문항');
       }
     });
 
     test('모든 문항이 사지선다이고 정답 인덱스가 살아 있다', () {
       var answers = <int, int>{0: 0, 1: 0, 2: 0, 3: 0};
-      for (final unit in StagedReadingCatalog.allUnits) {
+      for (final unit in StagedReadingCatalog.unitsFor(field: 'philosophy')) {
         expect(unit.field, 'philosophy');
         expect(unit.fieldLabelKo, '철학');
         expect(unit.id, startsWith('SR-philosophy-'));
@@ -80,10 +95,7 @@ void main() {
     test('진도 키와 경로에 분야가 들어간다', () {
       const unitId = 'SR-philosophy-S1-01';
       expect(
-        StagedReadingProgress.chapterKey(
-          field: 'philosophy',
-          unitId: unitId,
-        ),
+        StagedReadingProgress.chapterKey(field: 'philosophy', unitId: unitId),
         'philosophy|$unitId',
       );
       expect(
@@ -101,26 +113,17 @@ void main() {
     });
 
     test('학년과 권장 단계가 맞다', () {
-      expect(
-        StagedReadingGrade.recommendedStages(LearnerGradeChoice.e1),
-        {1},
-      );
-      expect(
-        StagedReadingGrade.recommendedStages(LearnerGradeChoice.e4),
-        {2, 3},
-      );
-      expect(
-        StagedReadingGrade.recommendedStages(LearnerGradeChoice.e6),
-        {4, 5},
-      );
-      expect(
-        StagedReadingGrade.recommendedStages(LearnerGradeChoice.m1),
-        {6},
-      );
-      expect(
-        StagedReadingGrade.recommendedStages(LearnerGradeChoice.m3),
-        {7},
-      );
+      expect(StagedReadingGrade.recommendedStages(LearnerGradeChoice.e1), {1});
+      expect(StagedReadingGrade.recommendedStages(LearnerGradeChoice.e4), {
+        2,
+        3,
+      });
+      expect(StagedReadingGrade.recommendedStages(LearnerGradeChoice.e6), {
+        4,
+        5,
+      });
+      expect(StagedReadingGrade.recommendedStages(LearnerGradeChoice.m1), {6});
+      expect(StagedReadingGrade.recommendedStages(LearnerGradeChoice.m3), {7});
       expect(
         StagedReadingGrade.recommendedStages(LearnerGradeChoice.h1),
         isEmpty,

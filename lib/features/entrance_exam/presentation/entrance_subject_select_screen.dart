@@ -5,6 +5,7 @@ import 'package:morpheusmath/features/entrance_exam/data/entrance_exam_repositor
 import 'package:morpheusmath/features/entrance_exam/data/entrance_exam_retake_store.dart';
 import 'package:morpheusmath/features/entrance_exam/domain/entrance_exam_models.dart';
 import 'package:morpheusmath/features/entrance_exam/domain/entrance_history_selection.dart';
+import 'package:morpheusmath/features/entrance_exam/domain/entrance_revised_course.dart';
 import 'package:morpheusmath/features/entrance_exam/presentation/entrance_exam_placeholder_screen.dart';
 import 'package:morpheusmath/features/entrance_exam/presentation/entrance_math_exam_screen.dart';
 import 'package:morpheusmath/features/entrance_exam/presentation/entrance_math_result_screen.dart';
@@ -22,8 +23,8 @@ class EntranceSubjectSelectScreen extends ConsumerStatefulWidget {
   const EntranceSubjectSelectScreen({super.key});
 
   static Route<void> route() => MaterialPageRoute<void>(
-        builder: (_) => const EntranceSubjectSelectScreen(),
-      );
+    builder: (_) => const EntranceSubjectSelectScreen(),
+  );
 
   @override
   ConsumerState<EntranceSubjectSelectScreen> createState() =>
@@ -43,7 +44,10 @@ class _EntranceSubjectSelectScreenState
     _grade = ref.read(learnerGradeRepositoryProvider).load();
   }
 
-  EntranceSubject? _effectiveSelection(EntranceBand band, EntranceExamState st) {
+  EntranceSubject? _effectiveSelection(
+    EntranceBand band,
+    EntranceExamState st,
+  ) {
     final picked = _selected;
     if (picked != null && picked.isAvailableFor(band)) return picked;
     for (final s in EntranceSubject.values) {
@@ -54,7 +58,9 @@ class _EntranceSubjectSelectScreenState
 
   Future<void> _pickGrade() async {
     await Navigator.of(context).push(
-      MaterialPageRoute<void>(builder: (_) => const LearnerGradeSettingsScreen()),
+      MaterialPageRoute<void>(
+        builder: (_) => const LearnerGradeSettingsScreen(),
+      ),
     );
     if (!mounted) return;
     setState(() => _grade = ref.read(learnerGradeRepositoryProvider).load());
@@ -98,9 +104,7 @@ class _EntranceSubjectSelectScreenState
                     enabled: !used.contains(s),
                     contentPadding: EdgeInsets.zero,
                     title: Text(s.labelKo),
-                    subtitle: Text(
-                      used.contains(s) ? '다시 보기 사용함' : '다시 보기 가능',
-                    ),
+                    subtitle: Text(used.contains(s) ? '다시 보기 사용함' : '다시 보기 가능'),
                     onTap: used.contains(s)
                         ? null
                         : () {
@@ -163,9 +167,7 @@ class _EntranceSubjectSelectScreenState
     if (!mounted) return;
     if (!ok) {
       ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(
-          content: Text('이 과목은 이미 다시 보기를 썼거나, 지금은 다시 볼 수 없어요.'),
-        ),
+        const SnackBar(content: Text('이 과목은 이미 다시 보기를 썼거나, 지금은 다시 볼 수 없어요.')),
       );
       return;
     }
@@ -182,10 +184,8 @@ class _EntranceSubjectSelectScreenState
       if (status.isCompleted && status.result != null) {
         Navigator.of(context).push(
           MaterialPageRoute<void>(
-            builder: (_) => EntranceMathResultScreen(
-              result: status.result!,
-              grade: grade,
-            ),
+            builder: (_) =>
+                EntranceMathResultScreen(result: status.result!, grade: grade),
           ),
         );
         return;
@@ -199,7 +199,9 @@ class _EntranceSubjectSelectScreenState
     }
     if (subject == EntranceSubject.korean ||
         subject == EntranceSubject.english ||
-        subject == EntranceSubject.history) {
+        subject == EntranceSubject.history ||
+        subject == EntranceSubject.science ||
+        subject == EntranceSubject.social) {
       if (status.isCompleted && status.result != null) {
         Navigator.of(context).push(
           MaterialPageRoute<void>(
@@ -234,8 +236,70 @@ class _EntranceSubjectSelectScreenState
     );
   }
 
+  Future<void> _pickRevisedCourse(LearnerGradeChoice grade) async {
+    final course = await showDialog<EntranceRevisedCourse>(
+      context: context,
+      builder: (dialog) => AlertDialog(
+        title: const Text('공부한 과목 고르기'),
+        content: SizedBox(
+          width: 420,
+          child: ListView(
+            shrinkWrap: true,
+            children: [
+              const Text(
+                '학교에서 배우거나 이미 공부한 과목만 골라요. 공통 진단·매일 학습 기록에는 반영하지 않아요.',
+              ),
+              for (final subject in [
+                EntranceSubject.social,
+                EntranceSubject.science,
+              ]) ...[
+                const SizedBox(height: 12),
+                Text(
+                  '고등 ${subject.labelKo} 선택 과목',
+                  style: const TextStyle(fontWeight: FontWeight.w800),
+                ),
+                for (final course in entranceRevisedCourses.where(
+                  (c) => c.subject == subject,
+                ))
+                  ListTile(
+                    contentPadding: EdgeInsets.zero,
+                    title: Text(course.label),
+                    onTap: () => Navigator.of(dialog).pop(course),
+                  ),
+              ],
+            ],
+          ),
+        ),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.of(dialog).pop(),
+            child: const Text('닫기'),
+          ),
+        ],
+      ),
+    );
+    if (course == null || !mounted) return;
+    final spec = entranceSpecFor(course.subject, EntranceBand.high)!;
+    await Navigator.of(context).push<void>(
+      MaterialPageRoute<void>(
+        builder: (_) => EntranceSubjectExamScreen(
+          subject: course.subject,
+          grade: grade,
+          spec: spec,
+          revisedCourse: course,
+        ),
+      ),
+    );
+  }
 
   String _subtitle(EntranceSubject subject, EntranceBand band) {
+    if (band == EntranceBand.middle && subject == EntranceSubject.science) {
+      final first = _grade == LearnerGradeChoice.m1;
+      return first ? '중1 과학 · 7단원' : '해당 학년 과학 · 8단원';
+    }
+    if (_grade == LearnerGradeChoice.m1 && subject == EntranceSubject.social) {
+      return '사회① · 10단원';
+    }
     if (subject == EntranceSubject.history) {
       final grade = _grade;
       if (grade != null) {
@@ -287,16 +351,17 @@ class _EntranceSubjectSelectScreenState
     }
 
     final selected = _effectiveSelection(band, state);
-    final selectedSpec =
-        selected == null ? null : entranceSpecFor(selected, band);
+    final selectedSpec = selected == null
+        ? null
+        : entranceSpecFor(selected, band);
     final selectedStatus = selected == null ? null : state.statusOf(selected);
     final startLabel = selected == null
         ? '모두 마쳤어요'
         : selectedStatus!.isCompleted
-            ? '${selected.labelKo} 결과 보기'
-            : selectedStatus.isInProgress
-                ? '${selected.labelKo} 이어 풀기 ▸'
-                : '${selected.labelKo} 시작하기 ▸';
+        ? '${selected.labelKo} 결과 보기'
+        : selectedStatus.isInProgress
+        ? '${selected.labelKo} 이어 풀기 ▸'
+        : '${selected.labelKo} 시작하기 ▸';
     final retakeTargets = [
       for (final s in EntranceSubject.values)
         if (s.isAvailableFor(band) && state.statusOf(s).isCompleted) s,
@@ -319,7 +384,11 @@ class _EntranceSubjectSelectScreenState
               onPressed: selected == null || selectedSpec == null
                   ? null
                   : () => _start(selected, selectedSpec),
-              child: Text(startLabel, maxLines: 1, overflow: TextOverflow.ellipsis),
+              child: Text(
+                startLabel,
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+              ),
             ),
           ),
         ],
@@ -327,9 +396,7 @@ class _EntranceSubjectSelectScreenState
       body: ListView(
         padding: const EdgeInsets.fromLTRB(20, 8, 20, 16),
         children: [
-          const _HorongBubble(
-            text: '어느 과목부터 볼래?\n하나 끝내면 그 과목 매일 학습을 열어 줄게.',
-          ),
+          const _HorongBubble(text: '어느 과목부터 볼래?\n하나 끝내면 그 과목 매일 학습을 열어 줄게.'),
           const SizedBox(height: 14),
           MathDiagnosticPaperCard(
             child: Column(
@@ -348,7 +415,10 @@ class _EntranceSubjectSelectScreenState
                 const Text(
                   '— 창가의 부엉이 호롱 출제 · 한 과목씩 진단 —',
                   textAlign: TextAlign.center,
-                  style: TextStyle(color: SocialStudyChrome.inkSoft, fontSize: 12),
+                  style: TextStyle(
+                    color: SocialStudyChrome.inkSoft,
+                    fontSize: 12,
+                  ),
                 ),
                 const SizedBox(height: 12),
                 Row(
@@ -409,6 +479,27 @@ class _EntranceSubjectSelectScreenState
               ],
             ),
           ),
+          if (band == EntranceBand.high) ...[
+            const SizedBox(height: 12),
+            MathDiagnosticPaperCard(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  const Text(
+                    '고등 선택 과목 진단',
+                    style: TextStyle(fontWeight: FontWeight.w900),
+                  ),
+                  const SizedBox(height: 4),
+                  const Text('공통 과학·사회와 별개로, 공부한 과목을 하나씩 확인해요.'),
+                  OutlinedButton(
+                    key: const ValueKey('entrance-pick-revised-course'),
+                    onPressed: () => _pickRevisedCourse(_grade!),
+                    child: const Text('선택 과목 고르기'),
+                  ),
+                ],
+              ),
+            ),
+          ],
           if (retakeTargets.isNotEmpty) ...[
             const SizedBox(height: 12),
             OutlinedButton(
@@ -481,12 +572,13 @@ class _SubjectCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final soon = subject.isComingSoon;
+    final soon = subject.isComingSoonFor(band);
     final spec = entranceSpecFor(subject, band);
-    final title =
-        subject.isOptional ? '${subject.labelKo} (선택)' : subject.labelKo;
+    final title = subject.isOptional
+        ? '${subject.labelKo} (선택)'
+        : subject.labelKo;
     final chip = soon
-        ? '준비 중'
+        ? '초3부터'
         : switch (status.kind) {
             EntranceStatusKind.notStarted => '진단 전',
             EntranceStatusKind.inProgress => '이어 풀기',
@@ -495,10 +587,10 @@ class _SubjectCard extends StatelessWidget {
     final footer = soon
         ? ''
         : status.isCompleted
-            ? '${status.result!.score}점 · ${status.result!.verdict.labelKo}'
-            : status.isInProgress && spec != null
-                ? '${status.progress!.nextIndex + 1}/${spec.questionCount}번부터'
-                : spec?.summaryKo ?? '';
+        ? '${status.result!.score}점 · ${status.result!.verdict.labelKo}'
+        : status.isInProgress && spec != null
+        ? '${status.progress!.nextIndex + 1}/${spec.questionCount}번부터'
+        : spec?.summaryKo ?? '';
     final ink = soon ? SocialStudyChrome.line : SocialStudyChrome.ink;
 
     return Material(
@@ -513,11 +605,13 @@ class _SubjectCard extends StatelessWidget {
             color: selected
                 ? const Color(0xFFE8EEF8)
                 : soon
-                    ? Colors.transparent
-                    : SocialStudyChrome.paperCard,
+                ? Colors.transparent
+                : SocialStudyChrome.paperCard,
             borderRadius: BorderRadius.circular(12),
             border: Border.all(
-              color: selected ? KoreanChildDialog.titleColor : SocialStudyChrome.line,
+              color: selected
+                  ? KoreanChildDialog.titleColor
+                  : SocialStudyChrome.line,
               width: selected ? 2 : 1,
             ),
           ),
@@ -539,19 +633,25 @@ class _SubjectCard extends StatelessWidget {
                     ),
                   ),
                   Container(
-                    padding:
-                        const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: 6,
+                      vertical: 2,
+                    ),
                     decoration: BoxDecoration(
                       borderRadius: BorderRadius.circular(6),
                       border: Border.all(
-                        color: soon ? SocialStudyChrome.line : const Color(0xFFB0703A),
+                        color: soon
+                            ? SocialStudyChrome.line
+                            : const Color(0xFFB0703A),
                       ),
                     ),
                     child: Text(
                       chip,
                       style: TextStyle(
                         fontSize: 11,
-                        color: soon ? SocialStudyChrome.line : const Color(0xFF8A4F1E),
+                        color: soon
+                            ? SocialStudyChrome.line
+                            : const Color(0xFF8A4F1E),
                         fontWeight: FontWeight.w700,
                       ),
                     ),
@@ -564,7 +664,9 @@ class _SubjectCard extends StatelessWidget {
                 maxLines: 1,
                 overflow: TextOverflow.ellipsis,
                 style: TextStyle(
-                  color: soon ? SocialStudyChrome.line : SocialStudyChrome.inkSoft,
+                  color: soon
+                      ? SocialStudyChrome.line
+                      : SocialStudyChrome.inkSoft,
                   fontSize: 12,
                 ),
               ),

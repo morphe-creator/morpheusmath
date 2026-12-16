@@ -8,7 +8,6 @@ library;
 import 'package:flutter/material.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_ink.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_scratch_pad.dart';
-import 'package:morpheusmath/features/math_training/elementary/presentation/elem_tap_feedback.dart';
 import 'package:morpheusmath/features/science/presentation/mech_energy/ey_chrome.dart';
 
 class ElemInkPages extends ChangeNotifier {
@@ -108,55 +107,60 @@ class ElemPagedScratchPadState extends State<ElemPagedScratchPad> {
     super.dispose();
   }
 
-  ButtonStyle _pageStyle({bool active = false}) =>
-      elemInkToolStyle(active: active).copyWith(
-        padding: const WidgetStatePropertyAll(
-          EdgeInsets.symmetric(horizontal: 6, vertical: 4),
-        ),
-        minimumSize: const WidgetStatePropertyAll(Size(32, 32)),
-      );
-
   Widget _pageControls(ElemInkPages p) {
-    return Row(
+    Widget button(
+      String key,
+      String label,
+      IconData icon,
+      VoidCallback? action,
+    ) => IconButton(
+      key: ValueKey(key),
+      tooltip: label,
+      constraints: const BoxConstraints.tightFor(width: 30, height: 36),
+      padding: EdgeInsets.zero,
+      color: EyChrome.ink,
+      onPressed: action,
+      icon: Icon(icon, size: 18),
+    );
+    return Wrap(
       key: const ValueKey('elem-pad-pages'),
-      mainAxisSize: MainAxisSize.min,
+      crossAxisAlignment: WrapCrossAlignment.center,
       children: [
-        ElemTapScale(
-          child: TextButton(
-            key: const ValueKey('elem-pad-prev'),
-            style: _pageStyle(),
-            onPressed: widget.enabled && p.hasPrev ? p.prev : null,
-            child: const Text('‹'),
-          ),
+        button(
+          'elem-pad-prev',
+          '이전 쪽',
+          Icons.chevron_left,
+          widget.enabled && p.hasPrev ? p.prev : null,
         ),
-        Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 4),
-          child: Text(
-            '${p.index + 1} / ${p.count}쪽',
-            key: const ValueKey('elem-pad-page-label'),
-            style: const TextStyle(
-              color: EyChrome.ink,
-              fontSize: 14,
-              fontWeight: FontWeight.w900,
+        SizedBox(
+          width: 52,
+          height: 36,
+          child: Center(
+            child: FittedBox(
+              fit: BoxFit.scaleDown,
+              child: Text(
+                '${p.index + 1} / ${p.count}쪽',
+                key: const ValueKey('elem-pad-page-label'),
+                style: const TextStyle(
+                  color: EyChrome.ink,
+                  fontSize: 14,
+                  fontWeight: FontWeight.w900,
+                ),
+              ),
             ),
           ),
         ),
-        ElemTapScale(
-          child: TextButton(
-            key: const ValueKey('elem-pad-next'),
-            style: _pageStyle(),
-            onPressed: widget.enabled && p.hasNext ? p.next : null,
-            child: const Text('›'),
-          ),
+        button(
+          'elem-pad-next',
+          '다음 쪽',
+          Icons.chevron_right,
+          widget.enabled && p.hasNext ? p.next : null,
         ),
-        const SizedBox(width: 4),
-        ElemTapScale(
-          child: TextButton(
-            key: const ValueKey('elem-pad-add'),
-            style: _pageStyle(active: true),
-            onPressed: widget.enabled && p.canAdd ? p.addPage : null,
-            child: const Text('＋ 쪽'),
-          ),
+        button(
+          'elem-pad-add',
+          '쪽 추가',
+          Icons.add_rounded,
+          widget.enabled && p.canAdd ? p.addPage : null,
         ),
       ],
     );

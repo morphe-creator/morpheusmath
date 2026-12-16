@@ -340,6 +340,8 @@
   "fontSize": "字体大小",
   "settingsBackgroundMusic": "背景音乐",
   "settingsSoundEffects": "音效（对/错）",
+  "settingsBackgroundMusicVolume": "背景音乐音量",
+  "settingsSoundEffectsVolume": "音效音量",
   "settingsGeminiNotConfigured": "Gemini：未配置",
   "settingsGeminiConfigured": "Gemini：...{suffix}",
   "@settingsGeminiConfigured": {

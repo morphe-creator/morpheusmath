@@ -11,6 +11,7 @@ library;
 import 'dart:math';
 
 import 'package:flutter/material.dart';
+import 'package:morpheusmath/core/services/study_wrong_note.dart';
 import 'package:morpheusmath/core/widgets/study_template/study_template.dart';
 import 'package:morpheusmath/features/social/middle/domain/mid_social_models.dart' show MidSocHorongMood;
 import 'package:morpheusmath/features/social/middle/presentation/mid_soc_horong_face.dart';
@@ -224,6 +225,7 @@ class MidSocQuizScreen extends StatefulWidget {
     this.concept,
     this.seed,
     this.initialCount,
+    this.wrongNoteSubject,
   });
 
   final String title;
@@ -242,6 +244,7 @@ class MidSocQuizScreen extends StatefulWidget {
 
   /// 시험용: 팝업 없이 바로 이 수로 시작.
   final int? initialCount;
+  final String? wrongNoteSubject;
 
   @override
   State<MidSocQuizScreen> createState() => _MidSocQuizScreenState();
@@ -352,12 +355,39 @@ class _MidSocQuizScreenState extends State<MidSocQuizScreen> {
   MidSocQuizQ get _q => _set[_i];
 
   void _check() {
+    if (_checked || (_q.type == MidSocQuizType.short ? _text.text.trim().isEmpty : _pick == null)) return;
     final ok = _q.isRight(pick: _pick, text: _text.text);
+    if (!ok && widget.wrongNoteSubject != null) _recordWrong(widget.wrongNoteSubject!, _q);
     setState(() {
       _checked = true;
       _showHint = false;
       if (ok) _right++;
     });
+  }
+
+  Future<void> _recordWrong(String subject, MidSocQuizQ q) async {
+    try {
+      final unit = widget.unitId;
+      final title = widget.title;
+      final store = await StudyWrongNoteStore.open();
+      await store.wrong(subject, {
+        'id': '$unit|${q.id}',
+        'unit': title,
+        'prompt': [q.question, for (final (i, a) in q.abc.indexed) '${'ㄱㄴㄷㄹㅁ'[i]}. ${a.text}'].join('\n'),
+        'options': q.shownChoices,
+        'answer': q.type == MidSocQuizType.short ? q.accept.first : q.answer,
+        'alt': q.accept,
+        'explanation': q.explain,
+        if (q.source case final source?) 'midSocialSource': {
+          'kind': source.kind, 'title': source.title,
+          'body': source.body, 'figure': source.figure,
+        },
+      });
+    } catch (_) {
+      if (mounted) ScaffoldMessenger.maybeOf(context)?.showSnackBar(
+        const SnackBar(content: Text('오답 기록을 저장하지 못했어요.')),
+      );
+    }
   }
 
   void _next() {

@@ -11,8 +11,10 @@ import 'package:morpheusmath/core/services/iap_service.dart';
 import 'package:morpheusmath/core/layout/responsive_layout.dart';
 import 'package:morpheusmath/core/router/app_router.dart';
 import 'package:morpheusmath/core/widgets/cosmic_dialog_shell.dart';
+import 'package:morpheusmath/features/horong_orb/data/horong_orb_wallet.dart';
 import 'package:morpheusmath/features/math_training/data/gamification_repository.dart';
 import 'package:morpheusmath/features/shop/data/kiosk_clerk_lines.dart';
+import 'package:morpheusmath/features/shop/data/shop_ad_orb_quota.dart';
 import 'package:morpheusmath/features/shop/data/shop_catalog.dart';
 import 'package:morpheusmath/features/shop/data/shop_service.dart';
 import 'package:morpheusmath/features/shop/domain/star_pack.dart';
@@ -610,6 +612,69 @@ class _ShopScreenState extends ConsumerState<ShopScreen> {
     );
   }
 
+  Future<void> _watchOrbAd() async {
+    if (_busy) return;
+    final l10n = AppLocalizations.of(context)!;
+    final wallet = ref.read(horongOrbControllerProvider);
+    if (ShopAdOrbQuota.isExhausted(wallet)) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(content: Text(ShopAdOrbQuota.exhaustedMessage)),
+      );
+      return;
+    }
+    if (!await NetworkCheck.ensureOnlineOrNotify(context)) return;
+    if (!mounted) return;
+    setState(() {
+      _busy = true;
+      _busyMessage = '광고 불러오는 중…';
+    });
+    final result = await ref.read(shopServiceProvider).watchRewardedAdForOrb(
+      wallet: wallet,
+      grant: ref.read(horongOrbControllerProvider.notifier).earn,
+    );
+    if (!mounted) return;
+    setState(() {
+      _busy = false;
+      _busyMessage = null;
+      if (result.success) {
+        _setClerk(KioskClerkMood.afterOrbAd);
+      }
+    });
+    if (!result.success) {
+      final msg = switch (result.reason) {
+        AdRewardFailure.dailyLimitReached => ShopAdOrbQuota.exhaustedMessage,
+        AdRewardFailure.dismissedWithoutReward => l10n.shopAdDismissed,
+        AdRewardFailure.adFailed => l10n.shopAdLoadFailed,
+        AdRewardFailure.notSupported => l10n.shopAdNotSupported,
+        null => l10n.shopAdLoadFailed,
+      };
+      ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(msg)));
+      return;
+    }
+    final left = result.remaining;
+    final note = left > 0
+        ? '오늘 $left/${ShopAdOrbQuota.dailyLimit} 남음'
+        : ShopAdOrbQuota.exhaustedMessage;
+    await showDialog<void>(
+      context: context,
+      builder: (ctx) => CosmicDialogShell(
+        title: '호롱의 구슬 +${result.orbsGranted}개',
+        accentColor: _adAccent,
+        actions: [
+          FilledButton(
+            onPressed: () => Navigator.pop(ctx),
+            style: CosmicDialogShell.primaryButtonStyle(_adAccent),
+            child: const Text('확인'),
+          ),
+        ],
+        child: Text(
+          '광고를 보고 호롱의 구슬 ${result.orbsGranted}개를 받았어요.\n$note',
+          style: const TextStyle(color: _adRowText, height: 1.45),
+        ),
+      ),
+    );
+  }
+
   bool _isLandscape(BuildContext context) =>
       MediaQuery.orientationOf(context) == Orientation.landscape;
 
@@ -628,9 +693,12 @@ class _ShopScreenState extends ConsumerState<ShopScreen> {
     ref.watch(googleAccountProvider);
     final shop = ref.watch(shopServiceProvider);
     final g = ref.watch(gamificationRepositoryProvider);
+    final orbWallet = ref.watch(horongOrbControllerProvider);
     final landscape = _isLandscape(context);
     final account = shop.googleAccount;
     final adSubtitle = '한 편당 만능 ${ShopCatalog.adRewardStars}개';
+    final orbAdSubtitle = ShopAdOrbQuota.subtitle(orbWallet);
+    final orbAdEnabled = !ShopAdOrbQuota.isExhausted(orbWallet);
     final canExchange = _exAmount > 0 && g.redStars >= _exAmount;
 
     final panel = ShopDisplayPanel(
@@ -643,6 +711,9 @@ class _ShopScreenState extends ConsumerState<ShopScreen> {
       onBuyPack: _purchase,
       onWatchAd: _watchAd,
       adSubtitle: adSubtitle,
+      onWatchOrbAd: _watchOrbAd,
+      orbAdSubtitle: orbAdSubtitle,
+      orbAdEnabled: orbAdEnabled,
       exchangeTarget: _exTarget,
       exchangeAmount: _exAmount,
       onExchangeTarget: (k) => setState(() => _exTarget = k),

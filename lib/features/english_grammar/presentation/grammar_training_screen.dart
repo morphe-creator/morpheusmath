@@ -1,6 +1,8 @@
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
+import 'package:morpheusmath/core/constants/star_economy.dart';
+import 'package:morpheusmath/core/widgets/star_shortage_sheet.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:morpheusmath/core/widgets/pannable_map_viewport.dart';
@@ -396,7 +398,7 @@ class _GrammarTrainingScreenState extends ConsumerState<GrammarTrainingScreen>
     if (store.ownsEnglishTree(tab)) {
       if (mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
-          SnackBar(content: Text('${tab.labelKo} 트리 이용권을 이용 중입니다.')),
+          SnackBar(content: Text('${tab.labelKo} 학습 자유이용권을 이용 중입니다.')),
         );
       }
       return;
@@ -404,10 +406,11 @@ class _GrammarTrainingScreenState extends ConsumerState<GrammarTrainingScreen>
     // await 뒤에 화면이 닫혀도 업로드가 되도록 미리 잡아 둔다.
     final sync = ref.read(cloudSyncServiceProvider);
     final red = ref.read(gamificationRepositoryProvider).redStars;
+    var wantsRecharge = false;
     final buy = await showDialog<bool>(
       context: context,
       builder: (ctx) => AlertDialog(
-        title: Text('${tab.labelKo} 트리 이용권'),
+        title: Text('${tab.labelKo} 학습 자유이용권'),
         content: Text(
           '만능별 $cost개로 이 트리의 이용권을 엽니다.\n'
           '처음 2개 단원은 무료이며, 이용권을 열면 이 트리의 모든 단원이 순서 없이 열리고 '
@@ -419,6 +422,15 @@ class _GrammarTrainingScreenState extends ConsumerState<GrammarTrainingScreen>
             onPressed: () => Navigator.pop(ctx, false),
             child: const Text('취소'),
           ),
+          if (red < cost)
+            TextButton(
+              key: const ValueKey('grammar-tree-recharge'),
+              onPressed: () {
+                wantsRecharge = true;
+                Navigator.pop(ctx, false);
+              },
+              child: const Text('만능별 충전 · 교환'),
+            ),
           FilledButton(
             onPressed: red >= cost ? () => Navigator.pop(ctx, true) : null,
             child: Text('만능별 $cost개로 열기'),
@@ -426,6 +438,16 @@ class _GrammarTrainingScreenState extends ConsumerState<GrammarTrainingScreen>
         ],
       ),
     );
+    if (wantsRecharge && mounted) {
+      final filled = await showStarShortageSheet(
+        context: context,
+        ref: ref,
+        kind: StarKind.red,
+        needed: cost,
+      );
+      if (filled && mounted) await _buySelectedTree();
+      return;
+    }
     if (buy != true || !mounted) return;
     final ok = await store.purchaseEnglishTree(
       tab,
@@ -436,7 +458,7 @@ class _GrammarTrainingScreenState extends ConsumerState<GrammarTrainingScreen>
     ref.invalidate(gamificationRepositoryProvider);
     ScaffoldMessenger.of(context).showSnackBar(
       SnackBar(
-        content: Text(ok ? '${tab.labelKo} 트리 이용권을 열었습니다.' : '만능별이 부족합니다.'),
+        content: Text(ok ? '${tab.labelKo} 학습 자유이용권을 열었습니다.' : '만능별이 부족합니다.'),
       ),
     );
     if (ok) setState(() {});
@@ -508,7 +530,7 @@ class _GrammarTrainingScreenState extends ConsumerState<GrammarTrainingScreen>
                                 tapTargetSize: MaterialTapTargetSize.shrinkWrap,
                               ),
                               child: Text(
-                                owned ? '이용권 이용 중' : '트리 이용권',
+                                owned ? '이용권 이용 중' : '학습 자유이용권',
                                 style: const TextStyle(
                                   fontSize: 11,
                                   fontWeight: FontWeight.w800,

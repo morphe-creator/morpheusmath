@@ -35,7 +35,7 @@ void main() {
   test('세 채널 목록은 겹치지 않고 앱에 있는 레벨만 쓴다', () {
     final known = {for (final level in allSkillLevels) level.id};
     final seen = <String>{};
-    expect(DuelOnlineBands.foundation, hasLength(26));
+    expect(DuelOnlineBands.foundation, hasLength(24));
     expect(DuelOnlineBands.standard, hasLength(32));
     expect(DuelOnlineBands.advanced, hasLength(25));
     for (final band in DuelOnlineBand.values) {

@@ -1,0 +1,8 @@
+# CM22-10~12 원고 검수
+- 10 [12세포02-05]: 유당의 구성과 락테이스, 세탁 속 전분 및 단백질을 이용 목적과 연결. 학생은 **바뀌는 물질 → 효소가 돕는 반응 → 관찰 효과** 세 칸으로 발표를 구성. 맛과 첨가당을 구분하고, 식품·세탁 제품 제조법이나 효소 조건은 다루지 않음.
+- 11 [12세포03-01]: 외막·내막·기질·막 사이 공간의 구분과 접힌 내막의 이점을 비교. 단면 모형만으로 ATP 합성량을 단정하지 않음. TCA 대부분은 기질, 전자전달계·ATP 합성 효소는 내막.
+- 12 [12세포03-02]: 낮의 저장 당과 밤의 잎 호흡부터 시작하여 해당 → 피루브산 산화 → TCA → 전자전달계/ATP 합성을 연결. 포도당의 탄소와 NADH가 전하는 전자를 분리하고, 말단 전자 수용체인 산소와 CO₂ 방출은 별개로 설명. TCA 탄소 도식에서 바로 그 회차에 들어온 아세틸기의 탄소가 빠져나간다고 표시하지 말 것.
+- 출처: [교육부 고시 과학과 별책 9](https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458), [경기도교육청 과목 안내](https://www.goe.go.kr/resource/old/BBSMSTR_000000030136/BBS_202312050603474391.pdf#page=122), [NIDDK 락테이스의 유당 분해](https://www.niddk.nih.gov/health-information/digestive-diseases/lactose-intolerance/treatment), [OpenStax 해당과정](https://openstax.org/books/biology-2e/pages/7-2-glycolysis), [TCA](https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle), [화학 삼투·산화적 인산화](https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation), [주야간 잎 녹말 연구](https://academic.oup.com/plphys/article/174/4/2199/6117427). 제작 범위는 공식 과목 안내의 효소 활용·구조 기능·세포호흡; 원 문항 전재 없음.
+- 3차시 합계: 개념 확인 12, 평가 48(각 OX 10, 자료해석 2, 실전1 2, 실전2 2), 차시당 독립 자료 3. 실전2는 다른 자료 사용.
+- 그림 기획: 10 유당 하나 → 포도당·갈락토스 각 하나; 11 외막·주름진 내막·기질의 가상 그림; 12 잘린 탄소 이름표·단계 지도. 긴 학습 설명은 오른쪽 대화에 유지.
+- 12 상호작용 스토리보드: (1) 포도당 카드를 터치하면 피루브산 2장, (2) 피루브산을 누르면 CO₂와 아세틸기가 분리, (3) TCA 도식의 아세틸기를 눌러 4탄소 옥살로아세트산과 합류, (4) NADH를 눌러 탄소선과 다른 선으로 전자가 내막에 도착, (5) 옥살로아세트산을 누르면 첫 칸의 4탄소 자리가 재생, (6) 예측 ‘산소는 어느 화살표 끝에서 전자를 받을까?’ 후 ATP 합성으로 전환. 원고 기준이며 아직 인터랙션과 앱 검증 전.

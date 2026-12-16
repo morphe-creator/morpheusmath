@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-labelledby="t d">
+<title id="t">다른 출발, 같은 평형 상수</title><desc id="d">평형 가와 나에서 K를 표시한 두 점은 모두 2에 있다. 가의 평형 농도 A와 B는 0.25와 0.50 M, 나는 0.50과 1.00 M이다.</desc>
+<rect width="800" height="600" rx="20" fill="#F4F8FF"/><rect x="30" y="113" width="740" height="375" rx="15" fill="#FFF"/>
+<text x="400" y="51" text-anchor="middle" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" font-weight="700" fill="#183053">다른 출발, 같은 평형 상수</text>
+<g stroke="#DCE5F1" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" text-anchor="middle" fill="#243B55" paint-order="stroke" stroke-width=".7"><line x1="112.0" y1="135" x2="112.0" y2="425"/><text x="112.0" y="454">가</text><line x1="720.0" y1="135" x2="720.0" y2="425"/><text x="720.0" y="454">나</text><line x1="112" y1="425.0" x2="720" y2="425.0"/><text x="83" y="431.0">0</text><line x1="112" y1="328.3333333333333" x2="720" y2="328.3333333333333"/><text x="83" y="334.3333333333333">1</text><line x1="112" y1="231.66666666666666" x2="720" y2="231.66666666666666"/><text x="83" y="237.66666666666666">2</text><line x1="112" y1="135.0" x2="720" y2="135.0"/><text x="83" y="141.0">3</text></g>
+<path d="M112 135V425H720" stroke="#203854" fill="none" stroke-width="2"/>
+<g font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#203854" text-anchor="middle">
+<text x="400" y="476">평형 표본</text><text x="180" y="101">농도비 [B]/[A]</text>
+<polyline points="112,231.667 720,231.667" stroke="#067F8D" fill="none" stroke-width="5"/><circle cx="112" cy="231.66666666666669" r="6" fill="#067F8D"/><circle cx="720" cy="231.66666666666669" r="6" fill="#067F8D"/><line x1="126" x2="155" y1="516" y2="516" stroke="#067F8D" stroke-width="4"/><text x="165" y="522" text-anchor="start" fill="#203854">같은 온도의 평형</text>
+<text x="400" y="566">비가 같다는 말은 두 농도가 같다는 뜻이 아니에요. 가로선은 비교 안내선이에요.</text></g></svg>

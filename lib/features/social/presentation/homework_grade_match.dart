@@ -50,6 +50,35 @@ abstract final class HomeworkGradeMatch {
       if (picked.isNotEmpty) return (roots: picked, matched: true);
       return (roots: all, matched: false);
     }
+    if (subject == HomeworkSubject.science) {
+      final want = switch (grade) {
+        SchoolGrade.m1 => const ['중1 과학'],
+        SchoolGrade.m2 => const ['중2 과학'],
+        SchoolGrade.m3 => const ['중3 과학'],
+        SchoolGrade.h1 => const ['통합과학1', '통합과학2'],
+        SchoolGrade.h2 || SchoolGrade.h3 => const ['물리학', '화학'],
+        _ => const <String>[],
+      };
+      final roots = subjectRoots
+          .where((r) => want.contains(r.titleKo))
+          .toList();
+      if (roots.isNotEmpty) return (roots: roots, matched: true);
+    }
+    if (subject == HomeworkSubject.social) {
+      final want = switch (grade) {
+        SchoolGrade.m1 ||
+        SchoolGrade.m2 ||
+        SchoolGrade.m3 => const ['중등 사회① · 사회②'],
+        SchoolGrade.h1 => const ['통합사회1', '통합사회2'],
+        SchoolGrade.h2 ||
+        SchoolGrade.h3 => const ['사회와 문화', '경제', '동아시아 역사 기행', '세계사'],
+        _ => const <String>[],
+      };
+      final roots = subjectRoots
+          .where((r) => want.contains(r.titleKo))
+          .toList();
+      if (roots.isNotEmpty) return (roots: roots, matched: true);
+    }
     final band = bandTitle(grade.band);
     final picked = [
       for (final r in subjectRoots)

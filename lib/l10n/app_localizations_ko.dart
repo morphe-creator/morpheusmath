@@ -703,6 +703,12 @@ class AppLocalizationsKo extends AppLocalizations {
   String get settingsSoundEffects => '효과음 (정답/오답)';
 
   @override
+  String get settingsBackgroundMusicVolume => '배경음 크기';
+
+  @override
+  String get settingsSoundEffectsVolume => '효과음 크기';
+
+  @override
   String get settingsGeminiNotConfigured => 'Gemini: 미설정';
 
   @override
@@ -1137,7 +1143,7 @@ class AppLocalizationsKo extends AppLocalizations {
   String get presentedSentence => '제시 문장';
 
   @override
-  String get passageLabelDefault => '지문 (Passage)';
+  String get passageLabelDefault => '지문';
 
   @override
   String correctAnswerNumber(int index) {

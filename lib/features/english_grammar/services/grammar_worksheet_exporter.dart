@@ -2,6 +2,7 @@ import 'dart:io';
 
 import 'package:archive/archive.dart';
 import 'package:flutter/services.dart';
+import 'package:morpheusmath/core/docx/morphe_closing_notice.dart';
 import 'package:morpheusmath/features/english/services/english_docx_builder.dart';
 import 'package:morpheusmath/features/english_grammar/data/grammar_basic_unit1.dart';
 import 'package:morpheusmath/features/english_grammar/data/grammar_manuscripts.dart';
@@ -23,12 +24,9 @@ class GrammarWorksheetExporter {
   /// 새 생성기(학습자료 스타일) 머리말·꼬리말·저작권. 기존 footerText는 그대로 둡니다.
   static const learningHeaderText =
       '모페스쿨 문법학습소 · 모페스쿨에서 작성한 학습 자료';
-  static const learningFooterText =
-      '© 2026 모페스쿨 (MorpheusMath). All rights reserved. 무단 복제·배포 금지';
-  static const learningCopyrightBlock =
-      '이 자료는 모페스쿨(MorpheusMath)에서 작성한 학습 자료입니다.\n'
-      '© 2026 모페스쿨 (MorpheusMath). All rights reserved.\n'
-      '무단 복제·배포·게시·수정을 금지합니다.';
+  static String get learningFooterText => MorpheClosingNotice.copyrightLine();
+  static String learningCopyrightBlock({String? unitTitle}) =>
+      MorpheClosingNotice.englishGrammar(unitTitle: unitTitle).blockText;
 
   static const highlightPattern = r'<<([^>]+)>>';
 
@@ -251,6 +249,9 @@ class GrammarWorksheetExporter {
       }
     }
 
+    doc.writeClosingNotice(
+      MorpheClosingNotice.englishGrammar(unitTitle: title),
+    );
     return doc.toBytes();
   }
 
@@ -423,7 +424,9 @@ class GrammarWorksheetExporter {
     }
 
     doc.blank();
-    doc.copyrightBlock(learningCopyrightBlock);
+    doc.writeClosingNotice(
+      MorpheClosingNotice.englishGrammar(unitTitle: title),
+    );
     return doc.toBytes();
   }
 
@@ -707,6 +710,9 @@ class GrammarWorksheetExporter {
         includeAnswers: includeAnswers,
       );
     }
+    doc.writeClosingNotice(
+      MorpheClosingNotice.englishGrammar(unitTitle: cover.titleKo),
+    );
     return doc.toBytes();
   }
 

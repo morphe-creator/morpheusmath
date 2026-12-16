@@ -18,8 +18,8 @@ const kMidSciHorongFace = 'assets/images/mid_science/common/horong_avatar.webp';
 
 Widget _withHorong(Widget child) => ElemTextScaleDefault(right: kMidSciRightScale, child: ElemHollongFaceScope(asset: kMidSciHorongFace, child: child));
 
-/// 호롱 대사 칸 기본 글자 배율(한 단계 줄임 · t3260u). A− / A+ 로 바꾼 값은 그대로 우선.
-const kMidSciRightScale = 0.85;
+/// 호롱 대사 칸 기본 글자 배율(A− 하한 0.7 · t3377u). A− / A+ 로 바꾼 값은 그대로 우선.
+const kMidSciRightScale = 0.7;
 
 /// 노드 i 의 화면(단원 지도에서 연다).
 Widget mathNodeScreen(UnitSpec u, MathNode n) => switch (n.kind) {

@@ -63,11 +63,31 @@ class ServerAiProxy {
   static ServerAiDiagnostic? _lastDiagnostic;
   static ServerAiDiagnostic? get lastDiagnostic => _lastDiagnostic;
 
+  static bool _openaiToGrokFallbackOccurred = false;
+
+  /// 다단계 분석 시작 전에 호출해, 이전 작업의 폴백 여부를 지웁니다.
+  static void beginFallbackWatch() {
+    _openaiToGrokFallbackOccurred = false;
+  }
+
+  /// 이번 구간에서 GPT→Grok 폴백이 한 번이라도 있었으면 true를 반환하고 표시를 지웁니다.
+  static bool consumeOpenaiToGrokFallback() {
+    final occurred = _openaiToGrokFallbackOccurred;
+    _openaiToGrokFallbackOccurred = false;
+    return occurred;
+  }
+
+  static bool _isOpenaiToGrokFallback(ServerAiDiagnostic diagnostic) =>
+      diagnostic.providerUsed == 'grok' && diagnostic.fallbackFrom == 'openai';
+
   static bool get _developerDiagnosticsEnabled =>
       AdminConfig.isAdminEmail(FirebaseAuth.instance.currentUser?.email);
 
   static void _record(ServerAiDiagnostic diagnostic) {
     _lastDiagnostic = diagnostic;
+    if (_isOpenaiToGrokFallback(diagnostic)) {
+      _openaiToGrokFallbackOccurred = true;
+    }
     if (_developerDiagnosticsEnabled) {
       final request = diagnostic.requestId == null
           ? ''

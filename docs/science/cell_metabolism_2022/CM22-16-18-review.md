@@ -1,0 +1,8 @@
+# CM22-16~18 원고 검수
+- 16 [12세포03-06]: 명반응과 탄소 고정의 단계 및 연결. 틸라코이드에서 전자 이동이 H⁺ 차 형성에 관여하고 H⁺ 흐름을 받아 ATP가 합성된다. 선형 경로는 NADP⁺ 환원과 산소 발생, 순환 경로 자체는 추가 ATP 연결만을 비교한다. CO₂→3-PGA→G3P 이후 당 재료/받개 재생 분기를 나누고, NADPH는 환원에 필요한 전자를 전달한다. 본문 상단 광합성 흐름 보기 진입 포함.
+- 17 [12세포03-07]: 틸라코이드 안쪽→스트로마, 미토콘드리아 막 사이 공간→기질을 비교. 물과 NADH 등은 출발 쪽 전자 공급, NADP⁺와 산소는 말단 전자 수용체. 두 막 모두 ATP 합성 효소로 향하는 H⁺ 흐름을 이용한다.
+- 18 [12세포03-08]: 1772 프리스틀리, 1779 인겐하우스, 1941 루벤 등, 1940년대 후반 캘빈·벤슨 등의 질문과 증거를 연대표에 정리. 관찰·해석·한계·출처를 분리하는 조별 시각화 활동. 동위원소, 배양, 실제 조작은 다루지 않고 구별 가능한 원자 표지의 기록을 해석하는 수준으로 한정.
+- 교육과정: [국가교육과정정보센터 과학과 별책 9](https://ncic.re.kr/srch/result_more.do?cate=attach&order=desc&page=82&search=%ED%95%B4%EC%84%A4&sort=date), [고시 성취기준 대조표](https://dcollection.korea.ac.kr/public_resource/pdf/000000306070_20260201004530.pdf#page=40).
+- 개념 대조: [순환 전자전달의 양성자 구동력 연구](https://pubmed.ncbi.nlm.nih.gov/25481109/), [명반응](https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis), [캘빈 회로](https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules), [산화적 인산화](https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation).
+- 과학사 1차 기록: [프리스틀리 1772](https://library.si.edu/digital-library/book/observationson1472641prie), [인겐하우스 1779](https://library.si.edu/digital-library/book/experimentsuponv00inge), [루벤 등 1941](https://pubs.acs.org/doi/10.1021/ja01848a512), [캘빈·벤슨의 탄소 경로 연구](https://www.esalq.usp.br/lepse/imgs/conteudo_thumb/mini/The-Path-of-Carbon-in-Photosynthesis.pdf#page=6).
+- 차시별 6단계·확인 4문항·장면형 표 3~4개씩. 각 평가 OX 10(5:5), 자료해석·실전1·실전2 각각 2. 평가 R1 WebP는 별도 가상 도식 3개(800×590)이며 연구 원본과 실험 기록·절차의 복제가 아니다.

@@ -13,33 +13,71 @@ List<ShopPackOffer> _offers() {
   ];
 }
 
+const _allPackIds = [
+  'stars_75',
+  'stars_150',
+  'stars_300',
+  'stars_600',
+  'stars_2200',
+  'stars_4000',
+  'stars_8500',
+];
+
+Finder _packCard(String id) => find.byKey(ValueKey('shop-pack-$id'));
+
+Future<void> _scrollPackIntoView(WidgetTester tester, String id) async {
+  final target = _packCard(id);
+  if (target.evaluate().isEmpty) {
+    await tester.scrollUntilVisible(
+      target,
+      80,
+      scrollable: find.descendant(
+        of: find.byType(GridView),
+        matching: find.byType(Scrollable),
+      ),
+    );
+  } else {
+    await tester.ensureVisible(target);
+  }
+  await tester.pump();
+}
+
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
-  testWidgets('별 충전 탭에 네 팩과 광고 카드, 가성비 뱃지가 보인다', (tester) async {
-    await _pumpPanel(tester);
+  testWidgets('별 충전 탭에 일곱 팩과 광고 카드, 가성비·대용량 뱃지가 보인다', (tester) async {
+    await _pumpPanel(tester, size: const Size(1280, 1400));
     expect(find.text('별 충전'), findsOneWidget);
     expect(find.text('별 교환'), findsOneWidget);
     expect(find.text('구독'), findsOneWidget);
-    expect(find.text('75개'), findsOneWidget);
-    expect(find.text('150개'), findsOneWidget);
-    expect(find.text('300개'), findsOneWidget);
-    expect(find.text('600개'), findsOneWidget);
+    for (final amount in [75, 150, 300, 600, 2200, 4000, 8500]) {
+      expect(find.text('$amount개'), findsOneWidget);
+    }
     expect(find.text('1,500원'), findsOneWidget);
     expect(find.text('10,000원'), findsOneWidget);
+    expect(find.text('33,000원'), findsOneWidget);
+    expect(find.text('55,000원'), findsOneWidget);
+    expect(find.text('110,000원'), findsOneWidget);
     expect(find.text('가성비'), findsOneWidget);
+    expect(find.text('대용량'), findsOneWidget);
     expect(find.text('광고 보고 만능 받기'), findsOneWidget);
     expect(find.text('한 편당 만능 2개'), findsOneWidget);
     expect(find.byKey(const ValueKey('shop-ad-card')), findsOneWidget);
+    expect(find.text('광고 보고 호롱의 구슬 받기'), findsOneWidget);
+    expect(find.text('한 편당 1개 · 오늘 3/3 남음'), findsOneWidget);
+    expect(find.byKey(const ValueKey('shop-orb-ad-card')), findsOneWidget);
+    expect(tester.takeException(), isNull);
   });
 
   testWidgets('팩과 광고 카드를 누르면 콜백이 불린다', (tester) async {
     StarPack? bought;
     var ads = 0;
+    var orbAds = 0;
     await _pumpPanel(
       tester,
       onBuyPack: (p) => bought = p,
       onWatchAd: () => ads++,
+      onWatchOrbAd: () => orbAds++,
     );
     await tester.tap(find.byKey(const ValueKey('shop-pack-stars_75')));
     await tester.pump();
@@ -47,19 +85,42 @@ void main() {
     await tester.tap(find.byKey(const ValueKey('shop-ad-card')));
     await tester.pump();
     expect(ads, 1);
+    await tester.tap(find.byKey(const ValueKey('shop-orb-ad-card')));
+    await tester.pump();
+    expect(orbAds, 1);
   });
 
-  testWidgets('넓은 충전 탭은 네 상품을 같은 행의 정사각형으로 표시한다', (tester) async {
-    await _pumpPanel(tester);
-    final cards = [
-      for (final id in ['stars_75', 'stars_150', 'stars_300', 'stars_600'])
-        find.byKey(ValueKey('shop-pack-$id')),
-    ];
-    final firstY = tester.getTopLeft(cards.first).dy;
+  testWidgets('구슬 광고를 모두 받으면 카드가 비활성화된다', (tester) async {
+    var orbAds = 0;
+    await _pumpPanel(
+      tester,
+      onWatchOrbAd: () => orbAds++,
+      orbAdSubtitle: '오늘 받을 수 있는 구슬을 모두 받았어요.',
+      orbAdEnabled: false,
+    );
+    expect(find.text('오늘 받을 수 있는 구슬을 모두 받았어요.'), findsOneWidget);
+    await tester.tap(find.byKey(const ValueKey('shop-orb-ad-card')));
+    await tester.pump();
+    expect(orbAds, 0);
+  });
+
+  testWidgets('넓은 충전 탭은 4열 그리드로 일곱 상품을 정사각형으로 표시한다', (tester) async {
+    await _pumpPanel(tester, size: const Size(1280, 1400));
+    final cards = [for (final id in _allPackIds) _packCard(id)];
     for (final card in cards) {
+      expect(card, findsOneWidget);
       final size = tester.getSize(card);
       expect(size.width, closeTo(size.height, 0.5));
-      expect(tester.getTopLeft(card).dy, closeTo(firstY, 0.5));
+    }
+
+    final firstRowY = tester.getTopLeft(cards[0]).dy;
+    for (final card in cards.take(4)) {
+      expect(tester.getTopLeft(card).dy, closeTo(firstRowY, 0.5));
+    }
+    final secondRowY = tester.getTopLeft(cards[4]).dy;
+    expect(secondRowY, greaterThan(firstRowY));
+    for (final card in cards.skip(4)) {
+      expect(tester.getTopLeft(card).dy, closeTo(secondRowY, 0.5));
     }
 
     final firstStar = find.descendant(
@@ -75,28 +136,52 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
+  testWidgets('낮은 넓은 화면에서도 일곱 번째 팩까지 스크롤되고 넘치지 않는다', (tester) async {
+    await _pumpPanel(tester, size: const Size(1280, 800));
+    await _scrollPackIntoView(tester, 'stars_8500');
+    expect(_packCard('stars_8500'), findsOneWidget);
+    expect(find.text('8500개'), findsOneWidget);
+    expect(find.text('110,000원'), findsOneWidget);
+    expect(tester.takeException(), isNull);
+  });
+
   testWidgets('좁은 충전 탭은 두 열의 정사각형 상품으로 줄바꿈한다', (tester) async {
     await _pumpPanel(tester, size: const Size(390, 844));
-    final cards = [
+    final firstCards = [
       for (final id in ['stars_75', 'stars_150', 'stars_300', 'stars_600'])
-        find.byKey(ValueKey('shop-pack-$id')),
+        _packCard(id),
     ];
 
-    for (final card in cards) {
+    for (final card in firstCards) {
       final size = tester.getSize(card);
       expect(size.width, closeTo(size.height, 0.5));
     }
     expect(
-      tester.getTopLeft(cards[0]).dy,
-      closeTo(tester.getTopLeft(cards[1]).dy, 0.5),
+      tester.getTopLeft(firstCards[0]).dy,
+      closeTo(tester.getTopLeft(firstCards[1]).dy, 0.5),
     );
     expect(
-      tester.getTopLeft(cards[2]).dy,
-      closeTo(tester.getTopLeft(cards[3]).dy, 0.5),
+      tester.getTopLeft(firstCards[2]).dy,
+      closeTo(tester.getTopLeft(firstCards[3]).dy, 0.5),
     );
     expect(
-      tester.getTopLeft(cards[2]).dy,
-      greaterThan(tester.getTopLeft(cards[0]).dy),
+      tester.getTopLeft(firstCards[2]).dy,
+      greaterThan(tester.getTopLeft(firstCards[0]).dy),
+    );
+
+    await _scrollPackIntoView(tester, 'stars_8500');
+    for (final id in ['stars_2200', 'stars_4000', 'stars_8500']) {
+      await _scrollPackIntoView(tester, id);
+      final size = tester.getSize(_packCard(id));
+      expect(size.width, closeTo(size.height, 0.5), reason: id);
+    }
+    expect(
+      tester.getTopLeft(_packCard('stars_2200')).dy,
+      closeTo(tester.getTopLeft(_packCard('stars_4000')).dy, 0.5),
+    );
+    expect(
+      tester.getTopLeft(_packCard('stars_8500')).dy,
+      greaterThan(tester.getTopLeft(_packCard('stars_2200')).dy),
     );
     expect(tester.takeException(), isNull);
   });
@@ -190,6 +275,7 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.text('선생님 구독 패널'), findsOneWidget);
     expect(find.text('광고 보고 만능 받기'), findsNothing);
+    expect(find.text('광고 보고 호롱의 구슬 받기'), findsNothing);
   });
 }
 
@@ -199,7 +285,10 @@ Future<void> _pumpPanel(
   ShopShelfTab startTab = ShopShelfTab.charge,
   ValueChanged<StarPack>? onBuyPack,
   VoidCallback? onWatchAd,
+  VoidCallback? onWatchOrbAd,
   VoidCallback? onExchange,
+  String orbAdSubtitle = '한 편당 1개 · 오늘 3/3 남음',
+  bool orbAdEnabled = true,
 }) async {
   tester.view.physicalSize = size;
   tester.view.devicePixelRatio = 1.0;
@@ -238,6 +327,9 @@ Future<void> _pumpPanel(
                       onBuyPack: onBuyPack ?? (_) {},
                       onWatchAd: onWatchAd ?? () {},
                       adSubtitle: '한 편당 만능 ${ShopCatalog.adRewardStars}개',
+                      onWatchOrbAd: onWatchOrbAd,
+                      orbAdSubtitle: orbAdSubtitle,
+                      orbAdEnabled: orbAdEnabled,
                       exchangeTarget: target,
                       exchangeAmount: amount,
                       onExchangeTarget: (k) => setLocal(() => target = k),

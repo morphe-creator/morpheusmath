@@ -2,7 +2,13 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:morpheusmath/core/services/settings_repository.dart';
 import 'package:morpheusmath/features/entrance_exam/data/entrance_exam_repository.dart';
+import 'package:morpheusmath/features/entrance_exam/data/horong_story_scene_unlocks.dart';
+import 'package:morpheusmath/features/entrance_exam/domain/horong_story_episode1_script.dart';
+import 'package:morpheusmath/features/entrance_exam/domain/horong_story_episode2_script.dart';
+import 'package:morpheusmath/features/entrance_exam/domain/horong_story_scene_gate.dart';
 import 'package:morpheusmath/features/entrance_exam/presentation/entrance_story_episode1_screen.dart';
+import 'package:morpheusmath/features/horong_mission/presentation/mid_daily_mission_panel.dart';
+import 'package:morpheusmath/features/horong_orb/data/horong_orb_wallet.dart';
 import 'package:morpheusmath/features/memory_archive/data/memory_catalog.dart';
 import 'package:morpheusmath/features/memory_archive/data/memory_progress_store.dart';
 import 'package:morpheusmath/features/memory_archive/domain/memory_character.dart';
@@ -23,10 +29,28 @@ class MemoryArchiveScreen extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    final unlocked = ref.watch(entranceExamControllerProvider).storyEpisode1Unlocked;
+    final unlocked = ref
+        .watch(entranceExamControllerProvider)
+        .storyEpisode1Unlocked;
     final prefs = ref.watch(sharedPreferencesProvider);
     final store = MemoryProgressStore(prefs);
     final progress = store.load();
+    final orbBalance = ref.watch(horongOrbControllerProvider).balance;
+    final sceneUnlocks = ref.watch(horongStorySceneUnlockControllerProvider);
+    final ep1SceneCount = horongStorySceneSegments(
+      buildHorongStoryEpisode1Beats(),
+    ).length;
+    final ep1Open = sceneUnlocks.openCount(
+      horongStoryEpisode1StoryId,
+      ep1SceneCount,
+    );
+    final ep2SceneCount = horongStorySceneSegments(
+      buildHorongStoryEpisode2Beats(),
+    ).length;
+    final ep2Open = sceneUnlocks.openCount(
+      horongStoryEpisode2StoryId,
+      ep2SceneCount,
+    );
     return Scaffold(
       backgroundColor: _paper,
       appBar: AppBar(
@@ -39,13 +63,19 @@ class MemoryArchiveScreen extends ConsumerWidget {
         children: [
           const Text(
             '기억보관소',
-            style: TextStyle(color: _ink, fontWeight: FontWeight.w900, fontSize: 20),
+            style: TextStyle(
+              color: _ink,
+              fontWeight: FontWeight.w900,
+              fontSize: 20,
+            ),
           ),
           const SizedBox(height: 6),
           const Text(
             '호롱과, 그 다음에 오는 친구들의 이야기를 모아 둔 앨범이에요.',
             style: TextStyle(color: _soft, height: 1.45),
           ),
+          const SizedBox(height: 12),
+          HorongOrbBalanceBar(balance: orbBalance),
           const SizedBox(height: 20),
           for (final character in MemoryCatalog.characters) ...[
             _CharacterBlock(
@@ -53,6 +83,11 @@ class MemoryArchiveScreen extends ConsumerWidget {
               episodes: MemoryCatalog.episodesOf(character.id),
               storyEpisode1Unlocked: unlocked,
               progress: progress,
+              sceneLabelOf: (episode) => switch (episode.id) {
+                MemoryCatalog.horongEpisode1Id => '장면 $ep1Open/$ep1SceneCount',
+                MemoryCatalog.horongEpisode2Id => '장면 $ep2Open/$ep2SceneCount',
+                _ => null,
+              },
               onOpenEpisode: (episode) async {
                 await store.markOpened(episode.id);
                 if (!context.mounted) return;
@@ -60,6 +95,13 @@ class MemoryArchiveScreen extends ConsumerWidget {
                   await Navigator.of(context).push(
                     MaterialPageRoute<void>(
                       builder: (_) => const EntranceStoryEpisode1Screen(),
+                    ),
+                  );
+                } else if (episode.id == MemoryCatalog.horongEpisode2Id) {
+                  await Navigator.of(context).push(
+                    MaterialPageRoute<void>(
+                      builder: (_) =>
+                          const EntranceStoryEpisode1Screen(episodeNumber: 2),
                     ),
                   );
                 }
@@ -80,6 +122,7 @@ class _CharacterBlock extends StatelessWidget {
     required this.storyEpisode1Unlocked,
     required this.progress,
     required this.onOpenEpisode,
+    required this.sceneLabelOf,
   });
 
   final MemoryCharacter character;
@@ -87,6 +130,7 @@ class _CharacterBlock extends StatelessWidget {
   final bool storyEpisode1Unlocked;
   final Map<String, MemoryEpisodeProgress> progress;
   final Future<void> Function(MemoryEpisode episode) onOpenEpisode;
+  final String? Function(MemoryEpisode episode) sceneLabelOf;
 
   bool _isOpen(MemoryEpisode episode) {
     return switch (episode.unlock.kind) {
@@ -124,7 +168,10 @@ class _CharacterBlock extends StatelessWidget {
               Text(
                 '아직 이야기가 없어요. 자리가 비어 있어요.',
                 key: ValueKey('memory-empty-slot-${character.id}'),
-                style: const TextStyle(color: MemoryArchiveScreen._soft, height: 1.4),
+                style: const TextStyle(
+                  color: MemoryArchiveScreen._soft,
+                  height: 1.4,
+                ),
               )
             else
               for (final episode in episodes)
@@ -132,6 +179,7 @@ class _CharacterBlock extends StatelessWidget {
                   episode: episode,
                   unlocked: _isOpen(episode),
                   opened: progress[episode.id]?.opened == true,
+                  sceneLabel: sceneLabelOf(episode),
                   onOpen: () => onOpenEpisode(episode),
                 ),
           ],
@@ -147,11 +195,15 @@ class _EpisodeTile extends StatelessWidget {
     required this.unlocked,
     required this.opened,
     required this.onOpen,
+    this.sceneLabel,
   });
 
   final MemoryEpisode episode;
   final bool unlocked;
   final bool opened;
+
+  /// 구슬로 연 장면 수(예: 장면 3/9).
+  final String? sceneLabel;
   final VoidCallback onOpen;
 
   @override
@@ -186,7 +238,9 @@ class _EpisodeTile extends StatelessWidget {
                 ),
               ),
               Text(
-                unlocked ? (opened ? '이어 보기' : '열림') : '잠김',
+                unlocked
+                    ? [opened ? '이어 보기' : '열림', ?sceneLabel].join(' · ')
+                    : '잠김',
                 style: const TextStyle(
                   color: MemoryArchiveScreen._soft,
                   fontSize: 12,

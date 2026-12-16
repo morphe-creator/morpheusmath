@@ -12,6 +12,7 @@ class WordTtsService {
   late final FlutterTts _tts;
   var _ready = false;
   Future<void>? _initFuture;
+  List<Map<String, String>>? _voices;
 
   Future<void> _init() async {
     if (_initFuture != null) return _initFuture!;
@@ -47,8 +48,63 @@ class WordTtsService {
     await _speak(text, language: 'en-US');
   }
 
-  Future<void> speakKorean(String text, {double rate = 0.45}) async {
-    await _speak(koreanSpeechText(text), language: 'ko-KR', rate: rate);
+  Future<void> speakKorean(String text, {double rate = 0.45, double? volume}) async {
+    await _speak(koreanSpeechText(text), language: 'ko-KR', rate: rate, volume: volume);
+  }
+
+  /// Stop a pending course read before it reaches the platform voice.
+  Future<void> speakKoreanWhile(String text, bool Function() shouldSpeak) =>
+      _speak(koreanSpeechText(text), language: 'ko-KR', rate: 0.45,
+          shouldSpeak: shouldSpeak);
+
+  /// 기기 TTS 목소리 목록. 실패하면 빈 목록(앱은 기본 ko-KR로 읽으면 된다).
+  Future<List<Map<String, String>>> listVoices() async {
+    if (!_ready) await _init();
+    if (!_ready) return const [];
+    if (_voices != null) return _voices!;
+    try {
+      _voices = _parseTtsVoices(await _tts.getVoices);
+      return _voices!;
+    } catch (e) {
+      debugPrint('WordTtsService.listVoices: $e');
+      return const [];
+    }
+  }
+
+  /// 지정한 목소리·속도·음높이로 한국어를 읽는다.
+  /// [voice]가 없거나 setVoice가 실패하면 language만 맞추고 속도·음높이는 유지한다.
+  Future<void> speakKoreanWithVoice(
+    String text, {
+    Map<String, String>? voice,
+    String language = 'ko-KR',
+    required double rate,
+    required double pitch,
+    double volume = 1.0,
+  }) async {
+    if (text.trim().isEmpty) return;
+    if (!_ready) await _init();
+    if (!_ready) return;
+    try {
+      await _tts.stop();
+      var applied = false;
+      if (voice != null && (voice['name'] ?? '').isNotEmpty) {
+        try {
+          await _tts.setVoice(voice);
+          applied = true;
+        } catch (e) {
+          debugPrint('WordTtsService.setVoice: $e');
+        }
+      }
+      if (!applied) {
+        await _tts.setLanguage(language);
+      }
+      await _tts.setSpeechRate(rate);
+      await _tts.setPitch(pitch);
+      await _tts.setVolume(volume.clamp(0.0, 1.0));
+      await _tts.speak(koreanSpeechText(text));
+    } catch (e) {
+      debugPrint('WordTtsService.speakKoreanWithVoice: $e');
+    }
   }
 
   /// 영단어 발음 후 한국어 뜻 재생
@@ -70,14 +126,18 @@ class WordTtsService {
     String text, {
     required String language,
     double? rate,
+    double? volume,
+    bool Function()? shouldSpeak,
   }) async {
     if (text.trim().isEmpty) return;
     if (!_ready) await _init();
-    if (!_ready) return;
+    if (!_ready || shouldSpeak?.call() == false) return;
     await _tts.stop();
     await _tts.setLanguage(language);
+    await _tts.setPitch(1.0);
+    await _tts.setVolume((volume ?? 1.0).clamp(0.0, 1.0));
     if (rate != null) await _tts.setSpeechRate(rate);
-    await _tts.speak(text);
+    if (shouldSpeak?.call() != false) await _tts.speak(text);
   }
 
   Future<void> dispose() async {
@@ -111,6 +171,30 @@ String? _softenYe(int rune) {
 }
 
 const _hangulBase = 0xAC00;
+
+List<Map<String, String>> _parseTtsVoices(dynamic raw) {
+  if (raw is! List) return const [];
+  final out = <Map<String, String>>[];
+  for (final item in raw) {
+    if (item is! Map) continue;
+    String? read(String key) {
+      final value = item[key];
+      if (value == null) return null;
+      final text = '$value'.trim();
+      return text.isEmpty ? null : text;
+    }
+
+    final name = read('name');
+    if (name == null) continue;
+    final map = <String, String>{'name': name};
+    final locale = read('locale');
+    if (locale != null) map['locale'] = locale;
+    final id = read('identifier');
+    if (id != null) map['identifier'] = id;
+    out.add(map);
+  }
+  return out;
+}
 
 final wordTtsServiceProvider = Provider<WordTtsService>((ref) {
   final service = WordTtsService();

@@ -5,10 +5,10 @@ enum WrongNoteDifficulty {
   high;
 
   String get labelKo => switch (this) {
-        WrongNoteDifficulty.low => '하',
-        WrongNoteDifficulty.mid => '중',
-        WrongNoteDifficulty.high => '상',
-      };
+    WrongNoteDifficulty.low => '하',
+    WrongNoteDifficulty.mid => '중',
+    WrongNoteDifficulty.high => '상',
+  };
 
   static WrongNoteDifficulty? tryParse(String? raw) {
     final t = (raw ?? '').trim();
@@ -30,13 +30,13 @@ enum WrongNoteCause {
   other;
 
   String get labelKo => switch (this) {
-        WrongNoteCause.calculation => '연산실수',
-        WrongNoteCause.formula => '공식미흡',
-        WrongNoteCause.concept => '개념부족',
-        WrongNoteCause.reading => '조건오독',
-        WrongNoteCause.sign => '부호실수',
-        WrongNoteCause.other => '기타',
-      };
+    WrongNoteCause.calculation => '연산실수',
+    WrongNoteCause.formula => '공식미흡',
+    WrongNoteCause.concept => '개념부족',
+    WrongNoteCause.reading => '조건오독',
+    WrongNoteCause.sign => '부호실수',
+    WrongNoteCause.other => '기타',
+  };
 
   static WrongNoteCause? tryParse(String? raw) {
     final t = (raw ?? '').trim();
@@ -59,11 +59,11 @@ enum WrongNoteDateBucket {
   month;
 
   String get labelKo => switch (this) {
-        WrongNoteDateBucket.all => '전체',
-        WrongNoteDateBucket.today => '오늘',
-        WrongNoteDateBucket.week => '이번 주',
-        WrongNoteDateBucket.month => '이번 달',
-      };
+    WrongNoteDateBucket.all => '전체',
+    WrongNoteDateBucket.today => '오늘',
+    WrongNoteDateBucket.week => '이번 주',
+    WrongNoteDateBucket.month => '이번 달',
+  };
 
   bool contains(DateTime at, DateTime now) {
     final a = DateTime(at.year, at.month, at.day);
@@ -71,7 +71,9 @@ enum WrongNoteDateBucket {
     return switch (this) {
       WrongNoteDateBucket.all => true,
       WrongNoteDateBucket.today => a == n,
-      WrongNoteDateBucket.week => !a.isBefore(n.subtract(const Duration(days: 6))),
+      WrongNoteDateBucket.week => !a.isBefore(
+        n.subtract(const Duration(days: 6)),
+      ),
       WrongNoteDateBucket.month => a.year == n.year && a.month == n.month,
     };
   }
@@ -113,12 +115,58 @@ class WrongNoteListFilter {
     Set<WrongNoteDifficulty>? difficulties,
     Set<WrongNoteCause>? causes,
     WrongNoteDateBucket? dateBucket,
-  }) =>
-      WrongNoteListFilter(
-        difficulties: difficulties ?? this.difficulties,
-        causes: causes ?? this.causes,
-        dateBucket: dateBucket ?? this.dateBucket,
-      );
+  }) => WrongNoteListFilter(
+    difficulties: difficulties ?? this.difficulties,
+    causes: causes ?? this.causes,
+    dateBucket: dateBucket ?? this.dateBucket,
+  );
+}
+
+/// One optional AI-generated follow-up saved alongside the original analysis.
+class WrongNoteSimilarProblem {
+  const WrongNoteSimilarProblem({
+    required this.question,
+    required this.sharedSkill,
+    required this.answer,
+    required this.solution,
+  });
+  final String question;
+  final String sharedSkill;
+  final String answer;
+  final String solution;
+
+  Map<String, String> toJson() => {
+    'question': question,
+    'sharedSkill': sharedSkill,
+    'answer': answer,
+    'solution': solution,
+  };
+
+  static WrongNoteSimilarProblem? tryFromJson(Object? value) {
+    if (value is! Map) return null;
+    String read(String field, int maxLength) {
+      final raw = value[field];
+      final text = switch (raw) {
+        String s => s.trim(),
+        num n when field == 'answer' => n.toString(),
+        _ => '',
+      };
+      return text.length <= maxLength ? text : '';
+    }
+
+    final question = read('question', 1400);
+    final sharedSkill = read('sharedSkill', 260);
+    final answer = read('answer', 180);
+    final solution = read('solution', 2300);
+    if ([question, sharedSkill, answer, solution].any((s) => s.isEmpty))
+      return null;
+    return WrongNoteSimilarProblem(
+      question: question,
+      sharedSkill: sharedSkill,
+      answer: answer,
+      solution: solution,
+    );
+  }
 }
 
 class WrongNoteAiResult {
@@ -129,6 +177,7 @@ class WrongNoteAiResult {
     this.suggestedDifficulty,
     this.suggestedCause,
     this.finalAnswer,
+    this.similarProblem,
   });
 
   final String title;
@@ -139,6 +188,18 @@ class WrongNoteAiResult {
 
   /// 검증 비교용 짧은 정답. 저장소에는 넣지 않는다.
   final String? finalAnswer;
+  final WrongNoteSimilarProblem? similarProblem;
+
+  WrongNoteAiResult withSimilarProblem(WrongNoteSimilarProblem? value) =>
+      WrongNoteAiResult(
+        title: title,
+        summary: summary,
+        detail: detail,
+        suggestedDifficulty: suggestedDifficulty,
+        suggestedCause: suggestedCause,
+        finalAnswer: finalAnswer,
+        similarProblem: value,
+      );
 }
 
 /// 사진 기반 AI 오답노트 (연산학습 오답풀과 별개).
@@ -152,6 +213,7 @@ class AiPhotoWrongNote {
     this.cause,
     this.summary,
     this.detail,
+    this.similarProblem,
   });
 
   final String id;
@@ -162,11 +224,11 @@ class AiPhotoWrongNote {
   final WrongNoteCause? cause;
   final String? summary;
   final String? detail;
+  final WrongNoteSimilarProblem? similarProblem;
 
   bool get hasImage => imagePath != null && imagePath!.trim().isNotEmpty;
   bool get isAnalyzed =>
-      (title != null && title!.trim().isNotEmpty) ||
-      (summary != null && summary!.trim().isNotEmpty);
+      summary?.trim().isNotEmpty == true || detail?.trim().isNotEmpty == true;
 
   String get heading {
     final t = title?.trim() ?? '';
@@ -181,31 +243,37 @@ class AiPhotoWrongNote {
     WrongNoteCause? cause,
     String? summary,
     String? detail,
+    WrongNoteSimilarProblem? similarProblem,
+    bool clearAnalysis = false,
+    bool clearSimilarProblem = false,
     bool clearImage = false,
     bool clearDifficulty = false,
     bool clearCause = false,
-  }) =>
-      AiPhotoWrongNote(
-        id: id,
-        createdAt: createdAt,
-        imagePath: clearImage ? null : (imagePath ?? this.imagePath),
-        title: title ?? this.title,
-        difficulty: clearDifficulty ? null : (difficulty ?? this.difficulty),
-        cause: clearCause ? null : (cause ?? this.cause),
-        summary: summary ?? this.summary,
-        detail: detail ?? this.detail,
-      );
+  }) => AiPhotoWrongNote(
+    id: id,
+    createdAt: createdAt,
+    imagePath: clearImage ? null : (imagePath ?? this.imagePath),
+    title: title ?? this.title,
+    difficulty: clearDifficulty ? null : (difficulty ?? this.difficulty),
+    cause: clearCause ? null : (cause ?? this.cause),
+    summary: clearAnalysis ? null : (summary ?? this.summary),
+    detail: clearAnalysis ? null : (detail ?? this.detail),
+    similarProblem: clearAnalysis || clearSimilarProblem
+        ? null
+        : (similarProblem ?? this.similarProblem),
+  );
 
   Map<String, dynamic> toJson() => {
-        'id': id,
-        'createdAt': createdAt.toIso8601String(),
-        if (imagePath != null) 'imagePath': imagePath,
-        if (title != null) 'title': title,
-        if (difficulty != null) 'difficulty': difficulty!.labelKo,
-        if (cause != null) 'cause': cause!.labelKo,
-        if (summary != null) 'summary': summary,
-        if (detail != null) 'detail': detail,
-      };
+    'id': id,
+    'createdAt': createdAt.toIso8601String(),
+    if (imagePath != null) 'imagePath': imagePath,
+    if (title != null) 'title': title,
+    if (difficulty != null) 'difficulty': difficulty!.labelKo,
+    if (cause != null) 'cause': cause!.labelKo,
+    if (summary != null) 'summary': summary,
+    if (detail != null) 'detail': detail,
+    if (similarProblem != null) 'similarProblem': similarProblem!.toJson(),
+  };
 
   static AiPhotoWrongNote? fromJson(Map<String, dynamic> json) {
     final id = json['id'] as String?;
@@ -221,11 +289,14 @@ class AiPhotoWrongNote {
       cause: WrongNoteCause.tryParse(json['cause'] as String?),
       summary: json['summary'] as String?,
       detail: json['detail'] as String?,
+      similarProblem: WrongNoteSimilarProblem.tryFromJson(
+        json['similarProblem'],
+      ),
     );
   }
 
   static AiPhotoWrongNote blank() => AiPhotoWrongNote(
-        id: 'awn_${DateTime.now().millisecondsSinceEpoch}',
-        createdAt: DateTime.now(),
-      );
+    id: 'awn_${DateTime.now().millisecondsSinceEpoch}',
+    createdAt: DateTime.now(),
+  );
 }

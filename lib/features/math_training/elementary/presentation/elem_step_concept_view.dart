@@ -4,6 +4,7 @@ library;
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_readable_choice.dart';
 import 'package:flutter/services.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_course.dart' show elemTypeKey, elemUpperTreeId;
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_figure.dart';
@@ -42,10 +43,13 @@ class ElemStepConceptView extends StatefulWidget {
     this.showRightScale,
     this.koreanSteps = false,
     this.wideChoices = false,
+    this.wrapChoices = false,
     this.figureCanAdvance = false,
     this.stepPicker = false,
     this.twoTapConfirm = false,
     this.numberedChoices = false,
+    this.accumulateDialogue = false,
+    this.headerAction,
   });
 
   final String title;
@@ -63,6 +67,9 @@ class ElemStepConceptView extends StatefulWidget {
   /// 기본 false: 수학 · 과학은 예전처럼 80칸 보기 그대로.
   final bool wideChoices;
 
+  /// Opt-in readable text-only cards, without shrinking long prose.
+  final bool wrapChoices;
+
   /// true 이면 그림 칸의 부품(갈림 카드 [ElemBranchCard] 등)이 [ElemStepAdvance.maybeOf] 로 「다음」을 대신 누를 수 있다.
   /// 기본 false: 수학은 예전 그대로(부품이 넘기지 않는다).
   final bool figureCanAdvance;
@@ -79,6 +86,12 @@ class ElemStepConceptView extends StatefulWidget {
   /// true 이면 객관식 보기에 원문자(① ② ③ …)를 붙여 보인다(시험지 형식 · 과학 v2 · 2026-12-05 t3260u).
   /// 선지 데이터는 그대로 두고 [elemMarkedChoice] 로 붙인다. 기본 false.
   final bool numberedChoices;
+
+  /// Keeps visited dialogue and answer attempts above the current message.
+  /// Legacy lessons keep the step-by-step panel unless they enable this mode.
+  final bool accumulateDialogue;
+
+  final Widget? headerAction;
 
   @override
   State<ElemStepConceptView> createState() => _ElemStepConceptViewState();
@@ -127,8 +140,11 @@ class _ElemStepConceptViewState extends State<ElemStepConceptView> with ElemTwoT
   String? _picked;
   var _tries = 0;
   var _resolved = false;
+  var _progressPromptOpen = false;
   var _correct = false;
   final _done = <String>{};
+  final _visitedTalk = <(bool, int, int)>{};
+  final _talkAttempts = <String, List<({String answer, String reply, bool correct})>>{};
   var _inSupplement = false;
   var _suppStep = 0;
 
@@ -161,6 +177,10 @@ class _ElemStepConceptViewState extends State<ElemStepConceptView> with ElemTwoT
   final _boardContentKey = GlobalKey();
   final _boardWorkKey = GlobalKey();
 
+  /// 정답·오답 뒤에 붙는 호롱이 대사(반응)가 화면 아래로 밀리면 그 칸이 보이게 끌어온다.
+  final _feedbackKey = GlobalKey(debugLabel: 'elem-step-feedback');
+
+
   String get _inkKey => '${_inSupplement ? 's' : 'm'}-$_index';
 
   void _bindInk({bool notify = false}) {
@@ -173,6 +193,7 @@ class _ElemStepConceptViewState extends State<ElemStepConceptView> with ElemTwoT
     super.initState();
     _bindInk();
     if (widget.twoTapConfirm) initTwoTap();
+    _markTalkVisited();
   }
 
   @override
@@ -217,6 +238,14 @@ class _ElemStepConceptViewState extends State<ElemStepConceptView> with ElemTwoT
     final already = keepDone && _done.contains(_key);
     _resolved = already;
     _correct = already;
+    final entries = widget.accumulateDialogue ? _talkAttempts[_key] : null;
+    if (entries != null) {
+      if (entries.isNotEmpty) {
+        _tries = entries.length;
+        _picked = entries.last.answer;
+        _correct = entries.last.correct;
+      }
+    }
   }
 
   void _goto({required int step, required int beat}) {
@@ -230,7 +259,9 @@ class _ElemStepConceptViewState extends State<ElemStepConceptView> with ElemTwoT
       _beat = beat;
       _resetBeat(keepDone: true);
       _bindInk();
+      _markTalkVisited();
     });
+    if (widget.accumulateDialogue) _scrollToNewTalk();
   }
 
   void _enterSupplement() {
@@ -244,7 +275,9 @@ class _ElemStepConceptViewState extends State<ElemStepConceptView> with ElemTwoT
       _beat = 0;
       _resetBeat(keepDone: true);
       _bindInk();
+      _markTalkVisited();
     });
+    if (widget.accumulateDialogue) _scrollToNewTalk();
   }
 
   void _leaveSupplement() {
@@ -256,7 +289,9 @@ class _ElemStepConceptViewState extends State<ElemStepConceptView> with ElemTwoT
       _beat = _returnBeat;
       _resetBeat(keepDone: true);
       _bindInk();
+      _markTalkVisited();
     });
+    if (widget.accumulateDialogue) _scrollToNewTalk();
   }
 
   void _prev() {
@@ -266,6 +301,59 @@ class _ElemStepConceptViewState extends State<ElemStepConceptView> with ElemTwoT
     } else if (_index > 0) {
       final prev = _track[_index - 1];
       _goto(step: _index - 1, beat: prev.beats.length - 1);
+    }
+  }
+
+  Future<void> _showProgressPrompt() async {
+    if (_progressPromptOpen || _canNext) return;
+    final prompt = beat.prompt!;
+    final (title, message, action) = switch (prompt) {
+      _ when _worked != null => (
+        '풀이를 마저 볼까요?',
+        '풀이 칸에서 남은 과정을 보면 다음으로 넘어갈 수 있어요.',
+        '풀이 이어 보기',
+      ),
+      _ when widget.twoTapConfirm && tapArmed != null => (
+        '고른 보기를 확정해 볼까요?',
+        '같은 보기를 한 번 더 눌러 답을 확인해 주세요.',
+        '보기로 돌아가기',
+      ),
+      _ when _tries > 0 => (
+        '정답을 다시 찾아볼까요?',
+        '아직 답을 확인하는 중이에요. 힌트나 호롱이의 설명을 보고 다시 풀어 보세요.',
+        '다시 풀기',
+      ),
+      _ when prompt.isOpenChoice => (
+        '어떻게 생각하는지 골라 볼까요?',
+        '보기를 고르면 호롱이의 이야기를 이어서 들을 수 있어요.',
+        '보기 고르기',
+      ),
+      _ => (
+        '먼저 답을 찾아볼까요?',
+        '이 문제의 답을 확인한 뒤 다음으로 넘어갈 수 있어요.',
+        '문제로 돌아가기',
+      ),
+    };
+    _progressPromptOpen = true;
+    try {
+      await showDialog<void>(
+        context: context,
+        builder: (dialogContext) => AlertDialog(
+          key: const ValueKey('elem-concept-progress-prompt'),
+          title: Text(title),
+          content: Text(message),
+          actions: [
+            FilledButton(
+              key: const ValueKey('elem-concept-progress-return'),
+              style: elemFilled(),
+              onPressed: () => Navigator.of(dialogContext).pop(),
+              child: Text(action),
+            ),
+          ],
+        ),
+      );
+    } finally {
+      _progressPromptOpen = false;
     }
   }
 
@@ -295,7 +383,9 @@ class _ElemStepConceptViewState extends State<ElemStepConceptView> with ElemTwoT
     final prompt = beat.prompt;
     if (prompt == null || _resolved) return;
     final ok = prompt.accepts(raw);
-    ElemPageSfx.play(ok ? ElemSfxEvent.correct : ElemSfxEvent.wrong);
+    if (!prompt.isOpenChoice) {
+      ElemPageSfx.play(ok ? ElemSfxEvent.correct : ElemSfxEvent.wrong);
+    }
     setState(() {
       _picked = raw;
       _tries += 1;
@@ -313,6 +403,31 @@ class _ElemStepConceptViewState extends State<ElemStepConceptView> with ElemTwoT
         _input = '';
         _clearFraction();
       }
+      if (widget.accumulateDialogue) {
+        (_talkAttempts[_key] ??= []).add((
+          answer: raw,
+          reply: _answerReply(prompt, raw, ok),
+          correct: ok,
+        ));
+      }
+    });
+    // 보기 아래에 호롱이 반응·힌트가 붙으면 다음 프레임에 그 칸까지 스크롤한다.
+    _scrollToNewTalk();
+  }
+
+  /// 오른쪽 대화 칸에서 새로 붙은 대사가 보이도록 아래로 내린다.
+  void _scrollToNewTalk() {
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted) return;
+      final ctx = _feedbackKey.currentContext;
+      if (ctx == null) return;
+      final reduce = ElemPageMotion.off(context);
+      Scrollable.ensureVisible(
+        ctx,
+        alignment: 1.0,
+        duration: reduce ? Duration.zero : const Duration(milliseconds: 300),
+        curve: Curves.easeOutCubic,
+      );
     });
   }
 
@@ -494,7 +609,10 @@ class _ElemStepConceptViewState extends State<ElemStepConceptView> with ElemTwoT
             ? '보충 ${_suppStep + 1} / ${_plan.supplements.length}'
             : (step.isIntro ? '시작' : (widget.koreanSteps ? '${_stepNumber(_step)} / $_stepTotal단계' : 'Step ${_stepNumber(_step)} / $_stepTotal')),
         showRightScale: widget.showRightScale ?? !_isScratchRight,
-        actions: widget.stepPicker ? [_stepPickerChip()] : const [],
+        actions: [
+          if (widget.stepPicker) _stepPickerChip(),
+          if (widget.headerAction case final action?) action,
+        ],
         body: ElemInkScope(
           session: _ink,
           child: ElemPageTransition(
@@ -509,6 +627,7 @@ class _ElemStepConceptViewState extends State<ElemStepConceptView> with ElemTwoT
                 board: _board,
                 chat: _talk,
                 aidLeft: _aidLeft,
+                resolved: _resolved || _done.contains(_key),
               ),
             ),
           ),
@@ -597,6 +716,7 @@ class _ElemStepConceptViewState extends State<ElemStepConceptView> with ElemTwoT
       padding: const EdgeInsets.fromLTRB(14, 12, 14, 12),
       child: LayoutBuilder(
               builder: (context, c) {
+                final exprSize = ElemText.boardSize(view.expr);
                 return ElemScrollHint(
                   child: SingleChildScrollView(
                   child: ConstrainedBox(
@@ -615,8 +735,8 @@ class _ElemStepConceptViewState extends State<ElemStepConceptView> with ElemTwoT
                           elemMathText(
                             view.expr,
                             key: const ValueKey('elem-board-expr'),
-                            textAlign: TextAlign.center,
-                            style: const TextStyle(color: EyChrome.ink, fontSize: 30, fontWeight: FontWeight.w900, height: 1.25),
+                            textAlign: exprSize < ElemText.boardExpr ? TextAlign.start : TextAlign.center,
+                            style: TextStyle(color: EyChrome.ink, fontSize: exprSize, fontWeight: FontWeight.w900, height: exprSize < ElemText.boardExpr ? 1.35 : 1.25),
                           ),
                         ],
                         if (view.rule.isNotEmpty) ...[
@@ -677,6 +797,80 @@ class _ElemStepConceptViewState extends State<ElemStepConceptView> with ElemTwoT
     );
   }
 
+  void _markTalkVisited() {
+    if (widget.accumulateDialogue) {
+      _visitedTalk.add((_inSupplement, _index, _beat));
+    }
+  }
+
+  /// Only previously opened beats are replayed. Jumping to a page does
+  /// not expose the unseen questions or replies in between.
+  Iterable<Widget> _earlierTalk(double width) sync* {
+    final prefix = _inSupplement ? 's' : 'm';
+    for (var s = 0; s <= _index; s++) {
+      final beats = _track[s].beats;
+      final end = s == _index ? _beat : beats.length;
+      for (var b = 0; b < end; b++) {
+        if (!_visitedTalk.contains((_inSupplement, s, b))) continue;
+        final item = beats[b];
+        final id = '$prefix-$s-$b';
+        final question = item.prompt?.question;
+        if (item.speech.isNotEmpty) {
+          yield ElemBubble(
+            key: ValueKey('elem-talk-past-$id'),
+            student: item.student,
+            text: item.speech,
+            maxWidth: width,
+          );
+        }
+        if (question != null && question.isNotEmpty && question != item.speech) {
+          yield ElemBubble(
+            key: ValueKey('elem-talk-question-$id'),
+            student: false,
+            text: question,
+            maxWidth: width,
+          );
+        }
+        yield* _answerBubbles(id, width);
+      }
+    }
+  }
+
+  Iterable<Widget> _answerBubbles(String id, double width) sync* {
+    final attempts = _talkAttempts[id] ?? const [];
+    for (var i = 0; i < attempts.length; i++) {
+      final message = attempts[i];
+      yield Padding(
+        key: ValueKey('elem-talk-answer-$id-$i'),
+        padding: const EdgeInsets.only(top: 4),
+        child: ElemBubble(
+          student: true,
+          text: message.answer,
+          maxWidth: width,
+        ),
+      );
+      yield Padding(
+        key: ValueKey('elem-talk-reply-$id-$i'),
+        padding: const EdgeInsets.only(bottom: 5),
+        child: ElemBubble(
+          student: false,
+          text: message.reply,
+          maxWidth: width,
+        ),
+      );
+    }
+  }
+
+  String _answerReply(ElemStepPrompt prompt, String raw, bool correct) {
+    final authored = prompt.reactions[raw];
+    if (authored != null && authored.isNotEmpty) return authored;
+    if (prompt.isOpenChoice) return '그렇게 생각했구나. 같이 살펴보자.';
+    if (correct) return '맞았어!';
+    if (_resolved) return prompt.solvedReveal;
+    if (prompt.hint.isNotEmpty) return prompt.hint;
+    return '아직 아니야. 다시 해 볼까?';
+  }
+
   Widget _talk() {
     return EyPaperCard(
       padding: const EdgeInsets.fromLTRB(10, 8, 10, 8),
@@ -684,12 +878,15 @@ class _ElemStepConceptViewState extends State<ElemStepConceptView> with ElemTwoT
         builder: (context, c) {
           return ElemScrollHint(
             child: SingleChildScrollView(
+            key: const ValueKey('elem-talk-scroll'),
             child: ConstrainedBox(
               constraints: BoxConstraints(minHeight: c.maxHeight),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
+                  if (widget.accumulateDialogue) ..._earlierTalk(c.maxWidth),
                   if (beat.speech.isNotEmpty)
+                    // The active beat alone keeps its existing reveal animation.
                     ElemChatMessage(
                       key: ValueKey('elem-chat-$_step-$_beat'),
                       student: beat.student,
@@ -722,6 +919,7 @@ class _ElemStepConceptViewState extends State<ElemStepConceptView> with ElemTwoT
                       child: Builder(builder: (bc) => ElemExternalFigures.buildLoose(bc, beat.figure! as ElemExternalFigure)),
                     ),
                   ],
+                  KeyedSubtree(key: _feedbackKey, child: const SizedBox(height: 1)),
                 ],
               ),
             ),
@@ -769,6 +967,9 @@ class _ElemStepConceptViewState extends State<ElemStepConceptView> with ElemTwoT
         ),
         const SizedBox(height: 6),
         if (prompt.isChoice) _choicesWithHint(prompt) else _keypad(),
+        if (widget.accumulateDialogue)
+          ..._answerBubbles(_key, 460)
+        else ...[
         if (_tries > 0 && !_correct) ...[
           const SizedBox(height: 8),
           Text(
@@ -777,7 +978,7 @@ class _ElemStepConceptViewState extends State<ElemStepConceptView> with ElemTwoT
             style: const TextStyle(color: EyChrome.wrongInk, fontSize: 14, fontWeight: FontWeight.w800),
           ),
         ],
-        if (_correct) ...[
+        if (_correct && !prompt.isOpenChoice) ...[
           const SizedBox(height: 8),
           const Text(
             '맞았어!',
@@ -802,6 +1003,7 @@ class _ElemStepConceptViewState extends State<ElemStepConceptView> with ElemTwoT
             key: const ValueKey('elem-step-reveal'),
             style: const TextStyle(color: EyChrome.ink, fontSize: 15, fontWeight: FontWeight.w700, height: 1.25),
           ),
+        ],
         ],
       ],
     );
@@ -844,6 +1046,34 @@ class _ElemStepConceptViewState extends State<ElemStepConceptView> with ElemTwoT
   static bool examChoices(ElemStepPrompt prompt) => prompt.choices.length >= 3 && prompt.choices.every((c) => RegExp(r'^[ㄱㄴㄷㄹ, ]+$').hasMatch(c));
 
   Widget _choices(ElemStepPrompt prompt) {
+    if (widget.wrapChoices) {
+      return Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          for (var i = 0; i < prompt.choices.length; i++)
+            Padding(
+              padding: const EdgeInsets.only(bottom: 6),
+              child: ElemReadableChoice(
+                text: _label(prompt, i),
+                style: const TextStyle(color: EyChrome.ink, fontSize: 16, height: 1.25, fontWeight: FontWeight.w800),
+                horizontalSpace: 24,
+                buildOption: (label) => _popWrap(prompt.choices[i], OutlinedButton(
+                  key: ValueKey('elem-step-choice-$i'),
+                  style: elemOutlined().copyWith(
+                    alignment: Alignment.centerLeft,
+                    padding: const WidgetStatePropertyAll(EdgeInsets.symmetric(horizontal: 12, vertical: 9)),
+                    backgroundColor: WidgetStatePropertyAll(_choiceFill(prompt, prompt.choices[i])),
+                    foregroundColor: const WidgetStatePropertyAll(EyChrome.ink),
+                    side: _armedSide(prompt.choices[i]),
+                  ),
+                  onPressed: _resolved ? null : () => _tapChoice(prompt.choices[i]),
+                  child: label,
+                )),
+              ),
+            ),
+        ],
+      );
+    }
     if (widget.numberedChoices && examChoices(prompt)) {
       return Wrap(
         spacing: 6,
@@ -943,6 +1173,9 @@ class _ElemStepConceptViewState extends State<ElemStepConceptView> with ElemTwoT
 
   Color _choiceFill(ElemStepPrompt prompt, String c) {
     if (widget.twoTapConfirm && !_resolved && tapArmed == c) return kElemTwoTapArmedFill;
+    if (prompt.isOpenChoice) {
+      return _picked == c ? kElemTwoTapArmedFill : EyChrome.paperCard;
+    }
     if (!_resolved && _picked != c) return EyChrome.paperCard;
     if (prompt.accepts(c) && (_resolved || _picked == c)) return EyChrome.choiceCorrect;
     if (_picked == c) return EyChrome.choiceWrong;
@@ -1303,11 +1536,21 @@ class _ElemStepConceptViewState extends State<ElemStepConceptView> with ElemTwoT
           ),
         ),
         const SizedBox(width: 8),
-        FilledButton(
-          key: ValueKey(_last ? (_inSupplement ? 'elem-concept-main-next' : 'elem-concept-finish') : 'elem-concept-next'),
-          style: _nextKey(elemFilled()),
-          onPressed: _canNext ? _next : null,
-          child: Text(_last ? (_inSupplement ? '본편으로' : widget.finishLabel) : '다음'),
+        Semantics(
+          key: _canNext ? null : const ValueKey('elem-concept-progress-blocked'),
+          hint: _canNext ? null : '아직 넘어갈 수 없어요. 눌러서 안내를 확인하세요.',
+          child: FilledButton(
+            key: ValueKey(_last ? (_inSupplement ? 'elem-concept-main-next' : 'elem-concept-finish') : 'elem-concept-next'),
+            style: _nextKey(_canNext
+              ? elemFilled()
+              : elemFilled().copyWith(
+                  backgroundColor: const WidgetStatePropertyAll(EyChrome.disabledFill),
+                  foregroundColor: const WidgetStatePropertyAll(EyChrome.disabledInk),
+                  side: const WidgetStatePropertyAll(BorderSide(color: EyChrome.line)),
+                )),
+            onPressed: _canNext ? _next : _showProgressPrompt,
+            child: Text(_last ? (_inSupplement ? '본편으로' : widget.finishLabel) : '다음'),
+          ),
         ),
       ],
     );

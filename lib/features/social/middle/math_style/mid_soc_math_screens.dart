@@ -34,6 +34,7 @@ Widget midSocMathNodeScreen(MidSocialUnit u, MidSocMathNode n, {VoidCallback? on
           builder: (context) => _scaled(context, MidSocQuizScreen(
             title: '${u.title} · ${n.label}',
             unitId: u.id,
+            wrongNoteSubject: 'mid_soc_c${u.course}',
             bank: n.bank!(),
             concept: n.concept,
             accent: midSocCourseAccent(u.course),

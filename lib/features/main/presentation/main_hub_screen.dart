@@ -22,13 +22,18 @@ import 'package:morpheusmath/features/main/presentation/widgets/lobby_wall_plaqu
 import 'package:morpheusmath/features/entrance_exam/data/entrance_exam_repository.dart';
 import 'package:morpheusmath/features/entrance_exam/data/horong_daily_mission_repository.dart';
 import 'package:morpheusmath/features/entrance_exam/presentation/entrance_application_screen.dart';
+import 'package:morpheusmath/features/entrance_exam/presentation/entrance_start_choice.dart';
 import 'package:morpheusmath/features/entrance_exam/presentation/entrance_story_episode1_screen.dart';
 import 'package:morpheusmath/features/entrance_exam/presentation/horong_daily_mission_box_screen.dart';
 import 'package:morpheusmath/features/entrance_exam/presentation/horong_memory_orb_plate.dart';
+import 'package:morpheusmath/features/horong_orb/data/horong_orb_wallet.dart';
 import 'package:morpheusmath/features/math_diagnostic/data/learner_grade_repository.dart';
 import 'package:morpheusmath/features/math_diagnostic/domain/learner_grade_preference.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/lobby_button_style.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/lobby_annex_button.dart';
+import 'package:morpheusmath/features/main/presentation/widgets/lobby_entrance_exam_button.dart';
+import 'package:morpheusmath/features/main/presentation/widgets/lobby_sim_room_button.dart';
+import 'package:morpheusmath/features/social/sim_room/sim_room_screen.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/lobby_floor_travel.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/lobby_hollong_blink.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/lobby_profile_chip.dart';
@@ -103,6 +108,8 @@ class _MainHubScreenState extends ConsumerState<MainHubScreen> {
     );
     if (!shouldShow) return;
     if (!mounted) return;
+    final choice = await showEntranceStartChoiceDialog(context);
+    if (!mounted || choice != EntranceStartChoice.takeExam) return;
     final result = await Navigator.of(
       context,
     ).push(EntranceApplicationScreen.route(firstVisit: true));
@@ -112,7 +119,9 @@ class _MainHubScreenState extends ConsumerState<MainHubScreen> {
       builder: (dialogContext) => AlertDialog(
         key: const ValueKey('entrance-application-deferred-guide'),
         title: const Text('입학시험은 나중에도 볼 수 있어요'),
-        content: const Text('로비에 있는 호롱이를 누르면 입학 원서를 다시 작성하고 입학시험을 시작할 수 있어요.'),
+        content: const Text(
+          '로비의 진단평가 버튼이나 호롱, 성적표를 누르면 입학 원서를 다시 작성하고 진단평가를 시작할 수 있어요.',
+        ),
         actions: [
           FilledButton(
             onPressed: () => Navigator.of(dialogContext).pop(),
@@ -348,6 +357,22 @@ class _MainHubScreenState extends ConsumerState<MainHubScreen> {
                     safePadding: pad,
                     onTap: () => context.go(AppRoutes.childrenLearning),
                   ),
+                  // [sim_room_entry_20261203] 별관 학습소 옆 시뮬레이션 룸 입구
+                  LobbySimRoomButton(
+                    viewport: viewport,
+                    safePadding: pad,
+                    onTap: () => Navigator.of(context).push(SocialSimRoomScreen.route()),
+                  ),
+                  LobbyEntranceExamButton(
+                    viewport: viewport,
+                    safePadding: pad,
+                    onTap: () {
+                      final currentGrade = ref
+                          .read(learnerGradeRepositoryProvider)
+                          .load();
+                      openEntranceExamEntry(context, grade: currentGrade);
+                    },
+                  ),
                   Positioned.fromRect(
                     rect: slot,
                     child: LobbyProfileChip(
@@ -424,6 +449,7 @@ class _MainHubScreenState extends ConsumerState<MainHubScreen> {
       openEntranceExamEntry(context, grade: grade);
       return;
     }
+    final orbBalance = ref.read(horongOrbControllerProvider).balance;
     showDialog<void>(
       context: context,
       builder: (ctx) {
@@ -473,7 +499,8 @@ class _MainHubScreenState extends ConsumerState<MainHubScreen> {
                     key: const ValueKey('horong-entry-story'),
                     icon: Icons.auto_stories_outlined,
                     title: '호롱 이야기',
-                    subtitle: '첫 입학 진단으로 열린 이야기',
+                    subtitle:
+                        '새 장면마다 호롱의 구슬 ${HorongOrbCosts.storyScene}개 · 지금 $orbBalance개',
                     accent: const Color(0xFF9A531D),
                     background: const Color(0xFFFFECD6),
                     onTap: () {

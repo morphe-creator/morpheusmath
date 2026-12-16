@@ -297,7 +297,7 @@ void main() {
               .content
           as List<int>,
     );
-    expect(off.contains('개념정리'), isFalse);
+    expect(off.contains('명제1 개념정리'), isFalse);
     expect(off.contains('__DIAGRAM:'), isFalse);
 
     final xml = utf8.decode(

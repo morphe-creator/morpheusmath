@@ -508,12 +508,15 @@ final ElemTree _g4ShapeMove = conceptTree(
     stage('초4-이동-02', 'compute', _c, '어떻게 움직였을까?', 9, 'E4-MOV-02-C', (r, i) {
       final k = r.nextInt(kMoves.length);
       final names = [for (final m in kMoves) m.$2];
-      final n = rnd(r, 2, 9);
+      final n = rnd(r, 2, 30);
       return switch (i % 3) {
-        0 || 1 => pickWord(r, '왼쪽 조각을 어떻게 움직이면 오른쪽 조각이 될까요?', kMoves[k].$2, names,
+        0 => pickWord(r, '왼쪽 조각을 어떻게 움직이면 오른쪽 조각이 될까요?', kMoves[k].$2, names,
             '${eunNeun(kMoves[k].$2)} 그림처럼 바뀌어요.', figure: ElemTileFigure(kMoves[k].$1), count: 3),
+        // 그림 문제는 가짓수가 6개뿐이라 20·30문항에서 되풀이된다. 뒤집기 횟수 문제를 같은 보기 꼴로 섞는다.
+        1 => pickWord(r, '오른쪽으로 $n번 뒤집은 모양은 어느 것과 같을까요?', n.isEven ? '처음 모양' : '오른쪽으로 1번 뒤집은 모양',
+            const ['처음 모양', '오른쪽으로 1번 뒤집은 모양', '시계 방향으로 90° 돌린 모양'], n.isEven ? '2번 뒤집으면 제자리예요.' : '짝수 번은 제자리, 남는 1번만 생각해요.'),
         _ => numQ('시계 방향으로 90°씩 $n번 돌린 것은 시계 방향으로 몇 도 돌린 것과 같을까요? (360°보다 작게)', (90 * n) % 360,
-            '${times(90, n)} = ${90 * n}°, 360°를 빼면 ${(90 * n) % 360}°'),
+            '${times(90, n)} = ${90 * n}°, 360°를 뺄 수 있는 만큼 빼면 ${(90 * n) % 360}°'),
       };
     }),
   ],
@@ -554,6 +557,12 @@ final ElemTree _g4MoveApplied = appliedTree(
         '오른쪽 ${a + b}칸, 위 ${c + d}칸, 모두 ${a + b + c + d}칸');
   },
   speed: (r, i) {
+    if (i % 3 == 2) {
+      // 그림 문제만으로는 가짓수가 6개뿐이라 20·30문항에서 되풀이된다. 뒤집기 횟수 문제를 섞는다.
+      final n = rnd(r, 2, 30);
+      return pickWord(r, '오른쪽으로 $n번 뒤집은 모양은 어느 것과 같을까요?', n.isEven ? '처음 모양' : '오른쪽으로 1번 뒤집은 모양',
+          const ['처음 모양', '오른쪽으로 1번 뒤집은 모양', '시계 방향으로 90° 돌린 모양'], n.isEven ? '2번 뒤집으면 제자리예요.' : '짝수 번은 제자리, 남는 1번만 생각해요.');
+    }
     final k = r.nextInt(kMoves.length);
     return pickWord(r, '어떻게 움직였을까요?', kMoves[k].$2, [for (final m in kMoves) m.$2], yeyo(kMoves[k].$2), figure: ElemTileFigure(kMoves[k].$1));
   },
@@ -617,6 +626,24 @@ final ElemTree _g4Bar = conceptTree(
         2 => numQ('가장 많은 것과 가장 적은 것의 차는?', hi - lo, '${minus(hi, lo)} = ${hi - lo}', figure: f),
         _ => numQ('모두 더하면 얼마일까요?', f.values.reduce((a, b) => a + b), f.values.join(' + '), figure: f),
       };
+    }),
+    stage('초4-막대-01', 'story', _c, '막대그래프로 근거 찾기', 29, 'E4-BAR-01-W', (r, i) {
+      final tick = pick(r, const [2, 5, 10]);
+      final a = rnd(r, 6, 10) * tick, b = rnd(r, 2, 5) * tick;
+      final c = rnd(r, 2, 8) * tick, d = rnd(r, 3, 7) * tick;
+      final f = ElemBarGraphFigure(const ['가 반', '나 반', '다 반', '라 반'], [a, b, c, d], step: tick, unit: '권');
+      if (i % 3 == 0) {
+        final x = rnd(r, 1, (a - b) ~/ 2);
+        return numQ('학급별로 도서관에 기증한 책 수예요. 가 반에 적힌 책 가운데 $x권은 사실 나 반이 기증했어요. 기록을 바로잡으면 나 반의 책은 몇 권일까요?',
+            b + x, '나 반 막대는 $b권이에요. 잘못 붙어 있던 $x권을 나 반으로 옮기므로 $b + $x = ${b + x}권이에요.', figure: f);
+      }
+      if (i % 3 == 1) {
+        final goal = a + c + rnd(r, 2, 27);
+        return numQ('학급별로 기증한 책 수예요. 가 반과 다 반의 책만 모아 $goal권을 보내기로 했어요. 두 반은 몇 권을 더 모아야 할까요?',
+            goal - a - c, '필요한 막대는 가 반 $a권, 다 반 $c권이에요. 두 반을 더한 ${a + c}권을 목표 $goal권에서 빼요.', figure: f);
+      }
+      return numQ('학급별로 기증한 책 수예요. 가 반에서 나 반으로 옮기는 대신, 나 반이 책을 새로 모아 가 반과 같은 수를 만들려고 해요. 몇 권 더 모아야 할까요?',
+          a - b, '가 반은 $a권, 나 반은 $b권이므로 $a − $b = ${a - b}권이에요. 가 반의 수가 줄지 않으므로 차를 반으로 나누지 않아요.', figure: f);
     }),
   ],
 );

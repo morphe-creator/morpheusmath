@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:morpheusmath/core/widgets/cosmic_dialog_shell.dart';
 import 'package:morpheusmath/features/korean/presentation/korean_data_production_screen.dart';
+import 'package:morpheusmath/features/korean/presentation/korean_quick_ai_studio_screen.dart';
 import 'package:morpheusmath/features/korean/presentation/korean_passage_list_screen.dart';
 import 'package:morpheusmath/l10n/app_localizations.dart';
 
@@ -45,6 +46,21 @@ class KoreanPassageStudioLaunchDialog extends StatelessWidget {
               Navigator.of(context).push(
                 MaterialPageRoute(
                   builder: (_) => const KoreanPassageListScreen(),
+                ),
+              );
+            },
+          ),
+          const SizedBox(height: 12),
+          _StudioOptionCard(
+            title: '⚡ 빠른 비문학 분석',
+            description: '지문 붙여넣기·사진 → 문단 분석 + 문제세트 + Word·PDF 한 번에',
+            icon: Icons.bolt,
+            accentColor: Colors.amberAccent,
+            onTap: () {
+              Navigator.of(context).pop();
+              Navigator.of(context).push(
+                MaterialPageRoute(
+                  builder: (_) => const KoreanQuickAiStudioScreen(),
                 ),
               );
             },

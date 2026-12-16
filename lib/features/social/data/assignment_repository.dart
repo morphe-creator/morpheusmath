@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'package:morpheusmath/features/math_training/elementary/data/elem_homework.dart';
 
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_auth/firebase_auth.dart';
@@ -262,6 +263,9 @@ class AssignmentRepository {
       'minScore': ?minScore,
       'assignedAt': DateTime.now().toIso8601String(),
     };
+    if (ElemHomework.isElemStage(stageId)) {
+      payload['minAppVersion'] = ElemHomework.minAppVersion;
+    }
     payload['deadlineAt'] = effectiveDeadline.toIso8601String();
     await db.collection('assignments').add(payload);
     return null;

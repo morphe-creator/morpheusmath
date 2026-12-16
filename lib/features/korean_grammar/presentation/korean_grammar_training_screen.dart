@@ -2,6 +2,7 @@ import 'dart:async';
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
+import 'package:morpheusmath/core/widgets/study_wrong_note_button.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:morpheusmath/core/widgets/pannable_map_viewport.dart';
@@ -12,6 +13,9 @@ import 'package:morpheusmath/core/services/lesson_chapters.dart';
 import 'package:morpheusmath/core/services/lesson_mastery_store.dart';
 import 'package:morpheusmath/core/services/lesson_star_policy.dart';
 import 'package:morpheusmath/core/widgets/achievement_star_row.dart';
+import 'package:morpheusmath/core/learning_pass/learning_pass_sheet.dart';
+import 'package:morpheusmath/features/korean_grammar/data/korean_grammar_learning_pass.dart';
+import 'package:morpheusmath/features/social/data/cloud_sync_service.dart';
 import 'package:morpheusmath/features/korean_grammar/data/korean_grammar_curriculum.dart';
 import 'package:morpheusmath/features/korean_grammar/data/korean_grammar_domains.dart';
 import 'package:morpheusmath/features/korean_grammar/data/korean_grammar_forest.dart';
@@ -473,6 +477,24 @@ class _GrammarHeader extends ConsumerWidget {
               ],
             ),
           ),
+          StudyWrongNoteButton(subject: koreanGrammarMiddlePassSubject().id,
+            title: '중등 국어 문법', accent: SocialStudyChrome.seal,
+            iconOnly: MediaQuery.sizeOf(context).width < 600),
+          LearningPassChip(
+            subject: koreanGrammarMiddlePassSubject(),
+            accent: SocialStudyChrome.seal,
+            paper: SocialStudyChrome.paperCard,
+            compact: true,
+            onChanged: () async {
+              // 공용 id와 함께 국어문법 bool 키(서버 treePasses.koreanGrammarMiddle)도 켠다.
+              await ref.read(lessonMasteryStoreProvider).markKoreanGrammarMiddleOwned();
+              ref.invalidate(lessonMasteryStoreProvider);
+              try {
+                ref.read(cloudSyncServiceProvider).pushTreePasses().ignore();
+              } catch (_) {}
+            },
+          ),
+          const SizedBox(width: 8),
           TextButton(
             key: const ValueKey('korean-grammar-exam-open'),
             onPressed: onExam,

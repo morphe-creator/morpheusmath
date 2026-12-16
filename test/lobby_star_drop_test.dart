@@ -20,12 +20,17 @@ void main() {
   });
 
   test('한 방에는 활성 별이 최대 하나다', () {
-    expect(LobbyStarLimits.maxStars, 1);
+    expect(LobbyStarLimits.maxStars, 5);
+    expect(LobbyStarLimits.maxStarsPerRoom, 1);
   });
 
   test('별 배치 방 ID는 서로 겹치지 않는다', () {
     expect(LobbyStarRooms.all.toSet().length, LobbyStarRooms.all.length);
-    expect(LobbyStarRooms.all.length, 12);
+    expect(LobbyStarRooms.all.length, 13);
+    expect(
+      LobbyStarRooms.all,
+      containsAll([LobbyStarRooms.floor4Lobby, LobbyStarRooms.floor5Lobby]),
+    );
   });
 
   test('로비 별은 바닥 한 줄에만 붙지 않는다', () {
@@ -62,14 +67,13 @@ void main() {
   });
 
   test('아직 찾지 못한 개수는 1층 로비에만 그린다', () {
-    expect(LobbyStarClaim.showsRemainingCount(LobbyStarRooms.mainLobby), isTrue);
+    expect(
+      LobbyStarClaim.showsRemainingCount(LobbyStarRooms.mainLobby),
+      isTrue,
+    );
     for (final room in LobbyStarRooms.all) {
       if (room == LobbyStarRooms.mainLobby) continue;
-      expect(
-        LobbyStarClaim.showsRemainingCount(room),
-        isFalse,
-        reason: room,
-      );
+      expect(LobbyStarClaim.showsRemainingCount(room), isFalse, reason: room);
     }
   });
 }

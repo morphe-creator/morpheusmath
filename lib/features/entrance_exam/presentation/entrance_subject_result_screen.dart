@@ -27,12 +27,28 @@ class EntranceSubjectResultScreen extends ConsumerWidget {
   final LearnerGradeChoice grade;
   final int? promotionScore;
 
+  bool get _commonHigh => entranceBandFor(grade) == EntranceBand.high &&
+      (subject == EntranceSubject.science || subject == EntranceSubject.social);
+
+  String _verdictLabel(EntranceVerdict verdict) => !_commonHigh
+      ? verdict.labelKo
+      : switch (verdict) {
+          EntranceVerdict.below => '공통 기초 보완',
+          EntranceVerdict.onLevel => '공통 기초 확인',
+          EntranceVerdict.ahead => '공통 기초 안정',
+        };
+
   String _letterText() {
     final weak = result.weakItemScores;
     final name = weak.isEmpty
         ? null
         : (weak.first.titleKo.isNotEmpty ? weak.first.titleKo : weak.first.laneTitle);
     final subjectName = subject.labelKo;
+    if (_commonHigh) {
+      return name == null
+          ? '이번에는 통합 교과의 공통 기초를 확인했어요.'
+          : '이번 공통 기초 진단에는 보완할 단원이 나왔어요. $name부터 함께 다시 봐요.';
+    }
     return switch (result.verdict) {
       EntranceVerdict.ahead => name == null
           ? '잘했어! $subjectName 문제를 거의 다 맞혔어. 다음 단계도 도전해 볼 수 있어.'
@@ -154,7 +170,7 @@ class EntranceSubjectResultScreen extends ConsumerWidget {
                     ),
                     const Spacer(),
                     Text(
-                      result.verdict.labelKo,
+                      _verdictLabel(result.verdict),
                       style: const TextStyle(
                         color: SocialStudyChrome.ink,
                         fontWeight: FontWeight.w900,
@@ -180,6 +196,10 @@ class EntranceSubjectResultScreen extends ConsumerWidget {
                     '매일 학습 시작 단계  ${result.startStep.labelKo}',
                     style: const TextStyle(color: SocialStudyChrome.inkSoft),
                   ),
+                ],
+                if (_commonHigh) ...[
+                  const SizedBox(height: 8),
+                  const Text('통합 교과 1·2의 공통 기초 결과이며, 학년별 선택 과목 성취도는 포함하지 않아요.'),
                 ],
                 if (historyNote != null) ...[
                   const SizedBox(height: 8),
@@ -222,7 +242,7 @@ class EntranceSubjectResultScreen extends ConsumerWidget {
                   Padding(
                     padding: const EdgeInsets.only(bottom: 6),
                     child: Text(
-                      '${a.area.labelKo}  ${a.correct}/${a.total}  ·  ${a.verdict.labelKo}',
+                      '${a.area.labelKo}  ${a.correct}/${a.total}  ·  ${_verdictLabel(a.verdict)}',
                       style: const TextStyle(color: SocialStudyChrome.ink),
                     ),
                   ),

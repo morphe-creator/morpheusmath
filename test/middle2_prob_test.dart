@@ -333,6 +333,40 @@ void main() {
     expect(bad, isEmpty, reason: '${bad.length}개\n${bad.take(12).join('\n')}');
   });
 
+  test('확률이 될 수 없는 값 문항은 0보다 작거나 1보다 큰 보기가 정확히 하나다', () {
+    final unit = ElemCourses.forGrade(8)!.units.firstWhere((u) => u.id == 'm2-prob');
+    final stage = unit.trees
+        .firstWhere((t) => t.id == '중2-확률-03')
+        .stages
+        .firstWhere((s) => s.id.endsWith('/compute2'));
+    var checked = 0;
+    for (var seed = 0; seed < 120; seed++) {
+      final problems = stage.buildSet(Random(seed * 97 + 11), count: 30);
+      for (final p in problems.where(
+        (p) => p.prompt.contains('확률이 될 수 없는 것은'),
+      )) {
+        checked++;
+        double valueOf(String choice) {
+          final fraction = _fracs(choice);
+          if (fraction.isNotEmpty) {
+            return fraction.single.$1 / fraction.single.$2;
+          }
+          return double.parse(choice);
+        }
+
+        final invalid = p.choices!
+            .where((choice) {
+              final value = valueOf(choice);
+              return value < 0 || value > 1;
+            })
+            .toList();
+        expect(p.choices, hasLength(5), reason: '${p.choices}');
+        expect(invalid, [p.answer], reason: '${p.prompt} ${p.choices}');
+      }
+    }
+    expect(checked, greaterThan(300));
+  });
+
   test('세트 안에 같은 문항이 없다(10 · 20 · 30문제)', () {
     final u = ElemCourses.forGrade(8)!.units.firstWhere((u) => u.id == 'm2-prob');
     for (final t in u.allTrees) {

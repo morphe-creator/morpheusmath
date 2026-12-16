@@ -1,0 +1,6 @@
+# 화학 반응의 세계 4~6차시 검수
+- 공식: [교육부 고시 과학과 교육과정 별책 9](https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0&m=040401&opType=N&s=moe) [12반응01-04] 염의 가수 분해와 이온화 상수, [12반응01-05] 생체 완충, [12반응02-01] 전자의 이동·산화수·반쪽 반응 완성. 경기도교육청 [2025 중등 논술형 평가 길라잡이 94~95쪽](https://www.goe.go.kr/resource/old/BBSMSTR_000000030136/BBS_202502250546495451.pdf#page=94)의 반쪽 반응 적용도 대조했다.
+- 과학 근거: OpenStax [염의 가수 분해](https://openstax.org/books/chemistry-2e/pages/14-4-hydrolysis-of-salts), [완충](https://openstax.org/books/chemistry-2e/pages/14-6-buffers), [산화·환원 반응 맞추기](https://openstax.org/books/chemistry-2e/pages/17-1-review-of-redox-chemistry). 혈액은 CO₂를 교환하는 열린 계로 밀폐 모형과 구별했고, 복잡한 pH 계산을 요구하지 않는다. 양이온 Kₐ와 음이온 Kᵦ 비교는 묽은 1:1 염으로 조건을 밝혔다. 마지막 반쪽 식의 원자수, 전자 상쇄, 좌우 총전하(+6)를 검산했다.
+- 겹치는 기출: [2025학년도 9월 모평 화학Ⅱ 4번](https://wdown.ebsi.co.kr/W61001/01exam/20240904/go3/g_che2_hsj_2ADFBXM4.pdf#page=1)의 염 수용액 액성 분류, [2024년 7월 학력평가 화학Ⅱ](https://wdown.ebsi.co.kr/W61001/01exam/20240711/go3/g_che2_hsj_18F65HZP.pdf)의 완충 관련 정성 판단을 참고했다. 문장·수치·자료는 새로 만들었다.
+- 개념 확인 12개, 평가 48문항, WebP 3개. 각 평가의 R1 자료해석/R2 실전1/R3 실전2는 분리했다. 표의 pH와 전하·첨자를 읽을 수 있는지 눈으로 확인했다. 기기·3층·배포 변경은 없다.
+- 다음: 07 전지의 발전·실용 전지 구조, 08 화학 전지의 원리·표준 환원 전위, 09 전기 분해와 활용. 각각 [12반응02-02~04]에 해당하며 산화·환원 적정을 독립 차시로 놓지 않는다.

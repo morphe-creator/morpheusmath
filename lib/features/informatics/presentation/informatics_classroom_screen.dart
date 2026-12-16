@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:morpheusmath/core/widgets/study_wrong_note_button.dart';
 import 'package:go_router/go_router.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -9,9 +10,11 @@ import 'package:morpheusmath/features/informatics/data/informatics_worksheet.dar
 import 'package:morpheusmath/features/worksheet_export/worksheet_export_launcher.dart';
 import 'package:morpheusmath/features/informatics/data/informatics_catalog.dart';
 import 'package:morpheusmath/features/informatics/domain/informatics_concept_txt.dart';
+import 'package:morpheusmath/features/informatics/domain/informatics_course.dart';
 import 'package:morpheusmath/features/informatics/domain/informatics_practice_txt.dart';
 import 'package:morpheusmath/features/informatics/presentation/informatics_practice_screen.dart';
 import 'package:morpheusmath/features/informatics/presentation/informatics_concept_lesson.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_course_screen.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_subunit_chain.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_widgets.dart';
 import 'package:morpheusmath/features/science/presentation/mech_energy/ey_chrome.dart';
@@ -31,13 +34,17 @@ class InformaticsClassroomScreen extends StatefulWidget {
       _InformaticsClassroomScreenState();
 }
 
+enum _ClassroomTab { information, aiMath, aiBasics }
+
 class _InformaticsClassroomScreenState
     extends State<InformaticsClassroomScreen> {
   AssetBundle? _bundle;
   late Future<List<InformaticsCatalogEntry>> _catalog;
+  Future<List<InformaticsCatalogEntry>>? _aiBasicsCatalog;
   final _vScroll = ScrollController();
   final _hScroll = ScrollController();
   InformaticsProgress? _progress;
+  _ClassroomTab _activeTab = _ClassroomTab.information;
 
   @override
   void initState() {
@@ -68,6 +75,9 @@ class _InformaticsClassroomScreenState
     if (!identical(bundle, _bundle)) {
       _bundle = bundle;
       _catalog = InformaticsCatalog.load(bundle);
+      _aiBasicsCatalog = _activeTab == _ClassroomTab.aiBasics
+          ? InformaticsCatalog.load(bundle, course: InformaticsCourse.aiBasics)
+          : null;
     }
   }
 
@@ -110,7 +120,7 @@ class _InformaticsClassroomScreenState
             keyPrefix: 'informatics-unit',
             id: unit.id,
             title: unit.title,
-            index: int.parse(unit.id.substring(4)),
+            index: unit.number,
             stars: null,
             showStars: false,
             onTap: () => _openUnit(unit),
@@ -159,18 +169,23 @@ class _InformaticsClassroomScreenState
     );
   }
 
-  Widget _treeMap(List<InformaticsCatalogEntry> units) {
+  Widget _treeMap(
+    List<InformaticsCatalogEntry> units,
+    InformaticsCourse course,
+  ) {
+    final aiBasics = course == InformaticsCourse.aiBasics;
+    final keyPrefix = aiBasics ? 'ai-basics' : 'informatics';
     const mapWidth =
         16 +
         ElemUnitMapNode.width +
         5 * (ElemChainLink.width + ElemSubunitNode.width);
     return LayoutBuilder(
-      key: const ValueKey('informatics-unit-list'),
+      key: ValueKey('$keyPrefix-unit-list'),
       builder: (context, constraints) => Scrollbar(
         controller: _vScroll,
         thumbVisibility: true,
         child: SingleChildScrollView(
-          key: const ValueKey('informatics-map-vertical'),
+          key: PageStorageKey('$keyPrefix-map-vertical'),
           controller: _vScroll,
           padding: const EdgeInsets.fromLTRB(8, 0, 8, 24),
           child: Scrollbar(
@@ -179,7 +194,7 @@ class _InformaticsClassroomScreenState
             notificationPredicate: (notification) =>
                 notification.metrics.axis == Axis.horizontal,
             child: SingleChildScrollView(
-              key: const ValueKey('informatics-map-horizontal'),
+              key: PageStorageKey('$keyPrefix-map-horizontal'),
               controller: _hScroll,
               scrollDirection: Axis.horizontal,
               child: ConstrainedBox(
@@ -194,7 +209,9 @@ class _InformaticsClassroomScreenState
                   children: [
                     Padding(
                       padding: const EdgeInsets.fromLTRB(4, 0, 4, 8),
-                      child: ElemPaneLabel('고1 정보 · ${units.length}개 단원'),
+                      child: ElemPaneLabel(
+                        '${course.heading} · ${units.length}개 단원',
+                      ),
                     ),
                     for (final unit in units) _unitRow(unit),
                   ],
@@ -207,26 +224,109 @@ class _InformaticsClassroomScreenState
     );
   }
 
-  @override
-  Widget build(BuildContext context) => ElemPageScaffold(
-    title: '고등 정보교실',
-    onBack: _close,
-    body: FutureBuilder<List<InformaticsCatalogEntry>>(
-      future: _catalog,
-      builder: (context, snapshot) {
-        if (snapshot.hasError) {
-          debugPrint('Informatics catalogue: ${snapshot.error}');
-          return const _Notice('정보 교실 단원 목록을 열지 못했어요.');
-        }
-        final catalog = snapshot.data;
-        if (catalog == null) {
-          return const Center(child: CircularProgressIndicator());
-        }
-        if (catalog.isEmpty) return const _Notice('아직 준비된 단원이 없어요.');
-        return _treeMap(catalog);
-      },
+  void _selectCourse(_ClassroomTab tab) {
+    if (_activeTab == tab) return;
+    setState(() {
+      _activeTab = tab;
+      if (tab == _ClassroomTab.aiBasics) {
+        _aiBasicsCatalog ??= InformaticsCatalog.load(
+          _bundle!,
+          course: InformaticsCourse.aiBasics,
+        );
+      }
+    });
+  }
+
+  void _backToInformation() => _selectCourse(_ClassroomTab.information);
+
+  Widget _courseSwitch() => Padding(
+    padding: const EdgeInsets.fromLTRB(8, 0, 8, 8),
+    child: Wrap(
+      key: const ValueKey('floor5-course-switch'),
+      spacing: 8,
+      runSpacing: 4,
+      children: [
+        for (final (tab, label, key) in const [
+          (_ClassroomTab.information, '정보', 'floor5-course-informatics'),
+          (_ClassroomTab.aiMath, '인공지능 수학', 'floor5-course-ai-math'),
+          (_ClassroomTab.aiBasics, '인공지능 기초', 'floor5-course-ai-basics'),
+        ])
+          ChoiceChip(
+            label: Text(label, key: ValueKey(key)),
+            selected: _activeTab == tab,
+            showCheckmark: false,
+            onSelected: (_) => _selectCourse(tab),
+            selectedColor: EyChrome.choiceSelected,
+            backgroundColor: EyChrome.paperCard,
+            labelStyle: const TextStyle(color: EyChrome.ink),
+          ),
+      ],
     ),
   );
+
+  @override
+  Widget build(BuildContext context) {
+    final isInformation = _activeTab == _ClassroomTab.information;
+    final course = _activeTab == _ClassroomTab.aiBasics
+        ? InformaticsCourse.aiBasics
+        : InformaticsCourse.information;
+    return PopScope<Object?>(
+      canPop: isInformation,
+      onPopInvokedWithResult: (didPop, _) {
+        if (!didPop && _activeTab != _ClassroomTab.information) {
+          _backToInformation();
+        }
+      },
+      child: _activeTab == _ClassroomTab.aiMath
+          ? ElemCourseScreen(
+              grade: 12,
+              h3AiOnly: true,
+              mapHeader: _courseSwitch(),
+              onMapBack: _backToInformation,
+            )
+          : ElemPageScaffold(
+              title: course.heading,
+              onBack: isInformation ? _close : _backToInformation,
+              body: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  _courseSwitch(),
+                  Align(
+                    alignment: Alignment.centerLeft,
+                    child: Padding(
+                      padding: const EdgeInsets.symmetric(horizontal: 8),
+                      child: StudyWrongNoteButton(subject: course.worksheetId, title: course.label, accent: EyChrome.ink),
+                    ),
+                  ),
+                  Expanded(
+                    child: FutureBuilder<List<InformaticsCatalogEntry>>(
+                      key: ValueKey(course),
+                      future: isInformation ? _catalog : _aiBasicsCatalog,
+                      builder: (context, snapshot) {
+                        if (snapshot.hasError) {
+                          debugPrint(
+                            'Informatics catalogue: ${snapshot.error}',
+                          );
+                          return _Notice('${course.label} 단원 목록을 열지 못했어요.');
+                        }
+                        final catalog = snapshot.data;
+                        if (catalog == null) {
+                          return const Center(
+                            child: CircularProgressIndicator(),
+                          );
+                        }
+                        if (catalog.isEmpty) {
+                          return const _Notice('아직 준비된 단원이 없어요.');
+                        }
+                        return _treeMap(catalog, course);
+                      },
+                    ),
+                  ),
+                ],
+              ),
+            ),
+    );
+  }
 }
 
 typedef _UnitData = ({
@@ -283,6 +383,7 @@ class _InformaticsUnitScreenState
   ) => InformaticsPracticeScreen(
     practice: practice,
     stage: stage,
+    course: widget.unit.course,
     onSubmitted: (score) async {
       final prefs = await SharedPreferences.getInstance();
       final progress = InformaticsProgress(prefs);
@@ -297,7 +398,11 @@ class _InformaticsUnitScreenState
       final wallet = ref.read(horongOrbControllerProvider.notifier);
       final claimed = await progress.claimOrb(
         widget.unit.id,
-        (key) => wallet.earn(1, reason: '정보 실전 2 첫 만점', dedupeKey: key),
+        (key) => wallet.earn(
+          1,
+          reason: '${widget.unit.course.label} 실전 2 첫 만점',
+          dedupeKey: key,
+        ),
       );
       return claimed ? '호롱의 구슬 +1' : null;
     },
@@ -316,7 +421,7 @@ class _InformaticsUnitScreenState
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
                 ElemPaneLabel(
-                  '${widget.unit.id.substring(4)}. ${lesson.title}',
+                  '${widget.unit.number.toString().padLeft(2, '0')}. ${lesson.title}',
                 ),
                 const SizedBox(height: 8),
                 EyPaperCard(

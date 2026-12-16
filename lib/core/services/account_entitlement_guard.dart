@@ -37,6 +37,7 @@ class AccountEntitlementGuard {
     StorageKeys.koreanVocabTreeHigh1Owned,
     StorageKeys.koreanVocabTreeHigh2Owned,
     StorageKeys.koreanVocabTreeHigh3Owned,
+    StorageKeys.koreanGrammarMiddleTreeOwned,
     StorageKeys.elemLabTreeOwnedIds,
     StorageKeys.hangulPaidLevelUnlock,
     StorageKeys.directContentUnlocksV1,

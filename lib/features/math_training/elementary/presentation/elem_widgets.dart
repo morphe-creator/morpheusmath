@@ -21,13 +21,29 @@ import 'package:morpheusmath/features/math_training/elementary/presentation/elem
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_sound_settings.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_text_scale.dart';
 
-/// 저학년 글자 크기.
+/// 저학년 글자 크기. 칠판 짧은 식은 수학 학습소 개념 화면과 같고(30), 긴 본문만 줄인다.
 abstract final class ElemText {
   static const double bubble = 21;
   static const double box = 20;
   static const double prompt = 24;
   static const double button = 18;
   static const double title = 19;
+
+  /// 수학 학습소 개념 칠판의 짧은 식.
+  static const double boardExpr = 30;
+
+  /// 긴 칠판 본문(과학 「오늘의 핵심」 요약 등). 규칙 칸 16과 호롱 대사 21 사이.
+  static const double boardBody = 17;
+
+  /// 이보다 짧고 구간 구분(┃)이 없으면 짧은 식으로 본다.
+  static const int boardExprMaxChars = 40;
+
+  /// 짧은 식은 [boardExpr], 긴 문장·구간 요약은 [boardBody].
+  static double boardSize(String text) {
+    final compact = text.replaceAll(RegExp(r'\s+'), '');
+    if (compact.length <= boardExprMaxChars && !text.contains('┃')) return boardExpr;
+    return boardBody;
+  }
 }
 
 /// 저학년용으로 글씨를 키운 버튼 모양(색 쌍은 EyChrome 그대로).
@@ -52,6 +68,7 @@ class ElemPageScaffold extends StatelessWidget {
     required this.title,
     required this.body,
     this.right = '',
+    this.trailing,
     this.bottom,
     this.onBack,
     this.actions = const [],
@@ -61,6 +78,7 @@ class ElemPageScaffold extends StatelessWidget {
 
   final String title;
   final String right;
+  final Widget? trailing;
   final Widget body;
   final Widget? bottom;
   final VoidCallback? onBack;
@@ -140,6 +158,7 @@ class ElemPageScaffold extends StatelessWidget {
                                     ),
                                   ),
                                 ),
+                        ?trailing,
                         const SizedBox(width: 8),
                       ],
                     ),
@@ -516,36 +535,44 @@ class ElemCountPicker extends StatelessWidget {
     required this.value,
     required this.onChanged,
     this.label = '문제 수',
+    this.compact = false,
   });
 
   final int value;
   final ValueChanged<int> onChanged;
   final String label;
+  final bool compact;
 
   static const List<int> options = [10, 20, 30];
 
   @override
   Widget build(BuildContext context) {
-    return Row(
+    ButtonStyle countStyle(ButtonStyle base) => base.copyWith(
+      minimumSize: const WidgetStatePropertyAll(Size(64, 40)),
+      padding: compact ? const WidgetStatePropertyAll(
+        EdgeInsets.symmetric(horizontal: 10),
+      ) : null,
+    );
+    return Wrap(
+      crossAxisAlignment: WrapCrossAlignment.center,
+      spacing: 6,
       key: const ValueKey('elem-count-picker'),
-      mainAxisSize: MainAxisSize.min,
       children: [
         Text(
           label,
           style: const TextStyle(color: EyChrome.ink, fontSize: 16, fontWeight: FontWeight.w900),
         ),
         for (final n in options) ...[
-          const SizedBox(width: 6),
           n == value
               ? FilledButton(
                   key: ValueKey('elem-count-$n'),
-                  style: elemFilled().copyWith(minimumSize: const WidgetStatePropertyAll(Size(64, 40))),
+                  style: countStyle(elemFilled()),
                   onPressed: () => onChanged(n),
                   child: Text('$n문제'),
                 )
               : OutlinedButton(
                   key: ValueKey('elem-count-$n'),
-                  style: elemOutlined().copyWith(minimumSize: const WidgetStatePropertyAll(Size(64, 40))),
+                  style: countStyle(elemOutlined()),
                   onPressed: () => onChanged(n),
                   child: Text('$n문제'),
                 ),

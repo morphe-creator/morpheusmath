@@ -704,6 +704,12 @@ class AppLocalizationsZh extends AppLocalizations {
   String get settingsSoundEffects => '音效（对/错）';
 
   @override
+  String get settingsBackgroundMusicVolume => '背景音乐音量';
+
+  @override
+  String get settingsSoundEffectsVolume => '音效音量';
+
+  @override
   String get settingsGeminiNotConfigured => 'Gemini：未配置';
 
   @override

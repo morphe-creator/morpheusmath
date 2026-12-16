@@ -162,7 +162,7 @@ class _RecordingTts extends WordTtsService {
   final spoken = <String>[];
 
   @override
-  Future<void> speakKorean(String text, {double rate = 0.45}) async {
+  Future<void> speakKorean(String text, {double rate = 0.45, double? volume}) async {
     spoken.add(text);
   }
 }

@@ -56,7 +56,7 @@ class _IqLabScreenState extends State<IqLabScreen> {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Text(
-                    '40문항을 5단계로 나눠, 1단계부터 조금씩 어려워지게 풀어요.',
+                    '먼저 30문항을 풀고, 결과에 따라 6~8단계 도전 문제가 이어져요.',
                     style: TextStyle(
                       color: _ink,
                       fontSize: 16,
@@ -122,7 +122,7 @@ class _IqLabScreenState extends State<IqLabScreen> {
                 );
               },
               child: const Text(
-                '40문항 시작',
+                '30문항 진단 시작',
                 style: TextStyle(fontWeight: FontWeight.w800, fontSize: 16),
               ),
             ),

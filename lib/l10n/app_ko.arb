@@ -353,6 +353,8 @@
   "fontSize": "글자 크기",
   "settingsBackgroundMusic": "배경음악",
   "settingsSoundEffects": "효과음 (정답/오답)",
+  "settingsBackgroundMusicVolume": "배경음 크기",
+  "settingsSoundEffectsVolume": "효과음 크기",
   "settingsGeminiNotConfigured": "Gemini: 미설정",
   "settingsGeminiConfigured": "Gemini: ...{suffix}",
   "@settingsGeminiConfigured": {
@@ -706,7 +708,7 @@
     }
   },
   "presentedSentence": "제시 문장",
-  "passageLabelDefault": "지문 (Passage)",
+  "passageLabelDefault": "지문",
   "correctAnswerNumber": "정답: {index}번",
   "@correctAnswerNumber": {
     "placeholders": {

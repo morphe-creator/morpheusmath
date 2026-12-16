@@ -34,6 +34,7 @@ import 'package:morpheusmath/features/math_training/data/training_score_reposito
 import 'package:morpheusmath/features/social/data/private_progress_uploader.dart';
 import 'package:morpheusmath/features/social/data/guest_iap_vault.dart';
 import 'package:morpheusmath/features/social/data/progress_ownership.dart';
+import 'package:morpheusmath/features/social/data/revised_classroom_progress.dart';
 import 'package:morpheusmath/features/social/domain/social_models.dart';
 import 'package:morpheusmath/features/word_training/data/word_score_repository.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -1124,10 +1125,13 @@ class CloudSyncService {
           Map<String, dynamic>.from(science!['records'] as Map),
         );
       }
-      if (school?['records'] is Map) {
-        await schoolRepo.mergeStoredRecords(
-          Map<String, dynamic>.from(school!['records'] as Map),
+      if (school?['records'] is Map && _user?.uid == user.uid &&
+          !_ownership.hasConflict(user.uid)) {
+        final records = Map<String, dynamic>.from(school!['records'] as Map);
+        await RevisedClassroomProgress.restore(
+          _prefs, records.remove(RevisedClassroomProgress.section),
         );
+        await schoolRepo.mergeStoredRecords(records);
       }
       if (koreanVocab != null) {
         await KoreanVocabularyCloudProgress.mergeRemote(_prefs, koreanVocab);
@@ -1400,9 +1404,12 @@ class CloudSyncService {
       throw ProgressOfflineException(e);
     }
     // 다른 기기에서 먼저 기록한 레벨을 빈 맵으로 덮지 않도록 서버 백업을 병합한다.
-    // 이 읽기는 보조 단계라 실패해도 저장은 계속한다.
+    // 읽기에 실패하면 빈 기록을 쓰지 않는다.
     try {
-      final existing = await base.get();
+      final existing = await base.get(const GetOptions(source: Source.server));
+      if (_user?.uid != uid || _ownership.hasConflict(uid)) {
+        throw ProgressOwnerConflictException();
+      }
       for (final doc in existing.docs) {
         final data = doc.data();
         if (doc.id == 'koreanVocab') {
@@ -1428,6 +1435,9 @@ class CloudSyncService {
               await _scienceScores.mergeStoredRecords(stored);
               break;
             case 'school':
+              await RevisedClassroomProgress.restore(
+                _prefs, stored.remove(RevisedClassroomProgress.section),
+              );
               await SchoolRecordRepository(_prefs).mergeStoredRecords(stored);
               break;
           }
@@ -1440,7 +1450,13 @@ class CloudSyncService {
       }
     } catch (e, st) {
       debugPrint('CloudSyncService.pushPrivateProgress merge: $e\n$st');
+      if (e is ProgressSaveException) rethrow;
+      throw ProgressOfflineException(e);
     }
+    final classroom = RevisedClassroomProgress.export(_prefs);
+    final school = SchoolRecordRepository(_prefs).exportAll()
+      ..remove(RevisedClassroomProgress.section);
+    if (classroom.isNotEmpty) school[RevisedClassroomProgress.section] = classroom;
     final docs = <String, Map<String, dynamic>>{
       'math': {
         'records': {
@@ -1469,17 +1485,44 @@ class CloudSyncService {
             e.key: e.value.toJson(),
         },
       },
-      'school': {'records': SchoolRecordRepository(_prefs).exportAll()},
+      'school': {'records': school},
       'koreanVocab': KoreanVocabularyCloudProgress.export(_prefs),
       'nonfiction': NonfictionCloudProgress.export(_prefs),
     };
     final stamp = DateTime.now().toIso8601String();
     final sizes = await const PrivateProgressUploader().upload(
       docs: docs,
-      write: (subject, data) => base.doc(subject).set({
-        ...data,
-        'updatedAt': stamp,
-      }, SetOptions(merge: true)),
+      write: (subject, data) async {
+        if (_user?.uid != uid || _ownership.hasConflict(uid)) {
+          throw ProgressOwnerConflictException();
+        }
+        final target = base.doc(subject);
+        if (subject != 'school') {
+          await target.set({...data, 'updatedAt': stamp}, SetOptions(merge: true));
+          return;
+        }
+        await db.runTransaction((transaction) async {
+          final snapshot = await transaction.get(target);
+          if (_user?.uid != uid || _ownership.hasConflict(uid)) {
+            throw ProgressOwnerConflictException();
+          }
+          final previous = snapshot.data()?['records'];
+          final merged = Map<String, dynamic>.from(data['records'] as Map);
+          final exact = RevisedClassroomProgress.mergeRecords(
+            previous is Map ? previous[RevisedClassroomProgress.section] : null,
+            classroom,
+          );
+          if (exact.isNotEmpty) merged[RevisedClassroomProgress.section] = exact;
+          final payload = {'records': merged, 'updatedAt': stamp};
+          final bytes = PrivateProgressUploader.sizeOf(payload) + 64;
+          if (bytes > PrivateProgressUploader.maxDocBytes) {
+            throw ProgressTooLargeException(subject, bytes);
+          }
+          if (merged.isNotEmpty) {
+            transaction.set(target, payload, SetOptions(merge: true));
+          }
+        });
+      },
     );
     _setKoreanVocabDirty(false);
     return sizes;
@@ -1550,7 +1593,7 @@ class CloudSyncService {
       },
     );
     final maxBytes = sizes.values.fold<int>(0, (a, b) => a > b ? a : b);
-    return '모든 과목 진도를 서버에 저장했습니다. '
+    return '서버 백업 대상 진도를 저장했습니다. '
         '(가장 큰 문서 ${(maxBytes / 1024).ceil()}KB / 한도 '
         '${PrivateProgressUploader.maxDocBytes ~/ 1024}KB)\n'
         '문법 ${local.grammar.levelsCompleted} · 과학 ${local.science.levelsCompleted}\n'

@@ -289,13 +289,26 @@ List<String> runInformaticsLab(InformaticsLabSpec spec, List<String> v) {
         '정상 7 / 이상 3' => (7, 3),
         _ => (10, 0),
       };
-      final tp = v[1] == '전부 정상' ? 0 : rare;
+      // The two alert settings are alternative fixed, fictional outcomes
+      // on the same test group, not results from fitting a model.
+      final (fp, tp) = switch (v[1]) {
+        '신중하게 경보' => (1, math.max(0, rare - 1)),
+        '넉넉히 경보' => (2, rare),
+        _ => (0, 0),
+      };
+      final tn = normal - fp;
       final fn = rare - tp;
+      final accuracy = (100 * (tn + tp) / (normal + rare)).toStringAsFixed(0);
+      final recall = rare == 0
+          ? '미정의 (실제 이상 없음)'
+          : '${(100 * tp / rare).toStringAsFixed(100 * tp % rare == 0 ? 0 : 1)}%';
       return [
-        '실제 정상 → 예측 정상 $normal, 예측 이상 0',
-        '실제 이상 → 예측 정상 $fn, 예측 이상 $tp',
-        '정확도: ${(100 * (normal + tp) / (normal + rare)).toStringAsFixed(0)}%',
-        '이상 재현율: ${rare == 0 ? '미정의 (실제 이상 없음)' : '${100 * tp ~/ rare}%'}',
+        '실제 정상 → 예측 정상 $tn, 예측 이상 $fp (오탐)',
+        '실제 이상 → 예측 정상 $fn (누락), 예측 이상 $tp',
+        '정확도: $accuracy%',
+        '이상 재현율: $recall',
+        '누락 5점·오탐 1점이면 오류 비용 ${5 * fn + fp}점',
+        '누락 1점·오탐 4점이면 오류 비용 ${fn + 4 * fp}점',
       ];
     case 28:
       final job = {

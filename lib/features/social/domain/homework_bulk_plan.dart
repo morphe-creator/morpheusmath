@@ -1,3 +1,4 @@
+import 'package:morpheusmath/features/math_training/elementary/data/elem_homework.dart';
 import 'package:morpheusmath/features/math_training/domain/grade_band.dart';
 import 'package:morpheusmath/features/social/domain/homework_models.dart';
 
@@ -309,7 +310,7 @@ class BulkHomeworkPlan {
           // 같은 학생에게 같은 단원이 두 번 가지 않게 한다.
           if (!seen.add('$uid|${st.stageId}')) continue;
           final score = st.stageId.isEmpty ? null : minScore;
-          out.add({
+          final payload = <String, dynamic>{
             'teacherUid': teacherUid,
             'studentUid': uid,
             'subject': subject.wire,
@@ -319,7 +320,11 @@ class BulkHomeworkPlan {
             'minScore': ?score,
             'assignedAt': at,
             'deadlineAt': deadlineAt.toIso8601String(),
-          });
+          };
+          if (ElemHomework.isElemStage(st.stageId)) {
+            payload['minAppVersion'] = ElemHomework.minAppVersion;
+          }
+          out.add(payload);
         }
       }
     }

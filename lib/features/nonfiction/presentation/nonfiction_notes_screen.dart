@@ -1,6 +1,7 @@
 import 'dart:async';
 
 import 'package:flutter/material.dart';
+import 'package:morpheusmath/core/widgets/star_recharge_entry_button.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:morpheusmath/core/constants/star_economy.dart';
@@ -337,17 +338,38 @@ class _NonfictionNotesScreenState extends ConsumerState<NonfictionNotesScreen> {
           child: Center(
             child: Padding(
               padding: const EdgeInsets.all(24),
-              child: Text(
-                key: const ValueKey('nonfiction-notes-gate'),
-                _blocked
-                    ? '하늘 별 ${StarEconomy.blueConceptEntryCost}개가 필요해요.\n만능별로 바꾸거나 충전한 뒤 다시 들어와 주세요.'
-                    : '하늘 별을 확인하고 있어요.',
-                textAlign: TextAlign.center,
-                style: const TextStyle(
-                  color: SocialStudyChrome.ink,
-                  fontWeight: FontWeight.w800,
-                  height: 1.45,
-                ),
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  Text(
+                    key: const ValueKey('nonfiction-notes-gate'),
+                    _blocked
+                        ? '하늘 별 ${StarEconomy.blueConceptEntryCost}개가 필요해요.\n만능별로 바꾸거나 충전한 뒤 다시 들어와 주세요.'
+                        : '하늘 별을 확인하고 있어요.',
+                    textAlign: TextAlign.center,
+                    style: const TextStyle(
+                      color: SocialStudyChrome.ink,
+                      fontWeight: FontWeight.w800,
+                      height: 1.45,
+                    ),
+                  ),
+                  if (_blocked) ...[
+                    const SizedBox(height: 14),
+                    StarRechargeEntryButton(
+                      kind: StarKind.blue,
+                      needed: StarEconomy.blueConceptEntryCost,
+                      color: SocialStudyChrome.seal,
+                      onResolved: () async {
+                        if (!mounted) return;
+                        setState(() {
+                          _blocked = false;
+                          _ready = false;
+                        });
+                        await _charge();
+                      },
+                    ),
+                  ],
+                ],
               ),
             ),
           ),

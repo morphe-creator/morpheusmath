@@ -408,10 +408,9 @@ final ElemTree _m2Prb3 = manuscriptTree(
             final never = ['7 이상의 눈이 나온다', '6보다 큰 눈이 나온다', '0 이하의 눈이 나온다'];
             final some = ['짝수의 눈이 나온다', '3 이하의 눈이 나온다', '소수의 눈이 나온다', '5 이상의 눈이 나온다', '1의 눈이 나온다', '3의 배수의 눈이 나온다'];
             final ans = _pick(r, one ? sure : never);
-            final wrong = ([...some]..shuffle(r)).take(2).toList();
-            return choiceQ(r, '주사위 한 개를 던질 때, 다음 중 확률이 ${one ? 1 : 0}인 사건은?', ans, wrong,
-                one ? '주사위의 눈은 1부터 6까지라서 「$ans」는 반드시 일어나요. 반드시 일어나는 사건의 확률은 1이에요.' : '주사위의 눈은 1부터 6까지라서 「$ans」는 절대로 일어나지 않아요. 절대로 일어나지 않는 사건의 확률은 0이에요.',
-                count: 3);
+            final wrong = ([...some]..shuffle(r)).take(4).toList();
+            return midChoiceQ(r, '주사위 한 개를 던질 때, 다음 중 확률이 ${one ? 1 : 0}인 사건은?', ans, wrong,
+                one ? '주사위의 눈은 1부터 6까지라서 「$ans」는 반드시 일어나요. 반드시 일어나는 사건의 확률은 1이에요.' : '주사위의 눈은 1부터 6까지라서 「$ans」는 절대로 일어나지 않아요. 절대로 일어나지 않는 사건의 확률은 0이에요.');
           }
           final a = rnd(r, 2, 12);
           final red = r.nextBool();
@@ -442,15 +441,25 @@ final ElemTree _m2Prb3 = manuscriptTree(
                   '$ev이 나올 확률은 ${_frEq(xs.length, 6)}${_fyo(xs.length, 6)}. 1 − ${_fs(xs.length, 6)} = ${_fs(6 - xs.length, 6)}');
           }
         default:
-          final d = rnd(r, 2, 9), bn = d + rnd(r, 1, 3), bad = '{$bn/$d}';
-          final valid = <String>{'0', '1'};
-          while (valid.length < 4) {
-            final q = rnd(r, 2, 9), p = rnd(r, 1, q - 1);
-            if (_gcd(p, q) == 1) valid.add('{$p/$q}');
+          final d = rnd(r, 2, 9);
+          final bn = d + rnd(r, 1, 3);
+          final bad = '{$bn/$d}';
+          // 이 유형은 공용 5지선다의 자동 오답 보충을 쓰지 않는다.
+          // 보기에는 0·1·진분수만 네 개 넣어, 1보다 큰 값이 반드시 하나만 남게 한다.
+          final proper = <String>{};
+          while (proper.length < 2) {
+            final q = rnd(r, 2, 9);
+            final p = rnd(r, 1, q - 1);
+            if (_gcd(p, q) == 1) proper.add('{$p/$q}');
           }
-          final pool = (valid.toList()..shuffle(r)).take(3).toList();
-          return choiceQ(r, '다음 중 어떤 사건의 확률이 될 수 없는 것은?', bad, pool,
-              '확률 p는 0 ≤ p ≤ 1이에요. $bad${_jong[bn % 10] ? '은' : '는'} 1보다 커서 확률이 될 수 없어요.', count: 4);
+          final choices = <String>[bad, '0', '1', ...proper]..shuffle(r);
+          return ElemProblem(
+            prompt: '다음 중 어떤 사건의 확률이 될 수 없는 것은?',
+            answer: bad,
+            choices: choices,
+            explanation:
+                '확률 p는 0 ≤ p ≤ 1이에요. $bad${_jong[bn % 10] ? '은' : '는'} 1보다 커서 확률이 될 수 없어요.',
+          );
       }
     }),
   ],

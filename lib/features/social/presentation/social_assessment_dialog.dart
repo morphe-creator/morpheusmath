@@ -1,6 +1,10 @@
 import 'dart:math';
 
 import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:morpheusmath/core/constants/star_economy.dart';
+import 'package:morpheusmath/core/widgets/star_recharge_entry_button.dart';
+import 'package:morpheusmath/features/math_training/data/gamification_repository.dart';
 import 'package:morpheusmath/features/social/data/social_assessment.dart';
 import 'package:morpheusmath/features/social/data/social_integrated_books.dart';
 import 'package:morpheusmath/features/social/data/social_integrated_unit2.dart';
@@ -64,6 +68,9 @@ class _AssessmentDialogState extends State<_AssessmentDialog> {
   late var _rangeStart = _units.first.number;
   late var _rangeEnd = _units.last.number;
   var _short = false;
+
+  /// 충전 · 교환 뒤 다시 읽은 하늘별(없으면 처음 받은 값).
+  int? _blueNow;
 
   List<SocialIntegratedUnit> get _chosen {
     if (widget.kind == SocialAssessmentKind.integrated) {
@@ -236,7 +243,7 @@ class _AssessmentDialogState extends State<_AssessmentDialog> {
                       ),
                       const SizedBox(height: 12),
                       Text(
-                        '고를 수 있는 문제 ${_pool}문항',
+                        '고를 수 있는 문제 $_pool문항',
                         style: const TextStyle(
                           color: SocialStudyChrome.inkSoft,
                           fontWeight: FontWeight.w700,
@@ -270,6 +277,28 @@ class _AssessmentDialogState extends State<_AssessmentDialog> {
                           style: const TextStyle(
                             color: SocialStudyChrome.justice,
                             fontWeight: FontWeight.w800,
+                          ),
+                        ),
+                        const SizedBox(height: 8),
+                        Align(
+                          alignment: Alignment.centerLeft,
+                          child: StarRechargeEntryButton(
+                            kind: StarKind.blue,
+                            needed: cost,
+                            color: SocialStudyChrome.seal,
+                            onResolved: () async {
+                              if (!mounted) return;
+                              int? now;
+                              try {
+                                now = ProviderScope.containerOf(context, listen: false)
+                                    .read(gamificationRepositoryProvider)
+                                    .blueStars;
+                              } catch (_) {}
+                              setState(() {
+                                _blueNow = now;
+                                _short = false;
+                              });
+                            },
                           ),
                         ),
                       ],
@@ -390,7 +419,7 @@ class _AssessmentDialogState extends State<_AssessmentDialog> {
 
   void _start() {
     final cost = widget.kind.blueCost;
-    if (cost > 0 && widget.blueStars < cost) {
+    if (cost > 0 && (_blueNow ?? widget.blueStars) < cost) {
       setState(() => _short = true);
       return;
     }

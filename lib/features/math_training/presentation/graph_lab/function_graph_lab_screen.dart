@@ -441,7 +441,7 @@ class _FunctionGraphLabScreenState extends State<FunctionGraphLabScreen>
                   child: _FormChip(
                     label: _kind == GraphLabKind.exponential
                         ? '기본식 aˣ'
-                        : '기본식 log_a x',
+                        : '기본식 logₐ x',
                     selected: _params.shiftShape == ExpLogShape.basic,
                     onTap: () => _nudge(_params.asExpLogBasic),
                   ),
@@ -451,7 +451,7 @@ class _FunctionGraphLabScreenState extends State<FunctionGraphLabScreen>
                   child: _FormChip(
                     label: _kind == GraphLabKind.exponential
                         ? '이동식 a⁽ˣ⁻ᵖ⁾+q'
-                        : '이동식 log_a(x−p)+q',
+                        : '이동식 logₐ(x−p)+q',
                     selected: _params.shiftShape == ExpLogShape.shifted,
                     onTap: () => _nudge(_params.asExpLogShifted),
                   ),

@@ -1,0 +1,2075 @@
+﻿mid_social_soc1_units.dart|평평한 종이 지도에서 그린란드가 실제보다 훨씬 크게 보이는 까닭은?|n=3|c=1|그린란드가 해마다 커지고 있어서 / 둥근 지구를 평면에 펼치면서 고위도가 늘어나서 / 지도를 만든 사람이 잘못 재서
+mid_social_soc1_units.dart|가로로 그은 선들의 각도는 어느 선에서 0°로 시작할까요?|n=3|c=2|영국을 지나는 본초자오선 / 북극점 / 지구를 남북으로 나누는 적도
+mid_social_soc1_units.dart|세로선의 각도를 셀 때 0°가 되는 기준선은 어디를 지날까요?|n=3|c=0|영국 런던의 그리니치 천문대 / 적도 위의 싱가포르 / 우리나라 서울
+mid_social_soc1_units.dart|지구가 24시간에 360° 돈다면, 1시간에는 몇 °를 돌까요?|n=3|c=1|10° / 15° / 24°
+mid_social_soc1_units.dart|북위 33°~43°처럼 위도와 경도로 나타낸 위치를 무엇이라 할까요?|n=3|c=2|지리적 위치 / 관계적 위치 / 수리적 위치
+mid_social_soc1_units.dart|적도는 위도 0°인 위선이다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|위도는 본초자오선을 기준으로 동서로 나눈 각도이다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|경도는 지역마다 기후가 달라지는 가장 중요한 요인이다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|본초자오선은 영국 런던의 그리니치 천문대를 지나는 경선이다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|본초자오선보다 서쪽에 있는 지역은 영국보다 시각이 빠르다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|지구는 하루에 360°를 자전하므로 경도 15°마다 약 1시간의 시차가 생긴다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|위도가 같은 지역이라도 경도가 다르면 시각이 다르다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|메르카토르 도법 세계 지도에서는 고위도 지역의 면적이 실제보다 작게 나타난다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|우리나라는 동경 135°를 표준 경선으로 사용한다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|날짜 변경선을 서쪽에서 동쪽으로 넘으면 날짜를 하루 더한다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|지구본은 세계 지도보다 실제 지구의 모양과 면적을 더 정확하게 나타낸다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|위도는 남북으로 각각 0°에서 180°까지 나뉜다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|서울이 오전 9시일 때 영국 런던은 같은 날 오후 6시이다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|날짜 변경선은 대체로 경도 180° 경선을 따라 그어져 있다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|원격 탐사는 사람이 땅 위를 직접 걸어 다니며 측량하는 방법만을 말한다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|우리나라는 북반구에 있으며 유라시아 대륙의 동쪽 끝에 자리 잡고 있다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|세계 기후를 나누는 가장 중요한 두 기준은?|n=3|c=0|기온과 강수량 / 인구와 면적 / 산의 높이와 강의 길이
+mid_social_soc1_units.dart|열대 우림의 집 지붕을 급한 경사로 만드는 까닭은?|n=3|c=1|눈이 쌓이게 하려고 / 쏟아지는 빗물이 잘 흘러내리게 / 햇빛을 더 받으려고
+mid_social_soc1_units.dart|열대 우림과 달리 사바나에 키 큰 풀 초원이 펼쳐지는 까닭은?|n=3|c=2|일 년 내내 눈이 와서 / 해발 고도가 매우 높아서 / 비가 거의 오지 않는 건기가 있어서
+mid_social_soc1_units.dart|낮엔 뜨겁고 밤엔 추운 사막에서 벽을 두껍게, 창을 작게 만드는 까닭은?|n=3|c=0|바깥의 열을 막으려고 / 빗물을 많이 받으려고 / 바람이 잘 통하게 하려고
+mid_social_soc1_units.dart|사헬 지대가 점점 메말라 가는 원인으로 알맞은 것은?|n=3|c=1|잦은 화산 폭발 / 오랜 가뭄과 지나친 방목·경작 / 늘어난 빙하
+mid_social_soc1_units.dart|열대 우림 기후는 일 년 내내 기온이 높고 비가 많이 내린다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|열대 우림 기후는 기온의 연교차가 매우 크다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|사막 기후 지역의 집은 지붕이 뾰족하고 창문이 매우 크다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|스콜은 열대 지역에서 강한 햇볕으로 데워진 공기가 올라가며 내리는 소나기이다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|사바나 기후 지역은 일 년 내내 비가 고르게 내린다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|사바나 기후 지역은 건기와 우기가 뚜렷하게 나타난다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|사막 지역은 낮과 밤의 기온 차이인 일교차가 크다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|스텝 기후는 사막 기후보다 강수량이 적어 풀도 자라지 않는다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|열대 우림 지역의 고상 가옥은 땅의 습기와 해충을 피하기 위한 집이다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|이동식 화전 농업은 숲을 그대로 두고 한곳에서 오랫동안 같은 작물을 기르는 농업이다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|몽골 초원의 유목민은 조립과 해체가 쉬운 게르에서 생활한다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|건조 기후 지역 사람들은 주로 몸에 꼭 맞는 얇은 반소매 옷을 입는다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|열대 기후는 가장 추운 달의 평균 기온이 0℃ 미만인 기후이다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|건조 기후 지역의 오아시스 주변에서는 대추야자 등을 재배한다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|사헬 지대의 사막화는 자연적 원인과 관계없이 관광객 때문에만 일어난다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|플랜테이션은 열대 지역에서 상품 작물을 대규모로 재배하는 농업이다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|여름이 덥고 건조한 지중해 연안에서 집 벽을 하얗게 칠하는 까닭은?|n=3|c=2|눈에 잘 띄어 길을 찾으려고 / 비를 막으려고 / 강한 햇빛을 반사하려고
+mid_social_soc1_units.dart|영국이 위도가 높은데도 겨울이 온화한 까닭은?|n=3|c=0|편서풍과 따뜻한 해류의 영향 / 사막 바람의 영향 / 높은 해발 고도
+mid_social_soc1_units.dart|언 땅 위에 집을 지을 때 바닥을 띄우는 까닭은?|n=3|c=1|홍수를 피하려고 / 집의 열이 언 땅을 녹여 기울지 않게 / 벌레를 막으려고
+mid_social_soc1_units.dart|툰드라에 나무가 거의 자라지 못하는 까닭은?|n=3|c=2|비가 너무 많이 와서 / 모래바람이 강해서 / 땅속이 일 년 내내 얼어 있어서
+mid_social_soc1_units.dart|적도 부근인데도 키토가 일 년 내내 봄 같은 까닭은?|n=3|c=0|해발 고도가 높아서 / 바다와 가까워서 / 위도가 높아서
+mid_social_soc1_units.dart|지중해성 기후 지역은 여름에 덥고 건조하며 겨울에 비가 많이 내린다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|서안 해양성 기후 지역은 여름이 매우 덥고 겨울이 매우 추워 연교차가 크다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|지중해성 기후 지역의 집은 햇볕을 많이 받으려고 벽을 검게 칠한다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|서안 해양성 기후는 편서풍과 난류의 영향으로 기온의 연교차가 작은 편이다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|툰드라 기후 지역에는 키 큰 침엽수림이 울창하게 자란다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|냉대 기후 지역에는 타이가라고 불리는 넓은 침엽수림이 나타난다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|툰드라 지역에는 땅속이 일 년 내내 얼어 있는 영구 동토층이 나타난다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|고산 기후 지역의 도시는 대부분 해발 고도가 낮은 해안 저지대에 있다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|고산 기후 지역은 적도 부근이라도 해발 고도가 높아 일 년 내내 봄처럼 온화하다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|냉대 기후는 겨울이 짧고 따뜻하며 여름이 긴 기후이다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|안데스 산지의 주민들은 라마와 알파카를 기르고 감자를 재배하기도 한다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|시베리아의 고상 가옥은 홍수를 피하기 위해 지은 집이다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|툰드라 지역 주민들은 주로 넓은 논에서 벼농사를 지으며 살아왔다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|지중해 연안 주민들은 여름철 건조에 강한 올리브와 포도를 많이 재배한다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|한대 기후는 가장 따뜻한 달 평균 기온이 18℃ 이상인 기후이다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|극지방에서는 여름에 해가 지지 않는 백야 현상이 나타나기도 한다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|히말라야는 높고 험한데 우랄은 낮고 완만한 까닭은?|n=3|c=1|산에 사는 사람 수가 달라서 / 만들어진 뒤 깎인 시간이 달라서 / 햇빛의 양이 달라서
+mid_social_soc1_units.dart|강의 하류에서 흙과 모래가 쌓여 넓은 평야가 생기는 까닭은?|n=3|c=2|물살이 더 세져서 / 바닷물이 거꾸로 흘러서 / 경사가 완만해 물살이 느려져서
+mid_social_soc1_units.dart|바다로 튀어나온 땅끝에 절벽과 동굴이 생기는 까닭은?|n=3|c=0|파도의 힘이 모여 땅을 깎아서 / 모래가 많이 쌓여서 / 강물이 흘러들어서
+mid_social_soc1_units.dart|석회암 지역에 동굴과 움푹 꺼진 땅이 많은 까닭은?|n=3|c=1|화산재가 쌓여서 / 빗물과 지하수에 잘 녹아서 / 빙하가 깎아서
+mid_social_soc1_units.dart|위험한데도 화산 주변에 사람이 모여 사는 까닭은?|n=3|c=2|땅값이 가장 비싸서 / 일 년 내내 눈이 와서 / 쌓인 흙이 비옥해 농사가 잘돼서
+mid_social_soc1_units.dart|히말라야산맥과 알프스산맥은 높고 험준한 신기 습곡 산지에 속한다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|하천 상류에는 넓고 평평한 범람원이 주로 나타난다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|애팔래치아산맥은 만들어진 시기가 가장 늦어 세계에서 가장 높고 험준하다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|하천 하구에서는 운반된 흙과 모래가 쌓여 삼각주가 만들어지기도 한다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|사빈은 파도의 침식으로 깎여 만들어진 해안 절벽이다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|범람원은 흙이 비옥하여 오래전부터 농업이 발달해 왔다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|석회암이 빗물과 지하수에 녹아 만들어진 지형을 카르스트 지형이라고 한다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|카르스트 지형은 주로 화강암 지역에서 잘 나타난다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|노르웨이의 피오르는 빙하가 깎은 골짜기에 바닷물이 들어와 만들어진 좁고 긴 만이다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|칼데라는 하천이 바다로 흘러드는 곳에 흙이 쌓인 지형이다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|화산 지역에서는 땅속의 열을 이용한 지열 발전을 하기도 한다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|화산재가 쌓인 땅은 매우 척박하여 농사를 전혀 지을 수 없다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|곶에서는 파도의 힘이 약해 모래가 쌓인 해수욕장이 주로 만들어진다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|갯벌은 밀물과 썰물의 차이가 큰 해안에서 잘 발달한다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|탑 카르스트가 발달한 중국 구이린은 빙하 지형으로 유명하다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|알프스 산지 주민들은 계절에 따라 가축을 데리고 높은 곳과 낮은 곳을 오가는 이목을 해 왔다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|우리나라 큰 강이 대부분 서해로 흐르는 까닭은?|n=3|c=0|동쪽이 높고 서쪽이 낮아서 / 서쪽에 산이 많아서 / 바닷물이 서쪽에서 끌어당겨서
+mid_social_soc1_units.dart|서해안 갯벌이 넓게 드러나는 까닭은?|n=3|c=1|바다가 깊고 파도가 세서 / 바다가 얕고 밀물·썰물 차이가 커서 / 화산이 폭발해서
+mid_social_soc1_units.dart|우리나라 겨울이 춥고 건조한 까닭은?|n=3|c=2|바다에서 남동풍이 불어와서 / 태풍이 자주 와서 / 대륙에서 북서풍이 불어와서
+mid_social_soc1_units.dart|제주도의 오름과 주상 절리를 만든 힘은?|n=3|c=0|땅속 마그마의 분출 / 빗물에 녹은 석회암 / 빙하의 침식
+mid_social_soc1_units.dart|제주도에서 논농사가 어려운 까닭은?|n=3|c=1|날씨가 너무 추워서 / 현무암 땅이라 물이 잘 빠져서 / 바닷물이 들어와서
+mid_social_soc1_units.dart|우리나라는 국토의 약 70%가 산지로 이루어져 있다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|우리나라의 큰 하천은 대부분 동해로 흘러간다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|동해안은 해안선이 매우 복잡하고 섬이 많다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|우리나라는 동쪽이 높고 서쪽이 낮은 동고서저의 지형이다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|우리나라는 겨울에 남동 계절풍이 불어 따뜻하고 습하다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|서해안은 밀물과 썰물의 차이가 커서 넓은 갯벌이 발달하였다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|동해안에는 모래가 쌓인 사빈과 바다 일부가 막혀 생긴 석호가 나타난다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|우리나라의 강수량은 사계절에 고르게 나뉘어 내린다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|우리나라는 여름에 남동·남서 계절풍이 불어 덥고 습하다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|제주도는 물이 잘 고여 논농사가 매우 발달하였다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|제주도는 화산 활동으로 만들어진 섬으로 오름과 용암동굴이 많다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|우리나라의 석회암 지대는 주로 제주도 해안에 넓게 분포한다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|남해안은 해안선이 단조롭고 섬이 거의 없다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|울릉도의 우데기는 겨울철 많은 눈에 대비한 시설이다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|대관령 같은 높은 지역은 여름에도 매우 더워 고랭지 배추 재배가 어렵다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|백두산 천지는 화산 분화구가 무너져 생긴 곳에 물이 고인 칼데라호이다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|홍수·가뭄·폭설은 어떤 원인으로 생기는 재해일까요?|n=3|c=2|땅의 움직임 때문 / 사람의 다툼 때문 / 날씨와 기후 때문
+mid_social_soc1_units.dart|일본과 칠레에 땅 흔들림과 분화가 자주 일어나는 까닭은?|n=3|c=0|판과 판의 경계에 있어서 / 사막 한가운데 있어서 / 적도에 있어서
+mid_social_soc1_units.dart|열대 바다에서 생긴 강한 저기압을 인도양에서는 무엇이라 부를까요?|n=3|c=1|허리케인 / 사이클론 / 토네이도
+mid_social_soc1_units.dart|도시에서 큰비가 내리면 피해가 더 커지는 까닭은?|n=3|c=2|나무가 너무 많아서 / 강이 너무 넓어서 / 포장된 땅에 빗물이 스며들지 못해서
+mid_social_soc1_units.dart|지진으로 흔들릴 때 가장 먼저 할 행동은?|n=3|c=0|탁자 아래에서 몸을 보호 / 엘리베이터로 빨리 내려가기 / 창문 옆에서 밖을 살피기
+mid_social_soc1_units.dart|지진과 화산 활동은 판과 판이 만나는 경계 부근에서 자주 일어난다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|우리나라는 판의 경계에 있어 세계에서 화산 활동이 가장 활발한 나라이다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|지진이 나서 건물 밖으로 대피할 때는 엘리베이터를 이용하는 것이 가장 안전하다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|환태평양 조산대는 지진과 화산 활동이 활발하여 \'불의 고리\'라고도 불린다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|태풍은 주로 한겨울인 1~2월에 우리나라에 영향을 준다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|태풍은 열대 바다에서 발생하는 열대 저기압이다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|지진으로 흔들릴 때는 탁자 아래로 들어가 머리와 몸을 보호한다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|북대서양에서 발생하는 열대 저기압은 사이클론이라고 부른다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|건물을 지을 때 내진 설계를 하면 지진 피해를 줄일 수 있다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|가뭄은 짧은 시간에 많은 비가 집중적으로 내려 생기는 자연재해이다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|도시는 땅이 아스팔트와 콘크리트로 덮여 있어 빗물이 땅에 잘 스며들지 못한다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|홍수가 났을 때는 물 구경을 위해 하천 가까이 가는 것이 좋다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|지진 해일은 바람이 강하게 불어서만 생기는 큰 파도이다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|태풍은 많은 비를 내려 물 부족을 덜어 주는 긍정적인 면도 있다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|자연재해 피해의 크기는 지역의 대비 수준과 관계없이 항상 똑같다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|우리나라에서도 규모 5 이상의 지진이 발생한 적이 있다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|한 사회 사람들이 함께 지닌 생활 방식 전체를 가리키는 것은?|n=3|c=1|좁은 의미의 문화 / 넓은 의미의 문화 / 개인의 취미
+mid_social_soc1_units.dart|젓가락질을 태어난 뒤 가정에서 배우게 되는 것은 문화의 어떤 성질일까요?|n=3|c=2|변동성 / 축적성 / 학습성
+mid_social_soc1_units.dart|추운 지역은 털옷, 더운 지역은 얇은 옷을 입는 까닭은?|n=3|c=0|자연환경이 달라서 / 법으로 정해서 / 유행이 같아서
+mid_social_soc1_units.dart|다른 나라 음식 문화를 \'미개하다\'고 낮춰 보는 태도의 문제는?|n=3|c=1|자기 문화를 너무 낮춰 본다 / 다른 문화를 무시해 갈등을 낳는다 / 모든 문화를 똑같이 여긴다
+mid_social_soc1_units.dart|인권을 해치는 풍습까지 \'그 나라 문화\'라며 받아들이면 안 되는 까닭은?|n=3|c=2|관광객이 줄기 때문에 / 그 문화가 오래되어서 / 보편적 가치를 해치기 때문에
+mid_social_soc1_units.dart|넓은 의미의 문화는 한 사회의 구성원이 공유하는 생활 양식 전체를 뜻한다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|문화 사대주의는 자기 문화만 가장 우월하다고 여기는 태도이다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|문화는 한번 만들어지면 절대 변하지 않는다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|문화는 태어날 때부터 지니는 것이 아니라 태어난 뒤에 배우는 것이다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|자문화 중심주의는 다른 문화를 무조건 동경하는 태도이다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|이슬람 신자들이 돼지고기를 먹지 않는 것은 종교의 영향을 받은 문화이다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|자문화 중심주의는 집단의 결속을 높이지만 다른 문화와 갈등을 일으킬 수 있다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|문화 상대주의에 따르면 모든 관습을 무조건 옳다고 받아들여야 한다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|문화 상대주의는 그 사회의 자연환경과 역사적 배경 속에서 문화를 이해하려는 태도이다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|혼자만 지닌 독특한 버릇도 모두 그 사회의 문화이다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|문화의 한 요소가 바뀌면 다른 요소도 함께 바뀌는 것을 문화의 전체성이라고 한다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|문화의 다양성은 오직 자연환경의 차이 때문에만 생긴다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|다른 나라의 문화를 평가할 때는 우리 문화를 기준으로 판단하는 것이 가장 바람직하다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|인간의 존엄성을 해치는 관습까지 인정하는 것은 극단적 문화 상대주의이다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|문화 사대주의는 자기 문화의 주체성을 지키는 데 도움을 준다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|인도의 힌두교 신자 대부분은 소를 신성하게 여겨 소고기를 먹지 않는다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|사람·상품·정보가 국경을 넘어 자유롭게 오가게 된 까닭은?|n=3|c=0|교통·통신 발달과 무역 장벽 완화 / 국경에 높은 벽을 세워서 / 나라마다 화폐를 없애서
+mid_social_soc1_units.dart|축제와 특산물로 우리 고장의 이미지를 높이는 전략은?|n=3|c=1|다국적 기업 유치만 하기 / 지역 브랜드 만들기 / 외국 문화 그대로 들여오기
+mid_social_soc1_units.dart|세계적인 패스트푸드점이 인도에서 소고기 메뉴를 빼는 까닭은?|n=3|c=2|소고기가 너무 비싸서 / 본사가 인도에 있어서 / 현지의 종교와 입맛을 고려해서
+mid_social_soc1_units.dart|다른 사회에서 들어온 문화 요소가 퍼져 문화가 바뀌는 것은?|n=3|c=0|문화 전파 / 발명 / 발견
+mid_social_soc1_units.dart|두 문화가 섞여 전혀 새로운 제3의 문화가 생기는 것은?|n=3|c=1|문화 동화 / 문화 융합 / 문화 병존
+mid_social_soc1_units.dart|교통과 통신이 발달하면서 국가 간 교류가 늘어나는 현상을 세계화라고 한다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|지역화는 지역의 특색을 없애고 모든 지역을 똑같이 만드는 것이다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|문화 동화는 두 문화가 각자의 특성을 유지하며 함께 존재하는 것이다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|지리적 표시제는 품질이 특정 지역의 지리적 특성에서 비롯된 상품에 지역 이름을 표시하는 제도이다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|전쟁이나 이주로 사람들이 직접 만나 문화가 전해지는 것은 자극 전파이다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|다국적 기업이 현지 문화에 맞게 상품을 바꾸는 것은 세계 지역화의 예이다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|장소 마케팅은 지역의 특별한 장소나 이미지를 상품처럼 알려 사람과 기업을 끌어들이는 전략이다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|세계화가 진행되면 모든 나라가 똑같은 이익만 얻는다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|발명과 발견은 사회 내부에서 일어나는 문화 변동 요인이다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|다국적 기업은 한 나라 안에서만 생산과 판매를 하는 기업이다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|인터넷이나 텔레비전을 통해 문화가 전해지는 것은 간접 전파이다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|발견은 이전에 없던 문화 요소를 새로 만들어 내는 것이다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|우리나라에서 한복과 양복을 함께 입는 것은 문화 동화의 예이다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|문화 융합은 서로 다른 문화가 섞여 새로운 문화가 만들어지는 것이다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|지역 축제는 지역의 특성과 관계없이 다른 지역의 축제를 그대로 따라 해야 성공한다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|세계화로 여러 나라의 문화가 비슷해지는 문화 획일화가 나타나기도 한다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|예로부터 인구가 많이 모인 곳의 자연 조건은?|n=3|c=2|매우 춥고 얼음이 많은 곳 / 높고 험한 산지 / 기후가 온화하고 평야와 물이 풍부한 곳
+mid_social_soc1_units.dart|1960년대 이후 수도권과 남동 임해 지역에 인구가 몰린 까닭은?|n=3|c=0|산업화로 일자리가 늘어서 / 논농사가 늘어서 / 자연재해가 줄어서
+mid_social_soc1_units.dart|고향의 일자리 부족은 인구 이동에서 어떤 요인일까요?|n=3|c=1|끌어당기는 흡인 요인 / 밀어내는 배출 요인 / 아무 영향 없는 요인
+mid_social_soc1_units.dart|의학 발달로 사망률만 빠르게 낮아지면 인구는 어떻게 될까요?|n=3|c=2|빠르게 줄어든다 / 전혀 변하지 않는다 / 빠르게 늘어난다
+mid_social_soc1_units.dart|저출산·고령화가 심한 나라에서 생기는 문제는?|n=3|c=0|일할 사람이 줄고 부양 부담이 커짐 / 식량이 남아돎 / 학교가 너무 붐빔
+mid_social_soc1_units.dart|세계 인구의 대부분은 북반구에 살고 있다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|세계 인구는 열대 우림 지역에 가장 많이 모여 산다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|분쟁을 피해 다른 나라로 이동하는 사람들을 경제적 이주민이라고 부른다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|사막, 극지방, 높은 산지는 인구가 희박한 지역이다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|인구 변천 모형의 4단계는 출생률과 사망률이 모두 높은 단계이다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|일자리와 교육 기회가 많은 곳으로 사람을 끌어들이는 요인을 흡인 요인이라고 한다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|인구 변천 모형의 2단계에서는 사망률이 빠르게 낮아져 인구가 급격히 늘어난다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|선진국의 인구 피라미드는 대체로 아래가 넓고 위가 뾰족한 모양이다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|우리나라는 2000년에 65세 이상 인구 비율이 7%를 넘어 고령화 사회가 되었다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|우리나라는 1960년대에 출산을 적극 장려하는 정책을 펼쳤다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|개발도상국의 인구 피라미드는 대체로 아래가 넓은 피라미드형으로 나타난다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|고령화가 진행되면 사회 복지 비용 부담이 줄어든다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|우리나라 인구는 전 국토에 고르게 분포한다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|저출산·고령화가 계속되면 일할 수 있는 인구가 줄어 경제 성장이 느려질 수 있다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|국제 인구 이동은 주로 선진국에서 개발도상국으로 일자리를 찾아 이루어진다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|1960~1980년대 우리나라에서는 촌락 사람들이 일자리를 찾아 도시로 많이 이동하였다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|도심에 고층 빌딩과 회사 본사가 모이는 까닭은?|n=3|c=1|땅값이 가장 싸서 / 교통이 편리하고 땅값이 비싸서 / 주택이 가장 많아서
+mid_social_soc1_units.dart|농촌 인구가 도시로 빠르게 몰리는 시기는 어느 단계일까요?|n=3|c=2|초기 단계 / 종착 단계 / 가속화 단계
+mid_social_soc1_units.dart|낡은 공장을 문화 공간으로 바꿔 지역을 살리는 노력은?|n=3|c=0|도시 재생 / 도시 확장 / 신도시 건설
+mid_social_soc1_units.dart|석유가 특정 지역에 몰려 묻혀 있는 성질은?|n=3|c=1|유한성 / 편재성 / 가변성
+mid_social_soc1_units.dart|고갈될 걱정이 적은 에너지로 알맞은 것은?|n=3|c=2|석탄·석유 / 천연가스 / 태양광·풍력
+mid_social_soc1_units.dart|도심은 접근성과 땅값이 높아 고층 건물과 중심 업무 기능이 모여 있다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|도심은 땅값이 낮아 넓은 주택 단지와 공장이 주로 들어선다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|선진국은 개발도상국보다 훨씬 짧은 기간에 도시화가 급격히 이루어졌다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|도심에서는 낮에는 사람이 많고 밤에는 주거 인구가 적은 인구 공동화 현상이 나타난다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|석탄은 페르시아만 연안에만 집중적으로 매장되어 있다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|개발도상국은 짧은 기간에 도시화가 빠르게 진행되어 주택과 기반 시설이 부족한 경우가 많다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|석유는 서남아시아의 페르시아만 연안에 많이 매장되어 있다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|화석 연료는 사용해도 다시 만들어지므로 고갈될 걱정이 없다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|자원이 특정 지역에 치우쳐 분포하는 특성을 자원의 편재성이라고 한다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|도시화의 종착 단계에서는 도시 인구 비율이 매우 빠르게 늘어난다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|브라질 쿠리치바는 버스 중심의 대중교통 체계로 지속 가능한 도시의 사례로 꼽힌다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|자원의 가치는 기술과 시대가 달라져도 절대 변하지 않는다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|도시 재생은 오래된 지역을 모두 허물고 원래 주민을 내보내는 것만을 뜻한다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|태양광과 풍력은 고갈될 걱정이 적은 재생 에너지이다.|n=2|c=0|O / X
+mid_social_soc1_units.dart|우리나라의 도시화율은 현재 50%에 미치지 못한다.|n=2|c=1|O / X
+mid_social_soc1_units.dart|개발 제한 구역은 도시가 무질서하게 커지는 것을 막고 녹지를 보전하기 위해 지정한다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|인권은 어디에서 비롯된 권리일까요?|n=3|c=0|사람이라면 태어날 때부터 지닌 것 / 국가가 법으로 나누어 준 것 / 돈을 내고 사는 것
+mid_social_soc2_units.dart|인권을 나라의 최고법에 적어 두는 까닭은?|n=3|c=1|외국에 자랑하려고 / 말로만 약속하면 지켜지기 어려워서 / 법원을 없애려고
+mid_social_soc2_units.dart|선거에서 투표하는 권리는 어떤 기본권일까요?|n=3|c=2|자유권 / 사회권 / 참정권
+mid_social_soc2_units.dart|기본권을 제한할 때에도 반드시 지켜야 하는 것은?|n=3|c=0|법률로 하고 본질적 내용은 침해하지 않기 / 대통령 마음대로 정하기 / 무조건 모두 금지하기
+mid_social_soc2_units.dart|공공 기관에서 차별을 당했을 때 진정할 수 있는 독립 기관은?|n=3|c=1|국회 의장실 / 국가 인권 위원회 / 선거 관리 위원회
+mid_social_soc2_units.dart|인권은 사람이라면 누구나 태어날 때부터 누리는 권리이다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|인권은 국가가 법으로 정해 준 사람에게만 주어지는 권리이다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|인권의 내용은 한 번 정해지면 시대가 바뀌어도 전혀 넓어지지 않는다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|인권은 인종·성별·종교와 관계없이 모든 사람에게 보장되는 보편적인 권리이다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|기본권을 제한할 때에는 그 본질적인 내용까지 침해할 수 있다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|우리 헌법 제10조는 인간으로서의 존엄과 가치, 행복을 추구할 권리를 밝히고 있다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|선거에서 투표하거나 공무원이 될 수 있는 권리는 참정권에 속한다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|평등권은 모든 사람을 어떤 경우에도 똑같이 대우해야 한다는 뜻이다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|근로의 권리와 교육을 받을 권리는 사회권에 속한다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|사회권은 국가의 간섭을 받지 않을 권리로, 가장 오래된 기본권이다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|기본권은 국가 안전 보장, 질서 유지, 공공복리를 위해 필요한 경우 법률로 제한할 수 있다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|대통령의 명령만 있으면 국민의 기본권을 언제든지 제한할 수 있다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|헌법 소원 심판은 국회가 맡아 처리한다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|국가인권위원회는 인권 침해나 차별을 당한 사람의 진정을 받아 조사하고 개선을 권고한다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|청구권은 나라의 정책 결정에 참여할 수 있는 권리이다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|재판을 받을 권리는 침해된 권리의 구제를 요구하는 청구권에 속한다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|국회가 정부가 일을 잘했는지 살펴보는 활동은?|n=3|c=2|대통령 선거 / 형사 재판 / 국정 감사
+mid_social_soc2_units.dart|국회가 만든 법에 따라 나라 살림을 실제로 집행하는 기관은?|n=3|c=0|행정부 / 법원 / 헌법재판소
+mid_social_soc2_units.dart|재판이 공정하려면 법원은 어떠해야 할까요?|n=3|c=1|대통령의 지시를 따라야 / 다른 기관의 간섭 없이 독립해야 / 여론 조사대로 판결해야
+mid_social_soc2_units.dart|헌법재판소의 재판관은 모두 몇 명일까요?|n=3|c=2|3명 / 15명 / 9명
+mid_social_soc2_units.dart|국가 권력을 세 기관에 나눠 맡기는 까닭은?|n=3|c=0|한 기관의 횡포를 막아 국민의 자유를 지키려고 / 일을 빨리 끝내려고 / 공무원 수를 늘리려고
+mid_social_soc2_units.dart|국회는 법률을 만들거나 고치는 입법 기관이다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|국회의원의 임기는 6년이다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|법원은 국회의원을 뽑는 선거를 관리하는 기관이다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|국회는 정부가 편성한 예산안을 심의하여 확정한다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|헌법재판소 재판관은 모두 5명이다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|우리나라 대통령은 임기 5년의 단임제이다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|대통령은 국회가 의결한 법률안에 거부권을 행사할 수 있다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|대통령은 국회의 동의 없이 혼자 국무총리를 임명할 수 있다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|법관이 외부의 간섭 없이 재판하도록 사법권의 독립을 보장한다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|국정 감사는 법원이 행정부를 감시하려고 하는 활동이다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|헌법재판소는 법률이 헌법에 어긋나는지 심판한다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|권력 분립 원리에서 사법권은 행정부가 가진다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|탄핵 소추는 헌법재판소가 하고 탄핵 심판은 국회가 한다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|권력 분립은 국가 권력의 남용을 막아 국민의 자유와 권리를 지키기 위한 원리이다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|행정부를 이끄는 행정부 수반은 국회의장이다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|국무총리는 대통령을 보좌하고 행정 각부를 통할한다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|시민·언론이 요구와 의견을 내는 것은 정치 과정에서 어느 단계일까요?|n=3|c=1|산출 / 투입 / 환류
+mid_social_soc2_units.dart|누가 누구를 찍었는지 알 수 없게 하는 원칙은?|n=3|c=2|평등 선거 / 직접 선거 / 비밀 선거
+mid_social_soc2_units.dart|투표 구역의 경계를 특정 정당에 유리하게 마음대로 긋지 못하게 하는 제도는?|n=3|c=0|선거구 법정주의 / 선거 공영제 / 국민 소환제
+mid_social_soc2_units.dart|선거에 후보를 내고 정권을 잡으려는 단체는?|n=3|c=1|이익 집단 / 정당 / 시민 단체
+mid_social_soc2_units.dart|주민이 지역 일에 직접 참여하면 좋은 점은?|n=3|c=2|지방 의회가 필요 없어진다 / 세금을 내지 않아도 된다 / 주민의 뜻을 정책에 바로 반영할 수 있다
+mid_social_soc2_units.dart|일정한 나이가 된 국민 모두에게 선거권을 주는 것은 보통 선거의 원칙이다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|평등 선거는 재산이 많은 사람에게 표를 더 주는 원칙이다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|직접 선거 원칙에 따르면 다른 사람이 대신 투표해도 된다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|비밀 선거는 누구에게 투표했는지 다른 사람이 알 수 없게 하는 원칙이다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|시민 단체는 정권을 잡는 것을 목적으로 선거에 후보를 낸다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|우리나라는 만 18세 이상 국민에게 선거권을 준다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|정당은 정권을 잡아 자신들의 정책을 실현하려는 단체이다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|정책이 결정된 뒤에는 국민의 반응이 다시 정치 과정에 반영되지 않는다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|이익 집단은 자기 집단의 특수한 이익을 실현하려고 정책 결정에 영향을 주려 한다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|지방 자치 단체장은 대통령이 임명한다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|지방 의회는 법령의 범위 안에서 지역에 필요한 조례를 만든다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|선거 공영제는 선거 비용을 후보자 혼자 모두 부담하게 하는 제도이다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|조례는 국회가 만들어 전국에 똑같이 적용한다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|주민 소환제는 잘못한 지방 공직자를 주민 투표로 물러나게 할 수 있는 제도이다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|언론은 정치 과정과 관계없이 오락만 전한다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|선거구를 법률로 정하는 것은 특정 후보에게 유리하게 선거구를 나누는 것을 막기 위해서이다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|미용사가 머리를 잘라 주는 것은 무엇을 생산한 걸까요?|n=3|c=0|서비스 / 재화 / 자본
+mid_social_soc2_units.dart|갖고 싶은 것은 많은데 용돈이 한정되어 고민하는 까닭은?|n=3|c=1|무한성 / 희소성 / 편재성
+mid_social_soc2_units.dart|아르바이트(편익 3만 원)를 고르고 영화(2만 원)·낮잠(1만 원)을 포기했다면 기회비용은?|n=3|c=2|낮잠의 편익 1만 원 / 두 가지를 합친 3만 원 / 영화의 편익 2만 원
+mid_social_soc2_units.dart|개인과 기업이 가격 신호에 따라 자유롭게 생산·소비하는 체제는?|n=3|c=0|시장 경제 체제 / 계획 경제 체제 / 전통 경제 체제
+mid_social_soc2_units.dart|원금을 잃을 걱정이 가장 적은 자산의 성질은?|n=3|c=1|수익성 / 안전성 / 유동성
+mid_social_soc2_units.dart|인간의 욕구에 비해 자원이 부족한 현상을 희소성이라고 한다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|희소성은 자원의 절대적인 양이 적다는 뜻이다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|공기처럼 대가 없이 얻을 수 있는 재화를 경제재라고 한다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|기회비용은 어떤 것을 선택하여 포기한 것 가운데 가장 큰 가치이다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|기회비용에는 실제로 쓴 돈만 들어가고 포기한 시간의 가치는 들어가지 않는다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|같은 자원이라도 장소와 시기에 따라 희소성이 달라질 수 있다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|합리적 선택은 비용에 비해 편익이 가장 큰 대안을 고르는 것이다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|계획 경제 체제에서는 시장 가격이 생산과 분배를 결정한다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|가계는 기업에 노동·토지·자본 같은 생산 요소를 제공하고 소득을 얻는다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|정부는 생산 활동에 전혀 참여하지 않는 경제 주체이다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|시장 경제 체제는 사유 재산을 인정하고 자유로운 경제 활동을 보장한다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|이미 지출하여 되돌릴 수 없는 비용도 합리적 선택에서 반드시 고려해야 한다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|주식은 예금보다 안전성이 높고 원금이 언제나 보장된다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|예금은 주식보다 안전성이 높지만 수익성은 대체로 낮다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|유동성은 자산이 얼마나 많은 이익을 내는지를 뜻한다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|여러 자산에 나누어 투자하면 위험을 줄일 수 있다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|눈에 보이지 않지만 주식을 사고파는 곳도 시장이라 부르는 까닭은?|n=3|c=2|건물이 크고 넓어서 / 정부가 가격을 정해서 / 사려는 사람과 팔려는 사람이 거래해서
+mid_social_soc2_units.dart|가격과 사려는 양은 어떤 관계일까요?|n=3|c=0|반대 방향으로 움직인다 / 같은 방향으로 움직인다 / 아무 관계가 없다
+mid_social_soc2_units.dart|가격과 팔려는 양은 어떤 관계일까요?|n=3|c=1|반대 방향으로 움직인다 / 같은 방향으로 움직인다 / 아무 관계가 없다
+mid_social_soc2_units.dart|사려는 양과 팔려는 양이 딱 같아지는 곳에서 정해지는 가격은?|n=3|c=2|최고 가격 / 생산 원가 / 균형 가격
+mid_social_soc2_units.dart|소득이 늘어 사람들이 외식을 더 원하면 외식 시장의 사려는 쪽은?|n=3|c=0|수요가 늘어 곡선이 오른쪽으로 / 공급이 줄어 곡선이 왼쪽으로 / 아무 변화 없음
+mid_social_soc2_units.dart|시장은 상품을 사려는 사람과 팔려는 사람이 만나 거래하는 곳이다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|상품 가격이 내리면 그 상품의 수요 곡선 자체가 왼쪽으로 이동한다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|초과 공급이 생기면 가격이 오르는 경향이 있다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|다른 조건이 같을 때 가격이 오르면 수요량이 줄어드는 것을 수요 법칙이라고 한다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|수요 곡선은 오른쪽 위로 올라가는 모양이다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|다른 조건이 같을 때 가격이 오르면 공급량은 늘어난다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|수요량과 공급량이 같아지는 곳에서 균형 가격이 정해진다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|원자재 가격이 오르면 그 상품의 공급이 늘어난다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|초과 수요가 생기면 가격이 오르는 경향이 있다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|대체재의 가격이 오르면 그 상품의 수요는 줄어든다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|생산 기술이 발달하면 공급 곡선이 오른쪽으로 이동한다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|수요가 늘면 균형 가격과 균형 거래량이 모두 줄어든다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|시장 가격은 생산자와 소비자에게 아무런 신호도 주지 않는다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|주식 시장처럼 눈에 보이지 않는 시장도 있다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|공급이 줄면 균형 가격은 내리고 거래량은 늘어난다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|노동 시장은 생산 요소 시장에 속한다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|외국 기업이 우리나라 공장에서 만든 자동차는 우리 GDP에 들어갈까요?|n=3|c=1|안 들어간다(외국 기업) / 들어간다(나라 안에서 생산) / 절반만 들어간다
+mid_social_soc2_units.dart|나라 사이 국민의 평균 생활 수준을 비교할 때 더 알맞은 것은?|n=3|c=2|국내 총생산 전체 / 국토 면적 / 1인당 국내 총생산
+mid_social_soc2_units.dart|기술 혁신으로 생산 능력이 커져 실질 GDP가 늘어나는 것은?|n=3|c=0|경제 성장 / 인플레이션 / 실업
+mid_social_soc2_units.dart|물가가 계속 오를 때 불리해지는 사람은?|n=3|c=1|실물 자산을 가진 사람 / 월급이 정해진 사람과 예금자 / 돈을 빌린 사람
+mid_social_soc2_units.dart|불황으로 회사들이 고용을 줄여 생기는 실업은?|n=3|c=2|계절적 실업 / 마찰적 실업 / 경기적 실업
+mid_social_soc2_units.dart|국내 총생산은 일정 기간 한 나라 안에서 새로 생산된 최종 생산물의 시장 가치를 합한 것이다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|국내 총생산을 계산할 때 중간재의 가치도 따로 모두 더한다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|우리나라 기업이 외국 공장에서 생산한 것은 우리나라 국내 총생산에 포함된다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|외국인이 우리나라 안에서 생산한 것도 우리나라 국내 총생산에 포함된다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|국내 총생산이 크면 소득 분배도 반드시 고르다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|국내 총생산은 시장에서 거래되지 않는 가사 노동의 가치를 반영하지 못한다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|1인당 국내 총생산은 한 나라 국민의 평균적인 생활 수준을 짐작하는 데 쓰인다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|인플레이션이 일어나면 봉급처럼 정해진 소득을 받는 사람이 유리해진다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|인플레이션이 일어나면 화폐의 가치가 떨어진다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|물가가 오르면 같은 돈으로 더 많은 물건을 살 수 있다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|물가가 크게 오르면 돈을 빌려준 사람보다 빌린 사람이 상대적으로 유리해진다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|실업은 개인의 문제일 뿐 사회 전체에는 영향을 주지 않는다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|산업 구조가 바뀌어 기존 기술이 쓸모없어져 생기는 실업은 계절적 실업이다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|경기가 나빠져 일자리가 줄어서 생기는 실업을 경기적 실업이라고 한다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|경제 성장은 환경 오염 같은 문제를 전혀 일으키지 않는다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|기술 혁신은 경제 성장을 이끄는 중요한 요인이다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|나라마다 같은 상품을 만드는 비용이 다른 까닭은?|n=3|c=0|자원·기술 같은 생산 조건이 달라서 / 화폐 이름이 달라서 / 인구가 같아서
+mid_social_soc2_units.dart|무역으로 서로 이익을 얻으려면 무엇을 기준으로 특화해야 할까요?|n=3|c=1|무조건 가장 비싼 것 / 상대적으로 더 잘 만드는 것 / 남이 안 만드는 것만
+mid_social_soc2_units.dart|값싼 외국 과일이 많이 들어오면 걱정이 커지는 쪽은?|n=3|c=2|과일을 사는 소비자 / 과일을 실어 나르는 무역 회사 / 같은 과일을 기르는 국내 농가
+mid_social_soc2_units.dart|1달러에 1,300원이 1,400원이 되면 원화 가치는?|n=3|c=0|떨어졌다 / 올랐다 / 그대로다
+mid_social_soc2_units.dart|환율이 오르면 불리해지는 쪽은?|n=3|c=1|물건을 외국에 파는 수출 기업 / 외국 물건을 들여오는 수입 기업 / 우리나라를 찾는 외국인 관광객
+mid_social_soc2_units.dart|나라마다 자원과 기술, 생산 조건이 달라서 국제 거래가 일어난다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|국제 거래에서는 상품만 오가고 서비스나 자본은 거래되지 않는다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|비교 우위는 생산비가 절대적으로 가장 낮은 나라만 가질 수 있다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|비교 우위는 다른 나라보다 기회비용이 작은 상품을 생산할 때 생긴다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|환율이 오르면 해외여행 비용 부담이 줄어든다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|한 나라가 두 상품 모두 절대 우위에 있어도 비교 우위에 따라 무역하면 두 나라 모두 이익을 얻을 수 있다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|환율은 외국 돈 1단위와 바꿀 수 있는 우리 돈의 양이다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|수입이 늘어 외화 수요가 늘면 환율이 내린다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|외국인 관광객이 늘어 외화 공급이 늘면 환율이 내리는 경향이 있다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|환율이 내리면 수입 원자재의 원화 가격이 비싸져 수입 기업이 불리해진다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|환율이 오르면 수출 기업은 대체로 유리해진다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|원화 가치가 떨어지면 환율이 내린다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|무역이 늘어나면 모든 국내 산업이 예외 없이 이익을 본다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|환율이 오르면 외국에서 돈을 빌린 기업의 상환 부담이 커진다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|환율이 1달러에 1,000원에서 1,200원이 되면 원화 가치가 올라간 것이다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|자유 무역 협정은 나라 사이에 관세 같은 무역 장벽을 낮추거나 없애는 약속이다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|어기면 국가가 강제로 제재할 수 있는 사회 규범은?|n=3|c=2|도덕 / 관습 / 법
+mid_social_soc2_units.dart|부모님 동의 없이 중학생이 맺은 할부 구매 약속은 어떻게 될까요?|n=3|c=0|원칙적으로 취소할 수 있다 / 어떤 경우에도 꼭 지켜야 한다 / 맺는 순간 범죄가 된다
+mid_social_soc2_units.dart|법에 미리 정해 둔 행위만 범죄로 처벌하는 원칙은?|n=3|c=1|과실 책임의 원칙 / 죄형 법정주의 / 계약 자유의 원칙
+mid_social_soc2_units.dart|노동자에게 최저 임금을 보장하는 법은 어떤 법에 속할까요?|n=3|c=2|형법 / 민법 / 사회법
+mid_social_soc2_units.dart|1심 판결에 불복해 상급 법원에 다시 재판을 요청할 수 있는 제도는?|n=3|c=0|3심제 / 배심제 / 국민 참여 예산제
+mid_social_soc2_units.dart|법은 국가가 강제력을 가지고 지키게 하는 사회 규범이다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|도덕을 어기면 반드시 국가가 강제로 처벌한다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|민법은 범죄와 형벌을 정한 법이다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|민법은 개인과 개인 사이의 재산 관계와 가족 관계를 다룬다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|우리 민법에서는 만 20세가 되어야 성년이 된다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|계약은 청약과 승낙의 뜻이 일치하면 성립한다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|미성년자가 법정 대리인의 동의 없이 맺은 계약은 원칙적으로 취소할 수 있다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|형사 재판은 개인 사이의 돈 문제를 해결하는 재판이다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|죄형 법정주의는 범죄와 형벌을 미리 법률로 정해야 한다는 원칙이다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|1심 판결에 불복하여 2심 법원에 재판을 청구하는 것을 상고라고 한다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|근로 기준법은 근로자의 인간다운 생활을 보장하려고 근로 조건의 최저 기준을 정한다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|사회법은 사회적 약자와 관계없이 개인의 계약 자유만 넓히는 법이다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|형사 재판에서 피고인은 변호인의 도움을 받을 수 없다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|우리나라는 한 사건에 대해 원칙적으로 세 번까지 재판받을 수 있는 3심제를 운영한다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|법원의 재판은 원칙적으로 모두 비공개로 진행한다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|형사 재판에서 검사는 피고인의 유죄를 증명하고 처벌을 요구한다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|사람이 말·규범·가치를 배우며 공동체의 구성원이 되는 과정은?|n=3|c=1|세계화 / 사회화 / 도시화
+mid_social_soc2_units.dart|학교·직장처럼 정해진 목적에 따라 지식과 규범을 가르치는 곳은?|n=3|c=2|1차적 사회화 기관 / 사회화와 관계없는 곳 / 2차적 사회화 기관
+mid_social_soc2_units.dart|노력으로 얻은 학생회장 같은 지위는?|n=3|c=0|성취 지위 / 귀속 지위 / 역할 갈등
+mid_social_soc2_units.dart|친밀하고 인격적인 관계가 중심인 가족·또래 집단은?|n=3|c=1|2차 집단 / 1차 집단 / 이익 사회
+mid_social_soc2_units.dart|회사원으로 일하던 사람이 노력해서 그 회사의 대표가 되었어요. 어떤 이동일까요?|n=3|c=2|하강 이동 / 수평 이동 / 세대 내 상승 이동
+mid_social_soc2_units.dart|사회화는 사회 구성원으로 살아가는 데 필요한 행동 양식과 가치를 배우는 과정이다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|사회화는 학교에 입학한 뒤에야 비로소 시작된다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|학생회장이나 의사는 태어나면서 얻는 귀속 지위이다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|사회화는 어린 시절뿐 아니라 평생에 걸쳐 일어난다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|회사와 정당은 친밀한 대면 접촉이 중심인 1차 집단이다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|새로운 환경에 적응하려고 다시 배우는 과정을 재사회화라고 한다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|성별이나 가족 관계처럼 태어나면서 저절로 얻는 지위를 귀속 지위라고 한다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|외집단은 내가 소속감을 강하게 느끼는 집단이다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|한 사람이 가진 여러 역할이 서로 부딪쳐 갈등하는 것을 역할 갈등이라고 한다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|준거 집단은 반드시 내가 지금 속해 있는 집단이어야 한다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|가족과 또래 집단은 1차 집단에 속한다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|같은 수준 안에서 직장만 옮기는 것을 수직 이동이라고 한다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|역할은 지위와 관계없이 누구에게나 똑같이 기대된다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|내가 속해 있고 \'우리\'라는 소속감을 느끼는 집단을 내집단이라고 한다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|신분제 사회에서는 계층 이동이 자유로웠다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|오늘날 우리 사회는 노력으로 계층 이동이 가능한 개방적 계층 구조를 지향한다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|인터넷과 스마트폰이 널리 퍼지며 생긴 문제로 알맞은 것은?|n=3|c=0|개인 정보 유출과 정보 격차 / 농촌 인구 급증 / 교통 수단 감소
+mid_social_soc2_units.dart|노후에 대비해 국가가 운영하는 사회 보험의 예는?|n=3|c=1|주식 투자 / 국민연금 / 적금 통장
+mid_social_soc2_units.dart|국제 사회에서 나라들을 강제로 다스리는 기관은?|n=3|c=2|국제 연합 사무총장 / 가장 큰 나라의 대통령 / 그런 세계 정부는 없다
+mid_social_soc2_units.dart|국제 연합에서 모든 회원국이 한 표씩 가지고 함께 논의하는 기관은?|n=3|c=0|총회 / 안전 보장 이사회 / 국제 사법 재판소
+mid_social_soc2_units.dart|국제 갈등을 해결하는 바람직한 방법은?|n=3|c=1|군사력으로 먼저 공격 / 대화와 국제법에 따른 평화적 해결 / 상대국과 교류를 모두 끊기
+mid_social_soc2_units.dart|정보화로 지식과 정보가 사회 발전의 중심 자원이 되었다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|정보화는 사생활 침해 같은 문제를 전혀 일으키지 않는다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|사회 보험은 국가가 보험료를 모두 내 주는 제도이다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|정보를 얻고 활용하는 능력의 차이 때문에 정보 격차가 생길 수 있다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|국제 사회에는 각 나라를 강제로 다스리는 세계 정부가 있다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|국민연금과 국민 건강 보험은 사회 보험에 속한다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|공공 부조는 생활이 어려운 사람에게 국가가 비용을 모두 부담해 최저 생활을 보장하는 제도이다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|다국적 기업은 국제 사회에 아무 영향도 주지 못한다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|국제 사회에서 각 나라는 자국의 이익을 추구하면서도 공동의 문제는 협력하여 해결한다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|국제 갈등은 오직 종교 차이 때문에만 일어난다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|국제 연합은 1945년에 세계 평화와 안전을 지키려고 만들어졌다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|국제 연합 안전 보장 이사회는 경제 문제만 다룬다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|독도에 대한 일본의 영유권 주장은 국제적으로 인정되어 확정되었다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|국경 없는 의사회 같은 국제 비정부 기구도 국제 사회의 행위 주체이다.|n=2|c=0|O / X
+mid_social_soc2_units.dart|국제 문제는 한 나라의 힘만으로 언제나 쉽게 해결된다.|n=2|c=1|O / X
+mid_social_soc2_units.dart|우리나라는 1991년에 국제 연합에 가입하였다.|n=2|c=0|O / X
+elem_social_g3_units.dart|고장은 우리가 살아가며 생활하는 곳이다.|n=2|c=0|O / X
+elem_social_g3_units.dart|해가 지는 쪽은 동쪽이다.|n=2|c=1|O / X
+elem_social_g3_units.dart|그림지도에는 정해진 하나의 모습만 있다.|n=2|c=1|O / X
+elem_social_g3_units.dart|해가 뜨는 쪽은 동쪽이다.|n=2|c=0|O / X
+elem_social_g3_units.dart|방위는 앞, 뒤, 왼쪽, 오른쪽으로만 나타낸다.|n=2|c=1|O / X
+elem_social_g3_units.dart|동쪽을 바라보고 서면 왼쪽이 북쪽이다.|n=2|c=0|O / X
+elem_social_g3_units.dart|백지도는 산이나 강 같은 바탕만 그려진 지도이다.|n=2|c=0|O / X
+elem_social_g3_units.dart|백지도에는 처음부터 모든 가게 이름이 적혀 있다.|n=2|c=1|O / X
+elem_social_g3_units.dart|디지털 영상 지도는 크게 하거나 작게 하며 볼 수 있다.|n=2|c=0|O / X
+elem_social_g3_units.dart|디지털 영상 지도는 손으로 직접 그린 그림이다.|n=2|c=1|O / X
+elem_social_g3_units.dart|같은 고장을 그려도 사람마다 그림지도의 모습은 다를 수 있다.|n=2|c=0|O / X
+elem_social_g3_units.dart|고장에는 학교만 있고 다른 장소는 없다.|n=2|c=1|O / X
+elem_social_g3_units.dart|동쪽을 바라보고 서면 오른쪽이 북쪽이다.|n=2|c=1|O / X
+elem_social_g3_units.dart|방위표를 보면 지도에서 동서남북을 알 수 있다.|n=2|c=0|O / X
+elem_social_g3_units.dart|지도에서 방위표가 없으면 아래쪽을 북쪽으로 본다.|n=2|c=1|O / X
+elem_social_g3_units.dart|주요 장소를 소개할 때 위치와 하는 일을 함께 알려 주면 좋다.|n=2|c=0|O / X
+elem_social_g3_units.dart|해가 지는 쪽의 방위는?|n=4|c=0|서쪽 / 동쪽 / 남쪽 / 북쪽
+elem_social_g3_units.dart|산, 강, 길 같은 바탕만 그려진 지도는?|n=4|c=1|그림지도 / 백지도 / 날씨 지도 / 관광 안내도
+elem_social_g3_units.dart|하늘에서 찍은 사진으로 만들어 크게 하거나 작게 볼 수 있는 지도는?|n=4|c=2|그림지도 / 백지도 / 디지털 영상 지도 / 손그림 약도
+elem_social_g3_units.dart|동쪽을 바라보고 섰을 때 오른쪽의 방위는?|n=4|c=3|북쪽 / 서쪽 / 동쪽 / 남쪽
+elem_social_g3_units.dart|그림지도에 대한 설명으로 알맞은 것은?|n=4|c=1|사람마다 모습이 항상 똑같다. / 고장의 장소와 길을 그림으로 나타낸다. / 방위를 절대 나타낼 수 없다. / 사진으로만 만든다.
+elem_social_g3_units.dart|고장에 대한 설명으로 알맞은 것은?|n=4|c=3|학교 하나만을 뜻한다. / 사람이 살지 않는 곳이다. / 다른 나라만을 뜻한다. / 사람들이 생활하는 장소가 모여 있는 곳이다.
+elem_social_g3_units.dart|지도에서 동서남북을 알려 주는 표시는?|n=4|c=0|방위표 / 축척 / 범례 / 제목
+elem_social_g3_units.dart|기차역을 소개하는 글로 가장 알맞은 것은?|n=4|c=2|그냥 좋은 곳이다. / 아무도 가지 않는다. / 고장의 북쪽에 있고 다른 고장에 갈 때 이용한다. / 위치는 알 수 없다.
+elem_social_g3_units.dart|방위표가 없는 지도에서 보통 북쪽으로 보는 곳은?|n=4|c=2|지도의 아래쪽 / 지도의 왼쪽 / 지도의 위쪽 / 지도의 오른쪽
+elem_social_g3_units.dart|백지도를 활용하는 방법으로 알맞은 것은?|n=4|c=0|우리 학교와 시장 자리를 직접 써넣는다. / 그림을 모두 지운다. / 날씨를 기록한다. / 글자를 쓰면 안 된다.
+elem_social_g3_units.dart|디지털 영상 지도로 할 수 있는 일로 알맞은 것은?|n=4|c=3|지도를 손으로 접는다. / 지도 냄새를 맡는다. / 옛날 사람과 이야기한다. / 우리 학교 주변을 크게 확대해 본다.
+elem_social_g3_units.dart|고장의 주요 장소로 보기 어려운 것은?|n=4|c=1|시장 / 우리 집 책상 서랍 / 기차역 / 공원
+elem_social_g3_units.dart|해가 뜨는 쪽을 바라보고 섰을 때 등 뒤의 방위는?|n=4|c=3|동쪽 / 남쪽 / 북쪽 / 서쪽
+elem_social_g3_units.dart|같은 고장을 그린 그림지도가 서로 다른 까닭은?|n=4|c=2|고장이 매일 바뀌기 때문이다. / 지도는 모두 틀리기 때문이다. / 중요하게 생각하는 장소가 사람마다 다르기 때문이다. / 방위가 없기 때문이다.
+elem_social_g3_units.dart|고장 안내 책자를 만들 때 알맞은 순서는?|n=4|c=1|소개 글 쓰기 → 장소 고르기 → 알아보기 / 장소 고르기 → 알아보기 → 소개 글 쓰기 / 알아보기 → 책자 버리기 → 장소 고르기 / 책자 만들기 → 장소 잊기 → 쓰기
+elem_social_g3_units.dart|방위를 사용하면 좋은 점은?|n=4|c=0|누구에게나 위치를 정확하게 알려 줄 수 있다. / 길을 몰라도 된다. / 지도가 필요 없어진다. / 날씨를 바꿀 수 있다.
+elem_social_g3_units.dart|옛이야기로 옛날 사람들의 생각과 생활을 알 수 있다.|n=2|c=0|O / X
+elem_social_g3_units.dart|지명은 아무 뜻 없이 마구 붙인 이름이다.|n=2|c=1|O / X
+elem_social_g3_units.dart|문화유산은 눈에 보이는 건물만을 말한다.|n=2|c=1|O / X
+elem_social_g3_units.dart|지명은 자연환경의 특징에서 생겨나기도 한다.|n=2|c=0|O / X
+elem_social_g3_units.dart|오래된 탑은 사진을 찍기 위해 올라가도 된다.|n=2|c=1|O / X
+elem_social_g3_units.dart|탈춤처럼 모양이 없는 것도 문화유산이 될 수 있다.|n=2|c=0|O / X
+elem_social_g3_units.dart|박물관에 가면 고장의 문화유산을 알아볼 수 있다.|n=2|c=0|O / X
+elem_social_g3_units.dart|옛이야기는 다른 나라에만 전해 온다.|n=2|c=1|O / X
+elem_social_g3_units.dart|문화유산에 낙서를 하면 안 된다.|n=2|c=0|O / X
+elem_social_g3_units.dart|문화유산은 망가져도 언제든 쉽게 똑같이 되돌릴 수 있다.|n=2|c=1|O / X
+elem_social_g3_units.dart|답사를 가기 전에 알아볼 것을 미리 정하면 좋다.|n=2|c=0|O / X
+elem_social_g3_units.dart|문화유산을 알아볼 때 어른께 여쭈어보면 안 된다.|n=2|c=1|O / X
+elem_social_g3_units.dart|한들은 좁은 골짜기라서 붙은 이름이다.|n=2|c=1|O / X
+elem_social_g3_units.dart|말죽거리는 말이 쉬어 가던 곳이라서 생긴 이름이다.|n=2|c=0|O / X
+elem_social_g3_units.dart|답사할 때는 정해진 약속을 지키지 않아도 된다.|n=2|c=1|O / X
+elem_social_g3_units.dart|문화유산을 친구들에게 알리는 것도 문화유산을 아끼는 방법이다.|n=2|c=0|O / X
+elem_social_g3_units.dart|고장에 오래전부터 전해 오는 이야기는?|n=4|c=0|옛이야기 / 일기 / 뉴스 / 광고
+elem_social_g3_units.dart|「밤골」이라는 지명이 생긴 까닭으로 알맞은 것은?|n=4|c=1|밤에만 사람이 다녔다. / 밤나무가 많은 골짜기였다. / 밤하늘이 가장 어두웠다. / 밤마다 장이 열렸다.
+elem_social_g3_units.dart|모양이 없는 문화유산은?|n=4|c=2|성곽 / 석탑 / 탈춤 / 옛 궁궐
+elem_social_g3_units.dart|문화유산을 아끼는 태도로 알맞은 것은?|n=4|c=3|돌담에 이름을 새긴다. / 탑에 올라가 사진을 찍는다. / 기와 조각을 집에 가져간다. / 안내판의 약속을 지키며 눈으로 살펴본다.
+elem_social_g3_units.dart|문화유산을 알아보는 방법으로 알맞지 않은 것은?|n=4|c=1|박물관에 가 본다. / 아무 말이나 지어내어 적는다. / 누리집을 찾아본다. / 해설사께 여쭈어본다.
+elem_social_g3_units.dart|문화유산에 대한 설명으로 알맞은 것은?|n=4|c=3|어제 새로 산 물건이다. / 누구나 버려도 되는 것이다. / 다른 나라에만 있는 것이다. / 조상이 남긴 것 가운데 가치가 있어 전해 오는 것이다.
+elem_social_g3_units.dart|「말죽거리」라는 지명과 관계있는 것은?|n=4|c=0|옛날 사람들이 하던 일 / 오늘의 날씨 / 학교 이름 / 새로 생긴 가게
+elem_social_g3_units.dart|답사를 가기 전에 할 일로 알맞은 것은?|n=4|c=2|준비 없이 바로 떠난다. / 카메라를 집에 두고 간다. / 알아볼 것과 약속을 미리 정한다. / 약속은 가서 정한다.
+elem_social_g3_units.dart|옛이야기를 알아보는 방법으로 가장 알맞은 것은?|n=4|c=2|만화 영화만 본다. / 다른 나라 지도를 본다. / 고장의 어르신께 여쭈어본다. / 날씨 예보를 본다.
+elem_social_g3_units.dart|모양이 있는 문화유산은?|n=4|c=0|석탑 / 민요 / 탈춤 / 옛 놀이 노래
+elem_social_g3_units.dart|문화유산을 바르게 알리는 방법은?|n=4|c=3|틀린 내용을 퍼뜨린다. / 친구에게 숨긴다. / 안내판을 떼어 온다. / 알아본 내용으로 소개 자료를 만든다.
+elem_social_g3_units.dart|지명이 생겨나는 까닭으로 보기 어려운 것은?|n=4|c=1|자연환경 / 아무 글자나 고른 것 / 옛날 사람들이 하던 일 / 전해 오는 이야기
+elem_social_g3_units.dart|고장의 문화유산 안내판에서 알 수 있는 것은?|n=4|c=3|내일의 날씨 / 가게의 할인 정보 / 친구의 생일 / 문화유산의 이름과 만들어진 때
+elem_social_g3_units.dart|옛이야기 속 큰 바위를 소중히 여긴 까닭으로 알맞은 것은?|n=4|c=2|팔아서 돈을 벌려고 했다. / 길을 막으려고 했다. / 마을을 지켜 준다고 믿었다. / 그냥 버리려고 했다.
+elem_social_g3_units.dart|박물관 관람 예절로 알맞은 것은?|n=4|c=1|전시물을 두드려 본다. / 작은 목소리로 이야기하며 살펴본다. / 뛰어다니며 논다. / 음식을 먹으며 본다.
+elem_social_g3_units.dart|문화유산이 소중한 까닭으로 알맞은 것은?|n=4|c=0|옛날 사람들의 지혜와 생활을 알려 준다. / 새것이라 비싸다. / 아무도 모르는 것이다. / 놀이 기구로 쓸 수 있다.
+elem_social_g3_units.dart|교통수단은 사람이나 물건을 옮기는 수단이다.|n=2|c=0|O / X
+elem_social_g3_units.dart|옛날 사람들은 비행기를 타고 장에 갔다.|n=2|c=1|O / X
+elem_social_g3_units.dart|봉수는 휴대 전화로 소식을 보내는 방법이다.|n=2|c=1|O / X
+elem_social_g3_units.dart|옛날 사람들은 강을 건널 때 나룻배를 이용했다.|n=2|c=0|O / X
+elem_social_g3_units.dart|교통수단이 발달해도 이동 시간은 전혀 줄지 않았다.|n=2|c=1|O / X
+elem_social_g3_units.dart|봉수는 연기와 불빛으로 소식을 알리는 통신 수단이다.|n=2|c=0|O / X
+elem_social_g3_units.dart|오늘날에는 영상 통화로 멀리 있는 사람의 얼굴을 보며 이야기할 수 있다.|n=2|c=0|O / X
+elem_social_g3_units.dart|통신 수단은 물건만 옮기는 수단이다.|n=2|c=1|O / X
+elem_social_g3_units.dart|고속 열차 덕분에 먼 곳도 빠르게 갈 수 있다.|n=2|c=0|O / X
+elem_social_g3_units.dart|교통과 통신의 발달로 생긴 문제는 하나도 없다.|n=2|c=1|O / X
+elem_social_g3_units.dart|자동차가 많아지면서 교통 체증이 생기기도 한다.|n=2|c=0|O / X
+elem_social_g3_units.dart|소달구지는 오늘날 가장 빠른 교통수단이다.|n=2|c=1|O / X
+elem_social_g3_units.dart|서찰은 소리를 멀리 보내는 기계이다.|n=2|c=1|O / X
+elem_social_g3_units.dart|파발은 말을 타거나 달려서 소식을 전하는 방법이다.|n=2|c=0|O / X
+elem_social_g3_units.dart|스마트 기기는 오래 쓸수록 무조건 건강에 좋다.|n=2|c=1|O / X
+elem_social_g3_units.dart|재난 문자는 오늘날의 통신 수단을 이용한 것이다.|n=2|c=0|O / X
+elem_social_g3_units.dart|옛날의 교통수단은?|n=4|c=0|가마 / 지하철 / 비행기 / 고속 열차
+elem_social_g3_units.dart|오늘날의 통신 수단은?|n=4|c=1|봉수 / 누리 소통망 / 파발 / 북
+elem_social_g3_units.dart|낮에는 연기, 밤에는 불빛으로 소식을 알린 통신 수단은?|n=4|c=2|서찰 / 파발 / 봉수 / 영상 통화
+elem_social_g3_units.dart|교통수단이 발달하여 달라진 점은?|n=4|c=3|이동 시간이 늘어났다. / 물건을 옮기지 못한다. / 모두 걸어서만 다닌다. / 먼 곳도 빠르게 갈 수 있다.
+elem_social_g3_units.dart|교통이 발달하면서 생긴 문제는?|n=4|c=1|봉수 연기 / 교통 체증 / 가마 부족 / 나룻배 고장
+elem_social_g3_units.dart|통신 수단에 대한 설명으로 알맞은 것은?|n=4|c=3|사람만 옮기는 수단이다. / 음식을 만드는 도구이다. / 옛날에만 있었다. / 소식이나 정보를 주고받는 수단이다.
+elem_social_g3_units.dart|강을 건널 때 이용한 옛날 교통수단은?|n=4|c=0|나룻배 / 소달구지 / 가마 / 말
+elem_social_g3_units.dart|할머니와 얼굴을 보며 이야기하는 방법은?|n=4|c=2|봉수 / 서찰 / 영상 통화 / 파발
+elem_social_g3_units.dart|무거운 짐을 많이 옮길 때 알맞은 오늘날의 교통수단은?|n=4|c=2|가마 / 자전거 / 화물차 / 나룻배
+elem_social_g3_units.dart|말을 타거나 달려서 소식을 전하던 방법은?|n=4|c=0|파발 / 봉수 / 누리 소통망 / 재난 문자
+elem_social_g3_units.dart|스마트 기기를 바르게 쓰는 방법은?|n=4|c=3|밤늦게까지 계속 쓴다. / 걸으면서 화면만 본다. / 식사 시간에도 쓴다. / 사용 시간을 정해 두고 쓴다.
+elem_social_g3_units.dart|대기 오염을 줄이는 방법으로 알맞은 것은?|n=4|c=1|가까운 곳도 차로 간다. / 가까운 곳은 걸어서 간다. / 자동차를 더 많이 산다. / 차를 세워 두고 시동을 켜 둔다.
+elem_social_g3_units.dart|옛날과 오늘날의 교통수단을 바르게 짝 지은 것은?|n=4|c=3|비행기 - 가마 / 지하철 - 나룻배 / 고속 열차 - 말 / 소달구지 - 화물차
+elem_social_g3_units.dart|통신 수단이 발달하여 좋아진 점은?|n=4|c=2|소식을 전하는 데 며칠이 걸린다. / 편지가 사라져 소식을 못 듣는다. / 위험한 소식을 빠르게 알 수 있다. / 멀리 있는 사람과 연락할 수 없다.
+elem_social_g3_units.dart|서찰에 대한 설명으로 알맞은 것은?|n=4|c=1|불빛으로 알린다. / 글로 써서 소식을 전한다. / 북을 쳐서 알린다. / 영상으로 보여 준다.
+elem_social_g3_units.dart|교통수단의 변화로 생활이 바뀐 모습은?|n=4|c=0|먼 도시의 친척을 하루 만에 만나고 온다. / 이웃 마을도 갈 수 없다. / 장에 가는 데 더 오래 걸린다. / 물건을 사려면 꼭 걸어가야 한다.
+elem_social_g3_units.dart|산, 강, 바다는 자연환경이다.|n=2|c=0|O / X
+elem_social_g3_units.dart|논과 밭은 자연환경이다.|n=2|c=1|O / X
+elem_social_g3_units.dart|들이 넓은 고장에서는 주로 고기잡이를 한다.|n=2|c=1|O / X
+elem_social_g3_units.dart|다리와 건물은 인문환경이다.|n=2|c=0|O / X
+elem_social_g3_units.dart|모든 고장 사람들은 똑같은 모습으로 살아간다.|n=2|c=1|O / X
+elem_social_g3_units.dart|들이 넓은 고장에서는 논농사를 많이 짓는다.|n=2|c=0|O / X
+elem_social_g3_units.dart|바다가 있는 고장에서는 김이나 미역을 기르기도 한다.|n=2|c=0|O / X
+elem_social_g3_units.dart|바닷가 마을에서는 배를 볼 수 없다.|n=2|c=1|O / X
+elem_social_g3_units.dart|산이 많은 고장에서는 비탈진 밭에서 감자를 기르기도 한다.|n=2|c=0|O / X
+elem_social_g3_units.dart|산이 많은 고장에는 관광지가 하나도 없다.|n=2|c=1|O / X
+elem_social_g3_units.dart|사람들은 고장의 날씨에 맞추어 옷을 입는다.|n=2|c=0|O / X
+elem_social_g3_units.dart|의식주에서 「식」은 집을 뜻한다.|n=2|c=1|O / X
+elem_social_g3_units.dart|추운 고장 사람들은 겨울에 얇은 옷만 입는다.|n=2|c=1|O / X
+elem_social_g3_units.dart|갯벌에서는 조개를 캘 수 있다.|n=2|c=0|O / X
+elem_social_g3_units.dart|바람이 센 섬에서는 돌담을 쌓지 않는다.|n=2|c=1|O / X
+elem_social_g3_units.dart|눈이 많이 오는 곳은 지붕을 튼튼하게 만든다.|n=2|c=0|O / X
+elem_social_g3_units.dart|자연환경에 해당하는 것은?|n=4|c=0|강 / 다리 / 아파트 / 논
+elem_social_g3_units.dart|인문환경에 해당하는 것은?|n=4|c=1|산 / 도로 / 바다 / 날씨
+elem_social_g3_units.dart|넓고 평평한 땅을 무엇이라고 하는가?|n=4|c=2|산지 / 해안 / 평야 / 섬
+elem_social_g3_units.dart|바다가 있는 고장에서 주로 하는 일은?|n=4|c=3|벼농사 / 감자 농사 / 나물 캐기 / 고기잡이
+elem_social_g3_units.dart|산이 많은 고장의 생활 모습으로 알맞은 것은?|n=4|c=1|갯벌에서 조개를 캔다. / 비탈진 밭에서 옥수수를 기른다. / 넓은 논에서 벼를 기른다. / 김 양식장을 만든다.
+elem_social_g3_units.dart|의식주에서 「주」가 뜻하는 것은?|n=4|c=3|옷 / 음식 / 놀이 / 집
+elem_social_g3_units.dart|바다에서 김이나 미역을 기르는 일은?|n=4|c=0|양식 / 벼농사 / 목축 / 벌목
+elem_social_g3_units.dart|눈이 많이 오는 고장의 집 모습으로 알맞은 것은?|n=4|c=2|지붕을 없앤다. / 벽을 얇은 천으로만 만든다. / 지붕을 튼튼하게 만든다. / 창문을 모두 크게 뚫는다.
+elem_social_g3_units.dart|들이 넓은 고장에서 쌀을 많이 생산할 수 있는 까닭은?|n=4|c=2|눈이 많이 오기 때문이다. / 바다가 가깝기 때문이다. / 땅이 평평하고 물을 얻기 쉽기 때문이다. / 산이 높기 때문이다.
+elem_social_g3_units.dart|바람이 센 섬에서 볼 수 있는 모습은?|n=4|c=0|집과 밭 둘레의 돌담 / 넓은 비닐하우스 단지 / 스키장 / 높은 계단식 논
+elem_social_g3_units.dart|추운 고장 사람들의 생활로 알맞은 것은?|n=4|c=3|얇은 옷만 입는다. / 찬 음식만 먹는다. / 창문을 늘 열어 둔다. / 두꺼운 옷을 입는다.
+elem_social_g3_units.dart|갯벌에서 얻을 수 있는 것은?|n=4|c=1|감자 / 조개 / 옥수수 / 버섯
+elem_social_g3_units.dart|산이 많은 고장에서 얻기 쉬운 음식 재료는?|n=4|c=3|미역 / 김 / 굴 / 나물
+elem_social_g3_units.dart|자연환경과 인문환경을 바르게 짝 지은 것은?|n=4|c=2|항구 - 바다 / 산 - 강 / 바다 - 항구 / 건물 - 다리
+elem_social_g3_units.dart|환경에 따라 생활 모습이 다른 까닭은?|n=4|c=1|모든 고장의 날씨가 같기 때문이다. / 사람들이 환경에 맞추어 살기 때문이다. / 환경은 생활과 관계없기 때문이다. / 사람들이 서로 따라 하기 때문이다.
+elem_social_g3_units.dart|바닷가 고장에 관광객이 많이 찾아오는 까닭은?|n=4|c=0|아름다운 바닷가 경치를 볼 수 있기 때문이다. / 논이 가장 넓기 때문이다. / 눈이 가장 많이 오기 때문이다. / 산이 가장 높기 때문이다.
+elem_social_g3_units.dart|맷돌은 곡식을 가는 옛날 도구이다.|n=2|c=0|O / X
+elem_social_g3_units.dart|맷돌은 빨래를 할 때 쓰는 도구이다.|n=2|c=1|O / X
+elem_social_g3_units.dart|세시 풍속은 오늘 처음 생긴 놀이이다.|n=2|c=1|O / X
+elem_social_g3_units.dart|등잔은 옛날에 밤을 밝히던 도구이다.|n=2|c=0|O / X
+elem_social_g3_units.dart|정월 대보름에는 송편을 빚는다.|n=2|c=1|O / X
+elem_social_g3_units.dart|설날에는 어른께 세배를 드린다.|n=2|c=0|O / X
+elem_social_g3_units.dart|추석에는 송편을 빚어 먹는다.|n=2|c=0|O / X
+elem_social_g3_units.dart|옛날에는 전기밥솥으로 밥을 지었다.|n=2|c=1|O / X
+elem_social_g3_units.dart|세시 풍속은 해마다 일정한 때에 되풀이해 온 풍속이다.|n=2|c=0|O / X
+elem_social_g3_units.dart|생활 도구가 바뀌어도 집안일에 드는 시간은 그대로이다.|n=2|c=1|O / X
+elem_social_g3_units.dart|전기를 쓰는 도구 덕분에 집안일이 편리해졌다.|n=2|c=0|O / X
+elem_social_g3_units.dart|추석은 새해 첫날이다.|n=2|c=1|O / X
+elem_social_g3_units.dart|세시 풍속에는 아무런 바람도 담겨 있지 않다.|n=2|c=1|O / X
+elem_social_g3_units.dart|단오에는 그네뛰기를 했다.|n=2|c=0|O / X
+elem_social_g3_units.dart|오늘날에는 웃어른을 공경하는 마음이 모두 사라졌다.|n=2|c=1|O / X
+elem_social_g3_units.dart|명절에 가족이 모이는 모습은 오늘날에도 이어지고 있다.|n=2|c=0|O / X
+elem_social_g3_units.dart|곡식을 가는 옛날 도구는?|n=4|c=0|맷돌 / 등잔 / 다듬잇돌 / 빨래판
+elem_social_g3_units.dart|옛날 등잔이 하던 일을 오늘날 하는 도구는?|n=4|c=1|세탁기 / 전등 / 믹서 / 냉장고
+elem_social_g3_units.dart|설날에 하는 세시 풍속은?|n=4|c=2|쥐불놀이 / 강강술래 / 세배 / 창포물 머리 감기
+elem_social_g3_units.dart|추석에 먹는 대표 음식은?|n=4|c=3|떡국 / 부럼 / 팥죽 / 송편
+elem_social_g3_units.dart|정월 대보름의 세시 풍속은?|n=4|c=1|송편 빚기 / 부럼 깨물기 / 세배하기 / 그네뛰기
+elem_social_g3_units.dart|세시 풍속에 대한 설명으로 알맞은 것은?|n=4|c=3|한 번만 하는 행사이다. / 다른 나라에만 있다. / 오늘 처음 만든 놀이이다. / 해마다 일정한 때에 되풀이해 온 풍속이다.
+elem_social_g3_units.dart|옛날 도구와 오늘날 도구를 바르게 짝 지은 것은?|n=4|c=0|빨래판 - 세탁기 / 맷돌 - 전등 / 등잔 - 믹서 / 절구 - 텔레비전
+elem_social_g3_units.dart|생활 도구가 발달하여 달라진 점은?|n=4|c=2|집안일이 더 힘들어졌다. / 밥을 지을 수 없게 되었다. / 집안일이 빠르고 편리해졌다. / 전기를 전혀 쓰지 않는다.
+elem_social_g3_units.dart|단오에 했던 놀이는?|n=4|c=2|쥐불놀이 / 강강술래 / 그네뛰기 / 연날리기
+elem_social_g3_units.dart|세시 풍속에 담긴 마음으로 알맞은 것은?|n=4|c=0|농사가 잘되기를 바라는 마음 / 이웃과 다투려는 마음 / 일을 미루려는 마음 / 혼자만 잘살려는 마음
+elem_social_g3_units.dart|옛날에 밥을 짓고 방을 데울 때 불을 때던 곳은?|n=4|c=3|냉장고 / 세탁기 / 전자레인지 / 아궁이
+elem_social_g3_units.dart|옛날부터 오늘날까지 이어지는 모습은?|n=4|c=1|등잔으로 밤을 밝힌다. / 명절에 가족이 모여 음식을 나눈다. / 모두 가마를 타고 다닌다. / 맷돌로만 곡식을 간다.
+elem_social_g3_units.dart|다듬잇돌은 무엇을 할 때 썼는가?|n=4|c=3|곡식을 갈 때 / 불을 밝힐 때 / 물을 길을 때 / 옷감을 두드려 펼 때
+elem_social_g3_units.dart|세시 풍속을 바르게 짝 지은 것은?|n=4|c=2|설날 - 쥐불놀이 / 단오 - 떡국 / 추석 - 강강술래 / 정월 대보름 - 송편
+elem_social_g3_units.dart|오늘날 설날 인사를 하는 새로운 방법은?|n=4|c=1|봉수로 인사드린다. / 영상 통화로 인사드린다. / 파발을 보낸다. / 인사를 하지 않는다.
+elem_social_g3_units.dart|옛날과 오늘날의 생활을 비교하는 방법으로 알맞은 것은?|n=4|c=0|어른께 옛날 생활을 여쭈어본다. / 상상으로만 정한다. / 아무 자료나 베낀다. / 오늘날 생활만 살펴본다.
+elem_social_g3_units.dart|옛날에는 여러 세대가 함께 사는 가족이 많았다.|n=2|c=0|O / X
+elem_social_g3_units.dart|가족의 모습은 오직 한 가지뿐이다.|n=2|c=1|O / X
+elem_social_g3_units.dart|오늘날 가족의 집안일은 엄마 혼자만 해야 한다.|n=2|c=1|O / X
+elem_social_g3_units.dart|오늘날에는 부모와 자녀만 사는 가족이 많다.|n=2|c=0|O / X
+elem_social_g3_units.dart|가족끼리 갈등이 생기면 대화를 하지 않는 것이 좋다.|n=2|c=1|O / X
+elem_social_g3_units.dart|조부모와 손자녀가 함께 사는 가족을 조손 가족이라고 한다.|n=2|c=0|O / X
+elem_social_g3_units.dart|가족의 모습이 달라도 모두 소중한 가족이다.|n=2|c=0|O / X
+elem_social_g3_units.dart|핵가족은 할아버지, 할머니, 삼촌이 모두 함께 사는 가족이다.|n=2|c=1|O / X
+elem_social_g3_units.dart|오늘날에는 가족 모두가 집안일을 함께 나누는 경우가 많다.|n=2|c=0|O / X
+elem_social_g3_units.dart|따로 사는 가족은 마음을 나눌 수 없다.|n=2|c=1|O / X
+elem_social_g3_units.dart|가족회의로 집안 규칙을 함께 정할 수 있다.|n=2|c=0|O / X
+elem_social_g3_units.dart|어린이는 집안일을 하나도 하면 안 된다.|n=2|c=1|O / X
+elem_social_g3_units.dart|가족의 역할은 옛날부터 지금까지 조금도 바뀌지 않았다.|n=2|c=1|O / X
+elem_social_g3_units.dart|어린이도 집안일을 맡을 수 있다.|n=2|c=0|O / X
+elem_social_g3_units.dart|다문화 가족은 우리 가족이 될 수 없다.|n=2|c=1|O / X
+elem_social_g3_units.dart|서로 다른 문화의 사람이 이룬 가족을 다문화 가족이라고 한다.|n=2|c=0|O / X
+elem_social_g3_units.dart|부모와 자녀가 함께 사는 가족은?|n=4|c=0|핵가족 / 확대 가족 / 조손 가족 / 이웃
+elem_social_g3_units.dart|조부모와 손자녀가 함께 사는 가족은?|n=4|c=1|핵가족 / 조손 가족 / 한 부모 가족 / 입양 가족
+elem_social_g3_units.dart|옛날에 여러 세대가 함께 산 까닭으로 알맞은 것은?|n=4|c=2|집이 너무 많았다. / 학교가 가까웠다. / 농사일에 일손이 많이 필요했다. / 도시에 일자리가 많았다.
+elem_social_g3_units.dart|오늘날 가족의 역할로 알맞은 것은?|n=4|c=3|한 사람만 모든 일을 한다. / 어린이는 아무 일도 안 한다. / 집안일은 하지 않는다. / 가족 모두가 집안일을 나눈다.
+elem_social_g3_units.dart|가족 사이의 갈등을 푸는 방법으로 알맞은 것은?|n=4|c=1|말없이 방문을 닫는다. / 대화로 서로의 마음을 이해한다. / 화를 내며 소리친다. / 모르는 척한다.
+elem_social_g3_units.dart|가족의 모습에 대한 생각으로 알맞은 것은?|n=4|c=3|가족은 꼭 다섯 명이어야 한다. / 한 부모 가족은 가족이 아니다. / 다른 나라 사람과는 가족이 될 수 없다. / 가족의 모습은 다양하고 모두 소중하다.
+elem_social_g3_units.dart|오늘날 핵가족이 많아진 까닭으로 알맞은 것은?|n=4|c=0|일자리를 찾아 도시로 옮겼다. / 농사일이 늘었다. / 가족이 싫어졌다. / 집이 넓어졌다.
+elem_social_g3_units.dart|어린이가 할 수 있는 집안일은?|n=4|c=2|자동차 운전하기 / 전기 공사하기 / 이불 개기 / 지붕 고치기
+elem_social_g3_units.dart|가족회의에 대한 설명으로 알맞은 것은?|n=4|c=2|어른만 몰래 정한다. / 어린이는 말할 수 없다. / 가족이 함께 이야기하며 규칙을 정한다. / 한 번 정하면 절대 못 바꾼다.
+elem_social_g3_units.dart|서로 다른 문화의 사람이 이룬 가족은?|n=4|c=0|다문화 가족 / 조손 가족 / 핵가족 / 확대 가족
+elem_social_g3_units.dart|가족을 배려하는 행동은?|n=4|c=3|동생 물건을 허락 없이 쓴다. / 밤늦게 크게 음악을 튼다. / 약속을 자꾸 어긴다. / 바쁜 형 대신 화분에 물을 준다.
+elem_social_g3_units.dart|따로 사는 할머니와 마음을 나누는 방법은?|n=4|c=1|연락하지 않는다. / 자주 전화를 드린다. / 생신을 잊는다. / 방문을 미룬다.
+elem_social_g3_units.dart|확대 가족에 대한 설명으로 알맞은 것은?|n=4|c=3|부모와 자녀만 사는 가족이다. / 혼자 사는 사람이다. / 친구끼리 사는 모임이다. / 여러 세대가 함께 사는 가족이다.
+elem_social_g3_units.dart|가족에게 고마울 때 하는 말로 알맞은 것은?|n=4|c=2|「몰라.」라고 말한다. / 「싫어.」라고 말한다. / 「고마워.」라고 말한다. / 「됐어.」라고 말한다.
+elem_social_g3_units.dart|오늘날 가족의 모습이 다양해진 까닭으로 알맞은 것은?|n=4|c=1|가족이 모두 사라졌다. / 사람들의 생활 방식이 다양해졌다. / 법으로 한 가지만 정했다. / 옛날과 똑같아졌다.
+elem_social_g3_units.dart|가족의 역할을 정하는 방법으로 가장 알맞은 것은?|n=4|c=0|가족이 함께 의논해서 정한다. / 제비뽑기로 한 사람에게 모두 맡긴다. / 가장 어린 사람이 다 한다. / 정하지 않고 미룬다.
+elem_social_g4_units.dart|범례에는 지도에 쓰인 기호와 그 뜻이 모여 있다.|n=2|c=0|O / X
+elem_social_g4_units.dart|등고선 간격이 넓으면 경사가 급하다.|n=2|c=1|O / X
+elem_social_g4_units.dart|범례는 지도의 제목을 쓰는 칸이다.|n=2|c=1|O / X
+elem_social_g4_units.dart|축척은 실제 거리를 지도에 줄여 나타낸 정도이다.|n=2|c=0|O / X
+elem_social_g4_units.dart|지도 위 거리는 실제 거리와 언제나 똑같다.|n=2|c=1|O / X
+elem_social_g4_units.dart|등고선은 높이가 같은 곳을 이은 선이다.|n=2|c=0|O / X
+elem_social_g4_units.dart|등고선 간격이 좁으면 경사가 급하다.|n=2|c=0|O / X
+elem_social_g4_units.dart|지도의 기호는 그리는 사람마다 뜻이 모두 다르다.|n=2|c=1|O / X
+elem_social_g4_units.dart|방위표가 없는 지도에서는 보통 위쪽이 북쪽이다.|n=2|c=0|O / X
+elem_social_g4_units.dart|등고선은 강물이 흐르는 길만 나타낸다.|n=2|c=1|O / X
+elem_social_g4_units.dart|기호를 쓰면 지도를 간단하고 알아보기 쉽게 만들 수 있다.|n=2|c=0|O / X
+elem_social_g4_units.dart|축척 막대로는 실제 거리를 알 수 없다.|n=2|c=1|O / X
+elem_social_g4_units.dart|지도에는 아무런 약속이 없다.|n=2|c=1|O / X
+elem_social_g4_units.dart|지도를 보면 지역의 교통과 주요 시설을 알 수 있다.|n=2|c=0|O / X
+elem_social_g4_units.dart|지도에서 산꼭대기는 등고선 고리의 가장 바깥쪽이다.|n=2|c=1|O / X
+elem_social_g4_units.dart|지도에서 낮은 곳을 초록색으로 나타내기도 한다.|n=2|c=0|O / X
+elem_social_g4_units.dart|지도에 쓰인 기호와 그 뜻을 모아 놓은 것은?|n=4|c=0|범례 / 축척 / 방위표 / 등고선
+elem_social_g4_units.dart|실제 거리를 지도에 줄여 나타낸 정도는?|n=4|c=1|범례 / 축척 / 기호 / 방위
+elem_social_g4_units.dart|높이가 같은 곳을 이은 선은?|n=4|c=2|철도 / 하천 / 등고선 / 도로
+elem_social_g4_units.dart|경사가 급한 곳의 등고선 모습은?|n=4|c=3|간격이 넓다. / 선이 없다. / 선이 곧게 하나만 있다. / 간격이 좁다.
+elem_social_g4_units.dart|축척 막대 한 칸이 500미터일 때 두 칸 거리는 실제로 약 얼마인가?|n=4|c=1|100미터 / 1킬로미터 / 250미터 / 10킬로미터
+elem_social_g4_units.dart|지도에 기호를 쓰는 까닭으로 알맞은 것은?|n=4|c=3|지도를 더 복잡하게 하려고 / 실제 거리를 늘리려고 / 색을 없애려고 / 지도를 간단하고 알아보기 쉽게 하려고
+elem_social_g4_units.dart|지도에서 높은 곳을 나타낼 때 흔히 쓰는 색은?|n=4|c=0|짙은 갈색 / 하늘색 / 초록색 / 흰색
+elem_social_g4_units.dart|방위표가 없는 지도에서 북쪽은?|n=4|c=2|아래쪽 / 왼쪽 / 위쪽 / 오른쪽
+elem_social_g4_units.dart|등고선 고리의 가장 안쪽은 어떤 곳인가?|n=4|c=2|가장 낮은 곳 / 바다 / 가장 높은 곳 / 강의 끝
+elem_social_g4_units.dart|지도를 보고 알 수 있는 지역의 특성으로 알맞은 것은?|n=4|c=0|큰 강과 고속 도로가 지나는 모습 / 주민의 오늘 기분 / 내일의 날씨 / 가게의 음식 맛
+elem_social_g4_units.dart|사람이 많이 모이는 중심지의 특징은?|n=4|c=3|길이 없다. / 건물이 하나도 없다. / 사람이 살지 않는다. / 교통이 편리하고 주요 시설이 모여 있다.
+elem_social_g4_units.dart|등산할 때 오르기 쉬운 길은?|n=4|c=1|등고선 간격이 좁은 길 / 등고선 간격이 넓은 길 / 등고선이 겹친 절벽 / 길이 없는 곳
+elem_social_g4_units.dart|지도의 약속으로 볼 수 없는 것은?|n=4|c=3|방위 / 기호 / 축척 / 그리는 사람의 기분
+elem_social_g4_units.dart|범례를 활용하는 방법으로 알맞은 것은?|n=4|c=2|지도의 거리를 잰다. / 높이를 잰다. / 처음 보는 기호의 뜻을 확인한다. / 방위를 바꾼다.
+elem_social_g4_units.dart|두 지도 가운데 더 넓은 지역을 나타낸 지도의 특징은?|n=4|c=1|실제 거리를 덜 줄였다. / 실제 거리를 더 많이 줄였다. / 기호가 더 크다. / 범례가 없다.
+elem_social_g4_units.dart|등고선으로 알 수 있는 것은?|n=4|c=0|땅의 높낮이와 경사 / 사람 수 / 기온 / 건물 나이
+elem_social_g4_units.dart|문화유산으로 옛날 사람들의 생활을 알 수 있다.|n=2|c=0|O / X
+elem_social_g4_units.dart|농악은 유형 문화유산이다.|n=2|c=1|O / X
+elem_social_g4_units.dart|문화유산을 지키는 일은 나라에서만 할 수 있다.|n=2|c=1|O / X
+elem_social_g4_units.dart|탑은 유형 문화유산이다.|n=2|c=0|O / X
+elem_social_g4_units.dart|역사 인물은 지역의 역사와 아무 관계가 없다.|n=2|c=1|O / X
+elem_social_g4_units.dart|판소리는 무형 문화유산이다.|n=2|c=0|O / X
+elem_social_g4_units.dart|수원 화성은 세계 유산으로 등록되어 있다.|n=2|c=0|O / X
+elem_social_g4_units.dart|지역의 역사는 정리하지 않고 알아보기만 하면 된다.|n=2|c=1|O / X
+elem_social_g4_units.dart|역사 인물을 동상이나 기념관으로 기억하기도 한다.|n=2|c=0|O / X
+elem_social_g4_units.dart|그릇이나 그림은 무형 문화유산이다.|n=2|c=1|O / X
+elem_social_g4_units.dart|지역의 역사를 알아볼 때 시청 누리집을 활용할 수 있다.|n=2|c=0|O / X
+elem_social_g4_units.dart|수원 화성은 최근에 새로 지은 놀이공원이다.|n=2|c=1|O / X
+elem_social_g4_units.dart|문화유산 해설사에게는 질문하면 안 된다.|n=2|c=1|O / X
+elem_social_g4_units.dart|지역 축제는 문화유산을 이어 가는 방법이 될 수 있다.|n=2|c=0|O / X
+elem_social_g4_units.dart|답사 주제는 답사를 다녀온 뒤에 정한다.|n=2|c=1|O / X
+elem_social_g4_units.dart|답사할 때 들은 내용을 짧게 적어 두면 정리하기 좋다.|n=2|c=0|O / X
+elem_social_g4_units.dart|유형 문화유산은?|n=4|c=0|석탑 / 농악 / 판소리 / 탈춤
+elem_social_g4_units.dart|무형 문화유산은?|n=4|c=1|성곽 / 판소리 / 그릇 / 궁궐
+elem_social_g4_units.dart|수원 화성을 쌓은 때는?|n=4|c=2|삼국 시대 처음 / 고려가 세워질 때 / 조선 정조 때 / 지난해
+elem_social_g4_units.dart|지역의 역사를 알아보는 차례로 알맞은 것은?|n=4|c=3|발표 → 주제 정하기 → 자료 찾기 / 자료 버리기 → 발표 → 주제 정하기 / 정리 → 답사 취소 → 발표 / 주제 정하기 → 자료 찾기 → 정리·발표
+elem_social_g4_units.dart|역사 인물을 기억하는 방법으로 알맞지 않은 것은?|n=4|c=1|동상 세우기 / 이름을 일부러 잊기 / 기념관 만들기 / 길 이름 붙이기
+elem_social_g4_units.dart|문화유산을 이어 가는 주민의 활동은?|n=4|c=3|문화유산에 낙서하기 / 유물 몰래 가져가기 / 안내판 부수기 / 문화유산 지킴이 봉사 활동
+elem_social_g4_units.dart|무형 문화유산에 대한 설명으로 알맞은 것은?|n=4|c=0|사람의 기술과 솜씨로 이어 온다. / 모양이 있어 손으로 만질 수 있다. / 건물만을 말한다. / 새로 산 물건이다.
+elem_social_g4_units.dart|지역의 역사를 알아보기 좋은 곳은?|n=4|c=2|놀이터 미끄럼틀 / 편의점 / 지역 박물관 / 주차장
+elem_social_g4_units.dart|답사할 때 할 일로 알맞은 것은?|n=4|c=2|친구와 뛰어다닌다. / 안내를 듣지 않는다. / 사진을 찍고 들은 내용을 적는다. / 유물을 만져 본다.
+elem_social_g4_units.dart|지역 축제의 좋은 점으로 알맞은 것은?|n=4|c=0|지역의 문화와 역사를 널리 알린다. / 문화유산을 망가뜨린다. / 주민이 서로 멀어진다. / 역사를 잊게 한다.
+elem_social_g4_units.dart|문화유산을 소개하는 자료에 들어갈 내용으로 알맞은 것은?|n=4|c=3|내 별명 / 좋아하는 게임 / 오늘 점심 메뉴 / 이름, 만들어진 때, 특징
+elem_social_g4_units.dart|역사 인물에 대한 설명으로 알맞은 것은?|n=4|c=1|오늘 태어난 아기이다. / 지역과 나라의 발전에 힘쓴 사람이다. / 만화 속 인물이다. / 누구도 기억하지 않는 사람이다.
+elem_social_g4_units.dart|유형 문화유산과 무형 문화유산을 바르게 짝 지은 것은?|n=4|c=3|탈춤 - 성곽 / 판소리 - 농악 / 그릇 - 탑 / 성곽 - 탈춤
+elem_social_g4_units.dart|문화유산을 나라와 지역에서 관리하는 방법은?|n=4|c=2|그대로 무너지게 둔다. / 모두 새 건물로 바꾼다. / 부서진 곳을 고치고 보호한다. / 출입을 막고 잊는다.
+elem_social_g4_units.dart|문화 관광 해설사가 하는 일은?|n=4|c=1|문화유산을 판다. / 문화유산을 설명해 준다. / 길을 막는다. / 유물을 숨긴다.
+elem_social_g4_units.dart|지역의 역사를 알면 좋은 점은?|n=4|c=0|지역을 더 이해하고 아끼게 된다. / 지역을 떠나게 된다. / 문화유산이 사라진다. / 이웃과 다투게 된다.
+elem_social_g4_units.dart|공공기관은 주민 모두의 생활을 위해 세운 곳이다.|n=2|c=0|O / X
+elem_social_g4_units.dart|공공기관은 돈을 많이 내는 몇 사람만을 위해 일한다.|n=2|c=1|O / X
+elem_social_g4_units.dart|경찰서는 불을 끄는 일을 주로 한다.|n=2|c=1|O / X
+elem_social_g4_units.dart|소방서는 불을 끄고 위험에 빠진 사람을 구한다.|n=2|c=0|O / X
+elem_social_g4_units.dart|지역 문제는 시청에서만 해결해야 하고 주민은 참여할 수 없다.|n=2|c=1|O / X
+elem_social_g4_units.dart|보건소에서는 예방 접종을 받을 수 있다.|n=2|c=0|O / X
+elem_social_g4_units.dart|주민은 시청 누리집에 의견을 올릴 수 있다.|n=2|c=0|O / X
+elem_social_g4_units.dart|다수결로 정하면 적은 쪽의 의견은 들을 필요가 없다.|n=2|c=1|O / X
+elem_social_g4_units.dart|주민 투표는 지역의 중요한 일을 주민이 직접 정하는 방법이다.|n=2|c=0|O / X
+elem_social_g4_units.dart|주민 회의에서는 한 사람만 말해야 한다.|n=2|c=1|O / X
+elem_social_g4_units.dart|지역 문제는 주민들이 함께 겪는 불편함이다.|n=2|c=0|O / X
+elem_social_g4_units.dart|보건소는 지역의 도로를 만드는 곳이다.|n=2|c=1|O / X
+elem_social_g4_units.dart|지역 문제를 해결할 때는 원인을 찾지 않아도 된다.|n=2|c=1|O / X
+elem_social_g4_units.dart|공공기관은 주민이 낸 세금으로 운영된다.|n=2|c=0|O / X
+elem_social_g4_units.dart|정해진 결정은 나와 생각이 다르면 따르지 않아도 된다.|n=2|c=1|O / X
+elem_social_g4_units.dart|지역 문제를 해결할 때 다른 의견도 존중해야 한다.|n=2|c=0|O / X
+elem_social_g4_units.dart|불을 끄고 응급 구조를 하는 공공기관은?|n=4|c=0|소방서 / 보건소 / 도서관 / 우체국
+elem_social_g4_units.dart|예방 접종과 건강 상담을 하는 공공기관은?|n=4|c=1|경찰서 / 보건소 / 소방서 / 시청
+elem_social_g4_units.dart|안전과 질서를 지키는 공공기관은?|n=4|c=2|보건소 / 도서관 / 경찰서 / 행정 복지 센터
+elem_social_g4_units.dart|공공기관에 대한 설명으로 알맞은 것은?|n=4|c=3|개인이 돈을 벌려고 세웠다. / 몇 사람만 쓸 수 있다. / 주민과 관계가 없다. / 주민 모두를 위해 나라나 지역이 세웠다.
+elem_social_g4_units.dart|주민 참여 방법으로 알맞지 않은 것은?|n=4|c=1|주민 회의 / 모르는 척 지나치기 / 서명 운동 / 누리집에 의견 올리기
+elem_social_g4_units.dart|지역 문제를 해결하는 차례로 알맞은 것은?|n=4|c=3|실천 → 문제 확인 → 원인 찾기 / 방법 의논 → 실천 → 문제 잊기 / 원인 무시 → 결정 → 문제 확인 / 문제 확인 → 원인 찾기 → 방법 의논 → 실천
+elem_social_g4_units.dart|지역의 중요한 일을 주민이 직접 투표로 정하는 것은?|n=4|c=0|주민 투표 / 서명 운동 / 공청회 / 봉사 활동
+elem_social_g4_units.dart|지역 문제의 예로 알맞은 것은?|n=4|c=2|내 연필이 부러짐 / 친구의 생일 / 어두운 골목길 / 오늘의 받아쓰기
+elem_social_g4_units.dart|지역 살림을 맡아 도로와 공원을 관리하는 공공기관은?|n=4|c=2|소방서 / 보건소 / 시청 / 경찰서
+elem_social_g4_units.dart|주민 회의에서 지켜야 할 태도는?|n=4|c=0|다른 사람의 의견을 끝까지 듣는다. / 다른 사람의 말을 끊는다. / 내 의견만 고집한다. / 회의 중에 떠난다.
+elem_social_g4_units.dart|공공기관의 운영에 쓰이는 돈은?|n=4|c=3|한 사람의 용돈 / 가게의 물건값 / 놀이공원 입장료 / 주민이 낸 세금
+elem_social_g4_units.dart|지역 문제를 찾는 방법으로 알맞은 것은?|n=4|c=1|상상으로 지어낸다. / 주민의 이야기를 듣는다. / 다른 나라 문제를 베낀다. / 아무것도 살피지 않는다.
+elem_social_g4_units.dart|다수결로 정할 때 주의할 점은?|n=4|c=3|많은 쪽만 말한다. / 결과를 따르지 않는다. / 투표를 여러 번 몰래 한다. / 적은 쪽의 의견도 존중한다.
+elem_social_g4_units.dart|행정 복지 센터에서 할 수 있는 일은?|n=4|c=2|불 끄기 / 범인 잡기 / 주민 등록 서류 떼기 / 예방 접종
+elem_social_g4_units.dart|놀이터가 어두운 문제를 해결하는 방법으로 알맞은 것은?|n=4|c=1|놀이터를 아무도 안 쓰게 한다. / 가로등을 달아 달라고 의견을 낸다. / 그대로 둔다. / 밤에 더 많이 놀러 간다.
+elem_social_g4_units.dart|서명 운동에 대한 설명으로 알맞은 것은?|n=4|c=0|같은 뜻을 가진 사람들이 이름을 적어 의견을 모은다. / 공공기관을 없앤다. / 혼자 몰래 결정한다. / 물건을 사고판다.
+elem_social_g4_units.dart|촌락에는 농촌, 어촌, 산지촌이 있다.|n=2|c=0|O / X
+elem_social_g4_units.dart|산지촌 사람들은 주로 고기잡이를 한다.|n=2|c=1|O / X
+elem_social_g4_units.dart|도시에는 높은 건물이 하나도 없다.|n=2|c=1|O / X
+elem_social_g4_units.dart|도시는 사람이 많이 모여 사는 곳이다.|n=2|c=0|O / X
+elem_social_g4_units.dart|촌락과 도시는 서로 도울 일이 전혀 없다.|n=2|c=1|O / X
+elem_social_g4_units.dart|어촌에서는 고기잡이와 양식을 한다.|n=2|c=0|O / X
+elem_social_g4_units.dart|도시에서는 교통 혼잡 문제가 생기기도 한다.|n=2|c=0|O / X
+elem_social_g4_units.dart|도시에서는 주택이 늘 남아돈다.|n=2|c=1|O / X
+elem_social_g4_units.dart|촌락에서는 일손이 부족한 문제가 있다.|n=2|c=0|O / X
+elem_social_g4_units.dart|촌락에는 젊은 사람이 너무 많아 문제이다.|n=2|c=1|O / X
+elem_social_g4_units.dart|농산물 직거래 장터는 촌락과 도시의 교류이다.|n=2|c=0|O / X
+elem_social_g4_units.dart|교류는 혼자서 모든 것을 해결하는 것이다.|n=2|c=1|O / X
+elem_social_g4_units.dart|농촌 체험 학습은 도시 사람이 참여할 수 없다.|n=2|c=1|O / X
+elem_social_g4_units.dart|도시에는 큰 병원과 문화 시설이 많다.|n=2|c=0|O / X
+elem_social_g4_units.dart|도시의 교통 혼잡은 대중교통을 줄이면 해결된다.|n=2|c=1|O / X
+elem_social_g4_units.dart|자매결연을 맺은 지역은 특산물을 나누기도 한다.|n=2|c=0|O / X
+elem_social_g4_units.dart|바다를 이용해 고기잡이와 양식을 하는 촌락은?|n=4|c=0|어촌 / 농촌 / 산지촌 / 도시
+elem_social_g4_units.dart|버섯을 기르고 약초를 캐는 촌락은?|n=4|c=1|어촌 / 산지촌 / 농촌 / 도시
+elem_social_g4_units.dart|도시의 특징으로 알맞은 것은?|n=4|c=2|집이 띄엄띄엄 있다. / 논밭이 대부분이다. / 교통이 발달하고 높은 건물이 많다. / 사람이 아주 적다.
+elem_social_g4_units.dart|촌락의 문제로 알맞은 것은?|n=4|c=3|교통 혼잡 / 주택 부족 / 높은 건물 그림자 / 일손 부족
+elem_social_g4_units.dart|도시의 문제로 알맞은 것은?|n=4|c=1|일손 부족 / 교통 혼잡 / 빈집 증가 / 학교 학생 감소
+elem_social_g4_units.dart|촌락과 도시의 교류로 알맞은 것은?|n=4|c=3|혼자 농사짓기 / 도시끼리만 만나기 / 물건 숨기기 / 농산물 직거래 장터
+elem_social_g4_units.dart|교류에 대한 설명으로 알맞은 것은?|n=4|c=0|지역끼리 사람, 물건, 정보를 주고받는 것이다. / 한 지역만 발전하는 것이다. / 다른 지역과 다투는 것이다. / 아무것도 나누지 않는 것이다.
+elem_social_g4_units.dart|촌락의 일손 부족 문제를 해결하는 방법은?|n=4|c=2|농사를 모두 그만둔다. / 논을 버려 둔다. / 농사 기계를 함께 쓴다. / 도시로 모두 떠난다.
+elem_social_g4_units.dart|도시 사람이 촌락에서 얻는 것은?|n=4|c=2|지하철 / 백화점 / 싱싱한 농수산물 / 높은 건물
+elem_social_g4_units.dart|촌락 사람이 도시에서 이용하는 것은?|n=4|c=0|큰 병원 / 갯벌 / 산나물 / 논
+elem_social_g4_units.dart|자매결연에 대한 설명으로 알맞은 것은?|n=4|c=3|두 지역이 경쟁만 한다. / 한 지역이 다른 지역을 없앤다. / 물건을 빼앗는다. / 두 지역이 가까운 사이를 맺고 서로 돕는다.
+elem_social_g4_units.dart|농촌에서 주로 하는 일은?|n=4|c=1|고기잡이 / 벼농사 / 김 양식 / 회사 일
+elem_social_g4_units.dart|도시의 교통 혼잡을 줄이는 방법은?|n=4|c=3|모두 자가용을 탄다. / 도로를 막는다. / 신호등을 없앤다. / 대중교통을 이용한다.
+elem_social_g4_units.dart|촌락에 노인 인구가 많은 까닭으로 알맞은 것은?|n=4|c=2|아기가 너무 많이 태어났다. / 도시보다 사람이 더 많다. / 젊은 사람이 일자리를 찾아 도시로 떠났다. / 학교가 많이 생겼다.
+elem_social_g4_units.dart|농촌 체험 학습의 좋은 점은?|n=4|c=1|농촌의 일손이 더 줄어든다. / 도시 어린이가 농사일을 직접 경험한다. / 도시 사람과 다툰다. / 농산물이 사라진다.
+elem_social_g4_units.dart|촌락과 도시의 관계로 알맞은 것은?|n=4|c=0|서로 필요한 것을 주고받으며 함께 발전한다. / 서로 아무 관계가 없다. / 도시만 촌락을 돕는다. / 촌락만 도시를 돕는다.
+elem_social_g4_units.dart|생산은 물건을 만들거나 서비스를 제공하는 일이다.|n=2|c=0|O / X
+elem_social_g4_units.dart|생산은 가게에서 물건을 사는 일이다.|n=2|c=1|O / X
+elem_social_g4_units.dart|돈만 있으면 갖고 싶은 것을 모두 가질 수 있다.|n=2|c=1|O / X
+elem_social_g4_units.dart|소비는 물건이나 서비스를 사서 쓰는 일이다.|n=2|c=0|O / X
+elem_social_g4_units.dart|물건을 살 때는 아무 기준 없이 고르는 것이 가장 좋다.|n=2|c=1|O / X
+elem_social_g4_units.dart|원하는 것에 비해 자원이 부족한 것을 희소성이라고 한다.|n=2|c=0|O / X
+elem_social_g4_units.dart|용돈 기입장을 쓰면 돈을 어디에 썼는지 알 수 있다.|n=2|c=0|O / X
+elem_social_g4_units.dart|시장은 전통 시장 한 가지 모습뿐이다.|n=2|c=1|O / X
+elem_social_g4_units.dart|시장은 물건이나 서비스를 사고파는 곳이다.|n=2|c=0|O / X
+elem_social_g4_units.dart|모든 지역은 필요한 물건을 혼자 다 만들 수 있다.|n=2|c=1|O / X
+elem_social_g4_units.dart|현명한 선택을 하려면 기준을 세워 비교한다.|n=2|c=0|O / X
+elem_social_g4_units.dart|서비스는 눈에 보이지 않아서 생산이 아니다.|n=2|c=1|O / X
+elem_social_g4_units.dart|오늘날에는 물건과 물건만 바꾸어 교환한다.|n=2|c=1|O / X
+elem_social_g4_units.dart|지역마다 잘 만드는 물건이 다를 수 있다.|n=2|c=0|O / X
+elem_social_g4_units.dart|갖고 싶은 것은 언제나 꼭 필요한 것과 같다.|n=2|c=1|O / X
+elem_social_g4_units.dart|미용사가 머리를 잘라 주는 것도 생산 활동이다.|n=2|c=0|O / X
+elem_social_g4_units.dart|생산 활동은?|n=4|c=0|농부가 사과를 기른다. / 가게에서 빵을 산다. / 용돈으로 공책을 산다. / 마트에서 장을 본다.
+elem_social_g4_units.dart|소비 활동은?|n=4|c=1|공장에서 옷을 만든다. / 서점에서 책을 산다. / 어부가 고기를 잡는다. / 목수가 의자를 만든다.
+elem_social_g4_units.dart|원하는 것에 비해 돈과 자원이 부족한 것은?|n=4|c=2|생산 / 교류 / 희소성 / 저축
+elem_social_g4_units.dart|현명한 선택 방법으로 알맞은 것은?|n=4|c=3|가장 먼저 보이는 것을 산다. / 친구가 산 것을 무조건 따라 산다. / 광고만 보고 바로 산다. / 가격과 품질을 비교해 고른다.
+elem_social_g4_units.dart|서비스를 생산하는 사람은?|n=4|c=1|사과를 사는 손님 / 머리를 잘라 주는 미용사 / 과자를 먹는 어린이 / 옷을 고르는 손님
+elem_social_g4_units.dart|시장에 대한 설명으로 알맞은 것은?|n=4|c=3|물건을 만들기만 하는 곳이다. / 돈을 쓸 수 없는 곳이다. / 옛날에만 있었다. / 물건이나 서비스를 사고파는 곳이다.
+elem_social_g4_units.dart|용돈 기입장을 쓰면 좋은 점은?|n=4|c=0|돈을 어디에 썼는지 알 수 있다. / 용돈이 저절로 늘어난다. / 물건값이 내려간다. / 돈을 쓸 수 없게 된다.
+elem_social_g4_units.dart|지역끼리 물건을 주고받는 까닭은?|n=4|c=2|모든 지역이 똑같기 때문이다. / 물건을 버리기 위해서이다. / 지역마다 잘 만드는 것이 다르기 때문이다. / 교통이 없기 때문이다.
+elem_social_g4_units.dart|꼭 필요한 것에 해당하는 것은?|n=4|c=2|이미 많은 스티커 / 똑같은 인형 하나 더 / 다 쓴 공책 대신 쓸 새 공책 / 유행하는 장난감
+elem_social_g4_units.dart|온라인 쇼핑몰의 특징으로 알맞은 것은?|n=4|c=0|집에서 물건을 고르고 살 수 있다. / 직접 가야만 살 수 있다. / 물건을 볼 수 없다. / 돈 없이 산다.
+elem_social_g4_units.dart|옛날의 교환 방법은?|n=4|c=3|휴대 전화로 결제했다. / 온라인 쇼핑을 했다. / 카드로 계산했다. / 물건과 물건을 바꾸었다.
+elem_social_g4_units.dart|물건을 살 때 세울 수 있는 기준이 아닌 것은?|n=4|c=1|가격 / 물건 이름의 글자 수 / 품질 / 쓰임새
+elem_social_g4_units.dart|바닷가 지역에서 다른 지역으로 많이 보내는 것은?|n=4|c=3|산나물 / 버섯 / 약초 / 수산물
+elem_social_g4_units.dart|희소성 때문에 생기는 일은?|n=4|c=2|모든 것을 다 가질 수 있다. / 돈이 필요 없다. / 무엇을 살지 선택해야 한다. / 생산이 멈춘다.
+elem_social_g4_units.dart|전통 시장에서 볼 수 있는 모습은?|n=4|c=1|모든 물건이 화면에만 있다. / 가게마다 상인과 손님이 값을 이야기한다. / 물건을 파는 사람이 없다. / 돈 대신 숙제를 낸다.
+elem_social_g4_units.dart|용돈 5천 원으로 계획을 세울 때 가장 알맞은 방법은?|n=4|c=0|필요한 것을 먼저 사고 남은 돈을 저축한다. / 갖고 싶은 것을 먼저 다 산다. / 계획 없이 바로 쓴다. / 친구에게 모두 빌려준다.
+elem_social_g4_units.dart|저출산은 태어나는 아기가 줄어드는 현상이다.|n=2|c=0|O / X
+elem_social_g4_units.dart|저출산은 노인 인구가 늘어나는 현상이다.|n=2|c=1|O / X
+elem_social_g4_units.dart|정보화로 생긴 문제는 하나도 없다.|n=2|c=1|O / X
+elem_social_g4_units.dart|고령화는 노인 인구의 비율이 늘어나는 현상이다.|n=2|c=0|O / X
+elem_social_g4_units.dart|세계화로 다른 나라와 교류가 줄어들었다.|n=2|c=1|O / X
+elem_social_g4_units.dart|정보화로 언제 어디서나 정보를 찾을 수 있다.|n=2|c=0|O / X
+elem_social_g4_units.dart|세계화로 다른 나라의 물건과 문화를 쉽게 접할 수 있다.|n=2|c=0|O / X
+elem_social_g4_units.dart|나와 다른 문화는 틀린 문화이다.|n=2|c=1|O / X
+elem_social_g4_units.dart|문화는 사람들이 함께 살아가며 만든 생활 방식이다.|n=2|c=0|O / X
+elem_social_g4_units.dart|다른 나라 말투를 흉내 내며 놀리는 것은 괜찮다.|n=2|c=1|O / X
+elem_social_g4_units.dart|다른 문화를 존중하는 태도가 필요하다.|n=2|c=0|O / X
+elem_social_g4_units.dart|편견은 모든 사람을 공평하게 보는 생각이다.|n=2|c=1|O / X
+elem_social_g4_units.dart|우리 사회에는 한 가지 문화만 있다.|n=2|c=1|O / X
+elem_social_g4_units.dart|개인 정보를 함부로 알려 주면 위험할 수 있다.|n=2|c=0|O / X
+elem_social_g4_units.dart|고령화 사회에서는 노인을 위한 노력이 필요하지 않다.|n=2|c=1|O / X
+elem_social_g4_units.dart|다문화 축제에서 여러 나라의 문화를 함께 즐길 수 있다.|n=2|c=0|O / X
+elem_social_g4_units.dart|태어나는 아기가 줄어드는 현상은?|n=4|c=0|저출산 / 고령화 / 정보화 / 세계화
+elem_social_g4_units.dart|노인 인구의 비율이 늘어나는 현상은?|n=4|c=1|저출산 / 고령화 / 정보화 / 도시화
+elem_social_g4_units.dart|정보화 사회의 모습으로 알맞은 것은?|n=4|c=2|봉수로 소식을 전한다. / 파발로 편지를 보낸다. / 휴대 전화로 기차표를 예매한다. / 등잔으로 밤을 밝힌다.
+elem_social_g4_units.dart|세계화의 모습으로 알맞은 것은?|n=4|c=3|이웃 마을에도 갈 수 없다. / 다른 나라 소식을 전혀 모른다. / 우리 문화만 즐긴다. / 다른 나라에서 온 과일을 마트에서 산다.
+elem_social_g4_units.dart|다른 문화를 대하는 바른 태도는?|n=4|c=1|다른 문화를 놀린다. / 다름을 인정하고 존중한다. / 다른 문화를 무시한다. / 모두 우리 것과 같아야 한다고 한다.
+elem_social_g4_units.dart|정보화로 생긴 문제는?|n=4|c=3|봉수 연기 / 가마 부족 / 나룻배 고장 / 개인 정보 유출
+elem_social_g4_units.dart|문화에 대한 설명으로 알맞은 것은?|n=4|c=0|사람들이 함께 살아가며 만든 생활 방식이다. / 한 사람의 습관만을 말한다. / 옛날에만 있었다. / 모든 나라가 똑같다.
+elem_social_g4_units.dart|고령화에 대응하는 노력으로 알맞은 것은?|n=4|c=2|노인 복지관을 없앤다. / 노인의 의견을 듣지 않는다. / 노인 일자리를 만든다. / 병원을 줄인다.
+elem_social_g4_units.dart|저출산에 대응하는 노력으로 알맞은 것은?|n=4|c=2|어린이집을 줄인다. / 놀이터를 없앤다. / 아이 돌봄 지원을 늘린다. / 육아 휴직을 막는다.
+elem_social_g4_units.dart|편견에 대한 설명으로 알맞은 것은?|n=4|c=0|한쪽으로 치우친 생각이다. / 공평한 생각이다. / 새로운 발명품이다. / 문화유산이다.
+elem_social_g4_units.dart|다문화 친구와 어울리는 방법으로 알맞은 것은?|n=4|c=3|끼워 주지 않는다. / 말투를 흉내 낸다. / 모르는 척한다. / 궁금한 점을 정중하게 물어보고 함께 논다.
+elem_social_g4_units.dart|정보 통신 기기를 바르게 쓰는 방법은?|n=4|c=1|모르는 사람에게 주소를 알려 준다. / 비밀번호를 남에게 알려 주지 않는다. / 밤새 게임을 한다. / 남의 사진을 함부로 올린다.
+elem_social_g4_units.dart|세계화가 가능해진 까닭으로 알맞은 것은?|n=4|c=3|교통이 사라졌다. / 통신이 끊겼다. / 다른 나라와 다투었다. / 교통과 통신이 발달했다.
+elem_social_g4_units.dart|차별의 예로 알맞은 것은?|n=4|c=2|친구에게 인사를 건넨다. / 친구의 나라 음식을 맛본다. / 생김새가 다르다고 놀이에 끼워 주지 않는다. / 모둠 활동을 함께한다.
+elem_social_g4_units.dart|학생 수가 줄어든 까닭과 관계있는 사회 변화는?|n=4|c=1|세계화 / 저출산 / 정보화 / 도시의 교통 혼잡
+elem_social_g4_units.dart|다양한 문화가 함께 있을 때 좋은 점은?|n=4|c=0|여러 생각과 생활 방식을 배울 수 있다. / 서로 다투게 된다. / 한 문화만 남는다. / 새로운 것을 배울 수 없다.
+elem_social_g5_units.dart|우리나라는 아시아 대륙의 동쪽에 있다.|n=2|c=0|O / X
+elem_social_g5_units.dart|우리나라는 남반구에 있다.|n=2|c=1|O / X
+elem_social_g5_units.dart|영해는 나라의 하늘을 가리킨다.|n=2|c=1|O / X
+elem_social_g5_units.dart|우리나라는 삼면이 바다로 둘러싸인 반도이다.|n=2|c=0|O / X
+elem_social_g5_units.dart|우리나라는 동쪽이 낮고 서쪽이 높다.|n=2|c=1|O / X
+elem_social_g5_units.dart|영공은 영토와 영해 위의 하늘이다.|n=2|c=0|O / X
+elem_social_g5_units.dart|독도는 우리 영토의 가장 동쪽 끝에 있다.|n=2|c=0|O / X
+elem_social_g5_units.dart|동해안은 섬이 많고 해안선이 복잡하다.|n=2|c=1|O / X
+elem_social_g5_units.dart|우리나라는 국토의 대부분이 산지이다.|n=2|c=0|O / X
+elem_social_g5_units.dart|우리나라는 사계절의 구분이 거의 없다.|n=2|c=1|O / X
+elem_social_g5_units.dart|우리나라의 큰 강은 대부분 서해와 남해로 흐른다.|n=2|c=0|O / X
+elem_social_g5_units.dart|우리나라에서 가장 큰 섬은 울릉도이다.|n=2|c=1|O / X
+elem_social_g5_units.dart|봄에는 비가 많아 홍수가 가장 자주 난다.|n=2|c=1|O / X
+elem_social_g5_units.dart|우리나라는 여름에 비가 많이 내린다.|n=2|c=0|O / X
+elem_social_g5_units.dart|서해안에는 갯벌이 거의 없다.|n=2|c=1|O / X
+elem_social_g5_units.dart|겨울에는 북서쪽에서 차고 건조한 바람이 분다.|n=2|c=0|O / X
+elem_social_g5_units.dart|우리나라가 속한 대륙은?|n=4|c=0|아시아 / 유럽 / 아프리카 / 남아메리카
+elem_social_g5_units.dart|한 나라의 땅을 가리키는 말은?|n=4|c=1|영해 / 영토 / 영공 / 대양
+elem_social_g5_units.dart|영토와 영해 위의 하늘을 가리키는 말은?|n=4|c=2|대륙 / 해안 / 영공 / 반도
+elem_social_g5_units.dart|우리 영토의 가장 동쪽 끝에 있는 섬은?|n=4|c=3|제주도 / 마라도 / 강화도 / 독도
+elem_social_g5_units.dart|우리 영토의 가장 남쪽 끝에 있는 섬은?|n=4|c=1|독도 / 마라도 / 울릉도 / 백령도
+elem_social_g5_units.dart|위도와 경도를 쓰면 좋은 점은?|n=4|c=3|산의 높이를 잴 수 있다. / 내일 날씨를 미리 알 수 있다. / 바다의 깊이를 알 수 있다. / 지구 위의 위치를 정확하게 나타낼 수 있다.
+elem_social_g5_units.dart|우리나라 땅 모양의 특징으로 알맞은 것은?|n=4|c=0|동쪽이 높고 서쪽이 낮다. / 서쪽이 높고 동쪽이 낮다. / 국토의 대부분이 평야이다. / 산이 거의 없다.
+elem_social_g5_units.dart|해안선이 복잡하고 섬이 가장 많은 바다는?|n=4|c=2|동해 / 서해 / 남해 / 북극해
+elem_social_g5_units.dart|밀물과 썰물 때 드러나는 넓은 갯벌이 발달한 곳은?|n=4|c=2|동해안 / 높은 산지 / 서해안 / 큰 호수
+elem_social_g5_units.dart|우리나라에서 비가 가장 많이 내리는 계절은?|n=4|c=0|여름 / 봄 / 가을 / 겨울
+elem_social_g5_units.dart|여름에 비가 오랫동안 계속 내리는 때는?|n=4|c=3|황사 / 가뭄 / 한파 / 장마
+elem_social_g5_units.dart|봄철에 사막 쪽에서 바람을 타고 날아오는 흙먼지는?|n=4|c=1|장마 / 황사 / 태풍 / 폭설
+elem_social_g5_units.dart|강한 바람과 많은 비를 몰고 여름과 가을에 찾아오는 자연재해는?|n=4|c=3|황사 / 가뭄 / 한파 / 태풍
+elem_social_g5_units.dart|비가 많을 때 물을 모아 두었다가 가물 때 쓰게 하는 시설은?|n=4|c=2|등대 / 터널 / 댐 / 육교
+elem_social_g5_units.dart|우리나라 겨울 날씨에 대한 설명으로 알맞은 것은?|n=4|c=1|덥고 습한 날이 많다. / 춥고 건조한 날이 많다. / 비가 가장 많이 내린다. / 태풍이 자주 찾아온다.
+elem_social_g5_units.dart|자연재해에 대비하는 행동으로 알맞은 것은?|n=4|c=0|태풍 소식이 있으면 창문을 단단히 고정한다. / 큰비가 올 때 하천 가까이 놀러 간다. / 건조한 봄에 산에서 불을 피운다. / 일기 예보를 전혀 보지 않는다.
+elem_social_g5_units.dart|우리나라 인구는 수도권에 많이 모여 산다.|n=2|c=0|O / X
+elem_social_g5_units.dart|우리나라 인구는 모든 지역에 고르게 퍼져 산다.|n=2|c=1|O / X
+elem_social_g5_units.dart|높은 산지가 많은 지역에 사람이 가장 많이 산다.|n=2|c=1|O / X
+elem_social_g5_units.dart|1960년대 이후 많은 사람이 일자리를 찾아 도시로 옮겨 갔다.|n=2|c=0|O / X
+elem_social_g5_units.dart|1960년대에 우리나라는 반도체를 가장 많이 수출했다.|n=2|c=1|O / X
+elem_social_g5_units.dart|1960년대에는 옷감과 가발 같은 경공업 제품을 많이 수출했다.|n=2|c=0|O / X
+elem_social_g5_units.dart|1970년대에는 철강과 배를 만드는 중화학 공업이 발달했다.|n=2|c=0|O / X
+elem_social_g5_units.dart|공업이 발달하면서 도시 인구는 점점 줄어들었다.|n=2|c=1|O / X
+elem_social_g5_units.dart|반도체는 오늘날 우리나라의 대표적인 첨단 산업 제품이다.|n=2|c=0|O / X
+elem_social_g5_units.dart|고속 철도는 1970년에 처음 달리기 시작했다.|n=2|c=1|O / X
+elem_social_g5_units.dart|경부 고속 국도는 1970년에 개통되었다.|n=2|c=0|O / X
+elem_social_g5_units.dart|수도권에 사람이 몰리면 교통 혼잡 문제가 사라진다.|n=2|c=1|O / X
+elem_social_g5_units.dart|서비스 산업은 물건을 만드는 산업만을 가리킨다.|n=2|c=1|O / X
+elem_social_g5_units.dart|교통이 발달하면 지역 사이를 오가는 시간이 줄어든다.|n=2|c=0|O / X
+elem_social_g5_units.dart|지역 균형 발전은 한 지역에만 시설을 모으는 것이다.|n=2|c=1|O / X
+elem_social_g5_units.dart|세종특별자치시에는 여러 정부 기관이 모여 있다.|n=2|c=0|O / X
+elem_social_g5_units.dart|서울, 인천, 경기도를 함께 부르는 말은?|n=4|c=0|수도권 / 영동 지방 / 호남 지방 / 영남 지방
+elem_social_g5_units.dart|1960년대 이후 촌락에서 도시로 사람이 많이 옮겨 간 까닭은?|n=4|c=1|도시의 공장이 사라졌다. / 도시에 일자리가 많아졌다. / 촌락에 큰 회사가 늘었다. / 도시의 집값이 아주 쌌다.
+elem_social_g5_units.dart|옷감이나 가발처럼 비교적 가벼운 물건을 만드는 공업은?|n=4|c=2|중화학 공업 / 첨단 산업 / 경공업 / 서비스 산업
+elem_social_g5_units.dart|1970년대에 크게 발달한 중화학 공업의 제품이 아닌 것은?|n=4|c=3|철강 / 배 / 석유 화학 제품 / 가발
+elem_social_g5_units.dart|오늘날 우리나라의 대표적인 첨단 산업 제품은?|n=4|c=1|합판 / 반도체 / 옷감 / 짚신
+elem_social_g5_units.dart|관광, 의료, 금융처럼 사람에게 도움을 주는 일을 하는 산업은?|n=4|c=3|경공업 / 중화학 공업 / 농업 / 서비스 산업
+elem_social_g5_units.dart|1970년에 개통되어 서울과 부산을 이은 도로는?|n=4|c=0|경부 고속 국도 / 영동 고속 국도 / 서해안 고속 국도 / 중앙 고속 국도
+elem_social_g5_units.dart|2004년에 처음 달리기 시작한 빠른 교통수단은?|n=4|c=2|증기 기관차 / 노면 전차 / 고속 철도 / 시외버스
+elem_social_g5_units.dart|교통이 발달해서 생긴 변화로 알맞은 것은?|n=4|c=2|지역 사이의 실제 거리가 짧아졌다. / 물건을 옮기기가 더 어려워졌다. / 먼 지역도 하루 만에 다녀올 수 있다. / 다른 지역 사람을 만나기 힘들어졌다.
+elem_social_g5_units.dart|수도권에 인구가 몰려서 생기는 문제로 알맞은 것은?|n=4|c=0|교통 혼잡 / 일손 부족 / 빈집 증가 / 학생 수 감소
+elem_social_g5_units.dart|여러 정부 기관이 옮겨 와 행정 중심 도시가 된 곳은?|n=4|c=3|제주특별자치도 / 울릉군 / 강화군 / 세종특별자치시
+elem_social_g5_units.dart|인구 분포에 대한 설명으로 알맞은 것은?|n=4|c=1|높은 산지에 사람이 가장 많이 산다. / 평야와 대도시에 사람이 많이 산다. / 모든 지역의 인구가 같다. / 바닷가에는 사람이 살지 않는다.
+elem_social_g5_units.dart|지역 균형 발전을 위한 노력으로 알맞은 것은?|n=4|c=3|모든 회사를 서울로 모은다. / 지방의 학교를 모두 없앤다. / 지방으로 가는 교통을 줄인다. / 공공기관을 여러 지역으로 옮긴다.
+elem_social_g5_units.dart|우리나라 산업이 발달한 차례로 알맞은 것은?|n=4|c=2|첨단 산업 → 경공업 → 중화학 공업 / 중화학 공업 → 첨단 산업 → 경공업 / 경공업 → 중화학 공업 → 첨단 산업 / 경공업 → 첨단 산업 → 중화학 공업
+elem_social_g5_units.dart|큰 배가 드나들며 물건을 실어 나르는 곳은?|n=4|c=1|공항 / 항구 / 터미널 / 기차역
+elem_social_g5_units.dart|공장이 많이 모여 있는 지역을 부르는 말은?|n=4|c=0|공업 지역 / 농업 지역 / 관광 지역 / 주거 지역
+elem_social_g5_units.dart|인권은 사람이라면 누구나 태어날 때부터 가진다.|n=2|c=0|O / X
+elem_social_g5_units.dart|인권은 어른에게만 주어지는 권리이다.|n=2|c=1|O / X
+elem_social_g5_units.dart|피부색이 다르면 차별해도 괜찮다.|n=2|c=1|O / X
+elem_social_g5_units.dart|세계 인권 선언은 1948년에 발표되었다.|n=2|c=0|O / X
+elem_social_g5_units.dart|다른 법이 헌법보다 더 높은 법이다.|n=2|c=1|O / X
+elem_social_g5_units.dart|방정환은 어린이를 존중하자며 어린이날을 만드는 데 앞장섰다.|n=2|c=0|O / X
+elem_social_g5_units.dart|헌법은 우리나라에서 가장 높은 법이다.|n=2|c=0|O / X
+elem_social_g5_units.dart|국민은 권리만 있고 의무는 없다.|n=2|c=1|O / X
+elem_social_g5_units.dart|선거에 참여할 권리는 참정권이다.|n=2|c=0|O / X
+elem_social_g5_units.dart|교육을 받을 권리는 참정권이다.|n=2|c=1|O / X
+elem_social_g5_units.dart|세금을 내는 것은 국민의 의무이다.|n=2|c=0|O / X
+elem_social_g5_units.dart|법은 힘이 센 사람만 보호한다.|n=2|c=1|O / X
+elem_social_g5_units.dart|어린이 보호 구역의 속도 제한은 어른의 편리를 위해 만들었다.|n=2|c=1|O / X
+elem_social_g5_units.dart|법은 다툼을 공정하게 해결하는 데 도움을 준다.|n=2|c=0|O / X
+elem_social_g5_units.dart|국가 인권 위원회는 조선 시대에 만들어졌다.|n=2|c=1|O / X
+elem_social_g5_units.dart|신문고는 억울한 백성이 북을 쳐서 알리게 한 제도였다.|n=2|c=0|O / X
+elem_social_g5_units.dart|사람이라면 누구나 태어날 때부터 가지는 기본적인 권리는?|n=4|c=0|인권 / 재산 / 특권 / 명예
+elem_social_g5_units.dart|1948년 국제 연합이 발표한, 모든 사람의 인권을 지키자는 약속은?|n=4|c=1|독립 선언서 / 세계 인권 선언 / 훈민정음 / 정전 협정
+elem_social_g5_units.dart|어린이날을 만드는 데 앞장선 사람은?|n=4|c=2|세종 대왕 / 이순신 / 방정환 / 김정호
+elem_social_g5_units.dart|나라의 기본 원칙과 국민의 권리와 의무를 담은 가장 높은 법은?|n=4|c=3|조례 / 학급 규칙 / 교칙 / 헌법
+elem_social_g5_units.dart|원하는 종교를 믿을 수 있는 권리는?|n=4|c=1|평등권 / 자유권 / 참정권 / 청구권
+elem_social_g5_units.dart|성별이나 나이 때문에 차별받지 않을 권리는?|n=4|c=3|자유권 / 사회권 / 청구권 / 평등권
+elem_social_g5_units.dart|헌법에 나오는 국민의 의무가 아닌 것은?|n=4|c=0|여행의 의무 / 국방의 의무 / 납세의 의무 / 교육의 의무
+elem_social_g5_units.dart|인권을 존중하는 행동으로 알맞은 것은?|n=4|c=2|친구의 외모를 놀린다. / 친구의 일기장을 몰래 본다. / 장애가 있는 친구도 함께 놀이에 참여하게 한다. / 다른 나라에서 온 친구를 따돌린다.
+elem_social_g5_units.dart|법의 역할로 알맞지 않은 것은?|n=4|c=2|사회 질서를 지킨다. / 사람들의 권리를 보호한다. / 힘센 사람의 뜻대로 정한다. / 다툼을 공정하게 해결한다.
+elem_social_g5_units.dart|헌법 첫 조항에 나오는 내용은?|n=4|c=0|대한민국은 민주 공화국이다. / 대한민국은 왕이 다스린다. / 대한민국에는 법이 없다. / 대한민국은 다른 나라가 다스린다.
+elem_social_g5_units.dart|인권을 침해당했을 때 도움을 요청할 수 있는 국가 기관은?|n=4|c=3|소방서 / 우체국 / 기상청 / 국가 인권 위원회
+elem_social_g5_units.dart|법을 지키지 않을 때 생길 수 있는 일로 알맞은 것은?|n=4|c=1|모두가 더 안전해진다. / 다른 사람이 피해를 입을 수 있다. / 다툼이 저절로 사라진다. / 사회 질서가 더 좋아진다.
+elem_social_g5_units.dart|교육을 받을 권리처럼 인간다운 생활을 보장받을 권리는?|n=4|c=3|자유권 / 평등권 / 참정권 / 사회권
+elem_social_g5_units.dart|억울한 일이 있을 때 재판을 해 달라고 요구할 수 있는 권리는?|n=4|c=2|참정권 / 자유권 / 청구권 / 평등권
+elem_social_g5_units.dart|조선 시대에 억울한 백성이 북을 쳐서 알리게 한 제도는?|n=4|c=1|측우기 / 신문고 / 해시계 / 봉수
+elem_social_g5_units.dart|다른 사람의 개인 정보를 지키는 행동으로 알맞은 것은?|n=4|c=0|친구의 사진을 허락 없이 올리지 않는다. / 친구 전화번호를 아무에게나 알려 준다. / 친구의 비밀번호를 몰래 알아낸다. / 남의 사진을 마음대로 퍼뜨린다.
+elem_social_g5_units.dart|고조선은 우리 역사에서 처음 세워진 나라이다.|n=2|c=0|O / X
+elem_social_g5_units.dart|고조선은 고려를 세운 왕건이 세웠다.|n=2|c=1|O / X
+elem_social_g5_units.dart|삼국은 고구려, 백제, 발해를 가리킨다.|n=2|c=1|O / X
+elem_social_g5_units.dart|고인돌은 고조선 시기의 문화를 보여 주는 무덤이다.|n=2|c=0|O / X
+elem_social_g5_units.dart|백제가 삼국을 통일했다.|n=2|c=1|O / X
+elem_social_g5_units.dart|백제는 4세기 근초고왕 때 크게 발전했다.|n=2|c=0|O / X
+elem_social_g5_units.dart|광개토 대왕은 고구려의 영토를 크게 넓혔다.|n=2|c=0|O / X
+elem_social_g5_units.dart|발해는 장보고가 세운 나라이다.|n=2|c=1|O / X
+elem_social_g5_units.dart|신라는 676년에 삼국 통일을 이루었다.|n=2|c=0|O / X
+elem_social_g5_units.dart|한강 유역은 삼국 모두에게 쓸모없는 땅이었다.|n=2|c=1|O / X
+elem_social_g5_units.dart|발해는 고구려를 이어받은 나라이다.|n=2|c=0|O / X
+elem_social_g5_units.dart|고구려는 660년에 삼국 가운데 가장 먼저 멸망했다.|n=2|c=1|O / X
+elem_social_g5_units.dart|불국사와 석굴암은 고려 때 만들어졌다.|n=2|c=1|O / X
+elem_social_g5_units.dart|첨성대는 신라의 문화유산이다.|n=2|c=0|O / X
+elem_social_g5_units.dart|고조선의 여덟 가지 법은 모든 조항이 그대로 전해진다.|n=2|c=1|O / X
+elem_social_g5_units.dart|장보고는 청해진을 세워 바다 무역을 이끌었다.|n=2|c=0|O / X
+elem_social_g5_units.dart|고조선을 세웠다고 전해지는 사람은?|n=4|c=0|단군왕검 / 주몽 / 온조 / 대조영
+elem_social_g5_units.dart|고조선의 문화를 보여 주는 것이 아닌 것은?|n=4|c=1|고인돌 / 금속 활자 / 비파형 동검 / 미송리식 토기
+elem_social_g5_units.dart|고구려를 세운 사람은?|n=4|c=2|온조 / 박혁거세 / 주몽 / 왕건
+elem_social_g5_units.dart|4세기에 삼국 가운데 가장 먼저 전성기를 맞은 나라는?|n=4|c=3|고구려 / 신라 / 발해 / 백제
+elem_social_g5_units.dart|5세기 장수왕 때 도읍을 평양으로 옮긴 나라는?|n=4|c=1|백제 / 고구려 / 신라 / 가야
+elem_social_g5_units.dart|6세기 진흥왕 때 한강 유역을 차지한 나라는?|n=4|c=3|고구려 / 백제 / 고조선 / 신라
+elem_social_g5_units.dart|삼국이 한강 유역을 차지하려고 다툰 까닭은?|n=4|c=0|땅이 기름지고 중국과 교류하기 좋았다. / 사막이 넓어 숨기 좋았다. / 산이 높아 사람이 살 수 없었다. / 바다와 아주 멀리 떨어져 있었다.
+elem_social_g5_units.dart|신라가 삼국을 통일할 때 처음에 손을 잡은 나라는?|n=4|c=2|일본 / 몽골 / 당나라 / 거란
+elem_social_g5_units.dart|삼국 통일 과정의 차례로 알맞은 것은?|n=4|c=2|고구려 멸망 → 백제 멸망 → 당나라 군대 몰아냄 / 당나라 군대 몰아냄 → 백제 멸망 → 고구려 멸망 / 백제 멸망 → 고구려 멸망 → 당나라 군대 몰아냄 / 백제 멸망 → 당나라 군대 몰아냄 → 고구려 멸망
+elem_social_g5_units.dart|698년 대조영이 세운 나라는?|n=4|c=0|발해 / 고려 / 백제 / 고조선
+elem_social_g5_units.dart|바다 동쪽의 번성한 나라라는 뜻으로 발해를 부른 이름은?|n=4|c=3|서라벌 / 계림 / 한성 / 해동성국
+elem_social_g5_units.dart|통일 신라 때 만든 문화유산은?|n=4|c=1|첨성대 / 석굴암 / 팔만대장경 / 경복궁
+elem_social_g5_units.dart|신라 선덕 여왕 때 하늘을 살피려고 세운 것으로 알려진 것은?|n=4|c=3|석굴암 / 다보탑 / 청해진 / 첨성대
+elem_social_g5_units.dart|청해진을 세워 바다 무역을 이끈 사람은?|n=4|c=2|대조영 / 김유신 / 장보고 / 을지문덕
+elem_social_g5_units.dart|고구려의 무덤 벽화로 알 수 있는 것은?|n=4|c=1|고려 사람들의 옷차림을 알 수 있다. / 고구려 사람들의 생활 모습을 알 수 있다. / 조선의 과학 발명을 알 수 있다. / 오늘날의 교통수단을 알 수 있다.
+elem_social_g5_units.dart|삼국이 받아들여 절과 탑을 많이 세운 종교는?|n=4|c=0|불교 / 유교 / 천주교 / 동학
+elem_social_g5_units.dart|왕건은 918년에 고려를 세웠다.|n=2|c=0|O / X
+elem_social_g5_units.dart|고려를 세운 사람은 이성계이다.|n=2|c=1|O / X
+elem_social_g5_units.dart|후삼국은 고구려, 백제, 신라를 가리킨다.|n=2|c=1|O / X
+elem_social_g5_units.dart|고려는 936년에 후삼국을 통일했다.|n=2|c=0|O / X
+elem_social_g5_units.dart|팔만대장경은 종이에 붓으로 쓴 책이다.|n=2|c=1|O / X
+elem_social_g5_units.dart|서희는 거란과 외교 담판을 벌여 강동 6주를 얻었다.|n=2|c=0|O / X
+elem_social_g5_units.dart|강감찬은 귀주에서 거란군을 크게 물리쳤다.|n=2|c=0|O / X
+elem_social_g5_units.dart|직지심체요절은 지금 우리나라 박물관에 보관되어 있다.|n=2|c=1|O / X
+elem_social_g5_units.dart|팔만대장경은 몽골의 침입을 물리치려는 마음을 담아 만들었다.|n=2|c=0|O / X
+elem_social_g5_units.dart|고려청자는 하얀색이 특징인 도자기이다.|n=2|c=1|O / X
+elem_social_g5_units.dart|직지심체요절은 금속 활자로 찍은 책이다.|n=2|c=0|O / X
+elem_social_g5_units.dart|고려는 몽골이 쳐들어오자 바로 항복했다.|n=2|c=1|O / X
+elem_social_g5_units.dart|금속 활자는 책 한 쪽을 한 판에 통째로 새긴 것이다.|n=2|c=1|O / X
+elem_social_g5_units.dart|상감 기법은 고려청자에 무늬를 넣는 방법이다.|n=2|c=0|O / X
+elem_social_g5_units.dart|고려는 다른 나라와 전혀 무역을 하지 않았다.|n=2|c=1|O / X
+elem_social_g5_units.dart|팔만대장경은 합천 해인사에 보관되어 있다.|n=2|c=0|O / X
+elem_social_g5_units.dart|918년에 고려를 세운 사람은?|n=4|c=0|왕건 / 견훤 / 궁예 / 이성계
+elem_social_g5_units.dart|후백제를 세운 사람은?|n=4|c=1|왕건 / 견훤 / 궁예 / 대조영
+elem_social_g5_units.dart|고려가 후삼국을 통일한 해는?|n=4|c=2|676년 / 918년 / 936년 / 1392년
+elem_social_g5_units.dart|말로 담판을 지어 거란에게서 강동 6주를 얻은 사람은?|n=4|c=3|강감찬 / 왕건 / 장보고 / 서희
+elem_social_g5_units.dart|귀주에서 거란군을 크게 무찌른 사람은?|n=4|c=1|서희 / 강감찬 / 을지문덕 / 이순신
+elem_social_g5_units.dart|몽골의 침입에 맞서려고 고려가 도읍을 옮긴 곳은?|n=4|c=3|제주도 / 울릉도 / 거제도 / 강화도
+elem_social_g5_units.dart|부처의 힘으로 몽골을 물리치려고 만든 것은?|n=4|c=0|팔만대장경 / 직지심체요절 / 훈민정음 / 대동여지도
+elem_social_g5_units.dart|팔만대장경을 보관하고 있는 절은?|n=4|c=2|불국사 / 부석사 / 해인사 / 법주사
+elem_social_g5_units.dart|지금 남아 있는 금속 활자 책 가운데 세계에서 가장 오래된 것은?|n=4|c=2|팔만대장경 / 삼국사기 / 직지심체요절 / 동의보감
+elem_social_g5_units.dart|활자의 좋은 점으로 알맞은 것은?|n=4|c=0|글자를 짜 맞추어 여러 가지 책을 찍을 수 있다. / 한 번 쓰면 버려야 한다. / 책을 한 권만 찍을 수 있다. / 틀린 글자를 고칠 수 없다.
+elem_social_g5_units.dart|고려청자의 색깔로 알맞은 것은?|n=4|c=3|흰빛 / 검은빛 / 붉은빛 / 비췻빛
+elem_social_g5_units.dart|표면을 파내고 다른 색 흙을 메워 무늬를 넣는 기법은?|n=4|c=1|단청 기법 / 상감 기법 / 목판 기법 / 탁본 기법
+elem_social_g5_units.dart|고려 때 여러 나라 상인이 드나든 국제 무역항은?|n=4|c=3|청해진 / 부산포 / 제물포 / 벽란도
+elem_social_g5_units.dart|고려라는 나라 이름에 담긴 뜻은?|n=4|c=2|백제를 잇는다는 뜻이다. / 신라를 잇는다는 뜻이다. / 고구려를 잇는다는 뜻이다. / 중국을 따른다는 뜻이다.
+elem_social_g5_units.dart|고려의 문화유산이 아닌 것은?|n=4|c=1|팔만대장경 / 첨성대 / 직지심체요절 / 상감 청자
+elem_social_g5_units.dart|팔만대장경판이 오랫동안 잘 보존된 까닭으로 알맞은 것은?|n=4|c=0|장경판전이 바람이 잘 통하게 지어졌다. / 해마다 새로 만들어 바꾸었다. / 땅속 깊이 묻어 두었다. / 바닷물에 담가 보관했다.
+elem_social_g5_units.dart|이성계는 1392년에 조선을 세웠다.|n=2|c=0|O / X
+elem_social_g5_units.dart|조선은 불교를 바탕으로 나라를 다스렸다.|n=2|c=1|O / X
+elem_social_g5_units.dart|훈민정음은 양반만 배우게 하려고 만들었다.|n=2|c=1|O / X
+elem_social_g5_units.dart|조선은 도읍을 한양으로 옮겼다.|n=2|c=0|O / X
+elem_social_g5_units.dart|앙부일구는 비의 양을 재는 기구이다.|n=2|c=1|O / X
+elem_social_g5_units.dart|세종 대왕은 1443년에 훈민정음을 만들었다.|n=2|c=0|O / X
+elem_social_g5_units.dart|측우기는 비의 양을 재는 기구이다.|n=2|c=0|O / X
+elem_social_g5_units.dart|임진왜란은 청나라가 쳐들어온 전쟁이다.|n=2|c=1|O / X
+elem_social_g5_units.dart|임진왜란 때 이순신은 거북선을 앞세워 싸웠다.|n=2|c=0|O / X
+elem_social_g5_units.dart|병자호란은 1592년에 일어났다.|n=2|c=1|O / X
+elem_social_g5_units.dart|병자호란 때 조선은 남한산성에서 맞서 싸웠다.|n=2|c=0|O / X
+elem_social_g5_units.dart|의병은 나라에서 뽑아 훈련시킨 정규 군인이었다.|n=2|c=1|O / X
+elem_social_g5_units.dart|실학은 백성의 생활과 관계없는 학문이다.|n=2|c=1|O / X
+elem_social_g5_units.dart|정약용은 거중기를 만들어 수원 화성을 쌓는 데 쓰게 했다.|n=2|c=0|O / X
+elem_social_g5_units.dart|경복궁은 고려 때 지은 궁궐이다.|n=2|c=1|O / X
+elem_social_g5_units.dart|김정호는 대동여지도를 만들었다.|n=2|c=0|O / X
+elem_social_g5_units.dart|1392년에 조선을 세운 사람은?|n=4|c=0|이성계 / 왕건 / 세종 대왕 / 견훤
+elem_social_g5_units.dart|조선의 도읍은?|n=4|c=1|개경 / 한양 / 경주 / 평양
+elem_social_g5_units.dart|조선이 나라를 다스리는 바탕으로 삼은 사상은?|n=4|c=2|불교 / 도교 / 유교 / 천주교
+elem_social_g5_units.dart|훈민정음의 뜻으로 알맞은 것은?|n=4|c=3|임금만 쓰는 글자이다. / 중국에서 들여온 글자이다. / 양반만 쓰는 글이다. / 백성을 가르치는 바른 소리이다.
+elem_social_g5_units.dart|세종 대왕이 훈민정음을 널리 알린 해는?|n=4|c=1|1392년 / 1446년 / 1443년 / 1592년
+elem_social_g5_units.dart|해 그림자로 시각을 알려 주는 해시계는?|n=4|c=3|측우기 / 자격루 / 거중기 / 앙부일구
+elem_social_g5_units.dart|저절로 시각을 알려 주는 물시계는?|n=4|c=0|자격루 / 앙부일구 / 측우기 / 혼천의
+elem_social_g5_units.dart|세종 때 여러 과학 기구를 만드는 데 큰 역할을 한 사람은?|n=4|c=2|이순신 / 정약용 / 장영실 / 김정호
+elem_social_g5_units.dart|1592년 일본의 침입으로 일어난 전쟁은?|n=4|c=2|병자호란 / 6·25 전쟁 / 임진왜란 / 귀주 대첩
+elem_social_g5_units.dart|임진왜란 때 바다에서 크게 활약한 장군은?|n=4|c=0|이순신 / 강감찬 / 을지문덕 / 김유신
+elem_social_g5_units.dart|임진왜란 때 나라를 지키려고 스스로 일어난 백성의 군대는?|n=4|c=3|수군 / 화랑 / 삼별초 / 의병
+elem_social_g5_units.dart|병자호란 때 인조가 피란해 맞서 싸운 곳은?|n=4|c=1|수원 화성 / 남한산성 / 경복궁 / 행주산성
+elem_social_g5_units.dart|무거운 돌을 쉽게 들어 올리는 거중기를 만든 실학자는?|n=4|c=3|김정호 / 장영실 / 박지원 / 정약용
+elem_social_g5_units.dart|김정호가 만든 우리나라 지도는?|n=4|c=2|천상열차분야지도 / 직지심체요절 / 대동여지도 / 동의보감
+elem_social_g5_units.dart|실학자들이 중요하게 여긴 것은?|n=4|c=1|양반만을 위한 학문이다. / 백성의 생활에 실제로 도움이 되는 학문이다. / 전쟁을 일으키는 방법이다. / 다른 나라와 교류를 막는 것이다.
+elem_social_g5_units.dart|조선 시대의 일을 차례대로 늘어놓은 것은?|n=4|c=0|조선 건국 → 훈민정음 창제 → 임진왜란 / 임진왜란 → 조선 건국 → 훈민정음 창제 / 훈민정음 창제 → 조선 건국 → 임진왜란 / 조선 건국 → 임진왜란 → 훈민정음 창제
+elem_social_g6_units.dart|조선은 1876년 강화도 조약을 맺고 항구를 열었다.|n=2|c=0|O / X
+elem_social_g6_units.dart|강화도 조약은 조선과 미국이 맺은 조약이다.|n=2|c=1|O / X
+elem_social_g6_units.dart|일본은 1905년에 우리나라를 완전히 빼앗았다.|n=2|c=1|O / X
+elem_social_g6_units.dart|강화도 조약은 조선에 불리한 불평등 조약이었다.|n=2|c=0|O / X
+elem_social_g6_units.dart|3·1 운동은 무기를 들고 싸운 전쟁이었다.|n=2|c=1|O / X
+elem_social_g6_units.dart|1894년에 동학 농민 운동이 일어났다.|n=2|c=0|O / X
+elem_social_g6_units.dart|고종은 1897년에 대한 제국을 세웠다.|n=2|c=0|O / X
+elem_social_g6_units.dart|대한민국 임시 정부는 서울에 세워졌다.|n=2|c=1|O / X
+elem_social_g6_units.dart|3·1 운동은 1919년에 일어났다.|n=2|c=0|O / X
+elem_social_g6_units.dart|유관순은 청산리 대첩을 이끌었다.|n=2|c=1|O / X
+elem_social_g6_units.dart|대한민국 임시 정부는 중국 상하이에 세워졌다.|n=2|c=0|O / X
+elem_social_g6_units.dart|윤봉길은 독립신문을 처음 펴냈다.|n=2|c=1|O / X
+elem_social_g6_units.dart|한국광복군은 조선 시대에 만든 군대이다.|n=2|c=1|O / X
+elem_social_g6_units.dart|김좌진은 청산리에서 일본군을 크게 물리쳤다.|n=2|c=0|O / X
+elem_social_g6_units.dart|일제 강점기에는 우리말을 마음껏 쓸 수 있었다.|n=2|c=1|O / X
+elem_social_g6_units.dart|우리나라는 1945년 8월 15일에 광복을 맞았다.|n=2|c=0|O / X
+elem_social_g6_units.dart|1876년 조선이 일본과 맺고 항구를 연 조약은?|n=4|c=0|강화도 조약 / 을사늑약 / 정전 협정 / 파리 협정
+elem_social_g6_units.dart|1894년 잘못된 정치를 바로잡으려고 농민들이 일어난 사건은?|n=4|c=1|3·1 운동 / 동학 농민 운동 / 4·19 혁명 / 6월 민주 항쟁
+elem_social_g6_units.dart|고종이 1897년에 세운 나라의 이름은?|n=4|c=2|대한민국 / 고려 / 대한 제국 / 발해
+elem_social_g6_units.dart|독립을 지키려는 뜻을 담아 독립문을 세운 단체는?|n=4|c=3|신간회 / 의열단 / 한국광복군 / 독립 협회
+elem_social_g6_units.dart|1905년 일본이 대한 제국의 외교권을 빼앗은 조약은?|n=4|c=1|강화도 조약 / 을사늑약 / 정전 협정 / 파리 협정
+elem_social_g6_units.dart|1909년 하얼빈에서 이토 히로부미를 처단한 사람은?|n=4|c=3|윤봉길 / 김구 / 유관순 / 안중근
+elem_social_g6_units.dart|1919년 3월 1일에 시작되어 전국으로 퍼진 만세 운동은?|n=4|c=0|3·1 운동 / 동학 농민 운동 / 4·19 혁명 / 5·18 민주화 운동
+elem_social_g6_units.dart|3·1 운동을 계기로 1919년 4월 상하이에 세워진 것은?|n=4|c=2|대한 제국 / 조선 총독부 / 대한민국 임시 정부 / 독립 협회
+elem_social_g6_units.dart|천안 아우내 장터에서 만세 운동을 이끈 사람은?|n=4|c=2|안중근 / 김좌진 / 유관순 / 홍범도
+elem_social_g6_units.dart|1920년 청산리 대첩을 이끈 독립군 지도자는?|n=4|c=0|김좌진 / 안중근 / 윤봉길 / 유관순
+elem_social_g6_units.dart|1920년 봉오동 전투에서 일본군을 물리친 독립군 지도자는?|n=4|c=3|윤봉길 / 안중근 / 유관순 / 홍범도
+elem_social_g6_units.dart|1932년 상하이 훙커우 공원에서 의거를 일으킨 사람은?|n=4|c=1|안중근 / 윤봉길 / 유관순 / 김좌진
+elem_social_g6_units.dart|1940년 대한민국 임시 정부가 만든 군대는?|n=4|c=3|의병 / 독립 협회 / 별기군 / 한국광복군
+elem_social_g6_units.dart|우리나라가 광복을 맞은 날은?|n=4|c=2|1919년 3월 1일 / 1950년 6월 25일 / 1945년 8월 15일 / 1948년 5월 10일
+elem_social_g6_units.dart|일제 강점기에 일제가 한 일로 알맞은 것은?|n=4|c=1|우리 문화를 자유롭게 지키게 했다. / 우리말과 글을 쓰지 못하게 했다. / 빼앗은 땅을 모두 돌려주었다. / 우리 역사를 마음껏 배우게 했다.
+elem_social_g6_units.dart|독립운동가들이 가장 바란 것은?|n=4|c=0|우리나라가 다시 독립하는 것이다. / 일본의 지배가 계속되는 것이다. / 다른 나라와 영영 교류하지 않는 것이다. / 우리말을 잊어버리는 것이다.
+elem_social_g6_units.dart|1948년 5월 10일에 우리나라 첫 민주 선거인 총선거가 열렸다.|n=2|c=0|O / X
+elem_social_g6_units.dart|제헌절은 대한민국 정부 수립을 기념하는 날이다.|n=2|c=1|O / X
+elem_social_g6_units.dart|6·25 전쟁은 남한이 북한을 먼저 쳐들어가 시작되었다.|n=2|c=1|O / X
+elem_social_g6_units.dart|대한민국 정부는 1948년 8월 15일에 수립되었다.|n=2|c=0|O / X
+elem_social_g6_units.dart|6·25 전쟁은 완전히 끝나 평화 조약을 맺었다.|n=2|c=1|O / X
+elem_social_g6_units.dart|6·25 전쟁은 1950년에 일어났다.|n=2|c=0|O / X
+elem_social_g6_units.dart|6·25 전쟁은 1953년 정전 협정으로 전투가 멈추었다.|n=2|c=0|O / X
+elem_social_g6_units.dart|4·19 혁명은 1980년에 일어났다.|n=2|c=1|O / X
+elem_social_g6_units.dart|4·19 혁명은 부정 선거에 맞서 일어났다.|n=2|c=0|O / X
+elem_social_g6_units.dart|5·18 민주화 운동은 부산에서 일어났다.|n=2|c=1|O / X
+elem_social_g6_units.dart|6월 민주 항쟁의 결과 대통령 직선제가 이루어졌다.|n=2|c=0|O / X
+elem_social_g6_units.dart|삼권 분립은 한 사람이 모든 권력을 갖는 것이다.|n=2|c=1|O / X
+elem_social_g6_units.dart|정부는 재판을 하는 국가 기관이다.|n=2|c=1|O / X
+elem_social_g6_units.dart|국회는 법을 만드는 일을 한다.|n=2|c=0|O / X
+elem_social_g6_units.dart|6월 민주 항쟁은 1960년에 일어났다.|n=2|c=1|O / X
+elem_social_g6_units.dart|법원은 법에 따라 재판을 한다.|n=2|c=0|O / X
+elem_social_g6_units.dart|1948년 5월 10일에 열린 우리나라 첫 민주 선거는?|n=4|c=0|5·10 총선거 / 3·15 부정 선거 / 지방 선거 / 학급 회장 선거
+elem_social_g6_units.dart|대한민국 헌법을 만들어 널리 알린 날을 기념하는 날은?|n=4|c=1|광복절 / 제헌절 / 개천절 / 한글날
+elem_social_g6_units.dart|대한민국 정부가 수립된 해는?|n=4|c=2|1945년 / 1950년 / 1948년 / 1960년
+elem_social_g6_units.dart|1950년 6월 25일 북한의 남침으로 시작된 전쟁은?|n=4|c=3|임진왜란 / 병자호란 / 청일 전쟁 / 6·25 전쟁
+elem_social_g6_units.dart|6·25 전쟁의 전투를 멈추기로 한 1953년의 약속은?|n=4|c=1|강화도 조약 / 정전 협정 / 을사늑약 / 세계 인권 선언
+elem_social_g6_units.dart|6·25 전쟁이 남긴 아픔으로 알맞은 것은?|n=4|c=3|광복 / 정부 수립 / 경제 성장 / 이산가족
+elem_social_g6_units.dart|1960년 3·15 부정 선거에 맞서 일어난 민주주의 운동은?|n=4|c=0|4·19 혁명 / 3·1 운동 / 6월 민주 항쟁 / 동학 농민 운동
+elem_social_g6_units.dart|4·19 혁명의 결과로 알맞은 것은?|n=4|c=2|6·25 전쟁이 일어났다. / 대한 제국이 세워졌다. / 이승만 대통령이 물러났다. / 광복을 맞았다.
+elem_social_g6_units.dart|1980년 광주에서 시민들이 민주주의를 지키려고 일어난 운동은?|n=4|c=2|4·19 혁명 / 3·1 운동 / 5·18 민주화 운동 / 동학 농민 운동
+elem_social_g6_units.dart|1987년 6월 민주 항쟁으로 바뀐 대통령 선거 방법은?|n=4|c=0|국민이 직접 뽑는 직선제 / 선거인단이 대신 뽑는 간선제 / 왕이 정하는 방법 / 추첨으로 정하는 방법
+elem_social_g6_units.dart|법을 만드는 국가 기관은?|n=4|c=3|정부 / 법원 / 시청 / 국회
+elem_social_g6_units.dart|법에 따라 재판하는 국가 기관은?|n=4|c=1|국회 / 법원 / 정부 / 소방서
+elem_social_g6_units.dart|삼권 분립을 하는 까닭으로 알맞은 것은?|n=4|c=3|한 사람이 모든 일을 정하게 한다. / 선거를 없애려고 한다. / 법을 만들지 않으려고 한다. / 권력이 한곳에 몰리지 않게 한다.
+elem_social_g6_units.dart|1995년부터 전면 실시되어 주민이 시장, 도지사 같은 지역 대표를 직접 뽑게 된 제도는?|n=4|c=2|삼권 분립 / 정전 협정 / 지방 자치제 / 징병제
+elem_social_g6_units.dart|민주 선거의 원칙이 아닌 것은?|n=4|c=1|보통 선거 / 대리 선거 / 평등 선거 / 비밀 선거
+elem_social_g6_units.dart|민주주의를 지키는 시민의 태도로 알맞은 것은?|n=4|c=0|선거에 참여해 소중한 한 표를 행사한다. / 정치에 관심을 끊는다. / 다른 의견을 무시한다. / 투표를 다른 사람에게 맡긴다.
+elem_social_g6_units.dart|가계는 물건과 서비스를 사서 쓰는 소비의 주체이다.|n=2|c=0|O / X
+elem_social_g6_units.dart|가계는 물건을 만들어 파는 생산의 주체이다.|n=2|c=1|O / X
+elem_social_g6_units.dart|합리적 선택은 무조건 가장 비싼 것을 고르는 것이다.|n=2|c=1|O / X
+elem_social_g6_units.dart|기업은 물건과 서비스를 만드는 생산의 주체이다.|n=2|c=0|O / X
+elem_social_g6_units.dart|우리나라는 처음부터 첨단 산업이 발달했다.|n=2|c=1|O / X
+elem_social_g6_units.dart|자원이 한정되어 있어서 선택이 필요하다.|n=2|c=0|O / X
+elem_social_g6_units.dart|1960년대부터 경제 개발 계획을 세워 경제를 키웠다.|n=2|c=0|O / X
+elem_social_g6_units.dart|외환 위기는 1950년에 일어났다.|n=2|c=1|O / X
+elem_social_g6_units.dart|1997년 외환 위기 때 국민들은 금 모으기 운동을 벌였다.|n=2|c=0|O / X
+elem_social_g6_units.dart|거짓 광고는 소비자의 합리적 선택에 도움이 된다.|n=2|c=1|O / X
+elem_social_g6_units.dart|새마을 운동은 농촌의 생활 환경을 바꾸려는 운동이었다.|n=2|c=0|O / X
+elem_social_g6_units.dart|공정 거래 위원회는 기업의 불공정한 행동을 돕는 기관이다.|n=2|c=1|O / X
+elem_social_g6_units.dart|경제 성장 과정에서 아무런 문제도 생기지 않았다.|n=2|c=1|O / X
+elem_social_g6_units.dart|기업끼리 몰래 가격을 정하면 소비자가 피해를 입는다.|n=2|c=0|O / X
+elem_social_g6_units.dart|시장에서는 물건을 파는 사람만 이익을 얻는다.|n=2|c=1|O / X
+elem_social_g6_units.dart|빠른 경제 성장 과정에서 환경 오염 문제가 생겼다.|n=2|c=0|O / X
+elem_social_g6_units.dart|기업에서 일하고 받은 소득으로 소비하는 경제 주체는?|n=4|c=0|가계 / 기업 / 은행 / 시장
+elem_social_g6_units.dart|물건과 서비스를 만들어 팔고 이윤을 얻는 경제 주체는?|n=4|c=1|가계 / 기업 / 학교 / 가정
+elem_social_g6_units.dart|합리적 선택의 기준으로 알맞지 않은 것은?|n=4|c=2|가격 / 품질 / 친구가 산 것 / 필요성
+elem_social_g6_units.dart|가계와 기업이 물건과 서비스를 사고파는 곳은?|n=4|c=3|법원 / 국회 / 박물관 / 시장
+elem_social_g6_units.dart|1962년부터 정부가 세운 경제 성장 계획은?|n=4|c=1|새마을 운동 / 경제 개발 5개년 계획 / 금 모으기 운동 / 지방 자치제
+elem_social_g6_units.dart|1970년대에 농촌의 생활 환경을 바꾸려고 펼친 운동은?|n=4|c=3|금 모으기 운동 / 3·1 운동 / 서명 운동 / 새마을 운동
+elem_social_g6_units.dart|1997년 외환 위기 때 국민들이 나라를 도우려고 한 일은?|n=4|c=0|금 모으기 운동 / 새마을 운동 / 만세 운동 / 촛불 축제
+elem_social_g6_units.dart|오늘날 우리나라의 대표 수출품이 아닌 것은?|n=4|c=2|반도체 / 자동차 / 짚신 / 배
+elem_social_g6_units.dart|경제 성장 과정에서 생긴 문제가 아닌 것은?|n=4|c=2|빈부 격차 / 환경 오염 / 소득 증가 / 노동자의 어려움
+elem_social_g6_units.dart|기업 사이에 공정한 경쟁이 이루어지도록 감시하는 기관은?|n=4|c=0|공정 거래 위원회 / 국가 인권 위원회 / 기상청 / 소방서
+elem_social_g6_units.dart|물건에 문제가 있을 때 소비자가 도움을 요청할 수 있는 기관은?|n=4|c=3|국회 / 기상청 / 박물관 / 한국 소비자원
+elem_social_g6_units.dart|기업이 공정하게 경쟁하는 모습으로 알맞은 것은?|n=4|c=1|다른 기업과 몰래 가격을 정한다. / 더 좋은 품질로 소비자의 선택을 받는다. / 거짓 광고를 한다. / 경쟁 기업을 헐뜯는 소문을 낸다.
+elem_social_g6_units.dart|학용품을 살 때의 합리적인 선택으로 알맞은 것은?|n=4|c=3|포장이 화려한 것을 무조건 고른다. / 친구가 고른 것을 따라 고른다. / 가장 비싼 것을 고른다. / 가격과 품질을 비교해서 고른다.
+elem_social_g6_units.dart|기업이 생산 활동으로 얻으려는 것은?|n=4|c=2|세금 / 벌금 / 이윤 / 용돈
+elem_social_g6_units.dart|경제가 성장하면서 달라진 생활 모습으로 알맞은 것은?|n=4|c=1|모든 사람의 소득이 똑같아졌다. / 생활이 편리해지고 소득이 늘었다. / 환경 문제가 모두 사라졌다. / 물건을 사고팔지 않게 되었다.
+elem_social_g6_units.dart|다른 나라와 물건을 사고파는 것은?|n=4|c=0|무역 / 저축 / 투표 / 재판
+elem_social_g6_units.dart|지구본은 땅의 모양과 크기를 비교적 정확하게 나타낸다.|n=2|c=0|O / X
+elem_social_g6_units.dart|세계 지도는 극지방의 모양을 가장 정확하게 나타낸다.|n=2|c=1|O / X
+elem_social_g6_units.dart|세계는 4대륙과 3대양으로 이루어져 있다.|n=2|c=1|O / X
+elem_social_g6_units.dart|세계에서 가장 넓은 대륙은 아시아이다.|n=2|c=0|O / X
+elem_social_g6_units.dart|남극 대륙은 일 년 내내 몹시 덥다.|n=2|c=1|O / X
+elem_social_g6_units.dart|세계에서 가장 넓은 바다는 태평양이다.|n=2|c=0|O / X
+elem_social_g6_units.dart|적도 부근은 대체로 일 년 내내 덥다.|n=2|c=0|O / X
+elem_social_g6_units.dart|적도에서 멀어질수록 대체로 기온이 높아진다.|n=2|c=1|O / X
+elem_social_g6_units.dart|건조 기후 지역은 비가 아주 적게 내린다.|n=2|c=0|O / X
+elem_social_g6_units.dart|사막에서는 창문을 크게 내어 햇볕을 많이 받는다.|n=2|c=1|O / X
+elem_social_g6_units.dart|몽골의 유목민은 옮겨 다니기 쉬운 게르에서 살았다.|n=2|c=0|O / X
+elem_social_g6_units.dart|우리나라는 대부분 열대 기후에 속한다.|n=2|c=1|O / X
+elem_social_g6_units.dart|옷차림과 음식이 나와 다르면 틀린 문화이다.|n=2|c=1|O / X
+elem_social_g6_units.dart|이슬람교를 믿는 사람들은 돼지고기를 먹지 않는다.|n=2|c=0|O / X
+elem_social_g6_units.dart|아프리카는 모두 사막으로만 이루어져 있다.|n=2|c=1|O / X
+elem_social_g6_units.dart|나라마다 문화가 다른 것은 자연환경과 역사가 다르기 때문이기도 하다.|n=2|c=0|O / X
+elem_social_g6_units.dart|지구를 작게 줄여 만든 둥근 모형은?|n=4|c=0|지구본 / 세계 지도 / 축척 / 나침반
+elem_social_g6_units.dart|우리나라와 같은 대륙에 있는 나라는?|n=4|c=1|브라질 / 중국 / 이집트 / 캐나다
+elem_social_g6_units.dart|세계에서 가장 넓은 바다는?|n=4|c=2|대서양 / 인도양 / 태평양 / 북극해
+elem_social_g6_units.dart|6대륙에 들지 않는 것은?|n=4|c=3|아시아 / 유럽 / 오세아니아 / 남극 대륙
+elem_social_g6_units.dart|적도 부근에서 주로 나타나는 기후는?|n=4|c=1|한대 기후 / 열대 기후 / 냉대 기후 / 온대 기후
+elem_social_g6_units.dart|일 년 내내 몹시 추워 얼음과 눈이 많은 기후는?|n=4|c=3|열대 기후 / 온대 기후 / 건조 기후 / 한대 기후
+elem_social_g6_units.dart|사막이 있는 건조 기후 지역의 생활로 알맞은 것은?|n=4|c=0|햇볕을 막으려고 온몸을 덮는 헐렁한 옷을 입는다. / 두꺼운 털옷을 일 년 내내 입는다. / 눈이 쌓이지 않게 지붕을 가파르게 만든다. / 땅에서 띄운 나무집을 짓는다.
+elem_social_g6_units.dart|몽골 유목민이 옮겨 다니며 살던 천막 집은?|n=4|c=2|이글루 / 한옥 / 게르 / 고상 가옥
+elem_social_g6_units.dart|덥고 비가 많은 곳에서 습기와 벌레를 피하려고 땅에서 띄워 지은 집은?|n=4|c=2|이글루 / 게르 / 고상 가옥 / 흙벽돌집
+elem_social_g6_units.dart|힌두교를 믿는 사람들이 신성하게 여겨 먹지 않는 고기는?|n=4|c=0|소고기 / 닭고기 / 생선 / 양고기
+elem_social_g6_units.dart|다른 나라의 문화를 대하는 태도로 알맞은 것은?|n=4|c=3|나와 다르면 이상하다고 놀린다. / 우리 문화만 옳다고 여긴다. / 다른 문화를 알아보지 않는다. / 그 문화가 생긴 까닭을 이해하고 존중한다.
+elem_social_g6_units.dart|세계에서 가장 넓은 대륙은?|n=4|c=1|아프리카 / 아시아 / 북아메리카 / 오세아니아
+elem_social_g6_units.dart|우리나라 대부분이 속한 기후는?|n=4|c=3|열대 기후 / 건조 기후 / 한대 기후 / 온대 기후
+elem_social_g6_units.dart|세계 지도의 좋은 점으로 알맞은 것은?|n=4|c=2|실제 모양과 크기가 완전히 같다. / 지구처럼 둥근 모양이다. / 세계 전체를 한눈에 볼 수 있다. / 들고 다니기가 아주 어렵다.
+elem_social_g6_units.dart|한대 기후 지역에서 이누이트가 사냥할 때 머물려고 지은 집은?|n=4|c=1|게르 / 이글루 / 고상 가옥 / 한옥
+elem_social_g6_units.dart|여러 나라의 음식과 놀이를 함께 즐기며 문화를 나누는 행사는?|n=4|c=0|세계 문화 축제 / 운동회 / 졸업식 / 학부모 총회
+elem_social_g6_units.dart|6·25 전쟁 뒤 남과 북은 휴전선을 사이에 두고 나뉘어 있다.|n=2|c=0|O / X
+elem_social_g6_units.dart|남과 북은 지금도 쓰는 말이 완전히 똑같다.|n=2|c=1|O / X
+elem_social_g6_units.dart|통일이 되면 대륙으로 가는 길이 막힌다.|n=2|c=1|O / X
+elem_social_g6_units.dart|남북 분단으로 이산가족이 생겼다.|n=2|c=0|O / X
+elem_social_g6_units.dart|남북 정상 회담은 1950년에 처음 열렸다.|n=2|c=1|O / X
+elem_social_g6_units.dart|1972년 남과 북은 7·4 남북 공동 성명을 발표했다.|n=2|c=0|O / X
+elem_social_g6_units.dart|2000년에 처음으로 남북 정상 회담이 열렸다.|n=2|c=0|O / X
+elem_social_g6_units.dart|분단 때문에 나라를 지키는 데 드는 돈이 줄었다.|n=2|c=1|O / X
+elem_social_g6_units.dart|남한과 북한은 1991년 국제 연합에 함께 가입했다.|n=2|c=0|O / X
+elem_social_g6_units.dart|비정부 기구는 여러 나라 정부가 모여 만든 기구이다.|n=2|c=1|O / X
+elem_social_g6_units.dart|국제 연합은 여러 나라가 모여 만든 국제기구이다.|n=2|c=0|O / X
+elem_social_g6_units.dart|지구촌 갈등은 우리와 전혀 관계없다.|n=2|c=1|O / X
+elem_social_g6_units.dart|국제 연합 아동 기금은 군대를 보내 전쟁을 하는 기구이다.|n=2|c=1|O / X
+elem_social_g6_units.dart|국경 없는 의사회는 비정부 기구이다.|n=2|c=0|O / X
+elem_social_g6_units.dart|지구촌 평화를 위한 노력은 어른만 할 수 있다.|n=2|c=1|O / X
+elem_social_g6_units.dart|전쟁이나 박해를 피해 고향을 떠난 사람을 난민이라고 한다.|n=2|c=0|O / X
+elem_social_g6_units.dart|6·25 전쟁 뒤 남과 북을 나누고 있는 선은?|n=4|c=0|휴전선 / 적도 / 경도선 / 날짜 변경선
+elem_social_g6_units.dart|분단 때문에 남과 북으로 흩어져 만나지 못하는 가족은?|n=4|c=1|핵가족 / 이산가족 / 대가족 / 다문화 가족
+elem_social_g6_units.dart|1972년 남과 북이 처음으로 함께 발표한 통일 원칙은?|n=4|c=2|6·15 남북 공동 선언 / 정전 협정 / 7·4 남북 공동 성명 / 세계 인권 선언
+elem_social_g6_units.dart|2000년에 처음 열린, 남과 북의 최고 지도자가 만난 회담은?|n=4|c=3|국제 연합 총회 / 학급 회의 / 주민 회의 / 남북 정상 회담
+elem_social_g6_units.dart|남북한이 국제 연합에 함께 가입한 해는?|n=4|c=1|1945년 / 1991년 / 1950년 / 2000년
+elem_social_g6_units.dart|통일이 되었을 때 좋은 점으로 알맞은 것은?|n=4|c=3|군사 갈등이 더 커진다. / 국토가 더 좁아진다. / 대륙과의 교류가 끊긴다. / 이산가족이 자유롭게 만날 수 있다.
+elem_social_g6_units.dart|통일을 위해 어린이가 할 수 있는 일로 알맞은 것은?|n=4|c=0|북한의 말과 문화를 알아보고 이해한다. / 북한 친구를 놀린다. / 통일에 관심을 갖지 않는다. / 서로 다른 점을 비웃는다.
+elem_social_g6_units.dart|전쟁이나 박해를 피해 고향을 떠난 사람은?|n=4|c=2|관광객 / 유학생 / 난민 / 출장자
+elem_social_g6_units.dart|지구촌 갈등의 원인으로 알맞지 않은 것은?|n=4|c=2|영토 다툼 / 자원 다툼 / 서로를 존중하는 마음 / 종교 차이
+elem_social_g6_units.dart|1945년에 세워져 세계 평화와 안전을 지키는 국제기구는?|n=4|c=0|국제 연합 / 국경 없는 의사회 / 그린피스 / 독립 협회
+elem_social_g6_units.dart|분쟁 지역에서 평화를 지키려고 국제 연합이 보내는 군대는?|n=4|c=3|의병 / 독립군 / 한국광복군 / 평화 유지군
+elem_social_g6_units.dart|세계 어린이의 건강과 교육을 돕는 국제기구는?|n=4|c=1|국제 올림픽 위원회 / 국제 연합 아동 기금 / 세계 무역 기구 / 국경 없는 의사회
+elem_social_g6_units.dart|시민들이 스스로 만들어 지구촌 문제를 해결하는 단체는?|n=4|c=3|국제 연합 / 정부 / 국회 / 비정부 기구
+elem_social_g6_units.dart|분쟁 지역에서 다친 사람을 치료하는 비정부 기구는?|n=4|c=2|국제 연합 / 세계 보건 기구 / 국경 없는 의사회 / 평화 유지군
+elem_social_g6_units.dart|지구촌 평화를 위해 우리가 할 수 있는 일로 알맞은 것은?|n=4|c=1|다른 나라 사람을 차별한다. / 난민 어린이를 돕는 모금에 참여한다. / 전쟁 소식에 무관심하다. / 갈등을 부추기는 말을 퍼뜨린다.
+elem_social_g6_units.dart|남과 북이 함께한 교류의 예로 알맞은 것은?|n=4|c=0|올림픽 개회식에 함께 입장했다. / 휴전선을 모두 없앴다. / 같은 대통령을 뽑았다. / 화폐를 하나로 합쳤다.
+elem_social_g6_units.dart|환경 문제는 한 나라에서 생겨도 다른 나라에 영향을 줄 수 있다.|n=2|c=0|O / X
+elem_social_g6_units.dart|기후 위기는 우리 생활과 관계없다.|n=2|c=1|O / X
+elem_social_g6_units.dart|석탄을 많이 태울수록 온실가스가 줄어든다.|n=2|c=1|O / X
+elem_social_g6_units.dart|온실가스가 늘면 지구의 평균 기온이 올라간다.|n=2|c=0|O / X
+elem_social_g6_units.dart|석유는 쓰고 나면 금방 다시 만들어진다.|n=2|c=1|O / X
+elem_social_g6_units.dart|빙하가 녹으면 바닷물의 높이가 올라갈 수 있다.|n=2|c=0|O / X
+elem_social_g6_units.dart|석유와 석탄은 양이 한정된 자원이다.|n=2|c=0|O / X
+elem_social_g6_units.dart|지속 가능한 발전은 지금 세대만 생각하는 발전이다.|n=2|c=1|O / X
+elem_social_g6_units.dart|태양광과 풍력은 신재생 에너지이다.|n=2|c=0|O / X
+elem_social_g6_units.dart|환경 문제는 한 나라의 힘만으로 쉽게 해결할 수 있다.|n=2|c=1|O / X
+elem_social_g6_units.dart|지속 가능한 발전은 미래 세대도 생각하는 발전이다.|n=2|c=0|O / X
+elem_social_g6_units.dart|열대 우림을 많이 베어 낼수록 지구 환경이 좋아진다.|n=2|c=1|O / X
+elem_social_g6_units.dart|플라스틱 쓰레기는 바다 생물에게 아무 피해를 주지 않는다.|n=2|c=1|O / X
+elem_social_g6_units.dart|2015년 파리 협정에서 여러 나라가 온실가스를 줄이기로 약속했다.|n=2|c=0|O / X
+elem_social_g6_units.dart|지속 가능 발전 목표는 한 나라만 지키면 되는 약속이다.|n=2|c=1|O / X
+elem_social_g6_units.dart|쓰지 않는 전등을 끄는 것은 에너지를 아끼는 실천이다.|n=2|c=0|O / X
+elem_social_g6_units.dart|지구의 열을 가두어 평균 기온을 높이는 기체는?|n=4|c=0|온실가스 / 산소 / 질소 / 헬륨
+elem_social_g6_units.dart|기후 위기로 생기는 일로 알맞은 것은?|n=4|c=1|빙하가 점점 두꺼워진다. / 폭염과 가뭄 같은 이상 기후가 잦아진다. / 바닷물의 높이가 낮아진다. / 지구의 평균 기온이 내려간다.
+elem_social_g6_units.dart|햇빛으로 전기를 만드는 발전은?|n=4|c=2|화력 발전 / 원자력 발전 / 태양광 발전 / 수력 발전
+elem_social_g6_units.dart|양이 한정되어 있어 아껴 써야 하는 자원은?|n=4|c=3|햇빛 / 바람 / 파도 / 석유
+elem_social_g6_units.dart|미래 세대를 생각하면서 지금의 필요를 채우는 발전은?|n=4|c=1|무분별한 개발 / 지속 가능한 발전 / 일회용 소비 / 자원 낭비
+elem_social_g6_units.dart|2015년 국제 연합이 정한, 모두가 함께 이룰 17가지 목표는?|n=4|c=3|세계 인권 선언 / 파리 협정 / 정전 협정 / 지속 가능 발전 목표
+elem_social_g6_units.dart|2015년 세계 여러 나라가 온실가스를 줄이기로 약속한 협정은?|n=4|c=0|파리 협정 / 정전 협정 / 강화도 조약 / 을사늑약
+elem_social_g6_units.dart|땅이 메말라 점점 사막처럼 변하는 현상은?|n=4|c=2|도시화 / 정보화 / 사막화 / 세계화
+elem_social_g6_units.dart|바다 쓰레기를 줄이는 실천으로 알맞은 것은?|n=4|c=2|쓰레기를 바닷가에 버린다. / 비닐봉지를 많이 쓴다. / 일회용 플라스틱 사용을 줄인다. / 플라스틱 빨대를 매일 새로 쓴다.
+elem_social_g6_units.dart|다른 나라에서 날아와 우리나라 공기를 나쁘게 하기도 하는 것은?|n=4|c=0|미세 먼지 / 무지개 / 이슬 / 서리
+elem_social_g6_units.dart|환경 문제를 해결하려고 여러 나라가 힘을 모으는 것은?|n=4|c=3|무역 다툼 / 영토 분쟁 / 자원 독점 / 국제 협력
+elem_social_g6_units.dart|생활 속 에너지 절약 실천으로 알맞은 것은?|n=4|c=1|빈방에도 전등을 켜 둔다. / 가까운 곳은 걷거나 자전거를 탄다. / 냉장고 문을 오래 열어 둔다. / 가까운 곳도 늘 자동차로 간다.
+elem_social_g6_units.dart|열대 우림이 줄어들면 생기는 문제로 알맞은 것은?|n=4|c=3|공기가 더 맑아진다. / 온실가스가 줄어든다. / 비가 더 고르게 내린다. / 많은 동식물이 살 곳을 잃는다.
+elem_social_g6_units.dart|바람의 힘으로 전기를 만드는 발전은?|n=4|c=2|화력 발전 / 태양광 발전 / 풍력 발전 / 조력 발전
+elem_social_g6_units.dart|지속 가능한 발전을 위해 함께 생각해야 할 것은?|n=4|c=1|오직 경제 / 경제, 사회, 환경 / 오직 편리함 / 오직 지금 세대
+elem_social_g6_units.dart|급식을 남기지 않는 것이 지구를 지키는 까닭은?|n=4|c=0|음식물 쓰레기와 낭비를 줄인다. / 쓰레기가 더 많이 생긴다. / 물을 더 많이 쓰게 된다. / 온실가스가 늘어난다.
+ms101_math.dart|첫째, 서울과 뉴욕의 경도 차이는 몇 도인가요?|n=3|c=0|210° / 60° / 135°
+ms101_math.dart|둘째, 시간 차이는 몇 시간인가요?|n=3|c=0|14시간 / 21시간 / 9시간
+ms101_math.dart|첫째, 인구가 많은 곳은 어디인가요?|n=3|c=0|B · D · E · F / E · F · H / A · B · D · E · G
+ms101_math.dart|둘째, 그 가운데 큰길에서 가까운 곳은?|n=3|c=0|E · F / B · D / H
+ms101_math.dart|셋째, 그 가운데 홍수 위험이 낮은 곳은?|n=3|c=0|E / F / 없다
+ms102_math.dart|첫째, 나 도시의 가장 추운 달 22도는 열대 기준 18도와 견주면 어떤가요?|n=3|c=0|18도 이상이라 열대 / 18도보다 낮아 열대가 아님 / 알 수 없음
+ms102_math.dart|둘째, 나 도시에서 막대가 긴 달은 몇 달쯤인가요?|n=3|c=0|5월부터 10월까지 반년쯤 / 열두 달 모두 / 한 달도 없음
+ms102_math.dart|셋째, 열대이면서 우기와 건기가 나뉘는 기후는?|n=3|c=0|사바나 기후 / 열대 우림 기후 / 사막 기후
+ms102_math.dart|첫째, 우기마다 풀이 무성해지는 초원은 어떤 기후인가요?|n=3|c=0|사바나 / 열대 우림 / 사막
+ms102_math.dart|둘째, 사바나에는 비구름 띠가 얼마나 머무나요?|n=3|c=0|반년쯤 / 일 년 내내 / 거의 오지 않음
+ms102_math.dart|셋째, 비구름 띠가 반년만 머무는 곳은 가 · 나 · 다 가운데 어디인가요?|n=3|c=0|나 지역 / 가 지역 / 다 지역
+ms103_math.dart|첫째, 여름 석 달에 막대가 거의 없는 도시는 어디인가요?|n=3|c=0|가 도시 / 나 도시 / 둘 다
+ms103_math.dart|둘째, 여름이 메마르고 겨울에 비가 오는 온대는 어떤 기후인가요?|n=3|c=0|지중해성 기후 / 서안 해양성 기후 / 냉대 기후
+ms103_math.dart|셋째, 지중해성 기후에서 여름 가뭄을 견디는 올리브 · 포도를 기르는 도시는?|n=3|c=0|가 도시 / 나 도시 / 두 도시 모두
+ms103_math.dart|첫째, 2,500m는 100m가 몇 번인가요?|n=3|c=0|25번 / 250번 / 2.5번
+ms103_math.dart|둘째, 25번 동안 기온은 몇 도 내려가나요?|n=3|c=0|15도 / 25도 / 0.6도
+ms103_math.dart|셋째, 바닷가 27도에서 15도가 내려가면?|n=3|c=0|12도 / 42도 / 15도
+ms104_math.dart|첫째, 우랄산맥은 언제 만들어졌나요?|n=3|c=0|아주 오래전 / 비교적 최근 / 지금도 만들어지는 중
+ms104_math.dart|둘째, 그동안 비바람에 깎인 시간은 어땠나요?|n=3|c=0|오래 깎였다 / 짧게 깎였다 / 전혀 깎이지 않았다
+ms104_math.dart|셋째, 이 산지의 이름은 무엇인가요?|n=3|c=0|고기 습곡 산지 / 신기 습곡 산지 / 카르스트 지형
+ms104_math.dart|첫째, 어떤 암석이 나오나요?|n=3|c=0|석회암 / 화강암 / 화산재
+ms104_math.dart|둘째, 그 암석에 무슨 일이 일어났나요?|n=3|c=0|빗물과 지하수에 녹았다 / 파도에 깎였다 / 용암에 덮였다
+ms104_math.dart|셋째, 이 지형의 이름은 무엇인가요?|n=3|c=0|카르스트 지형 / 삼각주 / 칼데라
+ms105_math.dart|첫째, 가장 높은 산줄기는 어디에 있나요?|n=3|c=0|동해안 가까이 / 서해안 가까이 / 국토 한가운데
+ms105_math.dart|둘째, 산꼭대기에서 두 바다까지의 거리는 어떤가요?|n=3|c=0|동해까지는 짧고 서해까지는 길다 / 동해까지는 길고 서해까지는 짧다 / 두 바다까지 똑같다
+ms105_math.dart|셋째, 그래서 두 하천은 어떻게 되나요?|n=3|c=0|동해 쪽은 짧고 급하고 서해 쪽은 길고 완만하다 / 두 하천의 모습이 같다 / 서해 쪽 하천이 더 짧다
+ms105_math.dart|첫째, 두 곳의 연교차는 각각 얼마인가요?|n=3|c=0|중강진 40℃ · 서귀포 20℃ / 중강진 4℃ · 서귀포 32℃ / 두 곳 모두 20℃
+ms105_math.dart|둘째, 두 곳이 크게 다른 계절은 언제인가요?|n=3|c=0|겨울(1월) 24℃ 차이 / 여름(8월) 24℃ 차이 / 두 계절 모두 똑같이 다르다
+ms105_math.dart|셋째, 중강진의 겨울이 그렇게 추운 까닭은?|n=3|c=0|북쪽이고 바다에서 먼 내륙이라서 / 남쪽 바닷가라서 / 태풍이 자주 와서
+ms106_math.dart|첫째, 호우 경보가 알려 주는 「지금 위험」은 무엇일까요?|n=3|c=0|짧은 시간에 많은 비로 물이 빠르게 불어남 / 땅이 크게 흔들림 / 모래 먼지가 날아옴
+ms106_math.dart|둘째, 둔치 주차장과 지하 차도가 특히 위험한 까닭은?|n=3|c=0|동네에서 가장 낮아 물이 먼저 모이고 빠져나오기 어려워서 / 사람이 많이 다녀서 / 불이 나기 쉬워서
+ms106_math.dart|셋째, 그럼 어떻게 해야 할까요?|n=3|c=0|낮은 곳을 피해 높은 실내에서 재난 방송을 듣는다 / 차를 빼러 둔치로 간다 / 지하 차도로 빨리 지나간다
+ms106_math.dart|① 북서 계절풍은 어디서 온 공기일까요?|n=3|c=0|시베리아의 메마르고 찬 공기 / 열대 바다의 덥고 습한 공기 / 사막의 뜨거운 공기
+ms106_math.dart|② 그 공기가 우리나라로 오는 길에 지나는 곳과, 그때 얻는 것은?|n=3|c=0|서해 바다 · 수증기 / 높은 산맥 · 모래 먼지 / 사막 · 열
+ms106_math.dart|③ 눈구름이 많은 눈을 뿌리는 곳은 어디일까요?|n=3|c=0|바다를 건너 처음 닿는 해안 / 가장 먼 동쪽 끝 내륙 / 바다 한가운데
+ms107_math.dart|첫째, 사촌에게 어떤 일이 일어났나요?|n=3|c=0|서툴다가 배워서 능숙해졌다 / 젓가락질을 태어날 때부터 잘했다 / 젓가락질이 시대에 따라 바뀌었다
+ms107_math.dart|둘째, 이 일은 다섯 속성 가운데 어떤 뜻과 같나요?|n=3|c=0|태어난 뒤 배워서 익히는 성질 / 시간이 흐르며 바뀌는 성질 / 한 요소가 바뀌면 다른 요소도 바뀌는 성질
+ms107_math.dart|셋째, 그 속성의 이름은 무엇인가요?|n=3|c=0|학습성 / 변동성 / 전체성
+ms107_math.dart|첫째, 친구는 어떤 문화를 높이고 있나요?|n=3|c=0|우리 문화 / 다른 나라 문화 / 어느 쪽도 높이지 않는다
+ms107_math.dart|둘째, 친구는 다른 나라 음식을 어떻게 보나요?|n=3|c=0|이상하다며 낮춰 본다 / 우리 음식과 똑같이 존중한다 / 그 나라의 사정을 먼저 알아본다
+ms107_math.dart|셋째, 그 태도의 이름과 문제는 무엇인가요?|n=3|c=0|자문화 중심주의이고 다른 문화를 무시해 갈등을 낳는다 / 문화 사대주의이고 우리 문화의 정체성을 잃는다 / 문화 상대주의이고 모든 문화를 이해한다
+ms108_math.dart|첫째, 포장에 무엇을 표시하나요?|n=3|c=0|지역 이름 / 가격 / 유통 기한
+ms108_math.dart|둘째, 품질은 어디서 비롯되었나요?|n=3|c=0|지역의 토양과 전통 / 다른 나라의 기술 / 공장의 기계
+ms108_math.dart|셋째, 이 제도의 이름은 무엇인가요?|n=3|c=0|지리적 표시제 / 지역 브랜드 / 장소 마케팅
+ms108_math.dart|첫째, 두 문화가 어떻게 되었나요?|n=3|c=0|서로 섞였다 / 한쪽이 사라졌다 / 따로 떨어져 있다
+ms108_math.dart|둘째, 새로운 것이 생겼나요?|n=3|c=0|새로운 음식이 생겼다 / 아무것도 안 생겼다 / 한쪽 음식만 남았다
+ms108_math.dart|셋째, 이 양상의 이름은 무엇인가요?|n=3|c=0|문화 융합 / 문화 동화 / 문화 병존
+ms109_math.dart|첫째, 이 도시에 어떤 일이 일어났나요?|n=3|c=0|공업 단지와 항구가 생겨 일자리가 늘었다 / 큰 가뭄이 들어 농사를 지을 수 없었다 / 기후가 갑자기 추워졌다
+ms109_math.dart|둘째, 이 일은 자연 조건인가요, 사람이 만든 것인가요?|n=3|c=0|사람이 만든 것 / 원래 있던 자연 조건 / 둘 다 아니다
+ms109_math.dart|셋째, 그 요인의 이름은 무엇인가요?|n=3|c=0|인문 사회적 요인 / 자연적 요인 / 요인이 아니다
+ms109_math.dart|첫째, 이 가족에게 어떤 일이 일어났나요?|n=3|c=0|고향에 내전이 오래 이어졌다 / 이웃 나라에 일자리가 많아졌다 / 고향에 새 학교가 생겼다
+ms109_math.dart|둘째, 이 일은 떠나는 곳의 일인가요, 가는 곳의 일인가요?|n=3|c=0|떠나는 곳(살던 곳)의 일 / 가는 곳(새로운 곳)의 일 / 어느 곳도 아니다
+ms109_math.dart|셋째, 그 요인의 이름은 무엇인가요?|n=3|c=0|배출 요인 / 흡인 요인 / 요인이 아니다
+ms110_math.dart|첫째, 그림과 글에서 보이는 문제의 이름은?|n=3|c=0|주택 부족과 불량 주거 지역 / 옛 도심의 쇠퇴 / 인구가 줄어드는 문제
+ms110_math.dart|둘째, 이 문제가 생긴 까닭은?|n=3|c=0|집과 시설이 갖춰지기 전에 인구가 너무 빨리 몰려서 / 시설이 너무 오래되어 낡아서 / 사람들이 교외로 떠나서
+ms110_math.dart|셋째, 그럼 가장 먼저 필요한 노력은?|n=3|c=0|주민이 살 집과 상하수도 같은 기반 시설을 늘린다 / 옛 건물의 특색을 살려 관광지로 꾸민다 / 도심에 대형 주차장을 짓는다
+ms110_math.dart|① 석유가 특히 많이 묻혀 있는 곳은?|n=3|c=0|서남아시아 페르시아만 둘레 / 동아시아 한반도 / 북유럽 스칸디나비아반도
+ms110_math.dart|② 석유를 많이 쓰는 곳은 어디일까요?|n=3|c=0|동아시아 · 유럽 · 북아메리카처럼 묻힌 곳과 다른 곳 / 석유가 묻힌 페르시아만 둘레뿐 / 아무도 쓰지 않음
+ms110_math.dart|③ 묻힌 곳과 쓰는 곳이 다르면 무슨 일이 생길까요?|n=3|c=0|바다를 건너 사고팔고 서로 확보하려 경쟁한다 / 석유가 저절로 고르게 퍼진다 / 아무 일도 생기지 않는다
+ms201_math.dart|첫째, 누가 누구에게 바라고 있나요?|n=3|c=0|주민이 국가 기관인 구청에 / 구청이 주민에게 / 주민이 다른 주민에게
+ms201_math.dart|둘째, 주민들이 지금 「하고 있는 일」은 무엇인가요?|n=3|c=0|바라는 것을 문서로 요청하기 / 선거에서 투표하기 / 국가의 간섭을 막기
+ms201_math.dart|셋째, 문서로 요청하는 청원권은 다섯 가지 가운데 어디에 속할까요?|n=3|c=0|청구권 / 참정권 / 사회권
+ms201_math.dart|첫째, 여기서 부딪치는 것은 무엇과 무엇인가요?|n=3|c=0|공연을 열고 볼 자유와 많은 사람의 건강 / 선거권과 청원권 / 근로자와 노동조합
+ms201_math.dart|둘째, 목적과 방법은 조건에 맞나요?|n=3|c=0|모두의 건강을 위해 국회가 만든 법률로 했으니 맞다 / 대통령이 직접 정하지 않아 틀렸다 / 목적이 없으니 틀렸다
+ms201_math.dart|셋째, 정도와 본질은 어떤가요?|n=3|c=0|두 주 동안 절반만 줄여 필요한 만큼이고 공연은 열 수 있다 / 공연을 영원히 금지했다 / 관객을 한 명도 못 들어오게 했다
+ms202_math.dart|첫째 조건이에요. 재적 300명의 과반수는 몇 명 이상일까요?|n=3|c=1|150명 / 151명 / 200명
+ms202_math.dart|둘째 조건이에요. 재의결에 필요한 찬성 기준은?|n=3|c=1|출석의 과반수 / 출석의 3분의 2 이상 / 재적의 3분의 2 이상
+ms202_math.dart|출석 210명의 3분의 2는 몇 명일까요?|n=3|c=1|105명 / 140명 / 200명
+ms202_math.dart|이 사례에서 「누가」 견제했나요?|n=3|c=0|국회 / 대통령 / 법원
+ms202_math.dart|그럼 「누구를」 견제했나요?|n=3|c=1|법원 / 대통령(행정부) / 헌법재판소
+ms202_math.dart|왜 국회의 동의가 필요하게 해 두었을까요?|n=3|c=0|대통령 혼자 국무총리를 정하면 권력이 쏠려서 / 국회가 행정부를 이끌려고 / 법원이 바빠서
+ms203_math.dart|첫째, 이 모임은 무엇을 위해 활동하나요?|n=3|c=0|농민 집단의 이익을 위해 / 모든 국민의 공공 이익을 위해 / 정권을 잡기 위해
+ms203_math.dart|둘째, 이 모임은 선거에 후보를 내나요?|n=3|c=0|후보를 내지 않는다 / 후보를 내서 정권을 잡으려 한다 / 정부 기관이다
+ms203_math.dart|셋째, 그 모임의 이름은 무엇인가요?|n=3|c=0|이익 집단 / 정당 / 시민 단체
+ms203_math.dart|첫째, 어떤 일을 금지하나요?|n=3|c=0|대신 투표해 주는 일 / 재산이 많은 사람이 표를 더 받는 일 / 투표소에 입장하는 일
+ms203_math.dart|둘째, 이 금지로 무엇을 지키려 하나요?|n=3|c=0|선거인이 자신이 직접 투표하는 것 / 누구에게나 같은 가치의 표를 주는 것 / 누구를 뽑았는지 숨기는 것
+ms203_math.dart|셋째, 그 원칙의 이름은 무엇인가요?|n=3|c=0|직접 선거 / 비밀 선거 / 평등 선거
+ms204_math.dart|첫째, 여행자의 욕구는 어떤가요?|n=3|c=0|물을 간절히 원한다 / 물이 필요 없다 / 물이 남아돈다
+ms204_math.dart|둘째, 구할 수 있는 물은 충분한가요?|n=3|c=0|부족하다 / 충분하다 / 대가 없이 넘쳐난다
+ms204_math.dart|셋째, 이 현상의 이름은 무엇인가요?|n=3|c=0|희소성 / 자유재 / 기회비용
+ms204_math.dart|첫째, 할머니가 가장 중시하는 것은 무엇인가요?|n=3|c=0|원금을 잃지 않는 것 / 이익을 가장 크게 내는 것 / 쉽게 현금으로 바꾸는 것
+ms204_math.dart|둘째, 그 성질을 무엇이라고 하나요?|n=3|c=0|안전성 / 수익성 / 유동성
+ms204_math.dart|셋째, 안전성이 높은 자산은 무엇인가요?|n=3|c=0|예금 / 주식 / 빚내서 투자
+ms205_math.dart|첫째, 무엇이 바뀌었나요?|n=3|c=0|가격이 올랐다 / 가격이 내렸다 / 소득이 늘었다
+ms205_math.dart|둘째, 팔려는 양은 어떻게 되었나요?|n=3|c=0|늘었다 / 줄었다 / 그대로다
+ms205_math.dart|셋째, 이 법칙의 이름은 무엇인가요?|n=3|c=0|공급 법칙 / 수요 법칙 / 특화와 분업
+ms205_math.dart|첫째, 무엇이 바뀌었나요?|n=3|c=0|생산 비용이 줄었다 / 소득이 늘었다 / 선호가 늘었다
+ms205_math.dart|둘째, 수요가 변했나요 공급이 변했나요?|n=3|c=0|공급이 늘었다 / 수요가 늘었다 / 변함없다
+ms205_math.dart|셋째, 균형 가격과 거래량은 어떻게 되나요?|n=3|c=0|가격 하락 거래량 증가 / 가격 상승 거래량 증가 / 가격 상승 거래량 감소
+ms206_math.dart|첫째, 빵을 만드는 데 쓰인 중간재는 무엇인가요?|n=3|c=0|밀과 밀가루 / 빵 / 휴대 전화
+ms206_math.dart|둘째, 베트남 공장에서 만든 휴대 전화는 어떻게 하나요?|n=3|c=0|나라 밖에서 만들었으니 뺀다 / 우리 기업이 만들었으니 더한다 / 절반만 더한다
+ms206_math.dart|셋째, 남은 최종 생산물의 값은 얼마인가요?|n=3|c=0|80만 원 / 150만 원 / 250만 원
+ms206_math.dart|첫째, 경제 활동 인구는 몇 명인가요?|n=3|c=0|60명 / 100명 / 97명
+ms206_math.dart|둘째, 실업률의 분자는 무엇인가요?|n=3|c=0|실업자 3명 / 취업자 57명 / 비경제 활동 인구 40명
+ms206_math.dart|셋째, 3을 60으로 나누고 100을 곱하면?|n=3|c=0|5퍼센트 / 3퍼센트 / 20퍼센트
+ms207_math.dart|첫째, 달러를 사려는 쪽인가요 팔려는 쪽인가요?|n=3|c=0|사려는 쪽이다 / 팔려는 쪽이다 / 관계가 없다
+ms207_math.dart|둘째, 늘어난 것은 무엇인가요?|n=3|c=0|외화 수요가 늘었다 / 외화 공급이 늘었다 / 변한 것이 없다
+ms207_math.dart|셋째, 환율은 어떻게 되나요?|n=3|c=0|환율 상승 / 환율 하락 / 변화 없음
+ms207_math.dart|첫째, 환율은 어느 쪽으로 움직였나요?|n=3|c=0|환율이 내렸다 / 환율이 올랐다 / 변하지 않았다
+ms207_math.dart|둘째, 이 회사는 달러를 받나요 내나요?|n=3|c=0|달러를 받는다 / 달러를 낸다 / 달러와 관계없다
+ms207_math.dart|셋째, 유리한가요 불리한가요?|n=3|c=0|불리 / 유리 / 변화 없음
+ms208_math.dart|첫째, 누가 계약했나요?|n=3|c=0|중학생(미성년자) / 성인 / 회사
+ms208_math.dart|둘째, 보호자의 동의가 있었나요?|n=3|c=0|동의가 없었다 / 동의가 있었다 / 법원이 허락했다
+ms208_math.dart|셋째, 이 계약은 어떻게 되나요?|n=3|c=0|취소할 수 있다 / 무조건 유효하다 / 법원이 대신 정한다
+ms208_math.dart|첫째, 무슨 다툼인가요?|n=3|c=0|개인 사이의 보상 다툼 / 범죄와 형벌 문제 / 행정 처분 문제
+ms208_math.dart|둘째, 범죄와 형벌을 가리는 일인가요?|n=3|c=0|범죄가 아니다 / 범죄이다 / 알 수 없다
+ms208_math.dart|셋째, 이 재판의 이름은 무엇인가요?|n=3|c=0|민사 재판 / 형사 재판 / 행정 재판
+ms209_math.dart|첫째, 이 학생은 몇 가지 지위를 가졌나요?|n=3|c=0|지위가 둘이다 / 지위가 하나다 / 지위가 없다
+ms209_math.dart|둘째, 두 역할이 부딪치나요?|n=3|c=0|동시에 부딪친다 / 서로 아무 상관없다 / 하나만 요구된다
+ms209_math.dart|셋째, 이 상황의 이름은 무엇인가요?|n=3|c=0|역할 갈등 / 귀속 지위 / 재사회화
+ms209_math.dart|첫째, 계층의 수준이 달라졌나요?|n=3|c=0|비슷한 수준이다 / 훨씬 높아졌다 / 훨씬 낮아졌다
+ms209_math.dart|둘째, 누구의 변화인가요?|n=3|c=0|한 사람의 변화 / 부모와 자녀 사이 / 두 나라 사이
+ms209_math.dart|셋째, 이 이동의 이름은 무엇인가요?|n=3|c=0|수평 이동 / 수직 이동 / 세대 간 이동
+ms210_math.dart|첫째, 이 시민에게 어떤 일이 일어났나요?|n=3|c=0|보험료를 함께 내고 아플 때 병원비 부담이 줄어든다 / 국가가 병원비를 전부 대신 낸다 / 노인이 집에서 돌봄을 받는다
+ms210_math.dart|둘째, 비용은 누가 내나요?|n=3|c=0|국민 · 기업 · 국가가 나누어 낸다 / 국가가 모두 낸다 / 돌봄을 받는 사람이 모두 낸다
+ms210_math.dart|셋째, 그 제도의 이름은 무엇인가요?|n=3|c=0|사회 보험 / 공공 부조 / 사회 서비스
+ms210_math.dart|첫째, 이 단체는 어떤 단체인가요?|n=3|c=0|시민의 기부로 환경을 감시하는 단체 / 여러 나라 정부가 모여 만든 기구 / 물건을 만들어 파는 회사
+ms210_math.dart|둘째, 이 단체는 누가 만들었나요?|n=3|c=0|정부가 아닌 민간(시민) / 여러 나라의 정부 / 한 나라의 회사
+ms210_math.dart|셋째, 그 행위 주체의 이름은 무엇인가요?|n=3|c=0|국제 비정부 기구 / 정부 간 국제기구 / 다국적 기업
+elem_social_g3_units.dart|고장은 우리가 살아가며 생활하는 곳이다.|n=2|c=0|O / X
+elem_social_g3_units.dart|해가 지는 쪽은 동쪽이다.|n=2|c=1|O / X
+elem_social_g3_units.dart|그림지도에는 정해진 하나의 모습만 있다.|n=2|c=1|O / X
+elem_social_g3_units.dart|해가 뜨는 쪽은 동쪽이다.|n=2|c=0|O / X
+elem_social_g3_units.dart|방위는 앞, 뒤, 왼쪽, 오른쪽으로만 나타낸다.|n=2|c=1|O / X
+elem_social_g3_units.dart|동쪽을 바라보고 서면 왼쪽이 북쪽이다.|n=2|c=0|O / X
+elem_social_g3_units.dart|백지도는 산이나 강 같은 바탕만 그려진 지도이다.|n=2|c=0|O / X
+elem_social_g3_units.dart|백지도에는 처음부터 모든 가게 이름이 적혀 있다.|n=2|c=1|O / X
+elem_social_g3_units.dart|디지털 영상 지도는 크게 하거나 작게 하며 볼 수 있다.|n=2|c=0|O / X
+elem_social_g3_units.dart|디지털 영상 지도는 손으로 직접 그린 그림이다.|n=2|c=1|O / X
+elem_social_g3_units.dart|같은 고장을 그려도 사람마다 그림지도의 모습은 다를 수 있다.|n=2|c=0|O / X
+elem_social_g3_units.dart|고장에는 학교만 있고 다른 장소는 없다.|n=2|c=1|O / X
+elem_social_g3_units.dart|동쪽을 바라보고 서면 오른쪽이 북쪽이다.|n=2|c=1|O / X
+elem_social_g3_units.dart|방위표를 보면 지도에서 동서남북을 알 수 있다.|n=2|c=0|O / X
+elem_social_g3_units.dart|지도에서 방위표가 없으면 아래쪽을 북쪽으로 본다.|n=2|c=1|O / X
+elem_social_g3_units.dart|주요 장소를 소개할 때 위치와 하는 일을 함께 알려 주면 좋다.|n=2|c=0|O / X
+elem_social_g3_units.dart|해가 지는 쪽의 방위는?|n=4|c=0|서쪽 / 동쪽 / 남쪽 / 북쪽
+elem_social_g3_units.dart|산, 강, 길 같은 바탕만 그려진 지도는?|n=4|c=1|그림지도 / 백지도 / 날씨 지도 / 관광 안내도
+elem_social_g3_units.dart|하늘에서 찍은 사진으로 만들어 크게 하거나 작게 볼 수 있는 지도는?|n=4|c=2|그림지도 / 백지도 / 디지털 영상 지도 / 손그림 약도
+elem_social_g3_units.dart|동쪽을 바라보고 섰을 때 오른쪽의 방위는?|n=4|c=3|북쪽 / 서쪽 / 동쪽 / 남쪽
+elem_social_g3_units.dart|그림지도에 대한 설명으로 알맞은 것은?|n=4|c=1|사람마다 모습이 항상 똑같다. / 고장의 장소와 길을 그림으로 나타낸다. / 방위를 절대 나타낼 수 없다. / 사진으로만 만든다.
+elem_social_g3_units.dart|고장에 대한 설명으로 알맞은 것은?|n=4|c=3|학교 하나만을 뜻한다. / 사람이 살지 않는 곳이다. / 다른 나라만을 뜻한다. / 사람들이 생활하는 장소가 모여 있는 곳이다.
+elem_social_g3_units.dart|지도에서 동서남북을 알려 주는 표시는?|n=4|c=0|방위표 / 축척 / 범례 / 제목
+elem_social_g3_units.dart|기차역을 소개하는 글로 가장 알맞은 것은?|n=4|c=2|그냥 좋은 곳이다. / 아무도 가지 않는다. / 고장의 북쪽에 있고 다른 고장에 갈 때 이용한다. / 위치는 알 수 없다.
+elem_social_g3_units.dart|방위표가 없는 지도에서 보통 북쪽으로 보는 곳은?|n=4|c=2|지도의 아래쪽 / 지도의 왼쪽 / 지도의 위쪽 / 지도의 오른쪽
+elem_social_g3_units.dart|백지도를 활용하는 방법으로 알맞은 것은?|n=4|c=0|우리 학교와 시장 자리를 직접 써넣는다. / 그림을 모두 지운다. / 날씨를 기록한다. / 글자를 쓰면 안 된다.
+elem_social_g3_units.dart|디지털 영상 지도로 할 수 있는 일로 알맞은 것은?|n=4|c=3|지도를 손으로 접는다. / 지도 냄새를 맡는다. / 옛날 사람과 이야기한다. / 우리 학교 주변을 크게 확대해 본다.
+elem_social_g3_units.dart|고장의 주요 장소로 보기 어려운 것은?|n=4|c=1|시장 / 우리 집 책상 서랍 / 기차역 / 공원
+elem_social_g3_units.dart|해가 뜨는 쪽을 바라보고 섰을 때 등 뒤의 방위는?|n=4|c=3|동쪽 / 남쪽 / 북쪽 / 서쪽
+elem_social_g3_units.dart|같은 고장을 그린 그림지도가 서로 다른 까닭은?|n=4|c=2|고장이 매일 바뀌기 때문이다. / 지도는 모두 틀리기 때문이다. / 중요하게 생각하는 장소가 사람마다 다르기 때문이다. / 방위가 없기 때문이다.
+elem_social_g3_units.dart|고장 안내 책자를 만들 때 알맞은 순서는?|n=4|c=1|소개 글 쓰기 → 장소 고르기 → 알아보기 / 장소 고르기 → 알아보기 → 소개 글 쓰기 / 알아보기 → 책자 버리기 → 장소 고르기 / 책자 만들기 → 장소 잊기 → 쓰기
+elem_social_g3_units.dart|방위를 사용하면 좋은 점은?|n=4|c=0|누구에게나 위치를 정확하게 알려 줄 수 있다. / 길을 몰라도 된다. / 지도가 필요 없어진다. / 날씨를 바꿀 수 있다.
+elem_social_g3_units.dart|옛이야기로 옛날 사람들의 생각과 생활을 알 수 있다.|n=2|c=0|O / X
+elem_social_g3_units.dart|지명은 아무 뜻 없이 마구 붙인 이름이다.|n=2|c=1|O / X
+elem_social_g3_units.dart|문화유산은 눈에 보이는 건물만을 말한다.|n=2|c=1|O / X
+elem_social_g3_units.dart|지명은 자연환경의 특징에서 생겨나기도 한다.|n=2|c=0|O / X
+elem_social_g3_units.dart|오래된 탑은 사진을 찍기 위해 올라가도 된다.|n=2|c=1|O / X
+elem_social_g3_units.dart|탈춤처럼 모양이 없는 것도 문화유산이 될 수 있다.|n=2|c=0|O / X
+elem_social_g3_units.dart|박물관에 가면 고장의 문화유산을 알아볼 수 있다.|n=2|c=0|O / X
+elem_social_g3_units.dart|옛이야기는 다른 나라에만 전해 온다.|n=2|c=1|O / X
+elem_social_g3_units.dart|문화유산에 낙서를 하면 안 된다.|n=2|c=0|O / X
+elem_social_g3_units.dart|문화유산은 망가져도 언제든 쉽게 똑같이 되돌릴 수 있다.|n=2|c=1|O / X
+elem_social_g3_units.dart|답사를 가기 전에 알아볼 것을 미리 정하면 좋다.|n=2|c=0|O / X
+elem_social_g3_units.dart|문화유산을 알아볼 때 어른께 여쭈어보면 안 된다.|n=2|c=1|O / X
+elem_social_g3_units.dart|한들은 좁은 골짜기라서 붙은 이름이다.|n=2|c=1|O / X
+elem_social_g3_units.dart|말죽거리는 말이 쉬어 가던 곳이라서 생긴 이름이다.|n=2|c=0|O / X
+elem_social_g3_units.dart|답사할 때는 정해진 약속을 지키지 않아도 된다.|n=2|c=1|O / X
+elem_social_g3_units.dart|문화유산을 친구들에게 알리는 것도 문화유산을 아끼는 방법이다.|n=2|c=0|O / X
+elem_social_g3_units.dart|고장에 오래전부터 전해 오는 이야기는?|n=4|c=0|옛이야기 / 일기 / 뉴스 / 광고
+elem_social_g3_units.dart|「밤골」이라는 지명이 생긴 까닭으로 알맞은 것은?|n=4|c=1|밤에만 사람이 다녔다. / 밤나무가 많은 골짜기였다. / 밤하늘이 가장 어두웠다. / 밤마다 장이 열렸다.
+elem_social_g3_units.dart|모양이 없는 문화유산은?|n=4|c=2|성곽 / 석탑 / 탈춤 / 옛 궁궐
+elem_social_g3_units.dart|문화유산을 아끼는 태도로 알맞은 것은?|n=4|c=3|돌담에 이름을 새긴다. / 탑에 올라가 사진을 찍는다. / 기와 조각을 집에 가져간다. / 안내판의 약속을 지키며 눈으로 살펴본다.
+elem_social_g3_units.dart|문화유산을 알아보는 방법으로 알맞지 않은 것은?|n=4|c=1|박물관에 가 본다. / 아무 말이나 지어내어 적는다. / 누리집을 찾아본다. / 해설사께 여쭈어본다.
+elem_social_g3_units.dart|문화유산에 대한 설명으로 알맞은 것은?|n=4|c=3|어제 새로 산 물건이다. / 누구나 버려도 되는 것이다. / 다른 나라에만 있는 것이다. / 조상이 남긴 것 가운데 가치가 있어 전해 오는 것이다.
+elem_social_g3_units.dart|「말죽거리」라는 지명과 관계있는 것은?|n=4|c=0|옛날 사람들이 하던 일 / 오늘의 날씨 / 학교 이름 / 새로 생긴 가게
+elem_social_g3_units.dart|답사를 가기 전에 할 일로 알맞은 것은?|n=4|c=2|준비 없이 바로 떠난다. / 카메라를 집에 두고 간다. / 알아볼 것과 약속을 미리 정한다. / 약속은 가서 정한다.
+elem_social_g3_units.dart|옛이야기를 알아보는 방법으로 가장 알맞은 것은?|n=4|c=2|만화 영화만 본다. / 다른 나라 지도를 본다. / 고장의 어르신께 여쭈어본다. / 날씨 예보를 본다.
+elem_social_g3_units.dart|모양이 있는 문화유산은?|n=4|c=0|석탑 / 민요 / 탈춤 / 옛 놀이 노래
+elem_social_g3_units.dart|문화유산을 바르게 알리는 방법은?|n=4|c=3|틀린 내용을 퍼뜨린다. / 친구에게 숨긴다. / 안내판을 떼어 온다. / 알아본 내용으로 소개 자료를 만든다.
+elem_social_g3_units.dart|지명이 생겨나는 까닭으로 보기 어려운 것은?|n=4|c=1|자연환경 / 아무 글자나 고른 것 / 옛날 사람들이 하던 일 / 전해 오는 이야기
+elem_social_g3_units.dart|고장의 문화유산 안내판에서 알 수 있는 것은?|n=4|c=3|내일의 날씨 / 가게의 할인 정보 / 친구의 생일 / 문화유산의 이름과 만들어진 때
+elem_social_g3_units.dart|옛이야기 속 큰 바위를 소중히 여긴 까닭으로 알맞은 것은?|n=4|c=2|팔아서 돈을 벌려고 했다. / 길을 막으려고 했다. / 마을을 지켜 준다고 믿었다. / 그냥 버리려고 했다.
+elem_social_g3_units.dart|박물관 관람 예절로 알맞은 것은?|n=4|c=1|전시물을 두드려 본다. / 작은 목소리로 이야기하며 살펴본다. / 뛰어다니며 논다. / 음식을 먹으며 본다.
+elem_social_g3_units.dart|문화유산이 소중한 까닭으로 알맞은 것은?|n=4|c=0|옛날 사람들의 지혜와 생활을 알려 준다. / 새것이라 비싸다. / 아무도 모르는 것이다. / 놀이 기구로 쓸 수 있다.
+elem_social_g3_units.dart|교통수단은 사람이나 물건을 옮기는 수단이다.|n=2|c=0|O / X
+elem_social_g3_units.dart|옛날 사람들은 비행기를 타고 장에 갔다.|n=2|c=1|O / X
+elem_social_g3_units.dart|봉수는 휴대 전화로 소식을 보내는 방법이다.|n=2|c=1|O / X
+elem_social_g3_units.dart|옛날 사람들은 강을 건널 때 나룻배를 이용했다.|n=2|c=0|O / X
+elem_social_g3_units.dart|교통수단이 발달해도 이동 시간은 전혀 줄지 않았다.|n=2|c=1|O / X
+elem_social_g3_units.dart|봉수는 연기와 불빛으로 소식을 알리는 통신 수단이다.|n=2|c=0|O / X
+elem_social_g3_units.dart|오늘날에는 영상 통화로 멀리 있는 사람의 얼굴을 보며 이야기할 수 있다.|n=2|c=0|O / X
+elem_social_g3_units.dart|통신 수단은 물건만 옮기는 수단이다.|n=2|c=1|O / X
+elem_social_g3_units.dart|고속 열차 덕분에 먼 곳도 빠르게 갈 수 있다.|n=2|c=0|O / X
+elem_social_g3_units.dart|교통과 통신의 발달로 생긴 문제는 하나도 없다.|n=2|c=1|O / X
+elem_social_g3_units.dart|자동차가 많아지면서 교통 체증이 생기기도 한다.|n=2|c=0|O / X
+elem_social_g3_units.dart|소달구지는 오늘날 가장 빠른 교통수단이다.|n=2|c=1|O / X
+elem_social_g3_units.dart|서찰은 소리를 멀리 보내는 기계이다.|n=2|c=1|O / X
+elem_social_g3_units.dart|파발은 말을 타거나 달려서 소식을 전하는 방법이다.|n=2|c=0|O / X
+elem_social_g3_units.dart|스마트 기기는 오래 쓸수록 무조건 건강에 좋다.|n=2|c=1|O / X
+elem_social_g3_units.dart|재난 문자는 오늘날의 통신 수단을 이용한 것이다.|n=2|c=0|O / X
+elem_social_g3_units.dart|옛날의 교통수단은?|n=4|c=0|가마 / 지하철 / 비행기 / 고속 열차
+elem_social_g3_units.dart|오늘날의 통신 수단은?|n=4|c=1|봉수 / 누리 소통망 / 파발 / 북
+elem_social_g3_units.dart|낮에는 연기, 밤에는 불빛으로 소식을 알린 통신 수단은?|n=4|c=2|서찰 / 파발 / 봉수 / 영상 통화
+elem_social_g3_units.dart|교통수단이 발달하여 달라진 점은?|n=4|c=3|이동 시간이 늘어났다. / 물건을 옮기지 못한다. / 모두 걸어서만 다닌다. / 먼 곳도 빠르게 갈 수 있다.
+elem_social_g3_units.dart|교통이 발달하면서 생긴 문제는?|n=4|c=1|봉수 연기 / 교통 체증 / 가마 부족 / 나룻배 고장
+elem_social_g3_units.dart|통신 수단에 대한 설명으로 알맞은 것은?|n=4|c=3|사람만 옮기는 수단이다. / 음식을 만드는 도구이다. / 옛날에만 있었다. / 소식이나 정보를 주고받는 수단이다.
+elem_social_g3_units.dart|강을 건널 때 이용한 옛날 교통수단은?|n=4|c=0|나룻배 / 소달구지 / 가마 / 말
+elem_social_g3_units.dart|할머니와 얼굴을 보며 이야기하는 방법은?|n=4|c=2|봉수 / 서찰 / 영상 통화 / 파발
+elem_social_g3_units.dart|무거운 짐을 많이 옮길 때 알맞은 오늘날의 교통수단은?|n=4|c=2|가마 / 자전거 / 화물차 / 나룻배
+elem_social_g3_units.dart|말을 타거나 달려서 소식을 전하던 방법은?|n=4|c=0|파발 / 봉수 / 누리 소통망 / 재난 문자
+elem_social_g3_units.dart|스마트 기기를 바르게 쓰는 방법은?|n=4|c=3|밤늦게까지 계속 쓴다. / 걸으면서 화면만 본다. / 식사 시간에도 쓴다. / 사용 시간을 정해 두고 쓴다.
+elem_social_g3_units.dart|대기 오염을 줄이는 방법으로 알맞은 것은?|n=4|c=1|가까운 곳도 차로 간다. / 가까운 곳은 걸어서 간다. / 자동차를 더 많이 산다. / 차를 세워 두고 시동을 켜 둔다.
+elem_social_g3_units.dart|옛날과 오늘날의 교통수단을 바르게 짝 지은 것은?|n=4|c=3|비행기 - 가마 / 지하철 - 나룻배 / 고속 열차 - 말 / 소달구지 - 화물차
+elem_social_g3_units.dart|통신 수단이 발달하여 좋아진 점은?|n=4|c=2|소식을 전하는 데 며칠이 걸린다. / 편지가 사라져 소식을 못 듣는다. / 위험한 소식을 빠르게 알 수 있다. / 멀리 있는 사람과 연락할 수 없다.
+elem_social_g3_units.dart|서찰에 대한 설명으로 알맞은 것은?|n=4|c=1|불빛으로 알린다. / 글로 써서 소식을 전한다. / 북을 쳐서 알린다. / 영상으로 보여 준다.
+elem_social_g3_units.dart|교통수단의 변화로 생활이 바뀐 모습은?|n=4|c=0|먼 도시의 친척을 하루 만에 만나고 온다. / 이웃 마을도 갈 수 없다. / 장에 가는 데 더 오래 걸린다. / 물건을 사려면 꼭 걸어가야 한다.
+elem_social_g3_units.dart|산, 강, 바다는 자연환경이다.|n=2|c=0|O / X
+elem_social_g3_units.dart|논과 밭은 자연환경이다.|n=2|c=1|O / X
+elem_social_g3_units.dart|들이 넓은 고장에서는 주로 고기잡이를 한다.|n=2|c=1|O / X
+elem_social_g3_units.dart|다리와 건물은 인문환경이다.|n=2|c=0|O / X
+elem_social_g3_units.dart|모든 고장 사람들은 똑같은 모습으로 살아간다.|n=2|c=1|O / X
+elem_social_g3_units.dart|들이 넓은 고장에서는 논농사를 많이 짓는다.|n=2|c=0|O / X
+elem_social_g3_units.dart|바다가 있는 고장에서는 김이나 미역을 기르기도 한다.|n=2|c=0|O / X
+elem_social_g3_units.dart|바닷가 마을에서는 배를 볼 수 없다.|n=2|c=1|O / X
+elem_social_g3_units.dart|산이 많은 고장에서는 비탈진 밭에서 감자를 기르기도 한다.|n=2|c=0|O / X
+elem_social_g3_units.dart|산이 많은 고장에는 관광지가 하나도 없다.|n=2|c=1|O / X
+elem_social_g3_units.dart|사람들은 고장의 날씨에 맞추어 옷을 입는다.|n=2|c=0|O / X
+elem_social_g3_units.dart|의식주에서 「식」은 집을 뜻한다.|n=2|c=1|O / X
+elem_social_g3_units.dart|추운 고장 사람들은 겨울에 얇은 옷만 입는다.|n=2|c=1|O / X
+elem_social_g3_units.dart|갯벌에서는 조개를 캘 수 있다.|n=2|c=0|O / X
+elem_social_g3_units.dart|바람이 센 섬에서는 돌담을 쌓지 않는다.|n=2|c=1|O / X
+elem_social_g3_units.dart|눈이 많이 오는 곳은 지붕을 튼튼하게 만든다.|n=2|c=0|O / X
+elem_social_g3_units.dart|자연환경에 해당하는 것은?|n=4|c=0|강 / 다리 / 아파트 / 논
+elem_social_g3_units.dart|인문환경에 해당하는 것은?|n=4|c=1|산 / 도로 / 바다 / 날씨
+elem_social_g3_units.dart|넓고 평평한 땅을 무엇이라고 하는가?|n=4|c=2|산지 / 해안 / 평야 / 섬
+elem_social_g3_units.dart|바다가 있는 고장에서 주로 하는 일은?|n=4|c=3|벼농사 / 감자 농사 / 나물 캐기 / 고기잡이
+elem_social_g3_units.dart|산이 많은 고장의 생활 모습으로 알맞은 것은?|n=4|c=1|갯벌에서 조개를 캔다. / 비탈진 밭에서 옥수수를 기른다. / 넓은 논에서 벼를 기른다. / 김 양식장을 만든다.
+elem_social_g3_units.dart|의식주에서 「주」가 뜻하는 것은?|n=4|c=3|옷 / 음식 / 놀이 / 집
+elem_social_g3_units.dart|바다에서 김이나 미역을 기르는 일은?|n=4|c=0|양식 / 벼농사 / 목축 / 벌목
+elem_social_g3_units.dart|눈이 많이 오는 고장의 집 모습으로 알맞은 것은?|n=4|c=2|지붕을 없앤다. / 벽을 얇은 천으로만 만든다. / 지붕을 튼튼하게 만든다. / 창문을 모두 크게 뚫는다.
+elem_social_g3_units.dart|들이 넓은 고장에서 쌀을 많이 생산할 수 있는 까닭은?|n=4|c=2|눈이 많이 오기 때문이다. / 바다가 가깝기 때문이다. / 땅이 평평하고 물을 얻기 쉽기 때문이다. / 산이 높기 때문이다.
+elem_social_g3_units.dart|바람이 센 섬에서 볼 수 있는 모습은?|n=4|c=0|집과 밭 둘레의 돌담 / 넓은 비닐하우스 단지 / 스키장 / 높은 계단식 논
+elem_social_g3_units.dart|추운 고장 사람들의 생활로 알맞은 것은?|n=4|c=3|얇은 옷만 입는다. / 찬 음식만 먹는다. / 창문을 늘 열어 둔다. / 두꺼운 옷을 입는다.
+elem_social_g3_units.dart|갯벌에서 얻을 수 있는 것은?|n=4|c=1|감자 / 조개 / 옥수수 / 버섯
+elem_social_g3_units.dart|산이 많은 고장에서 얻기 쉬운 음식 재료는?|n=4|c=3|미역 / 김 / 굴 / 나물
+elem_social_g3_units.dart|자연환경과 인문환경을 바르게 짝 지은 것은?|n=4|c=2|항구 - 바다 / 산 - 강 / 바다 - 항구 / 건물 - 다리
+elem_social_g3_units.dart|환경에 따라 생활 모습이 다른 까닭은?|n=4|c=1|모든 고장의 날씨가 같기 때문이다. / 사람들이 환경에 맞추어 살기 때문이다. / 환경은 생활과 관계없기 때문이다. / 사람들이 서로 따라 하기 때문이다.
+elem_social_g3_units.dart|바닷가 고장에 관광객이 많이 찾아오는 까닭은?|n=4|c=0|아름다운 바닷가 경치를 볼 수 있기 때문이다. / 논이 가장 넓기 때문이다. / 눈이 가장 많이 오기 때문이다. / 산이 가장 높기 때문이다.
+elem_social_g3_units.dart|맷돌은 곡식을 가는 옛날 도구이다.|n=2|c=0|O / X
+elem_social_g3_units.dart|맷돌은 빨래를 할 때 쓰는 도구이다.|n=2|c=1|O / X
+elem_social_g3_units.dart|세시 풍속은 오늘 처음 생긴 놀이이다.|n=2|c=1|O / X
+elem_social_g3_units.dart|등잔은 옛날에 밤을 밝히던 도구이다.|n=2|c=0|O / X
+elem_social_g3_units.dart|정월 대보름에는 송편을 빚는다.|n=2|c=1|O / X
+elem_social_g3_units.dart|설날에는 어른께 세배를 드린다.|n=2|c=0|O / X
+elem_social_g3_units.dart|추석에는 송편을 빚어 먹는다.|n=2|c=0|O / X
+elem_social_g3_units.dart|옛날에는 전기밥솥으로 밥을 지었다.|n=2|c=1|O / X
+elem_social_g3_units.dart|세시 풍속은 해마다 일정한 때에 되풀이해 온 풍속이다.|n=2|c=0|O / X
+elem_social_g3_units.dart|생활 도구가 바뀌어도 집안일에 드는 시간은 그대로이다.|n=2|c=1|O / X
+elem_social_g3_units.dart|전기를 쓰는 도구 덕분에 집안일이 편리해졌다.|n=2|c=0|O / X
+elem_social_g3_units.dart|추석은 새해 첫날이다.|n=2|c=1|O / X
+elem_social_g3_units.dart|세시 풍속에는 아무런 바람도 담겨 있지 않다.|n=2|c=1|O / X
+elem_social_g3_units.dart|단오에는 그네뛰기를 했다.|n=2|c=0|O / X
+elem_social_g3_units.dart|오늘날에는 웃어른을 공경하는 마음이 모두 사라졌다.|n=2|c=1|O / X
+elem_social_g3_units.dart|명절에 가족이 모이는 모습은 오늘날에도 이어지고 있다.|n=2|c=0|O / X
+elem_social_g3_units.dart|곡식을 가는 옛날 도구는?|n=4|c=0|맷돌 / 등잔 / 다듬잇돌 / 빨래판
+elem_social_g3_units.dart|옛날 등잔이 하던 일을 오늘날 하는 도구는?|n=4|c=1|세탁기 / 전등 / 믹서 / 냉장고
+elem_social_g3_units.dart|설날에 하는 세시 풍속은?|n=4|c=2|쥐불놀이 / 강강술래 / 세배 / 창포물 머리 감기
+elem_social_g3_units.dart|추석에 먹는 대표 음식은?|n=4|c=3|떡국 / 부럼 / 팥죽 / 송편
+elem_social_g3_units.dart|정월 대보름의 세시 풍속은?|n=4|c=1|송편 빚기 / 부럼 깨물기 / 세배하기 / 그네뛰기
+elem_social_g3_units.dart|세시 풍속에 대한 설명으로 알맞은 것은?|n=4|c=3|한 번만 하는 행사이다. / 다른 나라에만 있다. / 오늘 처음 만든 놀이이다. / 해마다 일정한 때에 되풀이해 온 풍속이다.
+elem_social_g3_units.dart|옛날 도구와 오늘날 도구를 바르게 짝 지은 것은?|n=4|c=0|빨래판 - 세탁기 / 맷돌 - 전등 / 등잔 - 믹서 / 절구 - 텔레비전
+elem_social_g3_units.dart|생활 도구가 발달하여 달라진 점은?|n=4|c=2|집안일이 더 힘들어졌다. / 밥을 지을 수 없게 되었다. / 집안일이 빠르고 편리해졌다. / 전기를 전혀 쓰지 않는다.
+elem_social_g3_units.dart|단오에 했던 놀이는?|n=4|c=2|쥐불놀이 / 강강술래 / 그네뛰기 / 연날리기
+elem_social_g3_units.dart|세시 풍속에 담긴 마음으로 알맞은 것은?|n=4|c=0|농사가 잘되기를 바라는 마음 / 이웃과 다투려는 마음 / 일을 미루려는 마음 / 혼자만 잘살려는 마음
+elem_social_g3_units.dart|옛날에 밥을 짓고 방을 데울 때 불을 때던 곳은?|n=4|c=3|냉장고 / 세탁기 / 전자레인지 / 아궁이
+elem_social_g3_units.dart|옛날부터 오늘날까지 이어지는 모습은?|n=4|c=1|등잔으로 밤을 밝힌다. / 명절에 가족이 모여 음식을 나눈다. / 모두 가마를 타고 다닌다. / 맷돌로만 곡식을 간다.
+elem_social_g3_units.dart|다듬잇돌은 무엇을 할 때 썼는가?|n=4|c=3|곡식을 갈 때 / 불을 밝힐 때 / 물을 길을 때 / 옷감을 두드려 펼 때
+elem_social_g3_units.dart|세시 풍속을 바르게 짝 지은 것은?|n=4|c=2|설날 - 쥐불놀이 / 단오 - 떡국 / 추석 - 강강술래 / 정월 대보름 - 송편
+elem_social_g3_units.dart|오늘날 설날 인사를 하는 새로운 방법은?|n=4|c=1|봉수로 인사드린다. / 영상 통화로 인사드린다. / 파발을 보낸다. / 인사를 하지 않는다.
+elem_social_g3_units.dart|옛날과 오늘날의 생활을 비교하는 방법으로 알맞은 것은?|n=4|c=0|어른께 옛날 생활을 여쭈어본다. / 상상으로만 정한다. / 아무 자료나 베낀다. / 오늘날 생활만 살펴본다.
+elem_social_g3_units.dart|옛날에는 여러 세대가 함께 사는 가족이 많았다.|n=2|c=0|O / X
+elem_social_g3_units.dart|가족의 모습은 오직 한 가지뿐이다.|n=2|c=1|O / X
+elem_social_g3_units.dart|오늘날 가족의 집안일은 엄마 혼자만 해야 한다.|n=2|c=1|O / X
+elem_social_g3_units.dart|오늘날에는 부모와 자녀만 사는 가족이 많다.|n=2|c=0|O / X
+elem_social_g3_units.dart|가족끼리 갈등이 생기면 대화를 하지 않는 것이 좋다.|n=2|c=1|O / X
+elem_social_g3_units.dart|조부모와 손자녀가 함께 사는 가족을 조손 가족이라고 한다.|n=2|c=0|O / X
+elem_social_g3_units.dart|가족의 모습이 달라도 모두 소중한 가족이다.|n=2|c=0|O / X
+elem_social_g3_units.dart|핵가족은 할아버지, 할머니, 삼촌이 모두 함께 사는 가족이다.|n=2|c=1|O / X
+elem_social_g3_units.dart|오늘날에는 가족 모두가 집안일을 함께 나누는 경우가 많다.|n=2|c=0|O / X
+elem_social_g3_units.dart|따로 사는 가족은 마음을 나눌 수 없다.|n=2|c=1|O / X
+elem_social_g3_units.dart|가족회의로 집안 규칙을 함께 정할 수 있다.|n=2|c=0|O / X
+elem_social_g3_units.dart|어린이는 집안일을 하나도 하면 안 된다.|n=2|c=1|O / X
+elem_social_g3_units.dart|가족의 역할은 옛날부터 지금까지 조금도 바뀌지 않았다.|n=2|c=1|O / X
+elem_social_g3_units.dart|어린이도 집안일을 맡을 수 있다.|n=2|c=0|O / X
+elem_social_g3_units.dart|다문화 가족은 우리 가족이 될 수 없다.|n=2|c=1|O / X
+elem_social_g3_units.dart|서로 다른 문화의 사람이 이룬 가족을 다문화 가족이라고 한다.|n=2|c=0|O / X
+elem_social_g3_units.dart|부모와 자녀가 함께 사는 가족은?|n=4|c=0|핵가족 / 확대 가족 / 조손 가족 / 이웃
+elem_social_g3_units.dart|조부모와 손자녀가 함께 사는 가족은?|n=4|c=1|핵가족 / 조손 가족 / 한 부모 가족 / 입양 가족
+elem_social_g3_units.dart|옛날에 여러 세대가 함께 산 까닭으로 알맞은 것은?|n=4|c=2|집이 너무 많았다. / 학교가 가까웠다. / 농사일에 일손이 많이 필요했다. / 도시에 일자리가 많았다.
+elem_social_g3_units.dart|오늘날 가족의 역할로 알맞은 것은?|n=4|c=3|한 사람만 모든 일을 한다. / 어린이는 아무 일도 안 한다. / 집안일은 하지 않는다. / 가족 모두가 집안일을 나눈다.
+elem_social_g3_units.dart|가족 사이의 갈등을 푸는 방법으로 알맞은 것은?|n=4|c=1|말없이 방문을 닫는다. / 대화로 서로의 마음을 이해한다. / 화를 내며 소리친다. / 모르는 척한다.
+elem_social_g3_units.dart|가족의 모습에 대한 생각으로 알맞은 것은?|n=4|c=3|가족은 꼭 다섯 명이어야 한다. / 한 부모 가족은 가족이 아니다. / 다른 나라 사람과는 가족이 될 수 없다. / 가족의 모습은 다양하고 모두 소중하다.
+elem_social_g3_units.dart|오늘날 핵가족이 많아진 까닭으로 알맞은 것은?|n=4|c=0|일자리를 찾아 도시로 옮겼다. / 농사일이 늘었다. / 가족이 싫어졌다. / 집이 넓어졌다.
+elem_social_g3_units.dart|어린이가 할 수 있는 집안일은?|n=4|c=2|자동차 운전하기 / 전기 공사하기 / 이불 개기 / 지붕 고치기
+elem_social_g3_units.dart|가족회의에 대한 설명으로 알맞은 것은?|n=4|c=2|어른만 몰래 정한다. / 어린이는 말할 수 없다. / 가족이 함께 이야기하며 규칙을 정한다. / 한 번 정하면 절대 못 바꾼다.
+elem_social_g3_units.dart|서로 다른 문화의 사람이 이룬 가족은?|n=4|c=0|다문화 가족 / 조손 가족 / 핵가족 / 확대 가족
+elem_social_g3_units.dart|가족을 배려하는 행동은?|n=4|c=3|동생 물건을 허락 없이 쓴다. / 밤늦게 크게 음악을 튼다. / 약속을 자꾸 어긴다. / 바쁜 형 대신 화분에 물을 준다.
+elem_social_g3_units.dart|따로 사는 할머니와 마음을 나누는 방법은?|n=4|c=1|연락하지 않는다. / 자주 전화를 드린다. / 생신을 잊는다. / 방문을 미룬다.
+elem_social_g3_units.dart|확대 가족에 대한 설명으로 알맞은 것은?|n=4|c=3|부모와 자녀만 사는 가족이다. / 혼자 사는 사람이다. / 친구끼리 사는 모임이다. / 여러 세대가 함께 사는 가족이다.
+elem_social_g3_units.dart|가족에게 고마울 때 하는 말로 알맞은 것은?|n=4|c=2|「몰라.」라고 말한다. / 「싫어.」라고 말한다. / 「고마워.」라고 말한다. / 「됐어.」라고 말한다.
+elem_social_g3_units.dart|오늘날 가족의 모습이 다양해진 까닭으로 알맞은 것은?|n=4|c=1|가족이 모두 사라졌다. / 사람들의 생활 방식이 다양해졌다. / 법으로 한 가지만 정했다. / 옛날과 똑같아졌다.
+elem_social_g3_units.dart|가족의 역할을 정하는 방법으로 가장 알맞은 것은?|n=4|c=0|가족이 함께 의논해서 정한다. / 제비뽑기로 한 사람에게 모두 맡긴다. / 가장 어린 사람이 다 한다. / 정하지 않고 미룬다.
+elem_social_g4_units.dart|범례에는 지도에 쓰인 기호와 그 뜻이 모여 있다.|n=2|c=0|O / X
+elem_social_g4_units.dart|등고선 간격이 넓으면 경사가 급하다.|n=2|c=1|O / X
+elem_social_g4_units.dart|범례는 지도의 제목을 쓰는 칸이다.|n=2|c=1|O / X
+elem_social_g4_units.dart|축척은 실제 거리를 지도에 줄여 나타낸 정도이다.|n=2|c=0|O / X
+elem_social_g4_units.dart|지도 위 거리는 실제 거리와 언제나 똑같다.|n=2|c=1|O / X
+elem_social_g4_units.dart|등고선은 높이가 같은 곳을 이은 선이다.|n=2|c=0|O / X
+elem_social_g4_units.dart|등고선 간격이 좁으면 경사가 급하다.|n=2|c=0|O / X
+elem_social_g4_units.dart|지도의 기호는 그리는 사람마다 뜻이 모두 다르다.|n=2|c=1|O / X
+elem_social_g4_units.dart|방위표가 없는 지도에서는 보통 위쪽이 북쪽이다.|n=2|c=0|O / X
+elem_social_g4_units.dart|등고선은 강물이 흐르는 길만 나타낸다.|n=2|c=1|O / X
+elem_social_g4_units.dart|기호를 쓰면 지도를 간단하고 알아보기 쉽게 만들 수 있다.|n=2|c=0|O / X
+elem_social_g4_units.dart|축척 막대로는 실제 거리를 알 수 없다.|n=2|c=1|O / X
+elem_social_g4_units.dart|지도에는 아무런 약속이 없다.|n=2|c=1|O / X
+elem_social_g4_units.dart|지도를 보면 지역의 교통과 주요 시설을 알 수 있다.|n=2|c=0|O / X
+elem_social_g4_units.dart|지도에서 산꼭대기는 등고선 고리의 가장 바깥쪽이다.|n=2|c=1|O / X
+elem_social_g4_units.dart|지도에서 낮은 곳을 초록색으로 나타내기도 한다.|n=2|c=0|O / X
+elem_social_g4_units.dart|지도에 쓰인 기호와 그 뜻을 모아 놓은 것은?|n=4|c=0|범례 / 축척 / 방위표 / 등고선
+elem_social_g4_units.dart|실제 거리를 지도에 줄여 나타낸 정도는?|n=4|c=1|범례 / 축척 / 기호 / 방위
+elem_social_g4_units.dart|높이가 같은 곳을 이은 선은?|n=4|c=2|철도 / 하천 / 등고선 / 도로
+elem_social_g4_units.dart|경사가 급한 곳의 등고선 모습은?|n=4|c=3|간격이 넓다. / 선이 없다. / 선이 곧게 하나만 있다. / 간격이 좁다.
+elem_social_g4_units.dart|축척 막대 한 칸이 500미터일 때 두 칸 거리는 실제로 약 얼마인가?|n=4|c=1|100미터 / 1킬로미터 / 250미터 / 10킬로미터
+elem_social_g4_units.dart|지도에 기호를 쓰는 까닭으로 알맞은 것은?|n=4|c=3|지도를 더 복잡하게 하려고 / 실제 거리를 늘리려고 / 색을 없애려고 / 지도를 간단하고 알아보기 쉽게 하려고
+elem_social_g4_units.dart|지도에서 높은 곳을 나타낼 때 흔히 쓰는 색은?|n=4|c=0|짙은 갈색 / 하늘색 / 초록색 / 흰색
+elem_social_g4_units.dart|방위표가 없는 지도에서 북쪽은?|n=4|c=2|아래쪽 / 왼쪽 / 위쪽 / 오른쪽
+elem_social_g4_units.dart|등고선 고리의 가장 안쪽은 어떤 곳인가?|n=4|c=2|가장 낮은 곳 / 바다 / 가장 높은 곳 / 강의 끝
+elem_social_g4_units.dart|지도를 보고 알 수 있는 지역의 특성으로 알맞은 것은?|n=4|c=0|큰 강과 고속 도로가 지나는 모습 / 주민의 오늘 기분 / 내일의 날씨 / 가게의 음식 맛
+elem_social_g4_units.dart|사람이 많이 모이는 중심지의 특징은?|n=4|c=3|길이 없다. / 건물이 하나도 없다. / 사람이 살지 않는다. / 교통이 편리하고 주요 시설이 모여 있다.
+elem_social_g4_units.dart|등산할 때 오르기 쉬운 길은?|n=4|c=1|등고선 간격이 좁은 길 / 등고선 간격이 넓은 길 / 등고선이 겹친 절벽 / 길이 없는 곳
+elem_social_g4_units.dart|지도의 약속으로 볼 수 없는 것은?|n=4|c=3|방위 / 기호 / 축척 / 그리는 사람의 기분
+elem_social_g4_units.dart|범례를 활용하는 방법으로 알맞은 것은?|n=4|c=2|지도의 거리를 잰다. / 높이를 잰다. / 처음 보는 기호의 뜻을 확인한다. / 방위를 바꾼다.
+elem_social_g4_units.dart|두 지도 가운데 더 넓은 지역을 나타낸 지도의 특징은?|n=4|c=1|실제 거리를 덜 줄였다. / 실제 거리를 더 많이 줄였다. / 기호가 더 크다. / 범례가 없다.
+elem_social_g4_units.dart|등고선으로 알 수 있는 것은?|n=4|c=0|땅의 높낮이와 경사 / 사람 수 / 기온 / 건물 나이
+elem_social_g4_units.dart|문화유산으로 옛날 사람들의 생활을 알 수 있다.|n=2|c=0|O / X
+elem_social_g4_units.dart|농악은 유형 문화유산이다.|n=2|c=1|O / X
+elem_social_g4_units.dart|문화유산을 지키는 일은 나라에서만 할 수 있다.|n=2|c=1|O / X
+elem_social_g4_units.dart|탑은 유형 문화유산이다.|n=2|c=0|O / X
+elem_social_g4_units.dart|역사 인물은 지역의 역사와 아무 관계가 없다.|n=2|c=1|O / X
+elem_social_g4_units.dart|판소리는 무형 문화유산이다.|n=2|c=0|O / X
+elem_social_g4_units.dart|수원 화성은 세계 유산으로 등록되어 있다.|n=2|c=0|O / X
+elem_social_g4_units.dart|지역의 역사는 정리하지 않고 알아보기만 하면 된다.|n=2|c=1|O / X
+elem_social_g4_units.dart|역사 인물을 동상이나 기념관으로 기억하기도 한다.|n=2|c=0|O / X
+elem_social_g4_units.dart|그릇이나 그림은 무형 문화유산이다.|n=2|c=1|O / X
+elem_social_g4_units.dart|지역의 역사를 알아볼 때 시청 누리집을 활용할 수 있다.|n=2|c=0|O / X
+elem_social_g4_units.dart|수원 화성은 최근에 새로 지은 놀이공원이다.|n=2|c=1|O / X
+elem_social_g4_units.dart|문화유산 해설사에게는 질문하면 안 된다.|n=2|c=1|O / X
+elem_social_g4_units.dart|지역 축제는 문화유산을 이어 가는 방법이 될 수 있다.|n=2|c=0|O / X
+elem_social_g4_units.dart|답사 주제는 답사를 다녀온 뒤에 정한다.|n=2|c=1|O / X
+elem_social_g4_units.dart|답사할 때 들은 내용을 짧게 적어 두면 정리하기 좋다.|n=2|c=0|O / X
+elem_social_g4_units.dart|유형 문화유산은?|n=4|c=0|석탑 / 농악 / 판소리 / 탈춤
+elem_social_g4_units.dart|무형 문화유산은?|n=4|c=1|성곽 / 판소리 / 그릇 / 궁궐
+elem_social_g4_units.dart|수원 화성을 쌓은 때는?|n=4|c=2|삼국 시대 처음 / 고려가 세워질 때 / 조선 정조 때 / 지난해
+elem_social_g4_units.dart|지역의 역사를 알아보는 차례로 알맞은 것은?|n=4|c=3|발표 → 주제 정하기 → 자료 찾기 / 자료 버리기 → 발표 → 주제 정하기 / 정리 → 답사 취소 → 발표 / 주제 정하기 → 자료 찾기 → 정리·발표
+elem_social_g4_units.dart|역사 인물을 기억하는 방법으로 알맞지 않은 것은?|n=4|c=1|동상 세우기 / 이름을 일부러 잊기 / 기념관 만들기 / 길 이름 붙이기
+elem_social_g4_units.dart|문화유산을 이어 가는 주민의 활동은?|n=4|c=3|문화유산에 낙서하기 / 유물 몰래 가져가기 / 안내판 부수기 / 문화유산 지킴이 봉사 활동
+elem_social_g4_units.dart|무형 문화유산에 대한 설명으로 알맞은 것은?|n=4|c=0|사람의 기술과 솜씨로 이어 온다. / 모양이 있어 손으로 만질 수 있다. / 건물만을 말한다. / 새로 산 물건이다.
+elem_social_g4_units.dart|지역의 역사를 알아보기 좋은 곳은?|n=4|c=2|놀이터 미끄럼틀 / 편의점 / 지역 박물관 / 주차장
+elem_social_g4_units.dart|답사할 때 할 일로 알맞은 것은?|n=4|c=2|친구와 뛰어다닌다. / 안내를 듣지 않는다. / 사진을 찍고 들은 내용을 적는다. / 유물을 만져 본다.
+elem_social_g4_units.dart|지역 축제의 좋은 점으로 알맞은 것은?|n=4|c=0|지역의 문화와 역사를 널리 알린다. / 문화유산을 망가뜨린다. / 주민이 서로 멀어진다. / 역사를 잊게 한다.
+elem_social_g4_units.dart|문화유산을 소개하는 자료에 들어갈 내용으로 알맞은 것은?|n=4|c=3|내 별명 / 좋아하는 게임 / 오늘 점심 메뉴 / 이름, 만들어진 때, 특징
+elem_social_g4_units.dart|역사 인물에 대한 설명으로 알맞은 것은?|n=4|c=1|오늘 태어난 아기이다. / 지역과 나라의 발전에 힘쓴 사람이다. / 만화 속 인물이다. / 누구도 기억하지 않는 사람이다.
+elem_social_g4_units.dart|유형 문화유산과 무형 문화유산을 바르게 짝 지은 것은?|n=4|c=3|탈춤 - 성곽 / 판소리 - 농악 / 그릇 - 탑 / 성곽 - 탈춤
+elem_social_g4_units.dart|문화유산을 나라와 지역에서 관리하는 방법은?|n=4|c=2|그대로 무너지게 둔다. / 모두 새 건물로 바꾼다. / 부서진 곳을 고치고 보호한다. / 출입을 막고 잊는다.
+elem_social_g4_units.dart|문화 관광 해설사가 하는 일은?|n=4|c=1|문화유산을 판다. / 문화유산을 설명해 준다. / 길을 막는다. / 유물을 숨긴다.
+elem_social_g4_units.dart|지역의 역사를 알면 좋은 점은?|n=4|c=0|지역을 더 이해하고 아끼게 된다. / 지역을 떠나게 된다. / 문화유산이 사라진다. / 이웃과 다투게 된다.
+elem_social_g4_units.dart|공공기관은 주민 모두의 생활을 위해 세운 곳이다.|n=2|c=0|O / X
+elem_social_g4_units.dart|공공기관은 돈을 많이 내는 몇 사람만을 위해 일한다.|n=2|c=1|O / X
+elem_social_g4_units.dart|경찰서는 불을 끄는 일을 주로 한다.|n=2|c=1|O / X
+elem_social_g4_units.dart|소방서는 불을 끄고 위험에 빠진 사람을 구한다.|n=2|c=0|O / X
+elem_social_g4_units.dart|지역 문제는 시청에서만 해결해야 하고 주민은 참여할 수 없다.|n=2|c=1|O / X
+elem_social_g4_units.dart|보건소에서는 예방 접종을 받을 수 있다.|n=2|c=0|O / X
+elem_social_g4_units.dart|주민은 시청 누리집에 의견을 올릴 수 있다.|n=2|c=0|O / X
+elem_social_g4_units.dart|다수결로 정하면 적은 쪽의 의견은 들을 필요가 없다.|n=2|c=1|O / X
+elem_social_g4_units.dart|주민 투표는 지역의 중요한 일을 주민이 직접 정하는 방법이다.|n=2|c=0|O / X
+elem_social_g4_units.dart|주민 회의에서는 한 사람만 말해야 한다.|n=2|c=1|O / X
+elem_social_g4_units.dart|지역 문제는 주민들이 함께 겪는 불편함이다.|n=2|c=0|O / X
+elem_social_g4_units.dart|보건소는 지역의 도로를 만드는 곳이다.|n=2|c=1|O / X
+elem_social_g4_units.dart|지역 문제를 해결할 때는 원인을 찾지 않아도 된다.|n=2|c=1|O / X
+elem_social_g4_units.dart|공공기관은 주민이 낸 세금으로 운영된다.|n=2|c=0|O / X
+elem_social_g4_units.dart|정해진 결정은 나와 생각이 다르면 따르지 않아도 된다.|n=2|c=1|O / X
+elem_social_g4_units.dart|지역 문제를 해결할 때 다른 의견도 존중해야 한다.|n=2|c=0|O / X
+elem_social_g4_units.dart|불을 끄고 응급 구조를 하는 공공기관은?|n=4|c=0|소방서 / 보건소 / 도서관 / 우체국
+elem_social_g4_units.dart|예방 접종과 건강 상담을 하는 공공기관은?|n=4|c=1|경찰서 / 보건소 / 소방서 / 시청
+elem_social_g4_units.dart|안전과 질서를 지키는 공공기관은?|n=4|c=2|보건소 / 도서관 / 경찰서 / 행정 복지 센터
+elem_social_g4_units.dart|공공기관에 대한 설명으로 알맞은 것은?|n=4|c=3|개인이 돈을 벌려고 세웠다. / 몇 사람만 쓸 수 있다. / 주민과 관계가 없다. / 주민 모두를 위해 나라나 지역이 세웠다.
+elem_social_g4_units.dart|주민 참여 방법으로 알맞지 않은 것은?|n=4|c=1|주민 회의 / 모르는 척 지나치기 / 서명 운동 / 누리집에 의견 올리기
+elem_social_g4_units.dart|지역 문제를 해결하는 차례로 알맞은 것은?|n=4|c=3|실천 → 문제 확인 → 원인 찾기 / 방법 의논 → 실천 → 문제 잊기 / 원인 무시 → 결정 → 문제 확인 / 문제 확인 → 원인 찾기 → 방법 의논 → 실천
+elem_social_g4_units.dart|지역의 중요한 일을 주민이 직접 투표로 정하는 것은?|n=4|c=0|주민 투표 / 서명 운동 / 공청회 / 봉사 활동
+elem_social_g4_units.dart|지역 문제의 예로 알맞은 것은?|n=4|c=2|내 연필이 부러짐 / 친구의 생일 / 어두운 골목길 / 오늘의 받아쓰기
+elem_social_g4_units.dart|지역 살림을 맡아 도로와 공원을 관리하는 공공기관은?|n=4|c=2|소방서 / 보건소 / 시청 / 경찰서
+elem_social_g4_units.dart|주민 회의에서 지켜야 할 태도는?|n=4|c=0|다른 사람의 의견을 끝까지 듣는다. / 다른 사람의 말을 끊는다. / 내 의견만 고집한다. / 회의 중에 떠난다.
+elem_social_g4_units.dart|공공기관의 운영에 쓰이는 돈은?|n=4|c=3|한 사람의 용돈 / 가게의 물건값 / 놀이공원 입장료 / 주민이 낸 세금
+elem_social_g4_units.dart|지역 문제를 찾는 방법으로 알맞은 것은?|n=4|c=1|상상으로 지어낸다. / 주민의 이야기를 듣는다. / 다른 나라 문제를 베낀다. / 아무것도 살피지 않는다.
+elem_social_g4_units.dart|다수결로 정할 때 주의할 점은?|n=4|c=3|많은 쪽만 말한다. / 결과를 따르지 않는다. / 투표를 여러 번 몰래 한다. / 적은 쪽의 의견도 존중한다.
+elem_social_g4_units.dart|행정 복지 센터에서 할 수 있는 일은?|n=4|c=2|불 끄기 / 범인 잡기 / 주민 등록 서류 떼기 / 예방 접종
+elem_social_g4_units.dart|놀이터가 어두운 문제를 해결하는 방법으로 알맞은 것은?|n=4|c=1|놀이터를 아무도 안 쓰게 한다. / 가로등을 달아 달라고 의견을 낸다. / 그대로 둔다. / 밤에 더 많이 놀러 간다.
+elem_social_g4_units.dart|서명 운동에 대한 설명으로 알맞은 것은?|n=4|c=0|같은 뜻을 가진 사람들이 이름을 적어 의견을 모은다. / 공공기관을 없앤다. / 혼자 몰래 결정한다. / 물건을 사고판다.
+elem_social_g4_units.dart|촌락에는 농촌, 어촌, 산지촌이 있다.|n=2|c=0|O / X
+elem_social_g4_units.dart|산지촌 사람들은 주로 고기잡이를 한다.|n=2|c=1|O / X
+elem_social_g4_units.dart|도시에는 높은 건물이 하나도 없다.|n=2|c=1|O / X
+elem_social_g4_units.dart|도시는 사람이 많이 모여 사는 곳이다.|n=2|c=0|O / X
+elem_social_g4_units.dart|촌락과 도시는 서로 도울 일이 전혀 없다.|n=2|c=1|O / X
+elem_social_g4_units.dart|어촌에서는 고기잡이와 양식을 한다.|n=2|c=0|O / X
+elem_social_g4_units.dart|도시에서는 교통 혼잡 문제가 생기기도 한다.|n=2|c=0|O / X
+elem_social_g4_units.dart|도시에서는 주택이 늘 남아돈다.|n=2|c=1|O / X
+elem_social_g4_units.dart|촌락에서는 일손이 부족한 문제가 있다.|n=2|c=0|O / X
+elem_social_g4_units.dart|촌락에는 젊은 사람이 너무 많아 문제이다.|n=2|c=1|O / X
+elem_social_g4_units.dart|농산물 직거래 장터는 촌락과 도시의 교류이다.|n=2|c=0|O / X
+elem_social_g4_units.dart|교류는 혼자서 모든 것을 해결하는 것이다.|n=2|c=1|O / X
+elem_social_g4_units.dart|농촌 체험 학습은 도시 사람이 참여할 수 없다.|n=2|c=1|O / X
+elem_social_g4_units.dart|도시에는 큰 병원과 문화 시설이 많다.|n=2|c=0|O / X
+elem_social_g4_units.dart|도시의 교통 혼잡은 대중교통을 줄이면 해결된다.|n=2|c=1|O / X
+elem_social_g4_units.dart|자매결연을 맺은 지역은 특산물을 나누기도 한다.|n=2|c=0|O / X
+elem_social_g4_units.dart|바다를 이용해 고기잡이와 양식을 하는 촌락은?|n=4|c=0|어촌 / 농촌 / 산지촌 / 도시
+elem_social_g4_units.dart|버섯을 기르고 약초를 캐는 촌락은?|n=4|c=1|어촌 / 산지촌 / 농촌 / 도시
+elem_social_g4_units.dart|도시의 특징으로 알맞은 것은?|n=4|c=2|집이 띄엄띄엄 있다. / 논밭이 대부분이다. / 교통이 발달하고 높은 건물이 많다. / 사람이 아주 적다.
+elem_social_g4_units.dart|촌락의 문제로 알맞은 것은?|n=4|c=3|교통 혼잡 / 주택 부족 / 높은 건물 그림자 / 일손 부족
+elem_social_g4_units.dart|도시의 문제로 알맞은 것은?|n=4|c=1|일손 부족 / 교통 혼잡 / 빈집 증가 / 학교 학생 감소
+elem_social_g4_units.dart|촌락과 도시의 교류로 알맞은 것은?|n=4|c=3|혼자 농사짓기 / 도시끼리만 만나기 / 물건 숨기기 / 농산물 직거래 장터
+elem_social_g4_units.dart|교류에 대한 설명으로 알맞은 것은?|n=4|c=0|지역끼리 사람, 물건, 정보를 주고받는 것이다. / 한 지역만 발전하는 것이다. / 다른 지역과 다투는 것이다. / 아무것도 나누지 않는 것이다.
+elem_social_g4_units.dart|촌락의 일손 부족 문제를 해결하는 방법은?|n=4|c=2|농사를 모두 그만둔다. / 논을 버려 둔다. / 농사 기계를 함께 쓴다. / 도시로 모두 떠난다.
+elem_social_g4_units.dart|도시 사람이 촌락에서 얻는 것은?|n=4|c=2|지하철 / 백화점 / 싱싱한 농수산물 / 높은 건물
+elem_social_g4_units.dart|촌락 사람이 도시에서 이용하는 것은?|n=4|c=0|큰 병원 / 갯벌 / 산나물 / 논
+elem_social_g4_units.dart|자매결연에 대한 설명으로 알맞은 것은?|n=4|c=3|두 지역이 경쟁만 한다. / 한 지역이 다른 지역을 없앤다. / 물건을 빼앗는다. / 두 지역이 가까운 사이를 맺고 서로 돕는다.
+elem_social_g4_units.dart|농촌에서 주로 하는 일은?|n=4|c=1|고기잡이 / 벼농사 / 김 양식 / 회사 일
+elem_social_g4_units.dart|도시의 교통 혼잡을 줄이는 방법은?|n=4|c=3|모두 자가용을 탄다. / 도로를 막는다. / 신호등을 없앤다. / 대중교통을 이용한다.
+elem_social_g4_units.dart|촌락에 노인 인구가 많은 까닭으로 알맞은 것은?|n=4|c=2|아기가 너무 많이 태어났다. / 도시보다 사람이 더 많다. / 젊은 사람이 일자리를 찾아 도시로 떠났다. / 학교가 많이 생겼다.
+elem_social_g4_units.dart|농촌 체험 학습의 좋은 점은?|n=4|c=1|농촌의 일손이 더 줄어든다. / 도시 어린이가 농사일을 직접 경험한다. / 도시 사람과 다툰다. / 농산물이 사라진다.
+elem_social_g4_units.dart|촌락과 도시의 관계로 알맞은 것은?|n=4|c=0|서로 필요한 것을 주고받으며 함께 발전한다. / 서로 아무 관계가 없다. / 도시만 촌락을 돕는다. / 촌락만 도시를 돕는다.
+elem_social_g4_units.dart|생산은 물건을 만들거나 서비스를 제공하는 일이다.|n=2|c=0|O / X
+elem_social_g4_units.dart|생산은 가게에서 물건을 사는 일이다.|n=2|c=1|O / X
+elem_social_g4_units.dart|돈만 있으면 갖고 싶은 것을 모두 가질 수 있다.|n=2|c=1|O / X
+elem_social_g4_units.dart|소비는 물건이나 서비스를 사서 쓰는 일이다.|n=2|c=0|O / X
+elem_social_g4_units.dart|물건을 살 때는 아무 기준 없이 고르는 것이 가장 좋다.|n=2|c=1|O / X
+elem_social_g4_units.dart|원하는 것에 비해 자원이 부족한 것을 희소성이라고 한다.|n=2|c=0|O / X
+elem_social_g4_units.dart|용돈 기입장을 쓰면 돈을 어디에 썼는지 알 수 있다.|n=2|c=0|O / X
+elem_social_g4_units.dart|시장은 전통 시장 한 가지 모습뿐이다.|n=2|c=1|O / X
+elem_social_g4_units.dart|시장은 물건이나 서비스를 사고파는 곳이다.|n=2|c=0|O / X
+elem_social_g4_units.dart|모든 지역은 필요한 물건을 혼자 다 만들 수 있다.|n=2|c=1|O / X
+elem_social_g4_units.dart|현명한 선택을 하려면 기준을 세워 비교한다.|n=2|c=0|O / X
+elem_social_g4_units.dart|서비스는 눈에 보이지 않아서 생산이 아니다.|n=2|c=1|O / X
+elem_social_g4_units.dart|오늘날에는 물건과 물건만 바꾸어 교환한다.|n=2|c=1|O / X
+elem_social_g4_units.dart|지역마다 잘 만드는 물건이 다를 수 있다.|n=2|c=0|O / X
+elem_social_g4_units.dart|갖고 싶은 것은 언제나 꼭 필요한 것과 같다.|n=2|c=1|O / X
+elem_social_g4_units.dart|미용사가 머리를 잘라 주는 것도 생산 활동이다.|n=2|c=0|O / X
+elem_social_g4_units.dart|생산 활동은?|n=4|c=0|농부가 사과를 기른다. / 가게에서 빵을 산다. / 용돈으로 공책을 산다. / 마트에서 장을 본다.
+elem_social_g4_units.dart|소비 활동은?|n=4|c=1|공장에서 옷을 만든다. / 서점에서 책을 산다. / 어부가 고기를 잡는다. / 목수가 의자를 만든다.
+elem_social_g4_units.dart|원하는 것에 비해 돈과 자원이 부족한 것은?|n=4|c=2|생산 / 교류 / 희소성 / 저축
+elem_social_g4_units.dart|현명한 선택 방법으로 알맞은 것은?|n=4|c=3|가장 먼저 보이는 것을 산다. / 친구가 산 것을 무조건 따라 산다. / 광고만 보고 바로 산다. / 가격과 품질을 비교해 고른다.
+elem_social_g4_units.dart|서비스를 생산하는 사람은?|n=4|c=1|사과를 사는 손님 / 머리를 잘라 주는 미용사 / 과자를 먹는 어린이 / 옷을 고르는 손님
+elem_social_g4_units.dart|시장에 대한 설명으로 알맞은 것은?|n=4|c=3|물건을 만들기만 하는 곳이다. / 돈을 쓸 수 없는 곳이다. / 옛날에만 있었다. / 물건이나 서비스를 사고파는 곳이다.
+elem_social_g4_units.dart|용돈 기입장을 쓰면 좋은 점은?|n=4|c=0|돈을 어디에 썼는지 알 수 있다. / 용돈이 저절로 늘어난다. / 물건값이 내려간다. / 돈을 쓸 수 없게 된다.
+elem_social_g4_units.dart|지역끼리 물건을 주고받는 까닭은?|n=4|c=2|모든 지역이 똑같기 때문이다. / 물건을 버리기 위해서이다. / 지역마다 잘 만드는 것이 다르기 때문이다. / 교통이 없기 때문이다.
+elem_social_g4_units.dart|꼭 필요한 것에 해당하는 것은?|n=4|c=2|이미 많은 스티커 / 똑같은 인형 하나 더 / 다 쓴 공책 대신 쓸 새 공책 / 유행하는 장난감
+elem_social_g4_units.dart|온라인 쇼핑몰의 특징으로 알맞은 것은?|n=4|c=0|집에서 물건을 고르고 살 수 있다. / 직접 가야만 살 수 있다. / 물건을 볼 수 없다. / 돈 없이 산다.
+elem_social_g4_units.dart|옛날의 교환 방법은?|n=4|c=3|휴대 전화로 결제했다. / 온라인 쇼핑을 했다. / 카드로 계산했다. / 물건과 물건을 바꾸었다.
+elem_social_g4_units.dart|물건을 살 때 세울 수 있는 기준이 아닌 것은?|n=4|c=1|가격 / 물건 이름의 글자 수 / 품질 / 쓰임새
+elem_social_g4_units.dart|바닷가 지역에서 다른 지역으로 많이 보내는 것은?|n=4|c=3|산나물 / 버섯 / 약초 / 수산물
+elem_social_g4_units.dart|희소성 때문에 생기는 일은?|n=4|c=2|모든 것을 다 가질 수 있다. / 돈이 필요 없다. / 무엇을 살지 선택해야 한다. / 생산이 멈춘다.
+elem_social_g4_units.dart|전통 시장에서 볼 수 있는 모습은?|n=4|c=1|모든 물건이 화면에만 있다. / 가게마다 상인과 손님이 값을 이야기한다. / 물건을 파는 사람이 없다. / 돈 대신 숙제를 낸다.
+elem_social_g4_units.dart|용돈 5천 원으로 계획을 세울 때 가장 알맞은 방법은?|n=4|c=0|필요한 것을 먼저 사고 남은 돈을 저축한다. / 갖고 싶은 것을 먼저 다 산다. / 계획 없이 바로 쓴다. / 친구에게 모두 빌려준다.
+elem_social_g4_units.dart|저출산은 태어나는 아기가 줄어드는 현상이다.|n=2|c=0|O / X
+elem_social_g4_units.dart|저출산은 노인 인구가 늘어나는 현상이다.|n=2|c=1|O / X
+elem_social_g4_units.dart|정보화로 생긴 문제는 하나도 없다.|n=2|c=1|O / X
+elem_social_g4_units.dart|고령화는 노인 인구의 비율이 늘어나는 현상이다.|n=2|c=0|O / X
+elem_social_g4_units.dart|세계화로 다른 나라와 교류가 줄어들었다.|n=2|c=1|O / X
+elem_social_g4_units.dart|정보화로 언제 어디서나 정보를 찾을 수 있다.|n=2|c=0|O / X
+elem_social_g4_units.dart|세계화로 다른 나라의 물건과 문화를 쉽게 접할 수 있다.|n=2|c=0|O / X
+elem_social_g4_units.dart|나와 다른 문화는 틀린 문화이다.|n=2|c=1|O / X
+elem_social_g4_units.dart|문화는 사람들이 함께 살아가며 만든 생활 방식이다.|n=2|c=0|O / X
+elem_social_g4_units.dart|다른 나라 말투를 흉내 내며 놀리는 것은 괜찮다.|n=2|c=1|O / X
+elem_social_g4_units.dart|다른 문화를 존중하는 태도가 필요하다.|n=2|c=0|O / X
+elem_social_g4_units.dart|편견은 모든 사람을 공평하게 보는 생각이다.|n=2|c=1|O / X
+elem_social_g4_units.dart|우리 사회에는 한 가지 문화만 있다.|n=2|c=1|O / X
+elem_social_g4_units.dart|개인 정보를 함부로 알려 주면 위험할 수 있다.|n=2|c=0|O / X
+elem_social_g4_units.dart|고령화 사회에서는 노인을 위한 노력이 필요하지 않다.|n=2|c=1|O / X
+elem_social_g4_units.dart|다문화 축제에서 여러 나라의 문화를 함께 즐길 수 있다.|n=2|c=0|O / X
+elem_social_g4_units.dart|태어나는 아기가 줄어드는 현상은?|n=4|c=0|저출산 / 고령화 / 정보화 / 세계화
+elem_social_g4_units.dart|노인 인구의 비율이 늘어나는 현상은?|n=4|c=1|저출산 / 고령화 / 정보화 / 도시화
+elem_social_g4_units.dart|정보화 사회의 모습으로 알맞은 것은?|n=4|c=2|봉수로 소식을 전한다. / 파발로 편지를 보낸다. / 휴대 전화로 기차표를 예매한다. / 등잔으로 밤을 밝힌다.
+elem_social_g4_units.dart|세계화의 모습으로 알맞은 것은?|n=4|c=3|이웃 마을에도 갈 수 없다. / 다른 나라 소식을 전혀 모른다. / 우리 문화만 즐긴다. / 다른 나라에서 온 과일을 마트에서 산다.
+elem_social_g4_units.dart|다른 문화를 대하는 바른 태도는?|n=4|c=1|다른 문화를 놀린다. / 다름을 인정하고 존중한다. / 다른 문화를 무시한다. / 모두 우리 것과 같아야 한다고 한다.
+elem_social_g4_units.dart|정보화로 생긴 문제는?|n=4|c=3|봉수 연기 / 가마 부족 / 나룻배 고장 / 개인 정보 유출
+elem_social_g4_units.dart|문화에 대한 설명으로 알맞은 것은?|n=4|c=0|사람들이 함께 살아가며 만든 생활 방식이다. / 한 사람의 습관만을 말한다. / 옛날에만 있었다. / 모든 나라가 똑같다.
+elem_social_g4_units.dart|고령화에 대응하는 노력으로 알맞은 것은?|n=4|c=2|노인 복지관을 없앤다. / 노인의 의견을 듣지 않는다. / 노인 일자리를 만든다. / 병원을 줄인다.
+elem_social_g4_units.dart|저출산에 대응하는 노력으로 알맞은 것은?|n=4|c=2|어린이집을 줄인다. / 놀이터를 없앤다. / 아이 돌봄 지원을 늘린다. / 육아 휴직을 막는다.
+elem_social_g4_units.dart|편견에 대한 설명으로 알맞은 것은?|n=4|c=0|한쪽으로 치우친 생각이다. / 공평한 생각이다. / 새로운 발명품이다. / 문화유산이다.
+elem_social_g4_units.dart|다문화 친구와 어울리는 방법으로 알맞은 것은?|n=4|c=3|끼워 주지 않는다. / 말투를 흉내 낸다. / 모르는 척한다. / 궁금한 점을 정중하게 물어보고 함께 논다.
+elem_social_g4_units.dart|정보 통신 기기를 바르게 쓰는 방법은?|n=4|c=1|모르는 사람에게 주소를 알려 준다. / 비밀번호를 남에게 알려 주지 않는다. / 밤새 게임을 한다. / 남의 사진을 함부로 올린다.
+elem_social_g4_units.dart|세계화가 가능해진 까닭으로 알맞은 것은?|n=4|c=3|교통이 사라졌다. / 통신이 끊겼다. / 다른 나라와 다투었다. / 교통과 통신이 발달했다.
+elem_social_g4_units.dart|차별의 예로 알맞은 것은?|n=4|c=2|친구에게 인사를 건넨다. / 친구의 나라 음식을 맛본다. / 생김새가 다르다고 놀이에 끼워 주지 않는다. / 모둠 활동을 함께한다.
+elem_social_g4_units.dart|학생 수가 줄어든 까닭과 관계있는 사회 변화는?|n=4|c=1|세계화 / 저출산 / 정보화 / 도시의 교통 혼잡
+elem_social_g4_units.dart|다양한 문화가 함께 있을 때 좋은 점은?|n=4|c=0|여러 생각과 생활 방식을 배울 수 있다. / 서로 다투게 된다. / 한 문화만 남는다. / 새로운 것을 배울 수 없다.
+elem_social_g5_units.dart|우리나라는 아시아 대륙의 동쪽에 있다.|n=2|c=0|O / X
+elem_social_g5_units.dart|우리나라는 남반구에 있다.|n=2|c=1|O / X
+elem_social_g5_units.dart|영해는 나라의 하늘을 가리킨다.|n=2|c=1|O / X
+elem_social_g5_units.dart|우리나라는 삼면이 바다로 둘러싸인 반도이다.|n=2|c=0|O / X
+elem_social_g5_units.dart|우리나라는 동쪽이 낮고 서쪽이 높다.|n=2|c=1|O / X
+elem_social_g5_units.dart|영공은 영토와 영해 위의 하늘이다.|n=2|c=0|O / X
+elem_social_g5_units.dart|독도는 우리 영토의 가장 동쪽 끝에 있다.|n=2|c=0|O / X
+elem_social_g5_units.dart|동해안은 섬이 많고 해안선이 복잡하다.|n=2|c=1|O / X
+elem_social_g5_units.dart|우리나라는 국토의 대부분이 산지이다.|n=2|c=0|O / X
+elem_social_g5_units.dart|우리나라는 사계절의 구분이 거의 없다.|n=2|c=1|O / X
+elem_social_g5_units.dart|우리나라의 큰 강은 대부분 서해와 남해로 흐른다.|n=2|c=0|O / X
+elem_social_g5_units.dart|우리나라에서 가장 큰 섬은 울릉도이다.|n=2|c=1|O / X
+elem_social_g5_units.dart|봄에는 비가 많아 홍수가 가장 자주 난다.|n=2|c=1|O / X
+elem_social_g5_units.dart|우리나라는 여름에 비가 많이 내린다.|n=2|c=0|O / X
+elem_social_g5_units.dart|서해안에는 갯벌이 거의 없다.|n=2|c=1|O / X
+elem_social_g5_units.dart|겨울에는 북서쪽에서 차고 건조한 바람이 분다.|n=2|c=0|O / X
+elem_social_g5_units.dart|우리나라가 속한 대륙은?|n=4|c=0|아시아 / 유럽 / 아프리카 / 남아메리카
+elem_social_g5_units.dart|한 나라의 땅을 가리키는 말은?|n=4|c=1|영해 / 영토 / 영공 / 대양
+elem_social_g5_units.dart|영토와 영해 위의 하늘을 가리키는 말은?|n=4|c=2|대륙 / 해안 / 영공 / 반도
+elem_social_g5_units.dart|우리 영토의 가장 동쪽 끝에 있는 섬은?|n=4|c=3|제주도 / 마라도 / 강화도 / 독도
+elem_social_g5_units.dart|우리 영토의 가장 남쪽 끝에 있는 섬은?|n=4|c=1|독도 / 마라도 / 울릉도 / 백령도
+elem_social_g5_units.dart|위도와 경도를 쓰면 좋은 점은?|n=4|c=3|산의 높이를 잴 수 있다. / 내일 날씨를 미리 알 수 있다. / 바다의 깊이를 알 수 있다. / 지구 위의 위치를 정확하게 나타낼 수 있다.
+elem_social_g5_units.dart|우리나라 땅 모양의 특징으로 알맞은 것은?|n=4|c=0|동쪽이 높고 서쪽이 낮다. / 서쪽이 높고 동쪽이 낮다. / 국토의 대부분이 평야이다. / 산이 거의 없다.
+elem_social_g5_units.dart|해안선이 복잡하고 섬이 가장 많은 바다는?|n=4|c=2|동해 / 서해 / 남해 / 북극해
+elem_social_g5_units.dart|밀물과 썰물 때 드러나는 넓은 갯벌이 발달한 곳은?|n=4|c=2|동해안 / 높은 산지 / 서해안 / 큰 호수
+elem_social_g5_units.dart|우리나라에서 비가 가장 많이 내리는 계절은?|n=4|c=0|여름 / 봄 / 가을 / 겨울
+elem_social_g5_units.dart|여름에 비가 오랫동안 계속 내리는 때는?|n=4|c=3|황사 / 가뭄 / 한파 / 장마
+elem_social_g5_units.dart|봄철에 사막 쪽에서 바람을 타고 날아오는 흙먼지는?|n=4|c=1|장마 / 황사 / 태풍 / 폭설
+elem_social_g5_units.dart|강한 바람과 많은 비를 몰고 여름과 가을에 찾아오는 자연재해는?|n=4|c=3|황사 / 가뭄 / 한파 / 태풍
+elem_social_g5_units.dart|비가 많을 때 물을 모아 두었다가 가물 때 쓰게 하는 시설은?|n=4|c=2|등대 / 터널 / 댐 / 육교
+elem_social_g5_units.dart|우리나라 겨울 날씨에 대한 설명으로 알맞은 것은?|n=4|c=1|덥고 습한 날이 많다. / 춥고 건조한 날이 많다. / 비가 가장 많이 내린다. / 태풍이 자주 찾아온다.
+elem_social_g5_units.dart|자연재해에 대비하는 행동으로 알맞은 것은?|n=4|c=0|태풍 소식이 있으면 창문을 단단히 고정한다. / 큰비가 올 때 하천 가까이 놀러 간다. / 건조한 봄에 산에서 불을 피운다. / 일기 예보를 전혀 보지 않는다.
+elem_social_g5_units.dart|우리나라 인구는 수도권에 많이 모여 산다.|n=2|c=0|O / X
+elem_social_g5_units.dart|우리나라 인구는 모든 지역에 고르게 퍼져 산다.|n=2|c=1|O / X
+elem_social_g5_units.dart|높은 산지가 많은 지역에 사람이 가장 많이 산다.|n=2|c=1|O / X
+elem_social_g5_units.dart|1960년대 이후 많은 사람이 일자리를 찾아 도시로 옮겨 갔다.|n=2|c=0|O / X
+elem_social_g5_units.dart|1960년대에 우리나라는 반도체를 가장 많이 수출했다.|n=2|c=1|O / X
+elem_social_g5_units.dart|1960년대에는 옷감과 가발 같은 경공업 제품을 많이 수출했다.|n=2|c=0|O / X
+elem_social_g5_units.dart|1970년대에는 철강과 배를 만드는 중화학 공업이 발달했다.|n=2|c=0|O / X
+elem_social_g5_units.dart|공업이 발달하면서 도시 인구는 점점 줄어들었다.|n=2|c=1|O / X
+elem_social_g5_units.dart|반도체는 오늘날 우리나라의 대표적인 첨단 산업 제품이다.|n=2|c=0|O / X
+elem_social_g5_units.dart|고속 철도는 1970년에 처음 달리기 시작했다.|n=2|c=1|O / X
+elem_social_g5_units.dart|경부 고속 국도는 1970년에 개통되었다.|n=2|c=0|O / X
+elem_social_g5_units.dart|수도권에 사람이 몰리면 교통 혼잡 문제가 사라진다.|n=2|c=1|O / X
+elem_social_g5_units.dart|서비스 산업은 물건을 만드는 산업만을 가리킨다.|n=2|c=1|O / X
+elem_social_g5_units.dart|교통이 발달하면 지역 사이를 오가는 시간이 줄어든다.|n=2|c=0|O / X
+elem_social_g5_units.dart|지역 균형 발전은 한 지역에만 시설을 모으는 것이다.|n=2|c=1|O / X
+elem_social_g5_units.dart|세종특별자치시에는 여러 정부 기관이 모여 있다.|n=2|c=0|O / X
+elem_social_g5_units.dart|서울, 인천, 경기도를 함께 부르는 말은?|n=4|c=0|수도권 / 영동 지방 / 호남 지방 / 영남 지방
+elem_social_g5_units.dart|1960년대 이후 촌락에서 도시로 사람이 많이 옮겨 간 까닭은?|n=4|c=1|도시의 공장이 사라졌다. / 도시에 일자리가 많아졌다. / 촌락에 큰 회사가 늘었다. / 도시의 집값이 아주 쌌다.
+elem_social_g5_units.dart|옷감이나 가발처럼 비교적 가벼운 물건을 만드는 공업은?|n=4|c=2|중화학 공업 / 첨단 산업 / 경공업 / 서비스 산업
+elem_social_g5_units.dart|1970년대에 크게 발달한 중화학 공업의 제품이 아닌 것은?|n=4|c=3|철강 / 배 / 석유 화학 제품 / 가발
+elem_social_g5_units.dart|오늘날 우리나라의 대표적인 첨단 산업 제품은?|n=4|c=1|합판 / 반도체 / 옷감 / 짚신
+elem_social_g5_units.dart|관광, 의료, 금융처럼 사람에게 도움을 주는 일을 하는 산업은?|n=4|c=3|경공업 / 중화학 공업 / 농업 / 서비스 산업
+elem_social_g5_units.dart|1970년에 개통되어 서울과 부산을 이은 도로는?|n=4|c=0|경부 고속 국도 / 영동 고속 국도 / 서해안 고속 국도 / 중앙 고속 국도
+elem_social_g5_units.dart|2004년에 처음 달리기 시작한 빠른 교통수단은?|n=4|c=2|증기 기관차 / 노면 전차 / 고속 철도 / 시외버스
+elem_social_g5_units.dart|교통이 발달해서 생긴 변화로 알맞은 것은?|n=4|c=2|지역 사이의 실제 거리가 짧아졌다. / 물건을 옮기기가 더 어려워졌다. / 먼 지역도 하루 만에 다녀올 수 있다. / 다른 지역 사람을 만나기 힘들어졌다.
+elem_social_g5_units.dart|수도권에 인구가 몰려서 생기는 문제로 알맞은 것은?|n=4|c=0|교통 혼잡 / 일손 부족 / 빈집 증가 / 학생 수 감소
+elem_social_g5_units.dart|여러 정부 기관이 옮겨 와 행정 중심 도시가 된 곳은?|n=4|c=3|제주특별자치도 / 울릉군 / 강화군 / 세종특별자치시
+elem_social_g5_units.dart|인구 분포에 대한 설명으로 알맞은 것은?|n=4|c=1|높은 산지에 사람이 가장 많이 산다. / 평야와 대도시에 사람이 많이 산다. / 모든 지역의 인구가 같다. / 바닷가에는 사람이 살지 않는다.
+elem_social_g5_units.dart|지역 균형 발전을 위한 노력으로 알맞은 것은?|n=4|c=3|모든 회사를 서울로 모은다. / 지방의 학교를 모두 없앤다. / 지방으로 가는 교통을 줄인다. / 공공기관을 여러 지역으로 옮긴다.
+elem_social_g5_units.dart|우리나라 산업이 발달한 차례로 알맞은 것은?|n=4|c=2|첨단 산업 → 경공업 → 중화학 공업 / 중화학 공업 → 첨단 산업 → 경공업 / 경공업 → 중화학 공업 → 첨단 산업 / 경공업 → 첨단 산업 → 중화학 공업
+elem_social_g5_units.dart|큰 배가 드나들며 물건을 실어 나르는 곳은?|n=4|c=1|공항 / 항구 / 터미널 / 기차역
+elem_social_g5_units.dart|공장이 많이 모여 있는 지역을 부르는 말은?|n=4|c=0|공업 지역 / 농업 지역 / 관광 지역 / 주거 지역
+elem_social_g5_units.dart|인권은 사람이라면 누구나 태어날 때부터 가진다.|n=2|c=0|O / X
+elem_social_g5_units.dart|인권은 어른에게만 주어지는 권리이다.|n=2|c=1|O / X
+elem_social_g5_units.dart|피부색이 다르면 차별해도 괜찮다.|n=2|c=1|O / X
+elem_social_g5_units.dart|세계 인권 선언은 1948년에 발표되었다.|n=2|c=0|O / X
+elem_social_g5_units.dart|다른 법이 헌법보다 더 높은 법이다.|n=2|c=1|O / X
+elem_social_g5_units.dart|방정환은 어린이를 존중하자며 어린이날을 만드는 데 앞장섰다.|n=2|c=0|O / X
+elem_social_g5_units.dart|헌법은 우리나라에서 가장 높은 법이다.|n=2|c=0|O / X
+elem_social_g5_units.dart|국민은 권리만 있고 의무는 없다.|n=2|c=1|O / X
+elem_social_g5_units.dart|선거에 참여할 권리는 참정권이다.|n=2|c=0|O / X
+elem_social_g5_units.dart|교육을 받을 권리는 참정권이다.|n=2|c=1|O / X
+elem_social_g5_units.dart|세금을 내는 것은 국민의 의무이다.|n=2|c=0|O / X
+elem_social_g5_units.dart|법은 힘이 센 사람만 보호한다.|n=2|c=1|O / X
+elem_social_g5_units.dart|어린이 보호 구역의 속도 제한은 어른의 편리를 위해 만들었다.|n=2|c=1|O / X
+elem_social_g5_units.dart|법은 다툼을 공정하게 해결하는 데 도움을 준다.|n=2|c=0|O / X
+elem_social_g5_units.dart|국가 인권 위원회는 조선 시대에 만들어졌다.|n=2|c=1|O / X
+elem_social_g5_units.dart|신문고는 억울한 백성이 북을 쳐서 알리게 한 제도였다.|n=2|c=0|O / X
+elem_social_g5_units.dart|사람이라면 누구나 태어날 때부터 가지는 기본적인 권리는?|n=4|c=0|인권 / 재산 / 특권 / 명예
+elem_social_g5_units.dart|1948년 국제 연합이 발표한, 모든 사람의 인권을 지키자는 약속은?|n=4|c=1|독립 선언서 / 세계 인권 선언 / 훈민정음 / 정전 협정
+elem_social_g5_units.dart|어린이날을 만드는 데 앞장선 사람은?|n=4|c=2|세종 대왕 / 이순신 / 방정환 / 김정호
+elem_social_g5_units.dart|나라의 기본 원칙과 국민의 권리와 의무를 담은 가장 높은 법은?|n=4|c=3|조례 / 학급 규칙 / 교칙 / 헌법
+elem_social_g5_units.dart|원하는 종교를 믿을 수 있는 권리는?|n=4|c=1|평등권 / 자유권 / 참정권 / 청구권
+elem_social_g5_units.dart|성별이나 나이 때문에 차별받지 않을 권리는?|n=4|c=3|자유권 / 사회권 / 청구권 / 평등권
+elem_social_g5_units.dart|헌법에 나오는 국민의 의무가 아닌 것은?|n=4|c=0|여행의 의무 / 국방의 의무 / 납세의 의무 / 교육의 의무
+elem_social_g5_units.dart|인권을 존중하는 행동으로 알맞은 것은?|n=4|c=2|친구의 외모를 놀린다. / 친구의 일기장을 몰래 본다. / 장애가 있는 친구도 함께 놀이에 참여하게 한다. / 다른 나라에서 온 친구를 따돌린다.
+elem_social_g5_units.dart|법의 역할로 알맞지 않은 것은?|n=4|c=2|사회 질서를 지킨다. / 사람들의 권리를 보호한다. / 힘센 사람의 뜻대로 정한다. / 다툼을 공정하게 해결한다.
+elem_social_g5_units.dart|헌법 첫 조항에 나오는 내용은?|n=4|c=0|대한민국은 민주 공화국이다. / 대한민국은 왕이 다스린다. / 대한민국에는 법이 없다. / 대한민국은 다른 나라가 다스린다.
+elem_social_g5_units.dart|인권을 침해당했을 때 도움을 요청할 수 있는 국가 기관은?|n=4|c=3|소방서 / 우체국 / 기상청 / 국가 인권 위원회
+elem_social_g5_units.dart|법을 지키지 않을 때 생길 수 있는 일로 알맞은 것은?|n=4|c=1|모두가 더 안전해진다. / 다른 사람이 피해를 입을 수 있다. / 다툼이 저절로 사라진다. / 사회 질서가 더 좋아진다.
+elem_social_g5_units.dart|교육을 받을 권리처럼 인간다운 생활을 보장받을 권리는?|n=4|c=3|자유권 / 평등권 / 참정권 / 사회권
+elem_social_g5_units.dart|억울한 일이 있을 때 재판을 해 달라고 요구할 수 있는 권리는?|n=4|c=2|참정권 / 자유권 / 청구권 / 평등권
+elem_social_g5_units.dart|조선 시대에 억울한 백성이 북을 쳐서 알리게 한 제도는?|n=4|c=1|측우기 / 신문고 / 해시계 / 봉수
+elem_social_g5_units.dart|다른 사람의 개인 정보를 지키는 행동으로 알맞은 것은?|n=4|c=0|친구의 사진을 허락 없이 올리지 않는다. / 친구 전화번호를 아무에게나 알려 준다. / 친구의 비밀번호를 몰래 알아낸다. / 남의 사진을 마음대로 퍼뜨린다.
+elem_social_g5_units.dart|고조선은 우리 역사에서 처음 세워진 나라이다.|n=2|c=0|O / X
+elem_social_g5_units.dart|고조선은 고려를 세운 왕건이 세웠다.|n=2|c=1|O / X
+elem_social_g5_units.dart|삼국은 고구려, 백제, 발해를 가리킨다.|n=2|c=1|O / X
+elem_social_g5_units.dart|고인돌은 고조선 시기의 문화를 보여 주는 무덤이다.|n=2|c=0|O / X
+elem_social_g5_units.dart|백제가 삼국을 통일했다.|n=2|c=1|O / X
+elem_social_g5_units.dart|백제는 4세기 근초고왕 때 크게 발전했다.|n=2|c=0|O / X
+elem_social_g5_units.dart|광개토 대왕은 고구려의 영토를 크게 넓혔다.|n=2|c=0|O / X
+elem_social_g5_units.dart|발해는 장보고가 세운 나라이다.|n=2|c=1|O / X
+elem_social_g5_units.dart|신라는 676년에 삼국 통일을 이루었다.|n=2|c=0|O / X
+elem_social_g5_units.dart|한강 유역은 삼국 모두에게 쓸모없는 땅이었다.|n=2|c=1|O / X
+elem_social_g5_units.dart|발해는 고구려를 이어받은 나라이다.|n=2|c=0|O / X
+elem_social_g5_units.dart|고구려는 660년에 삼국 가운데 가장 먼저 멸망했다.|n=2|c=1|O / X
+elem_social_g5_units.dart|불국사와 석굴암은 고려 때 만들어졌다.|n=2|c=1|O / X
+elem_social_g5_units.dart|첨성대는 신라의 문화유산이다.|n=2|c=0|O / X
+elem_social_g5_units.dart|고조선의 여덟 가지 법은 모든 조항이 그대로 전해진다.|n=2|c=1|O / X
+elem_social_g5_units.dart|장보고는 청해진을 세워 바다 무역을 이끌었다.|n=2|c=0|O / X
+elem_social_g5_units.dart|고조선을 세웠다고 전해지는 사람은?|n=4|c=0|단군왕검 / 주몽 / 온조 / 대조영
+elem_social_g5_units.dart|고조선의 문화를 보여 주는 것이 아닌 것은?|n=4|c=1|고인돌 / 금속 활자 / 비파형 동검 / 미송리식 토기
+elem_social_g5_units.dart|고구려를 세운 사람은?|n=4|c=2|온조 / 박혁거세 / 주몽 / 왕건
+elem_social_g5_units.dart|4세기에 삼국 가운데 가장 먼저 전성기를 맞은 나라는?|n=4|c=3|고구려 / 신라 / 발해 / 백제
+elem_social_g5_units.dart|5세기 장수왕 때 도읍을 평양으로 옮긴 나라는?|n=4|c=1|백제 / 고구려 / 신라 / 가야
+elem_social_g5_units.dart|6세기 진흥왕 때 한강 유역을 차지한 나라는?|n=4|c=3|고구려 / 백제 / 고조선 / 신라
+elem_social_g5_units.dart|삼국이 한강 유역을 차지하려고 다툰 까닭은?|n=4|c=0|땅이 기름지고 중국과 교류하기 좋았다. / 사막이 넓어 숨기 좋았다. / 산이 높아 사람이 살 수 없었다. / 바다와 아주 멀리 떨어져 있었다.
+elem_social_g5_units.dart|신라가 삼국을 통일할 때 처음에 손을 잡은 나라는?|n=4|c=2|일본 / 몽골 / 당나라 / 거란
+elem_social_g5_units.dart|삼국 통일 과정의 차례로 알맞은 것은?|n=4|c=2|고구려 멸망 → 백제 멸망 → 당나라 군대 몰아냄 / 당나라 군대 몰아냄 → 백제 멸망 → 고구려 멸망 / 백제 멸망 → 고구려 멸망 → 당나라 군대 몰아냄 / 백제 멸망 → 당나라 군대 몰아냄 → 고구려 멸망
+elem_social_g5_units.dart|698년 대조영이 세운 나라는?|n=4|c=0|발해 / 고려 / 백제 / 고조선
+elem_social_g5_units.dart|바다 동쪽의 번성한 나라라는 뜻으로 발해를 부른 이름은?|n=4|c=3|서라벌 / 계림 / 한성 / 해동성국
+elem_social_g5_units.dart|통일 신라 때 만든 문화유산은?|n=4|c=1|첨성대 / 석굴암 / 팔만대장경 / 경복궁
+elem_social_g5_units.dart|신라 선덕 여왕 때 하늘을 살피려고 세운 것으로 알려진 것은?|n=4|c=3|석굴암 / 다보탑 / 청해진 / 첨성대
+elem_social_g5_units.dart|청해진을 세워 바다 무역을 이끈 사람은?|n=4|c=2|대조영 / 김유신 / 장보고 / 을지문덕
+elem_social_g5_units.dart|고구려의 무덤 벽화로 알 수 있는 것은?|n=4|c=1|고려 사람들의 옷차림을 알 수 있다. / 고구려 사람들의 생활 모습을 알 수 있다. / 조선의 과학 발명을 알 수 있다. / 오늘날의 교통수단을 알 수 있다.
+elem_social_g5_units.dart|삼국이 받아들여 절과 탑을 많이 세운 종교는?|n=4|c=0|불교 / 유교 / 천주교 / 동학
+elem_social_g5_units.dart|왕건은 918년에 고려를 세웠다.|n=2|c=0|O / X
+elem_social_g5_units.dart|고려를 세운 사람은 이성계이다.|n=2|c=1|O / X
+elem_social_g5_units.dart|후삼국은 고구려, 백제, 신라를 가리킨다.|n=2|c=1|O / X
+elem_social_g5_units.dart|고려는 936년에 후삼국을 통일했다.|n=2|c=0|O / X
+elem_social_g5_units.dart|팔만대장경은 종이에 붓으로 쓴 책이다.|n=2|c=1|O / X
+elem_social_g5_units.dart|서희는 거란과 외교 담판을 벌여 강동 6주를 얻었다.|n=2|c=0|O / X
+elem_social_g5_units.dart|강감찬은 귀주에서 거란군을 크게 물리쳤다.|n=2|c=0|O / X
+elem_social_g5_units.dart|직지심체요절은 지금 우리나라 박물관에 보관되어 있다.|n=2|c=1|O / X
+elem_social_g5_units.dart|팔만대장경은 몽골의 침입을 물리치려는 마음을 담아 만들었다.|n=2|c=0|O / X
+elem_social_g5_units.dart|고려청자는 하얀색이 특징인 도자기이다.|n=2|c=1|O / X
+elem_social_g5_units.dart|직지심체요절은 금속 활자로 찍은 책이다.|n=2|c=0|O / X
+elem_social_g5_units.dart|고려는 몽골이 쳐들어오자 바로 항복했다.|n=2|c=1|O / X
+elem_social_g5_units.dart|금속 활자는 책 한 쪽을 한 판에 통째로 새긴 것이다.|n=2|c=1|O / X
+elem_social_g5_units.dart|상감 기법은 고려청자에 무늬를 넣는 방법이다.|n=2|c=0|O / X
+elem_social_g5_units.dart|고려는 다른 나라와 전혀 무역을 하지 않았다.|n=2|c=1|O / X
+elem_social_g5_units.dart|팔만대장경은 합천 해인사에 보관되어 있다.|n=2|c=0|O / X
+elem_social_g5_units.dart|918년에 고려를 세운 사람은?|n=4|c=0|왕건 / 견훤 / 궁예 / 이성계
+elem_social_g5_units.dart|후백제를 세운 사람은?|n=4|c=1|왕건 / 견훤 / 궁예 / 대조영
+elem_social_g5_units.dart|고려가 후삼국을 통일한 해는?|n=4|c=2|676년 / 918년 / 936년 / 1392년
+elem_social_g5_units.dart|말로 담판을 지어 거란에게서 강동 6주를 얻은 사람은?|n=4|c=3|강감찬 / 왕건 / 장보고 / 서희
+elem_social_g5_units.dart|귀주에서 거란군을 크게 무찌른 사람은?|n=4|c=1|서희 / 강감찬 / 을지문덕 / 이순신
+elem_social_g5_units.dart|몽골의 침입에 맞서려고 고려가 도읍을 옮긴 곳은?|n=4|c=3|제주도 / 울릉도 / 거제도 / 강화도
+elem_social_g5_units.dart|부처의 힘으로 몽골을 물리치려고 만든 것은?|n=4|c=0|팔만대장경 / 직지심체요절 / 훈민정음 / 대동여지도
+elem_social_g5_units.dart|팔만대장경을 보관하고 있는 절은?|n=4|c=2|불국사 / 부석사 / 해인사 / 법주사
+elem_social_g5_units.dart|지금 남아 있는 금속 활자 책 가운데 세계에서 가장 오래된 것은?|n=4|c=2|팔만대장경 / 삼국사기 / 직지심체요절 / 동의보감
+elem_social_g5_units.dart|활자의 좋은 점으로 알맞은 것은?|n=4|c=0|글자를 짜 맞추어 여러 가지 책을 찍을 수 있다. / 한 번 쓰면 버려야 한다. / 책을 한 권만 찍을 수 있다. / 틀린 글자를 고칠 수 없다.
+elem_social_g5_units.dart|고려청자의 색깔로 알맞은 것은?|n=4|c=3|흰빛 / 검은빛 / 붉은빛 / 비췻빛
+elem_social_g5_units.dart|표면을 파내고 다른 색 흙을 메워 무늬를 넣는 기법은?|n=4|c=1|단청 기법 / 상감 기법 / 목판 기법 / 탁본 기법
+elem_social_g5_units.dart|고려 때 여러 나라 상인이 드나든 국제 무역항은?|n=4|c=3|청해진 / 부산포 / 제물포 / 벽란도
+elem_social_g5_units.dart|고려라는 나라 이름에 담긴 뜻은?|n=4|c=2|백제를 잇는다는 뜻이다. / 신라를 잇는다는 뜻이다. / 고구려를 잇는다는 뜻이다. / 중국을 따른다는 뜻이다.
+elem_social_g5_units.dart|고려의 문화유산이 아닌 것은?|n=4|c=1|팔만대장경 / 첨성대 / 직지심체요절 / 상감 청자
+elem_social_g5_units.dart|팔만대장경판이 오랫동안 잘 보존된 까닭으로 알맞은 것은?|n=4|c=0|장경판전이 바람이 잘 통하게 지어졌다. / 해마다 새로 만들어 바꾸었다. / 땅속 깊이 묻어 두었다. / 바닷물에 담가 보관했다.
+elem_social_g5_units.dart|이성계는 1392년에 조선을 세웠다.|n=2|c=0|O / X
+elem_social_g5_units.dart|조선은 불교를 바탕으로 나라를 다스렸다.|n=2|c=1|O / X
+elem_social_g5_units.dart|훈민정음은 양반만 배우게 하려고 만들었다.|n=2|c=1|O / X
+elem_social_g5_units.dart|조선은 도읍을 한양으로 옮겼다.|n=2|c=0|O / X
+elem_social_g5_units.dart|앙부일구는 비의 양을 재는 기구이다.|n=2|c=1|O / X
+elem_social_g5_units.dart|세종 대왕은 1443년에 훈민정음을 만들었다.|n=2|c=0|O / X
+elem_social_g5_units.dart|측우기는 비의 양을 재는 기구이다.|n=2|c=0|O / X
+elem_social_g5_units.dart|임진왜란은 청나라가 쳐들어온 전쟁이다.|n=2|c=1|O / X
+elem_social_g5_units.dart|임진왜란 때 이순신은 거북선을 앞세워 싸웠다.|n=2|c=0|O / X
+elem_social_g5_units.dart|병자호란은 1592년에 일어났다.|n=2|c=1|O / X
+elem_social_g5_units.dart|병자호란 때 조선은 남한산성에서 맞서 싸웠다.|n=2|c=0|O / X
+elem_social_g5_units.dart|의병은 나라에서 뽑아 훈련시킨 정규 군인이었다.|n=2|c=1|O / X
+elem_social_g5_units.dart|실학은 백성의 생활과 관계없는 학문이다.|n=2|c=1|O / X
+elem_social_g5_units.dart|정약용은 거중기를 만들어 수원 화성을 쌓는 데 쓰게 했다.|n=2|c=0|O / X
+elem_social_g5_units.dart|경복궁은 고려 때 지은 궁궐이다.|n=2|c=1|O / X
+elem_social_g5_units.dart|김정호는 대동여지도를 만들었다.|n=2|c=0|O / X
+elem_social_g5_units.dart|1392년에 조선을 세운 사람은?|n=4|c=0|이성계 / 왕건 / 세종 대왕 / 견훤
+elem_social_g5_units.dart|조선의 도읍은?|n=4|c=1|개경 / 한양 / 경주 / 평양
+elem_social_g5_units.dart|조선이 나라를 다스리는 바탕으로 삼은 사상은?|n=4|c=2|불교 / 도교 / 유교 / 천주교
+elem_social_g5_units.dart|훈민정음의 뜻으로 알맞은 것은?|n=4|c=3|임금만 쓰는 글자이다. / 중국에서 들여온 글자이다. / 양반만 쓰는 글이다. / 백성을 가르치는 바른 소리이다.
+elem_social_g5_units.dart|세종 대왕이 훈민정음을 널리 알린 해는?|n=4|c=1|1392년 / 1446년 / 1443년 / 1592년
+elem_social_g5_units.dart|해 그림자로 시각을 알려 주는 해시계는?|n=4|c=3|측우기 / 자격루 / 거중기 / 앙부일구
+elem_social_g5_units.dart|저절로 시각을 알려 주는 물시계는?|n=4|c=0|자격루 / 앙부일구 / 측우기 / 혼천의
+elem_social_g5_units.dart|세종 때 여러 과학 기구를 만드는 데 큰 역할을 한 사람은?|n=4|c=2|이순신 / 정약용 / 장영실 / 김정호
+elem_social_g5_units.dart|1592년 일본의 침입으로 일어난 전쟁은?|n=4|c=2|병자호란 / 6·25 전쟁 / 임진왜란 / 귀주 대첩
+elem_social_g5_units.dart|임진왜란 때 바다에서 크게 활약한 장군은?|n=4|c=0|이순신 / 강감찬 / 을지문덕 / 김유신
+elem_social_g5_units.dart|임진왜란 때 나라를 지키려고 스스로 일어난 백성의 군대는?|n=4|c=3|수군 / 화랑 / 삼별초 / 의병
+elem_social_g5_units.dart|병자호란 때 인조가 피란해 맞서 싸운 곳은?|n=4|c=1|수원 화성 / 남한산성 / 경복궁 / 행주산성
+elem_social_g5_units.dart|무거운 돌을 쉽게 들어 올리는 거중기를 만든 실학자는?|n=4|c=3|김정호 / 장영실 / 박지원 / 정약용
+elem_social_g5_units.dart|김정호가 만든 우리나라 지도는?|n=4|c=2|천상열차분야지도 / 직지심체요절 / 대동여지도 / 동의보감
+elem_social_g5_units.dart|실학자들이 중요하게 여긴 것은?|n=4|c=1|양반만을 위한 학문이다. / 백성의 생활에 실제로 도움이 되는 학문이다. / 전쟁을 일으키는 방법이다. / 다른 나라와 교류를 막는 것이다.
+elem_social_g5_units.dart|조선 시대의 일을 차례대로 늘어놓은 것은?|n=4|c=0|조선 건국 → 훈민정음 창제 → 임진왜란 / 임진왜란 → 조선 건국 → 훈민정음 창제 / 훈민정음 창제 → 조선 건국 → 임진왜란 / 조선 건국 → 임진왜란 → 훈민정음 창제
+elem_social_g6_units.dart|조선은 1876년 강화도 조약을 맺고 항구를 열었다.|n=2|c=0|O / X
+elem_social_g6_units.dart|강화도 조약은 조선과 미국이 맺은 조약이다.|n=2|c=1|O / X
+elem_social_g6_units.dart|일본은 1905년에 우리나라를 완전히 빼앗았다.|n=2|c=1|O / X
+elem_social_g6_units.dart|강화도 조약은 조선에 불리한 불평등 조약이었다.|n=2|c=0|O / X
+elem_social_g6_units.dart|3·1 운동은 무기를 들고 싸운 전쟁이었다.|n=2|c=1|O / X
+elem_social_g6_units.dart|1894년에 동학 농민 운동이 일어났다.|n=2|c=0|O / X
+elem_social_g6_units.dart|고종은 1897년에 대한 제국을 세웠다.|n=2|c=0|O / X
+elem_social_g6_units.dart|대한민국 임시 정부는 서울에 세워졌다.|n=2|c=1|O / X
+elem_social_g6_units.dart|3·1 운동은 1919년에 일어났다.|n=2|c=0|O / X
+elem_social_g6_units.dart|유관순은 청산리 대첩을 이끌었다.|n=2|c=1|O / X
+elem_social_g6_units.dart|대한민국 임시 정부는 중국 상하이에 세워졌다.|n=2|c=0|O / X
+elem_social_g6_units.dart|윤봉길은 독립신문을 처음 펴냈다.|n=2|c=1|O / X
+elem_social_g6_units.dart|한국광복군은 조선 시대에 만든 군대이다.|n=2|c=1|O / X
+elem_social_g6_units.dart|김좌진은 청산리에서 일본군을 크게 물리쳤다.|n=2|c=0|O / X
+elem_social_g6_units.dart|일제 강점기에는 우리말을 마음껏 쓸 수 있었다.|n=2|c=1|O / X
+elem_social_g6_units.dart|우리나라는 1945년 8월 15일에 광복을 맞았다.|n=2|c=0|O / X
+elem_social_g6_units.dart|1876년 조선이 일본과 맺고 항구를 연 조약은?|n=4|c=0|강화도 조약 / 을사늑약 / 정전 협정 / 파리 협정
+elem_social_g6_units.dart|1894년 잘못된 정치를 바로잡으려고 농민들이 일어난 사건은?|n=4|c=1|3·1 운동 / 동학 농민 운동 / 4·19 혁명 / 6월 민주 항쟁
+elem_social_g6_units.dart|고종이 1897년에 세운 나라의 이름은?|n=4|c=2|대한민국 / 고려 / 대한 제국 / 발해
+elem_social_g6_units.dart|독립을 지키려는 뜻을 담아 독립문을 세운 단체는?|n=4|c=3|신간회 / 의열단 / 한국광복군 / 독립 협회
+elem_social_g6_units.dart|1905년 일본이 대한 제국의 외교권을 빼앗은 조약은?|n=4|c=1|강화도 조약 / 을사늑약 / 정전 협정 / 파리 협정
+elem_social_g6_units.dart|1909년 하얼빈에서 이토 히로부미를 처단한 사람은?|n=4|c=3|윤봉길 / 김구 / 유관순 / 안중근
+elem_social_g6_units.dart|1919년 3월 1일에 시작되어 전국으로 퍼진 만세 운동은?|n=4|c=0|3·1 운동 / 동학 농민 운동 / 4·19 혁명 / 5·18 민주화 운동
+elem_social_g6_units.dart|3·1 운동을 계기로 1919년 4월 상하이에 세워진 것은?|n=4|c=2|대한 제국 / 조선 총독부 / 대한민국 임시 정부 / 독립 협회
+elem_social_g6_units.dart|천안 아우내 장터에서 만세 운동을 이끈 사람은?|n=4|c=2|안중근 / 김좌진 / 유관순 / 홍범도
+elem_social_g6_units.dart|1920년 청산리 대첩을 이끈 독립군 지도자는?|n=4|c=0|김좌진 / 안중근 / 윤봉길 / 유관순
+elem_social_g6_units.dart|1920년 봉오동 전투에서 일본군을 물리친 독립군 지도자는?|n=4|c=3|윤봉길 / 안중근 / 유관순 / 홍범도
+elem_social_g6_units.dart|1932년 상하이 훙커우 공원에서 의거를 일으킨 사람은?|n=4|c=1|안중근 / 윤봉길 / 유관순 / 김좌진
+elem_social_g6_units.dart|1940년 대한민국 임시 정부가 만든 군대는?|n=4|c=3|의병 / 독립 협회 / 별기군 / 한국광복군
+elem_social_g6_units.dart|우리나라가 광복을 맞은 날은?|n=4|c=2|1919년 3월 1일 / 1950년 6월 25일 / 1945년 8월 15일 / 1948년 5월 10일
+elem_social_g6_units.dart|일제 강점기에 일제가 한 일로 알맞은 것은?|n=4|c=1|우리 문화를 자유롭게 지키게 했다. / 우리말과 글을 쓰지 못하게 했다. / 빼앗은 땅을 모두 돌려주었다. / 우리 역사를 마음껏 배우게 했다.
+elem_social_g6_units.dart|독립운동가들이 가장 바란 것은?|n=4|c=0|우리나라가 다시 독립하는 것이다. / 일본의 지배가 계속되는 것이다. / 다른 나라와 영영 교류하지 않는 것이다. / 우리말을 잊어버리는 것이다.
+elem_social_g6_units.dart|1948년 5월 10일에 우리나라 첫 민주 선거인 총선거가 열렸다.|n=2|c=0|O / X
+elem_social_g6_units.dart|제헌절은 대한민국 정부 수립을 기념하는 날이다.|n=2|c=1|O / X
+elem_social_g6_units.dart|6·25 전쟁은 남한이 북한을 먼저 쳐들어가 시작되었다.|n=2|c=1|O / X
+elem_social_g6_units.dart|대한민국 정부는 1948년 8월 15일에 수립되었다.|n=2|c=0|O / X
+elem_social_g6_units.dart|6·25 전쟁은 완전히 끝나 평화 조약을 맺었다.|n=2|c=1|O / X
+elem_social_g6_units.dart|6·25 전쟁은 1950년에 일어났다.|n=2|c=0|O / X
+elem_social_g6_units.dart|6·25 전쟁은 1953년 정전 협정으로 전투가 멈추었다.|n=2|c=0|O / X
+elem_social_g6_units.dart|4·19 혁명은 1980년에 일어났다.|n=2|c=1|O / X
+elem_social_g6_units.dart|4·19 혁명은 부정 선거에 맞서 일어났다.|n=2|c=0|O / X
+elem_social_g6_units.dart|5·18 민주화 운동은 부산에서 일어났다.|n=2|c=1|O / X
+elem_social_g6_units.dart|6월 민주 항쟁의 결과 대통령 직선제가 이루어졌다.|n=2|c=0|O / X
+elem_social_g6_units.dart|삼권 분립은 한 사람이 모든 권력을 갖는 것이다.|n=2|c=1|O / X
+elem_social_g6_units.dart|정부는 재판을 하는 국가 기관이다.|n=2|c=1|O / X
+elem_social_g6_units.dart|국회는 법을 만드는 일을 한다.|n=2|c=0|O / X
+elem_social_g6_units.dart|6월 민주 항쟁은 1960년에 일어났다.|n=2|c=1|O / X
+elem_social_g6_units.dart|법원은 법에 따라 재판을 한다.|n=2|c=0|O / X
+elem_social_g6_units.dart|1948년 5월 10일에 열린 우리나라 첫 민주 선거는?|n=4|c=0|5·10 총선거 / 3·15 부정 선거 / 지방 선거 / 학급 회장 선거
+elem_social_g6_units.dart|대한민국 헌법을 만들어 널리 알린 날을 기념하는 날은?|n=4|c=1|광복절 / 제헌절 / 개천절 / 한글날
+elem_social_g6_units.dart|대한민국 정부가 수립된 해는?|n=4|c=2|1945년 / 1950년 / 1948년 / 1960년
+elem_social_g6_units.dart|1950년 6월 25일 북한의 남침으로 시작된 전쟁은?|n=4|c=3|임진왜란 / 병자호란 / 청일 전쟁 / 6·25 전쟁
+elem_social_g6_units.dart|6·25 전쟁의 전투를 멈추기로 한 1953년의 약속은?|n=4|c=1|강화도 조약 / 정전 협정 / 을사늑약 / 세계 인권 선언
+elem_social_g6_units.dart|6·25 전쟁이 남긴 아픔으로 알맞은 것은?|n=4|c=3|광복 / 정부 수립 / 경제 성장 / 이산가족
+elem_social_g6_units.dart|1960년 3·15 부정 선거에 맞서 일어난 민주주의 운동은?|n=4|c=0|4·19 혁명 / 3·1 운동 / 6월 민주 항쟁 / 동학 농민 운동
+elem_social_g6_units.dart|4·19 혁명의 결과로 알맞은 것은?|n=4|c=2|6·25 전쟁이 일어났다. / 대한 제국이 세워졌다. / 이승만 대통령이 물러났다. / 광복을 맞았다.
+elem_social_g6_units.dart|1980년 광주에서 시민들이 민주주의를 지키려고 일어난 운동은?|n=4|c=2|4·19 혁명 / 3·1 운동 / 5·18 민주화 운동 / 동학 농민 운동
+elem_social_g6_units.dart|1987년 6월 민주 항쟁으로 바뀐 대통령 선거 방법은?|n=4|c=0|국민이 직접 뽑는 직선제 / 선거인단이 대신 뽑는 간선제 / 왕이 정하는 방법 / 추첨으로 정하는 방법
+elem_social_g6_units.dart|법을 만드는 국가 기관은?|n=4|c=3|정부 / 법원 / 시청 / 국회
+elem_social_g6_units.dart|법에 따라 재판하는 국가 기관은?|n=4|c=1|국회 / 법원 / 정부 / 소방서
+elem_social_g6_units.dart|삼권 분립을 하는 까닭으로 알맞은 것은?|n=4|c=3|한 사람이 모든 일을 정하게 한다. / 선거를 없애려고 한다. / 법을 만들지 않으려고 한다. / 권력이 한곳에 몰리지 않게 한다.
+elem_social_g6_units.dart|1995년부터 전면 실시되어 주민이 시장, 도지사 같은 지역 대표를 직접 뽑게 된 제도는?|n=4|c=2|삼권 분립 / 정전 협정 / 지방 자치제 / 징병제
+elem_social_g6_units.dart|민주 선거의 원칙이 아닌 것은?|n=4|c=1|보통 선거 / 대리 선거 / 평등 선거 / 비밀 선거
+elem_social_g6_units.dart|민주주의를 지키는 시민의 태도로 알맞은 것은?|n=4|c=0|선거에 참여해 소중한 한 표를 행사한다. / 정치에 관심을 끊는다. / 다른 의견을 무시한다. / 투표를 다른 사람에게 맡긴다.
+elem_social_g6_units.dart|가계는 물건과 서비스를 사서 쓰는 소비의 주체이다.|n=2|c=0|O / X
+elem_social_g6_units.dart|가계는 물건을 만들어 파는 생산의 주체이다.|n=2|c=1|O / X
+elem_social_g6_units.dart|합리적 선택은 무조건 가장 비싼 것을 고르는 것이다.|n=2|c=1|O / X
+elem_social_g6_units.dart|기업은 물건과 서비스를 만드는 생산의 주체이다.|n=2|c=0|O / X
+elem_social_g6_units.dart|우리나라는 처음부터 첨단 산업이 발달했다.|n=2|c=1|O / X
+elem_social_g6_units.dart|자원이 한정되어 있어서 선택이 필요하다.|n=2|c=0|O / X
+elem_social_g6_units.dart|1960년대부터 경제 개발 계획을 세워 경제를 키웠다.|n=2|c=0|O / X
+elem_social_g6_units.dart|외환 위기는 1950년에 일어났다.|n=2|c=1|O / X
+elem_social_g6_units.dart|1997년 외환 위기 때 국민들은 금 모으기 운동을 벌였다.|n=2|c=0|O / X
+elem_social_g6_units.dart|거짓 광고는 소비자의 합리적 선택에 도움이 된다.|n=2|c=1|O / X
+elem_social_g6_units.dart|새마을 운동은 농촌의 생활 환경을 바꾸려는 운동이었다.|n=2|c=0|O / X
+elem_social_g6_units.dart|공정 거래 위원회는 기업의 불공정한 행동을 돕는 기관이다.|n=2|c=1|O / X
+elem_social_g6_units.dart|경제 성장 과정에서 아무런 문제도 생기지 않았다.|n=2|c=1|O / X
+elem_social_g6_units.dart|기업끼리 몰래 가격을 정하면 소비자가 피해를 입는다.|n=2|c=0|O / X
+elem_social_g6_units.dart|시장에서는 물건을 파는 사람만 이익을 얻는다.|n=2|c=1|O / X
+elem_social_g6_units.dart|빠른 경제 성장 과정에서 환경 오염 문제가 생겼다.|n=2|c=0|O / X
+elem_social_g6_units.dart|기업에서 일하고 받은 소득으로 소비하는 경제 주체는?|n=4|c=0|가계 / 기업 / 은행 / 시장
+elem_social_g6_units.dart|물건과 서비스를 만들어 팔고 이윤을 얻는 경제 주체는?|n=4|c=1|가계 / 기업 / 학교 / 가정
+elem_social_g6_units.dart|합리적 선택의 기준으로 알맞지 않은 것은?|n=4|c=2|가격 / 품질 / 친구가 산 것 / 필요성
+elem_social_g6_units.dart|가계와 기업이 물건과 서비스를 사고파는 곳은?|n=4|c=3|법원 / 국회 / 박물관 / 시장
+elem_social_g6_units.dart|1962년부터 정부가 세운 경제 성장 계획은?|n=4|c=1|새마을 운동 / 경제 개발 5개년 계획 / 금 모으기 운동 / 지방 자치제
+elem_social_g6_units.dart|1970년대에 농촌의 생활 환경을 바꾸려고 펼친 운동은?|n=4|c=3|금 모으기 운동 / 3·1 운동 / 서명 운동 / 새마을 운동
+elem_social_g6_units.dart|1997년 외환 위기 때 국민들이 나라를 도우려고 한 일은?|n=4|c=0|금 모으기 운동 / 새마을 운동 / 만세 운동 / 촛불 축제
+elem_social_g6_units.dart|오늘날 우리나라의 대표 수출품이 아닌 것은?|n=4|c=2|반도체 / 자동차 / 짚신 / 배
+elem_social_g6_units.dart|경제 성장 과정에서 생긴 문제가 아닌 것은?|n=4|c=2|빈부 격차 / 환경 오염 / 소득 증가 / 노동자의 어려움
+elem_social_g6_units.dart|기업 사이에 공정한 경쟁이 이루어지도록 감시하는 기관은?|n=4|c=0|공정 거래 위원회 / 국가 인권 위원회 / 기상청 / 소방서
+elem_social_g6_units.dart|물건에 문제가 있을 때 소비자가 도움을 요청할 수 있는 기관은?|n=4|c=3|국회 / 기상청 / 박물관 / 한국 소비자원
+elem_social_g6_units.dart|기업이 공정하게 경쟁하는 모습으로 알맞은 것은?|n=4|c=1|다른 기업과 몰래 가격을 정한다. / 더 좋은 품질로 소비자의 선택을 받는다. / 거짓 광고를 한다. / 경쟁 기업을 헐뜯는 소문을 낸다.
+elem_social_g6_units.dart|학용품을 살 때의 합리적인 선택으로 알맞은 것은?|n=4|c=3|포장이 화려한 것을 무조건 고른다. / 친구가 고른 것을 따라 고른다. / 가장 비싼 것을 고른다. / 가격과 품질을 비교해서 고른다.
+elem_social_g6_units.dart|기업이 생산 활동으로 얻으려는 것은?|n=4|c=2|세금 / 벌금 / 이윤 / 용돈
+elem_social_g6_units.dart|경제가 성장하면서 달라진 생활 모습으로 알맞은 것은?|n=4|c=1|모든 사람의 소득이 똑같아졌다. / 생활이 편리해지고 소득이 늘었다. / 환경 문제가 모두 사라졌다. / 물건을 사고팔지 않게 되었다.
+elem_social_g6_units.dart|다른 나라와 물건을 사고파는 것은?|n=4|c=0|무역 / 저축 / 투표 / 재판
+elem_social_g6_units.dart|지구본은 땅의 모양과 크기를 비교적 정확하게 나타낸다.|n=2|c=0|O / X
+elem_social_g6_units.dart|세계 지도는 극지방의 모양을 가장 정확하게 나타낸다.|n=2|c=1|O / X
+elem_social_g6_units.dart|세계는 4대륙과 3대양으로 이루어져 있다.|n=2|c=1|O / X
+elem_social_g6_units.dart|세계에서 가장 넓은 대륙은 아시아이다.|n=2|c=0|O / X
+elem_social_g6_units.dart|남극 대륙은 일 년 내내 몹시 덥다.|n=2|c=1|O / X
+elem_social_g6_units.dart|세계에서 가장 넓은 바다는 태평양이다.|n=2|c=0|O / X
+elem_social_g6_units.dart|적도 부근은 대체로 일 년 내내 덥다.|n=2|c=0|O / X
+elem_social_g6_units.dart|적도에서 멀어질수록 대체로 기온이 높아진다.|n=2|c=1|O / X
+elem_social_g6_units.dart|건조 기후 지역은 비가 아주 적게 내린다.|n=2|c=0|O / X
+elem_social_g6_units.dart|사막에서는 창문을 크게 내어 햇볕을 많이 받는다.|n=2|c=1|O / X
+elem_social_g6_units.dart|몽골의 유목민은 옮겨 다니기 쉬운 게르에서 살았다.|n=2|c=0|O / X
+elem_social_g6_units.dart|우리나라는 대부분 열대 기후에 속한다.|n=2|c=1|O / X
+elem_social_g6_units.dart|옷차림과 음식이 나와 다르면 틀린 문화이다.|n=2|c=1|O / X
+elem_social_g6_units.dart|이슬람교를 믿는 사람들은 돼지고기를 먹지 않는다.|n=2|c=0|O / X
+elem_social_g6_units.dart|아프리카는 모두 사막으로만 이루어져 있다.|n=2|c=1|O / X
+elem_social_g6_units.dart|나라마다 문화가 다른 것은 자연환경과 역사가 다르기 때문이기도 하다.|n=2|c=0|O / X
+elem_social_g6_units.dart|지구를 작게 줄여 만든 둥근 모형은?|n=4|c=0|지구본 / 세계 지도 / 축척 / 나침반
+elem_social_g6_units.dart|우리나라와 같은 대륙에 있는 나라는?|n=4|c=1|브라질 / 중국 / 이집트 / 캐나다
+elem_social_g6_units.dart|세계에서 가장 넓은 바다는?|n=4|c=2|대서양 / 인도양 / 태평양 / 북극해
+elem_social_g6_units.dart|6대륙에 들지 않는 것은?|n=4|c=3|아시아 / 유럽 / 오세아니아 / 남극 대륙
+elem_social_g6_units.dart|적도 부근에서 주로 나타나는 기후는?|n=4|c=1|한대 기후 / 열대 기후 / 냉대 기후 / 온대 기후
+elem_social_g6_units.dart|일 년 내내 몹시 추워 얼음과 눈이 많은 기후는?|n=4|c=3|열대 기후 / 온대 기후 / 건조 기후 / 한대 기후
+elem_social_g6_units.dart|사막이 있는 건조 기후 지역의 생활로 알맞은 것은?|n=4|c=0|햇볕을 막으려고 온몸을 덮는 헐렁한 옷을 입는다. / 두꺼운 털옷을 일 년 내내 입는다. / 눈이 쌓이지 않게 지붕을 가파르게 만든다. / 땅에서 띄운 나무집을 짓는다.
+elem_social_g6_units.dart|몽골 유목민이 옮겨 다니며 살던 천막 집은?|n=4|c=2|이글루 / 한옥 / 게르 / 고상 가옥
+elem_social_g6_units.dart|덥고 비가 많은 곳에서 습기와 벌레를 피하려고 땅에서 띄워 지은 집은?|n=4|c=2|이글루 / 게르 / 고상 가옥 / 흙벽돌집
+elem_social_g6_units.dart|힌두교를 믿는 사람들이 신성하게 여겨 먹지 않는 고기는?|n=4|c=0|소고기 / 닭고기 / 생선 / 양고기
+elem_social_g6_units.dart|다른 나라의 문화를 대하는 태도로 알맞은 것은?|n=4|c=3|나와 다르면 이상하다고 놀린다. / 우리 문화만 옳다고 여긴다. / 다른 문화를 알아보지 않는다. / 그 문화가 생긴 까닭을 이해하고 존중한다.
+elem_social_g6_units.dart|세계에서 가장 넓은 대륙은?|n=4|c=1|아프리카 / 아시아 / 북아메리카 / 오세아니아
+elem_social_g6_units.dart|우리나라 대부분이 속한 기후는?|n=4|c=3|열대 기후 / 건조 기후 / 한대 기후 / 온대 기후
+elem_social_g6_units.dart|세계 지도의 좋은 점으로 알맞은 것은?|n=4|c=2|실제 모양과 크기가 완전히 같다. / 지구처럼 둥근 모양이다. / 세계 전체를 한눈에 볼 수 있다. / 들고 다니기가 아주 어렵다.
+elem_social_g6_units.dart|한대 기후 지역에서 이누이트가 사냥할 때 머물려고 지은 집은?|n=4|c=1|게르 / 이글루 / 고상 가옥 / 한옥
+elem_social_g6_units.dart|여러 나라의 음식과 놀이를 함께 즐기며 문화를 나누는 행사는?|n=4|c=0|세계 문화 축제 / 운동회 / 졸업식 / 학부모 총회
+elem_social_g6_units.dart|6·25 전쟁 뒤 남과 북은 휴전선을 사이에 두고 나뉘어 있다.|n=2|c=0|O / X
+elem_social_g6_units.dart|남과 북은 지금도 쓰는 말이 완전히 똑같다.|n=2|c=1|O / X
+elem_social_g6_units.dart|통일이 되면 대륙으로 가는 길이 막힌다.|n=2|c=1|O / X
+elem_social_g6_units.dart|남북 분단으로 이산가족이 생겼다.|n=2|c=0|O / X
+elem_social_g6_units.dart|남북 정상 회담은 1950년에 처음 열렸다.|n=2|c=1|O / X
+elem_social_g6_units.dart|1972년 남과 북은 7·4 남북 공동 성명을 발표했다.|n=2|c=0|O / X
+elem_social_g6_units.dart|2000년에 처음으로 남북 정상 회담이 열렸다.|n=2|c=0|O / X
+elem_social_g6_units.dart|분단 때문에 나라를 지키는 데 드는 돈이 줄었다.|n=2|c=1|O / X
+elem_social_g6_units.dart|남한과 북한은 1991년 국제 연합에 함께 가입했다.|n=2|c=0|O / X
+elem_social_g6_units.dart|비정부 기구는 여러 나라 정부가 모여 만든 기구이다.|n=2|c=1|O / X
+elem_social_g6_units.dart|국제 연합은 여러 나라가 모여 만든 국제기구이다.|n=2|c=0|O / X
+elem_social_g6_units.dart|지구촌 갈등은 우리와 전혀 관계없다.|n=2|c=1|O / X
+elem_social_g6_units.dart|국제 연합 아동 기금은 군대를 보내 전쟁을 하는 기구이다.|n=2|c=1|O / X
+elem_social_g6_units.dart|국경 없는 의사회는 비정부 기구이다.|n=2|c=0|O / X
+elem_social_g6_units.dart|지구촌 평화를 위한 노력은 어른만 할 수 있다.|n=2|c=1|O / X
+elem_social_g6_units.dart|전쟁이나 박해를 피해 고향을 떠난 사람을 난민이라고 한다.|n=2|c=0|O / X
+elem_social_g6_units.dart|6·25 전쟁 뒤 남과 북을 나누고 있는 선은?|n=4|c=0|휴전선 / 적도 / 경도선 / 날짜 변경선
+elem_social_g6_units.dart|분단 때문에 남과 북으로 흩어져 만나지 못하는 가족은?|n=4|c=1|핵가족 / 이산가족 / 대가족 / 다문화 가족
+elem_social_g6_units.dart|1972년 남과 북이 처음으로 함께 발표한 통일 원칙은?|n=4|c=2|6·15 남북 공동 선언 / 정전 협정 / 7·4 남북 공동 성명 / 세계 인권 선언
+elem_social_g6_units.dart|2000년에 처음 열린, 남과 북의 최고 지도자가 만난 회담은?|n=4|c=3|국제 연합 총회 / 학급 회의 / 주민 회의 / 남북 정상 회담
+elem_social_g6_units.dart|남북한이 국제 연합에 함께 가입한 해는?|n=4|c=1|1945년 / 1991년 / 1950년 / 2000년
+elem_social_g6_units.dart|통일이 되었을 때 좋은 점으로 알맞은 것은?|n=4|c=3|군사 갈등이 더 커진다. / 국토가 더 좁아진다. / 대륙과의 교류가 끊긴다. / 이산가족이 자유롭게 만날 수 있다.
+elem_social_g6_units.dart|통일을 위해 어린이가 할 수 있는 일로 알맞은 것은?|n=4|c=0|북한의 말과 문화를 알아보고 이해한다. / 북한 친구를 놀린다. / 통일에 관심을 갖지 않는다. / 서로 다른 점을 비웃는다.
+elem_social_g6_units.dart|전쟁이나 박해를 피해 고향을 떠난 사람은?|n=4|c=2|관광객 / 유학생 / 난민 / 출장자
+elem_social_g6_units.dart|지구촌 갈등의 원인으로 알맞지 않은 것은?|n=4|c=2|영토 다툼 / 자원 다툼 / 서로를 존중하는 마음 / 종교 차이
+elem_social_g6_units.dart|1945년에 세워져 세계 평화와 안전을 지키는 국제기구는?|n=4|c=0|국제 연합 / 국경 없는 의사회 / 그린피스 / 독립 협회
+elem_social_g6_units.dart|분쟁 지역에서 평화를 지키려고 국제 연합이 보내는 군대는?|n=4|c=3|의병 / 독립군 / 한국광복군 / 평화 유지군
+elem_social_g6_units.dart|세계 어린이의 건강과 교육을 돕는 국제기구는?|n=4|c=1|국제 올림픽 위원회 / 국제 연합 아동 기금 / 세계 무역 기구 / 국경 없는 의사회
+elem_social_g6_units.dart|시민들이 스스로 만들어 지구촌 문제를 해결하는 단체는?|n=4|c=3|국제 연합 / 정부 / 국회 / 비정부 기구
+elem_social_g6_units.dart|분쟁 지역에서 다친 사람을 치료하는 비정부 기구는?|n=4|c=2|국제 연합 / 세계 보건 기구 / 국경 없는 의사회 / 평화 유지군
+elem_social_g6_units.dart|지구촌 평화를 위해 우리가 할 수 있는 일로 알맞은 것은?|n=4|c=1|다른 나라 사람을 차별한다. / 난민 어린이를 돕는 모금에 참여한다. / 전쟁 소식에 무관심하다. / 갈등을 부추기는 말을 퍼뜨린다.
+elem_social_g6_units.dart|남과 북이 함께한 교류의 예로 알맞은 것은?|n=4|c=0|올림픽 개회식에 함께 입장했다. / 휴전선을 모두 없앴다. / 같은 대통령을 뽑았다. / 화폐를 하나로 합쳤다.
+elem_social_g6_units.dart|환경 문제는 한 나라에서 생겨도 다른 나라에 영향을 줄 수 있다.|n=2|c=0|O / X
+elem_social_g6_units.dart|기후 위기는 우리 생활과 관계없다.|n=2|c=1|O / X
+elem_social_g6_units.dart|석탄을 많이 태울수록 온실가스가 줄어든다.|n=2|c=1|O / X
+elem_social_g6_units.dart|온실가스가 늘면 지구의 평균 기온이 올라간다.|n=2|c=0|O / X
+elem_social_g6_units.dart|석유는 쓰고 나면 금방 다시 만들어진다.|n=2|c=1|O / X
+elem_social_g6_units.dart|빙하가 녹으면 바닷물의 높이가 올라갈 수 있다.|n=2|c=0|O / X
+elem_social_g6_units.dart|석유와 석탄은 양이 한정된 자원이다.|n=2|c=0|O / X
+elem_social_g6_units.dart|지속 가능한 발전은 지금 세대만 생각하는 발전이다.|n=2|c=1|O / X
+elem_social_g6_units.dart|태양광과 풍력은 신재생 에너지이다.|n=2|c=0|O / X
+elem_social_g6_units.dart|환경 문제는 한 나라의 힘만으로 쉽게 해결할 수 있다.|n=2|c=1|O / X
+elem_social_g6_units.dart|지속 가능한 발전은 미래 세대도 생각하는 발전이다.|n=2|c=0|O / X
+elem_social_g6_units.dart|열대 우림을 많이 베어 낼수록 지구 환경이 좋아진다.|n=2|c=1|O / X
+elem_social_g6_units.dart|플라스틱 쓰레기는 바다 생물에게 아무 피해를 주지 않는다.|n=2|c=1|O / X
+elem_social_g6_units.dart|2015년 파리 협정에서 여러 나라가 온실가스를 줄이기로 약속했다.|n=2|c=0|O / X
+elem_social_g6_units.dart|지속 가능 발전 목표는 한 나라만 지키면 되는 약속이다.|n=2|c=1|O / X
+elem_social_g6_units.dart|쓰지 않는 전등을 끄는 것은 에너지를 아끼는 실천이다.|n=2|c=0|O / X
+elem_social_g6_units.dart|지구의 열을 가두어 평균 기온을 높이는 기체는?|n=4|c=0|온실가스 / 산소 / 질소 / 헬륨
+elem_social_g6_units.dart|기후 위기로 생기는 일로 알맞은 것은?|n=4|c=1|빙하가 점점 두꺼워진다. / 폭염과 가뭄 같은 이상 기후가 잦아진다. / 바닷물의 높이가 낮아진다. / 지구의 평균 기온이 내려간다.
+elem_social_g6_units.dart|햇빛으로 전기를 만드는 발전은?|n=4|c=2|화력 발전 / 원자력 발전 / 태양광 발전 / 수력 발전
+elem_social_g6_units.dart|양이 한정되어 있어 아껴 써야 하는 자원은?|n=4|c=3|햇빛 / 바람 / 파도 / 석유
+elem_social_g6_units.dart|미래 세대를 생각하면서 지금의 필요를 채우는 발전은?|n=4|c=1|무분별한 개발 / 지속 가능한 발전 / 일회용 소비 / 자원 낭비
+elem_social_g6_units.dart|2015년 국제 연합이 정한, 모두가 함께 이룰 17가지 목표는?|n=4|c=3|세계 인권 선언 / 파리 협정 / 정전 협정 / 지속 가능 발전 목표
+elem_social_g6_units.dart|2015년 세계 여러 나라가 온실가스를 줄이기로 약속한 협정은?|n=4|c=0|파리 협정 / 정전 협정 / 강화도 조약 / 을사늑약
+elem_social_g6_units.dart|땅이 메말라 점점 사막처럼 변하는 현상은?|n=4|c=2|도시화 / 정보화 / 사막화 / 세계화
+elem_social_g6_units.dart|바다 쓰레기를 줄이는 실천으로 알맞은 것은?|n=4|c=2|쓰레기를 바닷가에 버린다. / 비닐봉지를 많이 쓴다. / 일회용 플라스틱 사용을 줄인다. / 플라스틱 빨대를 매일 새로 쓴다.
+elem_social_g6_units.dart|다른 나라에서 날아와 우리나라 공기를 나쁘게 하기도 하는 것은?|n=4|c=0|미세 먼지 / 무지개 / 이슬 / 서리
+elem_social_g6_units.dart|환경 문제를 해결하려고 여러 나라가 힘을 모으는 것은?|n=4|c=3|무역 다툼 / 영토 분쟁 / 자원 독점 / 국제 협력
+elem_social_g6_units.dart|생활 속 에너지 절약 실천으로 알맞은 것은?|n=4|c=1|빈방에도 전등을 켜 둔다. / 가까운 곳은 걷거나 자전거를 탄다. / 냉장고 문을 오래 열어 둔다. / 가까운 곳도 늘 자동차로 간다.
+elem_social_g6_units.dart|열대 우림이 줄어들면 생기는 문제로 알맞은 것은?|n=4|c=3|공기가 더 맑아진다. / 온실가스가 줄어든다. / 비가 더 고르게 내린다. / 많은 동식물이 살 곳을 잃는다.
+elem_social_g6_units.dart|바람의 힘으로 전기를 만드는 발전은?|n=4|c=2|화력 발전 / 태양광 발전 / 풍력 발전 / 조력 발전
+elem_social_g6_units.dart|지속 가능한 발전을 위해 함께 생각해야 할 것은?|n=4|c=1|오직 경제 / 경제, 사회, 환경 / 오직 편리함 / 오직 지금 세대
+elem_social_g6_units.dart|급식을 남기지 않는 것이 지구를 지키는 까닭은?|n=4|c=0|음식물 쓰레기와 낭비를 줄인다. / 쓰레기가 더 많이 생긴다. / 물을 더 많이 쓰게 된다. / 온실가스가 늘어난다.

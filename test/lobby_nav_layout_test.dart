@@ -205,24 +205,28 @@ void main() {
       '2층',
       '3층',
       '4층',
+      '5층',
     ]);
     expect(lobbyTravelDestinations(LobbyPlaceId.floor2).map((e) => e.labelKo), [
       '매점',
       '1층',
       '3층',
       '4층',
+      '5층',
     ]);
     expect(lobbyTravelDestinations(LobbyPlaceId.floor3).map((e) => e.labelKo), [
       '매점',
       '1층',
       '2층',
       '4층',
+      '5층',
     ]);
     expect(lobbyTravelDestinations(LobbyPlaceId.shop).map((e) => e.labelKo), [
       '1층',
       '2층',
       '3층',
       '4층',
+      '5층',
     ]);
   });
 
@@ -386,7 +390,7 @@ void main() {
     expect(find.text('×0'), findsNWidgets(3));
   });
 
-  testWidgets('1층 장소 이동에 현재 층이 없고 화살표로 매점·2층·3층·4층을 고른다', (tester) async {
+  testWidgets('1층 장소 이동에 현재 층이 없고 화살표로 매점과 2~5층을 돌아가며 고른다', (tester) async {
     final prefs = await zeroStarPrefs();
     await pumpChrome(tester, size: aspectSizes['16:9']!, prefs: prefs);
     expect(find.text('1층'), findsNothing);
@@ -400,6 +404,9 @@ void main() {
     await tester.tap(find.byKey(const ValueKey('lobby-travel-next')));
     await tester.pump();
     expect(find.text('4층'), findsOneWidget);
+    await tester.tap(find.byKey(const ValueKey('lobby-travel-next')));
+    await tester.pump();
+    expect(find.text('5층'), findsOneWidget);
     await tester.tap(find.byKey(const ValueKey('lobby-travel-next')));
     await tester.pump();
     expect(find.text('매점'), findsOneWidget);

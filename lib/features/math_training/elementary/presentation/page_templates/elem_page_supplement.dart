@@ -5,6 +5,8 @@
 library;
 
 import 'package:flutter/material.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_ink.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_text_scale.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/page_templates/elem_page_template.dart';
 import 'package:morpheusmath/features/science/presentation/mech_energy/ey_chrome.dart';
 
@@ -47,9 +49,9 @@ Widget buildElemPageSupplement(ElemPageContext c) {
         child: Row(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            Expanded(flex: 12, child: c.board()),
+            Expanded(flex: 12, child: ElemTextScalePane.left(child: ElemInkLayer(child: c.board()))),
             const SizedBox(width: 10),
-            Expanded(flex: 9, child: c.chat()),
+            Expanded(flex: 9, child: ElemTextScalePane.right(child: c.chat())),
           ],
         ),
       ),

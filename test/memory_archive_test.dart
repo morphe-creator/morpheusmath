@@ -12,13 +12,18 @@ void main() {
       'eunseol',
       'heukseol',
     ]);
-    expect(MemoryCatalog.episodes, hasLength(1));
+    expect(MemoryCatalog.episodes, hasLength(2));
     expect(MemoryCatalog.episodes.first.id, MemoryCatalog.horongEpisode1Id);
     expect(MemoryCatalog.episodes.first.titleKo, '1화. 도망쳐서 배워라');
     expect(
       MemoryCatalog.episodes.first.unlock.kind,
       MemoryUnlockKind.entranceFirstSubject,
     );
+    final ep2 = MemoryCatalog.episodes.last;
+    expect(ep2.id, MemoryCatalog.horongEpisode2Id);
+    expect(ep2.titleKo, '2화. 모든 것을 배우자');
+    expect(ep2.unlock.kind, MemoryUnlockKind.previousEpisode);
+    expect(ep2.unlock.previousEpisodeId, MemoryCatalog.horongEpisode1Id);
     expect(MemoryCatalog.characterById('eunseol')!.slotOnly, isTrue);
     expect(MemoryCatalog.characterById('heukseol')!.slotOnly, isTrue);
     expect(MemoryCatalog.episodesOf('eunseol'), isEmpty);

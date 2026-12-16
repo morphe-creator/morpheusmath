@@ -353,6 +353,8 @@
   "fontSize": "文字サイズ",
   "settingsBackgroundMusic": "BGM",
   "settingsSoundEffects": "効果音（正解/不正解）",
+  "settingsBackgroundMusicVolume": "BGMの大きさ",
+  "settingsSoundEffectsVolume": "効果音の大きさ",
   "settingsGeminiNotConfigured": "Gemini: 未設定",
   "settingsGeminiConfigured": "Gemini: ...{suffix}",
   "@settingsGeminiConfigured": {

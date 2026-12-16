@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:morpheusmath/core/widgets/study_wrong_note_button.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:morpheusmath/core/router/app_router.dart';
@@ -69,7 +70,19 @@ class StagedReadingStairsScreen extends ConsumerWidget {
         key: ValueKey('staged-reading-stairs-$fieldId'),
         padding: const EdgeInsets.fromLTRB(16, 8, 16, 28),
         children: [
-          if (daily.offersDiagnostic) ...[
+          if (field != null) Align(alignment: Alignment.centerLeft, child: StudyWrongNoteButton(
+            subject: 'staged-reading.$fieldId', title: field.labelKo, accent: SocialStudyChrome.seal,
+          )),
+          if (track != StagedReadingTrack.middle)
+            Align(
+              alignment: Alignment.centerLeft,
+              child: TextButton.icon(
+                onPressed: () => context.push(StagedReadingRoutes.root),
+                icon: const Icon(Icons.category_outlined),
+                label: const Text('다른 분야 고르기'),
+              ),
+            ),
+          if (field == StagedReadingField.philosophy && daily.offersDiagnostic) ...[
             StagedReadingNextDiagnosticCard(
               message: daily.studentMessage,
               onTap: () => context.push(
@@ -86,7 +99,8 @@ class StagedReadingStairsScreen extends ConsumerWidget {
             ),
             const SizedBox(height: 14),
           ],
-          if (daily.kind == StagedReadingDailyKind.allDone) ...[
+          if (field == StagedReadingField.philosophy &&
+              daily.kind == StagedReadingDailyKind.allDone) ...[
             StagedReadingTrackHandoffCard.toHighSchool(
               onTap: () => context.push(
                 StagedReadingTrackHandoffCard.highSchoolLineagePath(),

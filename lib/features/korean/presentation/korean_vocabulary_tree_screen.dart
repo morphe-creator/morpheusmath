@@ -2,6 +2,7 @@ import 'dart:async';
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
+import 'package:morpheusmath/core/learning_pass/learning_pass_sheet.dart' show showLearningPassConfirmation;
 import 'package:go_router/go_router.dart';
 import 'package:morpheusmath/core/constants/star_economy.dart';
 import 'package:morpheusmath/core/constants/star_ledger_category.dart';
@@ -33,17 +34,60 @@ import 'package:morpheusmath/features/social/data/cloud_sync_service.dart';
 import 'package:morpheusmath/features/social/presentation/social_study_chrome.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+/// 어휘훈련소에서 보여 줄 학년 범위. 진도·별·잠금 기록은 범위와 상관없이 같은 곳을 쓴다.
+enum KoreanVocabularyScope {
+  /// 3·4학년 어휘부터 고3까지 모두(예전 화면 그대로).
+  all,
+
+  /// 초등만: 3·4학년 어휘 + 초등 고학년. 「초등 국어학습소 → 초등 어휘」.
+  elementary,
+
+  /// 중·고등만: 중1~고3 + 문법적 표현 + 비문학 어휘. 국어학습실 「어휘훈련소」.
+  secondary;
+
+  static const queryKey = 'scope';
+
+  static KoreanVocabularyScope parse(String? raw) => switch (raw) {
+    'elementary' => KoreanVocabularyScope.elementary,
+    'secondary' => KoreanVocabularyScope.secondary,
+    _ => KoreanVocabularyScope.all,
+  };
+
+  /// 이 범위로 어휘훈련소를 여는 경로.
+  String get location => this == KoreanVocabularyScope.all
+      ? AppRoutes.koreanVocabulary
+      : '${AppRoutes.koreanVocabulary}?$queryKey=$name';
+
+  bool get showsElementary => this != KoreanVocabularyScope.secondary;
+  bool get showsSecondary => this != KoreanVocabularyScope.elementary;
+
+  bool includesBand(KoreanVocabularyTrainingBand band) =>
+      band == KoreanVocabularyTrainingBand.elementary5to6
+      ? showsElementary
+      : showsSecondary;
+
+  String get screenTitle => switch (this) {
+    KoreanVocabularyScope.all => '국어 어휘훈련소',
+    KoreanVocabularyScope.elementary => '초등 어휘훈련소',
+    KoreanVocabularyScope.secondary => '중·고등 어휘훈련소',
+  };
+}
+
 /// 국어 어휘훈련소. 학년과 초성 가지로 묶음을 연다.
 class KoreanVocabularyTreeScreen extends StatefulWidget {
   const KoreanVocabularyTreeScreen({
     this.entries,
     this.initialBand = KoreanVocabularyTrainingBand.elementary5to6,
     this.initialGrade34 = false,
+    this.scope = KoreanVocabularyScope.all,
     super.key,
   });
 
   final List<KoreanVocabularyTrainingEntry>? entries;
   final KoreanVocabularyTrainingBand initialBand;
+
+  /// 보여 줄 학년 범위. 기본은 전체(기존 동작).
+  final KoreanVocabularyScope scope;
 
   /// 처음부터 3·4학년 어휘 길을 연다(별관 「3·4학년 국어 길」에서 씀).
   final bool initialGrade34;
@@ -86,6 +130,13 @@ class _KoreanVocabularyTreeScreenState
     super.initState();
     _band = widget.initialBand;
     _grade34 = widget.initialGrade34;
+    final scope = widget.scope;
+    if (!scope.includesBand(_band)) {
+      _band = scope.showsSecondary
+          ? KoreanVocabularyTrainingBand.middle1
+          : KoreanVocabularyTrainingBand.elementary5to6;
+    }
+    if (!scope.showsElementary) _grade34 = false;
     final given = widget.entries;
     if (given != null) {
       _install(given);
@@ -555,30 +606,21 @@ class _KoreanVocabularyTreeScreenState
     }
     final cost = band.treePassRedCost;
     final red = container.read(gamificationRepositoryProvider).redStars;
-    final buy = await showDialog<bool>(
-      context: context,
-      builder: (dialogContext) => AlertDialog(
-        title: Text('${band.title} 트리 이용권'),
-        content: Text(
-          '만능별 $cost개로 ${band.title} 트리 이용권을 열어요.\n'
+    final buy = await showLearningPassConfirmation(
+      context,
+      title: '${band.title} 학습 자유이용권',
+      details: '만능별 $cost개로 ${band.title} 학습 자유이용권을 열어요.\n'
           '이용권이 있으면 이 학년의 모든 묶음이 순서 없이 바로 열려요.\n'
           '묶음·복습·오답노트·동음이의어를 열 때 드는 파란별 1개도 들지 않아요.\n\n'
           '현재 보유: 만능별 $red개',
-        ),
-        actions: [
-          TextButton(
-            onPressed: () => Navigator.of(dialogContext).pop(false),
-            child: const Text('취소'),
-          ),
-          FilledButton(
-            key: const ValueKey('korean-vocab-tree-pass-confirm'),
-            onPressed: red < cost
-                ? null
-                : () => Navigator.of(dialogContext).pop(true),
-            child: Text('만능별 $cost개로 열기'),
-          ),
-        ],
-      ),
+      confirmLabel: '만능별 $cost개로 열기',
+      cancelLabel: '취소',
+      canConfirm: red >= cost,
+      confirmKey: const ValueKey('korean-vocab-tree-pass-confirm'),
+      paper: SocialStudyChrome.paperCard,
+      ink: SocialStudyChrome.ink,
+      accent: SocialStudyChrome.seal,
+      line: SocialStudyChrome.line,
     );
     if (buy != true || !mounted) return;
     final wallet = container.read(gamificationRepositoryProvider);
@@ -590,7 +632,7 @@ class _KoreanVocabularyTreeScreenState
     setState(() {});
     ScaffoldMessenger.of(context).showSnackBar(
       SnackBar(
-        content: Text(ok ? '${band.title} 트리 이용권을 열었어요.' : '만능별이 부족해요.'),
+        content: Text(ok ? '${band.title} 학습 자유이용권을 열었어요.' : '만능별이 부족해요.'),
       ),
     );
   }
@@ -601,7 +643,7 @@ class _KoreanVocabularyTreeScreenState
         key: ValueKey('korean-vocab-tree-pass-owned'),
         padding: EdgeInsets.symmetric(horizontal: 8, vertical: 10),
         child: Text(
-          '트리 이용권 이용 중',
+          '학습 자유이용권 이용 중',
           style: TextStyle(
             color: SocialStudyChrome.inkSoft,
             fontSize: 12,
@@ -618,7 +660,7 @@ class _KoreanVocabularyTreeScreenState
         foregroundColor: SocialStudyChrome.seal,
       ),
       child: Text(
-        '트리 이용권 · 만능별 ${_band.treePassRedCost}',
+        '학습 자유이용권 · 만능별 ${_band.treePassRedCost}',
         style: const TextStyle(fontWeight: FontWeight.w900),
       ),
     );
@@ -1114,8 +1156,8 @@ class _KoreanVocabularyTreeScreenState
                             child: Column(
                               crossAxisAlignment: CrossAxisAlignment.start,
                               children: [
-                                const Text(
-                                  '국어 어휘훈련소',
+                                Text(
+                                  widget.scope.screenTitle,
                                   style: TextStyle(
                                     color: SocialStudyChrome.ink,
                                     fontSize: 20,
@@ -1245,6 +1287,7 @@ class _KoreanVocabularyTreeScreenState
                     scrollDirection: Axis.horizontal,
                     padding: const EdgeInsets.symmetric(horizontal: 12),
                     children: [
+                      if (widget.scope.showsElementary)
                       Padding(
                         padding: const EdgeInsets.only(right: 6),
                         child: _VocabChip(
@@ -1255,6 +1298,7 @@ class _KoreanVocabularyTreeScreenState
                         ),
                       ),
                       for (final band in KoreanVocabularyTrainingBand.values)
+                        if (widget.scope.includesBand(band))
                         Padding(
                           padding: const EdgeInsets.only(right: 6),
                           child: _VocabChip(
@@ -1267,6 +1311,7 @@ class _KoreanVocabularyTreeScreenState
                             onTap: () => _selectBand(band),
                           ),
                         ),
+                      if (widget.scope.showsSecondary) ...[
                       Padding(
                         padding: const EdgeInsets.only(right: 6),
                         child: _VocabChip(
@@ -1285,6 +1330,7 @@ class _KoreanVocabularyTreeScreenState
                           onTap: _selectNonfiction,
                         ),
                       ),
+                      ],
                     ],
                   ),
                 ),

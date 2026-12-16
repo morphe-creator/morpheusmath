@@ -79,7 +79,21 @@ List<String>? elemSortedChoices(List<String> c) {
 }
 
 final RegExp _intChoice = RegExp(r'^[−-]?\d{1,9}$');
-const List<String> _noSlideWords = ['될 수 있는', '아닌 것', '않은 것', '옳은 것', '모두', '있는 대로', '자리', '범위', '중에서 가장', '최솟값과 최댓값'];
+const List<String> _noSlideWords = [
+  '될 수 있는',
+  '될 수 없는',
+  '무리수',
+  '유리수',
+  '아닌 것',
+  '않은 것',
+  '옳은 것',
+  '모두',
+  '있는 대로',
+  '자리',
+  '범위',
+  '중에서 가장',
+  '최솟값과 최댓값',
+];
 
 /// 오름차순 [sorted](같은 간격의 정수)를 정답 [answer]를 품은 채 좌우로 민 보기. 밀 수 없으면 null.
 List<String>? elemSlideChoices(String prompt, List<String> sorted, String answer, math.Random random) {

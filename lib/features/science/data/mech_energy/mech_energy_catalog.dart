@@ -19,7 +19,7 @@ import 'package:morpheusmath/features/science/data/mech_energy/ey_unit_08b.dart'
 import 'package:morpheusmath/features/science/data/mech_energy/ey_unit_09.dart';
 import 'package:morpheusmath/features/science/data/mech_energy/ey_unit_10.dart';
 import 'package:morpheusmath/features/science/data/mech_energy/ey_unit_11.dart';
-import 'package:morpheusmath/features/science/data/mech_energy/ey_unit_12.dart';
+import 'package:morpheusmath/features/science/data/mech_energy/ey_unit_12_reviewed.dart';
 import 'package:morpheusmath/features/science/data/mech_energy/ey_unit_13.dart';
 import 'package:morpheusmath/features/science/data/mech_energy/ey_unit_14.dart';
 import 'package:morpheusmath/features/science/data/mech_energy/ey_unit_15.dart';
@@ -86,8 +86,8 @@ class MechEnergyCatalog {
   static EyPracticeCompleted? onPracticeCompleted;
 
   /// 대단원(지도 순서).
-  static const List<EyGroup> groups = [
-    EyGroup(
+  static final List<EyGroup> groups = List.unmodifiable([
+    const EyGroup(
       zoneId: zoneId,
       roman: 'Ⅰ',
       subtitle: zoneSubtitle,
@@ -106,7 +106,7 @@ class MechEnergyCatalog {
       ],
       mocks: [eyMockI1, eyMockI2],
     ),
-    EyGroup(
+    const EyGroup(
       zoneId: 'mech-energy-heat',
       roman: 'Ⅱ',
       subtitle: '열과 에너지',
@@ -119,10 +119,10 @@ class MechEnergyCatalog {
       roman: 'Ⅲ',
       subtitle: '탄성파와 소리',
       unitIndex: 23,
-      units: [eyUnit12, eyUnit13, eyUnit14, eyUnit15, eyUnit16],
+      units: [reviewedEyUnit12, eyUnit13, eyUnit14, eyUnit15, eyUnit16],
       mocks: [eyMockIII1, eyMockIII2],
     ),
-  ];
+  ]);
 
   static List<String> get zoneIds => [for (final g in groups) g.zoneId];
 
@@ -294,7 +294,9 @@ class MechEnergyCatalog {
   ///
   /// 예전 기록은 문항 수가 유형 문항 수보다 많다(기본 10 + 유형). 그런 기록이 있고
   /// `-B` 기록이 없으면 같은 성적을 `-B`에 쓴다. 바뀐 것이 있으면 true.
-  static Future<bool> migrateSplitPractice(ScienceScoreRepository scores) async {
+  static Future<bool> migrateSplitPractice(
+    ScienceScoreRepository scores,
+  ) async {
     var changed = false;
     for (final u in units) {
       final legacy = scores.bestFor('${u.topicId}-P');

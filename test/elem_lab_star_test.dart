@@ -47,7 +47,7 @@ void main() {
       }
     });
 
-    test('트리 이용권·관리자·학년 앞 2소단원·이미 본 개념·통과한 연습은 0', () {
+    test('학습 자유이용권·관리자·학년 앞 2소단원·이미 본 개념·통과한 연습은 0', () {
       const base = (
         treeOwned: false,
         adminBypass: false,
@@ -103,7 +103,7 @@ void main() {
       expect(ElemLabStarPolicy.isFirstFreeTree(mid, freeM.last), isTrue);
     });
 
-    test('소단원 트리 이용권 만능별은 학년 구간에 따라 20~40', () {
+    test('소단원 학습 자유이용권 만능별은 학년 구간에 따라 20~40', () {
       expect(StarEconomy.elemLabTreePassRedCost(1), 20);
       expect(StarEconomy.elemLabTreePassRedCost(4), 25);
       expect(StarEconomy.elemLabTreePassRedCost(5), 30);
@@ -111,7 +111,7 @@ void main() {
     });
   });
 
-  group('트리 이용권 구매', () {
+  group('학습 자유이용권 구매', () {
     late SharedPreferences prefs;
     late LessonMasteryStore store;
     late GamificationRepository wallet;

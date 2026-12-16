@@ -36,10 +36,11 @@ enum StarKind {
 abstract final class StarEconomy {
   /// 신규 사용자: 만능별은 충전·교환용, 학습은 하늘·노랑으로 시작.
   static const initialRedStars = 5;
-  static const initialBlueStars = 5;
+  static const initialBlueStars = 50;
   static const initialYellowStars = 30;
 
   /// 예전 스타터팩 V2(하늘 0·노랑 0 계정 보충) 지급량. 기존 계정에 소급 적용하지 않도록 고정.
+  static const legacyStarterPackBlueStars = 5;
   static const legacyStarterPackYellowStars = 10;
 
   /// 레거시 호환 이름 (초기 만능별).
@@ -203,6 +204,10 @@ abstract final class StarEconomy {
 
   // --- 영어 프리미엄 (노랑 별) ---
   static const passageFullAnalysis = 10;
+
+  /// 빠른 AI 분석소 1회 (노랑 별). 기능마다 따로 조절한다.
+  static const quickEnglishAnalysis = 20;
+  static const quickNonfictionAnalysis = 30;
 
   /// AI 지문 추출(사진 → 지문) 1회 시도당 노랑 별 1개 (영어·국어 공통, 실패해도 환급 없음).
   static const passageAiExtract = 1;

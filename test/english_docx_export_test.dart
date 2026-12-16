@@ -6,7 +6,58 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:morpheusmath/features/english/domain/english_models.dart';
 import 'package:morpheusmath/features/english/services/english_analysis_docx_exporter.dart';
 import 'package:morpheusmath/features/english/services/english_docx_builder.dart';
+import 'package:morpheusmath/core/docx/morphe_closing_notice.dart';
 import 'package:morpheusmath/features/english/services/english_problem_set_exporter.dart';
+
+
+String _docXml(File file) {
+  final archive = ZipDecoder().decodeBytes(file.readAsBytesSync());
+  return utf8.decode(archive.findFile('word/document.xml')!.content as List<int>);
+}
+
+String _partXml(File file, String name) {
+  final archive = ZipDecoder().decodeBytes(file.readAsBytesSync());
+  return utf8.decode(archive.findFile(name)!.content as List<int>);
+}
+
+EnglishPassage _samplePassage() => EnglishPassage(
+      id: 'exam-sample',
+      title: 'Cats and Dogs',
+      text:
+          'Hello world. This is a test. Cats sleep often at night. Dogs run fast in parks. Birds fly high above trees. Fish swim deep under water.',
+      koreanTranslations: const ['안녕 세계.', '이것은 시험이다.'],
+    );
+
+Map<String, dynamic> _sampleBanks() => <String, dynamic>{
+      'title_ko': {
+        'good': [
+          {'title': '좋은 제목', 'reason': '주제'},
+        ],
+        'bad': [
+          {'title': '나쁜 제목1'},
+        ],
+      },
+      'grammar': {
+        'pool': [
+          {
+            'sentenceIndex': 2,
+            'wrongSentence': 'Cats sleeps often at night.',
+            'errorPhrase': 'sleeps',
+            'correctPhrase': 'sleep',
+            'explanation': '주어가 복수이므로 sleep이 맞다.',
+          },
+        ],
+        'questions': [
+          {
+            'question': 'Find the error',
+            'displayPassage': '① Cats sleeps often at night.',
+            'correctIndex': 0,
+            'options': ['①', '②', '③', '④', '⑤'],
+            'explanation': '주어가 복수이므로 sleep이 맞다.',
+          },
+        ],
+      },
+    };
 
 void main() {
   final tmp = Directory.systemTemp;
@@ -289,5 +340,216 @@ void main() {
     expect(await file.exists(), isTrue);
     expect(await file.length(), greaterThan(500));
     expect(file.path.contains('개념학습'), isTrue);
+  });
+
+
+  test('two-column exam has cover, continuous numbers, circled choices, notice', () async {
+    expect(EnglishProblemSetExporter.firstExamItemNumber, 1);
+    final file = await EnglishProblemSetExporter.exportSelected(
+      passage: _samplePassage(),
+      selectedKeys: const ['title_ko', 'grammar'],
+      banks: _sampleBanks(),
+      includeAnswers: true,
+      layout: LayoutMode.twoColumnExam,
+      directory: tmp,
+      fileName: 'exam_layout_check.docx',
+    );
+    final docXml = _docXml(file);
+    expect(docXml, contains('학년도 모페스쿨 실전 모의평가'));
+    expect(docXml, contains('영어 영역'));
+    expect(docXml, contains('반'));
+    expect(docXml, contains('①'));
+    expect(docXml, contains('정답 및 해설'));
+    expect(docXml, contains(MorpheClosingNotice.brandLine));
+    expect(docXml, contains('이 자료 다시 보기:'));
+    expect(docXml, contains('영어문제 제작소'));
+    expect(docXml, contains('>1. '));
+    expect(docXml, isNot(contains(RegExp(r'\[\d+점\]'))));
+    expect(docXml, contains('<w:cols w:num="2"'));
+    expect(docXml, contains('<w:cols w:num="1"/>'));
+    expect(docXml, contains('w:val="nextPage"'));
+    expect(docXml, contains('<w:cantSplit/>'));
+    final header = _partXml(file, 'word/header1.xml');
+    expect(header, contains('모페스쿨 영어 실전 문제지'));
+    expect(header, contains('영어 영역'));
+    final footer = _partXml(file, 'word/footer1.xml');
+    expect(footer, contains('PAGE'));
+    expect(footer, contains(MorpheClosingNotice.shortFooter));
+  });
+
+  test('single-column export still uses practice layout and notice', () async {
+    final file = await EnglishProblemSetExporter.exportSelected(
+      passage: _samplePassage(),
+      selectedKeys: const ['title_ko'],
+      banks: _sampleBanks(),
+      includeAnswers: true,
+      layout: LayoutMode.singleColumn,
+      directory: tmp,
+      fileName: 'practice_layout_check.docx',
+    );
+    final docXml = _docXml(file);
+    expect(docXml, contains('영어 문제지'));
+    expect(docXml, isNot(contains('실전 모의평가')));
+    expect(docXml, contains(MorpheClosingNotice.brandLine));
+    expect(docXml, contains('정답'));
+  });
+
+  test('exportMulti exam sheet writes to a given directory', () async {
+    final file = await EnglishProblemSetExporter.exportMulti(
+      configs: [
+        PassageTestConfig(
+          passage: _samplePassage(),
+          problemSets: {
+            'grammar': [
+              {
+                'question': 'Find the error',
+                'options': ['is', 'are', 'was', 'be', 'been'],
+                'correctIndex': 1,
+                'explanation': '복수 주어',
+              },
+            ],
+          },
+        ),
+      ],
+      layout: LayoutMode.twoColumnExam,
+      directory: tmp,
+      fileName: 'multi_exam_check.docx',
+    );
+    final docXml = _docXml(file);
+    expect(docXml, contains('실전 모의평가'));
+    expect(docXml, contains('①'));
+    expect(docXml, contains('정답 및 해설'));
+    expect(docXml, contains('Word 시험지 생성'));
+  });
+
+  test('analysis export ends with concept-path notice', () async {
+    final file = await EnglishAnalysisDocxExporter.export(
+      passage: _samplePassage(),
+      directory: tmp,
+      fileName: 'concept_notice_check.docx',
+    );
+    final docXml = _docXml(file);
+    expect(docXml, contains('Word 개념정리'));
+    expect(docXml, contains(MorpheClosingNotice.brandLine));
+  });
+
+  test('marker-only options are detected and written on one line', () async {
+    expect(EnglishDocxBuilder.isMarkerOnlyOption('①'), isTrue);
+    expect(EnglishDocxBuilder.isMarkerOnlyOption('A.'), isTrue);
+    expect(EnglishDocxBuilder.isMarkerOnlyOption('C)'), isTrue);
+    expect(EnglishDocxBuilder.isMarkerOnlyOption('3.'), isTrue);
+    expect(EnglishDocxBuilder.isMarkerOnlyOption('①  parks'), isFalse);
+    expect(EnglishDocxBuilder.isMarkerOnlyOption('B. are'), isFalse);
+    expect(
+      EnglishDocxBuilder.areMarkerOnlyOptions(const ['①', '②', '③', '④', '⑤']),
+      isTrue,
+    );
+    expect(
+      EnglishDocxBuilder.areMarkerOnlyOptions(const ['A.', 'B.', 'C.', 'D.', 'E.']),
+      isTrue,
+    );
+    expect(
+      EnglishDocxBuilder.areMarkerOnlyOptions(const ['is', 'are', 'was', 'be', 'been']),
+      isFalse,
+    );
+
+    final doc = EnglishDocxBuilder(title: 'choices');
+    doc.writeChoices(const ['①', '②', '③', '④', '⑤']);
+    doc.writeChoices(const ['A. is', 'B. are', 'C. was', 'D. be', 'E. been']);
+    doc.writeChoices(const ['1.', '2. extra']);
+    final file = await doc.save(fileName: 'choice_markers.docx', directory: tmp);
+    final xml = _docXml(file);
+    expect(xml, contains('①  ②  ③  ④  ⑤'));
+    expect(xml, contains('①  is'));
+    expect(xml, contains('②  are'));
+    expect(xml, contains('①'));
+    expect(xml, contains('②  extra'));
+    // 번호만 있는 목록을 빈 본문 줄로 반복하지 않는다.
+    expect('①  </w:t>'.allMatches(xml).length, 0);
+    expect('②  </w:t>'.allMatches(xml).length, 0);
+  });
+
+  test('exam grammar item keeps marker choices on one line', () async {
+    final file = await EnglishProblemSetExporter.exportSelected(
+      passage: _samplePassage(),
+      selectedKeys: const ['grammar'],
+      banks: _sampleBanks(),
+      includeAnswers: true,
+      layout: LayoutMode.twoColumnExam,
+      directory: tmp,
+      fileName: 'exam_marker_choices_check.docx',
+    );
+    final xml = _docXml(file);
+    expect(xml, contains('①  ②  ③  ④  ⑤'));
+    expect('①  </w:t>'.allMatches(xml).length, 0);
+  });
+
+  test('writes render samples under m3tmp', () async {
+    final dir = Directory('C:\\Users\\janghwi\\m3tmp\\word_exam_samples');
+    if (!dir.existsSync()) {
+      dir.createSync(recursive: true);
+    }
+    await EnglishProblemSetExporter.exportSelected(
+      passage: _samplePassage(),
+      selectedKeys: const ['title_ko', 'grammar'],
+      banks: _sampleBanks(),
+      includeAnswers: true,
+      layout: LayoutMode.twoColumnExam,
+      directory: dir,
+      fileName: 'english_exam_two_column.docx',
+    );
+    await EnglishProblemSetExporter.exportSelected(
+      passage: _samplePassage(),
+      selectedKeys: const ['title_ko', 'grammar'],
+      banks: _sampleBanks(),
+      includeAnswers: true,
+      layout: LayoutMode.singleColumn,
+      directory: dir,
+      fileName: 'english_practice_one_column.docx',
+    );
+    await EnglishProblemSetExporter.exportMulti(
+      configs: [
+        PassageTestConfig(
+          passage: _samplePassage(),
+          problemSets: {
+            'grammar': [
+              {
+                'question': 'Find the error',
+                'displayPassage': 'Cats sleeps often at night.',
+                'options': ['is', 'are', 'was', 'be', 'been'],
+                'correctIndex': 1,
+                'explanation': '복수 주어',
+              },
+            ],
+          },
+        ),
+      ],
+      layout: LayoutMode.twoColumnExam,
+      directory: dir,
+      fileName: 'english_exam_multi.docx',
+    );
+    await EnglishAnalysisDocxExporter.export(
+      passage: _samplePassage(),
+      directory: dir,
+      fileName: 'english_concept.docx',
+    );
+    await EnglishProblemSetExporter.exportSelected(
+      passage: _samplePassage(),
+      selectedKeys: const ['grammar'],
+      banks: _sampleBanks(),
+      includeAnswers: true,
+      layout: LayoutMode.twoColumnExam,
+      directory: dir,
+      fileName: 'english_exam_marker_choices.docx',
+    );
+    for (final name in [
+      'english_exam_two_column.docx',
+      'english_practice_one_column.docx',
+      'english_exam_multi.docx',
+      'english_concept.docx',
+      'english_exam_marker_choices.docx',
+    ]) {
+      expect(File('${dir.path}${Platform.pathSeparator}$name').existsSync(), isTrue);
+    }
   });
 }

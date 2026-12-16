@@ -71,6 +71,23 @@ ElemProblem pickWord(Random r, String prompt, String answer, List<String> pool, 
         {ElemFigure? figure, int count = 3}) =>
     choiceQ(r, prompt, answer, ([...pool]..remove(answer))..shuffle(r), explanation, figure: figure, count: count);
 
+
+/// 중등 객관식: 보기 5개. 부족한 칸은 계산으로 만든 오답(부호 실수, 나누기 빠짐 등)으로 채운다.
+/// 예/아니요·유리/무리처럼 판단형 답은 지어 넣지 않는다.
+ElemProblem midChoiceQ(Random r, String prompt, String answer, Iterable<String> wrong, String explanation,
+        {ElemFigure? figure}) =>
+    choiceQ(r, prompt, answer, wrong, explanation, figure: figure, count: 5, padComputed: true);
+
+/// 그림 객관식 5개. [wrong] 이 부족하고 답이 판단형이면 있는 보기만 쓴다.
+ElemProblem midFigureChoiceQ(Random r, String prompt, String answer, Iterable<String> wrong,
+        ElemFigure Function(String choice) figureOf, String explanation,
+        {ElemFigure? figure}) =>
+    figureChoiceQ(r, prompt, answer, wrong, figureOf, explanation, figure: figure, count: 5, padComputed: false);
+
+ElemProblem midPickNum(Random r, String prompt, int answer, List<int> deltas, String explanation,
+        {ElemFigure? figure}) =>
+    midChoiceQ(r, prompt, '$answer', nearInts(answer, deltas)..shuffle(r), explanation, figure: figure);
+
 // ───────────────────────── 개념 화면 ─────────────────────────
 
 ElemScreen introScreen(String text, {ElemFigure? figure}) =>
@@ -230,8 +247,8 @@ ElemProblem wordFrom(Random r, int index, ElemStageKind kind, WordSpec w) {
   final fig = kind == ElemStageKind.wordText ? null : w.figure;
   final hint = kind == ElemStageKind.wordHint && w.hint.isNotEmpty ? '\n(힌트: ${w.hint})' : '';
   if (index.isEven) {
-    return choiceQ(r, '${w.prompt}$hint\n알맞은 식은?', w.expr, [...w.wrongExprs]..shuffle(r),
-        '${w.expr} → ${w.explanation}', figure: fig, count: min(4, w.wrongExprs.length + 1));
+    return midChoiceQ(r, '${w.prompt}$hint\n알맞은 식은?', w.expr, [...w.wrongExprs]..shuffle(r),
+        '${w.expr} → ${w.explanation}', figure: fig);
   }
   return strQ('${w.prompt}$hint', w.answer, w.explanation, figure: fig);
 }

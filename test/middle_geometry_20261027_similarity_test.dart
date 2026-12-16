@@ -336,8 +336,8 @@ void main() {
           final problem = problems[i];
           items++;
           final options = _options(problem);
-          expect(options, hasLength(4), reason: problem.question);
-          expect(options.toSet(), hasLength(4), reason: problem.question);
+          expect(options, hasLength(5), reason: problem.question);
+          expect(options.toSet(), hasLength(5), reason: problem.question);
           expect(problem.explanation, isNot(contains('입니다')));
           expect(problem.explanation, isNot(contains('합니다')));
           expect(problem.question, isNot(contains('꼭짓각')));

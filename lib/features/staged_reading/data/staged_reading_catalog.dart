@@ -1,6 +1,13 @@
 // 단계별 훈련 카탈로그. 생성 파일을 모은다.
 
 import 'staged_reading_models.dart';
+import 'staged_reading_first_field_units.dart';
+import 'staged_reading_field_stage2_units.dart';
+import 'staged_reading_science_pilot.dart';
+import 'staged_reading_science_shadow.dart';
+import 'staged_reading_science_magnet.dart';
+import 'staged_reading_science_stage2.dart';
+import 'staged_reading_science_bridge.dart';
 import 'generated/staged_reading_philosophy_stage1.g.dart';
 import 'generated/staged_reading_philosophy_stage2.g.dart';
 import 'generated/staged_reading_philosophy_stage3.g.dart';
@@ -23,6 +30,16 @@ class StagedReadingCatalog {
     ...kStagedReadingPhilosophyStage5Units,
     ...kStagedReadingPhilosophyStage6Units,
     ...kStagedReadingPhilosophyStage7Units,
+    kScienceReadingPilot,
+    kScienceReadingShadow,
+    kScienceReadingMagnet,
+    ...kStagedReadingFirstFieldUnits,
+    ...kStagedReadingFieldStage2Units,
+    kScienceReadingDrying,
+    kScienceReadingFaraday,
+    kScienceReadingMoon,
+    kScienceReadingMoonModel,
+    kScienceReadingJupiterNotes,
   ];
 
   static List<StagedReadingUnit> unitsFor({

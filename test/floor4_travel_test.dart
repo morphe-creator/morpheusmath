@@ -9,15 +9,15 @@ void main() {
     expect(LobbyPlaceId.floor4.isFloor, isTrue);
     expect(
       lobbyTravelDestinations(LobbyPlaceId.floor1).map((e) => e.labelKo),
-      ['매점', '2층', '3층', '4층'],
+      ['매점', '2층', '3층', '4층', '5층'],
     );
     expect(
       lobbyTravelDestinations(LobbyPlaceId.floor4).map((e) => e.labelKo),
-      ['매점', '1층', '2층', '3층'],
+      ['매점', '1층', '2층', '3층', '5층'],
     );
     expect(
       lobbyTravelDestinations(LobbyPlaceId.shop).map((e) => e.labelKo),
-      ['1층', '2층', '3층', '4층'],
+      ['1층', '2층', '3층', '4층', '5층'],
     );
   });
 }

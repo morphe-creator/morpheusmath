@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-11-22T10:32:43.052254",
+  "exportedAt": "2026-12-05T15:51:50.202039",
   "bucketCount": 37,
   "buckets": [
     {
@@ -19,8 +19,8 @@
           "titleKo": "Lv 덧셈 한자리 덧셈 (올림)",
           "grade": "elementary",
           "sGradeSeconds": 1.5,
-          "question": "8 + 5 =",
-          "answer": "13"
+          "question": "7 + 4 =",
+          "answer": "11"
         }
       ]
     },
@@ -33,16 +33,16 @@
           "titleKo": "Lv 덧셈 연속 덧셈",
           "grade": "elementary",
           "sGradeSeconds": 2.0,
-          "question": "2 + 3 + 4 =",
-          "answer": "9"
+          "question": "4 + 6 + 9 =",
+          "answer": "19"
         },
         {
           "levelId": "add_05",
           "titleKo": "Lv 덧셈 두자리+한자리",
           "grade": "elementary",
           "sGradeSeconds": 2.0,
-          "question": "50 + 4 =",
-          "answer": "54"
+          "question": "98 + 1 =",
+          "answer": "99"
         }
       ]
     },
@@ -55,16 +55,16 @@
           "titleKo": "Lv10 곱셈(줄넘김) 11단",
           "grade": "elementary",
           "sGradeSeconds": 2.5,
-          "question": "11 × 3 =",
-          "answer": "33"
+          "question": "11 × 6 =",
+          "answer": "66"
         },
         {
           "levelId": "mul_12",
           "titleKo": "Lv11 곱셈(줄넘김) 12단",
           "grade": "elementary",
           "sGradeSeconds": 2.5,
-          "question": "12 × 2 =",
-          "answer": "24"
+          "question": "12 × 4 =",
+          "answer": "48"
         }
       ]
     },
@@ -77,16 +77,16 @@
           "titleKo": "Lv 덧셈 2+1 연속 덧셈",
           "grade": "elementary",
           "sGradeSeconds": 3.0,
-          "question": "78 + 2 + 7 + 2 =",
-          "answer": "89"
+          "question": "80 + 6 + 1 + 8 =",
+          "answer": "95"
         },
         {
           "levelId": "add_09",
           "titleKo": "Lv 덧셈 두자리 덧셈",
           "grade": "elementary",
           "sGradeSeconds": 3.0,
-          "question": "67 + 50 =",
-          "answer": "117"
+          "question": "16 + 70 =",
+          "answer": "86"
         }
       ]
     },
@@ -99,16 +99,16 @@
           "titleKo": "Lv 나눗셈 세자리÷한자리",
           "grade": "elementary",
           "sGradeSeconds": 3.5,
-          "question": "861 ÷ 7 =",
-          "answer": "123"
+          "question": "260 ÷ 5 =",
+          "answer": "52"
         },
         {
           "levelId": "div_adv_04",
           "titleKo": "Lv 나눗셈 세자리÷한자리 (나머지)",
           "grade": "elementary",
           "sGradeSeconds": 3.5,
-          "question": "182 ÷ 6 =",
-          "answer": "30R2"
+          "question": "802 ÷ 6 =",
+          "answer": "133R4"
         }
       ]
     },
@@ -121,16 +121,16 @@
           "titleKo": "Lv 덧셈 세자리+세자리",
           "grade": "elementary",
           "sGradeSeconds": 4.0,
-          "question": "621 + 688 =",
-          "answer": "1309"
+          "question": "772 + 946 =",
+          "answer": "1718"
         },
         {
           "levelId": "add_20",
           "titleKo": "Lv 덧셈 대분수 덧셈",
           "grade": "elementary",
           "sGradeSeconds": 4.0,
-          "question": "3 7/11 + 1 6/11 = ?\n(답: 번호만 1~5)\n1. 5 3/11\n2. 5 1/11\n3. 4 2/11\n4. 6 2/11\n5. 5 2/11",
-          "answer": "5"
+          "question": "3 6/7 + 1 3/7 = ?\n(답: 번호만 1~5)\n1. 4 9/14\n2. 4 2/7\n3. 5 2/7\n4. 5 1/7\n5. 5 3/7",
+          "answer": "3"
         }
       ]
     },
@@ -275,8 +275,8 @@
           "titleKo": "Lv 여러가지 수 최대공약수와 최소공배수 (개념)",
           "grade": "elementary",
           "sGradeSeconds": 7.5,
-          "question": "30과 18의 최대공약수는 어느 것인가요?\n(답: 번호만 1~4)\n1. 12\n2. 5\n3. 6\n4. 7",
-          "answer": "3"
+          "question": "30과 18의 최대공약수는 어느 것인가요?\n(답: 번호만 1~4)\n1. 5\n2. 7\n3. 12\n4. 6",
+          "answer": "4"
         },
         {
           "levelId": "E-PAT-02",
@@ -363,8 +363,8 @@
           "titleKo": "복소수근을 이용한 이차방정식의 계수 구하기",
           "grade": "high",
           "sGradeSeconds": 9.2,
-          "question": "3x² + b x + 60 = 0 (a=3, c=60) 의 한 근이 4+2i 일 때 b의 값은?\n1. -8\n2. -24\n3. 24\n4. -12",
-          "answer": "2"
+          "question": "3x² + b x + 60 = 0 (a=3, c=60) 의 한 근이 4+2i 일 때 b의 값은?\n1. -8\n2. -12\n3. 24\n4. -24",
+          "answer": "4"
         }
       ]
     },
@@ -399,8 +399,8 @@
           "titleKo": "11. ax²+bx+c 인수분해",
           "grade": "middle",
           "sGradeSeconds": 10.0,
-          "question": "2x²−4x−6 를 인수분해하면?\n1. (2x-3)(x+2)\n2. (2x-6)(x-4)\n3. (2x+2)(x-3)\n4. (2x+6)(x+1)",
-          "answer": "3"
+          "question": "2x²−4x−6 를 인수분해하면?\n1. (2x+2)(x-3)\n2. (2x+6)(x+1)\n3. (2x-6)(x-4)\n4. (2x-3)(x+2)",
+          "answer": "1"
         },
         {
           "levelId": "M-EQ-05",
@@ -421,7 +421,7 @@
           "titleKo": "12. 인수분해 종합",
           "grade": "middle",
           "sGradeSeconds": 10.5,
-          "question": "3x² − 12 를 인수분해하면?\n1. 3(x−2)(x+2)\n2. 3(x−12)\n3. (3x−2)(x+2)\n4. 3(x−4)(x+4)",
+          "question": "3x² − 12 를 인수분해하면?\n1. 3(x−2)(x+2)\n2. 3(x−4)(x+4)\n3. (3x−2)(x+2)\n4. 3(x−12)",
           "answer": "1"
         },
         {
@@ -429,8 +429,8 @@
           "titleKo": "Lv24. 평행·수직 종합",
           "grade": "high",
           "sGradeSeconds": 10.5,
-          "question": "기울기 1 인 직선과 기울기 -1 인 직선의 위치 관계는?\n1. 수직\n2. 일치\n3. 만나지 않음\n4. 평행",
-          "answer": "1"
+          "question": "y=x+1 과 y=x-4 의 위치 관계는?\n1. 한 점에서 만남(수직 아님)\n2. 평행\n3. 일치\n4. 수직",
+          "answer": "2"
         }
       ]
     },
@@ -443,7 +443,7 @@
           "titleKo": "절댓값 일차방정식",
           "grade": "middle",
           "sGradeSeconds": 11.0,
-          "question": "|x + 3| = 0 의 해는?\n1. x = −3\n2. x = 0\n3. 해 없음\n4. x = 3",
+          "question": "|3x − 6| = 3 의 해는?\n1. x = 1 또는 x = 3\n2. x = 1\n3. x = 3\n4. x = 2",
           "answer": "1"
         },
         {
@@ -451,8 +451,8 @@
           "titleKo": "절댓값 부등식",
           "grade": "middle",
           "sGradeSeconds": 11.0,
-          "question": "|x + 3| ≥ 3 의 해는?\n1. −6 ≤ x ≤ 0\n2. x ≤ −6 또는 x ≥ 0\n3. x < −6 또는 x > 0\n4. −6 < x < 0",
-          "answer": "2"
+          "question": "|x + 1| ≤ 3 의 해는?\n1. −4 < x < 2\n2. x < −4 또는 x > 2\n3. x ≤ −4 또는 x ≥ 2\n4. −4 ≤ x ≤ 2",
+          "answer": "4"
         }
       ]
     },
@@ -465,7 +465,7 @@
           "titleKo": "미적분 · 배각·반각 공식",
           "grade": "high",
           "sGradeSeconds": 11.5,
-          "question": "sin 2θ = 1 이고 0 < θ < π 일 때 θ 는?\n1. π/4\n2. π/6\n3. π/2\n4. π/3",
+          "question": "세트 1: sin 2θ를 알맞게 나타낸 것은?\n1. 2 sin θ cos θ\n2. sin²θ+cos²θ\n3. sin θ+cos θ\n4. 1−2cos²θ",
           "answer": "1"
         },
         {
@@ -473,8 +473,8 @@
           "titleKo": "Lv38. 현의 방정식",
           "grade": "high",
           "sGradeSeconds": 11.5,
-          "question": "원 x²+y²=25 에서 중점이 (0, 4)인 현은 y=?",
-          "answer": "4"
+          "question": "원 x²+y²=16 에서 중점이 (0, 3)인 현은 y=?",
+          "answer": "3"
         }
       ]
     },
@@ -495,8 +495,8 @@
           "titleKo": "이차방정식 종합",
           "grade": "middle",
           "sGradeSeconds": 12.0,
-          "question": "2x² + 8x + 6 = 0의 해는?\n1. x=0, −3\n2. x=1, 3\n3. x=−1, −3\n4. x=−1, −2",
-          "answer": "3"
+          "question": "2x² + 8x + 6 = 0의 해는?\n1. x=0, −3\n2. x=−1, −3\n3. x=−1, −2\n4. x=1, 3",
+          "answer": "2"
         }
       ]
     },
@@ -509,16 +509,16 @@
           "titleKo": "삼각함수 부등식",
           "grade": "high",
           "sGradeSeconds": 12.5,
-          "question": "세트 17: 0≤θ<2π에서 sin θ>0의 해는?\n1. π<θ<2π\n2. θ=π/2\n3. 0<θ<π\n4. 모든 실수",
-          "answer": "3"
+          "question": "0 ≤ θ ≤ π 에서 cos θ ≥ √3/2 인 범위는?\n1. 0 ≤ θ ≤ π/3\n2. 0 ≤ θ ≤ π/6\n3. π/6 ≤ θ ≤ π/2\n4. π/3 ≤ θ ≤ π",
+          "answer": "2"
         },
         {
           "levelId": "H-PE-15",
           "titleKo": "Lv15. 순열을 이용한 확률 1",
           "grade": "high",
           "sGradeSeconds": 12.5,
-          "question": "9명이 일렬로 설 때 A와 B가 이웃하여 설 확률은? (기약분수)",
-          "answer": "2/9"
+          "question": "10명 중 특정 2명이 나란히 서게 될 확률은? (기약분수)",
+          "answer": "1/5"
         }
       ]
     },
@@ -531,16 +531,16 @@
           "titleKo": "Lv16. 순열을 이용한 확률 2",
           "grade": "high",
           "sGradeSeconds": 13.0,
-          "question": "7명을 임의로 일렬로 세울 때, A가 맨 앞에 설 확률은? (기약분수)",
-          "answer": "1/7"
+          "question": "5명을 임의로 일렬로 세울 때, A가 맨 앞에 설 확률은? (기약분수)",
+          "answer": "1/5"
         },
         {
           "levelId": "H-FN-29",
           "titleKo": "함수7 (역함수)",
           "grade": "high",
           "sGradeSeconds": 13.0,
-          "question": "f(x)=4x−4, g(x)=x+5일 때, (f∘g)⁻¹(x)는?\n1. (x−15)/4\n2. (x−1)/4\n3. (x−16)/4\n4. (x+16)/4\n5. (−x+16)/4",
-          "answer": "3"
+          "question": "일대일대응 f에 대하여 f(1)=4, f(2)=1, f(3)=2, f(4)=3일 때, f⁻¹(1)+f⁻¹(2)의 값은?\n1. 3\n2. 5\n3. 6\n4. 7\n5. 4",
+          "answer": "2"
         }
       ]
     },
@@ -561,8 +561,8 @@
           "titleKo": "함수8 (일반 종합)",
           "grade": "high",
           "sGradeSeconds": 14.0,
-          "question": "정의역과 공역이 모두 실수 전체일 때, 다음 함수 중 일대일대응인 것만을 있는 대로 고른 것은?\nㄱ. f(x)=−x+2\nㄴ. g(x)=x²\nㄷ. h(x)=x\n1. ㄴ\n2. ㄱ, ㄷ\n3. ㄱ\n4. ㄱ, ㄴ\n5. ㄷ",
-          "answer": "2"
+          "question": "X={1, 2, 3}에서 Y={1, 2, 3, 4}로의 일대일함수 f 중 f(1)=2인 것의 개수는?\n1. 12\n2. 4\n3. 6\n4. 8\n5. 24",
+          "answer": "3"
         }
       ]
     },
@@ -619,16 +619,16 @@
           "titleKo": "미분15 (최대·최소와 방정식·부등식 활용)",
           "grade": "high",
           "sGradeSeconds": 17.0,
-          "question": "한 변이 6 cm인 정사각형 종이의 네 모서리에서 한 변이 x cm인 정사각형을 잘라 상자를 만든다. 올바른 허용 범위·부피 함수·최대 부피는?\n1. x>0, V(x)=(6−2x)², 최대 36 cm³이고 x=0\n2. 0<x<3, V(x)=x(6−x)², 최대 25 cm³이고 x=1\n3. 0<x<6, V(x)=x²(6−2x), 최대 8 cm³이고 x=2\n4. 0<x<3, V(x)=x(6−2x)², 최대 16 cm³이고 x=1\n5. 0≤x≤6, V(x)=x(6−x)², 최대 16 cm²이고 x=1",
-          "answer": "4"
+          "question": "모든 x∈[−2,1]에서 x²+2x+C>0이 되게 하는 실수 C에 대한 옳은 설명은?\n1. C>1이며 가능한 C의 최솟값은 없다.\n2. C≥1이고 가능한 C의 최솟값은 1이다.\n3. C>1이고 가능한 C의 최솟값은 1이다.\n4. C>0이고 가능한 C의 최솟값은 없다.\n5. C≤1이고 가능한 C의 최댓값은 1이다.",
+          "answer": "1"
         },
         {
           "levelId": "H-INT-17",
           "titleKo": "적분15 (정의된 함수의 극값·최대최소·극한)",
           "grade": "high",
           "sGradeSeconds": 17.0,
-          "question": "F(x)=∫_{0}^{x}(t²−5t+4) dt의 구간 [0,5]에서 최댓값은?\n1. 5\n2. −(8)/(3)\n3. 3\n4. (11)/(6)\n5. −(5)/(6)",
-          "answer": "4"
+          "question": "F(x)=∫_{0}^{x}(3t²−6t) dt의 구간 [0,4]에서 최댓값은?\n1. 16\n2. −4\n3. 4\n4. 24\n5. 32",
+          "answer": "1"
         }
       ]
     },
@@ -649,7 +649,7 @@
           "titleKo": "미분4 (그래프에서 극한·연속·미분가능 판정)",
           "grade": "high",
           "sGradeSeconds": 18.0,
-          "question": "함수 f는 3을 포함하는 열린구간에서 정의되어 있다. f(3)=2이고 x→3에서 좌극한과 우극한이 모두 2라는 정보만 주어졌다. 반드시 옳은 설명은?\n1. 이미 미분가능함이 확인되었다.\n2. 함수값과 극한이 같으면 좌우 기울기도 반드시 같다.\n3. 미분계수는 2이다.\n4. 연속임은 알 수 있지만 미분가능성에는 기울기 정보가 더 필요하다.\n5. 좌우 기울기는 모두 0이다.",
+          "question": "“f(x)=|(x−1)²(x+2)|는 절댓값이 있으므로 x=1에서 미분가능하지 않다.”라는 설명을 바르게 고친 것은?\n1. 모든 실수에서 미분가능하다.\n2. x=1에서만 미분가능하지 않다.\n3. 모든 실수에서 미분가능하지 않다.\n4. x=1에서는 미분가능하고, 미분가능하지 않은 x는 −2이다.\n5. x=−2와 1에서 모두 미분가능하지 않다.",
           "answer": "4"
         }
       ]
@@ -663,16 +663,16 @@
           "titleKo": "미분13 (사차함수의 그래프와 계수)",
           "grade": "high",
           "sGradeSeconds": 19.0,
-          "question": "함수 f(x)=x⁴−8x²+16의 극댓값과 극솟값은?\n1. 극댓값 0, 극솟값 16\n2. 극댓값 16, 극솟값 −16\n3. 극댓값 0, 극솟값 −16\n4. 극댓값 16, 극솟값 0\n5. 극댓값 32, 극솟값 0",
-          "answer": "4"
+          "question": "함수 f(x)=x⁴−8x²+16의 극댓값과 극솟값은?\n1. 극댓값 0, 극솟값 16\n2. 극댓값 0, 극솟값 −16\n3. 극댓값 16, 극솟값 0\n4. 극댓값 32, 극솟값 0\n5. 극댓값 16, 극솟값 −16",
+          "answer": "3"
         },
         {
           "levelId": "H-DER-13",
           "titleKo": "미분17 (곡선 밖 점에서의 접선) [심화]",
           "grade": "high",
           "sGradeSeconds": 19.0,
-          "question": "f(x)=x³−3x²+2x+5와 P(1,7)의 접점 조건이 −2t(t²−3t+3)=0이다. t로 나눈 뒤 접선이 없다고 한 풀이의 바른 교정은?\n1. t=0을 복원하면 접선은 y=2x+5이다.\n2. 이차식에 실근이 없으므로 학생의 결론이 옳다.\n3. t=0을 복원하면 접선은 y=2x+5와 y=−x+6이다.\n4. t=0을 복원하면 접선은 y=2x+7이다.\n5. t=1을 골라 y=−x+8로 정한다.",
-          "answer": "1"
+          "question": "곡선 y=4x³에 접하면서 P(−1,0)를 지나는 직선 중 접점이 제3사분면에 있는 직선은?\n1. y=0\n2. y=−27x−27\n3. y=27x−27\n4. y=27x+27\n5. y=27x+27/2",
+          "answer": "4"
         }
       ]
     },
@@ -693,7 +693,7 @@
           "titleKo": "미분14 (그래프와 실근의 개수)",
           "grade": "high",
           "sGradeSeconds": 20.0,
-          "question": "곡선 y=x³−3x+1과 직선 y=x+1의 교점의 서로 다른 x좌표 개수는?\n1. 3개\n2. 0개\n3. 4개\n4. 2개\n5. 1개",
+          "question": "f(x)=−(x+2)³+6이다. f(x)=k의 서로 다른 실근 수에 대한 옳은 설명은?\n1. 모든 실수 k에 대하여 1개이다.\n2. k=6일 때 2개이고 나머지는 1개이다.\n3. k=6일 때만 3개이다.\n4. 모든 실수 k에 대하여 3개이다.\n5. k>6이면 3개, k<6이면 1개이다.",
           "answer": "1"
         }
       ]
@@ -707,8 +707,8 @@
           "titleKo": "적분26 (적분 통합 모의) [심화]",
           "grade": "high",
           "sGradeSeconds": 22.0,
-          "question": "연속함수 f가 ∫_{0}^{x}(x−t)f(t) dt=3x³+2x²을 만족한다. f(2)의 값은?\n1. 40\n2. 80\n3. 38\n4. 41\n5. 37",
-          "answer": "1"
+          "question": "다항함수 f, g가 (f+g)′(x)=2x+1, (fg)′(x)=3x²+14x+2, f(0)=7, g(0)=2를 만족한다. f(2)+g(−1)의 값은?\n1. 6\n2. 13\n3. 10\n4. 12\n5. 14",
+          "answer": "4"
         }
       ]
     },
@@ -721,16 +721,16 @@
           "titleKo": "미분22 (미분 기본 통합 모의)",
           "grade": "high",
           "sGradeSeconds": 25.0,
-          "question": "f(x)=|x|에 구간 [1,3]에서 평균값 정리를 적용하는 것에 대한 설명으로 옳은 것은?\n1. 양 끝값이 다르므로 적용할 수 없다.\n2. 적용할 수 있고, 열린구간 (1,3)의 모든 c가 결론을 만족한다.\n3. 적용할 수 있지만 결론을 만족하는 c는 c=2 하나뿐이다.\n4. x=0에서 미분가능하지 않으므로 적용할 수 없다.\n5. 적용할 수 있지만 결론을 만족하는 c는 없다.",
-          "answer": "2"
+          "question": "모든 실수 x에 대하여 x⁴−4x+a≥0이 성립하도록 하는 실수 a의 최솟값은?\n1. 1\n2. 4\n3. 0\n4. 3\n5. −3",
+          "answer": "4"
         },
         {
           "levelId": "H-DER-21",
           "titleKo": "미분23 (미분 심화 통합 모의) [심화]",
           "grade": "high",
           "sGradeSeconds": 25.0,
-          "question": "f(x)=−x³+3x²+1이고 P(0,k)는 곡선 위에 없는 점이다. P를 지나는 접선의 접점 조건은 H(t)=k, H(t)=2t³−3t²+1이다. P를 지나는 서로 다른 접선이 정확히 두 개가 되는 모든 k는?\n1. k=1\n2. k=0 또는 k=1\n3. k=0\n4. 0<k<1\n5. k<0 또는 k>1",
-          "answer": "3"
+          "question": "삼차함수 f(x)=ax³+bx²+cx+d (a≠0)가 다섯 조건 f(0)=0, f(1)=1, f′(0)=1, f′(1)=1, f(1)−f(0)=1을 만족한다고 한다. 옳은 결론은?\n1. f(x)=x가 조건을 만족하는 삼차함수이다.\n2. 마지막 조건은 중복이고 계수의 해는 (a,b,c,d)=(0,0,1,0)뿐이라 삼차함수는 없다.\n3. f(x)=x³이 유일한 삼차함수이다.\n4. 조건이 다섯 개이므로 차수와 상관없이 다항식 해가 전혀 없다.\n5. 조건을 만족하는 삼차함수는 무한히 많다.",
+          "answer": "2"
         }
       ]
     },
@@ -743,16 +743,16 @@
           "titleKo": "Lv30. 원과 직선의 위치 관계",
           "grade": "high",
           "sGradeSeconds": 30.0,
-          "question": "원 x²+y²=25 과 직선 3x+4y+35=0 의 교점 개수는?\n1. 0\n2. 2\n3. 1\n4. 4",
-          "answer": "1"
+          "question": "원 x²+y²=25 과 직선 3x+4y+25=0 의 교점 개수는?\n1. 4\n2. 1\n3. 0\n4. 2",
+          "answer": "2"
         },
         {
           "levelId": "H-GEO-45",
           "titleKo": "Lv31. 원과 직선의 교점",
           "grade": "high",
           "sGradeSeconds": 30.0,
-          "question": "원 x²+y²=36 과 직선 x=0 의 교점의 양수 y좌표는?",
-          "answer": "6"
+          "question": "원 x²+y²=16 과 직선 x=0 의 교점의 양수 y좌표는?",
+          "answer": "4"
         }
       ]
     },
@@ -787,16 +787,16 @@
           "titleKo": "절댓값 부등식 (2) 두 개",
           "grade": "high",
           "sGradeSeconds": 60.0,
-          "question": "|x - 2| + |x - 5| > 5 의 해는?\n1. x < 1 또는 x > 6\n2. 1 < x < 7\n3. x < 0 또는 x > 6\n4. 1 < x < 6",
-          "answer": "1"
+          "question": "|x - 2| + |x - 5| > 5 의 해는?\n1. 1 < x < 7\n2. 1 < x < 6\n3. x < 1 또는 x > 6\n4. x < 0 또는 x > 6",
+          "answer": "3"
         },
         {
           "levelId": "H-EQ-08",
           "titleKo": "절댓값 부등식 (2) 두 개의 부등식2",
           "grade": "high",
           "sGradeSeconds": 60.0,
-          "question": "3|x - 1| + |x - 3| ≤ 14 의 해는?\n1. x < -3 또는 x > 5\n2. -2 < x < 6\n3. -2 ≤ x ≤ 5\n4. x ≤ -2 또는 x ≥ 5",
-          "answer": "3"
+          "question": "3|x - 1| + |x - 3| ≤ 14 의 해는?\n1. -2 ≤ x ≤ 5\n2. -2 < x < 6\n3. x < -3 또는 x > 5\n4. x ≤ -2 또는 x ≥ 5",
+          "answer": "1"
         }
       ]
     }

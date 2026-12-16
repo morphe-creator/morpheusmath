@@ -27,8 +27,8 @@ String _selected(MathProblem problem) {
 
 void _expectAnswer(MathProblem problem, String expected) {
   final options = _options(problem);
-  expect(options, hasLength(4), reason: problem.question);
-  expect(options.toSet(), hasLength(4), reason: problem.question);
+  expect(options, hasLength(5), reason: problem.question);
+  expect(options.toSet(), hasLength(5), reason: problem.question);
   expect(options.where((option) => option == expected), hasLength(1), reason: problem.question);
   expect(_selected(problem), expected, reason: problem.question);
 }

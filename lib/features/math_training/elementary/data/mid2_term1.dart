@@ -200,13 +200,17 @@ List<String> _dotWrongs(_Rep e) {
   }
   final rev = e.block.split('').reversed.join();
   if (rev != e.block && _canonical(e.head, rev)) add(_Rep(e.whole, e.head, rev));
-  out.add('${e.whole}.${e.head}${e.block}');
+  out.add('${e.whole}.${e.head}${e.block}'); // 점을 빼먹음
+  add(_Rep(e.whole + 1, e.head, e.block)); // 정수 부분을 하나 더함
+  if (e.whole > 0) add(_Rep(e.whole - 1, e.head, e.block));
+  if (e.head.isNotEmpty && e.head != e.block) add(_Rep(e.whole, e.block, e.head)); // 순환마디를 바꿈
+  if (e.block.length == 1) add(_Rep(e.whole, e.head, '${e.block}${e.block}'));
   return out;
 }
 
 ElemProblem _dotChoice(Random r, String prompt, _Rep e, String explanation) {
   final wrongs = _dotWrongs(e)..shuffle(r);
-  return choiceQ(r, prompt, e.dotted, wrongs, explanation, count: min(3, wrongs.length + 1));
+  return midChoiceQ(r, prompt, e.dotted, wrongs, explanation);
 }
 
 /// 순환소수를 분수로 고치는 문항(답은 기약분수).
@@ -324,7 +328,7 @@ final ElemTree _m2Rat1 = manuscriptTree(
             wrongs.add(s);
             notes.add('$s의 분모 $d = ${_fac(d)}');
           }
-          return choiceQ(r, '다음 중 유한소수로 나타낼 수 있는 것은?', right, wrongs,
+          return midChoiceQ(r, '다음 중 유한소수로 나타낼 수 있는 것은?', right, wrongs,
               '${_whyFinite(a * k, b * k)} ${notes.join(', ')}에는 2와 5가 아닌 소인수가 있어요.');
         case 1:
           // {a/den} 이 유한소수가 되는 가장 작은 a
@@ -431,9 +435,9 @@ final ElemTree _m2Rat3 = manuscriptTree(
           }
           near.shuffle(r);
           far.shuffle(r);
-          return choiceQ(r, '순환소수 ${e.dotted}${_j(e.batchim, '을', '를')} x로 놓고 분수로 고칠 때, 소수 부분이 없어지는 식은?',
+          return midChoiceQ(r, '순환소수 ${e.dotted}${_j(e.batchim, '을', '를')} x로 놓고 분수로 고칠 때, 소수 부분이 없어지는 식은?',
               right, [...near, ...far],
-              '${e.head.isEmpty ? '소수점 바로 뒤부터' : '순환하지 않는 숫자 ${e.head.length}개 뒤에'} 마디 ${e.block.length}자리가 되풀이돼요. $right를 계산하면 소수 부분이 같아져 사라져요.', count: 4);
+              '${e.head.isEmpty ? '소수점 바로 뒤부터' : '순환하지 않는 숫자 ${e.head.length}개 뒤에'} 마디 ${e.block.length}자리가 되풀이돼요. $right를 계산하면 소수 부분이 같아져 사라져요.');
       }
     }),
     stage('중2-순환-03', 'compute2', _c, '순환소수를 분수로 · 변형', 16, 'M2-RAT-03-C2', (r, i) {

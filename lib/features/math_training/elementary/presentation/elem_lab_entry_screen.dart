@@ -5,62 +5,17 @@
 library;
 
 import 'package:flutter/material.dart';
-import 'package:morpheusmath/features/math_training/elementary/presentation/elem_course_screen.dart';
-import 'package:morpheusmath/features/math_training/elementary/presentation/elem_widgets.dart';
-import 'package:morpheusmath/features/science/presentation/mech_energy/ey_chrome.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/elem_progress_store.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_lab_grade_picker.dart';
 
 class ElemLabEntryScreen extends StatelessWidget {
-  const ElemLabEntryScreen({super.key, this.enableSound = true});
+  const ElemLabEntryScreen({super.key, this.enableSound = true, this.store});
 
   final bool enableSound;
+  final ElemProgressStore? store;
 
   @override
   Widget build(BuildContext context) {
-    return ElemPageScaffold(
-      title: '초등 학습소',
-      body: Padding(
-        padding: const EdgeInsets.fromLTRB(8, 8, 8, 4),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            const Text(
-              '학년을 고르면 그 학년 개념정리·연산으로 바로 가요.',
-              style: TextStyle(
-                color: EyChrome.inkSoft,
-                fontSize: 16,
-                fontWeight: FontWeight.w700,
-                height: 1.35,
-              ),
-            ),
-            const Spacer(),
-            Row(
-              children: [
-                for (var g = 1; g <= 6; g++) ...[
-                  if (g > 1) const SizedBox(width: 8),
-                  Expanded(
-                    child: FilledButton(
-                      key: ValueKey('elem-lab-grade-$g'),
-                      style: elemFilled(),
-                      onPressed: () {
-                        Navigator.of(context).push(
-                          MaterialPageRoute<void>(
-                            builder: (_) => ElemCourseScreen(
-                              grade: g,
-                              enableSound: enableSound,
-                            ),
-                          ),
-                        );
-                      },
-                      child: Text('초$g'),
-                    ),
-                  ),
-                ],
-              ],
-            ),
-            const Spacer(),
-          ],
-        ),
-      ),
-    );
+    return ElemLabGradePicker(middle: false, enableSound: enableSound, store: store);
   }
 }

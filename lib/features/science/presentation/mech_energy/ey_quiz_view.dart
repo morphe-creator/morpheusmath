@@ -4,6 +4,7 @@ import 'package:morpheusmath/features/science/data/mech_energy/ey_plain_text.dar
 import 'package:morpheusmath/features/science/presentation/mech_energy/ey_chrome.dart';
 import 'package:morpheusmath/features/science/presentation/mech_energy/ey_concept_view.dart';
 import 'package:morpheusmath/features/science/presentation/mech_energy/ey_math_text.dart';
+import 'package:morpheusmath/features/science/presentation/mech_energy/ey_scratch_pad.dart';
 
 const _circled = ['①', '②', '③', '④', '⑤'];
 
@@ -105,7 +106,9 @@ class EyQuizView extends StatelessWidget {
                 flex: 44,
                 child: EyPaperCard(
                   key: const ValueKey('ey-explain'),
-                  child: _explain(),
+                  child: answered
+                      ? _explain()
+                      : EyScratchPad(key: ValueKey('ey-scratch-${item.id}')),
                 ),
               ),
             ],
@@ -147,7 +150,9 @@ class EyQuizView extends StatelessWidget {
   (Color, Color) _choiceColors(int i) {
     final isSel = selected == i;
     final isCorrect = i == item.correctIndex;
-    if (answered && isCorrect) return (EyChrome.choiceCorrect, EyChrome.correctInk);
+    if (answered && isCorrect) {
+      return (EyChrome.choiceCorrect, EyChrome.correctInk);
+    }
     if (answered && isSel) return (EyChrome.choiceWrong, EyChrome.wrongInk);
     if (isSel) return (EyChrome.choiceSelected, EyChrome.seal);
     return (EyChrome.paperCard, EyChrome.line);
@@ -200,7 +205,10 @@ class EyQuizView extends StatelessWidget {
                             errorBuilder: (_, _, _) => const Center(
                               child: Text(
                                 '그림 없음',
-                                style: TextStyle(color: EyChrome.ink, fontSize: 11),
+                                style: TextStyle(
+                                  color: EyChrome.ink,
+                                  fontSize: 11,
+                                ),
                               ),
                             ),
                           ),
@@ -234,7 +242,10 @@ class EyQuizView extends StatelessWidget {
       color: fill,
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.circular(8),
-        side: BorderSide(color: border, width: isSel || (answered && isCorrect) ? 1.8 : 1.1),
+        side: BorderSide(
+          color: border,
+          width: isSel || (answered && isCorrect) ? 1.8 : 1.1,
+        ),
       ),
       child: InkWell(
         key: ValueKey('ey-choice-$i'),
@@ -281,7 +292,8 @@ class EyQuizView extends StatelessWidget {
       );
     }
     final ok = selected == item.correctIndex;
-    final wrong = (!ok && selected != null && selected! < item.wrongReasons.length)
+    final wrong =
+        (!ok && selected != null && selected! < item.wrongReasons.length)
         ? item.wrongReasons[selected!]
         : null;
     final answerMark = item.isOx

@@ -1,0 +1,424 @@
+{
+  "unit": "SCI2-06",
+  "status": "2~5차 개정 후보 / JSON·TXT 정적 검증, 앱 호환 별도 확인",
+  "ox": [
+    {
+      "id": "SCI2-06-OX-01",
+      "statement": "수화된 Cu²⁺는 일반적으로 푸른색을 띤다.",
+      "answer": "O",
+      "explanation": "물에 둘러싸인 구리 이온의 특징이다."
+    },
+    {
+      "id": "SCI2-06-OX-02",
+      "statement": "아연판에 구리가 붙으면 아연은 환원된 것이다.",
+      "answer": "X",
+      "explanation": "아연은 산화되어 용액으로 들어간다."
+    },
+    {
+      "id": "SCI2-06-OX-03",
+      "statement": "철의 일반적인 부식에는 물과 산소가 중요하다.",
+      "answer": "O",
+      "explanation": "두 조건을 통제한 비교 실험으로 확인할 수 있다."
+    },
+    {
+      "id": "SCI2-06-OX-04",
+      "statement": "철 제련에서 CO는 산화 철을 환원시킨다.",
+      "answer": "O",
+      "explanation": "CO는 산소를 얻어 CO₂가 된다."
+    },
+    {
+      "id": "SCI2-06-OX-05",
+      "statement": "메테인의 완전 연소에서는 CO가 주된 탄소 생성물이다.",
+      "answer": "X",
+      "explanation": "완전 연소의 탄소 생성물은 CO₂이다."
+    },
+    {
+      "id": "SCI2-06-OX-06",
+      "statement": "염산과 수산화 나트륨의 중화는 대표적인 산화·환원 반응이다.",
+      "answer": "X",
+      "explanation": "이 중화에는 산화수 변화가 없다."
+    }
+  ],
+  "questions": [
+    {
+      "id": "SCI2-06-D01",
+      "kind": "자료해석",
+      "stimulus": {
+        "type": "table",
+        "columns": [
+          "시험관",
+          "철못을 넣은 환경"
+        ],
+        "rows": [
+          [
+            "A",
+            "건조한 공기"
+          ],
+          [
+            "B",
+            "공기와 접촉한 물"
+          ],
+          [
+            "C",
+            "녹아 있는 산소를 제거한 물을 넣고 밀폐"
+          ]
+        ]
+      },
+      "question": "같은 철못을 표의 시험관 A~C에 하나씩 넣었다. 철못을 두는 시간과 온도가 같을 때, 녹이 가장 잘 생기는 시험관은?",
+      "options": [
+        {
+          "text": "A",
+          "feedback": "물이 부족하다."
+        },
+        {
+          "text": "B",
+          "feedback": "맞아요. B에는 물과 산소가 함께 있다."
+        },
+        {
+          "text": "C",
+          "feedback": "산소가 부족하다."
+        },
+        {
+          "text": "A와 C",
+          "feedback": "두 조건 모두 B보다 제한된다."
+        },
+        {
+          "text": "세 곳 동일",
+          "feedback": "물과 산소 조건이 다르다."
+        }
+      ],
+      "answer_index": 2,
+      "explanation": "B에는 물과 산소가 함께 있다."
+    },
+    {
+      "id": "SCI2-06-D02",
+      "kind": "자료해석",
+      "stimulus": null,
+      "question": "가상 모형: Cu²⁺ 12N개 중 8N개가 Zn과 반응했다. 반응 후 남은 Cu²⁺ 수는?",
+      "options": [
+        {
+          "text": "2N개",
+          "feedback": "12−8을 계산한다."
+        },
+        {
+          "text": "8N개",
+          "feedback": "8N은 반응량이다."
+        },
+        {
+          "text": "4N개",
+          "feedback": "맞아요. 12N−8N=4N이다."
+        },
+        {
+          "text": "12N개",
+          "feedback": "12N은 초기량이다."
+        },
+        {
+          "text": "20N개",
+          "feedback": "반응량을 더하면 안 된다."
+        }
+      ],
+      "answer_index": 3,
+      "explanation": "12N−8N=4N이다."
+    },
+    {
+      "id": "SCI2-06-P1-01",
+      "kind": "실전문제 세트 1",
+      "stimulus": null,
+      "question": "검은색 산화 구리의 화학식은?",
+      "options": [
+        {
+          "text": "Cu",
+          "feedback": "금속 구리는 적갈색이다."
+        },
+        {
+          "text": "CuO",
+          "feedback": "맞아요. CuO는 검은색 고체이다."
+        },
+        {
+          "text": "Cu²⁺",
+          "feedback": "수화 구리 이온은 푸른색이다."
+        },
+        {
+          "text": "Zn",
+          "feedback": "Zn은 아연이다."
+        },
+        {
+          "text": "Zn²⁺",
+          "feedback": "Zn²⁺는 아연 이온이다."
+        }
+      ],
+      "answer_index": 2,
+      "explanation": "CuO는 검은색 고체이다."
+    },
+    {
+      "id": "SCI2-06-P1-02",
+      "kind": "실전문제 세트 1",
+      "stimulus": null,
+      "question": "아연판을 황산구리 수용액에 넣었을 때 석출되는 물질은?",
+      "options": [
+        {
+          "text": "CuO",
+          "feedback": "산화물이 아니라 금속이 생긴다."
+        },
+        {
+          "text": "ZnO",
+          "feedback": "아연 산화물이 석출되는 반응이 아니다."
+        },
+        {
+          "text": "Cu",
+          "feedback": "맞아요. 구리 이온이 전자를 받아 금속 구리가 된다."
+        },
+        {
+          "text": "Zn²⁺",
+          "feedback": "Zn²⁺는 용액으로 들어간다."
+        },
+        {
+          "text": "SO₄²⁻",
+          "feedback": "황산 이온은 구경꾼 이온이다."
+        }
+      ],
+      "answer_index": 3,
+      "explanation": "구리 이온이 전자를 받아 금속 구리가 된다."
+    },
+    {
+      "id": "SCI2-06-P1-03",
+      "kind": "실전문제 세트 1",
+      "stimulus": null,
+      "question": "Fe₂O₃ + 3CO → 2Fe + 3CO₂에서 산소를 얻는 물질은?",
+      "options": [
+        {
+          "text": "Fe₂O₃",
+          "feedback": "산화 철은 산소를 잃는다."
+        },
+        {
+          "text": "Fe",
+          "feedback": "Fe는 생성물이다."
+        },
+        {
+          "text": "CO₂",
+          "feedback": "CO₂는 산소를 얻은 결과이다."
+        },
+        {
+          "text": "CO",
+          "feedback": "맞아요. CO가 산소를 얻어 CO₂가 된다."
+        },
+        {
+          "text": "H₂O",
+          "feedback": "물은 이 반응식에 없다."
+        }
+      ],
+      "answer_index": 4,
+      "explanation": "CO가 산소를 얻어 CO₂가 된다."
+    },
+    {
+      "id": "SCI2-06-P1-04",
+      "kind": "실전문제 세트 1",
+      "stimulus": null,
+      "question": "CH₄ + 2O₂ → CO₂ + 2H₂O에서 탄소를 포함하는 생성물은?",
+      "options": [
+        {
+          "text": "H₂O",
+          "feedback": "물에는 탄소가 없다."
+        },
+        {
+          "text": "O₂",
+          "feedback": "산소는 반응물이다."
+        },
+        {
+          "text": "CH₄",
+          "feedback": "메테인은 반응물이다."
+        },
+        {
+          "text": "H₂",
+          "feedback": "수소 기체는 생성되지 않는다."
+        },
+        {
+          "text": "CO₂",
+          "feedback": "맞아요. 탄소 원자는 CO₂로 이동한다."
+        }
+      ],
+      "answer_index": 5,
+      "explanation": "탄소 원자는 CO₂로 이동한다."
+    },
+    {
+      "id": "SCI2-06-P1-05",
+      "kind": "실전문제 세트 1",
+      "stimulus": null,
+      "question": "광합성과 산소를 이용하는 세포 호흡에 모두 포함되는 변화는?",
+      "options": [
+        {
+          "text": "산화와 환원",
+          "feedback": "맞아요. 두 과정에서 산화와 환원이 일어난다."
+        },
+        {
+          "text": "금속의 석출",
+          "feedback": "금속 석출이 공통 과정은 아니다."
+        },
+        {
+          "text": "철의 제련",
+          "feedback": "제련은 금속 추출 과정이다."
+        },
+        {
+          "text": "염산의 중화",
+          "feedback": "중화가 공통 과정은 아니다."
+        },
+        {
+          "text": "물의 전기 분해",
+          "feedback": "물의 전기 분해가 두 과정의 공통 과정은 아니다."
+        }
+      ],
+      "answer_index": 1,
+      "explanation": "두 과정에서 산화와 환원이 일어난다."
+    },
+    {
+      "id": "SCI2-06-P2-01",
+      "kind": "실전문제 세트 2",
+      "stimulus": null,
+      "question": "Cu + 2Ag⁺ → Cu²⁺ + 2Ag에서 Cu 64 g이 녹고 Ag 216 g이 모두 붙었다. 건조 금속판의 순질량 변화는?",
+      "options": [
+        {
+          "text": "64 g 증가",
+          "feedback": "64 g은 녹은 질량이다."
+        },
+        {
+          "text": "152 g 증가",
+          "feedback": "맞아요. 216−64=152 g 증가이다."
+        },
+        {
+          "text": "216 g 증가",
+          "feedback": "녹은 구리 질량을 빼야 한다."
+        },
+        {
+          "text": "152 g 감소",
+          "feedback": "붙은 은이 더 무겁다."
+        },
+        {
+          "text": "280 g 증가",
+          "feedback": "두 질량을 더하지 않는다."
+        }
+      ],
+      "answer_index": 2,
+      "explanation": "216−64=152 g 증가이다."
+    },
+    {
+      "id": "SCI2-06-P2-02",
+      "kind": "실전문제 세트 2",
+      "stimulus": null,
+      "question": "황산구리 수용액의 푸른색이 옅어진 직접적인 이유는?",
+      "options": [
+        {
+          "text": "Zn²⁺ 농도 감소",
+          "feedback": "Zn²⁺는 생성되어 증가한다."
+        },
+        {
+          "text": "황산 이온의 석출",
+          "feedback": "황산 이온은 석출되지 않는다."
+        },
+        {
+          "text": "Cu²⁺ 농도 감소",
+          "feedback": "맞아요. Cu²⁺가 환원되어 감소한다(부피 변화 무시)."
+        },
+        {
+          "text": "물 분자의 완전 분해",
+          "feedback": "물 분자의 완전 분해가 아니다."
+        },
+        {
+          "text": "구리 금속의 기화",
+          "feedback": "구리 금속의 기화가 아니다."
+        }
+      ],
+      "answer_index": 3,
+      "explanation": "Cu²⁺가 환원되어 감소한다(부피 변화 무시)."
+    },
+    {
+      "id": "SCI2-06-P2-03",
+      "kind": "실전문제 세트 2",
+      "stimulus": null,
+      "question": "철못 부식 실험에서 산소의 영향을 확인하려면 비교할 조건은?",
+      "options": [
+        {
+          "text": "건조 공기와 산소 있는 물",
+          "feedback": "물의 유무도 함께 달라진다."
+        },
+        {
+          "text": "소금물과 건조한 공기",
+          "feedback": "염분과 물 조건이 동시에 달라진다."
+        },
+        {
+          "text": "뜨거운 물과 차가운 물",
+          "feedback": "온도를 바꾸는 비교이다."
+        },
+        {
+          "text": "산소 있는 물과 산소 없는 물",
+          "feedback": "맞아요. 물 조건을 같게 하고 산소만 달리한다."
+        },
+        {
+          "text": "철못과 구리판의 건조 상태",
+          "feedback": "금속 종류가 달라진다."
+        }
+      ],
+      "answer_index": 4,
+      "explanation": "물 조건을 같게 하고 산소만 달리한다."
+    },
+    {
+      "id": "SCI2-06-P2-04",
+      "kind": "실전문제 세트 2",
+      "stimulus": null,
+      "question": "2Al + 3Cu²⁺ → 2Al³⁺ + 3Cu에서 Cu²⁺ 6N개가 반응할 때 생성 Cu 원자 수는?",
+      "options": [
+        {
+          "text": "2N개",
+          "feedback": "Al의 계수를 적용하면 안 된다."
+        },
+        {
+          "text": "3N개",
+          "feedback": "Cu²⁺와 Cu의 비는 1:1이다."
+        },
+        {
+          "text": "4N개",
+          "feedback": "4N은 반응 Al 수이다."
+        },
+        {
+          "text": "12N개",
+          "feedback": "12N은 이동 전자 수이다."
+        },
+        {
+          "text": "6N개",
+          "feedback": "맞아요. Cu²⁺ 하나가 Cu 하나로 환원된다."
+        }
+      ],
+      "answer_index": 5,
+      "explanation": "Cu²⁺ 하나가 Cu 하나로 환원된다."
+    },
+    {
+      "id": "SCI2-06-P2-05",
+      "kind": "실전문제 세트 2",
+      "stimulus": null,
+      "question": "다음 중 산화·환원이 아닌 반응은?",
+      "options": [
+        {
+          "text": "H⁺ + OH⁻ → H₂O",
+          "feedback": "맞아요. 중화 반응에서는 산화수가 변하지 않는다."
+        },
+        {
+          "text": "Zn + Cu²⁺ → Zn²⁺ + Cu",
+          "feedback": "Zn과 Cu²⁺가 전자를 주고받는다."
+        },
+        {
+          "text": "2Mg + O₂ → 2MgO",
+          "feedback": "Mg가 산화된다."
+        },
+        {
+          "text": "CuO + H₂ → Cu + H₂O",
+          "feedback": "CuO가 환원된다."
+        },
+        {
+          "text": "CH₄ + 2O₂ → CO₂ + 2H₂O",
+          "feedback": "연료가 산화된다."
+        }
+      ],
+      "answer_index": 1,
+      "explanation": "중화 반응에서는 산화수가 변하지 않는다."
+    }
+  ]
+}

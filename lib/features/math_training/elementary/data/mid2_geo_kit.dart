@@ -65,3 +65,33 @@ ElemGeoFigure geoFig(
       circles: [for (final (n, rad) in circle) (n, _r3(rad))],
       dots: dot,
     );
+
+/// 문제 그림용: 어떤 표시(다각형 · 선분 · 점선 · 같은 길이 · 길이 · 각 · 직각 · 원 · 점 찍기)에도 쓰이지 않는 점을 뺀다.
+/// 풀이에만 쓰는 점(수선의 발 H, 대각선의 교점 O 등)의 이름표가 문제 그림에 떠 있지 않게 한다. [keep] 은 그대로 둔다.
+ElemGeoFigure geoUsed(ElemGeoFigure f, {Set<String> keep = const {}}) {
+  final used = <String>{
+    ...keep,
+    ...f.polygon,
+    for (final s in f.segments) ...[s.$1, s.$2],
+    for (final s in f.dashed) ...[s.$1, s.$2],
+    for (final s in f.ticks) ...[s.$1, s.$2],
+    for (final s in f.sideLabels) ...[s.$1, s.$2],
+    for (final s in f.angles) ...[s.$1, s.$2, s.$3],
+    for (final s in f.rightAngles) ...[s.$1, s.$2, s.$3],
+    for (final c in f.circles) c.$1,
+    ...f.dots,
+  };
+  return ElemGeoFigure(
+    points: [for (final p in f.points) if (used.contains(p.$1)) p],
+    polygon: f.polygon,
+    segments: f.segments,
+    dashed: f.dashed,
+    ticks: f.ticks,
+    sideLabels: f.sideLabels,
+    angles: f.angles,
+    rightAngles: f.rightAngles,
+    circles: f.circles,
+    dots: f.dots,
+    caption: f.caption,
+  );
+}

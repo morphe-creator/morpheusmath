@@ -6,7 +6,7 @@ import 'package:morpheusmath/features/main/presentation/widgets/hub_tap_object.d
 import 'package:morpheusmath/features/main/presentation/widgets/lobby_button_style.dart';
 
 /// 로비 장소 이동 대상. [shop]은 층이 아니라 매점이다.
-enum LobbyPlaceId { shop, floor1, floor2, floor3, floor4 }
+enum LobbyPlaceId { shop, floor1, floor2, floor3, floor4, floor5 }
 
 extension LobbyPlaceIdX on LobbyPlaceId {
   String get labelKo => switch (this) {
@@ -15,6 +15,7 @@ extension LobbyPlaceIdX on LobbyPlaceId {
     LobbyPlaceId.floor2 => '2층',
     LobbyPlaceId.floor3 => '3층',
     LobbyPlaceId.floor4 => '4층',
+    LobbyPlaceId.floor5 => '5층',
   };
 
   /// 매점은 push, 층은 go 로 바꾸는 쪽이 자연스럽다.
@@ -26,6 +27,7 @@ extension LobbyPlaceIdX on LobbyPlaceId {
     LobbyPlaceId.floor2 => AppRoutes.lobbyFloor2,
     LobbyPlaceId.floor3 => AppRoutes.lobbyFloor3,
     LobbyPlaceId.floor4 => AppRoutes.lobbyFloor4,
+    LobbyPlaceId.floor5 => AppRoutes.lobbyFloor5,
   };
 }
 
@@ -37,6 +39,7 @@ List<LobbyPlaceId> lobbyTravelDestinations(LobbyPlaceId current) {
     LobbyPlaceId.floor2,
     LobbyPlaceId.floor3,
     LobbyPlaceId.floor4,
+    LobbyPlaceId.floor5,
   ];
   return [
     for (final place in all)

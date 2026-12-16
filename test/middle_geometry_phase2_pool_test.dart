@@ -30,19 +30,19 @@ void main() {
       'M-GEO-39',
       'M-GEO-40',
     ]) {
-      test('$id: 20문항 생성·4지·도형·stem 다양', () {
+      test('$id: 20문항 생성·5지·도형·stem 다양', () {
         final ps = gen.generate(id, 20);
         expect(ps.length, 20, reason: id);
         final stems = <String>{};
         for (final p in ps) {
           expect(p.geometryExtras, isNotNull, reason: id);
           final lines = p.question.split('\n');
-          // 본문 + 보기 4줄 이상
+          // 본문 + 보기 5줄 이상
           expect(lines.length, greaterThanOrEqualTo(5), reason: p.question);
           final opts = lines
               .skip(1)
               .where((l) => RegExp(r'^\d+\.').hasMatch(l));
-          expect(opts.length, 4, reason: '${p.question}\nopts=$opts');
+          expect(opts.length, 5, reason: '${p.question}\nopts=$opts');
           stems.add(lines.first.trim());
         }
         // 완전 동일 stem 20회 반복 금지 (유형·수치 변형)
@@ -73,7 +73,7 @@ void main() {
       for (final p in gen.generate('M-GEO-34', 15)) {
         final ans = int.tryParse(p.answer);
         expect(ans, isNotNull);
-        expect(ans, inInclusiveRange(1, 4));
+        expect(ans, inInclusiveRange(1, 5));
       }
     });
 
