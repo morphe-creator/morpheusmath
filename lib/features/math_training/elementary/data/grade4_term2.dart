@@ -49,7 +49,7 @@ final ElemTree _g4TriSides = conceptTree(
             figure: ElemPolyFigure(kIsoPts, vertexLabels: ['$top°', '?', ''])),
         1 => numQ('이등변삼각형의 밑각 하나가 $base°예요. 꼭지각은 몇 도일까요?', 180 - base * 2, '180 − $base × 2 = ${180 - base * 2}',
             figure: ElemPolyFigure(kIsoPts, vertexLabels: ['?', '$base°', ''])),
-        2 => numQ('세 변의 길이의 합이 ${3 * s}cm인 정삼각형의 한 변은 몇 cm일까요?', s, '${divide(3 * s, 3)} = $s'),
+        2 => numQ('세 변의 길이의 합이 ${3 * s}cm인 정삼각형의 한 변은 몇 cm일까요?', s, '${divide(3 * s, 3)} = $s cm'),
         _ => numQ('길이가 같은 두 변이 각각 ${s}cm, 나머지 한 변이 ${b}cm인 이등변삼각형의 세 변의 길이의 합은?', 2 * s + b,
             '$s + $s + $b = ${2 * s + b}', figure: ElemPolyFigure(kIsoPts, sideLabels: ['${s}cm', '${b}cm', '${s}cm'])),
       };
@@ -146,17 +146,32 @@ final ElemUnit unitG4Tri = ElemUnit(
 /// 분모가 [d] 인 분수 값 [n]/[d] 를 답 꼴로: 1보다 작으면 진분수, 아니면 대분수(자연수면 자연수).
 String fracAns(int n, int d) => n < d ? fr(n, d) : toMixed(n, d);
 
-/// 대분수 답 보기(정답 + 헷갈리는 답).
-List<String> mixedWrongs(int n, int d) => [
-      toMixed(n + 1, d),
-      if (n - 1 > 0) fracAns(n - 1, d),
-      fr(n, d),
-      toMixed(n + d, d),
-    ];
+/// 같은 분모의 보기들은 분자 값으로 먼저 구분한 뒤 표시한다.
+/// 가분수와 대분수는 표기가 달라도 같은 값이므로 오답으로 섞지 않는다.
+List<String> mixedWrongs(int n, int d) {
+  final numerators = <int>{n + 1, if (n > 1) n - 1, n + 2, n + d}
+    ..remove(n);
+  return [for (final candidate in numerators) fracAns(candidate, d)];
+}
 
-ElemProblem fracAnsQ(Random r, String prompt, int n, int d, String expl, {ElemFigure? figure}) => n < d
-    ? strQ(prompt, fr(n, d), expl, figure: figure)
-    : choiceQ(r, prompt, toMixed(n, d), mixedWrongs(n, d).where((e) => e != toMixed(n, d)).toList()..shuffle(r), expl, figure: figure);
+ElemProblem fracAnsQ(
+  Random r,
+  String prompt,
+  int n,
+  int d,
+  String expl, {
+  ElemFigure? figure,
+}) =>
+    n < d
+        ? strQ(prompt, fr(n, d), expl, figure: figure)
+        : choiceQ(
+            r,
+            prompt,
+            toMixed(n, d),
+            mixedWrongs(n, d)..shuffle(r),
+            expl,
+            figure: figure,
+          );
 
 final ElemTree _g4FracAdd = conceptTree(
   id: '초4-분수덧뺄-01',
@@ -767,7 +782,7 @@ final ElemTree _g4LineGraph = conceptTree(
   teach: [
     talk('꺾은선그래프', '점을 선분으로 이은 그래프는요?', '꺾은선그래프예요. 시간에 따른 변화를 알아보기 좋아요.',
         figure: const ElemLineGraphFigure(['3월', '4월', '5월', '6월'], [4, 8, 14, 22], step: 2, unit: 'cm')),
-    talk('기울기', '선이 가장 많이 기울어진 곳은요?', '변화가 가장 큰 때예요. 오르면 늘어난 것, 내려가면 줄어든 것이에요.'),
+    talk('기울기', '선이 가장 많이 기울어진 곳은요?', '시간 간격이 같으면 더 가파른 구간에서 더 많이 변했어요. 간격이 다르면 구간 양끝의 값 차를 비교해요.'),
     talk('물결선', '필요 없는 아랫부분은요?', '물결선으로 줄여서 변화가 잘 보이게 해요.'),
   ],
   core: coreScreen('눈금 한 칸의 크기를 먼저 읽어요.', '막대그래프는 양 비교, 꺾은선그래프는 변화'),

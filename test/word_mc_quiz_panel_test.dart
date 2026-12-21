@@ -1,3 +1,4 @@
+import 'package:morpheusmath/features/word_training/presentation/widgets/word_notebook.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -14,9 +15,7 @@ void main() {
     SharedPreferences.setMockInitialValues({});
     final prefs = await SharedPreferences.getInstance();
     return ProviderContainer(
-      overrides: [
-        sharedPreferencesProvider.overrideWithValue(prefs),
-      ],
+      overrides: [sharedPreferencesProvider.overrideWithValue(prefs)],
     );
   }
 
@@ -99,7 +98,7 @@ void main() {
     expect(find.text('test'), findsOneWidget);
   });
 
-  testWidgets('어휘 객관식은 휴대폰에서도 문제 왼쪽·보기 오른쪽이다', (tester) async {
+  testWidgets('어휘 객관식은 휴대폰에서 문제를 보기 위에 표시한다', (tester) async {
     final c = await container();
     addTearDown(c.dispose);
     final q = WordQuizQuestion(
@@ -136,6 +135,74 @@ void main() {
 
     final promptCenter = tester.getCenter(find.text('사과'));
     final choiceCenter = tester.getCenter(find.text('apple'));
-    expect(promptCenter.dx, lessThan(choiceCenter.dx));
+    expect(promptCenter.dy, lessThan(choiceCenter.dy));
+    expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('넓은 노트는 좌우, 큰 글자의 좁은 노트는 위아래 배치다', (tester) async {
+    final c = await container();
+    addTearDown(c.dispose);
+    const longAnswer = 'look forward to meeting the new classmates';
+    final q = WordQuizQuestion(
+      themeId: 't',
+      promptKo: '기대하다',
+      correctEn: longAnswer,
+      choices: const [longAnswer, 'anticipate', 'complete', 'include'],
+    );
+    String? picked;
+    Future<void> open(double width, double scale) async {
+      await tester.pumpWidget(
+        UncontrolledProviderScope(
+          container: c,
+          child: MaterialApp(
+            localizationsDelegates: AppLocalizations.localizationsDelegates,
+            supportedLocales: AppLocalizations.supportedLocales,
+            locale: const Locale('ko'),
+            home: Scaffold(
+              body: Builder(
+                builder: (context) => MediaQuery(
+                  data: MediaQuery.of(
+                    context,
+                  ).copyWith(textScaler: TextScaler.linear(scale)),
+                  child: SizedBox(
+                    width: width,
+                    height: 300,
+                    child: WordNotebook(
+                      child: WordMcQuizPanel(
+                        question: q,
+                        promptLabel: '뜻',
+                        answered: false,
+                        onPick: (value) => picked = value,
+                        splitLayout: true,
+                      ),
+                    ),
+                  ),
+                ),
+              ),
+            ),
+          ),
+        ),
+      );
+      await tester.pumpAndSettle();
+    }
+
+    await open(780, 1);
+    expect(
+      tester.getCenter(find.text('기대하다')).dx,
+      lessThan(tester.getCenter(find.text(longAnswer)).dx),
+    );
+    await open(320, 1.6);
+    expect(
+      tester.getCenter(find.text('기대하다')).dy,
+      lessThan(tester.getCenter(find.text(longAnswer)).dy),
+    );
+    await Scrollable.ensureVisible(
+      tester.element(find.text(longAnswer)),
+      alignment: 0.5,
+    );
+    await tester.pumpAndSettle();
+    await tester.tap(find.text(longAnswer));
+    expect(picked, longAnswer);
+    expect(tester.takeException(), isNull);
   });
 }

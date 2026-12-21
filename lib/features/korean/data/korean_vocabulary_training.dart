@@ -5,6 +5,7 @@ import 'package:flutter/services.dart';
 import 'korean_foundation_vocabulary.dart';
 import 'korean_vocabulary_confusion.dart';
 import 'korean_vocabulary_examples.dart';
+import 'korean_vocabulary_usage.dart';
 import 'korean_vocabulary_sense_lessons.dart';
 
 enum KoreanVocabularyTrainingBand {
@@ -94,7 +95,19 @@ class KoreanVocabularyTrainingEntry {
     return '이 글에서는 ‘$word’의 뜻과 쓰임을 살펴본다.';
   }
 
-  KoreanVocabularyTrainingEntry copyWith({String? example}) {
+  String? get displayExample {
+    final shown = KoreanVocabularyUsage.visible(exampleSentence);
+    if (shown == null ||
+        KoreanVocabularyExamples.isGeneratedDefinition(word, meaning, shown)) {
+      return null;
+    }
+    return shown;
+  }
+
+  KoreanVocabularyTrainingEntry copyWith({
+    String? example,
+    List<KoreanVocabularySenseLesson>? updatedLessons,
+  }) {
     return KoreanVocabularyTrainingEntry(
       id: id,
       band: band,
@@ -105,7 +118,7 @@ class KoreanVocabularyTrainingEntry {
       homonymNumber: homonymNumber,
       example: example ?? this.example,
       confusionNote: confusionNote,
-      senseLessons: senseLessons,
+      senseLessons: updatedLessons ?? senseLessons,
     );
   }
 }
@@ -185,8 +198,40 @@ abstract final class KoreanVocabularyTrainingRepository {
       ..._placeOfficial(officialSource),
       ..._highSchoolEntries.map(_withAuthoredLesson),
     ];
-    _cache = List.unmodifiable(all);
+    final usages = await KoreanVocabularyUsage.load();
+    _cache = List.unmodifiable(all.map((entry) => _applyUsage(entry, usages)));
     return _cache!;
+  }
+
+  static KoreanVocabularyTrainingEntry _applyUsage(
+    KoreanVocabularyTrainingEntry entry,
+    KoreanVocabularyUsage usages,
+  ) {
+    final key = '${entry.word.trim()}|${entry.homonymNumber}';
+    final old = entry.senseLessons;
+    if (old.isEmpty) {
+      final replacement = usages.senses[(key, 1)];
+      return replacement == null ? entry : entry.copyWith(example: replacement);
+    }
+    if (!List.generate(
+      old.length,
+      (i) => i + 1,
+    ).any((i) => usages.senses.containsKey((key, i))))
+      return entry;
+    return entry.copyWith(
+      updatedLessons: [
+        for (var i = 0; i < old.length; i++)
+          if (usages.senses[(key, i + 1)] case final replacement?)
+            KoreanVocabularySenseLesson(
+              gloss: old[i].gloss,
+              example: replacement,
+              synonym: old[i].synonym,
+              aside: old[i].aside,
+            )
+          else
+            old[i],
+      ],
+    );
   }
 
   /// 교육과정 어휘도 뜻별 수업이 있으면 그 예문을 쓴다.
@@ -565,7 +610,9 @@ abstract final class KoreanVocabularyTrainingRepository {
       final sourceInitials = <String>[initial];
       final pool = <KoreanVocabularyTrainingEntry>[...byInitial[initial]!];
       if (pool.length < minEntryCount && initials.length > 1) {
-        final companionIndex = index + 1 < initials.length ? index + 1 : index - 1;
+        final companionIndex = index + 1 < initials.length
+            ? index + 1
+            : index - 1;
         final companion = initials[companionIndex];
         sourceInitials.add(companion);
         pool.addAll(byInitial[companion]!);

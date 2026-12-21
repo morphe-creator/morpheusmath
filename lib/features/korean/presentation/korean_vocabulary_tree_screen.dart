@@ -13,6 +13,9 @@ import 'package:morpheusmath/core/widgets/pannable_map_viewport.dart';
 import 'package:morpheusmath/core/widgets/rainbow_star_icon.dart';
 import 'package:morpheusmath/features/korean/data/korean_expression_methods.dart';
 import 'package:morpheusmath/features/korean/data/korean_nonfiction_vocabulary.dart';
+import 'package:morpheusmath/features/korean/data/annex_grade12_vocab_album.dart';
+import 'package:morpheusmath/features/korean/data/annex_grade12_vocabulary.dart';
+import 'package:morpheusmath/features/korean/data/grade12_chosung_vocab.dart';
 import 'package:morpheusmath/features/korean/data/grade34_vocab_album.dart';
 import 'package:morpheusmath/features/korean/data/grade34_vocabulary.dart';
 import 'package:morpheusmath/features/korean/data/grade_vocab_display_title.dart';
@@ -23,6 +26,9 @@ import 'package:morpheusmath/features/korean/data/korean_vocabulary_training.dar
 import 'package:morpheusmath/features/korean/data/korean_vocabulary_unlock.dart';
 import 'package:morpheusmath/features/korean/presentation/korean_expression_method_screen.dart';
 import 'package:morpheusmath/features/korean/presentation/korean_nonfiction_term_screen.dart';
+import 'package:morpheusmath/features/korean/presentation/annex_grade12_vocab_album_screen.dart';
+import 'package:morpheusmath/features/korean/presentation/grade12_vocab_study_screen.dart';
+import 'package:morpheusmath/features/korean/presentation/widgets/grade12_stepping_trail.dart';
 import 'package:morpheusmath/features/korean/presentation/grade34_vocab_album_screen.dart';
 import 'package:morpheusmath/features/korean/presentation/grade34_vocab_play_screen.dart';
 import 'package:morpheusmath/features/korean/presentation/korean_vocabulary_paper.dart';
@@ -39,7 +45,7 @@ enum KoreanVocabularyScope {
   /// 3·4학년 어휘부터 고3까지 모두(예전 화면 그대로).
   all,
 
-  /// 초등만: 3·4학년 어휘 + 초등 고학년. 「초등 국어학습소 → 초등 어휘」.
+  /// 초등만: 1·2학년 어휘 + 3·4학년 어휘 + 초등 고학년. 「초등 국어학습소 → 초등 어휘」.
   elementary,
 
   /// 중·고등만: 중1~고3 + 문법적 표현 + 비문학 어휘. 국어학습실 「어휘훈련소」.
@@ -78,6 +84,7 @@ class KoreanVocabularyTreeScreen extends StatefulWidget {
   const KoreanVocabularyTreeScreen({
     this.entries,
     this.initialBand = KoreanVocabularyTrainingBand.elementary5to6,
+    this.initialGrade12 = false,
     this.initialGrade34 = false,
     this.scope = KoreanVocabularyScope.all,
     super.key,
@@ -88,6 +95,9 @@ class KoreanVocabularyTreeScreen extends StatefulWidget {
 
   /// 보여 줄 학년 범위. 기본은 전체(기존 동작).
   final KoreanVocabularyScope scope;
+
+  /// 처음부터 1·2학년 어휘 길을 연다.
+  final bool initialGrade12;
 
   /// 처음부터 3·4학년 어휘 길을 연다(별관 「3·4학년 국어 길」에서 씀).
   final bool initialGrade34;
@@ -114,6 +124,7 @@ class _KoreanVocabularyTreeScreenState
   String _initial = 'ㄱ';
   var _expressions = false;
   var _nonfiction = false;
+  var _grade12 = false;
   var _grade34 = false;
   String _fieldId = 'law';
   List<KoreanVocabularyTrainingEntry>? _loaded;
@@ -129,14 +140,18 @@ class _KoreanVocabularyTreeScreenState
   void initState() {
     super.initState();
     _band = widget.initialBand;
-    _grade34 = widget.initialGrade34;
+    _grade12 = widget.initialGrade12;
+    _grade34 = !_grade12 && widget.initialGrade34;
     final scope = widget.scope;
     if (!scope.includesBand(_band)) {
       _band = scope.showsSecondary
           ? KoreanVocabularyTrainingBand.middle1
           : KoreanVocabularyTrainingBand.elementary5to6;
     }
-    if (!scope.showsElementary) _grade34 = false;
+    if (!scope.showsElementary) {
+      _grade12 = false;
+      _grade34 = false;
+    }
     final given = widget.entries;
     if (given != null) {
       _install(given);
@@ -388,10 +403,13 @@ class _KoreanVocabularyTreeScreenState
   }
 
   void _selectBand(KoreanVocabularyTrainingBand band) {
-    if (band == _band && !_expressions && !_nonfiction && !_grade34) return;
+    if (band == _band && !_expressions && !_nonfiction && !_grade34 && !_grade12) {
+      return;
+    }
     setState(() {
       _expressions = false;
       _nonfiction = false;
+      _grade12 = false;
       _grade34 = false;
       _band = band;
       _initial = _firstInitial(band);
@@ -404,6 +422,7 @@ class _KoreanVocabularyTreeScreenState
     setState(() {
       _expressions = true;
       _nonfiction = false;
+      _grade12 = false;
       _grade34 = false;
     });
     if (_scrollController.hasClients) _scrollController.jumpTo(0);
@@ -414,7 +433,19 @@ class _KoreanVocabularyTreeScreenState
     setState(() {
       _nonfiction = true;
       _expressions = false;
+      _grade12 = false;
       _grade34 = false;
+    });
+    if (_scrollController.hasClients) _scrollController.jumpTo(0);
+  }
+
+  void _selectGrade12() {
+    if (_grade12) return;
+    setState(() {
+      _grade12 = true;
+      _grade34 = false;
+      _expressions = false;
+      _nonfiction = false;
     });
     if (_scrollController.hasClients) _scrollController.jumpTo(0);
   }
@@ -422,6 +453,7 @@ class _KoreanVocabularyTreeScreenState
   void _selectGrade34() {
     if (_grade34) return;
     setState(() {
+      _grade12 = false;
       _grade34 = true;
       _expressions = false;
       _nonfiction = false;
@@ -480,7 +512,7 @@ class _KoreanVocabularyTreeScreenState
     final container = lessonContainerOf(context);
     if (container == null) return true;
     if (free) return true;
-    if (!_grade34 && !_expressions && !_nonfiction && _ownsBandPass(_band)) return true;
+    if (!_grade12 && !_grade34 && !_expressions && !_nonfiction && _ownsBandPass(_band)) return true;
     final wallet = container.read(gamificationRepositoryProvider);
     const cost = StarEconomy.koreanVocabularyAttemptCost;
     if (wallet.blueStars < cost) {
@@ -888,6 +920,68 @@ class _KoreanVocabularyTreeScreenState
     );
   }
 
+  Future<void> _openGrade12Album() async {
+    await Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        builder: (_) => const AnnexGrade12VocabAlbumScreen(),
+      ),
+    );
+  }
+
+  Future<void> _openGrade12Level(AnnexGrade12VocabLevel level) async {
+    if (!Grade12ChosungVocab.isLevelOpen(level.number, _stars)) {
+      if (!mounted) return;
+      await showDialog<void>(
+        context: context,
+        builder: (dialogContext) => AlertDialog(
+          title: const Text('아직 잠긴 단계'),
+          content: const Text('바로 앞 단계를 통과하면 이 단계가 열려요.'),
+          actions: [
+            TextButton(
+              onPressed: () => Navigator.of(dialogContext).pop(),
+              child: const Text('확인'),
+            ),
+          ],
+        ),
+      );
+      return;
+    }
+    final ok = await _takeBlue(
+      labelKo: '1·2학년 어휘',
+      contentId: Grade12ChosungVocab.stageIdForLevel(level.number),
+      free: Grade12ChosungVocab.isBlueStarFree(level.number),
+    );
+    if (!ok || !mounted) return;
+    await Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        builder: (_) => Grade12VocabStudyScreen(
+          levelNumber: level.number,
+          onFinished: (correct, total, collectedIds) async {
+            await KoreanVocabularyStars.recordPractice(
+              stageId: Grade12ChosungVocab.stageIdForLevel(level.number),
+              correct: correct,
+              total: total,
+            );
+            if (collectedIds.isNotEmpty) {
+              await AnnexGrade12VocabAlbum.add(collectedIds);
+            }
+          },
+        ),
+      ),
+    );
+    if (!mounted) return;
+    await _loadStars();
+  }
+
+  Widget _grade12Trail() {
+    return Grade12SteppingTrail(
+      levels: AnnexGrade12Vocab.playableLevels,
+      stars: _stars,
+      onTapLevel: _openGrade12Level,
+      sourceLine: AnnexGrade12Vocab.sourceLine,
+    );
+  }
+
   Future<void> _openGrade34Album() async {
     await Navigator.of(context).push(
       MaterialPageRoute<void>(
@@ -1165,7 +1259,9 @@ class _KoreanVocabularyTreeScreenState
                                   ),
                                 ),
                                 Text(
-                                  _grade34
+                                  _grade12
+                                      ? '1·2학년 어휘 · 초성 한글카드'
+                                      : _grade34
                                       ? '3·4학년 어휘'
                                       : _nonfiction
                                       ? '비문학 어휘 · ${KoreanNonfictionVocabulary.fieldOf(_fieldId).title}'
@@ -1184,7 +1280,22 @@ class _KoreanVocabularyTreeScreenState
                           const SizedBox(width: 8),
                           _VocabWalletChip(red: red, blue: blue),
                           const SizedBox(width: 4),
-                          if (_grade34)
+                          if (_grade12)
+                            IconButton(
+                              key: const ValueKey('korean-vocab-grade12-album'),
+                              tooltip: '낱말 도감',
+                              onPressed: _openGrade12Album,
+                              icon: const Icon(Icons.menu_book_rounded),
+                              color: SocialStudyChrome.seal,
+                              style: IconButton.styleFrom(
+                                backgroundColor: SocialStudyChrome.paperCard,
+                                side: const BorderSide(
+                                  color: SocialStudyChrome.line,
+                                ),
+                                visualDensity: VisualDensity.compact,
+                              ),
+                            )
+                          else if (_grade34)
                             IconButton(
                               key: const ValueKey('korean-vocab-grade34-album'),
                               tooltip: '낱말 도감',
@@ -1226,7 +1337,20 @@ class _KoreanVocabularyTreeScreenState
                           alignment: WrapAlignment.end,
                           spacing: 4,
                           children: [
-                            if (_grade34)
+                            if (_grade12)
+                              TextButton(
+                                key: const ValueKey('korean-vocab-grade12-album-link'),
+                                onPressed: _openGrade12Album,
+                                style: TextButton.styleFrom(
+                                  visualDensity: VisualDensity.compact,
+                                  foregroundColor: SocialStudyChrome.seal,
+                                ),
+                                child: const Text(
+                                  '낱말 도감',
+                                  style: TextStyle(fontWeight: FontWeight.w900),
+                                ),
+                              )
+                            else if (_grade34)
                               TextButton(
                                 key: const ValueKey('korean-vocab-grade34-album-link'),
                                 onPressed: _openGrade34Album,
@@ -1287,7 +1411,16 @@ class _KoreanVocabularyTreeScreenState
                     scrollDirection: Axis.horizontal,
                     padding: const EdgeInsets.symmetric(horizontal: 12),
                     children: [
-                      if (widget.scope.showsElementary)
+                      if (widget.scope.showsElementary) ...[
+                      Padding(
+                        padding: const EdgeInsets.only(right: 6),
+                        child: _VocabChip(
+                          key: const ValueKey('korean-vocab-grade12'),
+                          label: '1·2학년 어휘',
+                          selected: _grade12,
+                          onTap: _selectGrade12,
+                        ),
+                      ),
                       Padding(
                         padding: const EdgeInsets.only(right: 6),
                         child: _VocabChip(
@@ -1297,6 +1430,7 @@ class _KoreanVocabularyTreeScreenState
                           onTap: _selectGrade34,
                         ),
                       ),
+                      ],
                       for (final band in KoreanVocabularyTrainingBand.values)
                         if (widget.scope.includesBand(band))
                         Padding(
@@ -1304,6 +1438,7 @@ class _KoreanVocabularyTreeScreenState
                           child: _VocabChip(
                             label: band.title,
                             selected:
+                                !_grade12 &&
                                 !_grade34 &&
                                 !_expressions &&
                                 !_nonfiction &&
@@ -1356,7 +1491,7 @@ class _KoreanVocabularyTreeScreenState
                     ),
                   ),
                   const SizedBox(height: 4),
-                ] else if (!_expressions && !_grade34) ...[
+                ] else if (!_expressions && !_grade34 && !_grade12) ...[
                   SizedBox(
                     height: 36,
                     child: ListView(
@@ -1379,7 +1514,9 @@ class _KoreanVocabularyTreeScreenState
                   const SizedBox(height: 4),
                 ],
                 Expanded(
-                  child: _grade34
+                  child: _grade12
+                      ? _grade12Trail()
+                      : _grade34
                       ? _grade34Trail()
                       : _nonfiction
                       ? _nonfictionTrail()

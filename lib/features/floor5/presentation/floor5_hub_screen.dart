@@ -1,24 +1,39 @@
 import 'package:flutter/material.dart';
-import 'package:morpheusmath/features/tech_home/tech_home_classroom.dart';
-import 'package:morpheusmath/features/main/presentation/widgets/lobby_star_claim.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
+import 'package:morpheusmath/core/constants/admin_config.dart';
+import 'package:morpheusmath/core/services/google_auth_service.dart';
+import 'package:morpheusmath/features/informatics/presentation/informatics_classroom_screen.dart';
 import 'package:morpheusmath/features/main/presentation/main_hub_screen.dart'
     show coverDestinationRect;
-import 'package:morpheusmath/features/informatics/presentation/informatics_classroom_screen.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/hub_tap_object.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/lobby_floor_travel.dart';
+import 'package:morpheusmath/features/main/presentation/widgets/lobby_star_claim.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/school_nameplate.dart';
+import 'package:morpheusmath/features/second_language/presentation/second_language_hub_screen.dart';
+import 'package:morpheusmath/features/tech_home/tech_home_classroom.dart';
 
-/// 사진 속 중앙 문은 실제 정보 수업으로, 우하단은 다른 층으로 이어진다.
+/// 5층 로비: 왼쪽 문은 기술·가정(게이트), 중앙 문은 고등 정보교실, 오른쪽 문은 제2외국어관(일반 학생에게도 개방, 2026-12-22).
 /// 배경은 1~3층 로비처럼 BoxFit.cover로 화면을 채우고, 문·이름판은 cover 좌표로 맞춘다.
-class Floor5HubScreen extends StatelessWidget {
+class Floor5HubScreen extends ConsumerWidget {
   const Floor5HubScreen({
     super.key,
     this.techHomeEnabled = const bool.fromEnvironment('TECH_HOME_READY'),
+    this.secondLanguageEnabled = secondLanguageReadyByBuild,
   });
 
-  /// Disabled in existing builds until curriculum and device checks are complete.
+  static const secondLanguageReadyByBuild = bool.fromEnvironment(
+    'SECOND_LANGUAGE_READY',
+    defaultValue: true,
+  );
+
+  /// Public access is off until curriculum and device checks are complete.
   final bool techHomeEnabled;
+
+  /// 오른쪽 문: 제2외국어관(일본어·한자 학습소).
+  /// 기본값 true — 2026-12-22부터 일반 학생에게도 열린다.
+  /// --dart-define=SECOND_LANGUAGE_READY=false로 다시 닫을 수 있다.
+  final bool secondLanguageEnabled;
 
   static const imageSize = Size(1280, 720);
   static const backgroundAsset = 'assets/image/intro/lobby_floor5_v1.webp';
@@ -31,7 +46,12 @@ class Floor5HubScreen extends StatelessWidget {
   ];
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
+    final isDeveloper = AdminConfig.isAdminEmail(
+      ref.watch(googleAccountProvider)?.email,
+    );
+    final openTechGate = techHomeEnabled || isDeveloper;
+    final openLanguageGate = secondLanguageEnabled || isDeveloper;
     return Scaffold(
       backgroundColor: const Color(0xFF212B30),
       body: LayoutBuilder(
@@ -56,6 +76,16 @@ class Floor5HubScreen extends StatelessWidget {
           final techDoorVisible = (Offset.zero & box.biggest).contains(
             techDoor.center,
           );
+          final secondLangDoor = fromArt(
+            Rect.fromCenter(
+              center: Offset(0.697, _doorHit.center.dy),
+              width: 0.145,
+              height: _doorHit.height,
+            ),
+          );
+          final secondLangDoorVisible = (Offset.zero & box.biggest).contains(
+            secondLangDoor.center,
+          );
           void openTechHome() => Navigator.of(context).push<void>(
             MaterialPageRoute(builder: (_) => const TechHomeClassroom()),
           );
@@ -74,7 +104,7 @@ class Floor5HubScreen extends StatelessWidget {
                 ),
               ),
               for (final room in _workInProgress.where(
-                (r) => !techHomeEnabled || r.id != 'left',
+                (r) => (!openTechGate || r.id != 'left') && r.id != 'right',
               ))
                 Positioned.fromRect(
                   rect: fromArt(
@@ -89,7 +119,7 @@ class Floor5HubScreen extends StatelessWidget {
                     accessibleName: room.accessibleName,
                   ),
                 ),
-              if (techHomeEnabled && techDoorVisible) ...[
+              if (openTechGate && techDoorVisible) ...[
                 Positioned.fromRect(
                   rect: techDoor,
                   child: Semantics(
@@ -122,7 +152,7 @@ class Floor5HubScreen extends StatelessWidget {
                   ),
                 ),
               ],
-              if (techHomeEnabled && !techDoorVisible)
+              if (openTechGate && !techDoorVisible)
                 Positioned(
                   top: MediaQuery.paddingOf(context).top + 10,
                   right: 10,
@@ -133,6 +163,24 @@ class Floor5HubScreen extends StatelessWidget {
                     label: const Text('기술·가정'),
                   ),
                 ),
+              // 오른쪽 문: 제2외국어관 (일반 학생에게도 개방)
+              Positioned.fill(
+                child: _SecondLanguageDoor(
+                  open: openLanguageGate,
+                  door: secondLangDoor,
+                  doorVisible: secondLangDoorVisible,
+                  plaque: fromArt(
+                    Rect.fromCenter(
+                      center: Offset(0.697, _doorPlaque.center.dy),
+                      width: _doorPlaque.width,
+                      height: _doorPlaque.height,
+                    ),
+                  ),
+                  pendingName: _workInProgress
+                      .firstWhere((r) => r.id == 'right')
+                      .accessibleName,
+                ),
+              ),
               Positioned.fromRect(
                 rect: fromArt(_doorHit),
                 child: Semantics(
@@ -206,6 +254,81 @@ class Floor5HubScreen extends StatelessWidget {
   }
 }
 
+/// 오른쪽 문(제2외국어관). 일반 학생에게도 열린다.
+/// SECOND_LANGUAGE_READY=false로 빌드하면 「공사 중」 이름판만 두고 진입을 막는다.
+class _SecondLanguageDoor extends StatelessWidget {
+  const _SecondLanguageDoor({
+    required this.open,
+    required this.door,
+    required this.doorVisible,
+    required this.plaque,
+    required this.pendingName,
+  });
+
+  final bool open;
+  final Rect door;
+  final bool doorVisible;
+  final Rect plaque;
+  final String pendingName;
+
+  void _open(BuildContext context) =>
+      context.push(SecondLanguageHubScreen.route);
+
+  @override
+  Widget build(BuildContext context) {
+    return Stack(
+      children: [
+        if (!open)
+          Positioned.fromRect(
+            rect: plaque,
+            child: _PendingRoomPlaque(
+              key: const ValueKey('floor5-construction-right'),
+              accessibleName: pendingName,
+            ),
+          ),
+        if (open && doorVisible) ...[
+          Positioned.fromRect(
+            rect: door,
+            child: Semantics(
+              button: true,
+              label: '제2외국어관 입장',
+              child: HubTapObject(
+                haptic: HubHapticKind.selection,
+                onTap: () => _open(context),
+                child: const SizedBox.expand(
+                  key: ValueKey('floor5-second-language-open'),
+                ),
+              ),
+            ),
+          ),
+          Positioned.fromRect(
+            rect: plaque,
+            child: const IgnorePointer(
+              child: Center(
+                child: FittedBox(
+                  fit: BoxFit.scaleDown,
+                  child: SchoolNameplate(label: '제2외국어관', compact: true),
+                ),
+              ),
+            ),
+          ),
+        ],
+        if (open && !doorVisible)
+          Positioned(
+            top: MediaQuery.paddingOf(context).top + 56,
+            right: 10,
+            child: FilledButton.tonalIcon(
+              key: const ValueKey('floor5-second-language-open'),
+              onPressed: () => _open(context),
+              icon: const Icon(Icons.translate_rounded),
+              label: const Text('제2외국어관'),
+            ),
+          ),
+      ],
+    );
+  }
+}
+
 /// 준비 중인 교실에는 버튼이나 연결 경로가 없다.
 class _PendingRoomPlaque extends StatelessWidget {
   const _PendingRoomPlaque({super.key, required this.accessibleName});
@@ -246,7 +369,7 @@ class _Floor5BackgroundFallback extends StatelessWidget {
           for (final (x, icon) in const [
             (0.305, Icons.construction_outlined),
             (0.50, Icons.lan_outlined),
-            (0.697, Icons.construction_outlined),
+            (0.697, Icons.translate_rounded),
           ])
             Positioned(
               left: box.maxWidth * (x - 0.072),

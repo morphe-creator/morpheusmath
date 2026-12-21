@@ -94,8 +94,9 @@ const modifierLineSharedGlossary = <GrammarGlossaryEntry>[
   GrammarGlossaryEntry(
     term: '완전한 절',
     definition:
-        '주어와 핵심 동사가 갖춰져 누가 무엇을 하는지 관계가 완성된 절. I walked home. '
-        '접속사가 앞에 있어도 주어·동사가 있으면 완전한 절이다. When I walked home.',
+        '이 단원에서 ‘완전한 절’은 주어와 동사뿐 아니라 그 동사가 요구하는 자리까지 채워져 있다는 뜻이에요. '
+        'when I walked home은 안쪽에 빠진 자리가 없어요. 다만 ‘내가 집에 걸어갈 때’라는 뜻이므로, '
+        '보통 뒤에 무슨 일이 있었는지 이어 줘요. When I walked home, it started to rain.',
   ),
   GrammarGlossaryEntry(
     term: '수식어구',

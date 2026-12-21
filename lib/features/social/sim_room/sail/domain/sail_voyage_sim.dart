@@ -117,6 +117,7 @@ List<SailLedgerLine> sailCostLines({
   required int billedDays,
   required int prepaidDays,
   bool includeCargo = true,
+  bool freeDeparture = false,
   int emergency = 0,
   int customs = 0,
   int bonus = 0,
@@ -131,8 +132,8 @@ List<SailLedgerLine> sailCostLines({
       SailLedgerLine(
         'hire',
         t.caravan ? '호위병·길잡이 고용 수수료' : '선원 고용 수수료',
-        sailHireFee(crew),
-        [
+        freeDeparture ? 0 : sailHireFee(crew),
+        freeDeparture ? '첫 출항 지원' : [
           if (crew.sailors > 0) '선원 ${crew.sailors}명×${kSailSailor.hireFee}',
           if (crew.navigators > 0) '${t.caravan ? '길잡이' : '항해사'} ${crew.navigators}명×${kSailNavigator.hireFee}',
           if (crew.guards > 0) '호위병 ${crew.guards}명×${kSailGuard.hireFee}',
@@ -150,8 +151,8 @@ List<SailLedgerLine> sailCostLines({
         ].join(' + ')}) × $billedDays일',
       ),
     if (persons > 0)
-      SailLedgerLine('supplies', '보급품(식량·물)', persons * kSailSupplyPerPersonDay * prepaidDays,
-          '$persons명 × $kSailSupplyPerPersonDay두캇 × $prepaidDays일'),
+      SailLedgerLine('supplies', '보급품(식량·물)', freeDeparture ? 0 : persons * kSailSupplyPerPersonDay * prepaidDays,
+          freeDeparture ? '첫 출항 지원' : '$persons명 × $kSailSupplyPerPersonDay두캇 × $prepaidDays일'),
     if (!t.caravan) SailLedgerLine('upkeep', '선박 운항비(정비)', t.upkeep * billedDays, '${t.upkeep}두캇 × $billedDays일'),
     if (t.caravan)
       SailLedgerLine('caravan', '카라반 운임', kSailCaravanBaseFee + crates * kSailCaravanPerCrateDay * billedDays,
@@ -253,6 +254,8 @@ SailScript sailSimulateVoyage({
   double daysMul = 1.0,
   double raidAdd = 0.0,
   double damageMul = 1.0,
+  /// 선원 동료(적재 관리)의 폭풍 화물 피해 배율.
+  double stormDamageMul = 1.0,
 }) {
   final vk = sailHash(voyageId);
   final base = daysMul == 1.0 ? sailBaseDays(route, t, crew) : math.max(0.5, sailBaseDays(route, t, crew) * daysMul);
@@ -337,7 +340,7 @@ SailScript sailSimulateVoyage({
         }
       case SailWeather.storm:
         final crates = remaining.values.fold(0, (a, b) => a + b);
-        final n = (crates * sailStormDamageRate(crew.navigators) * damageMul).floor();
+        final n = (crates * sailStormDamageRate(crew.navigators) * damageMul * stormDamageMul).floor();
         final taken = _takeCrates(remaining, n);
         taken.forEach((k, v) => lost[k] = (lost[k] ?? 0) + v);
         add(

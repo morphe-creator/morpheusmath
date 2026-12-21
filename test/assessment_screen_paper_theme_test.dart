@@ -83,6 +83,61 @@ void main() {
     expect(t.takeException(), isNull);
   });
 
+  testWidgets('landscape practice keeps navigation above full-height panes', (
+    t,
+  ) async {
+    await pump(
+      t,
+      AssessmentScreen(
+        unit: '한옥과 다른 주거문화를 같은 기준으로 읽기',
+        heading: '실전 1 · 적용하기',
+        mode: AssessmentMode.practice1,
+        subjectBadge: '기술·가정',
+        items: [_practice, _practice],
+      ),
+      size: const Size(920, 430),
+    );
+    final header = k('assessment-top-navigation');
+    final prev = k('assessment-prev');
+    final next = k('assessment-next');
+    final pane = k('assessment-question-pane');
+    expect(find.descendant(of: header, matching: prev), findsOneWidget);
+    expect(find.descendant(of: header, matching: next), findsOneWidget);
+    expect(t.getTopRight(next).dx, greaterThan(850));
+    expect(t.getBottomRight(next).dy, lessThan(t.getTopLeft(pane).dy));
+    expect(t.getBottomLeft(pane).dy, closeTo(430, 1));
+    expect(find.text('같은 보기를 한 번 더 누르면 확정돼요.'), findsOneWidget);
+    expect(t.takeException(), isNull);
+  });
+
+  testWidgets('narrow timed practice keeps timer and navigation usable', (
+    t,
+  ) async {
+    await pump(
+      t,
+      AssessmentScreen(
+        unit: '작은 화면에서도 시간이 잘 보여야 하는 단원 이름',
+        mode: AssessmentMode.practice2,
+        timeLimit: const Duration(minutes: 5),
+        items: [_practice, _practice],
+      ),
+      size: const Size(320, 660),
+    );
+    final next = k('assessment-next');
+    final timer = k('assessment-timer');
+    expect(t.getBottomRight(timer).dy, lessThanOrEqualTo(t.getCenter(next).dy));
+    expect(t.getTopRight(next).dx, lessThanOrEqualTo(320));
+    expect(t.widget<FilledButton>(next).onPressed, isNull);
+    await tap(t, 'assessment-choice-1');
+    await tap(t, 'assessment-choice-1');
+    await tap(t, 'assessment-next');
+    expect(find.text('2 / 2'), findsOneWidget);
+    expect(find.text('결과 보기'), findsOneWidget);
+    await tap(t, 'assessment-prev');
+    expect(find.text('1 / 2'), findsOneWidget);
+    expect(t.takeException(), isNull);
+  });
+
   testWidgets('double tap confirms and the right pane switches to 해설', (
     t,
   ) async {
@@ -280,7 +335,10 @@ void main() {
         stage: InformaticsPracticeStage.ox,
       ),
     );
-    expect(t.getSize(k('assessment-choice-0')).height, greaterThanOrEqualTo(120));
+    expect(
+      t.getSize(k('assessment-choice-0')).height,
+      greaterThanOrEqualTo(120),
+    );
     await tap(t, 'assessment-choice-1');
     expect(k('assessment-phrase-0'), findsNothing);
     await tap(t, 'assessment-choice-1');

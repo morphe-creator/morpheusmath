@@ -243,6 +243,8 @@ final d52jTheory = <GrammarTheoryPage>[
       '<<I know that he is honest.>>  →  that he is honest 전체가 know의 목적어입니다. 앞에 설명받는 명사가 필수이지 않고, 뒤 절 he is honest는 자체 구조가 완성됩니다.',
       '<<The book that I bought was expensive.>>  →  that I bought가 앞의 book을 설명합니다. 선행사가 있고, I bought ___처럼 선행사와 연결된 자리가 있습니다.',
       '학교 문제에서 ‘완전한 절 / 불완전한 절’을 단서로 쓰기도 하지만, 먼저 왜 그런 차이가 생기는지 이해해야 합니다. ‘관계대명사 뒤는 불완전하다’는 결과를 설명하는 보조 규칙입니다.',
+      '<<I put the book on the desk.>>에서 the book을 앞으로 꺼내 the book that I put ___ on the desk라고 해 봐요. I와 put이 모두 보여도 ‘무엇을 놓았는지’에 해당하는 자리가 비어 있어요. 그 자리가 앞의 the book과 연결돼요.',
+      '주절로 홀로 쓸 수 있는가와 절 안의 필수 자리가 모두 채워졌는가는 서로 다른 질문이에요. when I walked home은 빈자리는 없지만 홀로 쓰지 않고, that I put ___ on the desk는 put이 요구하는 ‘무엇을’ 자리가 비어 있어요.',
       '한 줄 정리 : 명사절 that은 내용을 명사 자리로 넣고, 관계대명사 that은 앞 명사를 뒤 절로 설명합니다.',
     ],
     miniChecks: [

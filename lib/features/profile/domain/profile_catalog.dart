@@ -151,7 +151,7 @@ abstract final class ProfileCatalog {
     ProfileAssetItem(
       id: 'blue_mid',
       labelKo: '블루 미드',
-      assetPath: '${framesRoot}frame_blue_mid.webp',
+      assetPath: '${framesRoot}frame_blue_mid_cyan.png',
     ),
     // 2026-10 추가 (기존 id·순서 유지, 뒤에만 덧붙임).
     ProfileAssetItem(

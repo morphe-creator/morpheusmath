@@ -193,6 +193,8 @@ class _BootstrapState extends ConsumerState<_Bootstrap>
   void initState() {
     super.initState();
     WidgetsBinding.instance.addObserver(this);
+    // 로그아웃 시 기기 선점 해제 연결을 앱 시작 때부터 등록해 둔다.
+    ref.read(cloudSyncServiceProvider);
     _subscribeAuthChanges();
     Future.microtask(() async {
       // 광고·결제 초기화를 기다리지 않고 세션 복원을 바로 시작한다.

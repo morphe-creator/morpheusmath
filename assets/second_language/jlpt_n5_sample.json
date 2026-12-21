@@ -1,0 +1,86 @@
+{
+  "tracks": [
+    {
+      "id": "jlpt_n5",
+      "level": "N5",
+      "number": 1,
+      "title": "JLPT N5 입문 (문자 · 어휘 · 기초 문법)",
+      "summary": "기초 히라가나·가타카나·한자와 필수 N5 표현을 4지선다로 연습합니다.",
+      "isReady": true,
+      "questions": [
+        {
+          "id": "n5_q1",
+          "badge": "JLPT N5 · 문자",
+          "prompt": "水",
+          "subPrompt": "위에 제시된 한자의 알맞은 읽기(훈독)를 고르세요.",
+          "choices": [
+            "つき",
+            "き",
+            "みず",
+            "ひ"
+          ],
+          "correctIndex": 2,
+          "explanation": "水(물 수)의 일본어 훈독은 みず(미즈)입니다. ひ는 火/日, き는 木, つき는 月입니다."
+        },
+        {
+          "id": "n5_q2",
+          "badge": "JLPT N5 · 어휘",
+          "prompt": "あめ",
+          "subPrompt": "다음 히라가나 단어의 뜻으로 알맞은 것은?",
+          "ttsText": "あめ",
+          "choices": [
+            "바람",
+            "구름",
+            "바다",
+            "비 / 사탕"
+          ],
+          "correctIndex": 3,
+          "explanation": "あめ는 억양에 따라 '비(雨)' 또는 '사탕(飴)'을 뜻합니다."
+        },
+        {
+          "id": "n5_q3",
+          "badge": "JLPT N5 · 한자",
+          "prompt": "月曜日",
+          "subPrompt": "다음 요일 단어의 올바른 읽기는?",
+          "choices": [
+            "にちようび",
+            "げつようび",
+            "もくようび",
+            "かようび"
+          ],
+          "correctIndex": 1,
+          "explanation": "月曜日(월요일)은 げつようび(게츠요-비)라고 읽습니다."
+        },
+        {
+          "id": "n5_q4",
+          "badge": "JLPT N5 · 가타카나",
+          "prompt": "オレンジ",
+          "subPrompt": "가타카나 단어를 바르게 읽은 뜻은?",
+          "ttsText": "オレンジ",
+          "choices": [
+            "잉크",
+            "오렌지",
+            "아이스크림",
+            "에어컨"
+          ],
+          "correctIndex": 1,
+          "explanation": "オ(오) + レ(렌) + ン(ㄴ) + ジ(지) = オレンジ(오렌지)입니다."
+        },
+        {
+          "id": "n5_q5",
+          "badge": "JLPT N5 · 기초 문법",
+          "prompt": "わたし (   ) がくせい です。",
+          "subPrompt": "빈칸에 알맞은 조사('저는 학생입니다')를 고르세요.",
+          "choices": [
+            "は",
+            "を",
+            "で",
+            "に"
+          ],
+          "correctIndex": 0,
+          "explanation": "주제를 나타내는 조사 は(발음: 와)를 써서 'わたしは がくせいです'라고 합니다."
+        }
+      ]
+    }
+  ]
+}

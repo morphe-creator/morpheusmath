@@ -267,7 +267,7 @@ ElemProblem _t1Calc(Random r, int i) {
       final other = askA ? Fr(m, m + n) : Fr(n, m + n);
       return gFr(r, '삼각형 OAB에서 선분 AB를 $m : ${jro('$n')} 내분하는 점을 P라 하자. ${vv('OP')} = x${vv('OA')} + y${vv('OB')}일 때, ${askA ? 'x' : 'y'}의 값은? (단, x, y는 실수이다.)',
           ans, [if (other != ans) other, Fr(1, m + n), Fr(m, n), Fr(n, m), Fr(1, 2), Fr(m + n - 1, m + n)],
-          '내분점의 위치벡터는 ${vv('OP')} = {${_kv(n, 'OA')} + ${_kv(m, 'OB')}/${m + n}}이에요. 먼 쪽 점의 계수가 커요. ${askA ? 'x' : 'y'} = ${jyo(ans.text)}',
+          '내분점의 위치벡터는 ${vv('OP')} = {${_kv(n, 'OA')} + ${_kv(m, 'OB')}/${m + n}}이에요. 내분점에서 가까운 끝점의 위치벡터에 더 큰 계수가 붙어요. ${askA ? 'x' : 'y'} = ${jyo(ans.text)}',
           figure: g.build(), positive: true);
   }
 }
@@ -347,7 +347,7 @@ final ElemTree _h3Vec1 = manuscriptTree(
   title: '벡터의 연산',
   codes: _codesOp,
   summary: '크기와 방향을 함께 가진 양이 벡터예요. 덧셈은 이어 그리기(삼각형법) · 평행사변형법, 뺄셈은 시점을 맞춘 뒤 빼는 벡터의 끝에서 빼이는 벡터의 끝으로, '
-      '실수배는 크기를 늘이고 음수이면 방향을 뒤집어요. 서로 평행하지 않은 두 벡터로 나타내는 방법은 하나뿐이라 계수를 비교할 수 있어요.',
+      '실수배 ka⃗의 크기는 |k|배예요. k가 음수면 방향이 반대이고, 0이면 영벡터가 돼요. 두 벡터가 모두 영벡터가 아니고 서로 평행하지 않을 때, 같은 벡터를 나타내는 계수는 하나로 정해져요.',
   stages: [
     stage('고3-벡터-01', 'check', _check, '개념 이해', 25, 'H3-VC-01-K', _t1Check),
     stage('고3-벡터-01', 'compute', _c, '덧셈 · 뺄셈 · 실수배 · 크기 · 평행 조건', 45, 'H3-VC-01-C', _t1Calc),

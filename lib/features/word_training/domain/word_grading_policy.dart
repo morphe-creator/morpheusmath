@@ -25,13 +25,13 @@ class WordGradingPolicy {
   static const gradeStepSeconds = subjectiveGradeStepSeconds;
 
   static double sGradeSecondsFor(WordTestFormat format) => switch (format) {
-        WordTestFormat.subjective => subjectiveSGradeSeconds,
+        WordTestFormat.subjective || WordTestFormat.speaking => subjectiveSGradeSeconds,
         WordTestFormat.multipleChoice => multipleChoiceSGradeSeconds,
       };
 
   static double gradeStepSecondsFor(WordTestFormat format) =>
       switch (format) {
-        WordTestFormat.subjective => subjectiveGradeStepSeconds,
+        WordTestFormat.subjective || WordTestFormat.speaking => subjectiveGradeStepSeconds,
         WordTestFormat.multipleChoice => multipleChoiceGradeStepSeconds,
       };
 

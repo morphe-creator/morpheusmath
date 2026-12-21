@@ -271,7 +271,7 @@ final ElemTree _g5FracMulW = conceptTree(
     talk(
       '(분수) × (자연수)',
       '2/5 × 3은요?',
-      '2/5를 3번 더한 것과 같아요. 분자에 곱해 6/5 = 1과 1/5이에요.',
+      '분모 5는 전체를 똑같이 나눈 조각 수예요. 1/5 L씩 2조각을 3번 모으면 6/5 L, 즉 1과 1/5 L예요.',
       figure: const ElemFractionFigure(1, 5, wholes: 1),
     ),
     talk(
@@ -289,8 +289,8 @@ final ElemTree _g5FracMulW = conceptTree(
   ],
   core: coreScreen('▲/■ × ● = (▲ × ●)/■', '대분수는 가분수로 바꾸어 곱해요.'),
   check: checkScreen(
-    '3/8 × 4 = ?',
-    const ['12/32', '1과 1/2', '3/2'],
+    '3/8 × 4를 대분수로 나타내면?',
+    const ['1과 1/4', '1과 1/2', '2와 1/2'],
     1,
     '12/8 = 3/2 = 1과 1/2이에요.',
   ),
@@ -321,7 +321,7 @@ final ElemTree _g5FracMulW = conceptTree(
           final w = rnd(r, 1, 4);
           return fracAnyQ(
             r,
-            '${mixed(w, n, d)} × $k = ?',
+            '(${mixed(w, n, d)}) × $k = ?',
             (w * d + n) * k,
             d,
             '${fr(w * d + n, d)} × $k = ${frMixedS((w * d + n) * k, d)}',
@@ -868,7 +868,7 @@ final ElemTree _g5DecMulW = conceptTree(
           return strQ(
             '${dec(a, 1)} × $k = ?',
             dec(a * k, 1),
-            '${a * k}의 소수 한 자리 → ${dec(a * k, 1)}',
+            '${dec(a, 1)}에 10을 곱하면 $a예요. $a × $k = ${a * k}를 10으로 나누면 ${dec(a * k, 1)}이에요.',
           );
         }(),
         1 => () {
@@ -876,7 +876,7 @@ final ElemTree _g5DecMulW = conceptTree(
           return strQ(
             '${dec(a, 2)} × $k = ?',
             dec(a * k, 2),
-            '${a * k}의 소수 두 자리 → ${dec(a * k, 2)}',
+            '${dec(a, 2)}에 100을 곱하면 $a예요. $a × $k = ${a * k}를 100으로 나누면 ${dec(a * k, 2)}이에요.',
           );
         }(),
         2 => () {
@@ -884,7 +884,7 @@ final ElemTree _g5DecMulW = conceptTree(
           return strQ(
             '$k × ${dec(a, 2)} = ?',
             dec(a * k, 2),
-            '$k × $a = ${a * k} → ${dec(a * k, 2)}',
+            '${dec(a, 2)}에 100을 곱하면 $a예요. $k × $a = ${a * k}를 100으로 나누면 ${dec(a * k, 2)}이에요.',
           );
         }(),
         _ => () {
@@ -1112,13 +1112,13 @@ final ElemTree _g5Cuboid = conceptTree(
         0 => numQ(
           '가로 ${w}cm, 세로 ${d}cm, 높이 ${h}cm인 직육면체의 모든 모서리의 길이의 합은 몇 cm일까요?',
           4 * (w + d + h),
-          '($w + $d + $h) × 4 = ${4 * (w + d + h)}',
+          '($w + $d + $h) × 4 = ${4 * (w + d + h)} cm',
           figure: ElemCuboidFigure(w: '${w}cm', d: '${d}cm', h: '${h}cm'),
         ),
         1 => numQ(
           '한 모서리가 ${s}cm인 정육면체의 모든 모서리의 길이의 합은 몇 cm일까요?',
           12 * s,
-          '${times(s, 12)} = ${12 * s}',
+          '${times(s, 12)} = ${12 * s} cm',
           figure: ElemCuboidFigure(
             w: '${s}cm',
             d: '${s}cm',
@@ -1138,7 +1138,7 @@ final ElemTree _g5Cuboid = conceptTree(
         _ => numQ(
           '모든 모서리의 길이의 합이 ${12 * s}cm인 정육면체의 한 모서리는 몇 cm일까요?',
           s,
-          '${divide(12 * s, 12)} = $s',
+          '${divide(12 * s, 12)} = $s cm',
         ),
       };
     }),

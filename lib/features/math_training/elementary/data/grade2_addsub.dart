@@ -79,7 +79,7 @@ final ElemTree _carryAdd = ElemTree(
   title: '받아올림이 있는 덧셈',
   cycle: ElemCycle.foundation,
   achievementCodes: const ['2수01-06'],
-  summary: '일의 자리 합이 10이 넘으면 십의 자리로, 십의 자리 합이 10이 넘으면 백의 자리로 올려요.',
+  summary: '각 자리에서 받아올린 수까지 더한 합이 10 이상이면 윗자리로 1을 올려요.',
   legacyLevelIds: const ['add_06', 'add_10', 'E-ADD-26', 'E-ADD-27'],
   screens: const [
     ElemScreen(
@@ -112,8 +112,8 @@ final ElemTree _carryAdd = ElemTree(
     ElemScreen(
       title: '합이 세 자리',
       lines: [
-        ElemLine(ElemLineKind.student, '십의 자리 합이 10이 넘으면요?'),
-        ElemLine(ElemLineKind.teacher, '백의 자리로 올려요. 84 + 52 = 136이에요.'),
+        ElemLine(ElemLineKind.student, '십의 자리 합이 꼭 10을 넘어야 하나요?'),
+        ElemLine(ElemLineKind.teacher, '아니에요. 십의 자리 합이 10이어도 백의 자리로 1을 올려요. 그림의 84 + 52는 136이에요.'),
       ],
       figure: ElemTableFigure(['', '백', '십', '일'], [
         ['', '', '8', '4'],
@@ -124,8 +124,8 @@ final ElemTree _carryAdd = ElemTree(
     ElemScreen(
       title: '핵심 문답 · 기억할 것',
       lines: [
-        ElemLine(ElemLineKind.core, '일의 자리부터 더하고, 10이 되면 윗자리로 1을 올려요.'),
-        ElemLine(ElemLineKind.remember, '받아올린 1을 꼭 더해요!'),
+        ElemLine(ElemLineKind.core, '일의 자리부터 더하고, 받아올린 수까지 더한 합이 10 이상이면 윗자리로 1을 올려요.'),
+        ElemLine(ElemLineKind.remember, '69 + 21 = 90에서는 일의 자리가, 60 + 40 = 100에서는 십의 자리가 딱 10이어서 받아올려요.'),
       ],
       figureOpen: false,
     ),
@@ -159,7 +159,7 @@ final ElemTree _carryAdd = ElemTree(
         1 => carry22(r),
         _ => carryHundred(r),
       };
-      return numQ('${plus(a, b)} = □', a + b, i % 3 == 2 ? '십의 자리 합이 10이 넘어 백의 자리로 올려요. ${plus(a, b)} = ${a + b}' : _carryHow(a, b),
+      return numQ('${plus(a, b)} = □', a + b, i % 3 == 2 ? '받아올린 수까지 더한 십의 자리 합이 ${a ~/ 10 + b ~/ 10 + (a % 10 + b % 10) ~/ 10}이에요. 10 이상이므로 백의 자리로 1을 올려요. ${plus(a, b)} = ${a + b}' : _carryHow(a, b),
           figure: i < 3 ? _bars(a, b, '+') : null);
     }),
     ...wordStages(
@@ -518,7 +518,7 @@ final ElemTree _addSubApplied = ElemTree(
     ElemScreen(
       title: '떠올리기',
       lines: [
-        ElemLine(ElemLineKind.remember, '10이 되면 올리고, 모자라면 10을 내려요.'),
+        ElemLine(ElemLineKind.remember, '10 이상이면 올리고, 뺄 때 모자라면 10을 내려요.'),
         ElemLine(ElemLineKind.core, '□ + 27 = 61 이면 □ = 61 − 27'),
       ],
       figure: ElemPartWholeFigure(whole: 61, right: 27),

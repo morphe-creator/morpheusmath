@@ -9,6 +9,7 @@ WorksheetUnitSpec worksheetUnitFromAssessmentItems({
   required String id,
   required String title,
   required Map<WorksheetDifficulty, List<AssessmentItem>> items,
+  List<ProblemMaterial>? Function(AssessmentItem)? printMaterials,
   List<ConceptBlock> summary = const [],
   List<ConceptBlock> explanation = const [],
 }) {
@@ -33,14 +34,16 @@ WorksheetUnitSpec worksheetUnitFromAssessmentItems({
         WorksheetProblem(
           kind: WorksheetProblemKind.practice,
           stem: item.prompt,
-          materials: [
-            if (card != null)
-              MaterialFigure(
-                '$id:${item.id}:자료',
-                () => Builder(builder: card),
-                aspect: item.wideMaterial ? 1.6 : 1.05,
-              ),
-          ],
+          materials:
+              printMaterials?.call(item) ??
+              [
+                if (card != null)
+                  MaterialFigure(
+                    '$id:${item.id}:자료',
+                    () => Builder(builder: card),
+                    aspect: item.wideMaterial ? 1.6 : 1.05,
+                  ),
+              ],
           choices: options,
           answerIndex: answer,
           explanation: [

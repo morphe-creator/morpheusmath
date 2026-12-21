@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
+import 'package:morpheusmath/core/constants/admin_config.dart';
+import 'package:morpheusmath/core/constants/storage_keys.dart';
 import 'package:morpheusmath/core/router/app_router.dart';
 import 'package:morpheusmath/core/services/settings_repository.dart';
 import 'package:morpheusmath/features/floor4/presentation/floor4_hub_screen.dart';
@@ -9,6 +11,7 @@ import 'package:morpheusmath/features/floor5/presentation/floor5_hub_screen.dart
 import 'package:morpheusmath/features/informatics/presentation/informatics_classroom_screen.dart';
 import 'package:morpheusmath/features/main/presentation/floor2_hub_screen.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/lobby_floor_travel.dart';
+import 'package:morpheusmath/features/second_language/presentation/second_language_hub_screen.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 const _travelLabel = ValueKey('lobby-travel-label');
@@ -16,9 +19,11 @@ const _prev = ValueKey('lobby-travel-prev');
 const _next = ValueKey('lobby-travel-next');
 const _go = ValueKey('lobby-travel-go');
 const _room = ValueKey('floor5-informatics-open');
+const _secondLang = ValueKey('floor5-second-language-open');
+const _techHome = ValueKey('floor5-tech-home-open');
 
 void main() {
-  test('5층과 정보교실은 운영 앱 라우터에 등록되어 있다', () async {
+  test('5층, 정보교실, 제2외국어관은 운영 앱 라우터에 등록되어 있다', () async {
     SharedPreferences.setMockInitialValues({});
     final prefs = await SharedPreferences.getInstance();
     final container = ProviderContainer(
@@ -33,6 +38,7 @@ void main() {
         .map((route) => route.path);
     expect(paths, contains(AppRoutes.lobbyFloor5));
     expect(paths, contains(InformaticsClassroomScreen.route));
+    expect(paths, contains(SecondLanguageHubScreen.route));
     for (final place in LobbyPlaceId.values.where(
       (p) => p != LobbyPlaceId.floor5,
     )) {
@@ -47,7 +53,7 @@ void main() {
     ]);
   });
 
-  testWidgets('1층에서 5층을 선택하고 정보교실 뒤로가기 및 4층·2층 이동', (tester) async {
+  testWidgets('일반 학생 계정: 5층 왼쪽은 공사 중, 오른쪽 제2외국어관은 열려 진입·복귀 가능', (tester) async {
     tester.view.physicalSize = const Size(800, 360);
     tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.reset);
@@ -84,6 +90,10 @@ void main() {
           path: InformaticsClassroomScreen.route,
           builder: (context, state) => const InformaticsClassroomScreen(),
         ),
+        GoRoute(
+          path: SecondLanguageHubScreen.route,
+          builder: (context, state) => const SecondLanguageHubScreen(),
+        ),
       ],
     );
     addTearDown(router.dispose);
@@ -106,19 +116,35 @@ void main() {
     await press(_go);
     expect(find.byType(Floor5HubScreen), findsOneWidget);
     expect(find.text('5층 정보·기술'), findsOneWidget);
-    expect(find.text('공사 중'), findsNWidgets(2));
-    for (final side in ['left', 'right']) {
-      final room = find.byKey(ValueKey('floor5-construction-$side'));
-      expect(room, findsOneWidget);
-      await tester.tap(room, warnIfMissed: false);
-      await tester.pumpAndSettle();
-      expect(find.byType(Floor5HubScreen), findsOneWidget);
-      expect(find.byType(InformaticsClassroomScreen), findsNothing);
-      expect(router.canPop(), isFalse);
+    // 왼쪽(기술·가정)은 여전히 공사 중, 오른쪽 제2외국어관은 일반 학생에게도 열린다.
+    expect(find.text('공사 중'), findsOneWidget);
+    expect(find.byKey(const ValueKey('floor5-construction-left')), findsOneWidget);
+    expect(find.byKey(const ValueKey('floor5-construction-right')), findsNothing);
+    expect(find.byKey(_secondLang), findsOneWidget);
+    expect(find.byKey(_techHome), findsNothing);
+    expect(find.text('제2외국어관'), findsOneWidget);
+
+    await tester.tap(find.byKey(_secondLang), warnIfMissed: false);
+    await tester.pump();
+    final firstLesson = find.textContaining('히라가나 あ행');
+    for (var attempt = 0; attempt < 80 && firstLesson.evaluate().isEmpty; attempt++) {
+      await tester.runAsync(
+        () => Future<void>.delayed(const Duration(milliseconds: 25)),
+      );
+      await tester.pump(const Duration(milliseconds: 25));
     }
+    expect(firstLesson, findsWidgets);
+    await tester.pumpAndSettle();
+    expect(find.byType(SecondLanguageHubScreen), findsOneWidget);
+
+    await tester.tap(find.byKey(const ValueKey('second-lang-back')));
+    await tester.pumpAndSettle();
+    expect(find.byType(Floor5HubScreen), findsOneWidget);
+
     final door = tester.getRect(find.byKey(_room));
     expect(door.overlaps(tester.getRect(find.byKey(_go))), isFalse);
 
+    // 중앙 문: 고등 정보교실
     await press(_room);
     expect(find.byType(InformaticsClassroomScreen), findsOneWidget);
     await tester.tap(find.byTooltip('뒤로'));
@@ -140,6 +166,65 @@ void main() {
     expect(selected(), '2층');
     await press(_go);
     expect(find.byType(Floor2HubScreen), findsOneWidget);
+    expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('개발자 계정: 두 교실이 열리고 제2외국어관 진입·복귀 가능', (tester) async {
+    tester.view.physicalSize = const Size(800, 360);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+    SharedPreferences.setMockInitialValues({
+      StorageKeys.googleUserId: 'test-developer',
+      StorageKeys.googleUserEmail: AdminConfig.googleEmail,
+    });
+    final prefs = await SharedPreferences.getInstance();
+    final router = GoRouter(
+      initialLocation: AppRoutes.lobbyFloor5,
+      routes: [
+        GoRoute(
+          path: AppRoutes.lobbyFloor5,
+          builder: (context, state) => const Floor5HubScreen(),
+        ),
+        GoRoute(
+          path: SecondLanguageHubScreen.route,
+          builder: (context, state) => const SecondLanguageHubScreen(),
+        ),
+      ],
+    );
+    addTearDown(router.dispose);
+
+    await tester.pumpWidget(
+      ProviderScope(
+        overrides: [sharedPreferencesProvider.overrideWithValue(prefs)],
+        child: MaterialApp.router(routerConfig: router),
+      ),
+    );
+    await tester.pumpAndSettle();
+
+    // 기존 공개 플래그를 켜지 않아도 로그인한 개발자에게 두 문이 열린다.
+    expect(find.text('공사 중'), findsNothing);
+    expect(find.byKey(_techHome), findsOneWidget);
+    expect(find.text('제2외국어관'), findsOneWidget);
+    expect(find.byKey(_secondLang), findsOneWidget);
+
+    await tester.tap(find.byKey(_secondLang), warnIfMissed: false);
+    await tester.pump();
+    // Asset reads complete on the real clock; fake-time settling alone can
+    // keep pumping the loading indicator before a larger catalog is ready.
+    final firstLesson = find.textContaining('히라가나 あ행');
+    for (var attempt = 0; attempt < 80 && firstLesson.evaluate().isEmpty; attempt++) {
+      await tester.runAsync(
+        () => Future<void>.delayed(const Duration(milliseconds: 25)),
+      );
+      await tester.pump(const Duration(milliseconds: 25));
+    }
+    expect(firstLesson, findsWidgets);
+    await tester.pumpAndSettle();
+    expect(find.byType(SecondLanguageHubScreen), findsOneWidget);
+
+    await tester.tap(find.byKey(const ValueKey('second-lang-back')));
+    await tester.pumpAndSettle();
+    expect(find.byType(Floor5HubScreen), findsOneWidget);
     expect(tester.takeException(), isNull);
   });
 }

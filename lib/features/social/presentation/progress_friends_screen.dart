@@ -53,7 +53,9 @@ import 'package:morpheusmath/core/services/teacher_entitlement.dart';
 import 'package:morpheusmath/core/services/teacher_paywall.dart';
 import 'package:morpheusmath/features/social/presentation/assign_homework_sheet.dart';
 import 'package:morpheusmath/features/social/presentation/teacher_bulk_homework_screen.dart';
+import 'package:morpheusmath/features/learning_status/presentation/learning_status_screen.dart';
 import 'package:morpheusmath/features/social/presentation/school_record_page.dart';
+import 'package:morpheusmath/features/guardian_report/presentation/guardian_report_screen.dart';
 import 'package:morpheusmath/core/services/homework_play_session.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/elem_homework.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_practice_screen.dart';
@@ -69,9 +71,10 @@ class ProgressFriendsScreen extends ConsumerStatefulWidget {
 }
 
 class _ProgressFriendsScreenState extends ConsumerState<ProgressFriendsScreen>
-    with SingleTickerProviderStateMixin {
+    with TickerProviderStateMixin {
   final _codeCtrl = TextEditingController();
-  late final TabController _tabs;
+  late TabController _tabs;
+  bool _canManageStudents = false;
   StreamSubscription<List<FriendRequest>>? _requestSubscription;
   StreamSubscription<List<FriendLink>>? _friendSubscription;
   String? _listeningUid;
@@ -96,7 +99,8 @@ class _ProgressFriendsScreenState extends ConsumerState<ProgressFriendsScreen>
   @override
   void initState() {
     super.initState();
-    _tabs = TabController(length: 5, vsync: this);
+    _canManageStudents = ref.read(teacherToolsUnlockedProvider);
+    _tabs = TabController(length: ProgressFriendsTabs.visibleTabs(canManageStudents: _canManageStudents).length, vsync: this);
     _loadWordThemeCount();
     WidgetsBinding.instance.addPostFrameCallback((_) {
       _openInboxTabIfRequested();
@@ -116,7 +120,7 @@ class _ProgressFriendsScreenState extends ConsumerState<ProgressFriendsScreen>
   void _openInboxTabIfRequested() {
     if (!mounted) return;
     final tab = GoRouterState.of(context).uri.queryParameters['tab'];
-    final index = ProgressFriendsTabs.indexOf(tab);
+    final index = ProgressFriendsTabs.indexOf(tab, canManageStudents: _canManageStudents);
     if (index != null) {
       _tabs.index = index;
     }
@@ -832,6 +836,27 @@ class _ProgressFriendsScreenState extends ConsumerState<ProgressFriendsScreen>
           onAssign: _openAssignHomeworkSheet,
           onChangeRelation: _changeRelation,
           displayNameOverride: displayStudent.displayName,
+          analysisStudents: [
+            for (final s in (_students.isEmpty ? <FriendLink>[student] : _students))
+              _studentForDisplay(s),
+          ],
+        ),
+      ),
+    );
+  }
+
+  /// 선생님: 보호자 리포트와 같은 학생 진도·상태분석 리포트를 연다.
+  void _openStudentAnalysis(FriendLink student) {
+    final roster = _students.isEmpty ? <FriendLink>[student] : _students;
+    final students = [
+      for (final s in roster)
+        TeacherReportStudent.fromFriend(s, name: _studentName(s)),
+    ];
+    Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        builder: (_) => GuardianReportScreen.teacher(
+          students: students,
+          initialStudentUid: student.uid,
         ),
       ),
     );
@@ -1201,11 +1226,100 @@ class _ProgressFriendsScreenState extends ConsumerState<ProgressFriendsScreen>
       '${t.year}.${t.month.toString().padLeft(2, '0')}.${t.day.toString().padLeft(2, '0')} '
       '${t.hour.toString().padLeft(2, '0')}:${t.minute.toString().padLeft(2, '0')}';
 
+  Widget _buildLoginPrompt(EdgeInsets pad) {
+    return ListView(
+      padding: pad,
+      children: [
+        if (_message != null) ...[
+          _InfoBanner(text: _message!),
+          const SizedBox(height: 12),
+        ],
+        _SectionCard(
+          title: 'Google 로그인',
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              const Text(
+                '로그인하면 전용 아이디코드가 만들어지고,\n'
+                '친구·선생님/학생 연결과 진도 공유를 할 수 있습니다.',
+                style: TextStyle(color: Color(0xFF475B50)),
+              ),
+              const SizedBox(height: 12),
+              StarBurstButton(
+                onPressed: _busy ? null : _signIn,
+                child: Text(_busy ? '로그인 중…' : 'Google 로그인'),
+              ),
+              if (GoogleAuthService.isAppleSignInAvailable) ...[
+                const SizedBox(height: 10),
+                AppleSignInButton(
+                  onPressed: _busy ? null : _signInApple,
+                ),
+              ],
+            ],
+          ),
+        ),
+      ],
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     final account = ref.watch(googleAccountProvider);
+    final canManage = ref.watch(teacherToolsUnlockedProvider);
+    if (canManage != _canManageStudents) {
+      final prevIndex = _tabs.index;
+      _tabs.dispose();
+      _canManageStudents = canManage;
+      final nextTabs = ProgressFriendsTabs.visibleTabs(
+        canManageStudents: _canManageStudents,
+      );
+      _tabs = TabController(
+        length: nextTabs.length,
+        initialIndex: prevIndex.clamp(0, nextTabs.length - 1),
+        vsync: this,
+      );
+    }
+    final visibleTabs = ProgressFriendsTabs.visibleTabs(
+      canManageStudents: _canManageStudents,
+    );
     final pad = responsivePadding(context);
     final myUid = ref.read(cloudSyncServiceProvider).currentUid ?? '';
+
+    Tab tabWidgetFor(String id) => switch (id) {
+      ProgressFriendsTabs.status => const Tab(text: '생활기록부'),
+      ProgressFriendsTabs.connect => const Tab(text: '연결'),
+      ProgressFriendsTabs.inbox => Tab(
+        text: _unreadInboxCount > 0 ? '우편함 ($_unreadInboxCount)' : '우편함',
+      ),
+      ProgressFriendsTabs.roster => const Tab(text: '관계 명부'),
+      ProgressFriendsTabs.students => Tab(
+        text: _students.isEmpty ? '학생관리' : '학생관리 (${_students.length})',
+      ),
+      ProgressFriendsTabs.achievements => const Tab(text: '나의 업적'),
+      _ => Tab(text: id),
+    };
+
+    Widget tabBodyFor(String id) {
+      if (id == ProgressFriendsTabs.status) {
+        return const LearningStatusView();
+      }
+      if (id == ProgressFriendsTabs.achievements) {
+        return _buildAchievementsTab(pad);
+      }
+      if (_loading) {
+        return const Center(child: CircularProgressIndicator());
+      }
+      if (account == null) {
+        return _buildLoginPrompt(pad);
+      }
+      return switch (id) {
+        ProgressFriendsTabs.connect => _buildConnectTab(pad, account),
+        ProgressFriendsTabs.inbox => _buildInboxTab(pad),
+        ProgressFriendsTabs.roster => _buildFriendsTab(pad, myUid),
+        ProgressFriendsTabs.students => _buildStudentsTab(pad),
+        _ => const LearningStatusView(),
+      };
+    }
 
     return Theme(
       data: ThemeData(
@@ -1233,91 +1347,32 @@ class _ProgressFriendsScreenState extends ConsumerState<ProgressFriendsScreen>
               icon: const Icon(Icons.refresh),
             ),
           ],
-          bottom: account == null
-              ? null
-              : TabBar(
-                  controller: _tabs,
-                  isScrollable: true,
-                  tabs: [
-                    const Tab(text: '연결'),
-                    Tab(
-                      text: _unreadInboxCount > 0
-                          ? '우편함 ($_unreadInboxCount)'
-                          : '우편함',
-                    ),
-                    const Tab(text: '관계 명부'),
-                    Tab(
-                      text: _students.isEmpty
-                          ? '학생 기록부'
-                          : '학생 기록부 (${_students.length})',
-                    ),
-                    const Tab(text: '나의 업적'),
-                  ],
-                ),
+          bottom: TabBar(
+            controller: _tabs,
+            isScrollable: true,
+            tabs: [for (final id in visibleTabs) tabWidgetFor(id)],
+          ),
         ),
         body: SafeArea(
-          child: _loading
-              ? const Center(child: CircularProgressIndicator())
-              : account == null
-              ? ListView(
-                  padding: pad,
-                  children: [
-                    if (_message != null) ...[
-                      _InfoBanner(text: _message!),
-                      const SizedBox(height: 12),
-                    ],
-                    _SectionCard(
-                      title: 'Google 로그인',
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.stretch,
-                        children: [
-                          const Text(
-                            '로그인하면 전용 아이디코드가 만들어지고,\n'
-                            '친구·선생님/학생 연결과 진도 공유를 할 수 있습니다.',
-                            style: TextStyle(color: Color(0xFF475B50)),
-                          ),
-                          const SizedBox(height: 12),
-                          StarBurstButton(
-                            onPressed: _busy ? null : _signIn,
-                            child: Text(_busy ? '로그인 중…' : 'Google 로그인'),
-                          ),
-                          if (GoogleAuthService.isAppleSignInAvailable) ...[
-                            const SizedBox(height: 10),
-                            AppleSignInButton(
-                              onPressed: _busy ? null : _signInApple,
-                            ),
-                          ],
-                        ],
-                      ),
-                    ),
-                  ],
-                )
-              : Column(
-                  children: [
-                    if (_message != null)
-                      Padding(
-                        padding: pad.copyWith(bottom: 0, top: 8),
-                        child: _InfoBanner(text: _message!),
-                      ),
-                    Expanded(
-                      child: TabBarView(
-                        controller: _tabs,
-                        children: [
-                          _buildConnectTab(pad, account),
-                          _buildInboxTab(pad),
-                          _buildFriendsTab(pad, myUid),
-                          _buildStudentsTab(pad),
-                          _buildAchievementsTab(pad),
-                        ],
-                      ),
-                    ),
-                  ],
+          child: Column(
+            children: [
+              if (_message != null)
+                Padding(
+                  padding: pad.copyWith(bottom: 0, top: 8),
+                  child: _InfoBanner(text: _message!),
                 ),
+              Expanded(
+                child: TabBarView(
+                  controller: _tabs,
+                  children: [for (final id in visibleTabs) tabBodyFor(id)],
+                ),
+              ),
+            ],
+          ),
         ),
       ),
     );
   }
-
   Widget _buildConnectTab(EdgeInsets pad, GoogleAccountSnapshot account) {
     return ListView(
       padding: pad,
@@ -2270,6 +2325,19 @@ class _ProgressFriendsScreenState extends ConsumerState<ProgressFriendsScreen>
                             TextButton(
                               onPressed: () => _openAssignHomeworkSheet(s),
                               child: const Text('숙제 내기'),
+                            ),
+                            TextButton.icon(
+                              key: ValueKey('student-analysis-${s.uid}'),
+                              onPressed: () => _openStudentAnalysis(s),
+                              icon: const Icon(
+                                Icons.insights_rounded,
+                                size: 17,
+                                color: Color(0xFF1D3557),
+                              ),
+                              label: const Text(
+                                '진도·상태분석',
+                                style: TextStyle(color: Color(0xFF1D3557)),
+                              ),
                             ),
                             if (isDeveloper)
                               TextButton.icon(

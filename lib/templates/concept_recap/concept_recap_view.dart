@@ -203,12 +203,12 @@ class _ConceptRecapViewState extends State<ConceptRecapView> {
         key: const ValueKey('recap-figure'),
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          if (height != null) SizedBox(height: height, child: _image(context)) else Expanded(child: _image(context)),
           if (_r.imageCaption.isNotEmpty)
             Padding(
-              padding: const EdgeInsets.only(top: 6),
-              child: Text(_r.imageCaption, textAlign: TextAlign.center, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w700, color: _soft)),
+              padding: const EdgeInsets.fromLTRB(4, 4, 4, 8),
+              child: Text(_r.imageCaption, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w700, color: _soft)),
             ),
+          if (height != null) SizedBox(height: height, child: _image(context)) else Expanded(child: _image(context)),
         ],
       );
 
@@ -243,7 +243,16 @@ class _ConceptRecapViewState extends State<ConceptRecapView> {
       key: const ValueKey('concept-recap-view'),
       backgroundColor: _paper,
       appBar: AppBar(
-        title: Text('${widget.title} · $kConceptRecapHeading'),
+        backgroundColor: _paper,
+        foregroundColor: _ink,
+        surfaceTintColor: Colors.transparent,
+        scrolledUnderElevation: 0,
+        iconTheme: const IconThemeData(color: _ink),
+        titleTextStyle: (Theme.of(context).appBarTheme.titleTextStyle ??
+                Theme.of(context).textTheme.titleMedium ?? const TextStyle())
+            .copyWith(color: _ink, fontWeight: FontWeight.w700),
+        title: Text('${widget.title} · $kConceptRecapHeading',
+          maxLines: 1, overflow: TextOverflow.ellipsis),
         automaticallyImplyLeading: false,
         leading: widget.onBack == null
             ? null

@@ -2,6 +2,7 @@
 /// 다른 학습 진도 키는 읽지도 쓰지도 않아요.
 library;
 
+import 'dart:async';
 import 'dart:convert';
 
 import 'package:shared_preferences/shared_preferences.dart';
@@ -33,14 +34,49 @@ class SailRepository {
   static const String bestKey = '${kSailKeyPrefix}best';
   static const String historyKey = '${kSailKeyPrefix}history';
 
+  /// 해석하지 못한 저장 원본을 보관하는 키(가장 최근 손상본).
+  static const String corruptBackupKey = '${kSailKeyPrefix}state_corrupt_backup';
+
+  /// 마지막 [load]에서 저장된 문자열이 있었지만 해석하지 못했으면 true.
+  /// 화면은 이 값을 보고 학생에게 안내해요.
+  bool lastLoadCorrupt = false;
+
   SailState? load() {
-    final raw = prefs.getString(stateKey);
+    lastLoadCorrupt = false;
+    final String? raw;
+    try {
+      raw = prefs.getString(stateKey);
+    } catch (_) {
+      // 문자열 키에 다른 형식이 들어가 읽기 자체가 실패한 경우.
+      lastLoadCorrupt = true;
+      return null;
+    }
     if (raw == null) return null;
     try {
-      return SailState.fromJson(jsonDecode(raw) as Map<String, dynamic>);
-    } on FormatException {
+      final decoded = jsonDecode(raw);
+      if (decoded is! Map) throw const FormatException('save is not an object');
+      return SailState.fromJson(Map<String, dynamic>.from(decoded));
+    } catch (_) {
+      // 손상된 원본은 새 게임이 덮어쓰기 전에 별도 키에 보존해요.
+      lastLoadCorrupt = true;
+      unawaited(_preserveCorrupt(raw));
       return null;
-    } on TypeError {
+    }
+  }
+
+  Future<void> _preserveCorrupt(String raw) async {
+    try {
+      await prefs.setString(corruptBackupKey, raw);
+    } catch (_) {
+      // 백업 저장이 실패해도 게임 진입은 막지 않아요.
+    }
+  }
+
+  /// 보존해 둔 손상 저장 원본(없으면 null).
+  String? corruptBackup() {
+    try {
+      return prefs.getString(corruptBackupKey);
+    } catch (_) {
       return null;
     }
   }
@@ -70,10 +106,24 @@ class SailRepository {
 
   /// 지난 시즌 성적(최근 10개).
   List<SailBestRecord> history() {
-    final raw = prefs.getStringList(historyKey) ?? const [];
-    return [
-      for (final s in raw) SailBestRecord.fromJson(jsonDecode(s) as Map<String, dynamic>),
-    ];
+    final List<String> raw;
+    try {
+      raw = prefs.getStringList(historyKey) ?? const [];
+    } catch (_) {
+      return const [];
+    }
+    final out = <SailBestRecord>[];
+    for (final s in raw) {
+      // 한 줄이 손상돼도 나머지 기록은 그대로 보여 줘요.
+      try {
+        final decoded = jsonDecode(s);
+        if (decoded is! Map) continue;
+        out.add(SailBestRecord.fromJson(Map<String, dynamic>.from(decoded)));
+      } catch (_) {
+        continue;
+      }
+    }
+    return out;
   }
 
   Future<void> addHistory(SailBestRecord r) async {

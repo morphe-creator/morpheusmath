@@ -291,7 +291,7 @@ void main() {
         await _settle(t);
         expect(t.getRect(scrollable.first).contains(t.getCenter(priceTitle)), isTrue);
       } else {
-        expect(message, contains('금화가 모자라요'));
+        expect(message, contains('두캇이 모자라요'));
         expect(c.state.gold, before);
         expect(c.state.rumors['london'], isNull);
         expect(button, findsOneWidget);
@@ -728,7 +728,7 @@ void main() {
     await _settle(t);
     expect(find.text('사회 통합 시뮬레이션룸'), findsOneWidget);
     expect(find.text('대항해 모페 거상'), findsOneWidget);
-    expect(find.text('준비 중'), findsOneWidget);
+    expect(find.text('업데이트 중'), findsOneWidget);
 
     await t.tap(find.byKey(const ValueKey('simroom-back')));
     await _settle(t);

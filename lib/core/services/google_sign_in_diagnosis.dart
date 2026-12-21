@@ -186,11 +186,12 @@ class GoogleSignInDiagnosis {
   String buildReport({
     required String stage,
     String? errorCode,
+    String? versionLabel,
   }) {
     final buf = StringBuffer()
       ..writeln('[모패스쿨 구글 로그인 진단]')
       ..writeln('시각: ${DateTime.now().toIso8601String()}')
-      ..writeln('버전: ${AppLaunchConfig.versionLabel}')
+      ..writeln('버전: ${versionLabel ?? AppLaunchConfig.versionLabel}')
       ..writeln('빌드: ${kReleaseMode ? "RELEASE(스토어)" : "DEBUG(USB)"}')
       ..writeln('패키지: ${AppLaunchConfig.packageId}')
       ..writeln('프로젝트 ID: ${GoogleOAuthConfig.projectId}')

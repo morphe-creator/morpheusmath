@@ -82,7 +82,7 @@ void main() {
     },
   );
 
-  testWidgets('Lisbon lodging shows earned grade and next target without art', (
+  testWidgets('Lisbon lodging shows earned grade and next target with base portrait art', (
     t,
   ) async {
     SharedPreferences.setMockInitialValues({
@@ -112,9 +112,21 @@ void main() {
     await t.ensureVisible(member);
     await t.tap(member);
     await t.pumpAndSettle();
-    expect(find.textContaining('회계사 · B등급'), findsOneWidget);
-    expect(find.text('다음 A등급까지 200점'), findsOneWidget);
-    expect(find.byIcon(Icons.person_outline), findsOneWidget);
+    // 수학 S등급 10개 → 정산력 기본 3 + 10 = 13, 외형은 A등급(S 8개 이상).
+    expect(find.textContaining('회계사 · A등급'), findsOneWidget);
+    expect(find.text('정산력: 기본 3 + 학습 S 보너스 +10 = 현재 13'), findsOneWidget);
+    // 등급별 그림이 없는 회계사는 역할 기본 그림(accountant.webp)으로 보여 줘요.
+    expect(
+      find.byWidgetPredicate(
+        (w) =>
+            w is Image &&
+            w.image is AssetImage &&
+            (w.image as AssetImage).assetName ==
+                'assets/images/social_sim/sail/crew/accountant.webp',
+      ),
+      findsOneWidget,
+    );
+    expect(find.byIcon(Icons.person_outline), findsNothing);
     expect(t.takeException(), isNull);
   });
 }

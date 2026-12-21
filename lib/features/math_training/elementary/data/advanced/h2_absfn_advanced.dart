@@ -176,7 +176,7 @@ ElemAdvancedItem _l3Compare(Random r) {
     '풀이 2가 옳아요. 풀이 1은 중근에서도 x − k = 0이어야 한다고 착각했어요.',
     '두 풀이 모두 옳지 않아요. 부호가 바뀌는 근은 ${fira(numText(q))} k = ${fyo(numText(q))}.',
   ];
-  return _item(cmpProblem(lead, variant, (g1, g2), (b1, b2), whys, '인수분해부터 해서 「홀수 번 곱해진 근」만 골라요. 그곳이 x − k = 0이 되어야 할 자리예요.'));
+  return _item(cmpProblem(lead, variant, (g1, g2), (b1, b2), whys, '인수분해부터 해서 절댓값 안 다항식의 홑근만 골라요. 그곳이 x − k = 0이 되어야 할 자리예요.'));
 }
 
 ElemAdvancedItem h2AbsLv3(Random r, int i) => switch (i % 3) {

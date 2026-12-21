@@ -628,7 +628,7 @@ final ElemTree _g6Circum = conceptTree(
   id: '초6-원-01',
   title: '원주와 원주율',
   codes: const ['6수03-15'],
-  summary: '원주 ÷ 지름은 늘 같은 값(원주율)이고, 원주 = 지름 × 3.14로 구해요.',
+  summary: '원주율 π는 원주 ÷ 지름의 일정한 값이에요. 원주는 정확히 지름 × π이고, π를 3.14로 어림하면 근삿값을 구할 수 있어요.',
   legacy: const ['E-CIR-01', 'E-CIR-02', 'E-CIR-03', 'E-CIR-04', 'E-CIR-05'],
   intro: introScreen('바퀴가 한 바퀴 구르면 얼마나 갈까요?', figure: const ElemCircleFigure(diameterLabel: '지름')),
   teach: [
@@ -636,20 +636,20 @@ final ElemTree _g6Circum = conceptTree(
     talk('원주율', '원주 ÷ 지름은요?', '원의 크기와 상관없이 약 3.14예요. 이것을 원주율이라고 해요.'),
     talk('원주 구하기', '지름 10cm인 원의 원주는?', '10 × 3.14 = 31.4cm예요. 반지름이면 × 2를 먼저 해요.', figure: const ElemCircleFigure(diameterLabel: '10 cm')),
   ],
-  core: coreScreen('원주 = 지름 × 원주율(3.14)', '지름 = 원주 ÷ 3.14'),
+  core: coreScreen('원주 = 지름 × π (π ≈ 3.14)', '지름 = 원주 ÷ 3.14'),
   check: checkScreen('반지름 5cm인 원의 원주는?', const ['15.7cm', '31.4cm', '78.5cm'], 1, '10 × 3.14 = 31.4cm예요.'),
   stages: [
     stage('초6-원-01', 'compute', _c, '원주 구하기', 14, 'E6-CIR-01-C', (r, i) {
       final d = rnd(r, 2, 40);
       return switch (i % 3) {
-        0 => strQ('지름이 ${d}cm인 원의 원주는 몇 cm일까요? (원주율 3.14)', pi314(d), '$d × 3.14 = ${pi314(d)}',
+        0 => strQ('지름이 ${d}cm인 원의 원주는 몇 cm일까요? (원주율 3.14)', pi314(d), '$d × 3.14 = ${pi314(d)}이므로 원주는 약 ${pi314(d)} cm예요.',
             figure: ElemCircleFigure(diameterLabel: '$d cm')),
         1 => () {
             final rr = rnd(r, 2, 30);
-            return strQ('반지름이 ${rr}cm인 원의 원주는 몇 cm일까요? (원주율 3.14)', pi314(rr * 2), '${rr * 2} × 3.14 = ${pi314(rr * 2)}',
+            return strQ('반지름이 ${rr}cm인 원의 원주는 몇 cm일까요? (원주율 3.14)', pi314(rr * 2), '${rr * 2} × 3.14 = ${pi314(rr * 2)}이므로 원주는 약 ${pi314(rr * 2)} cm예요.',
                 figure: ElemCircleFigure(radiusLabel: '$rr cm'));
           }(),
-        _ => numQ('원주가 ${pi314(d)}cm인 원의 지름은 몇 cm일까요? (원주율 3.14)', d, '${pi314(d)} ÷ 3.14 = $d'),
+        _ => numQ('원주가 ${pi314(d)}cm인 원의 지름은 몇 cm일까요? (원주율 3.14)', d, '${pi314(d)} ÷ 3.14 = $d cm'),
       };
     }),
   ],
@@ -659,7 +659,7 @@ final ElemTree _g6CircleArea = conceptTree(
   id: '초6-원-02',
   title: '원의 넓이',
   codes: const ['6수03-16'],
-  summary: '원을 잘게 잘라 붙이면 직사각형이 되어, 넓이 = 반지름 × 반지름 × 3.14예요.',
+  summary: '원을 잘게 잘라 붙이면 직사각형에 가까워져요. 원의 넓이는 반지름 × 반지름 × π이고, π 대신 3.14를 쓰면 근삿값이에요.',
   legacy: const ['E-CIR-06', 'E-CIR-07', 'E-CIR-08', 'E-CIR-09'],
   intro: introScreen('원을 피자처럼 잘게 잘라 엇갈려 붙이면 어떤 모양이 될까요?', figure: const ElemCircleFigure(radiusLabel: '반지름')),
   teach: [

@@ -112,6 +112,12 @@ class PdfFontPair {
         b.writeCharCode(r);
         continue;
       }
+      // Preserve the value and its role when the print font lacks subscript digits.
+      if (r >= 0x2080 && r <= 0x2089) {
+        b.write('_');
+        b.writeCharCode(0x30 + r - 0x2080);
+        continue;
+      }
       final alt = _fallback[r];
       if (alt != null && alt.runes.every(f.isRuneSupported)) {
         b.write(alt);

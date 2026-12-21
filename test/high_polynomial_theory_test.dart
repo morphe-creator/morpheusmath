@@ -3,6 +3,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:morpheusmath/features/math_training/data/high_polynomial_levels.dart';
 import 'package:morpheusmath/features/math_training/data/high_polynomial_problem_generator.dart';
 import 'package:morpheusmath/features/math_training/data/high_polynomial_theory_pages.dart';
+import 'package:morpheusmath/features/math_training/data/math_theory_pages_catalog.dart';
 import 'package:morpheusmath/features/math_training/domain/dual_pane_text.dart';
 import 'package:morpheusmath/features/math_training/domain/geometry_diagram.dart';
 import 'package:morpheusmath/features/math_training/domain/geometry_diagram_layout.dart';
@@ -82,6 +83,24 @@ void main() {
       expect(j.contains('왜'), isTrue);
       expect(j.contains('반례') || j.contains('실수'), isTrue);
     });
+  });
+
+  test('새 유형의 풀이 첫 단계가 실제 개념 정리 양쪽에 나온다', () {
+    const cases = {
+      'H-POLY-02': ('어떤 문자로 정리할까?', '3y² + (2x − 1)y + x²'),
+      'H-POLY-04': ('모르는 다항식을 어떻게 찾을까?', '3P = A − B'),
+      'H-POLY-06': ('합이나 차로 제곱의 합 구하기', '제곱의 합은 29'),
+      'H-POLY-07': ('조건에서 세제곱의 합 구하기', 'ab = 6'),
+    };
+    for (final entry in cases.entries) {
+      final pages = MathTheoryPagesCatalog.pagesFor(entry.key);
+      final card = DualPaneText.tryParse(pages[pages.length - 2])!;
+      expect(card.left, contains(entry.value.$1));
+      expect(card.right, contains('호롱이:'));
+      expect(card.right, contains(entry.value.$2));
+      expect(pages.last, contains('문제 시작'));
+    }
+    expect(MathTheoryPagesCatalog.pagesFor('H-POLY-05'), hasLength(6));
   });
 
   group('H-POLY 생성기 스모크', () {

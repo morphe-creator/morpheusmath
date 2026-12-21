@@ -85,9 +85,12 @@ void main() {
     final ps = KoreanGrammarPractice.forTopic('KG-PH-01');
     expect(ps.length, 16);
     expect(ps.any((p) => p.why.contains('감기') && p.why.contains('음성')), isTrue);
+    final ot = ps.singleWhere((p) => p.id == 'KG-PH-01-P-11');
+    expect(ot.question, contains('옷'));
+    expect(ot.choices[ot.correctIndex], contains('모음 뒤에 자음'));
     expect(
-      ps.any((p) => p.question.contains('옷') && p.why.contains('첫자리 ㅇ')),
-      isTrue,
+      ot.why,
+      contains(RegExp(r'(초성의|첫자리) ㅇ.*소리가 없어서.*음운으로 보지 않')),
     );
     final pages = KoreanGrammarPages.forTopic('KG-PH-01');
     expect(pages.any((p) => p.tables.isNotEmpty), isTrue);
@@ -158,7 +161,10 @@ void main() {
     );
     expect(pages.any((p) => p.points.contains('냇가')), isTrue);
     final ps = KoreanGrammarPractice.forTopic('KG-PH-06');
-    expect(ps.length, 14);
+    expect(ps.length, 15);
+    final gap = ps.singleWhere((p) => p.id == 'KG-PH-06-P-15');
+    expect(gap.question, contains('값'));
+    expect(gap.choices[gap.correctIndex], contains('ㅅ이 빠져서'));
   });
 
   test('형태소: 야는 자립·실질, 어간은 의존·실질, 의존 명사≠의존 형태소', () {

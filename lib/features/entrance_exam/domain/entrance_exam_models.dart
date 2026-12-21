@@ -774,7 +774,8 @@ class EntranceExamState {
 
   /// 다시 보기를 위해 그 과목 결과·진행만 지운다. 이야기 해금과 다른 과목은 유지한다.
   EntranceExamState resetSubjectForRetake(EntranceSubject subject) {
-    if (!statusOf(subject).isCompleted) return this;
+    final status = statusOf(subject);
+    if (!status.isCompleted && !status.isInProgress) return this;
     final next = Map<EntranceSubject, EntranceSubjectStatus>.of(subjects)
       ..remove(subject);
     return EntranceExamState(
@@ -840,3 +841,4 @@ class EntranceExamState {
     );
   }
 }
+

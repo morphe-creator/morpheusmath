@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:morpheusmath/features/main/presentation/widgets/lobby_floor_travel.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/hub_tap_object.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/lobby_annex_button.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/lobby_button_style.dart';
@@ -6,7 +7,7 @@ import 'package:morpheusmath/features/main/presentation/widgets/lobby_entrance_e
 
 /// 오른쪽 아래 [LobbyFloorTravel]이 차지하는 대략적인 너비.
 /// 실제 위젯은 고유 크기가 있어, 겹침을 막기 위해 조금 여유 있게 둔다.
-const double kLobbyFloorTravelReserveWidth = 192;
+const double kLobbyFloorTravelReserveWidth = kLobbyFloorTravelWidth;
 
 /// 별관 학습소 버튼 바로 오른쪽. 가로가 모자라면 진단평가 버튼 위로 쌓는다.
 Rect lobbySimRoomButtonRect({

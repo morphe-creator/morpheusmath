@@ -50,11 +50,11 @@ const d52rGlossary = <GrammarGlossaryEntry>[
   ),
   GrammarGlossaryEntry(
     term: '완전한 절',
-    definition: '주어와 핵심 동사가 갖춰져 누가 무엇을 하는지 관계가 완성된 절입니다. I walked home.',
+    definition: '주어와 동사뿐 아니라 그 동사가 요구하는 자리까지 갖춘 절이에요. I walked home. 이 내용에 when을 붙인 when I walked home은 절 안에 빈자리가 없지만, 보통 주절과 함께 써요.',
   ),
   GrammarGlossaryEntry(
     term: '부사절',
-    definition: '시간·이유·조건·양보처럼 중심 문장에 상황 정보를 더하는 절입니다. When I walked home, .',
+    definition: '시간·이유·조건·양보처럼 중심 문장에 상황 정보를 더하는 절입니다. When I walked home, it started to rain.',
   ),
 ];
 
@@ -83,7 +83,7 @@ final d52rTheory = <GrammarTheoryPage>[
         caption: '이 단원에서 자주 쓰는 말',
         headers: ['말', '하는 일', '예'],
         rows: [
-          ['완전한 절', '주어+핵심 동사로 관계 완성', 'I walked home.'],
+          ['완전한 절', '주어·동사와 필요한 자리까지 갖춤', 'I walked home.'],
           ['부사절', '중심 문장에 시간·이유 등을 더함', 'When I walked home, ...'],
           ['준동사', '시제를 직접 담당하지 않음', 'to-V / V-ing / p.p.'],
         ],

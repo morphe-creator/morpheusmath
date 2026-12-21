@@ -788,18 +788,20 @@ class _KoreanVocabularyReviewScreenState
                 compact: true,
               )
             else ...[
-              const Text(
-                '예문',
-                style: TextStyle(
-                  color: Color(0xFF119B87),
-                  fontWeight: FontWeight.w800,
+              if (entry.displayExample case final example?) ...[
+                const Text(
+                  '예문',
+                  style: TextStyle(
+                    color: Color(0xFF119B87),
+                    fontWeight: FontWeight.w800,
+                  ),
                 ),
-              ),
-              const SizedBox(height: 6),
-              Text(
-                entry.exampleSentence,
-                style: TextStyle(color: Color(0xFF12345B), height: 1.4),
-              ),
+                const SizedBox(height: 6),
+                Text(
+                  example,
+                  style: TextStyle(color: Color(0xFF12345B), height: 1.4),
+                ),
+              ],
               KoreanVocabularyConfusionBlock(
                 note: entry.confusionNote,
                 titleColor: const Color(0xFF119B87),
@@ -843,13 +845,15 @@ class _KoreanVocabularyReviewScreenState
                   compact: true,
                 )
               else ...[
-                Text(
-                  entry.exampleSentence,
-                  style: const TextStyle(
-                    color: Color(0xFF12345B),
-                    height: 1.35,
+                if (entry.displayExample case final example?) ...[
+                  Text(
+                    example,
+                    style: const TextStyle(
+                      color: Color(0xFF12345B),
+                      height: 1.35,
+                    ),
                   ),
-                ),
+                ],
                 KoreanVocabularyConfusionBlock(
                   note: entry.confusionNote,
                   titleColor: const Color(0xFF119B87),

@@ -367,8 +367,14 @@ class ElemInkScope extends InheritedNotifier<ElemInkSession> {
   const ElemInkScope({
     super.key,
     required ElemInkSession session,
+    this.toolbarAction,
     required super.child,
   }) : super(notifier: session);
+
+  final Widget? toolbarAction;
+
+  static Widget? toolbarActionOf(BuildContext context) =>
+      context.dependOnInheritedWidgetOfExactType<ElemInkScope>()?.toolbarAction;
 
   static ElemInkSession? maybeOf(BuildContext context) =>
       context.dependOnInheritedWidgetOfExactType<ElemInkScope>()?.notifier;
@@ -432,6 +438,7 @@ class _ElemInkLayerState extends State<ElemInkLayer> {
   @override
   Widget build(BuildContext context) {
     final session = ElemInkScope.maybeOf(context);
+    final toolbarAction = widget.showToggle ? ElemInkScope.toolbarActionOf(context) : null;
     if (session == null && widget.controller == null && !widget.standalone) {
       return widget.child;
     }
@@ -455,6 +462,10 @@ class _ElemInkLayerState extends State<ElemInkLayer> {
                       onPressed: widget.enabled ? () => _toggle(session) : null,
                       child: Text(drawing ? '필기 끄기' : '필기'),
                     ),
+                    if (toolbarAction case final action?) ...[
+                      const SizedBox(width: 6),
+                      action,
+                    ],
                     if (drawing) ...[
                       const SizedBox(width: 6),
                       Expanded(

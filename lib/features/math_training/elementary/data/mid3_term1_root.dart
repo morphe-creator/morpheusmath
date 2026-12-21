@@ -131,7 +131,7 @@ final ElemTree _m3Root1 = manuscriptTree(
               '제곱해서 ${ig('$a')} 되는 양수는 근호를 사용하여 √{$a}라고 써요');
         case 2:
           final a = pick3(r, _sf60); // 근호 안을 간단히 하기 전이라 제곱인수가 없는 수만
-          return midChoiceQ(r, '$a의 제곱근은?', '±√{$a}', ['√{$a}', '−√{$a}', '±${a * a}'],
+          return midChoiceQ(r, '$a의 두 제곱근을 모두 나타낸 것은?', '±√{$a}', ['√{$a}', '−√{$a}', '±${a * a}', '±$a'],
               '양수의 제곱근은 양수와 음수 두 개라서 ${gwa('√{$a}')} −√{$a}, 곧 ±√{$a}');
         default:
           final a = pick3(r, _sf60); // 근호 안을 간단히 하기 전이라 제곱인수가 없는 수만
@@ -152,7 +152,7 @@ final ElemTree _m3Root1 = manuscriptTree(
         default:
           final sq = n * n;
           if (r.nextBool()) {
-            return midChoiceQ(r, '$sq의 제곱근은?', '±$n', ['$n', '−$n', '√{$n}'],
+            return midChoiceQ(r, '$sq의 두 제곱근을 모두 나타낸 것은?', '±$n', ['$n', '−$n', '√{$n}', '±$sq'],
                 '제곱하여 ${ig('$sq')} 되는 수는 ${gwa('$n')} −$n 두 개라서 ±$n');
           }
           return numQ('제곱근 $sq의 값은?', n, '제곱근 ${eun('$sq')} √{$sq}라서 양수 $n 하나예요');

@@ -391,7 +391,7 @@ final ElemTree _m1Int1 = manuscriptTree(
       switch (i % 4) {
         case 0:
           final n = rnd(r, 1, 15) * midSign(r);
-          return intQ('${midMn(n)}의 절댓값은?', n.abs(), '${midMn(n)}은 0에서 ${n.abs()}칸 떨어져 있어요.');
+          return intQ('${midMn(n)}의 절댓값은?', n.abs(), '0과 ${midMn(n)} 사이의 거리는 ${n.abs()}칸이에요.');
         case 1:
           return _integerOrderOrRank(r);
         case 2:

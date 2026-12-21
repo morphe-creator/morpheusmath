@@ -1,0 +1,4713 @@
+{
+  "units": [
+    {
+      "id": "kata_ka",
+      "number": 2,
+      "title": "가타카나 カ행 (カ · キ · ク · ケ · コ) + 장음 ー",
+      "script": "katakana",
+      "summary": "ー는 바로 앞 모음 소리를 한 박 늘여요. 간판에서 보는 カ행. 모양과 소리를 확인한 뒤 메뉴 읽기!  듣기 → 따라쓰기 → 내 발음 → 누적 단어 읽기에 도전해요.",
+      "isReady": true,
+      "characters": [
+        {
+          "id": "kata_ka_1",
+          "char": "ー",
+          "script": "katakana",
+          "rowId": "kata_ka",
+          "romaji": "-",
+          "koreanPronunciation": "앞 모음 길게",
+          "mnemonic": "소리를 늘이는 곧은 자예요. 호롱이 팁: 글자를 새로 읽지 말고 바로 앞 모음을 한 박 더 이어 봐.",
+          "strokes": [
+            {
+              "hint": "왼쪽에서 오른쪽으로 가로 한 줄 긋기",
+              "points": [
+                [
+                  0.19,
+                  0.49
+                ],
+                [
+                  0.81,
+                  0.49
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "カー",
+              "reading": "カー (카아)",
+              "romaji": "kaa",
+              "meaningKo": "자동차를 뜻하는 외래어(스포츠카·렌터카 등에 쓰임)"
+            }
+          ]
+        },
+        {
+          "id": "kata_ka_2",
+          "char": "カ",
+          "script": "katakana",
+          "rowId": "kata_ka",
+          "romaji": "ka",
+          "koreanPronunciation": "카",
+          "mnemonic": "뚜껑 옆에 붙은 가방 손잡이를 떠올려요. 호롱이 팁: 카! 가로로 가다 꺾고, 옆을 비스듬히 가르자.",
+          "strokes": [
+            {
+              "hint": "오른쪽으로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.22,
+                  0.35
+                ],
+                [
+                  0.77,
+                  0.35
+                ],
+                [
+                  0.68,
+                  0.72
+                ],
+                [
+                  0.61,
+                  0.82
+                ],
+                [
+                  0.51,
+                  0.77
+                ]
+              ]
+            },
+            {
+              "hint": "아래로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.53,
+                  0.19
+                ],
+                [
+                  0.49,
+                  0.46
+                ],
+                [
+                  0.38,
+                  0.64
+                ],
+                [
+                  0.23,
+                  0.82
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "カカオ",
+              "reading": "カカオ (카카오)",
+              "romaji": "kakao",
+              "meaningKo": "카카오"
+            }
+          ]
+        },
+        {
+          "id": "kata_ka_3",
+          "char": "キ",
+          "script": "katakana",
+          "rowId": "kata_ka",
+          "romaji": "ki",
+          "koreanPronunciation": "키",
+          "mnemonic": "키 큰 표지판에 가로 막대 두 개가 달렸어요. 호롱이 팁: 키! 가로 둘을 먼저 그리고 빗금으로 꿰자.",
+          "strokes": [
+            {
+              "hint": "오른쪽으로 곧게 긋기",
+              "points": [
+                [
+                  0.28,
+                  0.31
+                ],
+                [
+                  0.67,
+                  0.24
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽으로 곧게 긋기",
+              "points": [
+                [
+                  0.21,
+                  0.53
+                ],
+                [
+                  0.77,
+                  0.44
+                ]
+              ]
+            },
+            {
+              "hint": "아래로 곧게 긋기",
+              "points": [
+                [
+                  0.43,
+                  0.17
+                ],
+                [
+                  0.59,
+                  0.85
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "キウイ",
+              "reading": "キウイ (키우이)",
+              "romaji": "kiui",
+              "meaningKo": "키위"
+            }
+          ]
+        },
+        {
+          "id": "kata_ka_4",
+          "char": "ク",
+          "script": "katakana",
+          "rowId": "kata_ka",
+          "romaji": "ku",
+          "koreanPronunciation": "쿠",
+          "mnemonic": "쿠 하고 접히는 왼쪽과 커다란 지붕이 보여요. 호롱이 팁: 쿠! 짧은 왼쪽 빗금 뒤, 긴 선은 안쪽으로 휘어 내려.",
+          "strokes": [
+            {
+              "hint": "왼쪽 아래로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.46,
+                  0.17
+                ],
+                [
+                  0.36,
+                  0.37
+                ],
+                [
+                  0.24,
+                  0.51
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽으로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.41,
+                  0.3
+                ],
+                [
+                  0.75,
+                  0.3
+                ],
+                [
+                  0.66,
+                  0.51
+                ],
+                [
+                  0.52,
+                  0.69
+                ],
+                [
+                  0.29,
+                  0.83
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "コク",
+              "reading": "コク (코쿠)",
+              "romaji": "koku",
+              "meaningKo": "깊은 맛·풍미"
+            }
+          ]
+        },
+        {
+          "id": "kata_ka_5",
+          "char": "ケ",
+          "script": "katakana",
+          "rowId": "kata_ka",
+          "romaji": "ke",
+          "koreanPronunciation": "케",
+          "mnemonic": "케이크 받침에 한쪽 다리가 달린 모양이에요. 호롱이 팁: 케! 왼쪽을 짧게 긋고 가로 선 아래에 다리를 달아.",
+          "strokes": [
+            {
+              "hint": "아래로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.36,
+                  0.2
+                ],
+                [
+                  0.28,
+                  0.37
+                ],
+                [
+                  0.18,
+                  0.49
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽으로 곧게 긋기",
+              "points": [
+                [
+                  0.31,
+                  0.39
+                ],
+                [
+                  0.8,
+                  0.39
+                ]
+              ]
+            },
+            {
+              "hint": "아래로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.61,
+                  0.41
+                ],
+                [
+                  0.56,
+                  0.59
+                ],
+                [
+                  0.48,
+                  0.72
+                ],
+                [
+                  0.36,
+                  0.84
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "ケア",
+              "reading": "ケア (케아)",
+              "romaji": "kea",
+              "meaningKo": "관리·돌봄"
+            }
+          ]
+        },
+        {
+          "id": "kata_ka_6",
+          "char": "コ",
+          "script": "katakana",
+          "rowId": "kata_ka",
+          "romaji": "ko",
+          "koreanPronunciation": "코",
+          "mnemonic": "코너에 네모 상자의 오른쪽 절반이 놓였어요. 호롱이 팁: 코! ㄱ자를 먼저 그리고 아래를 닫아.",
+          "strokes": [
+            {
+              "hint": "오른쪽으로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.22,
+                  0.29
+                ],
+                [
+                  0.75,
+                  0.29
+                ],
+                [
+                  0.75,
+                  0.7
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽으로 곧게 긋기",
+              "points": [
+                [
+                  0.19,
+                  0.7
+                ],
+                [
+                  0.76,
+                  0.7
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "エコ",
+              "reading": "エコ (에코)",
+              "romaji": "eko",
+              "meaningKo": "친환경"
+            }
+          ]
+        }
+      ],
+      "reviewWords": [
+        {
+          "word": "ケーキ",
+          "reading": "ケーキ (케에키)",
+          "romaji": "keeki",
+          "meaningKo": "케이크"
+        },
+        {
+          "word": "カー",
+          "reading": "カー (카아)",
+          "romaji": "kaa",
+          "meaningKo": "자동차(외래어)"
+        },
+        {
+          "word": "エコ",
+          "reading": "エコ (에코)",
+          "romaji": "eko",
+          "meaningKo": "친환경"
+        },
+        {
+          "word": "カカオ",
+          "reading": "カカオ (카카오)",
+          "romaji": "kakao",
+          "meaningKo": "카카오"
+        },
+        {
+          "word": "キウイ",
+          "reading": "キウイ (키우이)",
+          "romaji": "kiui",
+          "meaningKo": "키위"
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "kata_sa",
+      "number": 3,
+      "title": "가타카나 サ행 (サ · シ · ス · セ · ソ)",
+      "script": "katakana",
+      "summary": "シ는 점 둘이 왼쪽에 모여요. サ행을 익히면 アイス를 읽을 수 있어요. 듣기 → 따라쓰기 → 내 발음 → 누적 단어 읽기에 도전해요.",
+      "isReady": true,
+      "characters": [
+        {
+          "id": "kata_sa_1",
+          "char": "サ",
+          "script": "katakana",
+          "rowId": "kata_sa",
+          "romaji": "sa",
+          "koreanPronunciation": "사",
+          "mnemonic": "사다리 위에 세로줄 두 개가 달렸어요. 호롱이 팁: 사! 가로부터, 짧은 왼쪽, 길게 내려오는 오른쪽 순서야.",
+          "strokes": [
+            {
+              "hint": "오른쪽으로 곧게 긋기",
+              "points": [
+                [
+                  0.18,
+                  0.34
+                ],
+                [
+                  0.83,
+                  0.34
+                ]
+              ]
+            },
+            {
+              "hint": "아래로 곧게 긋기",
+              "points": [
+                [
+                  0.38,
+                  0.2
+                ],
+                [
+                  0.38,
+                  0.56
+                ]
+              ]
+            },
+            {
+              "hint": "아래로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.65,
+                  0.17
+                ],
+                [
+                  0.64,
+                  0.45
+                ],
+                [
+                  0.59,
+                  0.66
+                ],
+                [
+                  0.43,
+                  0.83
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "サイ",
+              "reading": "サイ (사이)",
+              "romaji": "sai",
+              "meaningKo": "코뿔소(犀의 가타카나 표기)"
+            }
+          ]
+        },
+        {
+          "id": "kata_sa_2",
+          "char": "シ",
+          "script": "katakana",
+          "rowId": "kata_sa",
+          "romaji": "shi",
+          "koreanPronunciation": "시",
+          "mnemonic": "시소 왼쪽에 점 두 개가 나란히 앉았어요. 호롱이 팁: 시! 짧은 두 획은 왼쪽에, 긴 획은 왼쪽 아래에서 위로 올라가.",
+          "strokes": [
+            {
+              "hint": "오른쪽 아래로 곧게 긋기",
+              "points": [
+                [
+                  0.22,
+                  0.24
+                ],
+                [
+                  0.4,
+                  0.34
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽 아래로 곧게 긋기",
+              "points": [
+                [
+                  0.19,
+                  0.45
+                ],
+                [
+                  0.37,
+                  0.54
+                ]
+              ]
+            },
+            {
+              "hint": "왼쪽 아래에서 오른쪽 위로 길게 올려 긋기",
+              "points": [
+                [
+                  0.26,
+                  0.77
+                ],
+                [
+                  0.45,
+                  0.7
+                ],
+                [
+                  0.64,
+                  0.57
+                ],
+                [
+                  0.81,
+                  0.35
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "シカ",
+              "reading": "シカ (시카)",
+              "romaji": "shika",
+              "meaningKo": "사슴"
+            }
+          ]
+        },
+        {
+          "id": "kata_sa_3",
+          "char": "ス",
+          "script": "katakana",
+          "rowId": "kata_sa",
+          "romaji": "su",
+          "koreanPronunciation": "스",
+          "mnemonic": "스키가 한 줄을 타고 내려와 오른쪽으로 갈라져요. 호롱이 팁: 스! 긴 획을 먼저 긋고 짧은 가지를 따로 붙여.",
+          "strokes": [
+            {
+              "hint": "오른쪽으로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.24,
+                  0.29
+                ],
+                [
+                  0.72,
+                  0.29
+                ],
+                [
+                  0.64,
+                  0.47
+                ],
+                [
+                  0.49,
+                  0.62
+                ],
+                [
+                  0.26,
+                  0.79
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽 아래로 곧게 긋기",
+              "points": [
+                [
+                  0.57,
+                  0.55
+                ],
+                [
+                  0.8,
+                  0.78
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "イス",
+              "reading": "イス (이스)",
+              "romaji": "isu",
+              "meaningKo": "의자(椅子의 가타카나 표기)"
+            }
+          ]
+        },
+        {
+          "id": "kata_sa_4",
+          "char": "セ",
+          "script": "katakana",
+          "rowId": "kata_sa",
+          "romaji": "se",
+          "koreanPronunciation": "세",
+          "mnemonic": "세탁줄이 왼쪽 아래에서 오른쪽 위로 올라가고 수건이 걸려요. 호롱이 팁: 세! 비스듬한 줄 먼저, 꺾이는 세로가 나중이야.",
+          "strokes": [
+            {
+              "hint": "오른쪽으로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.17,
+                  0.43
+                ],
+                [
+                  0.82,
+                  0.31
+                ],
+                [
+                  0.69,
+                  0.51
+                ]
+              ]
+            },
+            {
+              "hint": "아래로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.39,
+                  0.18
+                ],
+                [
+                  0.39,
+                  0.64
+                ],
+                [
+                  0.43,
+                  0.73
+                ],
+                [
+                  0.55,
+                  0.76
+                ],
+                [
+                  0.75,
+                  0.74
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "セキ",
+              "reading": "セキ (세키)",
+              "romaji": "seki",
+              "meaningKo": "기침(咳의 가타카나 표기)"
+            }
+          ]
+        },
+        {
+          "id": "kata_sa_5",
+          "char": "ソ",
+          "script": "katakana",
+          "rowId": "kata_sa",
+          "romaji": "so",
+          "koreanPronunciation": "소",
+          "mnemonic": "솟아오른 긴 줄 옆에 짧은 비가 내려요. 호롱이 팁: 소! 긴 획은 오른쪽 위에서 아래로, ン과 반대 방향이야.",
+          "strokes": [
+            {
+              "hint": "오른쪽 아래로 곧게 긋기",
+              "points": [
+                [
+                  0.25,
+                  0.22
+                ],
+                [
+                  0.39,
+                  0.41
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽 위에서 왼쪽 아래로 휘어 내리기",
+              "points": [
+                [
+                  0.77,
+                  0.21
+                ],
+                [
+                  0.7,
+                  0.42
+                ],
+                [
+                  0.56,
+                  0.64
+                ],
+                [
+                  0.32,
+                  0.82
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "ソース",
+              "reading": "ソース (소오스)",
+              "romaji": "soosu",
+              "meaningKo": "소스"
+            }
+          ]
+        }
+      ],
+      "reviewWords": [
+        {
+          "word": "アイス",
+          "reading": "アイス (아이스)",
+          "romaji": "aisu",
+          "meaningKo": "아이스크림"
+        },
+        {
+          "word": "ソース",
+          "reading": "ソース (소오스)",
+          "romaji": "soosu",
+          "meaningKo": "소스"
+        },
+        {
+          "word": "サーカス",
+          "reading": "サーカス (사아카스)",
+          "romaji": "saakasu",
+          "meaningKo": "서커스"
+        },
+        {
+          "word": "オアシス",
+          "reading": "オアシス (오아시스)",
+          "romaji": "oashisu",
+          "meaningKo": "오아시스"
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "kata_ta",
+      "number": 4,
+      "title": "가타카나 タ행 (タ · チ · ツ · テ · ト)",
+      "script": "katakana",
+      "summary": "ツ는 점 둘이 위쪽에 모여요. 먼저 배운 シ와 모양을 견줘 봐요. 듣기 → 따라쓰기 → 내 발음 → 누적 단어 읽기에 도전해요.",
+      "isReady": true,
+      "characters": [
+        {
+          "id": "kata_ta_1",
+          "char": "タ",
+          "script": "katakana",
+          "rowId": "kata_ta",
+          "romaji": "ta",
+          "koreanPronunciation": "타",
+          "mnemonic": "타고 내려오는 ク 안에 짧은 발판이 하나 더 있어요. 호롱이 팁: 타! 짧은 발판까지 세 획이야.",
+          "strokes": [
+            {
+              "hint": "왼쪽 아래로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.46,
+                  0.17
+                ],
+                [
+                  0.35,
+                  0.36
+                ],
+                [
+                  0.22,
+                  0.51
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽으로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.42,
+                  0.28
+                ],
+                [
+                  0.77,
+                  0.28
+                ],
+                [
+                  0.65,
+                  0.51
+                ],
+                [
+                  0.51,
+                  0.69
+                ],
+                [
+                  0.29,
+                  0.84
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽 아래로 곧게 긋기",
+              "points": [
+                [
+                  0.38,
+                  0.45
+                ],
+                [
+                  0.53,
+                  0.57
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "タコ",
+              "reading": "タコ (타코)",
+              "romaji": "tako",
+              "meaningKo": "문어(蛸의 가타카나 표기)"
+            }
+          ]
+        },
+        {
+          "id": "kata_ta_2",
+          "char": "チ",
+          "script": "katakana",
+          "rowId": "kata_ta",
+          "romaji": "chi",
+          "koreanPronunciation": "치",
+          "mnemonic": "치켜든 깃발 아래에 가로줄이 하나 더 있어요. 호롱이 팁: 치! 기울어진 머리, 가로, 가운데에서 휘는 발 순서야.",
+          "strokes": [
+            {
+              "hint": "왼쪽으로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.73,
+                  0.2
+                ],
+                [
+                  0.5,
+                  0.27
+                ],
+                [
+                  0.3,
+                  0.3
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽으로 곧게 긋기",
+              "points": [
+                [
+                  0.18,
+                  0.47
+                ],
+                [
+                  0.8,
+                  0.47
+                ]
+              ]
+            },
+            {
+              "hint": "아래로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.54,
+                  0.29
+                ],
+                [
+                  0.54,
+                  0.53
+                ],
+                [
+                  0.49,
+                  0.69
+                ],
+                [
+                  0.35,
+                  0.84
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "チア",
+              "reading": "チア (치아)",
+              "romaji": "chia",
+              "meaningKo": "치어·응원"
+            }
+          ]
+        },
+        {
+          "id": "kata_ta_3",
+          "char": "ツ",
+          "script": "katakana",
+          "rowId": "kata_ta",
+          "romaji": "tsu",
+          "koreanPronunciation": "쓰",
+          "mnemonic": "츠! 빗방울 두 개가 위에서 세로로 떨어져요. 호롱이 팁: 긴 획도 오른쪽 위에서 아래로. 왼쪽에서 올라가는 シ와 달라.",
+          "strokes": [
+            {
+              "hint": "아래로 곧게 긋기",
+              "points": [
+                [
+                  0.25,
+                  0.2
+                ],
+                [
+                  0.33,
+                  0.39
+                ]
+              ]
+            },
+            {
+              "hint": "아래로 곧게 긋기",
+              "points": [
+                [
+                  0.46,
+                  0.17
+                ],
+                [
+                  0.52,
+                  0.35
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽 위에서 왼쪽 아래로 휘어 내리기",
+              "points": [
+                [
+                  0.79,
+                  0.22
+                ],
+                [
+                  0.73,
+                  0.44
+                ],
+                [
+                  0.58,
+                  0.66
+                ],
+                [
+                  0.33,
+                  0.83
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "ツアー",
+              "reading": "ツアー (쓰아아)",
+              "romaji": "tsuaa",
+              "meaningKo": "투어"
+            }
+          ]
+        },
+        {
+          "id": "kata_ta_4",
+          "char": "テ",
+          "script": "katakana",
+          "rowId": "kata_ta",
+          "romaji": "te",
+          "koreanPronunciation": "테",
+          "mnemonic": "테이블 상판 두 줄 밑에 다리가 하나 있어요. 호롱이 팁: 테! 윗가로, 아랫가로, 가운데 다리 순서야.",
+          "strokes": [
+            {
+              "hint": "오른쪽으로 곧게 긋기",
+              "points": [
+                [
+                  0.29,
+                  0.25
+                ],
+                [
+                  0.69,
+                  0.25
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽으로 곧게 긋기",
+              "points": [
+                [
+                  0.17,
+                  0.44
+                ],
+                [
+                  0.83,
+                  0.44
+                ]
+              ]
+            },
+            {
+              "hint": "아래로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.58,
+                  0.46
+                ],
+                [
+                  0.54,
+                  0.63
+                ],
+                [
+                  0.48,
+                  0.73
+                ],
+                [
+                  0.34,
+                  0.84
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "テスト",
+              "reading": "テスト (테스토)",
+              "romaji": "tesuto",
+              "meaningKo": "시험"
+            }
+          ]
+        },
+        {
+          "id": "kata_ta_5",
+          "char": "ト",
+          "script": "katakana",
+          "rowId": "kata_ta",
+          "romaji": "to",
+          "koreanPronunciation": "토",
+          "mnemonic": "토끼 귀처럼 기둥 옆에서 짧은 선 하나가 삐져나와요. 호롱이 팁: 토! 기둥을 먼저 내리고 오른쪽에 가지를 달자.",
+          "strokes": [
+            {
+              "hint": "아래로 곧게 긋기",
+              "points": [
+                [
+                  0.41,
+                  0.16
+                ],
+                [
+                  0.41,
+                  0.85
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽 아래로 곧게 긋기",
+              "points": [
+                [
+                  0.44,
+                  0.42
+                ],
+                [
+                  0.7,
+                  0.57
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "トイ",
+              "reading": "トイ (토이)",
+              "romaji": "toi",
+              "meaningKo": "장난감"
+            }
+          ]
+        }
+      ],
+      "reviewWords": [
+        {
+          "word": "テスト",
+          "reading": "テスト (테스토)",
+          "romaji": "tesuto",
+          "meaningKo": "시험"
+        },
+        {
+          "word": "コート",
+          "reading": "コート (코오토)",
+          "romaji": "kooto",
+          "meaningKo": "코트(겉옷)"
+        },
+        {
+          "word": "ツアー",
+          "reading": "ツアー (쓰아아)",
+          "romaji": "tsuaa",
+          "meaningKo": "투어"
+        },
+        {
+          "word": "トースト",
+          "reading": "トースト (토오스토)",
+          "romaji": "toosuto",
+          "meaningKo": "토스트"
+        }
+      ],
+      "questions": [
+        {
+          "id": "kata_twin_1",
+          "badge": "가타카나 · 닮은 글자 구별",
+          "prompt": "짧은 두 획이 위쪽에 서 있고 긴 획은 오른쪽 위에서 왼쪽 아래로 내려오는 글자는?",
+          "choices": [
+            "シ",
+            "ツ",
+            "チ",
+            "テ"
+          ],
+          "correctIndex": 1,
+          "explanation": "ツ는 위쪽에 세로에 가까운 두 점을 두고 긴 획을 오른쪽 위에서 왼쪽 아래로 내려요. シ는 왼쪽에 두 점을 놓고 긴 획을 왼쪽 아래에서 위로 올려요."
+        },
+        {
+          "id": "kata_twin_2",
+          "badge": "가타카나 · 닮은 글자 구별",
+          "prompt": "긴 획을 왼쪽 아래에서 오른쪽 위로 올리는 글자는?",
+          "choices": [
+            "ソ",
+            "テ",
+            "ツ",
+            "シ"
+          ],
+          "correctIndex": 3,
+          "explanation": "シ의 긴 획은 왼쪽 아래에서 시작해요. ツ와 ソ의 긴 획은 오른쪽 위에서 시작해요."
+        },
+        {
+          "id": "kata_twin_3",
+          "badge": "가타카나 · 닮은 글자 구별",
+          "prompt": "ク와 비슷하지만 안쪽에 짧은 획이 하나 더 있는 글자는?",
+          "choices": [
+            "ケ",
+            "ク",
+            "ト",
+            "タ"
+          ],
+          "correctIndex": 3,
+          "explanation": "タ는 ク와 비슷한 바깥 획을 그리고 안쪽에 짧은 사선을 더해요."
+        },
+        {
+          "id": "kata_twin_4",
+          "badge": "가타카나 · 닮은 글자 구별",
+          "prompt": "왼쪽 짧은 획 뒤에 가운데 가로획을 긋고, 오른쪽에서 다리를 내리는 글자는?",
+          "choices": [
+            "ク",
+            "タ",
+            "ケ",
+            "テ"
+          ],
+          "correctIndex": 2,
+          "explanation": "ケ는 가로획과 그 아래 다리를 따로 써요. ク는 두 획, タ는 내부에 짧은 사선이 있는 세 획이에요."
+        }
+      ],
+      "comparisonCards": [
+        {
+          "glyphs": [
+            "シ",
+            "ツ"
+          ],
+          "title": "짧은 두 획의 배열과 긴 획의 출발점",
+          "text": "シ는 짧은 두 획이 왼쪽에 위아래로 놓이고 긴 획은 왼쪽 아래에서 올려요. ツ는 짧은 두 획이 위쪽에 좌우로 놓이고 긴 획은 오른쪽 위에서 내려요."
+        },
+        {
+          "glyphs": [
+            "ク",
+            "ケ",
+            "タ"
+          ],
+          "title": "바깥 획을 이어 쓰나요? 안쪽 표시가 있나요?",
+          "text": "ク는 바깥쪽 꺾은 획이 한 획으로 이어져요. ケ는 가로획과 오른쪽 아래로 내려가는 획이 분리돼요. タ는 ク와 비슷한 바깥 모양에 짧은 안쪽 획이 더 있어요."
+        }
+      ]
+    },
+    {
+      "id": "kata_na",
+      "number": 5,
+      "title": "가타카나 ナ행 (ナ · ニ · ヌ · ネ · ノ)",
+      "script": "katakana",
+      "summary": "가로줄과 비스듬한 선을 세어 보고, 앞 행과 섞어 읽어요. 듣기 → 따라쓰기 → 내 발음 → 누적 단어 읽기에 도전해요.",
+      "isReady": true,
+      "characters": [
+        {
+          "id": "kata_na_1",
+          "char": "ナ",
+          "script": "katakana",
+          "rowId": "kata_na",
+          "romaji": "na",
+          "koreanPronunciation": "나",
+          "mnemonic": "나무 가지를 가로 선이 가로질러요. 호롱이 팁: 나! 가로 먼저, 긴 줄기는 가운데에서 왼쪽 아래로.",
+          "strokes": [
+            {
+              "hint": "오른쪽으로 곧게 긋기",
+              "points": [
+                [
+                  0.19,
+                  0.39
+                ],
+                [
+                  0.81,
+                  0.39
+                ]
+              ]
+            },
+            {
+              "hint": "아래로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.57,
+                  0.17
+                ],
+                [
+                  0.57,
+                  0.45
+                ],
+                [
+                  0.5,
+                  0.67
+                ],
+                [
+                  0.33,
+                  0.84
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "ナス",
+              "reading": "ナス (나스)",
+              "romaji": "nasu",
+              "meaningKo": "가지(채소)"
+            }
+          ]
+        },
+        {
+          "id": "kata_na_2",
+          "char": "ニ",
+          "script": "katakana",
+          "rowId": "kata_na",
+          "romaji": "ni",
+          "koreanPronunciation": "니",
+          "mnemonic": "니은 두 줄을 포개되 아랫줄이 훨씬 길어요. 호롱이 팁: 니! 짧은 윗줄 뒤에 긴 아랫줄이야.",
+          "strokes": [
+            {
+              "hint": "오른쪽으로 곧게 긋기",
+              "points": [
+                [
+                  0.29,
+                  0.32
+                ],
+                [
+                  0.7,
+                  0.32
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽으로 곧게 긋기",
+              "points": [
+                [
+                  0.16,
+                  0.68
+                ],
+                [
+                  0.84,
+                  0.68
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "ニス",
+              "reading": "ニス (니스)",
+              "romaji": "nisu",
+              "meaningKo": "바니시·니스"
+            }
+          ]
+        },
+        {
+          "id": "kata_na_3",
+          "char": "ヌ",
+          "script": "katakana",
+          "rowId": "kata_na",
+          "romaji": "nu",
+          "koreanPronunciation": "누",
+          "mnemonic": "누가 접은 리본일까? 긴 획 가운데로 또 하나가 지나가요. 호롱이 팁: 누! 가로에서 왼쪽 아래로 하나, 교차하는 빗금 하나.",
+          "strokes": [
+            {
+              "hint": "오른쪽으로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.24,
+                  0.27
+                ],
+                [
+                  0.74,
+                  0.27
+                ],
+                [
+                  0.63,
+                  0.49
+                ],
+                [
+                  0.47,
+                  0.65
+                ],
+                [
+                  0.27,
+                  0.81
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽 아래로 곧게 긋기",
+              "points": [
+                [
+                  0.4,
+                  0.48
+                ],
+                [
+                  0.65,
+                  0.7
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "イヌ",
+              "reading": "イヌ (이누)",
+              "romaji": "inu",
+              "meaningKo": "개(犬의 가타카나 표기)"
+            }
+          ]
+        },
+        {
+          "id": "kata_na_4",
+          "char": "ネ",
+          "script": "katakana",
+          "rowId": "kata_na",
+          "romaji": "ne",
+          "koreanPronunciation": "네",
+          "mnemonic": "네 방향으로 작은 바람개비가 펼쳐져요. 호롱이 팁: 네! 맨 위 점, 가로에서 왼쪽 아래, 세로, 오른쪽 빗금 순서.",
+          "strokes": [
+            {
+              "hint": "오른쪽 아래로 곧게 긋기",
+              "points": [
+                [
+                  0.44,
+                  0.15
+                ],
+                [
+                  0.57,
+                  0.25
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽으로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.25,
+                  0.38
+                ],
+                [
+                  0.69,
+                  0.38
+                ],
+                [
+                  0.58,
+                  0.5
+                ],
+                [
+                  0.39,
+                  0.63
+                ],
+                [
+                  0.19,
+                  0.71
+                ]
+              ]
+            },
+            {
+              "hint": "아래로 곧게 긋기",
+              "points": [
+                [
+                  0.51,
+                  0.55
+                ],
+                [
+                  0.51,
+                  0.85
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽 아래로 곧게 긋기",
+              "points": [
+                [
+                  0.62,
+                  0.56
+                ],
+                [
+                  0.78,
+                  0.69
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "ネコ",
+              "reading": "ネコ (네코)",
+              "romaji": "neko",
+              "meaningKo": "고양이(猫의 가타카나 표기)"
+            }
+          ]
+        },
+        {
+          "id": "kata_na_5",
+          "char": "ノ",
+          "script": "katakana",
+          "rowId": "kata_na",
+          "romaji": "no",
+          "koreanPronunciation": "노",
+          "mnemonic": "노를 젓는 긴 궤적 하나가 보여요. 호롱이 팁: 노! 오른쪽 위에서 왼쪽 아래로 지나가자.",
+          "strokes": [
+            {
+              "hint": "아래로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.72,
+                  0.21
+                ],
+                [
+                  0.64,
+                  0.45
+                ],
+                [
+                  0.49,
+                  0.68
+                ],
+                [
+                  0.28,
+                  0.83
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "ノート",
+              "reading": "ノート (노오토)",
+              "romaji": "nooto",
+              "meaningKo": "공책"
+            }
+          ]
+        }
+      ],
+      "reviewWords": [
+        {
+          "word": "ノート",
+          "reading": "ノート (노오토)",
+          "romaji": "nooto",
+          "meaningKo": "공책"
+        },
+        {
+          "word": "ネコ",
+          "reading": "ネコ (네코)",
+          "romaji": "neko",
+          "meaningKo": "고양이"
+        },
+        {
+          "word": "イヌ",
+          "reading": "イヌ (이누)",
+          "romaji": "inu",
+          "meaningKo": "개"
+        },
+        {
+          "word": "テニス",
+          "reading": "テニス (테니스)",
+          "romaji": "tenisu",
+          "meaningKo": "테니스"
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "kata_ha",
+      "number": 6,
+      "title": "가타카나 ハ행 (ハ · ヒ · フ · ヘ · ホ)",
+      "script": "katakana",
+      "summary": "ハ는 벌어지고 ヘ는 꼭대기에서 붙어요. 모양이 가까운 글자를 비교해요. 듣기 → 따라쓰기 → 내 발음 → 누적 단어 읽기에 도전해요.",
+      "isReady": true,
+      "characters": [
+        {
+          "id": "kata_ha_1",
+          "char": "ハ",
+          "script": "katakana",
+          "rowId": "kata_ha",
+          "romaji": "ha",
+          "koreanPronunciation": "하",
+          "mnemonic": "하늘 쪽 한가운데가 비고 두 빗금이 양쪽으로 벌어져요. 호롱이 팁: 하! 왼쪽 아래, 그다음 오른쪽 아래야.",
+          "strokes": [
+            {
+              "hint": "아래로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.42,
+                  0.31
+                ],
+                [
+                  0.31,
+                  0.56
+                ],
+                [
+                  0.19,
+                  0.72
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽 아래로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.6,
+                  0.31
+                ],
+                [
+                  0.73,
+                  0.51
+                ],
+                [
+                  0.82,
+                  0.71
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "ハイ",
+              "reading": "ハイ (하이)",
+              "romaji": "hai",
+              "meaningKo": "예·네(일반 표기 はい)"
+            }
+          ]
+        },
+        {
+          "id": "kata_ha_2",
+          "char": "ヒ",
+          "script": "katakana",
+          "rowId": "kata_ha",
+          "romaji": "hi",
+          "koreanPronunciation": "히",
+          "mnemonic": "히 하고 웃는 입에서 짧은 윗줄이 비스듬히 올라가요. 호롱이 팁: 히! 윗쪽 빗금 먼저, 세로가 아래에서 오른쪽으로 꺾여.",
+          "strokes": [
+            {
+              "hint": "오른쪽으로 곧게 긋기",
+              "points": [
+                [
+                  0.36,
+                  0.44
+                ],
+                [
+                  0.69,
+                  0.28
+                ]
+              ]
+            },
+            {
+              "hint": "아래로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.32,
+                  0.2
+                ],
+                [
+                  0.32,
+                  0.62
+                ],
+                [
+                  0.36,
+                  0.7
+                ],
+                [
+                  0.49,
+                  0.73
+                ],
+                [
+                  0.77,
+                  0.71
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "ヒスイ",
+              "reading": "ヒスイ (히스이)",
+              "romaji": "hisui",
+              "meaningKo": "비취(보석)"
+            }
+          ]
+        },
+        {
+          "id": "kata_ha_3",
+          "char": "フ",
+          "script": "katakana",
+          "rowId": "kata_ha",
+          "romaji": "fu",
+          "koreanPronunciation": "후",
+          "mnemonic": "후 하고 바람이 가로 돛을 타고 왼쪽 아래로 돌아요. 호롱이 팁: 후! 위부터 마지막까지 한 획이야.",
+          "strokes": [
+            {
+              "hint": "오른쪽으로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.21,
+                  0.28
+                ],
+                [
+                  0.78,
+                  0.28
+                ],
+                [
+                  0.67,
+                  0.52
+                ],
+                [
+                  0.51,
+                  0.7
+                ],
+                [
+                  0.3,
+                  0.83
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "フエ",
+              "reading": "フエ (후에)",
+              "romaji": "fue",
+              "meaningKo": "피리"
+            }
+          ]
+        },
+        {
+          "id": "kata_ha_4",
+          "char": "ヘ",
+          "script": "katakana",
+          "rowId": "kata_ha",
+          "romaji": "he",
+          "koreanPronunciation": "헤",
+          "mnemonic": "헤 하고 산꼭대기로 올라가 반대쪽 비탈을 내려와요. 호롱이 팁: 헤! 하처럼 갈라지지 않게 한 획으로 이어.",
+          "strokes": [
+            {
+              "hint": "오른쪽 위로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.16,
+                  0.55
+                ],
+                [
+                  0.4,
+                  0.34
+                ],
+                [
+                  0.47,
+                  0.31
+                ],
+                [
+                  0.6,
+                  0.43
+                ],
+                [
+                  0.83,
+                  0.62
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "ヘア",
+              "reading": "ヘア (헤아)",
+              "romaji": "hea",
+              "meaningKo": "머리카락·헤어"
+            }
+          ]
+        },
+        {
+          "id": "kata_ha_5",
+          "char": "ホ",
+          "script": "katakana",
+          "rowId": "kata_ha",
+          "romaji": "ho",
+          "koreanPronunciation": "호",
+          "mnemonic": "호 하고 종을 치면 가운데 기둥 양옆으로 소리가 퍼져요. 호롱이 팁: 호! 가로, 가운데, 왼쪽과 오른쪽 순서야.",
+          "strokes": [
+            {
+              "hint": "오른쪽으로 곧게 긋기",
+              "points": [
+                [
+                  0.18,
+                  0.35
+                ],
+                [
+                  0.81,
+                  0.35
+                ]
+              ]
+            },
+            {
+              "hint": "아래로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.51,
+                  0.18
+                ],
+                [
+                  0.51,
+                  0.74
+                ],
+                [
+                  0.45,
+                  0.8
+                ],
+                [
+                  0.37,
+                  0.75
+                ]
+              ]
+            },
+            {
+              "hint": "왼쪽 아래로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.33,
+                  0.49
+                ],
+                [
+                  0.25,
+                  0.65
+                ],
+                [
+                  0.18,
+                  0.72
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽 아래로 곧게 긋기",
+              "points": [
+                [
+                  0.67,
+                  0.49
+                ],
+                [
+                  0.77,
+                  0.66
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "ホタテ",
+              "reading": "ホタテ (호타테)",
+              "romaji": "hotate",
+              "meaningKo": "가리비"
+            }
+          ]
+        }
+      ],
+      "reviewWords": [
+        {
+          "word": "ハイテク",
+          "reading": "ハイテク (하이테쿠)",
+          "romaji": "haiteku",
+          "meaningKo": "첨단 기술"
+        },
+        {
+          "word": "ホタテ",
+          "reading": "ホタテ (호타테)",
+          "romaji": "hotate",
+          "meaningKo": "가리비"
+        },
+        {
+          "word": "スカーフ",
+          "reading": "スカーフ (스카아후)",
+          "romaji": "sukaafu",
+          "meaningKo": "스카프"
+        },
+        {
+          "word": "ナイフ",
+          "reading": "ナイフ (나이후)",
+          "romaji": "naifu",
+          "meaningKo": "칼(나이프)"
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "kata_ma",
+      "number": 7,
+      "title": "가타카나 マ행 (マ · ミ · ム · メ · モ)",
+      "script": "katakana",
+      "summary": "ア와 マ처럼 첫 획이 비슷한 글자는 다음 획을 찾아봐요. 듣기 → 따라쓰기 → 내 발음 → 누적 단어 읽기에 도전해요.",
+      "isReady": true,
+      "characters": [
+        {
+          "id": "kata_ma_1",
+          "char": "マ",
+          "script": "katakana",
+          "rowId": "kata_ma",
+          "romaji": "ma",
+          "koreanPronunciation": "마",
+          "mnemonic": "마주친 두 선 중 아래 획이 오른쪽 아래로 길게 나와요. 호롱이 팁: 마! ア와 달리 두 번째 획은 오른쪽 아래로 그어.",
+          "strokes": [
+            {
+              "hint": "오른쪽으로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.19,
+                  0.28
+                ],
+                [
+                  0.8,
+                  0.28
+                ],
+                [
+                  0.68,
+                  0.45
+                ],
+                [
+                  0.52,
+                  0.57
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽 아래로 곧게 긋기",
+              "points": [
+                [
+                  0.36,
+                  0.49
+                ],
+                [
+                  0.58,
+                  0.72
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "マスク",
+              "reading": "マスク (마스쿠)",
+              "romaji": "masuku",
+              "meaningKo": "마스크"
+            }
+          ]
+        },
+        {
+          "id": "kata_ma_2",
+          "char": "ミ",
+          "script": "katakana",
+          "rowId": "kata_ma",
+          "romaji": "mi",
+          "koreanPronunciation": "미",
+          "mnemonic": "미끄럼틀 세 개가 층층이 내려가요. 호롱이 팁: 미! 세 줄을 위에서 아래로, 각 줄은 왼쪽에서 오른쪽으로.",
+          "strokes": [
+            {
+              "hint": "오른쪽으로 곧게 긋기",
+              "points": [
+                [
+                  0.31,
+                  0.22
+                ],
+                [
+                  0.68,
+                  0.3
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽으로 곧게 긋기",
+              "points": [
+                [
+                  0.31,
+                  0.43
+                ],
+                [
+                  0.65,
+                  0.51
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽으로 곧게 긋기",
+              "points": [
+                [
+                  0.25,
+                  0.64
+                ],
+                [
+                  0.74,
+                  0.78
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "ミソ",
+              "reading": "ミソ (미소)",
+              "romaji": "miso",
+              "meaningKo": "일본 된장"
+            }
+          ]
+        },
+        {
+          "id": "kata_ma_3",
+          "char": "ム",
+          "script": "katakana",
+          "rowId": "kata_ma",
+          "romaji": "mu",
+          "koreanPronunciation": "무",
+          "mnemonic": "무라고 외치며 왼쪽으로 내려갔다 다시 오른쪽으로 올라가요. 호롱이 팁: 접히는 긴 획 뒤, 오른쪽 끝에 짧은 빗금을 붙여.",
+          "strokes": [
+            {
+              "hint": "아래로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.47,
+                  0.22
+                ],
+                [
+                  0.25,
+                  0.68
+                ],
+                [
+                  0.71,
+                  0.59
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽 아래로 곧게 긋기",
+              "points": [
+                [
+                  0.63,
+                  0.49
+                ],
+                [
+                  0.78,
+                  0.72
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "ハム",
+              "reading": "ハム (하무)",
+              "romaji": "hamu",
+              "meaningKo": "햄"
+            }
+          ]
+        },
+        {
+          "id": "kata_ma_4",
+          "char": "メ",
+          "script": "katakana",
+          "rowId": "kata_ma",
+          "romaji": "me",
+          "koreanPronunciation": "메",
+          "mnemonic": "메뉴판에서 큰 빗금 두 개가 교차해요. 호롱이 팁: 오른쪽 위에서 왼쪽 아래로 먼저, 작은 반대 빗금은 나중.",
+          "strokes": [
+            {
+              "hint": "아래로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.7,
+                  0.21
+                ],
+                [
+                  0.62,
+                  0.45
+                ],
+                [
+                  0.45,
+                  0.66
+                ],
+                [
+                  0.26,
+                  0.82
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽 아래로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.31,
+                  0.42
+                ],
+                [
+                  0.55,
+                  0.57
+                ],
+                [
+                  0.7,
+                  0.7
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "メモ",
+              "reading": "メモ (메모)",
+              "romaji": "memo",
+              "meaningKo": "메모"
+            }
+          ]
+        },
+        {
+          "id": "kata_ma_5",
+          "char": "モ",
+          "script": "katakana",
+          "rowId": "kata_ma",
+          "romaji": "mo",
+          "koreanPronunciation": "모",
+          "mnemonic": "모자를 걸어둔 갈고리에 가로줄 두 개가 겹쳐요. 호롱이 팁: 모! 가로 둘을 긋고 가운데를 내려 오른쪽으로 돌아.",
+          "strokes": [
+            {
+              "hint": "오른쪽으로 곧게 긋기",
+              "points": [
+                [
+                  0.24,
+                  0.27
+                ],
+                [
+                  0.74,
+                  0.27
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽으로 곧게 긋기",
+              "points": [
+                [
+                  0.16,
+                  0.47
+                ],
+                [
+                  0.82,
+                  0.47
+                ]
+              ]
+            },
+            {
+              "hint": "아래로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.45,
+                  0.29
+                ],
+                [
+                  0.45,
+                  0.65
+                ],
+                [
+                  0.51,
+                  0.74
+                ],
+                [
+                  0.73,
+                  0.74
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "モモ",
+              "reading": "モモ (모모)",
+              "romaji": "momo",
+              "meaningKo": "복숭아(桃의 가타카나 표기)"
+            }
+          ]
+        }
+      ],
+      "reviewWords": [
+        {
+          "word": "トマト",
+          "reading": "トマト (토마토)",
+          "romaji": "tomato",
+          "meaningKo": "토마토"
+        },
+        {
+          "word": "メモ",
+          "reading": "メモ (메모)",
+          "romaji": "memo",
+          "meaningKo": "메모"
+        },
+        {
+          "word": "マスク",
+          "reading": "マスク (마스쿠)",
+          "romaji": "masuku",
+          "meaningKo": "마스크"
+        },
+        {
+          "word": "ハム",
+          "reading": "ハム (하무)",
+          "romaji": "hamu",
+          "meaningKo": "햄"
+        }
+      ],
+      "questions": [
+        {
+          "id": "kata_twin_5",
+          "badge": "가타카나 · 닮은 글자 구별",
+          "prompt": "첫 획은 가로에서 꺾고, 두 번째 획은 오른쪽 아래로 긋는 글자는?",
+          "choices": [
+            "ア",
+            "マ",
+            "ホ",
+            "フ"
+          ],
+          "correctIndex": 1,
+          "explanation": "マ의 둘째 획은 왼쪽 위에서 오른쪽 아래로 가요. ア의 둘째 획은 가운데에서 왼쪽 아래로 길게 내려와요."
+        }
+      ],
+      "comparisonCards": [
+        {
+          "glyphs": [
+            "ア",
+            "マ"
+          ],
+          "title": "두 번째 획의 방향을 봐요",
+          "text": "ア는 둘째 획이 가운데에서 왼쪽 아래로 길게 내려와요. マ는 짧은 둘째 획이 왼쪽 위에서 오른쪽 아래로 내려와요."
+        }
+      ]
+    },
+    {
+      "id": "kata_ya",
+      "number": 8,
+      "title": "가타카나 ヤ행 (ヤ · ユ · ヨ)",
+      "script": "katakana",
+      "summary": "ヤ행은 ヤ·ユ·ヨ 세 글자예요. 작은 ャ·ュ·ョ는 나중에 따로 읽어요. 듣기 → 따라쓰기 → 내 발음 → 누적 단어 읽기에 도전해요.",
+      "isReady": true,
+      "characters": [
+        {
+          "id": "kata_ya_1",
+          "char": "ヤ",
+          "script": "katakana",
+          "rowId": "kata_ya",
+          "romaji": "ya",
+          "koreanPronunciation": "야",
+          "mnemonic": "야! 바람에 올라가는 깃발을 비스듬한 기둥이 받쳐요. 호롱이 팁: 가로에서 꺾고, 짧게 시작한 기둥은 오른쪽 아래까지.",
+          "strokes": [
+            {
+              "hint": "오른쪽으로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.17,
+                  0.43
+                ],
+                [
+                  0.8,
+                  0.3
+                ],
+                [
+                  0.67,
+                  0.49
+                ]
+              ]
+            },
+            {
+              "hint": "아래로 곧게 긋기",
+              "points": [
+                [
+                  0.36,
+                  0.19
+                ],
+                [
+                  0.54,
+                  0.82
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "タイヤ",
+              "reading": "タイヤ (타이야)",
+              "romaji": "taiya",
+              "meaningKo": "타이어"
+            }
+          ]
+        },
+        {
+          "id": "kata_ya_2",
+          "char": "ユ",
+          "script": "katakana",
+          "rowId": "kata_ya",
+          "romaji": "yu",
+          "koreanPronunciation": "유",
+          "mnemonic": "유리 창틀 윗줄이 오른쪽에서 꺾여 아래 받침에 닿아요. 호롱이 팁: 윗줄과 오른쪽 선이 한 획, 긴 받침이 한 획.",
+          "strokes": [
+            {
+              "hint": "오른쪽으로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.25,
+                  0.29
+                ],
+                [
+                  0.72,
+                  0.29
+                ],
+                [
+                  0.66,
+                  0.66
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽으로 곧게 긋기",
+              "points": [
+                [
+                  0.16,
+                  0.67
+                ],
+                [
+                  0.84,
+                  0.67
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "ユカ",
+              "reading": "ユカ (유카)",
+              "romaji": "yuka",
+              "meaningKo": "바닥"
+            }
+          ]
+        },
+        {
+          "id": "kata_ya_3",
+          "char": "ヨ",
+          "script": "katakana",
+          "rowId": "kata_ya",
+          "romaji": "yo",
+          "koreanPronunciation": "요",
+          "mnemonic": "요리 선반에 가로칸이 세 줄 있어요. 호롱이 팁: 윗선과 오른쪽 벽을 한 번에, 가운데와 밑줄은 따로.",
+          "strokes": [
+            {
+              "hint": "오른쪽으로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.24,
+                  0.25
+                ],
+                [
+                  0.75,
+                  0.25
+                ],
+                [
+                  0.75,
+                  0.77
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽으로 곧게 긋기",
+              "points": [
+                [
+                  0.29,
+                  0.49
+                ],
+                [
+                  0.74,
+                  0.49
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽으로 곧게 긋기",
+              "points": [
+                [
+                  0.22,
+                  0.73
+                ],
+                [
+                  0.75,
+                  0.73
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "ヨコ",
+              "reading": "ヨコ (요코)",
+              "romaji": "yoko",
+              "meaningKo": "가로·옆(横의 가타카나 표기)"
+            }
+          ]
+        }
+      ],
+      "reviewWords": [
+        {
+          "word": "タイヤ",
+          "reading": "タイヤ (타이야)",
+          "romaji": "taiya",
+          "meaningKo": "타이어"
+        },
+        {
+          "word": "ユーモア",
+          "reading": "ユーモア (유우모아)",
+          "romaji": "yuumoa",
+          "meaningKo": "유머"
+        },
+        {
+          "word": "ヨーヨー",
+          "reading": "ヨーヨー (요오요오)",
+          "romaji": "yooyoo",
+          "meaningKo": "요요"
+        },
+        {
+          "word": "ユカ",
+          "reading": "ユカ (유카)",
+          "romaji": "yuka",
+          "meaningKo": "바닥"
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "kata_ra",
+      "number": 9,
+      "title": "가타카나 ラ행 (ラ · リ · ル · レ · ロ)",
+      "script": "katakana",
+      "summary": "라행 다섯 글자를 발음하고 일상 단어에 연결해요.  듣기 → 따라쓰기 → 내 발음 → 누적 단어 읽기에 도전해요.",
+      "isReady": true,
+      "characters": [
+        {
+          "id": "kata_ra_1",
+          "char": "ラ",
+          "script": "katakana",
+          "rowId": "kata_ra",
+          "romaji": "ra",
+          "koreanPronunciation": "라",
+          "mnemonic": "라! 작은 가로 지붕 밑에 フ를 넣어요. 호롱이 팁: 윗가로 하나, 그 아래 긴 획 하나.",
+          "strokes": [
+            {
+              "hint": "오른쪽으로 곧게 긋기",
+              "points": [
+                [
+                  0.33,
+                  0.23
+                ],
+                [
+                  0.69,
+                  0.23
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽으로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.19,
+                  0.42
+                ],
+                [
+                  0.79,
+                  0.42
+                ],
+                [
+                  0.67,
+                  0.63
+                ],
+                [
+                  0.51,
+                  0.76
+                ],
+                [
+                  0.33,
+                  0.84
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "コアラ",
+              "reading": "コアラ (코아라)",
+              "romaji": "koara",
+              "meaningKo": "코알라"
+            }
+          ]
+        },
+        {
+          "id": "kata_ra_2",
+          "char": "リ",
+          "script": "katakana",
+          "rowId": "kata_ra",
+          "romaji": "ri",
+          "koreanPronunciation": "리",
+          "mnemonic": "리본 끈 두 줄 중 오른쪽 끈이 길게 휘어요. 호롱이 팁: 왼쪽 짧게 세로, 오른쪽은 끝에서 왼쪽으로 휘어.",
+          "strokes": [
+            {
+              "hint": "아래로 곧게 긋기",
+              "points": [
+                [
+                  0.33,
+                  0.2
+                ],
+                [
+                  0.33,
+                  0.56
+                ]
+              ]
+            },
+            {
+              "hint": "아래로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.68,
+                  0.18
+                ],
+                [
+                  0.68,
+                  0.46
+                ],
+                [
+                  0.64,
+                  0.64
+                ],
+                [
+                  0.51,
+                  0.81
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "リレー",
+              "reading": "リレー (리레에)",
+              "romaji": "riree",
+              "meaningKo": "릴레이·계주"
+            }
+          ]
+        },
+        {
+          "id": "kata_ra_3",
+          "char": "ル",
+          "script": "katakana",
+          "rowId": "kata_ra",
+          "romaji": "ru",
+          "koreanPronunciation": "루",
+          "mnemonic": "루! 두 줄 중 오른쪽 줄이 바닥에서 위로 손을 흔들어요. 호롱이 팁: 짧은 왼쪽 선을 먼저 그리고 오른쪽 끝은 위로 올려.",
+          "strokes": [
+            {
+              "hint": "아래로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.39,
+                  0.24
+                ],
+                [
+                  0.38,
+                  0.47
+                ],
+                [
+                  0.33,
+                  0.65
+                ],
+                [
+                  0.22,
+                  0.78
+                ]
+              ]
+            },
+            {
+              "hint": "아래로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.55,
+                  0.2
+                ],
+                [
+                  0.55,
+                  0.77
+                ],
+                [
+                  0.68,
+                  0.69
+                ],
+                [
+                  0.81,
+                  0.55
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "ルール",
+              "reading": "ルール (루우루)",
+              "romaji": "ruuru",
+              "meaningKo": "규칙"
+            }
+          ]
+        },
+        {
+          "id": "kata_ra_4",
+          "char": "レ",
+          "script": "katakana",
+          "rowId": "kata_ra",
+          "romaji": "re",
+          "koreanPronunciation": "레",
+          "mnemonic": "레일 하나를 내려오다 오른쪽으로 높이 튕겨요. 호롱이 팁: レ는 오른쪽으로 뻗는 한 획, ル처럼 왼쪽 선을 하나 더 넣지 마.",
+          "strokes": [
+            {
+              "hint": "아래로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.31,
+                  0.19
+                ],
+                [
+                  0.31,
+                  0.77
+                ],
+                [
+                  0.53,
+                  0.69
+                ],
+                [
+                  0.72,
+                  0.54
+                ],
+                [
+                  0.82,
+                  0.44
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "カレー",
+              "reading": "カレー (카레에)",
+              "romaji": "karee",
+              "meaningKo": "카레"
+            }
+          ]
+        },
+        {
+          "id": "kata_ra_5",
+          "char": "ロ",
+          "script": "katakana",
+          "rowId": "kata_ra",
+          "romaji": "ro",
+          "koreanPronunciation": "로",
+          "mnemonic": "로봇 얼굴처럼 네모인데 세 획으로 그려요. 호롱이 팁: 왼쪽 세로, ㄱ자, 맨 아래 줄 순서.",
+          "strokes": [
+            {
+              "hint": "아래로 곧게 긋기",
+              "points": [
+                [
+                  0.26,
+                  0.26
+                ],
+                [
+                  0.26,
+                  0.77
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽으로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.26,
+                  0.28
+                ],
+                [
+                  0.78,
+                  0.28
+                ],
+                [
+                  0.74,
+                  0.74
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽으로 곧게 긋기",
+              "points": [
+                [
+                  0.28,
+                  0.73
+                ],
+                [
+                  0.75,
+                  0.73
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "ロール",
+              "reading": "ロール (로오루)",
+              "romaji": "rooru",
+              "meaningKo": "두루마리·롤"
+            }
+          ]
+        }
+      ],
+      "reviewWords": [
+        {
+          "word": "カメラ",
+          "reading": "カメラ (카메라)",
+          "romaji": "kamera",
+          "meaningKo": "카메라"
+        },
+        {
+          "word": "コーヒー",
+          "reading": "コーヒー (코오히이)",
+          "romaji": "koohii",
+          "meaningKo": "커피"
+        },
+        {
+          "word": "ルール",
+          "reading": "ルール (루우루)",
+          "romaji": "ruuru",
+          "meaningKo": "규칙"
+        },
+        {
+          "word": "カレー",
+          "reading": "カレー (카레에)",
+          "romaji": "karee",
+          "meaningKo": "카레"
+        },
+        {
+          "word": "ホテル",
+          "reading": "ホテル (호테루)",
+          "romaji": "hoteru",
+          "meaningKo": "호텔"
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "kata_wa",
+      "number": 10,
+      "title": "가타카나 ワ행 (ワ · ヲ · ン)",
+      "script": "katakana",
+      "summary": "ヲ는 현대 표준 발음이 オ와 같아요. ワ·ヲ·ン은 모양이 비슷한 글자와 비교해요. ン은 단어 안에서 앞 음과 이어 읽어요. 듣기 → 따라쓰기 → 내 발음 → 누적 단어 읽기에 도전해요.",
+      "isReady": true,
+      "characters": [
+        {
+          "id": "kata_wa_1",
+          "char": "ワ",
+          "script": "katakana",
+          "rowId": "kata_wa",
+          "romaji": "wa",
+          "koreanPronunciation": "와",
+          "mnemonic": "와! 윗문에 짧은 왼쪽 기둥이 하나 더 있어요. 호롱이 팁: 짧은 기둥이 먼저, 윗선에서 왼쪽 아래로 휘는 선이 나중이야.",
+          "strokes": [
+            {
+              "hint": "아래로 곧게 긋기",
+              "points": [
+                [
+                  0.27,
+                  0.25
+                ],
+                [
+                  0.27,
+                  0.46
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽으로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.28,
+                  0.28
+                ],
+                [
+                  0.79,
+                  0.28
+                ],
+                [
+                  0.72,
+                  0.5
+                ],
+                [
+                  0.57,
+                  0.69
+                ],
+                [
+                  0.37,
+                  0.84
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "ワニ",
+              "reading": "ワニ (와니)",
+              "romaji": "wani",
+              "meaningKo": "악어(鰐의 가타카나 표기)"
+            }
+          ]
+        },
+        {
+          "id": "kata_wa_2",
+          "char": "ヲ",
+          "script": "katakana",
+          "rowId": "kata_wa",
+          "romaji": "wo",
+          "koreanPronunciation": "오",
+          "mnemonic": "호롱이: 윗가로와 짧은 안쪽 선을 쓰고, 바깥 획을 오른쪽 위에서 왼쪽 아래로 휘어 봐. 현대 일본어에서는 히라가나 を가 쓰이는 조사 자리를 가타카나로 옮겨 적을 때 등에 보이고, 흔한 외래어에는 잘 나오지 않아.",
+          "strokes": [
+            {
+              "hint": "오른쪽으로 곧게 긋기",
+              "points": [
+                [
+                  0.29,
+                  0.23
+                ],
+                [
+                  0.76,
+                  0.23
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽으로 곧게 긋기",
+              "points": [
+                [
+                  0.25,
+                  0.4
+                ],
+                [
+                  0.68,
+                  0.4
+                ]
+              ]
+            },
+            {
+              "hint": "아래로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.76,
+                  0.23
+                ],
+                [
+                  0.71,
+                  0.47
+                ],
+                [
+                  0.56,
+                  0.68
+                ],
+                [
+                  0.34,
+                  0.83
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "ヲタク",
+              "reading": "ヲタク (오타쿠)",
+              "romaji": "wotaku",
+              "meaningKo": "오타쿠 (만화·인터넷 표기)"
+            }
+          ]
+        },
+        {
+          "id": "kata_wa_3",
+          "char": "ン",
+          "script": "katakana",
+          "rowId": "kata_wa",
+          "romaji": "n",
+          "koreanPronunciation": "응",
+          "mnemonic": "응 하고 왼쪽 아래에서 오른쪽 위를 향해 고개를 들어요. 호롱이 팁: 짧은 점 뒤에 아래에서 위로 긴 획! ソ와는 방향이 반대야.",
+          "strokes": [
+            {
+              "hint": "오른쪽 아래로 곧게 긋기",
+              "points": [
+                [
+                  0.24,
+                  0.29
+                ],
+                [
+                  0.42,
+                  0.39
+                ]
+              ]
+            },
+            {
+              "hint": "왼쪽 아래에서 오른쪽 위로 길게 올려 긋기",
+              "points": [
+                [
+                  0.28,
+                  0.77
+                ],
+                [
+                  0.49,
+                  0.68
+                ],
+                [
+                  0.68,
+                  0.54
+                ],
+                [
+                  0.82,
+                  0.38
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "インク",
+              "reading": "インク (잉쿠)",
+              "romaji": "inku",
+              "meaningKo": "잉크"
+            }
+          ]
+        }
+      ],
+      "reviewWords": [
+        {
+          "word": "インク",
+          "reading": "インク (잉쿠)",
+          "romaji": "inku",
+          "meaningKo": "잉크"
+        },
+        {
+          "word": "ワニ",
+          "reading": "ワニ (와니)",
+          "romaji": "wani",
+          "meaningKo": "악어"
+        },
+        {
+          "word": "インコ",
+          "reading": "インコ (잉코)",
+          "romaji": "inko",
+          "meaningKo": "앵무새"
+        },
+        {
+          "word": "ライオン",
+          "reading": "ライオン (라이온)",
+          "romaji": "raion",
+          "meaningKo": "사자"
+        },
+        {
+          "word": "レモン",
+          "reading": "レモン (레몬)",
+          "romaji": "remon",
+          "meaningKo": "레몬"
+        }
+      ],
+      "questions": [
+        {
+          "id": "kata_twin_6",
+          "badge": "가타카나 · 닮은 글자 구별",
+          "prompt": "긴 획이 오른쪽 위에서 시작해 왼쪽 아래로 오는 두 획 글자는?",
+          "choices": [
+            "ン",
+            "ノ",
+            "ソ",
+            "シ"
+          ],
+          "correctIndex": 2,
+          "explanation": "ソ는 짧은 첫 획을 긋고, 오른쪽 위에서 왼쪽 아래로 내려와요. ン은 긴 획을 왼쪽 아래에서 시작해요."
+        },
+        {
+          "id": "kata_twin_7",
+          "badge": "가타카나 · 닮은 글자 구별",
+          "prompt": "짧은 획 하나와 왼쪽 아래에서 오른쪽 위로 올라가는 긴 획으로 이루어진 글자는?",
+          "choices": [
+            "ン",
+            "ソ",
+            "シ",
+            "ツ"
+          ],
+          "correctIndex": 0,
+          "explanation": "ン과 ソ의 구별은 긴 획의 시작점이에요. ン은 왼쪽 아래, ソ는 오른쪽 위예요."
+        },
+        {
+          "id": "kata_twin_8",
+          "badge": "가타카나 · 닮은 글자 구별",
+          "prompt": "맨 위 가운데에 짧은 세로획이 있고 그 밑에 왼쪽 기둥과 지붕을 쓰는 글자는?",
+          "choices": [
+            "ワ",
+            "ヲ",
+            "ウ",
+            "フ"
+          ],
+          "correctIndex": 2,
+          "explanation": "ウ는 맨 위 가운데 짧은 점이 하나 더 있어요. ワ는 왼쪽 기둥과 바깥 획뿐이에요."
+        },
+        {
+          "id": "kata_twin_9",
+          "badge": "가타카나 · 닮은 글자 구별",
+          "prompt": "맨 위 가운데에 짧은 점이 없고 왼쪽에 짧은 기둥이 있는 글자는?",
+          "choices": [
+            "ワ",
+            "フ",
+            "ウ",
+            "ヲ"
+          ],
+          "correctIndex": 0,
+          "explanation": "ワ는 왼쪽 짧은 기둥부터, ウ는 그보다 위에 점부터 시작해요."
+        }
+      ],
+      "comparisonCards": [
+        {
+          "glyphs": [
+            "ソ",
+            "ン"
+          ],
+          "title": "긴 획은 어디부터 시작할까요?",
+          "text": "ソ는 긴 획을 오른쪽 위에서 시작해 왼쪽 아래로 내려요. ン은 왼쪽 아래에서 시작해 오른쪽 위로 올려요."
+        },
+        {
+          "glyphs": [
+            "ウ",
+            "ワ"
+          ],
+          "title": "맨 위의 짧은 획 하나",
+          "text": "ウ는 맨 위 가운데의 짧은 획을 먼저 쓰고 왼쪽 기둥을 써요. ワ는 맨 위 가운데 획 없이 왼쪽 기둥부터 시작해요."
+        }
+      ]
+    },
+    {
+      "id": "kata_dakuten",
+      "script": "katakana",
+      "number": 11,
+      "title": "가타카나 대표 탁음·반탁음 (ガ행 · パ행)",
+      "summary": "기본 글자 오른쪽 위에 탁점(゛)이나 반탁점(゜)을 붙여 맑은 소리를 탁음·반탁음으로 바꿔요. ザ·ダ·バ행도 똑같은 원리로 적용돼요!",
+      "isReady": true,
+      "characters": [
+        {
+          "id": "kata_ga",
+          "char": "ガ",
+          "script": "katakana",
+          "rowId": "kata_dakuten",
+          "romaji": "ga",
+          "koreanPronunciation": "가",
+          "mnemonic": "カ(카) 오른쪽 위에 탁점 두 개(゛)를 붙이면 묵직한 가(ガ) 소리가 돼요. ザ·ダ·バ행도 모두 탁점 규칙이 같아요!",
+          "strokes": [
+            {
+              "hint": "오른쪽으로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.202,
+                  0.372
+                ],
+                [
+                  0.631,
+                  0.372
+                ],
+                [
+                  0.56,
+                  0.712
+                ],
+                [
+                  0.506,
+                  0.804
+                ],
+                [
+                  0.428,
+                  0.758
+                ]
+              ]
+            },
+            {
+              "hint": "아래로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.443,
+                  0.225
+                ],
+                [
+                  0.412,
+                  0.473
+                ],
+                [
+                  0.326,
+                  0.639
+                ],
+                [
+                  0.209,
+                  0.804
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽 위에 첫째 짧은 탁점을 찍어요",
+              "points": [
+                [
+                  0.75,
+                  0.17
+                ],
+                [
+                  0.79,
+                  0.25
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽 위에 둘째 짧은 탁점을 나란히 찍어요",
+              "points": [
+                [
+                  0.82,
+                  0.14
+                ],
+                [
+                  0.86,
+                  0.22
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "ガス",
+              "reading": "가쓰",
+              "romaji": "gasu",
+              "meaningKo": "가스"
+            },
+            {
+              "word": "ガム",
+              "reading": "가무",
+              "romaji": "gamu",
+              "meaningKo": "껌"
+            }
+          ]
+        },
+        {
+          "id": "kata_gi",
+          "char": "ギ",
+          "script": "katakana",
+          "rowId": "kata_dakuten",
+          "romaji": "gi",
+          "koreanPronunciation": "기",
+          "mnemonic": "열쇠 모양 キ(키)에 탁점(゛) 두 개를 톡톡 붙이면 기타(ギター)의 기(ギ)!",
+          "strokes": [
+            {
+              "hint": "오른쪽으로 곧게 긋기",
+              "points": [
+                [
+                  0.248,
+                  0.335
+                ],
+                [
+                  0.553,
+                  0.271
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽으로 곧게 긋기",
+              "points": [
+                [
+                  0.194,
+                  0.538
+                ],
+                [
+                  0.631,
+                  0.455
+                ]
+              ]
+            },
+            {
+              "hint": "아래로 곧게 긋기",
+              "points": [
+                [
+                  0.365,
+                  0.206
+                ],
+                [
+                  0.49,
+                  0.832
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽 위에 첫째 짧은 탁점을 찍어요",
+              "points": [
+                [
+                  0.75,
+                  0.17
+                ],
+                [
+                  0.79,
+                  0.25
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽 위에 둘째 짧은 탁점을 나란히 찍어요",
+              "points": [
+                [
+                  0.82,
+                  0.14
+                ],
+                [
+                  0.86,
+                  0.22
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "ギター",
+              "reading": "기타아",
+              "romaji": "gitaa",
+              "meaningKo": "기타"
+            },
+            {
+              "word": "ギア",
+              "reading": "기아",
+              "romaji": "gia",
+              "meaningKo": "기어"
+            }
+          ]
+        },
+        {
+          "id": "kata_gu",
+          "char": "グ",
+          "script": "katakana",
+          "rowId": "kata_dakuten",
+          "romaji": "gu",
+          "koreanPronunciation": "구",
+          "mnemonic": "ク(쿠) 오른쪽 위에 탁점(゛)을 찍으면 유리컵 글라스(グラス)의 구(グ)가 돼요.",
+          "strokes": [
+            {
+              "hint": "왼쪽 아래로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.389,
+                  0.206
+                ],
+                [
+                  0.311,
+                  0.39
+                ],
+                [
+                  0.217,
+                  0.519
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽으로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.35,
+                  0.326
+                ],
+                [
+                  0.615,
+                  0.326
+                ],
+                [
+                  0.545,
+                  0.519
+                ],
+                [
+                  0.436,
+                  0.685
+                ],
+                [
+                  0.256,
+                  0.814
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽 위에 첫째 짧은 탁점을 찍어요",
+              "points": [
+                [
+                  0.75,
+                  0.17
+                ],
+                [
+                  0.79,
+                  0.25
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽 위에 둘째 짧은 탁점을 나란히 찍어요",
+              "points": [
+                [
+                  0.82,
+                  0.14
+                ],
+                [
+                  0.86,
+                  0.22
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "グラス",
+              "reading": "구라스",
+              "romaji": "gurasu",
+              "meaningKo": "유리컵"
+            },
+            {
+              "word": "グミ",
+              "reading": "구미",
+              "romaji": "gumi",
+              "meaningKo": "구미 젤리"
+            }
+          ]
+        },
+        {
+          "id": "kata_ge",
+          "char": "ゲ",
+          "script": "katakana",
+          "rowId": "kata_dakuten",
+          "romaji": "ge",
+          "koreanPronunciation": "게",
+          "mnemonic": "ケ(케)에 탁점(゛)을 붙이면 게임(ゲーム)의 게(ゲ)!",
+          "strokes": [
+            {
+              "hint": "아래로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.311,
+                  0.234
+                ],
+                [
+                  0.248,
+                  0.39
+                ],
+                [
+                  0.17,
+                  0.501
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽으로 곧게 긋기",
+              "points": [
+                [
+                  0.272,
+                  0.409
+                ],
+                [
+                  0.654,
+                  0.409
+                ]
+              ]
+            },
+            {
+              "hint": "아래로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.506,
+                  0.427
+                ],
+                [
+                  0.467,
+                  0.593
+                ],
+                [
+                  0.404,
+                  0.712
+                ],
+                [
+                  0.311,
+                  0.823
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽 위에 첫째 짧은 탁점을 찍어요",
+              "points": [
+                [
+                  0.75,
+                  0.17
+                ],
+                [
+                  0.79,
+                  0.25
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽 위에 둘째 짧은 탁점을 나란히 찍어요",
+              "points": [
+                [
+                  0.82,
+                  0.14
+                ],
+                [
+                  0.86,
+                  0.22
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "ゲーム",
+              "reading": "게에무",
+              "romaji": "geemu",
+              "meaningKo": "게임"
+            },
+            {
+              "word": "ゲスト",
+              "reading": "게스토",
+              "romaji": "gesuto",
+              "meaningKo": "손님(게스트)"
+            }
+          ]
+        },
+        {
+          "id": "kata_go",
+          "char": "ゴ",
+          "script": "katakana",
+          "rowId": "kata_dakuten",
+          "romaji": "go",
+          "koreanPronunciation": "고",
+          "mnemonic": "コ(코)에 탁점(゛) 두 개를 붙이면 고릴라(ゴリラ)의 고(ゴ)가 돼요.",
+          "strokes": [
+            {
+              "hint": "오른쪽으로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.202,
+                  0.317
+                ],
+                [
+                  0.615,
+                  0.317
+                ],
+                [
+                  0.615,
+                  0.694
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽으로 곧게 긋기",
+              "points": [
+                [
+                  0.178,
+                  0.694
+                ],
+                [
+                  0.623,
+                  0.694
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽 위에 첫째 짧은 탁점을 찍어요",
+              "points": [
+                [
+                  0.75,
+                  0.17
+                ],
+                [
+                  0.79,
+                  0.25
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽 위에 둘째 짧은 탁점을 나란히 찍어요",
+              "points": [
+                [
+                  0.82,
+                  0.14
+                ],
+                [
+                  0.86,
+                  0.22
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "ゴリラ",
+              "reading": "고리라",
+              "romaji": "gorira",
+              "meaningKo": "고릴라"
+            },
+            {
+              "word": "ゴミ",
+              "reading": "고미",
+              "romaji": "gomi",
+              "meaningKo": "쓰레기"
+            }
+          ]
+        },
+        {
+          "id": "kata_pa",
+          "char": "パ",
+          "script": "katakana",
+          "rowId": "kata_dakuten",
+          "romaji": "pa",
+          "koreanPronunciation": "파",
+          "mnemonic": "ハ(하) 오른쪽 위에 작은 동그라미 반탁점(゜)을 붙이면 팡! 터지는 파(パ) — 빵(パン)의 첫 글자예요.",
+          "strokes": [
+            {
+              "hint": "아래로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.358,
+                  0.335
+                ],
+                [
+                  0.272,
+                  0.565
+                ],
+                [
+                  0.178,
+                  0.712
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽 아래로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.498,
+                  0.335
+                ],
+                [
+                  0.599,
+                  0.519
+                ],
+                [
+                  0.67,
+                  0.703
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽 위에 작은 동그라미(반탁점 ゜)를 그려요",
+              "points": [
+                [
+                  0.82,
+                  0.14
+                ],
+                [
+                  0.78,
+                  0.16
+                ],
+                [
+                  0.765,
+                  0.2
+                ],
+                [
+                  0.785,
+                  0.24
+                ],
+                [
+                  0.825,
+                  0.25
+                ],
+                [
+                  0.865,
+                  0.23
+                ],
+                [
+                  0.875,
+                  0.19
+                ],
+                [
+                  0.855,
+                  0.15
+                ],
+                [
+                  0.82,
+                  0.14
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "パン",
+              "reading": "판",
+              "romaji": "pan",
+              "meaningKo": "빵"
+            },
+            {
+              "word": "パスタ",
+              "reading": "파스타",
+              "romaji": "pasuta",
+              "meaningKo": "파스타"
+            }
+          ]
+        },
+        {
+          "id": "kata_pi",
+          "char": "ピ",
+          "script": "katakana",
+          "rowId": "kata_dakuten",
+          "romaji": "pi",
+          "koreanPronunciation": "피",
+          "mnemonic": "ヒ(히)에 동그라미 반탁점(゜)을 붙이면 피아노(ピアノ)의 피(ピ)!",
+          "strokes": [
+            {
+              "hint": "오른쪽으로 곧게 긋기",
+              "points": [
+                [
+                  0.311,
+                  0.455
+                ],
+                [
+                  0.568,
+                  0.308
+                ]
+              ]
+            },
+            {
+              "hint": "아래로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.28,
+                  0.234
+                ],
+                [
+                  0.28,
+                  0.62
+                ],
+                [
+                  0.311,
+                  0.694
+                ],
+                [
+                  0.412,
+                  0.722
+                ],
+                [
+                  0.631,
+                  0.703
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽 위에 작은 동그라미(반탁점 ゜)를 그려요",
+              "points": [
+                [
+                  0.82,
+                  0.14
+                ],
+                [
+                  0.78,
+                  0.16
+                ],
+                [
+                  0.765,
+                  0.2
+                ],
+                [
+                  0.785,
+                  0.24
+                ],
+                [
+                  0.825,
+                  0.25
+                ],
+                [
+                  0.865,
+                  0.23
+                ],
+                [
+                  0.875,
+                  0.19
+                ],
+                [
+                  0.855,
+                  0.15
+                ],
+                [
+                  0.82,
+                  0.14
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "ピアノ",
+              "reading": "피아노",
+              "romaji": "piano",
+              "meaningKo": "피아노"
+            },
+            {
+              "word": "ピンク",
+              "reading": "핀쿠",
+              "romaji": "pinku",
+              "meaningKo": "핑크색"
+            }
+          ]
+        },
+        {
+          "id": "kata_pu",
+          "char": "プ",
+          "script": "katakana",
+          "rowId": "kata_dakuten",
+          "romaji": "pu",
+          "koreanPronunciation": "푸",
+          "mnemonic": "フ(후)에 반탁점(゜) 동그라미를 달면 수영장 풀(プール)의 푸(プ)가 돼요.",
+          "strokes": [
+            {
+              "hint": "오른쪽으로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.194,
+                  0.308
+                ],
+                [
+                  0.638,
+                  0.308
+                ],
+                [
+                  0.553,
+                  0.528
+                ],
+                [
+                  0.428,
+                  0.694
+                ],
+                [
+                  0.264,
+                  0.814
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽 위에 작은 동그라미(반탁점 ゜)를 그려요",
+              "points": [
+                [
+                  0.82,
+                  0.14
+                ],
+                [
+                  0.78,
+                  0.16
+                ],
+                [
+                  0.765,
+                  0.2
+                ],
+                [
+                  0.785,
+                  0.24
+                ],
+                [
+                  0.825,
+                  0.25
+                ],
+                [
+                  0.865,
+                  0.23
+                ],
+                [
+                  0.875,
+                  0.19
+                ],
+                [
+                  0.855,
+                  0.15
+                ],
+                [
+                  0.82,
+                  0.14
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "プール",
+              "reading": "푸우루",
+              "romaji": "puuru",
+              "meaningKo": "수영장"
+            },
+            {
+              "word": "プリン",
+              "reading": "푸린",
+              "romaji": "purin",
+              "meaningKo": "푸딩"
+            }
+          ]
+        },
+        {
+          "id": "kata_pe",
+          "char": "ペ",
+          "script": "katakana",
+          "rowId": "kata_dakuten",
+          "romaji": "pe",
+          "koreanPronunciation": "페",
+          "mnemonic": "산 모양 ヘ(헤) 위에 동그란 해처럼 반탁점(゜)을 붙이면 펜(ペン)의 페(ペ)!",
+          "strokes": [
+            {
+              "hint": "오른쪽 위로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.155,
+                  0.556
+                ],
+                [
+                  0.342,
+                  0.363
+                ],
+                [
+                  0.397,
+                  0.335
+                ],
+                [
+                  0.498,
+                  0.446
+                ],
+                [
+                  0.677,
+                  0.62
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽 위에 작은 동그라미(반탁점 ゜)를 그려요",
+              "points": [
+                [
+                  0.82,
+                  0.14
+                ],
+                [
+                  0.78,
+                  0.16
+                ],
+                [
+                  0.765,
+                  0.2
+                ],
+                [
+                  0.785,
+                  0.24
+                ],
+                [
+                  0.825,
+                  0.25
+                ],
+                [
+                  0.865,
+                  0.23
+                ],
+                [
+                  0.875,
+                  0.19
+                ],
+                [
+                  0.855,
+                  0.15
+                ],
+                [
+                  0.82,
+                  0.14
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "ペン",
+              "reading": "펜",
+              "romaji": "pen",
+              "meaningKo": "펜"
+            },
+            {
+              "word": "ペア",
+              "reading": "페아",
+              "romaji": "pea",
+              "meaningKo": "한 쌍(페어)"
+            }
+          ]
+        },
+        {
+          "id": "kata_po",
+          "char": "ポ",
+          "script": "katakana",
+          "rowId": "kata_dakuten",
+          "romaji": "po",
+          "koreanPronunciation": "포",
+          "mnemonic": "ホ(호)에 반탁점(゜)을 붙이면 우체통 포스트(ポスト)의 포(ポ)가 돼요.",
+          "strokes": [
+            {
+              "hint": "오른쪽으로 곧게 긋기",
+              "points": [
+                [
+                  0.17,
+                  0.372
+                ],
+                [
+                  0.662,
+                  0.372
+                ]
+              ]
+            },
+            {
+              "hint": "아래로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.428,
+                  0.216
+                ],
+                [
+                  0.428,
+                  0.731
+                ],
+                [
+                  0.381,
+                  0.786
+                ],
+                [
+                  0.319,
+                  0.74
+                ]
+              ]
+            },
+            {
+              "hint": "왼쪽 아래로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.287,
+                  0.501
+                ],
+                [
+                  0.225,
+                  0.648
+                ],
+                [
+                  0.17,
+                  0.712
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽 아래로 곧게 긋기",
+              "points": [
+                [
+                  0.553,
+                  0.501
+                ],
+                [
+                  0.631,
+                  0.657
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽 위에 작은 동그라미(반탁점 ゜)를 그려요",
+              "points": [
+                [
+                  0.82,
+                  0.14
+                ],
+                [
+                  0.78,
+                  0.16
+                ],
+                [
+                  0.765,
+                  0.2
+                ],
+                [
+                  0.785,
+                  0.24
+                ],
+                [
+                  0.825,
+                  0.25
+                ],
+                [
+                  0.865,
+                  0.23
+                ],
+                [
+                  0.875,
+                  0.19
+                ],
+                [
+                  0.855,
+                  0.15
+                ],
+                [
+                  0.82,
+                  0.14
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "ポスト",
+              "reading": "포스토",
+              "romaji": "posuto",
+              "meaningKo": "우체통"
+            },
+            {
+              "word": "ポーチ",
+              "reading": "포오치",
+              "romaji": "poochi",
+              "meaningKo": "파우치"
+            }
+          ]
+        }
+      ],
+      "reviewWords": [
+        {
+          "word": "ガス",
+          "reading": "가쓰",
+          "romaji": "gasu",
+          "meaningKo": "가스"
+        },
+        {
+          "word": "ギター",
+          "reading": "기타아",
+          "romaji": "gitaa",
+          "meaningKo": "기타"
+        },
+        {
+          "word": "ゲーム",
+          "reading": "게에무",
+          "romaji": "geemu",
+          "meaningKo": "게임"
+        },
+        {
+          "word": "ゴリラ",
+          "reading": "고리라",
+          "romaji": "gorira",
+          "meaningKo": "고릴라"
+        },
+        {
+          "word": "パン",
+          "reading": "판",
+          "romaji": "pan",
+          "meaningKo": "빵"
+        },
+        {
+          "word": "ピアノ",
+          "reading": "피아노",
+          "romaji": "piano",
+          "meaningKo": "피아노"
+        },
+        {
+          "word": "プール",
+          "reading": "푸우루",
+          "romaji": "puuru",
+          "meaningKo": "수영장"
+        },
+        {
+          "word": "ペン",
+          "reading": "펜",
+          "romaji": "pen",
+          "meaningKo": "펜"
+        },
+        {
+          "word": "ポスト",
+          "reading": "포스토",
+          "romaji": "posuto",
+          "meaningKo": "우체통"
+        }
+      ],
+      "questions": [
+        {
+          "id": "kata_dakuten_q1",
+          "prompt": "カ(카) 오른쪽 위에 탁점(゛)을 붙인 글자와 발음으로 옳은 것은?",
+          "choices": [
+            "ガ (가)",
+            "パ (파)",
+            "ギ (기)",
+            "ゴ (고)"
+          ],
+          "correctIndex": 0,
+          "explanation": "カ에 탁점(゛) 두 개를 붙이면 ガ(가)가 돼요. 같은 원리로 サ→ザ, タ→ダ, ハ→バ 행도 탁음이 만들어져요."
+        },
+        {
+          "id": "kata_dakuten_q2",
+          "prompt": "오른쪽 위에 작은 동그라미 반탁점(゜)을 붙여 「피아노」의 첫 글자 소리를 내는 것은?",
+          "choices": [
+            "ヒ (히)",
+            "ギ (기)",
+            "ピ (피)",
+            "プ (푸)"
+          ],
+          "correctIndex": 2,
+          "explanation": "ハ행 글자에 반탁점(゜)을 붙이면 パ·ピ·プ·ペ·ポ 소리가 나요. ピアノ(피아노)의 첫 글자는 ピ예요."
+        },
+        {
+          "id": "kata_dakuten_q3",
+          "prompt": "외래어 「ゲーム」의 올바른 읽기와 뜻은?",
+          "choices": [
+            "케에무 · 크림",
+            "구라스 · 유리컵",
+            "고미 · 쓰레기",
+            "게에무 · 게임"
+          ],
+          "correctIndex": 3,
+          "explanation": "ゲ(게) + ー(장음) + ム(무)이므로 「게에무(게임)」라고 읽어요."
+        }
+      ]
+    },
+    {
+      "id": "kata_yoon",
+      "script": "katakana",
+      "number": 12,
+      "title": "가타카나 대표 요음 (キャ · キュ · キョ · シャ · シュ · ショ)",
+      "summary": "이(イ)단 글자 오른쪽 아래에 작은 ャ·ュ·ョ를 붙여 한 박으로 읽어요. 캠프(キャンプ)·셔츠(シャツ) 같은 외래어에 자주 등장해요.",
+      "isReady": true,
+      "characters": [
+        {
+          "id": "kata_kya",
+          "char": "キャ",
+          "script": "katakana",
+          "rowId": "kata_yoon",
+          "romaji": "kya",
+          "koreanPronunciation": "캬",
+          "mnemonic": "キ(키) 오른쪽 아래에 작은 ャ(야)를 붙여서 한 박으로 「캬」! 캠프(キャンプ)의 첫 소리예요.",
+          "strokes": [
+            {
+              "hint": "오른쪽으로 곧게 긋기",
+              "points": [
+                [
+                  0.174,
+                  0.337
+                ],
+                [
+                  0.362,
+                  0.276
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽으로 곧게 긋기",
+              "points": [
+                [
+                  0.141,
+                  0.526
+                ],
+                [
+                  0.41,
+                  0.448
+                ]
+              ]
+            },
+            {
+              "hint": "아래로 곧게 긋기",
+              "points": [
+                [
+                  0.246,
+                  0.216
+                ],
+                [
+                  0.323,
+                  0.801
+                ]
+              ]
+            },
+            {
+              "hint": "작은 ヤ · 오른쪽으로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.588,
+                  0.658
+                ],
+                [
+                  0.84,
+                  0.598
+                ],
+                [
+                  0.788,
+                  0.685
+                ]
+              ]
+            },
+            {
+              "hint": "작은 ヤ · 아래로 곧게 긋기",
+              "points": [
+                [
+                  0.664,
+                  0.547
+                ],
+                [
+                  0.736,
+                  0.837
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "キャンプ",
+              "reading": "캰푸",
+              "romaji": "kyanpu",
+              "meaningKo": "캠프"
+            },
+            {
+              "word": "キャリア",
+              "reading": "캬리아",
+              "romaji": "kyaria",
+              "meaningKo": "커리어"
+            }
+          ]
+        },
+        {
+          "id": "kata_kyu",
+          "char": "キュ",
+          "script": "katakana",
+          "rowId": "kata_yoon",
+          "romaji": "kyu",
+          "koreanPronunciation": "큐",
+          "mnemonic": "キ(키) 아래에 작은 ュ(유)를 붙여 한 박으로 「큐」! 귀엽다는 뜻의 큐트(キュート)에 쓰여요.",
+          "strokes": [
+            {
+              "hint": "오른쪽으로 곧게 긋기",
+              "points": [
+                [
+                  0.174,
+                  0.337
+                ],
+                [
+                  0.362,
+                  0.276
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽으로 곧게 긋기",
+              "points": [
+                [
+                  0.141,
+                  0.526
+                ],
+                [
+                  0.41,
+                  0.448
+                ]
+              ]
+            },
+            {
+              "hint": "아래로 곧게 긋기",
+              "points": [
+                [
+                  0.246,
+                  0.216
+                ],
+                [
+                  0.323,
+                  0.801
+                ]
+              ]
+            },
+            {
+              "hint": "작은 ユ · 오른쪽으로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.62,
+                  0.593
+                ],
+                [
+                  0.808,
+                  0.593
+                ],
+                [
+                  0.784,
+                  0.764
+                ]
+              ]
+            },
+            {
+              "hint": "작은 ユ · 오른쪽으로 곧게 긋기",
+              "points": [
+                [
+                  0.584,
+                  0.768
+                ],
+                [
+                  0.856,
+                  0.768
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "キュート",
+              "reading": "큐우토",
+              "romaji": "kyuuto",
+              "meaningKo": "귀여운(큐트)"
+            },
+            {
+              "word": "キュー",
+              "reading": "큐우",
+              "romaji": "kyuu",
+              "meaningKo": "신호(큐)"
+            }
+          ]
+        },
+        {
+          "id": "kata_kyo",
+          "char": "キョ",
+          "script": "katakana",
+          "rowId": "kata_yoon",
+          "romaji": "kyo",
+          "koreanPronunciation": "쿄",
+          "mnemonic": "キ(키) 아래에 작은 ョ(요)를 붙여 한 박으로 「쿄」! 도쿄(トーキョー)에도 들어가요.",
+          "strokes": [
+            {
+              "hint": "오른쪽으로 곧게 긋기",
+              "points": [
+                [
+                  0.174,
+                  0.337
+                ],
+                [
+                  0.362,
+                  0.276
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽으로 곧게 긋기",
+              "points": [
+                [
+                  0.141,
+                  0.526
+                ],
+                [
+                  0.41,
+                  0.448
+                ]
+              ]
+            },
+            {
+              "hint": "아래로 곧게 긋기",
+              "points": [
+                [
+                  0.246,
+                  0.216
+                ],
+                [
+                  0.323,
+                  0.801
+                ]
+              ]
+            },
+            {
+              "hint": "작은 ヨ · 오른쪽으로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.616,
+                  0.575
+                ],
+                [
+                  0.82,
+                  0.575
+                ],
+                [
+                  0.82,
+                  0.814
+                ]
+              ]
+            },
+            {
+              "hint": "작은 ヨ · 오른쪽으로 곧게 긋기",
+              "points": [
+                [
+                  0.636,
+                  0.685
+                ],
+                [
+                  0.816,
+                  0.685
+                ]
+              ]
+            },
+            {
+              "hint": "작은 ヨ · 오른쪽으로 곧게 긋기",
+              "points": [
+                [
+                  0.608,
+                  0.796
+                ],
+                [
+                  0.82,
+                  0.796
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "トーキョー",
+              "reading": "토오쿄오",
+              "romaji": "tookyoo",
+              "meaningKo": "도쿄"
+            },
+            {
+              "word": "キョロキョロ",
+              "reading": "쿄로쿄로",
+              "romaji": "kyorokyoro",
+              "meaningKo": "두리번두리번"
+            }
+          ]
+        },
+        {
+          "id": "kata_sha",
+          "char": "シャ",
+          "script": "katakana",
+          "rowId": "kata_yoon",
+          "romaji": "sha",
+          "koreanPronunciation": "샤",
+          "mnemonic": "シ(시) 오른쪽 아래에 작은 ャ(야)를 붙이면 「샤」! 셔츠(シャツ)와 샤워(シャワー)의 첫 글자예요.",
+          "strokes": [
+            {
+              "hint": "오른쪽 아래로 곧게 긋기",
+              "points": [
+                [
+                  0.146,
+                  0.276
+                ],
+                [
+                  0.232,
+                  0.362
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽 아래로 곧게 긋기",
+              "points": [
+                [
+                  0.131,
+                  0.457
+                ],
+                [
+                  0.218,
+                  0.534
+                ]
+              ]
+            },
+            {
+              "hint": "왼쪽 아래에서 오른쪽 위로 길게 올려 긋기",
+              "points": [
+                [
+                  0.165,
+                  0.732
+                ],
+                [
+                  0.256,
+                  0.672
+                ],
+                [
+                  0.347,
+                  0.56
+                ],
+                [
+                  0.429,
+                  0.371
+                ]
+              ]
+            },
+            {
+              "hint": "작은 ヤ · 오른쪽으로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.588,
+                  0.658
+                ],
+                [
+                  0.84,
+                  0.598
+                ],
+                [
+                  0.788,
+                  0.685
+                ]
+              ]
+            },
+            {
+              "hint": "작은 ヤ · 아래로 곧게 긋기",
+              "points": [
+                [
+                  0.664,
+                  0.547
+                ],
+                [
+                  0.736,
+                  0.837
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "シャツ",
+              "reading": "샤츠",
+              "romaji": "shatsu",
+              "meaningKo": "셔츠"
+            },
+            {
+              "word": "シャワー",
+              "reading": "샤와아",
+              "romaji": "shawaa",
+              "meaningKo": "샤워"
+            }
+          ]
+        },
+        {
+          "id": "kata_shu",
+          "char": "シュ",
+          "script": "katakana",
+          "rowId": "kata_yoon",
+          "romaji": "shu",
+          "koreanPronunciation": "슈",
+          "mnemonic": "シ(시) 아래에 작은 ュ(유)를 붙여 「슈」! 축구 슛(シュート)과 슈크림(シュークリーム)에 쓰여요.",
+          "strokes": [
+            {
+              "hint": "오른쪽 아래로 곧게 긋기",
+              "points": [
+                [
+                  0.146,
+                  0.276
+                ],
+                [
+                  0.232,
+                  0.362
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽 아래로 곧게 긋기",
+              "points": [
+                [
+                  0.131,
+                  0.457
+                ],
+                [
+                  0.218,
+                  0.534
+                ]
+              ]
+            },
+            {
+              "hint": "왼쪽 아래에서 오른쪽 위로 길게 올려 긋기",
+              "points": [
+                [
+                  0.165,
+                  0.732
+                ],
+                [
+                  0.256,
+                  0.672
+                ],
+                [
+                  0.347,
+                  0.56
+                ],
+                [
+                  0.429,
+                  0.371
+                ]
+              ]
+            },
+            {
+              "hint": "작은 ユ · 오른쪽으로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.62,
+                  0.593
+                ],
+                [
+                  0.808,
+                  0.593
+                ],
+                [
+                  0.784,
+                  0.764
+                ]
+              ]
+            },
+            {
+              "hint": "작은 ユ · 오른쪽으로 곧게 긋기",
+              "points": [
+                [
+                  0.584,
+                  0.768
+                ],
+                [
+                  0.856,
+                  0.768
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "シュート",
+              "reading": "슈우토",
+              "romaji": "shuuto",
+              "meaningKo": "슛"
+            },
+            {
+              "word": "シュークリーム",
+              "reading": "슈우쿠리이무",
+              "romaji": "shuukuriimu",
+              "meaningKo": "슈크림"
+            }
+          ]
+        },
+        {
+          "id": "kata_sho",
+          "char": "ショ",
+          "script": "katakana",
+          "rowId": "kata_yoon",
+          "romaji": "sho",
+          "koreanPronunciation": "쇼",
+          "mnemonic": "シ(시) 아래에 작은 ョ(요)를 붙이면 「쇼」! 무대 쇼(ショー)와 숄(ショール)에 들어가요.",
+          "strokes": [
+            {
+              "hint": "오른쪽 아래로 곧게 긋기",
+              "points": [
+                [
+                  0.146,
+                  0.276
+                ],
+                [
+                  0.232,
+                  0.362
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽 아래로 곧게 긋기",
+              "points": [
+                [
+                  0.131,
+                  0.457
+                ],
+                [
+                  0.218,
+                  0.534
+                ]
+              ]
+            },
+            {
+              "hint": "왼쪽 아래에서 오른쪽 위로 길게 올려 긋기",
+              "points": [
+                [
+                  0.165,
+                  0.732
+                ],
+                [
+                  0.256,
+                  0.672
+                ],
+                [
+                  0.347,
+                  0.56
+                ],
+                [
+                  0.429,
+                  0.371
+                ]
+              ]
+            },
+            {
+              "hint": "작은 ヨ · 오른쪽으로 시작해 끝까지 이어 쓰기",
+              "points": [
+                [
+                  0.616,
+                  0.575
+                ],
+                [
+                  0.82,
+                  0.575
+                ],
+                [
+                  0.82,
+                  0.814
+                ]
+              ]
+            },
+            {
+              "hint": "작은 ヨ · 오른쪽으로 곧게 긋기",
+              "points": [
+                [
+                  0.636,
+                  0.685
+                ],
+                [
+                  0.816,
+                  0.685
+                ]
+              ]
+            },
+            {
+              "hint": "작은 ヨ · 오른쪽으로 곧게 긋기",
+              "points": [
+                [
+                  0.608,
+                  0.796
+                ],
+                [
+                  0.82,
+                  0.796
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "ショー",
+              "reading": "쇼오",
+              "romaji": "shoo",
+              "meaningKo": "쇼 · 공연"
+            },
+            {
+              "word": "ショール",
+              "reading": "쇼오루",
+              "romaji": "shooru",
+              "meaningKo": "숄"
+            }
+          ]
+        }
+      ],
+      "reviewWords": [
+        {
+          "word": "キャンプ",
+          "reading": "캰푸",
+          "romaji": "kyanpu",
+          "meaningKo": "캠프"
+        },
+        {
+          "word": "キュート",
+          "reading": "큐우토",
+          "romaji": "kyuuto",
+          "meaningKo": "귀여운"
+        },
+        {
+          "word": "トーキョー",
+          "reading": "토오쿄오",
+          "romaji": "tookyoo",
+          "meaningKo": "도쿄"
+        },
+        {
+          "word": "シャツ",
+          "reading": "샤츠",
+          "romaji": "shatsu",
+          "meaningKo": "셔츠"
+        },
+        {
+          "word": "シャワー",
+          "reading": "샤와아",
+          "romaji": "shawaa",
+          "meaningKo": "샤워"
+        },
+        {
+          "word": "シュート",
+          "reading": "슈우토",
+          "romaji": "shuuto",
+          "meaningKo": "슛"
+        },
+        {
+          "word": "ショー",
+          "reading": "쇼오",
+          "romaji": "shoo",
+          "meaningKo": "쇼 · 공연"
+        }
+      ],
+      "questions": [
+        {
+          "id": "kata_yoon_q1",
+          "prompt": "작은 ャ를 붙여 「한 박(캬)」으로 읽는 요음 표기로 옳은 것은?",
+          "choices": [
+            "キャ",
+            "キヤ",
+            "キュ",
+            "シャ"
+          ],
+          "correctIndex": 0,
+          "explanation": "큰 キヤ는 「키야(두 박)」이지만, 오른쪽 아래에 작은 ャ를 붙인 キャ는 한 박으로 「캬」라고 읽어요."
+        },
+        {
+          "id": "kata_yoon_q2",
+          "prompt": "외래어 「シャツ」와 「シュート」의 올바른 짝은?",
+          "choices": [
+            "샤워 · 쇼",
+            "셔츠 · 슛",
+            "캠프 · 큐트",
+            "숄 · 슈크림"
+          ],
+          "correctIndex": 1,
+          "explanation": "シャ(샤)+ツ(츠)=셔츠, シュ(슈)+ー(장음)+ト(토)=슛이에요."
+        }
+      ]
+    }
+  ]
+}

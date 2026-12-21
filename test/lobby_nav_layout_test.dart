@@ -13,9 +13,11 @@ import 'package:morpheusmath/core/theme/app_theme.dart';
 import 'package:morpheusmath/features/main/presentation/main_hub_screen.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/lobby_button_style.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/lobby_floor_travel.dart';
+import 'package:morpheusmath/features/main/presentation/widgets/lobby_sim_room_button.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/lobby_message_badge.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/lobby_profile_chip.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/lobby_right_dock.dart';
+import 'package:morpheusmath/features/main/presentation/widgets/lobby_wallet_star_badge.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/lobby_wall_plaque_button.dart';
 import 'package:morpheusmath/features/math_training/data/gamification_repository.dart';
 import 'package:morpheusmath/features/profile/data/profile_repository.dart';
@@ -170,6 +172,7 @@ class _LobbyChromeHarness extends StatelessWidget {
         ),
         Positioned(
           right: 8,
+          top: 76,
           bottom: 64,
           child: LobbyRightDock(
             inboxCount: inboxCount,
@@ -295,11 +298,26 @@ void main() {
       final wallet = tester.getRect(
         find.byKey(const ValueKey('lobby-wallet-stars')),
       );
+      final walletBox = tester.getRect(find.byType(LobbyWalletStarBadge));
       final remainingStar = tester.getRect(
         find.byKey(const ValueKey('lobby-remaining-star-badge')),
       );
       final travel = tester.getRect(
         find.byKey(const ValueKey('lobby-travel-go')),
+      );
+      expect(travel.height, greaterThanOrEqualTo(48));
+      expect(travel.width, greaterThanOrEqualTo(48));
+      for (final key in ['lobby-travel-prev', 'lobby-travel-next']) {
+        final size = tester.getSize(find.byKey(ValueKey(key)));
+        expect(size.height, greaterThanOrEqualTo(48));
+        expect(size.width, greaterThanOrEqualTo(48));
+      }
+      expect(dock.overlaps(travel), isFalse, reason: entry.key);
+      final sim = lobbySimRoomButtonRect(viewport: entry.value);
+      expect(
+        sim.overlaps(tester.getRect(find.byType(LobbyFloorTravel))),
+        isFalse,
+        reason: entry.key,
       );
       final frame = Offset.zero & entry.value;
       expect(
@@ -332,14 +350,30 @@ void main() {
         isTrue,
         reason: entry.key,
       );
+      // 숨은 별 배지는 별 잔액 바 바로 아래, 오른쪽 맞춤.
       expect(
-        remainingStar.right,
-        lessThanOrEqualTo(wallet.left),
-        reason: '${entry.key} remaining $remainingStar wallet $wallet',
+        remainingStar.top,
+        greaterThanOrEqualTo(walletBox.bottom),
+        reason: '${entry.key} remaining $remainingStar walletBox $walletBox',
       );
       expect(
-        (remainingStar.center.dy - wallet.center.dy).abs(),
+        remainingStar.top - walletBox.bottom,
+        inInclusiveRange(6.0, 8.0),
+        reason: '${entry.key} gap ${remainingStar.top - walletBox.bottom}',
+      );
+      expect(
+        (remainingStar.right - walletBox.right).abs(),
         lessThan(1.0),
+        reason: '${entry.key} remaining $remainingStar walletBox $walletBox',
+      );
+      expect(
+        remainingStar.overlaps(dock),
+        isFalse,
+        reason: '${entry.key} remaining $remainingStar dock $dock',
+      );
+      expect(
+        frame.inflate(0.5).contains(remainingStar.bottomRight),
+        isTrue,
         reason: entry.key,
       );
       expect(
@@ -355,6 +389,45 @@ void main() {
     }
   });
 
+  test('오른쪽 HUD 여백: 아이폰 가로 대칭 안전 영역은 줄이고, 오른쪽 컷아웃은 지킨다', () {
+    double inset(MediaQueryData data) => lobbyHudRightInsetFor(data);
+
+    // 안드로이드처럼 좌우 안전 영역이 없으면 기존 8.
+    expect(
+      inset(const MediaQueryData(size: Size(800, 360))),
+      8,
+    );
+    // 아이폰 가로: 좌우 59씩 대칭 → 둥근 모서리만 피하는 16 + 8.
+    expect(
+      inset(
+        const MediaQueryData(
+          size: Size(852, 393),
+          padding: EdgeInsets.only(left: 59, right: 59, bottom: 21),
+        ),
+      ),
+      24,
+    );
+    // 오른쪽 안전 영역이 왼쪽보다 크면 컷아웃이 오른쪽이므로 그대로 지킨다.
+    expect(
+      inset(
+        const MediaQueryData(
+          size: Size(800, 360),
+          padding: EdgeInsets.only(right: 48),
+        ),
+      ),
+      56,
+    );
+    // 세로 화면은 줄이지 않는다.
+    expect(
+      inset(
+        const MediaQueryData(
+          size: Size(393, 852),
+          padding: EdgeInsets.only(left: 0, right: 0),
+        ),
+      ),
+      8,
+    );
+  });
   testWidgets('선생님 외에는 학생 기록부가 숨고, 선생님에게만 보인다', (tester) async {
     final prefs = await zeroStarPrefs();
     await pumpChrome(
@@ -370,7 +443,7 @@ void main() {
     );
     expect(find.text('나의 업적'), findsOneWidget);
     expect(find.byKey(const ValueKey('lobby-dock-students')), findsNothing);
-    expect(find.text('학생 기록부'), findsNothing);
+    expect(find.text('학생관리'), findsNothing);
 
     await pumpChrome(
       tester,
@@ -380,7 +453,7 @@ void main() {
       flyout: LobbyDockFlyout.record,
     );
     expect(find.byKey(const ValueKey('lobby-dock-students')), findsOneWidget);
-    expect(find.text('학생 기록부'), findsOneWidget);
+    expect(find.text('학생관리'), findsOneWidget);
   });
 
   testWidgets('별이 0개여도 카운터가 보인다', (tester) async {

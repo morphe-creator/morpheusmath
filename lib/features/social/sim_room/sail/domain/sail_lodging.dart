@@ -42,9 +42,9 @@ const sailCompanions = [
 
 const sailLisbonLodgingArt = 'assets/images/social_sim/sail/ui/lisbon_lodging.webp';
 
-/// User-provided Violet portraits. B uses C until a B file is supplied.
+/// Violet has a dedicated transparent portrait for each C/B/A rank.
 String? sailVioletPortrait(String rank) => switch (rank) {
-  'C' || 'A' => 'assets/images/social_sim/sail/crew/secretary_$rank.png',
+  'C' || 'B' || 'A' => 'assets/images/social_sim/sail/crew/secretary_$rank.webp',
   _ => null,
 };
 

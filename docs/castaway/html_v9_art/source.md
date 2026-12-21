@@ -1,0 +1,1 @@
+Source: 엘리아_표류기_1화_사과_그리고_첫_저녁_v9.html. Embedded WebP data decoded without re-encoding. The storm/ship/foreground-wave assets are independent layers in its CSS. The shore image is a composite and does not provide a separate water mask. Original bag art predates the magnifier.

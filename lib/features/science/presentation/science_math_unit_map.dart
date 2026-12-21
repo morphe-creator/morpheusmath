@@ -33,10 +33,11 @@ class ScienceMathMapStage {
     this.status,
     this.onTap, {
     this.available = true,
+    this.reviewDraft = false,
   });
   final String id, title, status;
   final VoidCallback onTap;
-  final bool available;
+  final bool available, reviewDraft;
 }
 
 /// Uses the same unit circles, stage circles, links and heading chips as math.
@@ -189,6 +190,7 @@ class _ScienceMathUnitMapState extends State<ScienceMathUnitMap> {
             finalState: ElemFinalState.none,
             statusText: stage.status,
             available: stage.available,
+            circleAccent: stage.reviewDraft ? const Color(0xffad2938) : null,
             onTap: stage.onTap,
           ),
         ],

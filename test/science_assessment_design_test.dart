@@ -6,6 +6,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 import 'package:morpheusmath/features/science/high_integrated/data/high_int_science_txt.dart';
 import 'package:morpheusmath/features/science/high_integrated/presentation/science_txt_classroom.dart';
 import 'package:morpheusmath/features/science/high_integrated/presentation/spectrum_assessment.dart';
@@ -192,7 +193,10 @@ void main() {
         expect(set.every((q) => ids.add(q.id)), isTrue);
         expect(set.every((q) => q.explanation.length >= 12), isTrue);
         if (mode == AssessmentMode.ox) {
-          expect(set.where((q) => q.isTrue).length, entry.key == 'SCI1-04' ? 7 : 6);
+          expect(
+            set.where((q) => q.isTrue).length,
+            entry.key == 'SCI1-04' ? 7 : 6,
+          );
           expect(
             set.every(
               (q) => q.clauses.length == 3 && q.clauses.join(' ') == q.prompt,
@@ -357,7 +361,16 @@ void main() {
       AssessmentScreen(
         unit: spectrumUnit,
         mode: AssessmentMode.ox,
-        items: [spectrumOx[1]],
+        items: const [
+          AssessmentItem(
+            id: 'OX-SINGLE-FIXTURE',
+            prompt: '방출 스펙트럼에서 들뜬 원자가 내보낸 빛은 어두운 선으로 나타나요.',
+            falseClause: 0,
+            wholeStatementOx: true,
+            correction: '밝은 선으로 나타나요.',
+            explanation: '특정 파장에 빛이 더해져 밝은 선이 보여요.',
+          ),
+        ],
       ),
     );
     expect(find.text('다음 문장은 옳은가요, 틀린가요?'), findsOneWidget);
@@ -432,17 +445,23 @@ void main() {
   });
 
   testWidgets('통합과학1 지도에서 각 차시 평가로 바로 이동한다', (t) async {
-    await assessment(t, const ScienceTxtClassroom(grade: 1, fixedGrade: true));
+    SharedPreferences.setMockInitialValues({});
     await t.runAsync(() async {
+      await assessment(t, const ScienceTxtClassroom(grade: 1, fixedGrade: true));
       for (
         var i = 0;
-        i < 80 && k('science-txt-list-1').evaluate().isEmpty;
+        i < 300 && k('science-txt-list-1').evaluate().isEmpty;
         i++
       ) {
         await Future<void>.delayed(const Duration(milliseconds: 25));
-        await t.pump();
+        await t.pump(const Duration(milliseconds: 50));
       }
     });
+    expect(
+      k('science-txt-list-1'),
+      findsOneWidget,
+      reason: '통합과학 TXT 지도를 제한 시간 내 로드해야 해요.',
+    );
     await t.pumpAndSettle();
     Future<void> openStage(String id, String stage) async {
       final node = k('science1-map-$id-$stage');
@@ -454,8 +473,21 @@ void main() {
           matching: find.byType(Scrollable),
         ),
       );
-      await tap(t, 'science1-map-$id-$stage');
-      expect(k('assessment-question'), findsOneWidget);
+      await t.ensureVisible(node);
+      await t.pumpAndSettle();
+      await t.runAsync(() async {
+        await t.tap(node);
+        for (
+          var i = 0;
+          i < 100 && k('assessment-question').evaluate().isEmpty;
+          i++
+        ) {
+          await Future<void>.delayed(const Duration(milliseconds: 20));
+          await t.pump(const Duration(milliseconds: 50));
+        }
+      });
+      await t.pumpAndSettle();
+      expect(k('assessment-question'), findsOneWidget, reason: '$id/$stage');
     }
 
     Future<void> backToMap() async {

@@ -14,7 +14,7 @@ final bartPracticeBank = <GrammarPracticeItem>[
       '그 펜들 전부가 필요하다',
     ],
     1,
-    '해설: a pen은 특정한 어느 펜을 가리키지 않은 펜 하나입니다.\n'
+    'a pen은 어떤 펜인지 정하지 않고 펜 하나가 필요하다는 뜻이에요.\n'
         '해석: 나는 펜이 하나 필요합니다.',
     prompt: '이 문장의 의미에 가장 가까운 것은?',
   ),
@@ -28,7 +28,7 @@ final bartPracticeBank = <GrammarPracticeItem>[
       '펜이라는 종류 전체가 필요하다',
     ],
     1,
-    '해설: the pen은 문맥이나 상황으로 서로 어느 펜인지 특정할 수 있는 표현입니다.\n'
+    'the pen은 문맥이나 상황으로 서로 어느 펜인지 특정할 수 있는 표현입니다.\n'
         '해석: 나는 그 펜이 필요합니다.',
     prompt: '이 문장의 의미에 가장 가까운 것은?',
   ),
@@ -42,7 +42,7 @@ final bartPracticeBank = <GrammarPracticeItem>[
       '소년은 달리지 않는다',
     ],
     1,
-    '해설: A boy는 특정한 어느 소년을 가리키지 않고 소년 한 명을 소개하는 표현입니다.\n'
+    'A boy는 특정한 어느 소년을 가리키지 않고 소년 한 명을 소개하는 표현입니다.\n'
         '해석: 한 소년이 달립니다.',
     prompt: '이 문장의 의미에 가장 가까운 것은?',
   ),
@@ -56,7 +56,7 @@ final bartPracticeBank = <GrammarPracticeItem>[
       '소년이 한 명도 없다',
     ],
     1,
-    '해설: The boy는 문맥이나 상황으로 서로 어느 소년인지 특정할 수 있을 때 쓰는 표현입니다.\n'
+    'The boy는 문맥이나 상황으로 서로 어느 소년인지 특정할 수 있을 때 쓰는 표현입니다.\n'
         '해석: 그 소년이 달립니다.',
     prompt: '이 문장의 의미에 가장 가까운 것은?',
   ),
@@ -70,7 +70,7 @@ final bartPracticeBank = <GrammarPracticeItem>[
       '관사가 바뀌어도 뜻이 같다',
     ],
     1,
-    '해설: a pen은 특정한 어느 펜을 가리키지 않은 하나, the pen은 서로 어느 펜인지 특정할 수 있는 표현입니다. 같은 pen이라도 관사에 따라 의미가 달라집니다.\n'
+    'a pen은 특정한 어느 펜을 가리키지 않은 하나, the pen은 서로 어느 펜인지 특정할 수 있는 표현입니다. 같은 pen이라도 관사에 따라 의미가 달라집니다.\n'
         '해석: 펜 하나 주세요. / 그 펜 주세요.',
     prompt: '두 문장의 의미 차이는?',
   ),
@@ -84,7 +84,7 @@ final bartPracticeBank = <GrammarPracticeItem>[
       '아직 어느 펜인지 특정할 수 없다',
     ],
     1,
-    '해설: 처음 a pen으로 소개한 펜을 다음 문장에서 같은 대상으로 다시 가리키므로 the pen을 씁니다.\n'
+    '처음 a pen으로 소개한 펜을 다음 문장에서 같은 대상으로 다시 가리키므로 the pen을 씁니다.\n'
         '해석: 나는 펜을 하나 샀다. 그 펜은 파란색이다.',
     prompt: '두 번째 문장의 the pen은?',
   ),
@@ -98,7 +98,7 @@ final bartPracticeBank = <GrammarPracticeItem>[
       '개가 없다',
     ],
     1,
-    '해설: a dog는 개 한 마리를 새롭게 소개하는 표현입니다. 듣는 사람이 어느 개인지 특정할 필요는 없습니다.\n'
+    'a dog는 개 한 마리를 새롭게 소개하는 표현입니다. 듣는 사람이 어느 개인지 특정할 필요는 없습니다.\n'
         '해석: 나는 개를 한 마리 키웁니다.',
     prompt: '이 문장의 의미에 가장 가까운 것은?',
   ),
@@ -112,7 +112,7 @@ final bartPracticeBank = <GrammarPracticeItem>[
       '개가 한 마리 있다',
     ],
     1,
-    '해설: the dog는 문맥이나 상황으로 서로 어느 개인지 특정할 수 있는 표현입니다.\n'
+    'the dog는 문맥이나 상황으로 서로 어느 개인지 특정할 수 있는 표현입니다.\n'
         '해석: 그녀는 그 개를 좋아합니다.',
     prompt: '이 문장의 의미에 가장 가까운 것은?',
   ),
@@ -126,7 +126,7 @@ final bartPracticeBank = <GrammarPracticeItem>[
       '사과 전부가 필요하다',
     ],
     1,
-    '해설: an apple은 특정한 어느 사과를 가리키지 않은 하나입니다. apple이 모음 소리로 시작하므로 an을 씁니다.\n'
+    'an apple은 특정한 어느 사과를 가리키지 않은 하나입니다. apple이 모음 소리로 시작하므로 an을 씁니다.\n'
         '해석: 나는 사과를 하나 원합니다.',
     prompt: '이 문장의 의미에 가장 가까운 것은?',
   ),
@@ -140,7 +140,7 @@ final bartPracticeBank = <GrammarPracticeItem>[
       '문을 여러 개 다 열어라',
     ],
     1,
-    '해설: the door는 현재 상황으로 서로 어느 문인지 특정할 수 있을 때 씁니다. 앞에서 문을 말하지 않았어도 가능합니다.\n'
+    'the door는 현재 상황으로 서로 어느 문인지 특정할 수 있을 때 씁니다. 앞에서 문을 말하지 않았어도 가능합니다.\n'
         '해석: 그 문을 여세요.',
     prompt: '이 문장의 의미에 가장 가까운 것은?',
   ),
@@ -154,7 +154,7 @@ final bartPracticeBank = <GrammarPracticeItem>[
       '관사가 바뀌어도 뜻이 같다',
     ],
     1,
-    '해설: A cat은 특정하지 않은 고양이 하나, The cat은 서로 특정할 수 있는 그 고양이입니다.\n'
+    'A cat은 특정하지 않은 고양이 하나, The cat은 서로 특정할 수 있는 그 고양이입니다.\n'
         '해석: 한 고양이가 잔다. / 그 고양이가 잔다.',
     prompt: '두 문장의 의미 차이는?',
   ),
@@ -168,7 +168,7 @@ final bartPracticeBank = <GrammarPracticeItem>[
       'a와 the는 같은 뜻이다',
     ],
     1,
-    '해설: 처음 a pen으로 소개한 펜을 다음 문장에서 같은 대상으로 다시 가리키므로 the pen을 씁니다.\n'
+    '처음 a pen으로 소개한 펜을 다음 문장에서 같은 대상으로 다시 가리키므로 the pen을 씁니다.\n'
         '해석: 나는 펜이 하나 있다. 그 펜은 새것이다.',
     prompt: '두 번째 문장의 the pen은?',
   ),
@@ -182,7 +182,7 @@ final bartPracticeBank = <GrammarPracticeItem>[
       'the만 명사 앞에 온다',
     ],
     1,
-    '해설: 부정관사 a/an은 셀 수 있는 하나를 특정한 대상으로 가리키지 않을 때 쓰고, 정관사 the는 서로 어느 것인지 특정할 수 있을 때 씁니다.\n'
+    '부정관사 a/an은 셀 수 있는 하나를 특정한 대상으로 가리키지 않을 때 쓰고, 정관사 the는 서로 어느 것인지 특정할 수 있을 때 씁니다.\n'
         '해석: (대비) 펜 하나 / 그 펜',
     prompt: '관사에 대한 올바른 설명은?',
   ),
@@ -196,7 +196,7 @@ final bartPracticeBank = <GrammarPracticeItem>[
       'pen 앞에는 관사를 쓰지 않는다',
     ],
     1,
-    '해설: a는 부정관사입니다. 셀 수 있는 하나를 특정한 대상으로 가리키지 않을 때 씁니다.\n'
+    'a는 부정관사입니다. 셀 수 있는 하나를 특정한 대상으로 가리키지 않을 때 씁니다.\n'
         '해석: 나는 펜이 하나 필요합니다.',
     prompt: 'a pen에서 a의 역할은?',
   ),
@@ -210,7 +210,7 @@ final bartPracticeBank = <GrammarPracticeItem>[
       'the와 a는 같은 뜻이다',
     ],
     1,
-    '해설: the는 정관사입니다. 문맥이나 상황으로 서로 어느 것인지 특정할 수 있을 때 씁니다.\n'
+    'the는 정관사입니다. 문맥이나 상황으로 서로 어느 것인지 특정할 수 있을 때 씁니다.\n'
         '해석: 나는 그 펜이 필요합니다.',
     prompt: 'the pen에서 the의 역할은?',
   ),
@@ -224,7 +224,7 @@ final bartPracticeBank = <GrammarPracticeItem>[
       '표 전부가 필요하다',
     ],
     1,
-    '해설: a ticket은 특정한 어느 표를 가리키지 않고 표 하나를 말하는 표현입니다.\n'
+    'a ticket은 특정한 어느 표를 가리키지 않고 표 하나를 말하는 표현입니다.\n'
         '해석: 나는 표를 하나 원합니다.',
     prompt: '이 문장의 의미에 가장 가까운 것은?',
   ),
@@ -238,7 +238,7 @@ final bartPracticeBank = <GrammarPracticeItem>[
       '창문을 여러 개 다 닫아라',
     ],
     1,
-    '해설: the window는 현재 상황으로 서로 어느 창문인지 특정할 수 있을 때 씁니다.\n'
+    'the window는 현재 상황으로 서로 어느 창문인지 특정할 수 있을 때 씁니다.\n'
         '해석: 그 창문을 닫으세요.',
     prompt: '이 문장의 의미에 가장 가까운 것은?',
   ),
@@ -252,7 +252,7 @@ final bartPracticeBank = <GrammarPracticeItem>[
       '아직 어느 가방인지 특정할 수 없다',
     ],
     1,
-    '해설: 처음 a bag으로 소개한 가방을 다음 문장에서 같은 대상으로 다시 가리키므로 the bag을 씁니다.\n'
+    '처음 a bag으로 소개한 가방을 다음 문장에서 같은 대상으로 다시 가리키므로 the bag을 씁니다.\n'
         '해석: 나는 가방을 하나 샀다. 그 가방은 무겁다.',
     prompt: '두 번째 문장의 the bag은?',
   ),
@@ -266,7 +266,7 @@ final bartPracticeBank = <GrammarPracticeItem>[
       '관사가 바뀌어도 뜻이 같다',
     ],
     1,
-    '해설: An elephant은 특정하지 않은 코끼리 하나, The elephant은 서로 특정할 수 있는 그 코끼리입니다. elephant가 모음 소리로 시작하므로 an을 씁니다.\n'
+    'An elephant은 특정하지 않은 코끼리 하나, The elephant은 서로 특정할 수 있는 그 코끼리입니다. elephant가 모음 소리로 시작하므로 an을 씁니다.\n'
         '해석: 한 코끼리가 걷는다. / 그 코끼리가 걷는다.',
     prompt: '두 문장의 의미 차이는?',
   ),
@@ -280,7 +280,7 @@ final bartPracticeBank = <GrammarPracticeItem>[
       '소금을 여러 개 다 달라',
     ],
     1,
-    '해설: the salt는 현재 식탁 상황으로 서로 어떤 소금을 말하는지 특정할 수 있기 때문에 the를 씁니다.\n'
+    'the salt는 현재 식탁 상황으로 서로 어떤 소금을 말하는지 특정할 수 있기 때문에 the를 씁니다.\n'
         '해석: 그 소금을 주세요.',
     prompt: '이 문장의 의미에 가장 가까운 것은?',
   ),

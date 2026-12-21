@@ -53,12 +53,12 @@ ElemProblem _criterionQ(Random r) {
   const bads = ['예쁜 것과 예쁘지 않은 것', '좋아하는 것과 싫어하는 것', '멋진 것과 멋지지 않은 것', '귀여운 것과 귀엽지 않은 것', '재미있는 것과 재미없는 것'];
   if (r.nextBool()) {
     final good = pick(r, goods);
-    return choiceQ(r, '분류 기준으로 알맞은 것은?', good, (bads.toList()..shuffle(r)).take(3),
+    return choiceQ(r, '누가 분류해도 결과가 같을 기준은?', good, (bads.toList()..shuffle(r)).take(3),
         '누가 분류해도 결과가 같아야 해요. ${eunNeun(good)} 분명한 기준이에요.');
   }
   final bad = pick(r, bads);
-  return choiceQ(r, '분류 기준으로 알맞지 않은 것은?', bad, (goods.toList()..shuffle(r)).take(3),
-      '「$bad」는 사람마다 생각이 달라 분류 결과가 달라져요.');
+  return choiceQ(r, '사람마다 결과가 달라질 수 있는 기준은?', bad, (goods.toList()..shuffle(r)).take(3),
+      '「$bad」라는 기준은 사람마다 생각이 달라 분류 결과가 달라져요.');
 }
 
 final ElemTree _sortCriterion = ElemTree(
@@ -314,7 +314,7 @@ final ElemTree _tableTree = ElemTree(
   screens: const [
     ElemScreen(
       title: '단원 소개',
-      lines: [ElemLine(ElemLineKind.intro, '우리 반 친구들이 좋아하는 계절을 조사했어요.')],
+      lines: [ElemLine(ElemLineKind.intro, '우리 반 친구들이 한 사람마다 가장 좋아하는 계절 한 가지를 골랐어요.')],
       figure: ElemSortFigure(['g○', 'r○', 'g○', 'y○', 'b○', 'r○', 'g○', 'r○', 'y○', 'r○']),
     ),
     ElemScreen(
@@ -332,7 +332,7 @@ final ElemTree _tableTree = ElemTree(
       title: '합계 확인',
       lines: [
         ElemLine(ElemLineKind.student, '합계는 왜 써요?'),
-        ElemLine(ElemLineKind.teacher, '조사한 사람 수와 같은지 확인하려고 써요. 3 + 4 + 2 + 1 = 10이에요.'),
+        ElemLine(ElemLineKind.teacher, '한 사람이 한 번씩 응답했으니 계절별 수를 더하면 조사한 사람 수가 나와요. 3 + 4 + 2 + 1 = 10이에요.'),
       ],
       figureOpen: false,
     ),

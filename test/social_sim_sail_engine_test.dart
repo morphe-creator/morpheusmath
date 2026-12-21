@@ -65,9 +65,9 @@ int refCosts(SailEngine e, SailVoyage v) {
   final crates = v.cargo.values.fold(0, (a, b) => a + b);
   var sum = 0;
   if (v.autoSell) sum += v.cargoCost.values.fold(0, (a, b) => a + b);
-  sum += c.sailors * 10 + c.navigators * 40 + c.guards * 20;
+  if (!v.freeDeparture) sum += c.sailors * 10 + c.navigators * 40 + c.guards * 20;
   sum += (c.sailors * 3 + c.navigators * 12 + c.guards * 6) * billed;
-  sum += persons * 2 * prepaidDays;
+  if (!v.freeDeparture) sum += persons * 2 * prepaidDays;
   if (!caravan) sum += kSailShipTypes.firstWhere((t) => t.id == ship.typeId).upkeep * billed;
   if (caravan) sum += 30 + crates * billed;
   sum += route.tollPerCrate * crates;
@@ -98,6 +98,54 @@ SailPlan planFrom(SailEngine e, String from, String to, String routeId,
 }
 
 void main() {
+  test('첫 출항 세 번 무료, 실패 제외, 정산과 재접속 및 시즌 전환 유지', () {
+    var e = fresh();
+    var now = t0;
+    const go = 'lis-lon-safe';
+    SailPlan next({int sailors = 8}) {
+      final from = e.state.ships.single.portId!;
+      return planFrom(e, from, from == 'lisbon' ? 'london' : 'lisbon', go,
+          shipId: 's1', crew: SailCrew(sailors: sailors), autoSell: false);
+    }
+    expect(e.launch(next(sailors: 0), now).voyage, isNull);
+    expect(e.state.seaDepartures, 0);
+    for (var used = 0; used < 3; used++) {
+      e.state.gold = 0;
+      final plan = next();
+      final estimate = e.estimate(plan, now);
+      expect(estimate.ok, isTrue);
+      expect(estimate.prepaid, 0);
+      expect(estimate.freeDeparturesRemaining, 3 - used);
+      final v = e.launch(plan, now).voyage!;
+      expect(v.freeDeparture, isTrue);
+      expect(e.state.gold, 0);
+      final saved = e.state.toJson();
+      e = SailEngine(SailState.fromJson(saved));
+      final reloaded = e.state.voyages.last;
+      expect(reloaded.freeDeparture, isTrue);
+      expect(e.state.seaDepartures, used + 1);
+      saved.remove('seaDepartures');
+      expect(SailState.fromJson(saved).seaDepartures, used + 1);
+      now = reloaded.arriveMs + 1;
+      e.sync(now);
+      final costs = reloaded.settlement!.ledger;
+      expect(costs.costOf('hire'), 0);
+      expect(costs.costOf('supplies'), 0);
+      expect(costs.costOf('wages'), greaterThan(0));
+      expect(costs.costOf('tax'), greaterThan(0));
+    }
+    e.startNextSeason(now);
+    e.state.gold = 0;
+    final plan = next();
+    expect(e.estimate(plan, now).freeDeparturesRemaining, 0);
+    expect(e.estimate(plan, now).prepaid, greaterThan(0));
+    expect(e.launch(plan, now).voyage, isNull);
+    e.state.gold = 5000;
+    final due = e.estimate(plan, now).prepaid;
+    expect(e.launch(plan, now).voyage!.freeDeparture, isFalse);
+    expect(e.state.gold, 5000 - due);
+  });
+
   group('시계·계절', () {
     test('현실 10분 = 게임 1일, 90일마다 계절이 바뀌고 1년은 360일', () {
       expect(SailClock.gameDay(t0, t0 + 10 * 60 * 1000), 1.0);
@@ -564,6 +612,19 @@ void main() {
             revenue += refTradeTotal(e.state.seed, dest, g.key, arriveDay, p0, g.value, buying: false);
           }
         }
+        // P1 푹 쉰 선원 보너스(독립 계산): 시즌 시작 뒤 처음 떠나는 배라 시즌 시작부터 쉰 시간으로 정해요.
+        final restPct = (((start - e.state.seasonStartMs) / (60 * 60 * 1000) - kSailRestFreeHours) * kSailRestPctPerHour)
+            .floor()
+            .clamp(0, kSailRestMaxPct)
+            .toInt();
+        if (restPct > 0 && v.crates > 0) {
+          var kept = 0;
+          for (final g in rem.entries) {
+            kept += ((v.cargoCost[g.key] ?? 0) * g.value / (v.cargo[g.key] ?? g.value)).round();
+          }
+          final bonus = (kept * restPct / 100).round();
+          revenue += bonus;
+        }
         final costs = refCosts(e, v);
         final goldPre = e.state.gold;
         if (v.arriveMs > e.state.seasonEndMs) continue;
@@ -600,8 +661,8 @@ void main() {
       final l = est.ledger;
       final wages = (7 * 3 + 12 + 2 * 6) * est.plannedDays;
       expect(l.costOf('wages'), wages);
-      expect(l.costOf('hire'), 7 * 10 + 40 + 2 * 20);
-      expect(l.costOf('supplies'), 10 * 2 * (est.plannedDays + 1));
+      expect(l.costOf('hire'), 0);
+      expect(l.costOf('supplies'), 0);
       expect(l.costOf('upkeep'), 8 * est.plannedDays);
       expect(l.costOf('tax'), (30 * 1.2).round());
       expect(l.totalRevenue, e.quote('london', 'sugar', t0).sell! * 30);

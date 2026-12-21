@@ -88,9 +88,9 @@ final d52mPracticeBank = <GrammarPracticeItem>[
   ),
   gCompose(
     'd52m-w13',
-    '지붕이 빨간 그 집은 내 것이다.',
-    ['The', 'house', 'whose', 'roof', 'is', 'red', 'is', 'mine'],
-    'whose roof 자체에 집의 지붕이라는 소유 관계가 포함되어 있으므로 뒤에 the를 다시 쓰지 않습니다.',
+    '표지가 파란 그 책은 내 것이다.',
+    ['The', 'book', 'whose', 'cover', 'is', 'blue', 'is', 'mine'],
+    '사물과 그 일부의 관계도 whose로 나타냅니다. whose cover 자체에 책의 표지라는 소유 관계가 들어 있으므로 뒤에 the를 다시 쓰지 않습니다.',
     distractors: ['who', "who's", 'which'],
   ),
   gCompose(
@@ -193,17 +193,17 @@ final d52mPracticeBank = <GrammarPracticeItem>[
   ),
   gCompose(
     'd52m-w28',
-    '아버지가 의사인 그 소녀는 내 친구이다.',
-    ['The', 'girl', 'whose', 'father', 'is', 'a', 'doctor', 'is', 'my', 'friend'],
-    'whose father가 girl의 아버지를 뜻합니다. father가 단수 주어이므로 is a doctor를 씁니다.',
+    '어머니가 간호사인 그 소년은 내 반 친구다.',
+    ['The', 'boy', 'whose', 'mother', 'is', 'a', 'nurse', 'is', 'my', 'classmate'],
+    'whose mother가 소년의 어머니를 뜻합니다. mother가 단수 주어이므로 is a nurse를 씁니다.',
     distractors: ['who', 'which', "who's"],
   ),
   gCompose(
     'd52m-w29',
-    '창문이 큰 그 집은 밝다.',
-    ['The', 'house', 'whose', 'windows', 'are', 'large', 'is', 'bright'],
-    'whose windows가 house의 창문들을 나타냅니다. windows가 복수이므로 are large이고, is bright는 house에 맞춥니다.',
-    distractors: ['who', 'which', 'that'],
+    '지붕이 빨간 집들은 오래되었다.',
+    ['The', 'houses', 'whose', 'roofs', 'are', 'red', 'are', 'old'],
+    'roofs와 houses가 각각 복수이므로 두 자리 모두 are를 씁니다. whose roofs가 houses의 지붕들을 나타냅니다.',
+    distractors: ['who', 'which', 'is'],
   ),
   gCompose(
     'd52m-w30',

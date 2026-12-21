@@ -38,7 +38,7 @@ const midSoc2Unit01 = MidSocialUnit(
       example: '국회가 만든 법률이 헌법에 어긋나면 헌법재판소가 위헌 결정을 내려 그 법률은 효력을 잃어요.',
       art: MidSocArt(slotId: 'ms2-01-s2', scene: MidSocScene.publicOffice, stickers: [MidSocSticker('📜', 0.84, 0.22)]),
       data: MidSocData(kind: MidSocDataKind.table, title: '기본권과 관련된 헌법 조항', header: ['조항', '주요 내용'], rows: [['제10조', '인간으로서의 존엄과 가치, 행복을 추구할 권리'], ['제11조 제1항', '모든 국민은 법 앞에 평등해요'], ['제24조', '모든 국민은 법률이 정하는 바에 따라 선거권을 가져요'], ['제37조 제2항', '필요한 경우에만 법률로 기본권을 제한하고 본질적인 내용은 침해할 수 없어요']]),
-      check: MidSocCheck(ask: '인권을 나라의 최고법에 적어 두는 까닭은?', choices: ['외국에 자랑하려고', '말로만 약속하면 지켜지기 어려워서', '법원을 없애려고'], answer: 1, hint: '글로 정해 두면 국가도 지켜야 하는 약속이 돼요.'),
+      check: MidSocCheck(ask: '인권을 나라의 최고법에 적어 두는 까닭은?', choices: ['외국에 자랑하려고', '국가도 기본권을 보장할 의무가 있음을 가장 높은 법으로 정하려고', '법원을 없애려고'], answer: 1, hint: '글로 정해 두면 국가도 지켜야 하는 약속이 돼요.'),
     ),
     MidSocialStep(
       id: 'ms2-01-s3',
@@ -188,7 +188,7 @@ const midSoc2Unit02 = MidSocialUnit(
       example: '헌법재판소가 어떤 법 조항에 위헌 결정을 내리면 그 조항은 효력을 잃어요.',
       art: MidSocArt(slotId: 'ms2-02-s4', scene: MidSocScene.court, stickers: [MidSocSticker('📕', 0.84, 0.22)]),
       data: MidSocData(kind: MidSocDataKind.table, title: '헌법재판소가 하는 심판', header: ['심판', '내용'], rows: [['위헌 법률 심판', '법률이 헌법에 어긋나는지 판단'], ['탄핵 심판', '국회가 소추한 고위 공직자의 파면 여부 결정'], ['정당 해산 심판', '민주적 기본 질서를 어긴 정당의 해산 결정'], ['권한 쟁의 심판', '국가 기관 사이의 권한 다툼 해결'], ['헌법 소원 심판', '공권력 때문에 침해된 기본권 구제']]),
-      check: MidSocCheck(ask: '헌법재판소의 재판관은 모두 몇 명일까요?', choices: ['3명', '15명', '9명'], answer: 2, hint: '대통령·국회·대법원장이 각각 3명씩 정해요.'),
+      check: MidSocCheck(ask: '헌법이 정한 헌법재판소 재판관의 정원은 몇 명일까요?', choices: ['3명', '15명', '9명'], answer: 2, hint: '대통령이 9명 모두를 임명해요. 이 중 3명은 국회가 선출하고, 3명은 대법원장이 지명해요. (헌법 제111조)'),
     ),
     MidSocialStep(
       id: 'ms2-02-s5',
@@ -281,7 +281,7 @@ const midSoc2Unit03 = MidSocialUnit(
       example: '신호등 설치를 요구하고(투입), 지방 자치 단체가 설치를 결정하고(산출), 주민 설문으로 효과를 확인하는 것(환류)이 정치 과정이에요.',
       art: MidSocArt(slotId: 'ms2-03-s1', scene: MidSocScene.meeting, stickers: [MidSocSticker('🔄', 0.84, 0.22)]),
       data: MidSocData(kind: MidSocDataKind.table, title: '정치 과정의 단계', header: ['단계', '내용'], rows: [['투입', '시민·정당·이익 집단·언론이 요구와 지지를 전달해요'], ['정책 결정', '국회·정부가 검토하여 법률과 정책을 만들어요'], ['산출', '법률과 정책이 실행돼요'], ['환류', '정책에 대한 반응이 다시 새로운 요구가 돼요']]),
-      check: MidSocCheck(ask: '시민·언론이 요구와 의견을 내는 것은 정치 과정에서 어느 단계일까요?', choices: ['산출', '투입', '환류'], answer: 1, hint: '정책을 만드는 쪽으로 들어가는 단계예요.'),
+      check: MidSocCheck(ask: '정책 결정 전에 시민·언론이 요구와 의견을 전달하는 것은 정치 과정의 어느 단계일까요?', choices: ['산출', '투입', '환류'], answer: 1, hint: '정책을 만드는 쪽으로 들어가는 단계예요.'),
     ),
     MidSocialStep(
       id: 'ms2-03-s2',
@@ -590,7 +590,7 @@ const midSoc2Unit05 = MidSocialUnit(
       example: '놀이공원 입장료가 오르면 입장객 수가 줄어드는 것은 수요 법칙의 예예요.',
       art: MidSocArt(slotId: 'ms2-05-s2', scene: MidSocScene.supplyDemand, stickers: [MidSocSticker('🛍️', 0.86, 0.2)]),
       data: MidSocData(kind: MidSocDataKind.table, title: '떡볶이 가격과 수요량', header: ['가격', '수요량'], rows: [['2천 원', '80접시'], ['3천 원', '60접시'], ['4천 원', '40접시'], ['5천 원', '20접시']]),
-      check: MidSocCheck(ask: '가격과 사려는 양은 어떤 관계일까요?', choices: ['반대 방향으로 움직인다', '같은 방향으로 움직인다', '아무 관계가 없다'], answer: 0, hint: '떡볶이 값이 올랐을 때 친구들이 어떻게 했는지 떠올려 봐요.'),
+      check: MidSocCheck(ask: '다른 조건이 같을 때, 가격과 그 가격에서 사려는 양은 어떤 관계일까요?', choices: ['반대 방향으로 움직인다', '같은 방향으로 움직인다', '아무 관계가 없다'], answer: 0, hint: '떡볶이 값이 올랐을 때 친구들이 어떻게 했는지 떠올려 봐요.'),
     ),
     MidSocialStep(
       id: 'ms2-05-s3',
@@ -600,7 +600,7 @@ const midSoc2Unit05 = MidSocialUnit(
       point: '공급은 어떤 상품을 일정한 가격에 팔려는 욕구이고, 공급량은 그 가격에서 팔려는 구체적인 양이에요. 다른 조건이 같을 때 가격이 오르면 팔아서 얻는 이윤이 커지므로 생산자는 공급량을 늘려요. 반대로 가격이 내리면 공급량을 줄여요. 이처럼 가격과 공급량이 같은 방향으로 움직이는 것을 공급 법칙이라고 해서, 공급 곡선은 오른쪽 위로 올라가는 모양이에요.',
       example: '배춧값이 오르면 농민들이 다음 철에 배추를 더 많이 심는 것은 공급 법칙의 예예요.',
       art: MidSocArt(slotId: 'ms2-05-s3', scene: MidSocScene.farmVillage, stickers: [MidSocSticker('🍓', 0.84, 0.24)]),
-      check: MidSocCheck(ask: '가격과 팔려는 양은 어떤 관계일까요?', choices: ['반대 방향으로 움직인다', '같은 방향으로 움직인다', '아무 관계가 없다'], answer: 1, hint: '딸기 값이 오른 해와 떨어진 해에 농가가 어떻게 했는지 떠올려 봐요.'),
+      check: MidSocCheck(ask: '다른 조건이 같을 때, 가격과 그 가격에서 팔려는 양은 어떤 관계일까요?', choices: ['반대 방향으로 움직인다', '같은 방향으로 움직인다', '아무 관계가 없다'], answer: 1, hint: '딸기 값이 오른 해와 떨어진 해에 농가가 어떻게 했는지 떠올려 봐요.'),
     ),
     MidSocialStep(
       id: 'ms2-05-s4',
@@ -760,7 +760,7 @@ const midSoc2Unit06 = MidSocialUnit(
       example: '물가가 크게 오르면 똑같은 월급으로 살 수 있는 물건이 줄어들어 생활이 빠듯해져요.',
       art: MidSocArt(slotId: 'ms2-06-s4', scene: MidSocScene.econChart, stickers: [MidSocSticker('🏷️', 0.86, 0.2)]),
       data: MidSocData(kind: MidSocDataKind.table, title: '인플레이션의 영향', header: ['유리해지는 쪽', '불리해지는 쪽'], rows: [['돈을 빌린 사람', '돈을 빌려준 사람'], ['건물·토지 같은 실물 자산을 가진 사람', '봉급처럼 정해진 소득을 받는 사람'], ['상대적으로 싸진 외국 상품을 수입하는 쪽', '값이 비싸진 국내 상품을 수출하는 쪽']]),
-      check: MidSocCheck(ask: '물가가 계속 오를 때 불리해지는 사람은?', choices: ['실물 자산을 가진 사람', '월급이 정해진 사람과 예금자', '돈을 빌린 사람'], answer: 1, hint: '같은 돈으로 살 수 있는 물건이 줄어들어요.'),
+      check: MidSocCheck(ask: '월급·예금 이자·갚을 금액이 그대로인데 물가가 오를 때, 구매력이 줄어드는 쪽은?', choices: ['실물 자산을 가진 사람', '월급이 정해진 사람과 예금자', '돈을 빌린 사람'], answer: 1, hint: '같은 돈으로 살 수 있는 물건이 줄어들어요.'),
     ),
     MidSocialStep(
       id: 'ms2-06-s5',
@@ -869,7 +869,7 @@ const midSoc2Unit07 = MidSocialUnit(
       example: '갑국은 옷 1벌의 기회비용이 쌀 0.5포대, 을국은 쌀 1포대라서 갑국은 옷, 을국은 쌀에 비교 우위가 있어요.',
       art: MidSocArt(slotId: 'ms2-07-s2', scene: MidSocScene.market, stickers: [MidSocSticker('🔁', 0.84, 0.22)]),
       data: MidSocData(kind: MidSocDataKind.table, title: '상품 1단위 생산에 드는 노동 시간', header: ['나라', '옷 1벌', '쌀 1포대'], rows: [['갑국', '2시간', '4시간'], ['을국', '6시간', '6시간']]),
-      check: MidSocCheck(ask: '무역으로 서로 이익을 얻으려면 무엇을 기준으로 특화해야 할까요?', choices: ['무조건 가장 비싼 것', '상대적으로 더 잘 만드는 것', '남이 안 만드는 것만'], answer: 1, hint: '포기해야 하는 다른 생산이 더 적은 쪽을 골라요.'),
+      check: MidSocCheck(ask: '무역으로 서로 이익을 얻으려면 무엇을 기준으로 특화해야 할까요?', choices: ['무조건 가장 비싼 것', '다른 상품을 포기하는 양이 상대적으로 적은 것', '남이 안 만드는 것만'], answer: 1, hint: '포기해야 하는 다른 생산이 더 적은 쪽을 골라요.'),
     ),
     MidSocialStep(
       id: 'ms2-07-s3',
@@ -901,7 +901,7 @@ const midSoc2Unit07 = MidSocialUnit(
       example: '환율이 오르면 외국인 관광객은 같은 달러로 원화를 더 많이 받아 우리나라 여행이 유리해져요.',
       art: MidSocArt(slotId: 'ms2-07-s5', scene: MidSocScene.globe, stickers: [MidSocSticker('🌐', 0.84, 0.2)]),
       data: MidSocData(kind: MidSocDataKind.table, title: '환율 변동의 영향', header: ['구분', '환율 상승(원화 가치 하락)', '환율 하락(원화 가치 상승)'], rows: [['수출', '유리해져 늘기 쉬워요', '불리해져 줄기 쉬워요'], ['수입', '불리해져 줄기 쉬워요', '유리해져 늘기 쉬워요'], ['해외여행·유학', '비용 부담이 커져요', '비용 부담이 줄어요'], ['외국에서 빌린 돈', '갚을 부담이 커져요', '갚을 부담이 줄어요']]),
-      check: MidSocCheck(ask: '환율이 오르면 불리해지는 쪽은?', choices: ['물건을 외국에 파는 수출 기업', '외국 물건을 들여오는 수입 기업', '우리나라를 찾는 외국인 관광객'], answer: 1, hint: '외국 물건값을 원화로 치르면 얼마나 더 내야 할지 생각해 봐요.'),
+      check: MidSocCheck(ask: '다른 조건이 같고 1달러를 사는 데 필요한 원화가 늘면, 달러로 대금을 내는 쪽 중 직접 부담이 커지는 곳은?', choices: ['물건을 외국에 파는 수출 기업', '외국 물건을 들여오는 수입 기업', '우리나라를 찾는 외국인 관광객'], answer: 1, hint: '외국 물건값을 원화로 치르면 얼마나 더 내야 할지 생각해 봐요.'),
     ),
   ],
   ox: [
@@ -1018,7 +1018,7 @@ const midSoc2Unit08 = MidSocialUnit(
       example: '공놀이를 하다가 이웃집 유리창을 깼다면 불법 행위로 수리비를 물어 주어야 해요.',
       art: MidSocArt(slotId: 'ms2-08-s2', scene: MidSocScene.home, stickers: [MidSocSticker('📝', 0.84, 0.22)]),
       data: MidSocData(kind: MidSocDataKind.table, title: '계약의 성립과 미성년자 보호', header: ['단계', '내용'], rows: [['청약', '물건을 사겠다거나 팔겠다는 뜻을 밝혀요'], ['승낙', '상대방이 그 뜻을 받아들여요'], ['성립', '청약과 승낙이 일치하면 계약이 이루어져요'], ['미성년자 보호', '법정 대리인 동의 없는 계약은 원칙적으로 취소할 수 있어요']]),
-      check: MidSocCheck(ask: '부모님 동의 없이 중학생이 맺은 할부 구매 약속은 어떻게 될까요?', choices: ['원칙적으로 취소할 수 있다', '어떤 경우에도 꼭 지켜야 한다', '맺는 순간 범죄가 된다'], answer: 0, hint: '판단력이 부족할 수 있는 미성년자를 민법이 어떻게 보호하는지 떠올려 봐요.'),
+      check: MidSocCheck(ask: '중학생이 법정대리인의 동의 없이 할부 구매 계약을 맺었다면, 민법상 원칙은 무엇일까요?', choices: ['원칙적으로 취소할 수 있다', '어떤 경우에도 꼭 지켜야 한다', '맺는 순간 범죄가 된다'], answer: 0, hint: '동의 없이 맺었다고 처음부터 무효인 것은 아니에요. 민법 제5조에 따라 원칙적으로 취소할 수 있어요.'),
     ),
     MidSocialStep(
       id: 'ms2-08-s3',
@@ -1200,7 +1200,7 @@ const midSoc2Unit09 = MidSocialUnit(
     MidSocialProblem(id: 'ms2-09-c1', kind: MidSocKind.choice, prompt: '가장 먼저 사회화가 이루어지는 1차적 사회화 기관은?', choices: ['가족', '학교', '회사', '군대', '정당'], answer: 0, explain: '사람은 태어나 가족 안에서 처음 사회화돼요.', art: MidSocArt(slotId: 'ms2-09-c1', scene: MidSocScene.society, seed: 21)),
     MidSocialProblem(id: 'ms2-09-c2', kind: MidSocKind.choice, prompt: '사회화의 의미로 옳은 것은?', choices: ['태어날 때 이미 모든 규범을 아는 상태', '혼자 살아가는 방법만 익히는 과정', '사회 구성원이 되려고 언어·규범·가치를 배우는 과정', '어린 시절에만 일어나는 일', '사회의 규범을 버리는 과정'], answer: 2, explain: '사회화는 평생에 걸쳐 사회의 생활 방식을 배우는 과정이에요.', art: MidSocArt(slotId: 'ms2-09-c2', scene: MidSocScene.crowd, seed: 22)),
     MidSocialProblem(id: 'ms2-09-c3', kind: MidSocKind.choice, prompt: '재사회화의 사례로 옳은 것은?', choices: ['아기가 처음으로 엄마라는 말을 배운다.', '다섯 살 아이가 인사 예절을 배운다.', '친구와 함께 운동장에서 논다.', '은퇴한 사람이 스마트폰 은행 앱 쓰는 법을 배운다.', '가족과 주말에 여행을 간다.'], answer: 3, explain: '새로운 환경에 적응하려고 다시 배우는 것이 재사회화예요.', art: MidSocArt(slotId: 'ms2-09-c3', scene: MidSocScene.meeting, seed: 23)),
-    MidSocialProblem(id: 'ms2-09-c4', kind: MidSocKind.choice, prompt: '성취 지위에 해당하는 것은?', choices: ['아들', '할머니', '맏딸', '남동생', '국회의원'], answer: 4, explain: '선거로 뽑혀 얻은 국회의원은 성취 지위예요.', art: MidSocArt(slotId: 'ms2-09-c4', scene: MidSocScene.family, seed: 24)),
+    MidSocialProblem(id: 'ms2-09-c4', kind: MidSocKind.choice, prompt: '성취 지위에 해당하는 것은?', choices: ['아들', '태어날 때 얻은 왕자의 신분', '맏딸', '남동생', '국회의원'], answer: 4, explain: '선거로 뽑혀 얻은 국회의원은 성취 지위예요.', art: MidSocArt(slotId: 'ms2-09-c4', scene: MidSocScene.family, seed: 24)),
     MidSocialProblem(id: 'ms2-09-c5', kind: MidSocKind.choice, prompt: '귀속 지위에 해당하는 것은?', choices: ['교사', '반장', '소방관', '딸', '변호사'], answer: 3, explain: '태어나면서 얻는 딸은 귀속 지위예요.', art: MidSocArt(slotId: 'ms2-09-c5', scene: MidSocScene.society, seed: 25)),
     MidSocialProblem(id: 'ms2-09-c6', kind: MidSocKind.choice, prompt: '역할 갈등의 사례로 옳은 것은?', choices: ['학생이 혼자 공부 계획을 세운다.', '회사원 엄마가 야근과 아이 학예회가 겹쳐 고민한다.', '선수가 시합에서 이겨 상을 받는다.', '친구들과 생일 파티를 즐긴다.', '가족이 함께 저녁을 먹는다.'], answer: 1, explain: '직원으로서의 역할과 엄마로서의 역할이 동시에 요구되어 갈등이 생겨요.', art: MidSocArt(slotId: 'ms2-09-c6', scene: MidSocScene.crowd, seed: 26)),
     MidSocialProblem(id: 'ms2-09-c7', kind: MidSocKind.choice, prompt: '역할 행동에 따른 보상의 사례는?', choices: ['숙제를 안 한 학생이 꾸중을 듣는다.', '교통 법규를 어긴 운전자가 벌금을 낸다.', '맡은 일을 잘한 직원이 승진한다.', '지각한 직원이 경고를 받는다.', '약속을 어겨 친구가 서운해한다.'], answer: 2, explain: '역할을 잘하면 칭찬, 승진 같은 보상을 받아요.', art: MidSocArt(slotId: 'ms2-09-c7', scene: MidSocScene.meeting, seed: 27)),
@@ -1278,7 +1278,7 @@ const midSoc2Unit10 = MidSocialUnit(
       example: '국경 없는 의사회는 분쟁 지역과 재난 지역에서 의료 활동을 하는 국제 비정부 기구예요.',
       art: MidSocArt(slotId: 'ms2-10-s3', scene: MidSocScene.globe, stickers: [MidSocSticker('🤝', 0.84, 0.22)]),
       data: MidSocData(kind: MidSocDataKind.table, title: '국제 사회의 행위 주체', header: ['행위 주체', '예'], rows: [['국가', '주권을 가진 각 나라'], ['정부 간 국제기구', '국제 연합, 세계 보건 기구, 세계 무역 기구'], ['국제 비정부 기구', '국경 없는 의사회, 국제 앰네스티, 그린피스'], ['다국적 기업·개인', '여러 나라에서 활동하는 기업, 전직 국가 원수']]),
-      check: MidSocCheck(ask: '국제 사회에서 나라들을 강제로 다스리는 기관은?', choices: ['국제 연합 사무총장', '가장 큰 나라의 대통령', '그런 세계 정부는 없다'], answer: 2, hint: '그래서 각 나라가 자기 이익을 앞세우기 쉬워요.'),
+      check: MidSocCheck(ask: '모든 나라의 국내 문제를 직접 다스리는 세계 정부가 국제 사회에 존재할까요?', choices: ['국제 연합 사무총장', '가장 큰 나라의 대통령', '그런 세계 정부는 없다'], answer: 2, hint: '국제 연합은 회원국 사이의 협력을 돕지만, 모든 나라를 직접 통치하는 세계 정부는 아니에요.'),
     ),
     MidSocialStep(
       id: 'ms2-10-s4',

@@ -76,7 +76,7 @@ final _diagrams = <String, SciDiagramSpec>{
     SciArrowPart(const Offset(60, 118), const Offset(30, 86), _red, w: 2),
     _t('염류 35 g', 90, 128, size: 14, color: _red, maxW: 100),
     _t('물 965 g', 250, 60, size: 14, color: _deep, maxW: 100),
-    _t('염분 = 해수 1 kg 속 염류의 g 수 = 35 psu', 200, 164, size: 14, color: kSciInk),
+    _t('바닷물 1 kg에 녹은 염류의 질량 = 35 g', 200, 164, size: 14, color: kSciInk),
   ], h: 184),
   'salt2': SciDiagramSpec([
     _t('증발이 많은 바다', 100, 12, size: 13, color: _red, maxW: 180),
@@ -153,7 +153,7 @@ final _diagrams = <String, SciDiagramSpec>{
 const _chains = <String, CausalChainSpec>{
   'answer': CausalChainSpec(title: '수권에서 해수의 순환까지', nodes: [
     CausalNode(CausalRole.cause, '물의 대부분은\n해수', detail: '약 97 %'),
-    CausalNode(CausalRole.process, '염분이 달라도\n비율은 같음', detail: '4 : 1'),
+    CausalNode(CausalRole.process, '넓은 바다에서\n주요 염류 비율은\n거의 일정', detail: '염분비 일정'),
     CausalNode(CausalRole.process, '수온은\n세 층', detail: '혼합층 · 약층 · 심해층'),
     CausalNode(CausalRole.result, '해류가\n열을 옮김', detail: '난류 · 한류'),
   ]),

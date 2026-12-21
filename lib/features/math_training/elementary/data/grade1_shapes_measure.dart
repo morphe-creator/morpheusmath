@@ -536,7 +536,7 @@ ElemProblem _whichFlat(Random r, int i) {
     final list = all.take(rnd(r, 4, 6)).toList();
     final target = pick(r, list).shape;
     final hits = [for (final o in list) if (o.shape == target) o];
-    return numQ('다음 물건 중에서 겉모양이 ${iGa(target.labelKo)} 것은 몇 개일까요?', hits.length,
+    return numQ('다음 물건 중에서 겉모양이 ${target.labelKo}인 것은 몇 개일까요?', hits.length,
         '${hits.map((e) => e.labelKo).join(', ')}, 모두 ${yeyo('${hits.length}개')}.',
         figure: ElemObjectsFigure(list));
   }

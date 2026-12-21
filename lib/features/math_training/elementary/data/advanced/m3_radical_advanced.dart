@@ -24,7 +24,7 @@ ElemAdvancedItem _lv2Mul(Random r) {
       return v.$1 != v.$2 && k > 1 && s > 1 && !m3IsSq(v.$1) && !m3IsSq(v.$2);
     });
     final (k, s) = m3SqParts(a * b);
-    return m1Num('${m3Eul('√{$a} × √{$b}')} a√{b}(b는 가장 작은 자연수) 꼴로 나타낼 때, a + b의 값은?', k + s,
+    return m1Num('${m3Eul('√{$a} × √{$b}')} a√{b} 꼴로 나타낼 때 a + b의 값은? (a, b는 자연수이고, 그중 b가 가장 작도록)', k + s,
         trig('√{$a} × √{$b} = √{${a * b}}이고 ${a * b} = $k² × ${m3Raseo(s)} ${m3Yo('$k√{$s}')}. a + b = $k + $s = ${m3Yo(k + s)}.', '근호끼리 곱한 뒤 근호 안의 제곱인수를 밖으로 꺼내요.', '(√{a} × √{b})² = ab이고 둘 다 양수라서 √{a} × √{b} = √{ab}예요. 제곱인 인수는 근호 밖으로 꺼내 가장 간단히 해요.', '근호 안에 제곱인 인수가 남지 않았는지, 분모에 근호가 없는지 확인해요.'));
   }
   final (b, q) = retry(() => (rnd(r, 2, 7), rnd(r, 8, 50)), ((int, int) v) {
@@ -33,7 +33,7 @@ ElemAdvancedItem _lv2Mul(Random r) {
   });
   final a = b * q;
   final (k, s) = m3SqParts(q);
-  return m1Num('${m3Eul('√{$a} ÷ √{$b}')} a√{b}(b는 가장 작은 자연수) 꼴로 나타낼 때, a + b의 값은?', k + s,
+  return m1Num('${m3Eul('√{$a} ÷ √{$b}')} a√{b} 꼴로 나타낼 때 a + b의 값은? (a, b는 자연수이고, 그중 b가 가장 작도록)', k + s,
       trig('√{$a} ÷ √{$b} = √{$a ÷ $b} = √{$q}이고 $q = $k² × ${m3Raseo(s)} ${m3Yo('$k√{$s}')}. a + b = ${m3Yo(k + s)}.', '근호끼리 나눈 뒤 근호 안의 제곱인수를 밖으로 꺼내요.', '{√{a}/√{b}}를 제곱하면 {a/b}라서 근호끼리 나눈 값은 근호 안의 몫과 같아요.', '근호 안에 제곱인 인수가 남지 않았는지, 분모에 근호가 없는지 확인해요.'));
 }
 

@@ -33,7 +33,8 @@ void main() {
     final run = RedoxRun(solid: LabMetal.zinc, ion: LabMetal.copper);
     expect(run.reacts, isTrue);
     run.start();
-    for (var i = 0; i < 500; i++) {
+    for (var i = 0; i < 4; i++) {
+      run.noteDeposit(u: 0, side: 1);
       run.step(0.05);
     }
     expect(run.progress, greaterThan(0.3));
@@ -62,17 +63,19 @@ void main() {
     expect(run.deposit, 0);
   });
 
-  test('실험 중 진행 속도를 높이면 자리바꿈이 빨라진다', () {
+  test('같은 석출을 시작해도 배속이 크면 결정이 더 빨리 자란다', () {
     final slow = RedoxRun(solid: LabMetal.zinc, ion: LabMetal.copper)..start();
     final fast = RedoxRun(solid: LabMetal.zinc, ion: LabMetal.copper)..start();
     slow.setPace(0.5);
     fast.setPace(4);
-    for (var i = 0; i < 80; i++) {
+    slow.noteDeposit(u: 0, side: 1);
+    fast.noteDeposit(u: 0, side: 1);
+    for (var i = 0; i < 4; i++) {
       slow.step(0.05);
       fast.step(0.05);
     }
-    expect(fast.progress, greaterThan(slow.progress * 3));
-    expect(fast.grains.length, greaterThan(slow.grains.length));
+    expect(fast.progress, slow.progress);
+    expect(fast.grains.single.grow, greaterThan(slow.grains.single.grow));
   });
 
   test('다시 시작해도 고른 진행 속도는 남는다', () {

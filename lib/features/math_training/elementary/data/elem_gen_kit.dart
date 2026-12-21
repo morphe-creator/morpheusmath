@@ -105,6 +105,41 @@ List<String> midComputedDistractors(String correct) {
   }
 
   final norm = correct.trim().replaceAll('−', '-');
+  // A ± answer represents a pair, not a signed scalar. Never prefix − to it.
+  if (norm.startsWith('±')) {
+    final magnitude = norm.substring(1).trim();
+    final value = midParseChoiceValue(magnitude);
+    if (value == null || value <= 0 || !value.isFinite) return out;
+    add(magnitude);
+    add('$kMinus$magnitude');
+
+    final pairValues = <double>[value];
+    void addPair(String candidate) {
+      final v = midParseChoiceValue(candidate);
+      if (v == null || v <= 0 || pairValues.any((x) => (x - v).abs() < 1e-9)) {
+        return;
+      }
+      pairValues.add(v);
+      add('±$candidate');
+    }
+
+    final root = RegExp(r'^√\{(\d+)\}$').firstMatch(magnitude);
+    if (root != null) {
+      final radicand = int.parse(root[1]!);
+      addPair('$radicand');
+      addPair('√{${radicand + 1}}');
+      addPair('√{${radicand + 2}}');
+    } else {
+      final integer = int.tryParse(magnitude);
+      if (integer != null) {
+        addPair('${integer + 1}');
+        addPair('${integer - 1}');
+        addPair('${integer + 2}');
+      }
+    }
+    return out;
+  }
+
   // integers
   final n = int.tryParse(norm);
   if (n != null) {
@@ -738,8 +773,11 @@ ElemProblem elemDivisibilityPractice(Random r, int index, {bool middle = false})
       return choiceQ(r, '다음 중 $d의 배수인 것은?', '$yes', ['$a', '$b', '$c', '$e'],
           '${_divWhy(yes, d)} 실제로 $yes ÷ $d = ${yes ~/ d}이에요.', count: 5, padComputed: true);
     }
-    return choiceQ(r, '다음 중 $d의 배수인 것은?', '$yes', ['$a', '$b'],
-        '${_divWhy(yes, d)} 실제로 $yes ÷ $d = ${yes ~/ d}이에요.');
+    final digitSum = yes.toString().split('').map(int.parse).reduce((a, b) => a + b);
+    final check = d == 3
+        ? '$yes ÷ 3 = ${yes ~/ 3}이므로 3의 배수예요. 각 자리 숫자의 합인 $digitSum도 3의 배수예요.'
+        : '${_divWhy(yes, d)} 실제로 $yes ÷ $d = ${yes ~/ d}이에요.';
+    return choiceQ(r, '다음 중 $d의 배수인 것은?', '$yes', ['$a', '$b'], check);
   }
   if (kind == 2 || (middle && kind == 3)) {
     final d = middle && kind == 3 ? 12 : const [3, 4, 6, 9][r.nextInt(4)];

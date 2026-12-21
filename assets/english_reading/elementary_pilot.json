@@ -1,0 +1,199 @@
+{
+  "lessons": [
+    {
+      "grade": 1,
+      "intro": "급식실에 왔어! 친구에게 필요한 걸 영어로 부탁할 때, 어떻게 말하는지 들어 보자.",
+      "scriptSpeakers": ["학생","엘리아"],
+      "title": "급식실에서 물 부탁하기",
+      "scene": "엘리아가 물컵을 건네요.",
+      "image": "grade1.webp",
+      "hotspot": [
+        0.504,
+        0.257,
+        0.073,
+        0.074
+      ],
+      "audioLines": [
+        "Can I have some water?",
+        "Sure. Here you go."
+      ],
+      "note": "Can I have …?는 필요한 것을 달라고 할 때 쓰는 말이야. 물건을 건넬 땐 ‘여기 있어’라는 뜻의 Here you go.라고 해.",
+      "question": "무엇을 부탁했나요?",
+      "choices": [
+        "water",
+        "milk",
+        "juice"
+      ],
+      "answer": 0,
+      "feedback": "some water는 ‘물 좀’이라는 뜻이야. 이번에는 물을 부탁하는 문장을 소리 내어 말해 봐.",
+      "findLine": "He’s behind the trays!",
+      "speakingPrompt": "What did Elia give? Say one word.",
+      "speakingAnswers": [
+        "water",
+        "some water",
+        "a cup of water"
+      ]
+    },
+    {
+      "grade": 2,
+      "intro": "문구점에 왔어! 같은 물건 이름을 매번 말하지 않고 고르는 표현을 들어 보자.",
+      "scriptSpeakers": ["엘리아","학생","엘리아"],
+      "choiceLadder": "stationery",
+      "title": "문구점에서 지우개 고르기",
+      "scene": "책상 위로 분홍색과 파란색 지우개가 보여요.",
+      "image": "grade2.webp",
+      "hotspot": [
+        0.069,
+        0.585,
+        0.085,
+        0.105
+      ],
+      "audioLines": [
+        "Which eraser do you want?",
+        "The blue one, please.",
+        "Here you go."
+      ],
+      "note": "이미 지우개를 말했으니 eraser를 또 말하지 않고 one을 써도 돼.",
+      "question": "대화에서 the blue one은 무엇을 가리키나요?",
+      "choices": [
+        "a pink eraser",
+        "a blue eraser",
+        "a blue pencil"
+      ],
+      "answer": 1,
+      "feedback": "blue는 색을 알려 주고, one은 앞에서 말한 eraser를 대신해.",
+      "findLine": "He’s behind the notebooks!",
+      "speakingPrompt": "Which eraser did the student choose?",
+      "speakingAnswers": [
+        "a blue eraser",
+        "the blue eraser",
+        "blue eraser",
+        "the blue one",
+        "blue one",
+        "blue"
+      ]
+    },
+    {
+      "grade": 3,
+      "intro": "도서관에 가려면 어디서 내려야 할까? 정류장 이름과 내린 뒤에 걸리는 시간을 따로 들어 보자.",
+      "scriptSpeakers": ["학생","기사님","학생","기사님"],
+      "title": "버스에서 어디에 내릴지 묻기",
+      "scene": "버스 정류장에서 도서관에 가는 길을 확인해요.",
+      "image": "grade3.webp",
+      "hotspot": [
+        0.744,
+        0.543,
+        0.053,
+        0.104
+      ],
+      "audioLines": [
+        "Does this bus stop near the school library?",
+        "Yes. Get off at Maple Street.",
+        "Is the library far from there?",
+        "No, it’s a two-minute walk."
+      ],
+      "note": "get off는 버스나 기차에서 ‘내리다’라는 뜻이야. from there의 there가 앞에서 말한 어떤 장소인지 찾아봐.",
+      "question": "버스에서 내린 뒤 도서관까지 어떻게 가나요?",
+      "choices": [
+        "Take another bus.",
+        "Stay on the bus for two more stops.",
+        "Walk for two minutes."
+      ],
+      "answer": 2,
+      "feedback": "메이플 거리에서 내려. there는 그곳을 가리키고, a two-minute walk는 걸어서 2분 거리라는 뜻이야.",
+      "findLine": "He’s behind the bench!"
+    },
+    {
+      "grade": 4,
+      "intro": "장갑이 든 가방의 주인은 누굴까? 친구들이 어떤 단서를 찾는지 들어 보자.",
+      "scriptSpeakers": ["친구 A","친구 B","친구 A","친구 B","친구 A"],
+      "title": "장갑이 든 가방의 주인 찾기",
+      "scene": "분실물 가방 속에 파란 장갑이 있어요.",
+      "image": "grade4.webp",
+      "hotspot": [
+        0.091,
+        0.111,
+        0.055,
+        0.081
+      ],
+      "audioLines": [
+        "Whose bag is this?",
+        "It might be Ben’s.",
+        "What makes you think so?",
+        "His name is on the gloves inside.",
+        "Let’s leave the bag at the lost-and-found desk."
+      ],
+      "note": "whose는 ‘누구의’, Ben’s는 ‘벤의 것’이야. 확실하지 않을 때는 might be라고 해.",
+      "question": "친구는 왜 가방이 벤의 것일지도 모른다고 생각했나요?",
+      "choices": [
+        "Ben’s name is on the gloves inside.",
+        "Ben’s name is on the bag itself.",
+        "Ben told them it was his bag."
+      ],
+      "answer": 0,
+      "feedback": "가방 자체가 아니라 안에 든 장갑에서 이름을 확인했어. 그래서 확신하는 대신 might be라고 말했지.",
+      "findLine": "He’s behind the basket!"
+    },
+    {
+      "grade": 5,
+      "intro": "소풍 중에 비가 오기 시작했어. 비가 그칠 때와 계속 올 때 계획이 어떻게 다른지 읽어 보자.",
+      "isNarrative": true,
+      "title": "비 오는 공원에서 새 계획 세우기",
+      "scene": "갑자기 비가 와서 두 친구가 공원 쉼터에 들어왔어요.",
+      "image": "grade5.webp",
+      "hotspot": [
+        0.939,
+        0.513,
+        0.055,
+        0.103
+      ],
+      "audioLines": [
+        "Elia and I planned to have a picnic on the grass.",
+        "But it started to rain before we opened our lunch boxes.",
+        "We took our lunch to a shelter nearby.",
+        "If the rain stops, we’ll play outside after lunch.",
+        "If it doesn’t, we’ll play cards under the roof instead."
+      ],
+      "note": "if는 ‘만약 ~하면’, instead는 ‘그 대신’이야. 비가 그칠 때와 계속 올 때의 계획을 나눠 읽어 봐.",
+      "question": "점심을 먹은 뒤에도 비가 계속 오면 무엇을 하나요?",
+      "choices": [
+        "They will play outside.",
+        "They will play cards under the roof.",
+        "They will eat on the grass."
+      ],
+      "answer": 1,
+      "feedback": "마지막 문장의 it doesn’t는 it doesn’t stop raining을 줄여 쓴 말이야. 비가 그치지 않으면 쉼터에서 카드 놀이를 해.",
+      "findLine": "He’s hiding behind the leaves!"
+    },
+    {
+      "grade": 6,
+      "intro": "도서관 행사 시간이 바뀌려나 봐. 바뀌는 일정과 그대로인 일정을 구분해 보자.",
+      "title": "도서관 책 읽기 행사 일정 바꾸기",
+      "scene": "도서관에서 후배들도 함께할 수 있도록 행사 시간을 조정해요.",
+      "image": "grade6.webp",
+      "hotspot": [
+        0.877,
+        0.052,
+        0.048,
+        0.106
+      ],
+      "audioLines": [
+        "Our reading day was supposed to start at ten on Friday.",
+        "But the younger students leave for a field trip at ten.",
+        "If we start at nine thirty, they can hear the first story before they leave.",
+        "Good idea. Let’s move the first story to nine thirty and keep the book swap at ten.",
+        "I’ll put the new times on the notice board."
+      ],
+      "note": "was supposed to는 원래 계획, move는 일정 변경, keep은 그대로 두는 것을 알려 줘. 어떤 일정만 바뀌는지 짚어 봐.",
+      "question": "두 친구는 왜 첫 번째 이야기 시간을 앞당기나요?",
+      "choices": [
+        "To finish the book swap before the library closes.",
+        "To give the younger students more time to choose books after ten.",
+        "To let the younger students hear the first story before their field trip."
+      ],
+      "answer": 2,
+      "feedback": "어린 학생들은 열 시에 현장 체험을 떠나. 첫 이야기만 아홉 시 반으로 옮기면 떠나기 전에 들을 수 있고, 책 교환은 열 시 그대로야.",
+      "findLine": "He’s peeking out from behind a book!"
+    }
+  ]
+}

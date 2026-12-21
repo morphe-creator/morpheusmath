@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "kanaFiles": [
+    "assets/second_language/hiragana_pilot.json",
+    "assets/second_language/katakana_pilot.json",
+    "assets/second_language/hiragana_rest.json",
+    "assets/second_language/katakana_rest.json"
+  ],
+  "kanjiFiles": [
+    "assets/second_language/kanji_pilot.json",
+    "assets/second_language/kanji_basic_part1.json",
+    "assets/second_language/kanji_basic_part2.json",
+    "assets/second_language/kanji_basic_part3.json"
+  ],
+  "jlptFiles": [
+    "assets/second_language/jlpt_n5_sample.json",
+    "assets/second_language/jlpt_n5_areas.json",
+    "assets/second_language/jlpt_n4_areas.json",
+    "assets/second_language/jlpt_n3_areas.json",
+    "assets/second_language/jlpt_n5_mock.json",
+    "assets/second_language/jlpt_n4_mock.json",
+    "assets/second_language/jlpt_n3_mock.json",
+    "assets/second_language/jlpt_n2_mock.json",
+    "assets/second_language/jlpt_n1_mock.json"
+  ],
+  "vocabFiles": [
+    "assets/second_language/vocab_intro.json",
+    "assets/second_language/school_japanese_units.json"
+  ]
+}

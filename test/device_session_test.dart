@@ -152,4 +152,86 @@ void main() {
       expect(await service.checkActiveDevice(), DeviceSessionDecision.ok);
     });
   });
+
+  group('로그아웃 시 기기 선점 해제', () {
+    const uid = 'user-a';
+
+    Future<(CloudSyncService, FakeFirebaseFirestore, SharedPreferences)>
+    makeService(String localId, Map<String, Object> server) async {
+      final prefs = await _prefs({StorageKeys.deviceInstallId: localId});
+      final firestore = FakeFirebaseFirestore();
+      await firestore.collection('users').doc(uid).set(server);
+      final service = CloudSyncService(
+        prefs: prefs,
+        gamification: GamificationRepository(prefs),
+        scores: TrainingScoreRepository(prefs),
+        wordScores: WordScoreRepository(prefs),
+        grammarScores: GrammarScoreRepository(prefs),
+        firestoreOverride: firestore,
+        userOverride: MockUser(uid: uid, email: 'user@example.com'),
+      );
+      addTearDown(service.dispose);
+      return (service, firestore, prefs);
+    }
+
+    test('이 설치가 선점 중이면 활성 기기 필드를 모두 지운다', () async {
+      final (service, firestore, prefs) = await makeService('device-a', {
+        'activeDeviceId': 'device-a',
+        'activeDeviceAt': '2026-12-17T20:00:00.000',
+        'activeDevicePlatform': 'android',
+        'nickname': 'keep',
+      });
+      await prefs.setString(StorageKeys.deviceClaimPendingUid, uid);
+
+      expect(await service.releaseActiveDeviceIfOwned(), isTrue);
+
+      final data = (await firestore.collection('users').doc(uid).get()).data()!;
+      expect(data.containsKey('activeDeviceId'), isFalse);
+      expect(data.containsKey('activeDeviceAt'), isFalse);
+      expect(data.containsKey('activeDevicePlatform'), isFalse);
+      expect(data['nickname'], 'keep');
+      expect(prefs.getString(StorageKeys.deviceClaimPendingUid), isNull);
+      expect(prefs.getString(StorageKeys.deviceInstallId), 'device-a');
+    });
+
+    test('다른 기기가 선점 중이면 그 선점을 건드리지 않는다', () async {
+      final (service, firestore, _) = await makeService('device-a', {
+        'activeDeviceId': 'device-b',
+        'activeDevicePlatform': 'android',
+      });
+
+      expect(await service.releaseActiveDeviceIfOwned(), isFalse);
+
+      final data = (await firestore.collection('users').doc(uid).get()).data()!;
+      expect(data['activeDeviceId'], 'device-b');
+      expect(data['activeDevicePlatform'], 'android');
+    });
+
+    test('선점이 비워진 뒤 로그인 상태였던 다른 기기는 확인 때 스스로 선점한다', () async {
+      final (service, firestore, prefs) = await makeService('device-b', {
+        'activeDeviceId': 'device-b',
+      });
+      expect(await service.releaseActiveDeviceIfOwned(), isTrue);
+
+      await prefs.setString(StorageKeys.deviceInstallId, 'device-a');
+      expect(await service.checkActiveDevice(), DeviceSessionDecision.ok);
+      final data = (await firestore.collection('users').doc(uid).get()).data()!;
+      expect(data['activeDeviceId'], 'device-a');
+    });
+
+    test('해제 뒤 새 기기가 로그인하면 선점하고 이전 기기는 kick이다', () async {
+      final (service, firestore, prefs) = await makeService('device-a', {
+        'activeDeviceId': 'device-a',
+      });
+      expect(await service.releaseActiveDeviceIfOwned(), isTrue);
+
+      await prefs.setString(StorageKeys.deviceInstallId, 'device-c');
+      expect(await service.claimActiveDevice(), isTrue);
+      expect(await service.checkActiveDevice(), DeviceSessionDecision.ok);
+      await prefs.setString(StorageKeys.deviceInstallId, 'device-a');
+      expect(await service.checkActiveDevice(), DeviceSessionDecision.kick);
+      final data = (await firestore.collection('users').doc(uid).get()).data()!;
+      expect(data['activeDeviceId'], 'device-c');
+    });
+  });
 }

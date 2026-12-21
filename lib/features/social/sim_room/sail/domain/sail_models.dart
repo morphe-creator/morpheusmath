@@ -369,6 +369,7 @@ class SailVoyage {
     required this.events,
     required this.estimate,
     required this.prepaid,
+    this.freeDeparture = false,
     this.quizCorrect,
     this.settlement,
     this.items = const [],
@@ -405,6 +406,7 @@ class SailVoyage {
 
   /// 출발할 때 미리 낸 돈(고용 수수료 + 보급품).
   final int prepaid;
+  final bool freeDeparture;
   final bool? quizCorrect;
   SailSettlement? settlement;
 
@@ -442,6 +444,7 @@ class SailVoyage {
         'ev': [for (final e in events) e.toJson()],
         'est': estimate.toJson(),
         'pp': prepaid,
+        if (freeDeparture) 'freeDeparture': true,
         'qz': quizCorrect,
         'st': settlement?.toJson(),
         if (items.isNotEmpty) 'it': [for (final i in items) i.name],
@@ -471,6 +474,7 @@ class SailVoyage {
         events: [for (final e in (j['ev'] as List)) SailVoyageEvent.fromJson(Map<String, dynamic>.from(e as Map))],
         estimate: SailLedger.fromJson(Map<String, dynamic>.from(j['est'] as Map)),
         prepaid: (j['pp'] as num).toInt(),
+        freeDeparture: j['freeDeparture'] == true,
         quizCorrect: j['qz'] as bool?,
         settlement: j['st'] == null ? null : SailSettlement.fromJson(Map<String, dynamic>.from(j['st'] as Map)),
         items: [
@@ -626,6 +630,7 @@ class SailState {
     required this.posts,
     required this.rumors,
     required this.voyages,
+    int? seaDepartures,
     required this.haggle,
     required this.haggleLocks,
     required this.feed,
@@ -652,7 +657,13 @@ class SailState {
     Map<String, int>? lodgingUsage,
     int? lodgingHelpDay,
     SailVoyageProgress? voyageProgress,
-  })  : voyageProgress = voyageProgress ?? _recoverVoyageProgress(voyages),
+    this.onboardStep = -1,
+    Set<String>? hiredCompanions,
+    Map<String, int>? restBonus,
+  })  : hiredCompanions = hiredCompanions ?? <String>{},
+        restBonus = restBonus ?? <String, int>{},
+        voyageProgress = voyageProgress ?? _recoverVoyageProgress(voyages),
+        seaDepartures = seaDepartures ?? voyages.where((v) => !v.isCaravan).length,
         saleHeat = saleHeat ?? <String, List<double>>{},
         conflictChoices = conflictChoices ?? <String, SailConflictChoice>{},
         advisorUntil = advisorUntil ?? <String, double>{},
@@ -673,6 +684,15 @@ class SailState {
   final Map<String, int> lodgingUsage;
   int lodgingHelpDay;
   SailVoyageProgress voyageProgress;
+
+  /// 첫 항해 안내 단계: -1 안내 없음(예전 저장본), 0 매입 → 1 소문·시세 → 2 출항 → 3 도착 정산, 4 이상 끝남/건너뜀.
+  int onboardStep;
+
+  /// C등급으로 고용한 숙소 동료(직군 id).
+  final Set<String> hiredCompanions;
+
+  /// 항해 id → 푹 쉰 선원 보너스(%): 오래 정박했다 떠난 배는 도착 때 화물 원가의 일부를 보너스로 받아요.
+  final Map<String, int> restBonus;
 
   int seed;
   int seasonNo;
@@ -697,6 +717,7 @@ class SailState {
   Set<String> posts;
   Map<String, SailRumor> rumors;
   List<SailVoyage> voyages;
+  int seaDepartures;
   SailHaggleState haggle;
   Map<String, double> haggleLocks;
   List<SailFeedItem> feed;
@@ -748,6 +769,9 @@ class SailState {
       if (lodgingRead.isNotEmpty) 'lodgingRead': lodgingRead.toList(),
       if (lodgingUsage.isNotEmpty) 'lodgingUsage': lodgingUsage,
       if (lodgingHelpDay >= 0) 'lodgingHelpDay': lodgingHelpDay,
+        if (onboardStep >= 0) 'ob': onboardStep,
+        if (hiredCompanions.isNotEmpty) 'hc': hiredCompanions.toList(),
+        if (restBonus.isNotEmpty) 'rb': restBonus,
         'debt': debt,
         'ships': [for (final s in ships) s.toJson()],
         'wh': {
@@ -762,6 +786,7 @@ class SailState {
         'posts': posts.toList(),
         'rumors': {for (final e in rumors.entries) e.key: e.value.toJson()},
         'voy': [for (final v in voyages) v.toJson()],
+        'seaDepartures': seaDepartures,
         'hg': haggle.toJson(),
         'hl': haggleLocks,
         'feed': [for (final f in feed) f.toJson()],
@@ -796,6 +821,9 @@ class SailState {
       lodgingRead: (j['lodgingRead'] as List?)?.whereType<String>().toSet(),
       lodgingUsage: _intMap(j['lodgingUsage']),
       lodgingHelpDay: (j['lodgingHelpDay'] as num?)?.toInt(),
+        onboardStep: (j['ob'] as num?)?.toInt() ?? -1,
+        hiredCompanions: (j['hc'] as List?)?.whereType<String>().toSet(),
+        restBonus: _intMap(j['rb']),
         debt: (j['debt'] as num?)?.toInt() ?? 0,
         ships: [for (final s in (j['ships'] as List)) SailShip.fromJson(Map<String, dynamic>.from(s as Map))],
         warehouses: {
@@ -823,6 +851,7 @@ class SailState {
             e.key as String: SailRumor.fromJson(Map<String, dynamic>.from(e.value as Map)),
         },
         voyages: [for (final v in ((j['voy'] as List?) ?? const [])) SailVoyage.fromJson(Map<String, dynamic>.from(v as Map))],
+        seaDepartures: (j['seaDepartures'] as num?)?.toInt(),
         haggle: j['hg'] == null
             ? SailHaggleState.none
             : SailHaggleState.fromJson(Map<String, dynamic>.from(j['hg'] as Map)),

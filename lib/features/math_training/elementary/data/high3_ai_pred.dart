@@ -72,9 +72,9 @@ String _lineT(Fr a, Fr b) => 'ŷ = ${frD(a, decimal: true) == '1' ? '' : frD(a, 
 
 const List<_Fact> _t1Facts = [
   ('최소제곱법은 잔차(실제값 − 예측값)의 제곱의 합이 가장 작도록 직선을 정한다.', true, '오차가 양수 · 음수로 지워지지 않게 제곱해서 더해요.'),
-  ('최소제곱 추세선은 항상 평균점 (x̄, ȳ)를 지난다.', true, 'ŷ = a(x − x̄) + ȳ 꼴이라 x = x̄이면 ŷ = ȳ예요.'),
-  ('최소제곱 추세선의 기울기는 {∑(x − x̄)(y − ȳ)/∑(x − x̄)²}이다.', true, '오차제곱합을 기울기로 미분해 0이 되는 값을 구하면 이 식이 나와요.'),
-  ('잔차의 합은 0보다 항상 크다.', false, '최소제곱 추세선의 잔차의 합은 0이에요. 양수 잔차와 음수 잔차가 서로 지워져요.'),
+  ('절편을 포함하는 최소제곱 추세선 ŷ = ax + b는 평균점 (x̄, ȳ)를 지난다.', true, 'ŷ = a(x − x̄) + ȳ 꼴이라 x = x̄이면 ŷ = ȳ예요.'),
+  ('x값이 모두 같지 않을 때, 절편을 포함하는 최소제곱 추세선의 기울기는 {∑(x − x̄)(y − ȳ)/∑(x − x̄)²}이다.', true, '오차제곱합을 기울기로 미분해 0이 되는 값을 구하면 이 식이 나와요.'),
+  ('잔차의 합은 0보다 항상 크다.', false, '절편을 포함하는 최소제곱 추세선의 잔차의 합은 0이에요. 양수 잔차와 음수 잔차가 서로 지워져요.'),
   ('잔차를 제곱하지 않고 더한 값이 가장 작은 직선을 고르면 최소제곱 추세선과 같다.', false, '그냥 더하면 큰 양수 오차와 큰 음수 오차가 지워져 엉뚱한 직선도 합이 0이 돼요.'),
   ('추세선의 기울기가 양수이면 x가 커질 때 y도 대체로 커지는 경향이 있다.', true, '양의 상관관계예요.'),
   ('자료의 범위를 크게 벗어난 x에서도 추세선의 예측값은 항상 정확하다.', false, '자료가 없는 곳은 경향이 달라질 수 있어 외삽 예측은 조심해야 해요.'),
@@ -90,7 +90,7 @@ ElemProblem _meanOx(Random r) {
   final t = r.nextBool();
   final shownY = t ? g.my : g.my + Fr(pick<int>(r, const [-1, 1, 2, -2]), 5);
   return H3AiAudit.rec(
-      h1Ox('다섯 점 ${g.pts}의 최소제곱 추세선은 점 (${frD(g.mx, decimal: true)}, ${frD(shownY, decimal: true)})${fnBatchim(frD(shownY, decimal: true)) ? '을' : '를'} 지난다.', t,
+      h1Ox('다섯 점 ${g.pts}의 절편을 포함한 최소제곱 추세선 ŷ = ax + b는 점 (${frD(g.mx, decimal: true)}, ${frD(shownY, decimal: true)})${fnBatchim(frD(shownY, decimal: true)) ? '을' : '를'} 지난다.', t,
           '추세선은 평균점 (x̄, ȳ)를 지나요. x̄ = ${frD(g.mx, decimal: true)}, ȳ = {${sumI(g.ys)}/5} = ${fyo(frD(g.my, decimal: true))}'),
       'ox:mean', [...g.ys, shownY.n, shownY.d]);
 }
@@ -98,7 +98,7 @@ ElemProblem _meanOx(Random r) {
 ElemProblem _slopePick(Random r) {
   final g = _reg(r);
   return H3AiAudit.rec(
-      aiFrPick(r, '다섯 점 ${g.pts}에 대한 최소제곱 추세선의 기울기는?', g.a, [g.sxy, g.sxy / fi(5), g.my / g.mx], '∑(x − x̄)(y − ȳ) = ${frD(g.sxy, decimal: true)}, ∑(x − x̄)² = ${frD(g.sxx, decimal: true)}이라 기울기는 ${frD(g.sxy, decimal: true)} ÷ ${frD(g.sxx, decimal: true)} = ${fyo(frD(g.a, decimal: true))}',
+      aiFrPick(r, '다섯 점 ${g.pts}에 대한 절편을 포함한 최소제곱 추세선 ŷ = ax + b의 기울기는?', g.a, [g.sxy, g.sxy / fi(5), g.my / g.mx], '∑(x − x̄)(y − ȳ) = ${frD(g.sxy, decimal: true)}, ∑(x − x̄)² = ${frD(g.sxx, decimal: true)}이라 기울기는 ${frD(g.sxy, decimal: true)} ÷ ${frD(g.sxx, decimal: true)} = ${fyo(frD(g.a, decimal: true))}',
           decimal: true),
       'slope', g.ys);
 }
@@ -120,13 +120,13 @@ ElemProblem _t1Calc(Random r, int i) {
     case 1:
       final g = _reg(r);
       return H3AiAudit.rec(
-          aiFrQ(r, '다섯 점 ${g.pts}에 대한 최소제곱 추세선의 기울기는?', g.a, [g.sxy, g.my / g.mx],
+          aiFrQ(r, '다섯 점 ${g.pts}에 대한 절편을 포함한 최소제곱 추세선 ŷ = ax + b의 기울기는?', g.a, [g.sxy, g.my / g.mx],
               'x̄ = 3, ȳ = ${frD(g.my, decimal: true)}이라 ∑(x − x̄)(y − ȳ) = ${frD(g.sxy, decimal: true)}, ∑(x − x̄)² = 10이에요. 기울기는 ${fyo(frD(g.a, decimal: true))}', decimal: true),
           'slope', g.ys);
     case 2:
       final g = _reg(r);
       return H3AiAudit.rec(
-          aiFrQ(r, '다섯 점 ${g.pts}에 대한 최소제곱 추세선의 y절편은?', g.b, [g.my, g.a, g.my - g.a],
+          aiFrQ(r, '다섯 점 ${g.pts}에 대한 절편을 포함한 최소제곱 추세선 ŷ = ax + b의 y절편은?', g.b, [g.my, g.a, g.my - g.a],
               '기울기 a = ${fyo(frD(g.a, decimal: true))}. 추세선은 평균점 (3, ${frD(g.my, decimal: true)})${fnBatchim(frD(g.my, decimal: true)) ? '을' : '를'} 지나서 b = ȳ − 3a = ${frD(g.my, decimal: true)} − 3 × ${frD(g.a, decimal: true)} = ${fyo(frD(g.b, decimal: true))}',
               decimal: true),
           'icpt', g.ys);
@@ -153,7 +153,7 @@ ElemProblem _t1Deep(Random r, int i) {
       final x0 = rnd(r, 6, 9);
       final v = g.at(x0);
       return H3AiAudit.rec(
-          aiFrQ(r, '다섯 점 ${g.pts}에 대한 최소제곱 추세선으로 x = $x0일 때의 y값을 예측한 값은?', v, [g.my, g.a * fi(x0)],
+          aiFrQ(r, '다섯 점 ${g.pts}에 대한 절편을 포함한 최소제곱 추세선 ŷ = ax + b로 x = $x0일 때의 y값을 예측한 값은?', v, [g.my, g.a * fi(x0)],
               '기울기 ${frD(g.a, decimal: true)}, y절편 ${frD(g.b, decimal: true)}이라 ${frD(g.a, decimal: true)} × $x0 + ${_p0d(g.b)} = ${fyo(frD(v, decimal: true))}', decimal: true),
           'predreg', [...g.ys, x0]);
     case 1:
@@ -192,7 +192,7 @@ final ElemTree _h3AiPred1 = manuscriptTree(
   id: '고3-AI예측-01',
   title: '최소제곱 추세선',
   codes: _codes1,
-  summary: '최소제곱 추세선은 잔차 제곱의 합을 가장 작게 하는 직선이에요. 평균점 (x̄, ȳ)를 지나고, 기울기는 {∑(x − x̄)(y − ȳ)/∑(x − x̄)²}예요.',
+  summary: '절편을 포함한 최소제곱 추세선 ŷ = ax + b는 잔차 제곱의 합을 가장 작게 하는 직선으로, 평균점 (x̄, ȳ)를 지나요. x값이 모두 같지 않을 때 기울기는 {∑(x − x̄)(y − ȳ)/∑(x − x̄)²}예요. x값이 모두 같으면 기울기를 하나로 정할 수 없어요.',
   stages: [
     stage('고3-AI예측-01', 'check', _check, '개념 이해', 25, 'H3-AI-PR-01-K', _t1Check),
     stage('고3-AI예측-01', 'compute', _c, '평균점 · 기울기 · y절편 · 예측값 · 잔차', 45, 'H3-AI-PR-01-C', _t1Calc),

@@ -158,15 +158,15 @@ final g6Unit5Electric = ElemScienceUnit(
     ElemScienceStep(
       id: 'g6-electric-s2',
       title: '한 줄로 이은 전지',
-      lines: const ['전지 두 개를 한 줄로 이어 보아요.', '전구가 전지 한 개일 때보다 밝아져요.', '대신 전지는 더 빨리 닳아요.'],
-      point: '전지를 직렬로 연결하면 전구가 더 밝아요.',
+      lines: const ['같은 종류의 새 전지 두 개를 +극과 −극이 닿게 이어요.', '전지 두 개를 써도 되는 꼬마전구로 비교해요.', '전지 한 개를 쓸 때보다 전구가 더 밝아져요.'],
+      point: '전지를 방향 맞춰 직렬로 이으면 전압이 커져요.',
       art: art(ElemSciBg.classroom, [st('@battery', 0.3, 0.55, 0.2), st('@battery', 0.5, 0.55, 0.2), st('@bulbholder', 0.78, 0.45, 0.2)]),
     ),
     ElemScienceStep(
       id: 'g6-electric-s3',
       title: '여러 갈래로 이은 전등',
-      lines: const ['집 전등은 하나가 꺼져도 다른 건 켜져요.', '전기가 여러 갈래 길로 나뉘어 흘러요.', '이렇게 잇는 것을 병렬연결이라고 해요.'],
-      point: '병렬연결은 하나를 빼도 나머지가 켜져요.',
+      lines: const ['이번엔 전지 한 개에 전구 두 개를 이어요.', '두 갈래 길로 전구를 하나씩 지나요. 병렬연결이에요.', '한 전구를 빼도 다른 길이 이어져 계속 켜져요.'],
+      point: '전구를 병렬로 이으면 전류가 흐를 길이 여러 갈래예요.',
       art: art(ElemSciBg.room, [st('💡', 0.3, 0.3, 0.14), st('💡', 0.7, 0.3, 0.14), st('🛋️', 0.5, 0.7, 0.24)]),
     ),
     ElemScienceStep(

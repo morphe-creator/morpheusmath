@@ -159,7 +159,7 @@ final grammarBasicUnit1Levels = <GrammarLevel>[
     kind: GrammarNodeKind.theory,
     titleKo: '01 문장의 핵심',
     subtitleKo: '주어와 동사',
-    goalKo: '영어 문장에서 핵심은 주어와 동사입니다.',
+    goalKo: '주어와 동사부터 찾고, 목적어·보어처럼 동사가 꼭 필요로 하는 말도 확인합니다.',
   ),
   const GrammarLevel(
     id: 'E-GR-B-01-P',
@@ -1278,7 +1278,7 @@ const b01Glossary = <GrammarGlossaryEntry>[
   GrammarGlossaryEntry(term: '동사', definition: '주어가 하는 일 또는 주어의 상태를 나타내는 말입니다.'),
   GrammarGlossaryEntry(
     term: '핵심문장',
-    definition: '주어와 동사가 만나 만드는 문장의 뼈대. 누가–무슨 일만으로도 이야기가 섭니다.',
+    definition: '주어와 동사를 중심으로, 동사가 그 뜻으로 쓰일 때 꼭 필요한 말까지 갖춘 문장.',
   ),
   GrammarGlossaryEntry(
     term: '수식어구',
@@ -1291,7 +1291,7 @@ const _b01Theory = <GrammarTheoryPage>[
     title: '이 단원의 목표',
     paragraphs: [
       '00 문법이란에서는 영어 문장을 핵심과 수식어구로 나누어 읽는 태도를 익혔습니다. 이 단원에서는 그 핵심이 주어와 동사가 만나는 자리임을 표시하는 방법을 봅니다.',
-      '누가(주어)와 무슨 일(동사)을 표시할 수 있으면, 뒤에 붙는 말은 핵심을 더 구체적으로 만들 수는 있어도 문장이 서기 위한 필수 조건은 아닙니다.',
+      '먼저 주어와 동사를 찾아요. 그런 다음 그 동사가 꼭 필요로 하는 말이 더 있는지 확인해요. Birds fly.는 여기서 끝낼 수 있어요. 하지만 ‘미나가 무언가를 필요로 한다’는 뜻으로 Mina needs …라고 하면 무엇이 필요한지 기다리게 되죠. Mina needs a pencil.에서 a pencil은 꼭 필요한 말이에요.',
       '한 줄 정리 : 00은 읽는 태도, 01은 주어와 동사를 표시하는 단원입니다.',
     ],
   ),
@@ -1303,9 +1303,13 @@ const _b01Theory = <GrammarTheoryPage>[
       '<<I talk.>>\n'
           '→ 내가 말한다. [누가: I / 뭘 하지?: talk]',
       '주어만 있으면 “나…”에서 이야기가 멈추고, 동사만 있으면 “누가?”가 비어 흔들립니다.',
-      '목적어처럼 대상을 적어 주는 말이 있으면 더 구체적이지만, 모든 영어 문장에 반드시 필요한 것은 아닙니다. '
+      '어떤 동사는 목적어가 꼭 필요하고, 어떤 동사는 목적어 없이도 뜻이 완성됩니다. '
           '동사에 따라 뒤가 달라지는 이유는 뒤에서 하나씩 봅니다.',
-      '한 줄 정리: 문장의 핵심은 주어와 동사가 만나는 자리입니다.',
+      '<<Mina needs a pencil today.>>\n'
+          '→ 미나는 오늘 연필이 필요하다. today를 빼고 Mina needs a pencil.이라고 해도 핵심 뜻은 남아요. '
+          '하지만 a pencil을 빼고 Mina needs today.라고 하면 무엇이 필요한지가 빠져 뜻이 서지 않아요. '
+          'today는 더해 주는 정보이고, a pencil은 needs가 꼭 필요로 하는 말이에요.',
+      '한 줄 정리: 주어와 동사부터 찾고, 그 동사가 꼭 필요로 하는 말까지 확인합니다.',
     ],
     miniChecks: [
       GrammarMcProblem.ox(
@@ -1322,6 +1326,14 @@ const _b01Theory = <GrammarTheoryPage>[
         options: ['I', 'talk', 'I talk 전체', '마침표'],
         correctIndex: 1,
         explanation: 'I는 주어, talk는 동사입니다.',
+      ),
+      GrammarMcProblem(
+        id: 'b01-p1-3',
+        prompt: 'Mina needs a pencil today.에서 빼면 뜻이 서지 않는 말은?',
+        sentence: 'Mina needs a pencil today.',
+        options: ['today', 'a pencil', 'today와 a pencil 모두', '둘 다 빼도 된다'],
+        correctIndex: 1,
+        explanation: 'today는 빼도 핵심 뜻이 남지만, needs는 무엇이 필요한지를 꼭 요구하므로 a pencil은 뺄 수 없습니다.',
       ),
     ],
   ),
@@ -1387,7 +1399,7 @@ const _b01Theory = <GrammarTheoryPage>[
       '한 줄 정리: 먼저 핵심, 그다음 수식어구.',
     ],
     steps: [
-      GrammarTheorySteps(steps: ['주어와 동사로 핵심을 세운다', '언제·어떻게·어디서 수식어구를 붙인다']),
+      GrammarTheorySteps(steps: ['주어·동사를 찾고 동사에 필요한 말까지 채운다', '언제·어떻게·어디서인지 필요한 추가 정보를 붙인다']),
     ],
     miniChecks: [
       GrammarMcProblem(
@@ -1454,7 +1466,7 @@ const _b01Theory = <GrammarTheoryPage>[
     title: '마지막 한 줄',
     paragraphs: [
       '문장의 핵심은 주어와 동사가 만나는 자리입니다. 00에서 익힌 “핵심을 먼저 읽고 수식어구를 붙인다”는 태도를, 이 단원에서는 주어·동사 표시로 이어 갑니다.',
-      '목적어처럼 대상을 적어 주는 말이 있으면 더 구체적이지만, 모든 영어 문장에 반드시 필요한 것은 아닙니다. 동사에 따라 뒤 자리가 달라지는 모습은 뒤에서 하나씩 봅니다.',
+      '어떤 동사는 목적어가 꼭 필요하고, 어떤 동사는 목적어 없이도 뜻이 완성됩니다. 동사에 따라 뒤 자리가 달라지는 모습은 뒤에서 하나씩 봅니다.',
     ],
   ),
 ];

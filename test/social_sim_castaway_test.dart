@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:io';
 import 'dart:ui' as ui;
 
@@ -9,6 +10,8 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:morpheusmath/core/constants/admin_config.dart';
 import 'package:morpheusmath/core/constants/storage_keys.dart';
 import 'package:morpheusmath/core/services/quiz_sound_service.dart';
+import 'package:morpheusmath/features/castaway_sim/castaway_sim_screen.dart';
+import 'package:morpheusmath/features/social/sim_room/castaway/castaway_bag_inventory.dart';
 import 'package:morpheusmath/features/social/sim_room/castaway/castaway_screen.dart';
 import 'package:morpheusmath/features/social/sim_room/castaway/castaway_salt_stage.dart';
 import 'package:morpheusmath/features/social/sim_room/castaway/castaway_speech_frame.dart';
@@ -44,6 +47,15 @@ void main() {
     );
     expect(parsed['bag']!.choices['B'], '엘리아에게 건넨다');
     expect(parsed['snatch']!.lines[4].speaker, '호롱이');
+    final cuts = parsed['snatch']!.lines
+        .map((line) => line.cutIn)
+        .whereType<String>();
+    expect(cuts, ['apple_offer', 'apple_snatch', 'apple_return']);
+    expect(
+      () =>
+          CastawayScript.parse(raw.replaceFirst('컷=apple_snatch', '컷=missing')),
+      throwsFormatException,
+    );
     final lines = parsed['beach']!.lines;
     expect(lines.first.speech, CastawaySpeech.dialogue);
     expect(lines.first.usesBubble, isFalse);
@@ -66,6 +78,54 @@ void main() {
     );
   });
 
+  testWidgets('가방 소품과 사과 컷은 320px 확대 글씨에서도 읽힌다', (t) async {
+    t.view.physicalSize = const Size(320, 560);
+    t.view.devicePixelRatio = 1;
+    addTearDown(t.view.resetPhysicalSize);
+    addTearDown(t.view.resetDevicePixelRatio);
+    await t.pumpWidget(
+      MaterialApp(
+        builder: (context, child) => MediaQuery(
+          data: MediaQuery.of(
+            context,
+          ).copyWith(textScaler: const TextScaler.linear(1.45)),
+          child: child!,
+        ),
+        home: const Scaffold(
+          body: SingleChildScrollView(
+            child: Column(
+              children: [
+                CastawayBagInventory(),
+                CastawaySpeechFrame(
+                  sceneId: 'snatch',
+                  line: CastawayLine(
+                    '묘사',
+                    '흰 날개가 지나간다.',
+                    CastawaySpeech.dialogue,
+                    'apple_snatch',
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+    await t.pumpAndSettle();
+    expect(find.text('작은 돋보기'), findsOneWidget);
+    expect(find.text('작은 금속 냄비'), findsOneWidget);
+    final cue = find.byKey(const ValueKey('castaway-cut-apple_snatch'));
+    expect(cue, findsOneWidget);
+    final frameImage = t.widget<Image>(
+      find.descendant(of: cue, matching: find.byType(Image)),
+    );
+    expect(
+      (frameImage.image as AssetImage).assetName,
+      endsWith('/cut-apple-snatch.webp'),
+    );
+    expect(t.takeException(), isNull);
+  });
+
   test('소금 대본은 별도 형식으로 읽고, 관찰의 필수 장면을 검사한다', () {
     final saltRaw = File(CastawayScreen.saltAsset).readAsStringSync();
     final salt = CastawayScript.parse(
@@ -73,6 +133,13 @@ void main() {
       requiredScenes: CastawayScript.saltChoiceKeys,
     );
     expect(salt['salt_predict']!.choices.length, 2);
+    expect(
+      salt['first_fish']!.lines
+          .where((line) => line.cutIn != null)
+          .single
+          .cutIn,
+      'wood_reaction',
+    );
     expect(salt['salt_crystals']!.lines.last.text, contains('처음부터'));
     expect(
       () => CastawayScript.parse(
@@ -266,7 +333,7 @@ void main() {
         );
         if (!developer) {
           expect(find.text('업데이트 중'), findsOneWidget);
-          expect(find.text('미리보기'), findsNothing);
+          expect(find.text('입장하기'), findsNothing);
           await t.tap(card);
           await t.pumpAndSettle();
           expect(find.byType(CastawayScreen), findsNothing);
@@ -298,7 +365,22 @@ void main() {
           }
         }
 
-        await press('미리보기');
+        // 2호는 3D 이동 HTML(assets/sim/castaway/index.html)을 띄우는 화면으로 들어간다.
+        await press('입장하기');
+        expect(find.byType(CastawaySimScreen), findsOneWidget);
+        expect(find.byType(CastawayScreen), findsNothing);
+        await t.tap(find.byKey(const ValueKey('castaway-sim-exit')));
+        await t.pumpAndSettle();
+        expect(find.byType(CastawaySimScreen), findsNothing);
+
+        // 기존 터치식 이야기 미리보기(CastawayScreen)는 따로 띄워 흐름을 확인한다.
+        final nav = t.state<NavigatorState>(find.byType(Navigator));
+        unawaited(
+          nav.push(
+            MaterialPageRoute<void>(builder: (_) => const CastawayScreen()),
+          ),
+        );
+        await t.pumpAndSettle();
         await press('눈을 떠본다');
         expect(
           find.byKey(const ValueKey('castaway-portrait-stage')),

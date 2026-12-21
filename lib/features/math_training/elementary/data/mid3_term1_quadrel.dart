@@ -50,7 +50,7 @@ final ElemTree _m3Qr1 = manuscriptTree(
   title: '이차함수의 그래프와 x축의 교점',
   codes: const ['9수02-22'],
   summary: '이차함수 y = ax^{2} + bx + c의 그래프가 x축과 만나는 점의 x좌표는 y = 0일 때의 x, 곧 이차방정식 ax^{2} + bx + c = 0의 실근이에요. '
-      '이 x좌표를 x절편이라고 해요. 거꾸로 x절편이 m, n이면 식을 y = a(x − m)(x − n)으로 놓을 수 있어요.',
+      '이 x좌표를 x절편이라고 해요. 거꾸로 서로 다른 두 x절편 m, n이 주어지면 y = a(x − m)(x − n)으로 놓고 x축 밖의 점을 대입해 a를 구해요.',
   legacy: const ['M-FN-21', 'M-QUAD-23', 'M-FN-26'],
   stages: [
     stage('중3-이차관계-01', 'compute', _c, 'x축과 만나는 점', 20, 'M3-QREL-01-C', (r, i) {

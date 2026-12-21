@@ -497,7 +497,7 @@ List<IqItem> _oddOnes() {
         iqG('lblock', 3, turns: 3),
       ],
       answer: 3,
-      explain: '네 도형은 같은 각만큼 돌아가지만, 마지막 도형만 색이 다르다.',
+      explain: '넷 중 하나만 나머지 셋과 색이 다르다.',
       complexity: iqComplexity(4, 12),
     ),
     _odd(
@@ -523,7 +523,7 @@ List<IqItem> _oddOnes() {
         iqG('lblock', 0, turns: 2),
       ],
       answer: 2,
-      explain: '세 도형은 색이 같고 일정하게 돌아가는데, 하나만 색과 각이 어긋난다.',
+      explain: '넷 중 하나만 나머지 셋과 색이 다르다.',
       complexity: iqComplexity(5, 14),
     ),
     _odd(
@@ -536,7 +536,7 @@ List<IqItem> _oddOnes() {
         iqG('arrow', 3, turns: 0),
       ],
       answer: 3,
-      explain: '세 도형은 색이 같고 일정하게 돌아가는데, 하나만 색과 각이 어긋난다.',
+      explain: '넷 중 하나만 나머지 셋과 색이 다르다.',
       complexity: iqComplexity(5, 16),
     ),
     _odd(
@@ -549,7 +549,7 @@ List<IqItem> _oddOnes() {
         iqG('triangle', 1, turns: 2),
       ],
       answer: 1,
-      explain: '세 도형은 색이 같고 일정하게 돌아가는데, 하나만 색과 각이 어긋난다.',
+      explain: '넷 중 하나만 나머지 셋과 색이 다르다.',
       complexity: iqComplexity(5, 18),
     ),
   ];
@@ -676,12 +676,12 @@ List<IqItem> _series() {
     1,
     1,
     [
-      iqG('circle', 0, turns: 0),
-      iqG('circle', 0, turns: 1),
-      iqG('circle', 0, turns: 2),
-      iqG('circle', 0, turns: 3),
+      iqG('arrow', 0, turns: 0),
+      iqG('arrow', 0, turns: 1),
+      iqG('arrow', 0, turns: 2),
+      iqG('arrow', 0, turns: 3),
     ],
-    iqG('circle', 0, turns: 0),
+    iqG('arrow', 0, turns: 0),
     '도형이 같은 각만큼 돌아가며 이어진다.',
     iqComplexity(1, 2),
   );
@@ -689,12 +689,12 @@ List<IqItem> _series() {
     1,
     2,
     [
-      iqG('square', 1, turns: 1),
-      iqG('square', 1, turns: 2),
-      iqG('square', 1, turns: 3),
-      iqG('square', 1, turns: 0),
+      iqG('lblock', 1, turns: 1),
+      iqG('lblock', 1, turns: 2),
+      iqG('lblock', 1, turns: 3),
+      iqG('lblock', 1, turns: 0),
     ],
-    iqG('square', 1, turns: 1),
+    iqG('lblock', 1, turns: 1),
     '도형이 같은 각만큼 돌아가며 이어진다.',
     iqComplexity(1, 4),
   );
@@ -719,9 +719,10 @@ List<IqItem> _series() {
       iqG('diamond', 1),
       iqG('diamond', 2),
       iqG('diamond', 3),
+      iqG('diamond', 0),
     ],
-    iqG('diamond', 0),
-    '색이 한 칸씩 바뀌며 이어진다.',
+    iqG('diamond', 1),
+    '처음 네 칸의 색 순서가 반복되어 여섯째 칸은 둘째 칸과 같은 색이다.',
     iqComplexity(2, 3),
   );
   add(
@@ -749,21 +750,28 @@ List<IqItem> _series() {
     3,
     1,
     [
-      iqG('square', 0, turns: 0),
-      iqG('square', 1, turns: 1),
-      iqG('square', 2, turns: 2),
-      iqG('square', 3, turns: 3),
+      iqG('lblock', 0, turns: 0),
+      iqG('lblock', 1, turns: 1),
+      iqG('lblock', 2, turns: 2),
+      iqG('lblock', 3, turns: 3),
+      iqG('lblock', 0, turns: 0),
     ],
-    iqG('square', 0, turns: 0),
-    '색과 방향이 함께 바뀐다.',
+    iqG('lblock', 1, turns: 1),
+    '처음 네 칸의 색 순서가 반복되고, 방향은 매번 시계 방향으로 90도 돈다.',
     iqComplexity(3, 6),
   );
   add(
     3,
     2,
-    [iqG('circle', 1), iqG('square', 1), iqG('triangle', 1), iqG('diamond', 1)],
-    iqG('circle', 1),
-    '모양이 순서대로 바뀐다.',
+    [
+      iqG('circle', 1),
+      iqG('square', 1),
+      iqG('triangle', 1),
+      iqG('diamond', 1),
+      iqG('circle', 1),
+    ],
+    iqG('square', 1),
+    '처음 네 칸의 모양 순서가 반복되어 여섯째 칸은 둘째 칸과 같은 모양이다.',
     iqComplexity(3, 9),
   );
   add(
@@ -774,22 +782,24 @@ List<IqItem> _series() {
       iqG('arrow', 1, turns: 1),
       iqG('arrow', 2, turns: 2),
       iqG('arrow', 3, turns: 3),
+      iqG('arrow', 0, turns: 0),
     ],
-    iqG('arrow', 0, turns: 0),
-    '색과 방향이 함께 바뀐다.',
+    iqG('arrow', 1, turns: 1),
+    '처음 네 칸의 색 순서가 반복되고, 방향은 매번 시계 방향으로 90도 돈다.',
     iqComplexity(3, 12),
   );
   add(
     4,
     1,
     [
-      iqG('circle', 0),
+      iqG('arrow', 0),
       iqG('triangle', 1, turns: 1),
-      iqG('circle', 2, turns: 2),
+      iqG('arrow', 2, turns: 2),
       iqG('triangle', 3, turns: 3),
+      iqG('arrow', 0),
     ],
-    iqG('circle', 0, turns: 0),
-    '모양·색·방향이 함께 바뀐다.',
+    iqG('triangle', 1, turns: 1),
+    '화살표와 세모가 번갈아 나오고, 처음 네 칸의 색 순서가 반복된다. 방향은 매번 시계 방향으로 90도 돈다.',
     iqComplexity(4, 10),
   );
   add(
@@ -800,22 +810,24 @@ List<IqItem> _series() {
       iqG('lblock', 1, turns: 1),
       iqG('lblock', 1, turns: 3),
       iqG('lblock', 1, turns: 2),
+      iqG('lblock', 1, turns: 2),
     ],
-    iqG('lblock', 1, turns: 2),
-    '돌아가는 각이 조금씩 커진다.',
+    iqG('lblock', 1, turns: 3),
+    '돌아가는 각도가 시계 방향으로 90도, 180도, 270도, 360도로 커진다. 450도 회전은 한 바퀴를 빼면 90도다.',
     iqComplexity(4, 14),
   );
   add(
     4,
     3,
     [
-      iqG('square', 0, turns: 0),
-      iqG('diamond', 1, turns: 3),
-      iqG('square', 2, turns: 2),
-      iqG('diamond', 3, turns: 1),
+      iqG('lblock', 0, turns: 0),
+      iqG('arrow', 1, turns: 3),
+      iqG('lblock', 2, turns: 2),
+      iqG('arrow', 3, turns: 1),
+      iqG('lblock', 0, turns: 0),
     ],
-    iqG('square', 0, turns: 0),
-    '모양·색·방향이 함께 바뀐다.',
+    iqG('arrow', 1, turns: 3),
+    '두 모양이 번갈아 나오고 처음 네 칸의 색 순서가 반복된다. 방향은 반시계로 90도씩 돈다.',
     iqComplexity(4, 16),
   );
   add(
@@ -826,9 +838,12 @@ List<IqItem> _series() {
       iqG('arrow', 2, turns: 1, mark: 1),
       iqG('triangle', 0, turns: 2),
       iqG('triangle', 2, turns: 3, mark: 1),
+      iqG('arrow', 0, turns: 0),
+      iqG('arrow', 2, turns: 1, mark: 1),
+      iqG('triangle', 0, turns: 2),
     ],
-    iqG('arrow', 0, turns: 0, mark: 0),
-    '여러 규칙이 겹치며 이어진다.',
+    iqG('triangle', 2, turns: 3, mark: 1),
+    '화살표 두 칸과 세모 두 칸이 돌아온다. 색과 점은 번갈아 나오고 방향은 시계 방향으로 90도씩 돈다.',
     iqComplexity(5, 14),
   );
   add(
@@ -839,22 +854,26 @@ List<IqItem> _series() {
       iqG('lblock', 3, turns: 3),
       iqG('arrow', 1, turns: 2, mark: 1),
       iqG('arrow', 3, turns: 1, mark: 1),
+      iqG('lblock', 1, turns: 0),
+      iqG('lblock', 3, turns: 3),
+      iqG('arrow', 1, turns: 2, mark: 1),
     ],
-    iqG('lblock', 1, turns: 0, mark: 0),
-    '여러 규칙이 겹치며 이어진다.',
+    iqG('arrow', 3, turns: 1, mark: 1),
+    'L자는 점 없이 두 칸, 화살표는 점과 함께 두 칸씩 나온다. 색은 번갈아 나오며 방향은 반시계로 90도씩 돈다.',
     iqComplexity(5, 17),
   );
   add(
     5,
     3,
     [
-      iqG('triangle', 2, turns: 1, mark: 0),
-      iqG('diamond', 0, turns: 2, mark: 1),
-      iqG('triangle', 2, turns: 3, mark: 0),
-      iqG('diamond', 0, turns: 0, mark: 1),
+      iqG('triangle', 2, turns: 1),
+      iqG('arrow', 0, turns: 2, mark: 1),
+      iqG('triangle', 2, turns: 3),
+      iqG('arrow', 0, turns: 0, mark: 1),
+      iqG('triangle', 2, turns: 1),
     ],
-    iqG('triangle', 2, turns: 1, mark: 0),
-    '여러 규칙이 겹치며 이어진다.',
+    iqG('arrow', 0, turns: 2, mark: 1),
+    '점 없는 세모와 점 있는 화살표가 번갈아 나오며, 방향은 시계 방향으로 90도씩 돈다.',
     iqComplexity(5, 19),
   );
   return items;
@@ -1269,8 +1288,8 @@ List<IqItem> _analogies() {
     1,
     iqG('circle', 0),
     iqG('square', 0),
-    iqG('triangle', 1),
-    iqG('diamond', 1),
+    iqG('circle', 1),
+    iqG('square', 1),
     '첫 쌍은 색은 같고 모양만 바뀐다. 같은 규칙으로 빈칸을 채운다.',
     iqComplexity(2, 4),
   );
@@ -1279,8 +1298,8 @@ List<IqItem> _analogies() {
     2,
     iqG('diamond', 2),
     iqG('triangle', 2),
-    iqG('square', 3),
-    iqG('circle', 3),
+    iqG('diamond', 3),
+    iqG('triangle', 3),
     '첫 쌍은 색은 같고 모양만 바뀐다. 같은 규칙으로 빈칸을 채운다.',
     iqComplexity(2, 7),
   );
@@ -1289,8 +1308,8 @@ List<IqItem> _analogies() {
     3,
     iqG('square', 1),
     iqG('circle', 1),
-    iqG('diamond', 0),
-    iqG('triangle', 0),
+    iqG('square', 0),
+    iqG('circle', 0),
     '첫 쌍은 색은 같고 모양만 바뀐다. 같은 규칙으로 빈칸을 채운다.',
     iqComplexity(2, 10),
   );
@@ -1318,30 +1337,30 @@ List<IqItem> _analogies() {
   add(
     3,
     3,
-    iqG('triangle', 1, turns: 0),
-    iqG('triangle', 1, turns: 0, mirrored: true),
-    iqG('arrow', 2, turns: 1),
-    iqG('arrow', 2, turns: 1, mirrored: true),
+    iqG('triangle', 1, turns: 1),
+    iqG('triangle', 1, turns: 1, mirrored: true),
+    iqG('arrow', 2, turns: 3),
+    iqG('arrow', 2, turns: 3, mirrored: true),
     '첫 쌍은 좌우가 뒤집힌다. 같은 규칙으로 빈칸을 채운다.',
     iqComplexity(3, 12),
   );
   add(
     4,
     1,
-    iqG('circle', 0),
-    iqG('square', 1),
     iqG('triangle', 0),
-    iqG('diamond', 1),
+    iqG('arrow', 1),
+    iqG('triangle', 0, turns: 1),
+    iqG('arrow', 1, turns: 1),
     '첫 쌍은 모양과 색이 함께 바뀐다. 같은 규칙으로 빈칸을 채운다.',
     iqComplexity(4, 8),
   );
   add(
     4,
     2,
-    iqG('diamond', 2),
-    iqG('circle', 3),
-    iqG('square', 2),
+    iqG('arrow', 2),
     iqG('triangle', 3),
+    iqG('arrow', 2, turns: 3),
+    iqG('triangle', 3, turns: 3),
     '첫 쌍은 모양과 색이 함께 바뀐다. 같은 규칙으로 빈칸을 채운다.',
     iqComplexity(4, 11),
   );
@@ -1360,9 +1379,9 @@ List<IqItem> _analogies() {
     1,
     iqG('arrow', 0, turns: 0),
     iqG('arrow', 1, turns: 1),
-    iqG('lblock', 2, turns: 0),
-    iqG('lblock', 3, turns: 1),
-    '첫 쌍은 색이 바뀌고 한 번 돌아간다. 같은 규칙으로 빈칸을 채운다.',
+    iqG('lblock', 0, turns: 0),
+    iqG('lblock', 1, turns: 1),
+    '첫 쌍은 같은 색으로 바뀌고 시계 방향으로 90도 돌아간다. 같은 규칙으로 빈칸을 채운다.',
     iqComplexity(5, 14),
   );
   add(
@@ -1370,19 +1389,19 @@ List<IqItem> _analogies() {
     2,
     iqG('lblock', 1, turns: 1),
     iqG('lblock', 3, turns: 2),
-    iqG('triangle', 0, turns: 0),
-    iqG('triangle', 2, turns: 1),
-    '첫 쌍은 색이 바뀌고 한 번 돌아간다. 같은 규칙으로 빈칸을 채운다.',
+    iqG('triangle', 1, turns: 0),
+    iqG('triangle', 3, turns: 1),
+    '첫 쌍은 같은 색으로 바뀌고 시계 방향으로 90도 돌아간다. 같은 규칙으로 빈칸을 채운다.',
     iqComplexity(5, 17),
   );
   add(
     5,
     3,
     iqG('arrow', 2, turns: 0),
-    iqG('arrow', 2, turns: 1, mirrored: true),
-    iqG('lblock', 0, turns: 2),
-    iqG('lblock', 0, turns: 3, mirrored: true),
-    '첫 쌍은 돌린 뒤 좌우를 뒤집는다. 같은 규칙으로 빈칸을 채운다.',
+    iqG('arrow', 1, turns: 3, mark: 1),
+    iqG('lblock', 2, turns: 2),
+    iqG('lblock', 1, turns: 1, mark: 1),
+    '왼쪽과 같이 색을 바꾸고 가운데 점을 추가한다. 방향은 반시계로 90도 돈다.',
     iqComplexity(5, 19),
   );
   return items;
@@ -1488,13 +1507,13 @@ List<IqItem> _matrices() {
     1,
     grid(
       (r, c) => iqG(
-        ['circle', 'square', 'triangle'][r],
+        ['arrow', 'lblock', 'triangle'][r],
         [0, 1, 2][c],
         turns: (r + c) % 4,
       ),
     ),
     8,
-    '모양과 색에 더해 칸마다 조금씩 돌아간다.',
+    '모양은 행, 색은 열이 정한다. 오른쪽이나 아래로 한 칸 갈 때 시계 방향으로 90도 돈다.',
     iqComplexity(3, 7),
   );
   add(
@@ -1512,13 +1531,13 @@ List<IqItem> _matrices() {
     3,
     grid(
       (r, c) => iqG(
-        ['square', 'triangle', 'diamond'][r],
+        ['lblock', 'triangle', 'arrow'][r],
         [1, 3, 0][c],
         turns: (r + c) % 4,
       ),
     ),
     8,
-    '모양과 색에 더해 칸마다 조금씩 돌아간다.',
+    '모양은 행, 색은 열이 정한다. 오른쪽이나 아래로 한 칸 갈 때 시계 방향으로 90도 돈다.',
     iqComplexity(3, 14),
   );
   add(
@@ -1526,12 +1545,13 @@ List<IqItem> _matrices() {
     1,
     grid(
       (r, c) => iqG(
-        ['circle', 'square'][c % 2],
-        r < 2 ? [0, 1, 2][(r + c) % 3] : ([0, 1, 2][c] + [1, 2, 0][c]) % 4,
+        ['arrow', 'triangle', 'lblock'][c],
+        [0, 1, 2][(r + c) % 3],
+        turns: r,
       ),
     ),
     8,
-    '셋째 줄의 색은 앞 줄의 규칙을 이어 더한 값이다.',
+    '같은 열의 모양은 같다. 아래 행은 색 순서를 왼쪽으로 한 칸 밀고 시계 방향으로 90도 돈다.',
     iqComplexity(4, 10),
   );
   add(
@@ -1539,13 +1559,13 @@ List<IqItem> _matrices() {
     2,
     grid(
       (r, c) => iqG(
-        ['triangle', 'diamond', 'circle'][(r + c) % 3],
+        ['triangle', 'lblock', 'arrow'][(r + c) % 3],
         [0, 2, 1][c],
         turns: r,
       ),
     ),
     8,
-    '모양은 한 칸씩 밀리고 색은 열을 따른다.',
+    '아래 행의 모양 순서는 왼쪽으로 한 칸 밀리고, 방향은 시계 방향으로 90도 돈다. 같은 열은 색이 같다.',
     iqComplexity(4, 14),
   );
   add(
@@ -1559,7 +1579,7 @@ List<IqItem> _matrices() {
       ),
     ),
     8,
-    '모양은 한 칸씩 밀리고 색은 열을 따른다.',
+    '아래 행의 모양 순서는 왼쪽으로 한 칸 밀리고, 방향은 시계 방향으로 90도 돈다. 같은 열은 색이 같다.',
     iqComplexity(4, 17),
   );
   add(
@@ -1567,28 +1587,28 @@ List<IqItem> _matrices() {
     1,
     grid(
       (r, c) => iqG(
-        ['circle', 'square', 'triangle'][(r + c) % 3],
-        ([0, 1, 2][r] + [0, 2, 1][c]) % 4,
+        ['arrow', 'lblock', 'triangle'][(r + c) % 3],
+        [0, 2, 1][(2 * r + c) % 3],
         turns: (r * 2 + c) % 4,
       ),
     ),
     8,
-    '모양·색·회전 규칙이 함께 적용된다.',
+    '아래 행은 모양을 왼쪽으로, 색을 오른쪽으로 한 칸 민다. 방향은 오른쪽으로 90도, 아래로 180도 돈다.',
     iqComplexity(5, 14),
   );
   add(
     5,
     2,
-    grid((r, c) {
-      if (r < 2) return iqG(['lblock', 'arrow'][r], [0, 1, 2][c], turns: c % 2);
-      return iqG(
-        ['arrow', 'lblock'][c % 2],
-        ([0, 1, 2][c] + 0) % 4,
-        turns: (c + 1) % 4,
-      );
-    }),
+    grid(
+      (r, c) => iqG(
+        ['lblock', 'arrow', 'triangle'][(2 * r + c) % 3],
+        [0, 1, 2][c],
+        turns: (r + c * 2) % 4,
+        mark: (r + c) % 2,
+      ),
+    ),
     8,
-    '셋째 줄은 첫째와 둘째 줄의 모양과 색을 섞는다.',
+    '아래 행은 모양 순서를 오른쪽으로 한 칸 민다. 색은 열마다 같고 방향은 오른쪽으로 180도, 아래로 90도 돌며 점은 번갈아 나온다.',
     iqComplexity(5, 17),
   );
   add(
@@ -1596,13 +1616,13 @@ List<IqItem> _matrices() {
     3,
     grid(
       (r, c) => iqG(
-        ['diamond', 'triangle', 'square'][(r + c) % 3],
-        ([3, 1, 2][r] + [2, 0, 1][c]) % 4,
+        ['lblock', 'triangle', 'arrow'][(r + c) % 3],
+        [2, 0, 1][(r + c) % 3],
         turns: (r + c * 2) % 4,
       ),
     ),
     8,
-    '모양·색·회전 규칙이 함께 적용된다.',
+    '아래 행은 모양과 색을 왼쪽으로 한 칸 민다. 방향은 오른쪽으로 180도, 아래로 시계 방향 90도 돈다.',
     iqComplexity(5, 19),
   );
   return items;

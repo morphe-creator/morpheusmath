@@ -3,6 +3,7 @@ import 'package:morpheusmath/core/constants/star_ledger_category.dart';
 import 'package:morpheusmath/core/learning_pass/learning_pass.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_figure.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_lesson.dart';
+import 'package:morpheusmath/features/math_training/elementary/domain/elem_speech.dart';
 import 'package:morpheusmath/features/science/domain/science_models.dart';
 import 'package:morpheusmath/features/worksheet_export/src/model/worksheet_model.dart';
 import 'package:morpheusmath/templates/practice_txt/practice_txt.dart';
@@ -53,7 +54,7 @@ WorksheetUnitSpec reviewedSocialWorksheet({
           ConceptDialogue([
             (
               beat.student ? DialogueSpeaker.student : DialogueSpeaker.horong,
-              beat.speech,
+              elemStripEmphasis(beat.speech),
             ),
           ]),
         if (beat.figure case ElemTableFigure(

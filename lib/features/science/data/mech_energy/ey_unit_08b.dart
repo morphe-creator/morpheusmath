@@ -527,7 +527,7 @@ const eyUnit08B = EyUnit(
       id: 'T-02',
       kind: EyItemKind.type,
       label: 'T-02',
-      stem: 'T-01에서 추의 질량은? (중력 가속도 g=10 m/s^{2})',
+      stem: '그림과 같이 단면적 0.02 m^{2}인 피스톤 위에 추를 올려 두었더니 실린더 속 기체의 압력이 1.5×10^{5} Pa에서 정지하였다. 대기압은 1.0×10^{5} Pa이다. 피스톤의 무게와 마찰을 무시할 때 추의 질량은? (중력 가속도 g=10 m/s^{2})',
       choices: ['1000 kg', '100 kg', '10 kg', '300 kg', '1.0×10^{4} kg'],
       correctIndex: 1,
       solution: 'm=\\frac{w}{g}=\\frac{1000}{10}=100 kg이다.',

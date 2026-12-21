@@ -311,6 +311,14 @@ class _ShopScreenState extends ConsumerState<ShopScreen> {
       _busyMessage = l10n.googleSignInLoading;
     });
     final result = await ref.read(shopServiceProvider).signInWithGoogle();
+    if (result.success) {
+      // 직접 로그인한 기기이므로 이 설치를 계정의 활성 기기로 선점한다.
+      try {
+        await ref.read(cloudSyncServiceProvider).onSignedIn(claimDevice: true);
+      } catch (e, st) {
+        debugPrint('ShopScreen.signIn onSignedIn: $e\n$st');
+      }
+    }
     await _refreshGamification();
     if (!mounted) return;
     setState(() {

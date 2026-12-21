@@ -45,7 +45,7 @@ final g4Unit1Magnet = ElemScienceUnit(
     ElemScienceStep(
       id: 'g4-magnet-s4',
       title: '나침반',
-      lines: const ['물에 띄운 자석은 늘 같은 쪽을 가리켜요.', 'N극은 북쪽, S극은 남쪽을 가리켜요.', '나침반 바늘도 작은 자석이에요.'],
+      lines: const ['다른 자석과 철 물체를 멀리 두고 자석을 물에 띄워요.', '자유롭게 돌다 멈추면 N극은 대체로 북쪽을 가리켜요.', '나침반 바늘도 작은 자석이에요.'],
       point: '나침반으로 방향을 알 수 있어요.',
       art: art(ElemSciBg.park, [st('🧭', 0.45, 0.55, 0.26), st('🌲', 0.8, 0.5, 0.22)]),
     ),
@@ -172,7 +172,7 @@ final g4Unit2Water = ElemScienceUnit(
     ElemScienceStep(
       id: 'g4-water-s4',
       title: '보글보글 끓음',
-      lines: const ['냄비 물을 데우면 보글보글 끓어요.', '물속에서도 수증기가 생겨 거품이 나요.', '끓음은 증발보다 훨씬 빨라요.'],
+      lines: const ['냄비 물을 데우면 보글보글 끓어요.', '증발은 물 표면에서 일어나요.', '끓을 때는 물속에서도 수증기 거품이 생겨 올라와요.'],
       point: '끓음은 물 안과 표면 모두에서 일어나요.',
       art: art(ElemSciBg.kitchen, [st('🍲', 0.5, 0.6, 0.26), st('♨️', 0.5, 0.3, 0.14)]),
     ),

@@ -1,3 +1,4 @@
+import '../data/korean_vocabulary_usage.dart';
 import 'package:flutter/material.dart';
 import 'package:morpheusmath/features/korean/data/korean_vocabulary_sense_lessons.dart';
 
@@ -47,24 +48,27 @@ class KoreanVocabularySenseBlock extends StatelessWidget {
               height: 1.45,
             ),
           ),
-          SizedBox(height: compact ? 8 : 12),
-          Text(
-            '예문',
-            style: TextStyle(
-              color: titleColor,
-              fontWeight: FontWeight.w800,
-              fontSize: titleSize,
+          if (KoreanVocabularyUsage.visible(lessons[index].example)
+              case final example?) ...[
+            SizedBox(height: compact ? 8 : 12),
+            Text(
+              '예문',
+              style: TextStyle(
+                color: titleColor,
+                fontWeight: FontWeight.w800,
+                fontSize: titleSize,
+              ),
             ),
-          ),
-          const SizedBox(height: 6),
-          Text(
-            lessons[index].example,
-            style: TextStyle(
-              color: bodyColor,
-              fontSize: bodySize,
-              height: 1.45,
+            const SizedBox(height: 6),
+            Text(
+              example,
+              style: TextStyle(
+                color: bodyColor,
+                fontSize: bodySize,
+                height: 1.45,
+              ),
             ),
-          ),
+          ],
           if ((lessons[index].synonym ?? '').trim().isNotEmpty) ...[
             SizedBox(height: compact ? 8 : 12),
             Text(

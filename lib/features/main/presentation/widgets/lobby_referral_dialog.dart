@@ -12,6 +12,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'package:morpheusmath/features/horong_orb/data/horong_orb_wallet.dart';
 import 'package:morpheusmath/features/horong_orb/data/starlight_shard_wallet.dart';
 import 'package:morpheusmath/features/social/data/cloud_sync_service.dart';
+import 'lobby_button_style.dart';
 
 class LobbyReferralDialog extends ConsumerStatefulWidget {
   const LobbyReferralDialog({super.key});
@@ -153,7 +154,7 @@ class _LobbyReferralDialogState extends ConsumerState<LobbyReferralDialog> {
           backgroundColor: _paper,
           surfaceTintColor: Colors.transparent,
           scrollable: true,
-          title: const Text('이 코드로 등록할까요?'),
+          title: _heading('이 코드로 등록할까요?'),
           content: const Text('계정마다 한 번만 등록할 수 있어요. 등록하면 이 코드의 주인에게 보상이 가요.'),
           actions: [
             TextButton(
@@ -270,35 +271,97 @@ class _LobbyReferralDialogState extends ConsumerState<LobbyReferralDialog> {
     }
   }
 
-  static const _paper = Color(0xFFFFFBF6);
-  static const _ink = Color(0xFF222D43);
-  static const _muted = Color(0xFF475569);
-  static const _primary = Color(0xFF17478A);
-  static const _tint = Color(0xFFE9F2FF);
+  static const _paper = Color(0xFFFFFAEF);
+  static const _ink = Color(0xFF302215);
+  static const _muted = Color(0xFF614B36);
+  static const _primary = Color(0xFF503522);
+  static const _tint = LobbyChromeStyle.label;
+  static const _edge = Color(0xFF8C6846);
+  static const _disabledSurface = Color(0xFFEADDC8);
+  static const _disabledInk = Color(0xFF645441);
+
+  static Widget _heading(String title) => Row(
+    children: [
+      const DecoratedBox(
+        decoration: BoxDecoration(
+          color: _primary,
+          borderRadius: LobbyChromeStyle.radius,
+        ),
+        child: Padding(
+          padding: EdgeInsets.all(8),
+          child: Icon(
+            Icons.card_giftcard_rounded,
+            size: 20,
+            color: LobbyChromeStyle.icon,
+          ),
+        ),
+      ),
+      const SizedBox(width: 10),
+      Flexible(
+        child: Text(
+          title,
+          style: const TextStyle(color: _ink, fontWeight: FontWeight.w800),
+        ),
+      ),
+    ],
+  );
   static const _error = Color(0xFF8E251C);
 
   static ThemeData _dialogTheme(BuildContext context) {
     final base = Theme.of(context);
     return base.copyWith(
+      brightness: Brightness.light,
       colorScheme: const ColorScheme.light(
         primary: _primary,
-        onPrimary: Colors.white,
+        onPrimary: LobbyChromeStyle.label,
         surface: _paper,
         onSurface: _ink,
         onSurfaceVariant: _muted,
-        outline: Color(0xFF687991),
+        outline: _edge,
         error: _error,
+      ),
+      dialogTheme: const DialogThemeData(
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.all(Radius.circular(16)),
+          side: BorderSide(color: LobbyChromeStyle.border, width: 1.4),
+        ),
+        titleTextStyle: TextStyle(
+          color: _ink,
+          fontSize: 20,
+          fontWeight: FontWeight.w800,
+        ),
+        contentTextStyle: TextStyle(color: _ink, fontSize: 14, height: 1.35),
+      ),
+      inputDecorationTheme: const InputDecorationTheme(
+        filled: true,
+        fillColor: _paper,
+        labelStyle: TextStyle(color: _muted),
+        floatingLabelStyle: TextStyle(color: _primary),
+        counterStyle: TextStyle(color: _muted),
+        enabledBorder: OutlineInputBorder(borderSide: BorderSide(color: _edge)),
+        focusedBorder: OutlineInputBorder(
+          borderSide: BorderSide(color: _primary, width: 2),
+        ),
+        disabledBorder: OutlineInputBorder(
+          borderSide: BorderSide(color: _edge),
+        ),
       ),
       filledButtonTheme: FilledButtonThemeData(
         style: FilledButton.styleFrom(
           backgroundColor: _primary,
-          foregroundColor: Colors.white,
+          foregroundColor: LobbyChromeStyle.label,
+          disabledForegroundColor: _disabledInk,
+          disabledBackgroundColor: _disabledSurface,
+          shape: const RoundedRectangleBorder(
+            borderRadius: LobbyChromeStyle.radius,
+          ),
           minimumSize: const Size(64, 48),
         ),
       ),
       textButtonTheme: TextButtonThemeData(
         style: TextButton.styleFrom(
           foregroundColor: _primary,
+          disabledForegroundColor: _disabledInk,
           minimumSize: const Size(64, 48),
         ),
       ),
@@ -315,7 +378,7 @@ class _LobbyReferralDialogState extends ConsumerState<LobbyReferralDialog> {
         surfaceTintColor: Colors.transparent,
         insetPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 16),
         scrollable: true,
-        title: const Text('추천인 코드', style: TextStyle(color: _ink)),
+        title: _heading('추천인 코드'),
         content: SizedBox(
           width: 370,
           child: Column(
@@ -327,7 +390,8 @@ class _LobbyReferralDialogState extends ConsumerState<LobbyReferralDialog> {
                 padding: const EdgeInsets.all(12),
                 decoration: BoxDecoration(
                   color: _tint,
-                  borderRadius: BorderRadius.circular(12),
+                  borderRadius: LobbyChromeStyle.radius,
+                  border: Border.all(color: LobbyChromeStyle.border),
                 ),
                 child: const Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
@@ -363,7 +427,11 @@ class _LobbyReferralDialogState extends ConsumerState<LobbyReferralDialog> {
                     Expanded(
                       child: SelectableText(
                         code,
-                        style: const TextStyle(color: _ink),
+                        style: const TextStyle(
+                          color: _ink,
+                          fontWeight: FontWeight.w800,
+                          letterSpacing: 1.3,
+                        ),
                       ),
                     ),
                     IconButton(
@@ -393,7 +461,10 @@ class _LobbyReferralDialogState extends ConsumerState<LobbyReferralDialog> {
                     maxLength: 6,
                     autocorrect: false,
                     textCapitalization: TextCapitalization.characters,
-                    style: const TextStyle(color: _ink),
+                    style: TextStyle(
+                      color: _busy ? _disabledInk : _ink,
+                      fontWeight: FontWeight.w700,
+                    ),
                     decoration: const InputDecoration(
                       labelText: '친구의 6자리 아이디 코드',
                       border: OutlineInputBorder(),

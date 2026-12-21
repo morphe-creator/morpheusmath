@@ -164,7 +164,7 @@ void main() {
       entries.every(
         (entry) =>
             entry.exampleSentence.isNotEmpty &&
-            entry.exampleSentence.contains(entry.word),
+            _containsHeadword(entry.exampleSentence, entry.word),
       ),
       isTrue,
     );
@@ -483,7 +483,9 @@ void main() {
         .toList();
     expect(elementary.length, 1111);
     expect(
-      elementary.map((entry) => '${entry.word}|${entry.homonymNumber}').toList(),
+      elementary
+          .map((entry) => '${entry.word}|${entry.homonymNumber}')
+          .toList(),
       expectedKeys,
     );
     expect(elementary[1099].word, '화제');
@@ -610,7 +612,7 @@ void main() {
         expect(lesson.gloss.trim(), isNotEmpty, reason: entry.word);
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
@@ -1623,7 +1625,7 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
@@ -1713,7 +1715,7 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
@@ -1803,7 +1805,7 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
@@ -1894,7 +1896,7 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
@@ -1985,7 +1987,7 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
@@ -2076,7 +2078,7 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
@@ -2165,7 +2167,7 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
@@ -2253,7 +2255,7 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
@@ -2342,7 +2344,7 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
@@ -2434,7 +2436,7 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
@@ -2526,7 +2528,7 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
@@ -2616,7 +2618,7 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
@@ -2706,7 +2708,7 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
@@ -2794,7 +2796,7 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
@@ -2893,7 +2895,7 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
@@ -2997,7 +2999,7 @@ void main() {
           );
           expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
           expect(
-            lesson.example.contains(entry.word),
+            _containsHeadword(lesson.example, entry.word),
             isTrue,
             reason: '${entry.word} ${lesson.example}',
           );
@@ -3100,7 +3102,7 @@ void main() {
           );
           expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
           expect(
-            lesson.example.contains(entry.word),
+            _containsHeadword(lesson.example, entry.word),
             isTrue,
             reason: '${entry.word} ${lesson.example}',
           );
@@ -3207,7 +3209,7 @@ void main() {
           );
           expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
           expect(
-            lesson.example.contains(entry.word),
+            _containsHeadword(lesson.example, entry.word),
             isTrue,
             reason: '${entry.word} ${lesson.example}',
           );
@@ -3313,7 +3315,7 @@ void main() {
           );
           expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
           expect(
-            lesson.example.contains(entry.word),
+            _containsHeadword(lesson.example, entry.word),
             isTrue,
             reason: '${entry.word} ${lesson.example}',
           );
@@ -3420,7 +3422,7 @@ void main() {
           );
           expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
           expect(
-            lesson.example.contains(entry.word),
+            _containsHeadword(lesson.example, entry.word),
             isTrue,
             reason: '${entry.word} ${lesson.example}',
           );
@@ -3519,7 +3521,7 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
@@ -3609,7 +3611,7 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
@@ -3699,7 +3701,7 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
@@ -3792,7 +3794,7 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
@@ -3889,7 +3891,7 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
@@ -3982,7 +3984,7 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
@@ -4077,7 +4079,7 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
@@ -4175,7 +4177,7 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
@@ -4268,7 +4270,7 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
@@ -4372,7 +4374,7 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
@@ -4470,7 +4472,7 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
@@ -4571,7 +4573,7 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
@@ -4683,7 +4685,7 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
@@ -4704,7 +4706,11 @@ void main() {
           isFalse,
           reason: lesson.example,
         );
-        expect(RegExp(r'\d').hasMatch(lesson.gloss), isFalse, reason: lesson.gloss);
+        expect(
+          RegExp(r'\d').hasMatch(lesson.gloss),
+          isFalse,
+          reason: lesson.gloss,
+        );
         expect(
           RegExp(r'\d').hasMatch(lesson.example),
           isFalse,
@@ -4716,9 +4722,21 @@ void main() {
         expect(lesson.gloss.contains('사동사'), isFalse, reason: lesson.gloss);
         expect(lesson.gloss.contains('준말'), isFalse, reason: lesson.gloss);
         if (lesson.synonym != null) {
-          expect(RegExp(r'\d').hasMatch(lesson.synonym!), isFalse, reason: lesson.synonym);
-          expect(lesson.synonym!.contains('아니라'), isFalse, reason: lesson.synonym);
-          expect(broken.hasMatch(lesson.synonym!), isFalse, reason: lesson.synonym);
+          expect(
+            RegExp(r'\d').hasMatch(lesson.synonym!),
+            isFalse,
+            reason: lesson.synonym,
+          );
+          expect(
+            lesson.synonym!.contains('아니라'),
+            isFalse,
+            reason: lesson.synonym,
+          );
+          expect(
+            broken.hasMatch(lesson.synonym!),
+            isFalse,
+            reason: lesson.synonym,
+          );
         }
         expect(
           lesson.aside == null || !RegExp(r'\d').hasMatch(lesson.aside!),
@@ -4832,7 +4850,7 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
@@ -4853,7 +4871,11 @@ void main() {
           isFalse,
           reason: lesson.example,
         );
-        expect(RegExp(r'\d').hasMatch(lesson.gloss), isFalse, reason: lesson.gloss);
+        expect(
+          RegExp(r'\d').hasMatch(lesson.gloss),
+          isFalse,
+          reason: lesson.gloss,
+        );
         expect(
           RegExp(r'\d').hasMatch(lesson.example),
           isFalse,
@@ -4865,9 +4887,21 @@ void main() {
         expect(lesson.gloss.contains('사동사'), isFalse, reason: lesson.gloss);
         expect(lesson.gloss.contains('준말'), isFalse, reason: lesson.gloss);
         if (lesson.synonym != null) {
-          expect(RegExp(r'\d').hasMatch(lesson.synonym!), isFalse, reason: lesson.synonym);
-          expect(lesson.synonym!.contains('아니라'), isFalse, reason: lesson.synonym);
-          expect(broken.hasMatch(lesson.synonym!), isFalse, reason: lesson.synonym);
+          expect(
+            RegExp(r'\d').hasMatch(lesson.synonym!),
+            isFalse,
+            reason: lesson.synonym,
+          );
+          expect(
+            lesson.synonym!.contains('아니라'),
+            isFalse,
+            reason: lesson.synonym,
+          );
+          expect(
+            broken.hasMatch(lesson.synonym!),
+            isFalse,
+            reason: lesson.synonym,
+          );
         }
         expect(
           lesson.aside == null || !RegExp(r'\d').hasMatch(lesson.aside!),
@@ -4994,7 +5028,7 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
@@ -5015,7 +5049,11 @@ void main() {
           isFalse,
           reason: lesson.example,
         );
-        expect(RegExp(r'\d').hasMatch(lesson.gloss), isFalse, reason: lesson.gloss);
+        expect(
+          RegExp(r'\d').hasMatch(lesson.gloss),
+          isFalse,
+          reason: lesson.gloss,
+        );
         expect(
           RegExp(r'\d').hasMatch(lesson.example),
           isFalse,
@@ -5027,9 +5065,21 @@ void main() {
         expect(lesson.gloss.contains('사동사'), isFalse, reason: lesson.gloss);
         expect(lesson.gloss.contains('준말'), isFalse, reason: lesson.gloss);
         if (lesson.synonym != null) {
-          expect(RegExp(r'\d').hasMatch(lesson.synonym!), isFalse, reason: lesson.synonym);
-          expect(lesson.synonym!.contains('아니라'), isFalse, reason: lesson.synonym);
-          expect(broken.hasMatch(lesson.synonym!), isFalse, reason: lesson.synonym);
+          expect(
+            RegExp(r'\d').hasMatch(lesson.synonym!),
+            isFalse,
+            reason: lesson.synonym,
+          );
+          expect(
+            lesson.synonym!.contains('아니라'),
+            isFalse,
+            reason: lesson.synonym,
+          );
+          expect(
+            broken.hasMatch(lesson.synonym!),
+            isFalse,
+            reason: lesson.synonym,
+          );
         }
         expect(
           lesson.aside == null || !RegExp(r'\d').hasMatch(lesson.aside!),
@@ -5162,7 +5212,7 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
@@ -5183,7 +5233,11 @@ void main() {
           isFalse,
           reason: lesson.example,
         );
-        expect(RegExp(r'\d').hasMatch(lesson.gloss), isFalse, reason: lesson.gloss);
+        expect(
+          RegExp(r'\d').hasMatch(lesson.gloss),
+          isFalse,
+          reason: lesson.gloss,
+        );
         expect(
           RegExp(r'\d').hasMatch(lesson.example),
           isFalse,
@@ -5195,9 +5249,21 @@ void main() {
         expect(lesson.gloss.contains('사동사'), isFalse, reason: lesson.gloss);
         expect(lesson.gloss.contains('준말'), isFalse, reason: lesson.gloss);
         if (lesson.synonym != null) {
-          expect(RegExp(r'\d').hasMatch(lesson.synonym!), isFalse, reason: lesson.synonym);
-          expect(lesson.synonym!.contains('아니라'), isFalse, reason: lesson.synonym);
-          expect(broken.hasMatch(lesson.synonym!), isFalse, reason: lesson.synonym);
+          expect(
+            RegExp(r'\d').hasMatch(lesson.synonym!),
+            isFalse,
+            reason: lesson.synonym,
+          );
+          expect(
+            lesson.synonym!.contains('아니라'),
+            isFalse,
+            reason: lesson.synonym,
+          );
+          expect(
+            broken.hasMatch(lesson.synonym!),
+            isFalse,
+            reason: lesson.synonym,
+          );
         }
         expect(
           lesson.aside == null || !RegExp(r'\d').hasMatch(lesson.aside!),
@@ -5313,12 +5379,20 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
-        expect(broken.hasMatch(lesson.example), isFalse, reason: lesson.example);
-        expect(glossBroken.hasMatch(lesson.gloss), isFalse, reason: lesson.gloss);
+        expect(
+          broken.hasMatch(lesson.example),
+          isFalse,
+          reason: lesson.example,
+        );
+        expect(
+          glossBroken.hasMatch(lesson.gloss),
+          isFalse,
+          reason: lesson.gloss,
+        );
         expect(
           lesson.example.endsWith('함.') ||
               lesson.example.endsWith('음.') ||
@@ -5326,17 +5400,37 @@ void main() {
           isFalse,
           reason: lesson.example,
         );
-        expect(RegExp(r'\d').hasMatch(lesson.gloss), isFalse, reason: lesson.gloss);
-        expect(RegExp(r'\d').hasMatch(lesson.example), isFalse, reason: lesson.example);
+        expect(
+          RegExp(r'\d').hasMatch(lesson.gloss),
+          isFalse,
+          reason: lesson.gloss,
+        );
+        expect(
+          RegExp(r'\d').hasMatch(lesson.example),
+          isFalse,
+          reason: lesson.example,
+        );
         expect(lesson.gloss.contains('아니라'), isFalse, reason: lesson.gloss);
         expect(lesson.example.contains('아니라'), isFalse, reason: lesson.example);
         expect(lesson.gloss.contains('피동사'), isFalse, reason: lesson.gloss);
         expect(lesson.gloss.contains('사동사'), isFalse, reason: lesson.gloss);
         expect(lesson.gloss.contains('준말'), isFalse, reason: lesson.gloss);
         if (lesson.synonym != null) {
-          expect(RegExp(r'\d').hasMatch(lesson.synonym!), isFalse, reason: lesson.synonym);
-          expect(lesson.synonym!.contains('아니라'), isFalse, reason: lesson.synonym);
-          expect(broken.hasMatch(lesson.synonym!), isFalse, reason: lesson.synonym);
+          expect(
+            RegExp(r'\d').hasMatch(lesson.synonym!),
+            isFalse,
+            reason: lesson.synonym,
+          );
+          expect(
+            lesson.synonym!.contains('아니라'),
+            isFalse,
+            reason: lesson.synonym,
+          );
+          expect(
+            broken.hasMatch(lesson.synonym!),
+            isFalse,
+            reason: lesson.synonym,
+          );
         }
         expect(
           lesson.aside == null || !RegExp(r'\d').hasMatch(lesson.aside!),
@@ -5457,12 +5551,20 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
-        expect(broken.hasMatch(lesson.example), isFalse, reason: lesson.example);
-        expect(glossBroken.hasMatch(lesson.gloss), isFalse, reason: lesson.gloss);
+        expect(
+          broken.hasMatch(lesson.example),
+          isFalse,
+          reason: lesson.example,
+        );
+        expect(
+          glossBroken.hasMatch(lesson.gloss),
+          isFalse,
+          reason: lesson.gloss,
+        );
         expect(
           lesson.example.endsWith('함.') ||
               lesson.example.endsWith('음.') ||
@@ -5470,17 +5572,37 @@ void main() {
           isFalse,
           reason: lesson.example,
         );
-        expect(RegExp(r'\d').hasMatch(lesson.gloss), isFalse, reason: lesson.gloss);
-        expect(RegExp(r'\d').hasMatch(lesson.example), isFalse, reason: lesson.example);
+        expect(
+          RegExp(r'\d').hasMatch(lesson.gloss),
+          isFalse,
+          reason: lesson.gloss,
+        );
+        expect(
+          RegExp(r'\d').hasMatch(lesson.example),
+          isFalse,
+          reason: lesson.example,
+        );
         expect(lesson.gloss.contains('아니라'), isFalse, reason: lesson.gloss);
         expect(lesson.example.contains('아니라'), isFalse, reason: lesson.example);
         expect(lesson.gloss.contains('피동사'), isFalse, reason: lesson.gloss);
         expect(lesson.gloss.contains('사동사'), isFalse, reason: lesson.gloss);
         expect(lesson.gloss.contains('준말'), isFalse, reason: lesson.gloss);
         if (lesson.synonym != null) {
-          expect(RegExp(r'\d').hasMatch(lesson.synonym!), isFalse, reason: lesson.synonym);
-          expect(lesson.synonym!.contains('아니라'), isFalse, reason: lesson.synonym);
-          expect(broken.hasMatch(lesson.synonym!), isFalse, reason: lesson.synonym);
+          expect(
+            RegExp(r'\d').hasMatch(lesson.synonym!),
+            isFalse,
+            reason: lesson.synonym,
+          );
+          expect(
+            lesson.synonym!.contains('아니라'),
+            isFalse,
+            reason: lesson.synonym,
+          );
+          expect(
+            broken.hasMatch(lesson.synonym!),
+            isFalse,
+            reason: lesson.synonym,
+          );
         }
         expect(
           lesson.aside == null || !RegExp(r'\d').hasMatch(lesson.aside!),
@@ -5597,12 +5719,20 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
-        expect(broken.hasMatch(lesson.example), isFalse, reason: lesson.example);
-        expect(glossBroken.hasMatch(lesson.gloss), isFalse, reason: lesson.gloss);
+        expect(
+          broken.hasMatch(lesson.example),
+          isFalse,
+          reason: lesson.example,
+        );
+        expect(
+          glossBroken.hasMatch(lesson.gloss),
+          isFalse,
+          reason: lesson.gloss,
+        );
         expect(
           lesson.example.endsWith('함.') ||
               lesson.example.endsWith('음.') ||
@@ -5610,17 +5740,37 @@ void main() {
           isFalse,
           reason: lesson.example,
         );
-        expect(RegExp(r'\d').hasMatch(lesson.gloss), isFalse, reason: lesson.gloss);
-        expect(RegExp(r'\d').hasMatch(lesson.example), isFalse, reason: lesson.example);
+        expect(
+          RegExp(r'\d').hasMatch(lesson.gloss),
+          isFalse,
+          reason: lesson.gloss,
+        );
+        expect(
+          RegExp(r'\d').hasMatch(lesson.example),
+          isFalse,
+          reason: lesson.example,
+        );
         expect(lesson.gloss.contains('아니라'), isFalse, reason: lesson.gloss);
         expect(lesson.example.contains('아니라'), isFalse, reason: lesson.example);
         expect(lesson.gloss.contains('피동사'), isFalse, reason: lesson.gloss);
         expect(lesson.gloss.contains('사동사'), isFalse, reason: lesson.gloss);
         expect(lesson.gloss.contains('준말'), isFalse, reason: lesson.gloss);
         if (lesson.synonym != null) {
-          expect(RegExp(r'\d').hasMatch(lesson.synonym!), isFalse, reason: lesson.synonym);
-          expect(lesson.synonym!.contains('아니라'), isFalse, reason: lesson.synonym);
-          expect(broken.hasMatch(lesson.synonym!), isFalse, reason: lesson.synonym);
+          expect(
+            RegExp(r'\d').hasMatch(lesson.synonym!),
+            isFalse,
+            reason: lesson.synonym,
+          );
+          expect(
+            lesson.synonym!.contains('아니라'),
+            isFalse,
+            reason: lesson.synonym,
+          );
+          expect(
+            broken.hasMatch(lesson.synonym!),
+            isFalse,
+            reason: lesson.synonym,
+          );
         }
         expect(
           lesson.aside == null || !RegExp(r'\d').hasMatch(lesson.aside!),
@@ -5744,12 +5894,20 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
-        expect(broken.hasMatch(lesson.example), isFalse, reason: lesson.example);
-        expect(glossBroken.hasMatch(lesson.gloss), isFalse, reason: lesson.gloss);
+        expect(
+          broken.hasMatch(lesson.example),
+          isFalse,
+          reason: lesson.example,
+        );
+        expect(
+          glossBroken.hasMatch(lesson.gloss),
+          isFalse,
+          reason: lesson.gloss,
+        );
         expect(
           lesson.example.endsWith('함.') ||
               lesson.example.endsWith('음.') ||
@@ -5757,17 +5915,37 @@ void main() {
           isFalse,
           reason: lesson.example,
         );
-        expect(RegExp(r'\d').hasMatch(lesson.gloss), isFalse, reason: lesson.gloss);
-        expect(RegExp(r'\d').hasMatch(lesson.example), isFalse, reason: lesson.example);
+        expect(
+          RegExp(r'\d').hasMatch(lesson.gloss),
+          isFalse,
+          reason: lesson.gloss,
+        );
+        expect(
+          RegExp(r'\d').hasMatch(lesson.example),
+          isFalse,
+          reason: lesson.example,
+        );
         expect(lesson.gloss.contains('아니라'), isFalse, reason: lesson.gloss);
         expect(lesson.example.contains('아니라'), isFalse, reason: lesson.example);
         expect(lesson.gloss.contains('피동사'), isFalse, reason: lesson.gloss);
         expect(lesson.gloss.contains('사동사'), isFalse, reason: lesson.gloss);
         expect(lesson.gloss.contains('준말'), isFalse, reason: lesson.gloss);
         if (lesson.synonym != null) {
-          expect(RegExp(r'\d').hasMatch(lesson.synonym!), isFalse, reason: lesson.synonym);
-          expect(lesson.synonym!.contains('아니라'), isFalse, reason: lesson.synonym);
-          expect(broken.hasMatch(lesson.synonym!), isFalse, reason: lesson.synonym);
+          expect(
+            RegExp(r'\d').hasMatch(lesson.synonym!),
+            isFalse,
+            reason: lesson.synonym,
+          );
+          expect(
+            lesson.synonym!.contains('아니라'),
+            isFalse,
+            reason: lesson.synonym,
+          );
+          expect(
+            broken.hasMatch(lesson.synonym!),
+            isFalse,
+            reason: lesson.synonym,
+          );
         }
         expect(
           lesson.aside == null || !RegExp(r'\d').hasMatch(lesson.aside!),
@@ -5876,7 +6054,7 @@ void main() {
           );
           expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
           expect(
-            lesson.example.contains(entry.word),
+            _containsHeadword(lesson.example, entry.word),
             isTrue,
             reason: '${entry.word} ${lesson.example}',
           );
@@ -6004,7 +6182,7 @@ void main() {
           );
           expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
           expect(
-            lesson.example.contains(entry.word),
+            _containsHeadword(lesson.example, entry.word),
             isTrue,
             reason: '${entry.word} ${lesson.example}',
           );
@@ -6126,7 +6304,7 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
@@ -6262,7 +6440,7 @@ void main() {
           );
           expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
           expect(
-            lesson.example.contains(entry.word),
+            _containsHeadword(lesson.example, entry.word),
             isTrue,
             reason: '${entry.word} ${lesson.example}',
           );
@@ -6432,7 +6610,7 @@ void main() {
           );
           expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
           expect(
-            lesson.example.contains(entry.word),
+            _containsHeadword(lesson.example, entry.word),
             isTrue,
             reason: '${entry.word} ${lesson.example}',
           );
@@ -6616,7 +6794,7 @@ void main() {
           );
           expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
           expect(
-            lesson.example.contains(entry.word),
+            _containsHeadword(lesson.example, entry.word),
             isTrue,
             reason: '${entry.word} ${lesson.example}',
           );
@@ -6772,7 +6950,7 @@ void main() {
           );
           expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
           expect(
-            lesson.example.contains(entry.word),
+            _containsHeadword(lesson.example, entry.word),
             isTrue,
             reason: '${entry.word} ${lesson.example}',
           );
@@ -6926,7 +7104,7 @@ void main() {
           );
           expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
           expect(
-            lesson.example.contains(entry.word),
+            _containsHeadword(lesson.example, entry.word),
             isTrue,
             reason: '${entry.word} ${lesson.example}',
           );
@@ -7079,7 +7257,7 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
@@ -7239,7 +7417,7 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
@@ -7391,7 +7569,7 @@ void main() {
           );
           expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
           expect(
-            lesson.example.contains(entry.word),
+            _containsHeadword(lesson.example, entry.word),
             isTrue,
             reason: '${entry.word} ${lesson.example}',
           );
@@ -7551,7 +7729,7 @@ void main() {
           );
           expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
           expect(
-            lesson.example.contains(entry.word),
+            _containsHeadword(lesson.example, entry.word),
             isTrue,
             reason: '${entry.word} ${lesson.example}',
           );
@@ -7701,7 +7879,7 @@ void main() {
           );
           expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
           expect(
-            lesson.example.contains(entry.word),
+            _containsHeadword(lesson.example, entry.word),
             isTrue,
             reason: '${entry.word} ${lesson.example}',
           );
@@ -7886,7 +8064,7 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
@@ -8053,7 +8231,7 @@ void main() {
           );
           expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
           expect(
-            lesson.example.contains(entry.word),
+            _containsHeadword(lesson.example, entry.word),
             isTrue,
             reason: '${entry.word} ${lesson.example}',
           );
@@ -8244,7 +8422,7 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
@@ -8401,7 +8579,7 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
@@ -8549,7 +8727,7 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
@@ -8715,7 +8893,7 @@ void main() {
           );
           expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
           expect(
-            lesson.example.contains(entry.word),
+            _containsHeadword(lesson.example, entry.word),
             isTrue,
             reason: '${entry.word} ${lesson.example}',
           );
@@ -8874,7 +9052,7 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
@@ -9026,7 +9204,7 @@ void main() {
           );
           expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
           expect(
-            lesson.example.contains(entry.word),
+            _containsHeadword(lesson.example, entry.word),
             isTrue,
             reason: '${entry.word} ${lesson.example}',
           );
@@ -9186,7 +9364,7 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
@@ -9333,7 +9511,7 @@ void main() {
           );
           expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
           expect(
-            lesson.example.contains(entry.word),
+            _containsHeadword(lesson.example, entry.word),
             isTrue,
             reason: '${entry.word} ${lesson.example}',
           );
@@ -9491,7 +9669,7 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
@@ -9632,7 +9810,7 @@ void main() {
           );
           expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
           expect(
-            lesson.example.contains(entry.word),
+            _containsHeadword(lesson.example, entry.word),
             isTrue,
             reason: '${entry.word} ${lesson.example}',
           );
@@ -9792,7 +9970,7 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
@@ -9960,7 +10138,7 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
@@ -10131,7 +10309,7 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
@@ -10323,7 +10501,7 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
@@ -10486,38 +10664,45 @@ void main() {
     );
   });
 
-  test('grade trees cover every entry in ten-word initial units (tiny tail merged)', () async {
-    final entries = await KoreanVocabularyTrainingRepository.load();
+  test(
+    'grade trees cover every entry in ten-word initial units (tiny tail merged)',
+    () async {
+      final entries = await KoreanVocabularyTrainingRepository.load();
 
-    for (final band in KoreanVocabularyTrainingBand.values) {
-      final bandEntries = entries.where((entry) => entry.band == band).toList();
-      final units = KoreanVocabularyTrainingRepository.treeUnits(bandEntries);
-      expect(units, isNotEmpty, reason: band.title);
-      // 마지막 칸이 5개 미만이면 앞 칸에 합쳐지므로 한 칸은 최대 10 + 4개다.
-      expect(units.every((unit) => unit.entries.length <= 14), isTrue);
-      final initials = units.map((unit) => unit.initial).toSet();
-      for (final initial in initials) {
-        final ofInitial = units.where((unit) => unit.initial == initial).toList();
-        if (ofInitial.length > 1) {
-          expect(ofInitial.last.entries.length, greaterThanOrEqualTo(5));
+      for (final band in KoreanVocabularyTrainingBand.values) {
+        final bandEntries = entries
+            .where((entry) => entry.band == band)
+            .toList();
+        final units = KoreanVocabularyTrainingRepository.treeUnits(bandEntries);
+        expect(units, isNotEmpty, reason: band.title);
+        // 마지막 칸이 5개 미만이면 앞 칸에 합쳐지므로 한 칸은 최대 10 + 4개다.
+        expect(units.every((unit) => unit.entries.length <= 14), isTrue);
+        final initials = units.map((unit) => unit.initial).toSet();
+        for (final initial in initials) {
+          final ofInitial = units
+              .where((unit) => unit.initial == initial)
+              .toList();
+          if (ofInitial.length > 1) {
+            expect(ofInitial.last.entries.length, greaterThanOrEqualTo(5));
+          }
         }
-      }
-      expect(
-        units.every(
-          (unit) => unit.entries.every(
-            (entry) =>
-                KoreanVocabularyTrainingRepository.initialOf(entry.word) ==
-                unit.initial,
+        expect(
+          units.every(
+            (unit) => unit.entries.every(
+              (entry) =>
+                  KoreanVocabularyTrainingRepository.initialOf(entry.word) ==
+                  unit.initial,
+            ),
           ),
-        ),
-        isTrue,
-      );
-      expect(
-        units.expand((unit) => unit.entries).map((entry) => entry.id).toSet(),
-        bandEntries.map((entry) => entry.id).toSet(),
-      );
-    }
-  });
+          isTrue,
+        );
+        expect(
+          units.expand((unit) => unit.entries).map((entry) => entry.id).toSet(),
+          bandEntries.map((entry) => entry.id).toSet(),
+        );
+      }
+    },
+  );
 
   test('vocabulary units become homework stages', () async {
     expect(HomeworkSubject.koreanVocab.labelKo, '국어 어휘');
@@ -10612,12 +10797,20 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
-        expect(broken.hasMatch(lesson.example), isFalse, reason: lesson.example);
-        expect(glossBroken.hasMatch(lesson.gloss), isFalse, reason: lesson.gloss);
+        expect(
+          broken.hasMatch(lesson.example),
+          isFalse,
+          reason: lesson.example,
+        );
+        expect(
+          glossBroken.hasMatch(lesson.gloss),
+          isFalse,
+          reason: lesson.gloss,
+        );
         expect(
           lesson.example.endsWith('함.') ||
               lesson.example.endsWith('음.') ||
@@ -10625,17 +10818,37 @@ void main() {
           isFalse,
           reason: lesson.example,
         );
-        expect(RegExp(r'\d').hasMatch(lesson.gloss), isFalse, reason: lesson.gloss);
-        expect(RegExp(r'\d').hasMatch(lesson.example), isFalse, reason: lesson.example);
+        expect(
+          RegExp(r'\d').hasMatch(lesson.gloss),
+          isFalse,
+          reason: lesson.gloss,
+        );
+        expect(
+          RegExp(r'\d').hasMatch(lesson.example),
+          isFalse,
+          reason: lesson.example,
+        );
         expect(lesson.gloss.contains('아니라'), isFalse, reason: lesson.gloss);
         expect(lesson.example.contains('아니라'), isFalse, reason: lesson.example);
         expect(lesson.gloss.contains('피동사'), isFalse, reason: lesson.gloss);
         expect(lesson.gloss.contains('사동사'), isFalse, reason: lesson.gloss);
         expect(lesson.gloss.contains('준말'), isFalse, reason: lesson.gloss);
         if (lesson.synonym != null) {
-          expect(RegExp(r'\d').hasMatch(lesson.synonym!), isFalse, reason: lesson.synonym);
-          expect(lesson.synonym!.contains('아니라'), isFalse, reason: lesson.synonym);
-          expect(broken.hasMatch(lesson.synonym!), isFalse, reason: lesson.synonym);
+          expect(
+            RegExp(r'\d').hasMatch(lesson.synonym!),
+            isFalse,
+            reason: lesson.synonym,
+          );
+          expect(
+            lesson.synonym!.contains('아니라'),
+            isFalse,
+            reason: lesson.synonym,
+          );
+          expect(
+            broken.hasMatch(lesson.synonym!),
+            isFalse,
+            reason: lesson.synonym,
+          );
         }
         expect(
           lesson.aside == null || !RegExp(r'\d').hasMatch(lesson.aside!),
@@ -10706,149 +10919,186 @@ void main() {
     }
   });
 
-  test('high1 words from 개선하다 through 경망스럽다 have one example per sense', () async {
-    final entries = await KoreanVocabularyTrainingRepository.load();
-    final high =
-        entries
-            .where((entry) => entry.band == KoreanVocabularyTrainingBand.high1)
-            .toList()
-          ..sort((a, b) {
-            final word = a.word.compareTo(b.word);
-            if (word != 0) return word;
-            final number = a.homonymNumber.compareTo(b.homonymNumber);
-            return number != 0 ? number : a.id.compareTo(b.id);
-          });
-    expect(high, hasLength(5030));
-    final window = high.skip(200).take(200).toList();
-    final keys = window
-        .map((entry) => '${entry.word}|${entry.homonymNumber}')
-        .toList();
-    expect(window, hasLength(200));
-    expect(keys.first, '개선하다|3');
-    expect(keys.last, '경망스럽다|0');
-    expect(high[400].word, '경멸하다');
-    expect(high[400].homonymNumber, 0);
-    expect(KoreanVocabularySenseLessons.batchKeys[12134], '개선하다|3');
-    expect(KoreanVocabularySenseLessons.batchKeys.last, '날품|0');
-    expect(
-      KoreanVocabularySenseLessons.batchKeys.skip(12134).take(200).toList(),
-      keys,
-    );
-
-    final broken = RegExp(
-      r'[\[\]「」<>→*Å]|등재 예정|(?:[가-힣]\d{2})|\. |[一-龥\u3400-\u4DBF\uF900-\uFAFF]',
-    );
-    final glossBroken = RegExp(
-      r'[\[\]「」<>→*Å]|등재 예정|(?:[가-힣]\d{2})|[一-龥\u3400-\u4DBF\uF900-\uFAFF]',
-    );
-    var multi = 0;
-    for (final entry in window) {
-      expect(entry.senseLessons, isNotEmpty, reason: entry.word);
-      if (entry.senseLessons.length > 1) multi += 1;
-      expect(entry.exampleSentence, entry.senseLessons.first.example);
-      for (final lesson in entry.senseLessons) {
-        expect(lesson.gloss.trim(), isNotEmpty, reason: entry.word);
-        expect(
-          lesson.gloss.endsWith('니다.') || lesson.gloss.endsWith('합니다.'),
-          isTrue,
-          reason: lesson.gloss,
-        );
-        expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
-        expect(
-          lesson.example.contains(entry.word),
-          isTrue,
-          reason: '${entry.word} ${lesson.example}',
-        );
-        expect(broken.hasMatch(lesson.example), isFalse, reason: lesson.example);
-        expect(glossBroken.hasMatch(lesson.gloss), isFalse, reason: lesson.gloss);
-        expect(
-          lesson.example.endsWith('함.') ||
-              lesson.example.endsWith('음.') ||
-              lesson.example.endsWith('임.'),
-          isFalse,
-          reason: lesson.example,
-        );
-        expect(RegExp(r'\d').hasMatch(lesson.gloss), isFalse, reason: lesson.gloss);
-        expect(RegExp(r'\d').hasMatch(lesson.example), isFalse, reason: lesson.example);
-        expect(lesson.gloss.contains('아니라'), isFalse, reason: lesson.gloss);
-        expect(lesson.example.contains('아니라'), isFalse, reason: lesson.example);
-        expect(lesson.gloss.contains('피동사'), isFalse, reason: lesson.gloss);
-        expect(lesson.gloss.contains('사동사'), isFalse, reason: lesson.gloss);
-        expect(lesson.gloss.contains('준말'), isFalse, reason: lesson.gloss);
-        if (lesson.synonym != null) {
-          expect(RegExp(r'\d').hasMatch(lesson.synonym!), isFalse, reason: lesson.synonym);
-          expect(lesson.synonym!.contains('아니라'), isFalse, reason: lesson.synonym);
-          expect(broken.hasMatch(lesson.synonym!), isFalse, reason: lesson.synonym);
-        }
-        expect(
-          lesson.aside == null || !RegExp(r'\d').hasMatch(lesson.aside!),
-          isTrue,
-          reason: lesson.aside,
-        );
-        expect(
-          lesson.aside == null || !lesson.aside!.contains('아니라'),
-          isTrue,
-          reason: lesson.aside,
-        );
-      }
-      if (entry.senseLessons.length > 1) {
-        for (final lesson in entry.senseLessons.skip(1)) {
-          expect(lesson.aside, isNull, reason: entry.word);
-        }
-      }
-    }
-    expect(multi, 68);
-
-    KoreanVocabularyTrainingEntry pick(String word, int number) {
-      return window.firstWhere(
-        (entry) => entry.word == word && entry.homonymNumber == number,
+  test(
+    'high1 words from 개선하다 through 경망스럽다 have one example per sense',
+    () async {
+      final entries = await KoreanVocabularyTrainingRepository.load();
+      final high =
+          entries
+              .where(
+                (entry) => entry.band == KoreanVocabularyTrainingBand.high1,
+              )
+              .toList()
+            ..sort((a, b) {
+              final word = a.word.compareTo(b.word);
+              if (word != 0) return word;
+              final number = a.homonymNumber.compareTo(b.homonymNumber);
+              return number != 0 ? number : a.id.compareTo(b.id);
+            });
+      expect(high, hasLength(5030));
+      final window = high.skip(200).take(200).toList();
+      final keys = window
+          .map((entry) => '${entry.word}|${entry.homonymNumber}')
+          .toList();
+      expect(window, hasLength(200));
+      expect(keys.first, '개선하다|3');
+      expect(keys.last, '경망스럽다|0');
+      expect(high[400].word, '경멸하다');
+      expect(high[400].homonymNumber, 0);
+      expect(KoreanVocabularySenseLessons.batchKeys[12134], '개선하다|3');
+      expect(KoreanVocabularySenseLessons.batchKeys.last, '날품|0');
+      expect(
+        KoreanVocabularySenseLessons.batchKeys.skip(12134).take(200).toList(),
+        keys,
       );
-    }
 
-    expect(pick('걸다', 1).senseLessons, hasLength(5));
-    expect(pick('결속하다', 0).senseLessons, hasLength(5));
-    expect(pick('건들거리다', 0).senseLessons, hasLength(4));
-    expect(pick('겉돌다', 0).senseLessons, hasLength(4));
-    expect(pick('걸쭉하다', 0).senseLessons, hasLength(4));
-    expect(pick('개시하다', 3).senseLessons, hasLength(3));
-    expect(pick('개죽', 0).senseLessons, hasLength(3));
-    expect(pick('거침', 0).senseLessons, hasLength(3));
-    expect(pick('건사', 1).senseLessons, hasLength(3));
-    expect(pick('건실하다', 0).senseLessons, hasLength(3));
-    expect(pick('겉봉', 0).senseLessons, hasLength(3));
-    expect(pick('겉봉투', 0).senseLessons, hasLength(3));
-    expect(pick('격문', 2).senseLessons, hasLength(3));
-    for (final lesson in pick('겅둥겅둥', 0).senseLessons) {
-      expect(lesson.example, contains('‘겅둥겅둥’은'));
-    }
-    expect(pick('겅중', 0).exampleSentence, contains('‘겅중’은'));
-    expect(pick('건건이', 2).exampleSentence, isNot(contains('‘건건이’')));
-    expect(pick('건전히', 0).exampleSentence, isNot(contains('‘건전히’')));
-    expect(pick('게걸스레', 0).exampleSentence, isNot(contains('‘게걸스레’')));
-    expect(pick('결단코', 0).exampleSentence, isNot(contains('‘결단코’')));
-    expect(pick('겸손히', 0).exampleSentence, isNot(contains('‘겸손히’')));
-    expect(pick('거짓부렁', 0).senseLessons.first.synonym, '거짓말');
-    expect(pick('걸레짝', 0).senseLessons.first.synonym, '걸레');
-    expect(pick('검은자', 0).senseLessons.first.synonym, '검은자위');
-    expect(pick('경관', 6).senseLessons.first.synonym, '경찰 공무원');
-    expect(pick('개선하다', 3).senseLessons.first.aside, contains('더 좋게'));
-    expect(pick('개시하다', 3).senseLessons.first.aside, contains('시작'));
-    expect(pick('거식', 2).senseLessons.first.aside, contains('거식증'));
-    expect(pick('건강하다', 1).senseLessons.first.aside, contains('몸'));
-    expect(pick('건조', 1).senseLessons.first.aside, contains('물기'));
-    expect(pick('걷다', 1).senseLessons.first.aside, contains('발'));
-    expect(pick('검정', 3).senseLessons.first.aside, contains('검은'));
-    expect(pick('경관', 6).senseLessons.first.aside, contains('풍경'));
-    expect(pick('경륜', 2).senseLessons.first.aside, contains('자전거'));
-    expect(pick('객관성', 0).senseLessons.first.aside, isNull);
-    expect(
-      pick('객관성', 0).exampleSentence,
-      '보고서에는 감정보다 사실을 중심으로 객관성을 유지해야 한다.',
-    );
-    for (final lesson in pick('개선하다', 3).senseLessons) {
-      expect(lesson.example, contains('개선하다'));
-    }
-  });
+      final broken = RegExp(
+        r'[\[\]「」<>→*Å]|등재 예정|(?:[가-힣]\d{2})|\. |[一-龥\u3400-\u4DBF\uF900-\uFAFF]',
+      );
+      final glossBroken = RegExp(
+        r'[\[\]「」<>→*Å]|등재 예정|(?:[가-힣]\d{2})|[一-龥\u3400-\u4DBF\uF900-\uFAFF]',
+      );
+      var multi = 0;
+      for (final entry in window) {
+        expect(entry.senseLessons, isNotEmpty, reason: entry.word);
+        if (entry.senseLessons.length > 1) multi += 1;
+        expect(entry.exampleSentence, entry.senseLessons.first.example);
+        for (final lesson in entry.senseLessons) {
+          expect(lesson.gloss.trim(), isNotEmpty, reason: entry.word);
+          expect(
+            lesson.gloss.endsWith('니다.') || lesson.gloss.endsWith('합니다.'),
+            isTrue,
+            reason: lesson.gloss,
+          );
+          expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
+          expect(
+            _containsHeadword(lesson.example, entry.word),
+            isTrue,
+            reason: '${entry.word} ${lesson.example}',
+          );
+          expect(
+            broken.hasMatch(lesson.example),
+            isFalse,
+            reason: lesson.example,
+          );
+          expect(
+            glossBroken.hasMatch(lesson.gloss),
+            isFalse,
+            reason: lesson.gloss,
+          );
+          expect(
+            lesson.example.endsWith('함.') ||
+                lesson.example.endsWith('음.') ||
+                lesson.example.endsWith('임.'),
+            isFalse,
+            reason: lesson.example,
+          );
+          expect(
+            RegExp(r'\d').hasMatch(lesson.gloss),
+            isFalse,
+            reason: lesson.gloss,
+          );
+          expect(
+            RegExp(r'\d').hasMatch(lesson.example),
+            isFalse,
+            reason: lesson.example,
+          );
+          expect(lesson.gloss.contains('아니라'), isFalse, reason: lesson.gloss);
+          expect(
+            lesson.example.contains('아니라'),
+            isFalse,
+            reason: lesson.example,
+          );
+          expect(lesson.gloss.contains('피동사'), isFalse, reason: lesson.gloss);
+          expect(lesson.gloss.contains('사동사'), isFalse, reason: lesson.gloss);
+          expect(lesson.gloss.contains('준말'), isFalse, reason: lesson.gloss);
+          if (lesson.synonym != null) {
+            expect(
+              RegExp(r'\d').hasMatch(lesson.synonym!),
+              isFalse,
+              reason: lesson.synonym,
+            );
+            expect(
+              lesson.synonym!.contains('아니라'),
+              isFalse,
+              reason: lesson.synonym,
+            );
+            expect(
+              broken.hasMatch(lesson.synonym!),
+              isFalse,
+              reason: lesson.synonym,
+            );
+          }
+          expect(
+            lesson.aside == null || !RegExp(r'\d').hasMatch(lesson.aside!),
+            isTrue,
+            reason: lesson.aside,
+          );
+          expect(
+            lesson.aside == null || !lesson.aside!.contains('아니라'),
+            isTrue,
+            reason: lesson.aside,
+          );
+        }
+        if (entry.senseLessons.length > 1) {
+          for (final lesson in entry.senseLessons.skip(1)) {
+            expect(lesson.aside, isNull, reason: entry.word);
+          }
+        }
+      }
+      expect(multi, 68);
+
+      KoreanVocabularyTrainingEntry pick(String word, int number) {
+        return window.firstWhere(
+          (entry) => entry.word == word && entry.homonymNumber == number,
+        );
+      }
+
+      expect(pick('걸다', 1).senseLessons, hasLength(5));
+      expect(pick('결속하다', 0).senseLessons, hasLength(5));
+      expect(pick('건들거리다', 0).senseLessons, hasLength(4));
+      expect(pick('겉돌다', 0).senseLessons, hasLength(4));
+      expect(pick('걸쭉하다', 0).senseLessons, hasLength(4));
+      expect(pick('개시하다', 3).senseLessons, hasLength(3));
+      expect(pick('개죽', 0).senseLessons, hasLength(3));
+      expect(pick('거침', 0).senseLessons, hasLength(3));
+      expect(pick('건사', 1).senseLessons, hasLength(3));
+      expect(pick('건실하다', 0).senseLessons, hasLength(3));
+      expect(pick('겉봉', 0).senseLessons, hasLength(3));
+      expect(pick('겉봉투', 0).senseLessons, hasLength(3));
+      expect(pick('격문', 2).senseLessons, hasLength(3));
+      for (final lesson in pick('겅둥겅둥', 0).senseLessons) {
+        expect(lesson.example, contains('‘겅둥겅둥’은'));
+      }
+      expect(pick('겅중', 0).exampleSentence, contains('‘겅중’은'));
+      expect(pick('건건이', 2).exampleSentence, isNot(contains('‘건건이’')));
+      expect(pick('건전히', 0).exampleSentence, isNot(contains('‘건전히’')));
+      expect(pick('게걸스레', 0).exampleSentence, isNot(contains('‘게걸스레’')));
+      expect(pick('결단코', 0).exampleSentence, isNot(contains('‘결단코’')));
+      expect(pick('겸손히', 0).exampleSentence, isNot(contains('‘겸손히’')));
+      expect(pick('거짓부렁', 0).senseLessons.first.synonym, '거짓말');
+      expect(pick('걸레짝', 0).senseLessons.first.synonym, '걸레');
+      expect(pick('검은자', 0).senseLessons.first.synonym, '검은자위');
+      expect(pick('경관', 6).senseLessons.first.synonym, '경찰 공무원');
+      expect(pick('개선하다', 3).senseLessons.first.aside, contains('더 좋게'));
+      expect(pick('개시하다', 3).senseLessons.first.aside, contains('시작'));
+      expect(pick('거식', 2).senseLessons.first.aside, contains('거식증'));
+      expect(pick('건강하다', 1).senseLessons.first.aside, contains('몸'));
+      expect(pick('건조', 1).senseLessons.first.aside, contains('물기'));
+      expect(pick('걷다', 1).senseLessons.first.aside, contains('발'));
+      expect(pick('검정', 3).senseLessons.first.aside, contains('검은'));
+      expect(pick('경관', 6).senseLessons.first.aside, contains('풍경'));
+      expect(pick('경륜', 2).senseLessons.first.aside, contains('자전거'));
+      expect(pick('객관성', 0).senseLessons.first.aside, isNull);
+      expect(
+        pick('객관성', 0).exampleSentence,
+        '보고서에는 감정보다 사실을 중심으로 객관성을 유지해야 한다.',
+      );
+      for (final lesson in pick('개선하다', 3).senseLessons) {
+        expect(lesson.example, contains('개선하는 군대'));
+      }
+    },
+  );
 
   test('high1 words from 경멸하다 through 과찬 have one example per sense', () async {
     final entries = await KoreanVocabularyTrainingRepository.load();
@@ -10899,12 +11149,20 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
-        expect(broken.hasMatch(lesson.example), isFalse, reason: lesson.example);
-        expect(glossBroken.hasMatch(lesson.gloss), isFalse, reason: lesson.gloss);
+        expect(
+          broken.hasMatch(lesson.example),
+          isFalse,
+          reason: lesson.example,
+        );
+        expect(
+          glossBroken.hasMatch(lesson.gloss),
+          isFalse,
+          reason: lesson.gloss,
+        );
         expect(
           lesson.example.endsWith('함.') ||
               lesson.example.endsWith('음.') ||
@@ -10912,17 +11170,37 @@ void main() {
           isFalse,
           reason: lesson.example,
         );
-        expect(RegExp(r'\d').hasMatch(lesson.gloss), isFalse, reason: lesson.gloss);
-        expect(RegExp(r'\d').hasMatch(lesson.example), isFalse, reason: lesson.example);
+        expect(
+          RegExp(r'\d').hasMatch(lesson.gloss),
+          isFalse,
+          reason: lesson.gloss,
+        );
+        expect(
+          RegExp(r'\d').hasMatch(lesson.example),
+          isFalse,
+          reason: lesson.example,
+        );
         expect(lesson.gloss.contains('아니라'), isFalse, reason: lesson.gloss);
         expect(lesson.example.contains('아니라'), isFalse, reason: lesson.example);
         expect(lesson.gloss.contains('피동사'), isFalse, reason: lesson.gloss);
         expect(lesson.gloss.contains('사동사'), isFalse, reason: lesson.gloss);
         expect(lesson.gloss.contains('준말'), isFalse, reason: lesson.gloss);
         if (lesson.synonym != null) {
-          expect(RegExp(r'\d').hasMatch(lesson.synonym!), isFalse, reason: lesson.synonym);
-          expect(lesson.synonym!.contains('아니라'), isFalse, reason: lesson.synonym);
-          expect(broken.hasMatch(lesson.synonym!), isFalse, reason: lesson.synonym);
+          expect(
+            RegExp(r'\d').hasMatch(lesson.synonym!),
+            isFalse,
+            reason: lesson.synonym,
+          );
+          expect(
+            lesson.synonym!.contains('아니라'),
+            isFalse,
+            reason: lesson.synonym,
+          );
+          expect(
+            broken.hasMatch(lesson.synonym!),
+            isFalse,
+            reason: lesson.synonym,
+          );
         }
         expect(
           lesson.aside == null || !RegExp(r'\d').hasMatch(lesson.aside!),
@@ -11049,12 +11327,20 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
-        expect(broken.hasMatch(lesson.example), isFalse, reason: lesson.example);
-        expect(glossBroken.hasMatch(lesson.gloss), isFalse, reason: lesson.gloss);
+        expect(
+          broken.hasMatch(lesson.example),
+          isFalse,
+          reason: lesson.example,
+        );
+        expect(
+          glossBroken.hasMatch(lesson.gloss),
+          isFalse,
+          reason: lesson.gloss,
+        );
         expect(
           lesson.example.endsWith('함.') ||
               lesson.example.endsWith('음.') ||
@@ -11062,17 +11348,37 @@ void main() {
           isFalse,
           reason: lesson.example,
         );
-        expect(RegExp(r'\d').hasMatch(lesson.gloss), isFalse, reason: lesson.gloss);
-        expect(RegExp(r'\d').hasMatch(lesson.example), isFalse, reason: lesson.example);
+        expect(
+          RegExp(r'\d').hasMatch(lesson.gloss),
+          isFalse,
+          reason: lesson.gloss,
+        );
+        expect(
+          RegExp(r'\d').hasMatch(lesson.example),
+          isFalse,
+          reason: lesson.example,
+        );
         expect(lesson.gloss.contains('아니라'), isFalse, reason: lesson.gloss);
         expect(lesson.example.contains('아니라'), isFalse, reason: lesson.example);
         expect(lesson.gloss.contains('피동사'), isFalse, reason: lesson.gloss);
         expect(lesson.gloss.contains('사동사'), isFalse, reason: lesson.gloss);
         expect(lesson.gloss.contains('준말'), isFalse, reason: lesson.gloss);
         if (lesson.synonym != null) {
-          expect(RegExp(r'\d').hasMatch(lesson.synonym!), isFalse, reason: lesson.synonym);
-          expect(lesson.synonym!.contains('아니라'), isFalse, reason: lesson.synonym);
-          expect(broken.hasMatch(lesson.synonym!), isFalse, reason: lesson.synonym);
+          expect(
+            RegExp(r'\d').hasMatch(lesson.synonym!),
+            isFalse,
+            reason: lesson.synonym,
+          );
+          expect(
+            lesson.synonym!.contains('아니라'),
+            isFalse,
+            reason: lesson.synonym,
+          );
+          expect(
+            broken.hasMatch(lesson.synonym!),
+            isFalse,
+            reason: lesson.synonym,
+          );
         }
         expect(
           lesson.aside == null || !RegExp(r'\d').hasMatch(lesson.aside!),
@@ -11133,10 +11439,7 @@ void main() {
     expect(pick('국기', 2).senseLessons.first.aside, contains('깃발'));
     expect(pick('국사', 5).senseLessons.first.aside, contains('한국사'));
     expect(pick('관점', 0).senseLessons.first.aside, isNull);
-    expect(
-      pick('관점', 0).exampleSentence,
-      '같은 사건도 관점에 따라 다르게 해석될 수 있다.',
-    );
+    expect(pick('관점', 0).exampleSentence, '같은 사건도 관점에 따라 다르게 해석될 수 있다.');
     for (final lesson in pick('과하다', 1).senseLessons) {
       expect(lesson.example, contains('과하다'));
     }
@@ -11191,12 +11494,20 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
-        expect(broken.hasMatch(lesson.example), isFalse, reason: lesson.example);
-        expect(glossBroken.hasMatch(lesson.gloss), isFalse, reason: lesson.gloss);
+        expect(
+          broken.hasMatch(lesson.example),
+          isFalse,
+          reason: lesson.example,
+        );
+        expect(
+          glossBroken.hasMatch(lesson.gloss),
+          isFalse,
+          reason: lesson.gloss,
+        );
         expect(
           lesson.example.endsWith('함.') ||
               lesson.example.endsWith('음.') ||
@@ -11204,17 +11515,37 @@ void main() {
           isFalse,
           reason: lesson.example,
         );
-        expect(RegExp(r'\d').hasMatch(lesson.gloss), isFalse, reason: lesson.gloss);
-        expect(RegExp(r'\d').hasMatch(lesson.example), isFalse, reason: lesson.example);
+        expect(
+          RegExp(r'\d').hasMatch(lesson.gloss),
+          isFalse,
+          reason: lesson.gloss,
+        );
+        expect(
+          RegExp(r'\d').hasMatch(lesson.example),
+          isFalse,
+          reason: lesson.example,
+        );
         expect(lesson.gloss.contains('아니라'), isFalse, reason: lesson.gloss);
         expect(lesson.example.contains('아니라'), isFalse, reason: lesson.example);
         expect(lesson.gloss.contains('피동사'), isFalse, reason: lesson.gloss);
         expect(lesson.gloss.contains('사동사'), isFalse, reason: lesson.gloss);
         expect(lesson.gloss.contains('준말'), isFalse, reason: lesson.gloss);
         if (lesson.synonym != null) {
-          expect(RegExp(r'\d').hasMatch(lesson.synonym!), isFalse, reason: lesson.synonym);
-          expect(lesson.synonym!.contains('아니라'), isFalse, reason: lesson.synonym);
-          expect(broken.hasMatch(lesson.synonym!), isFalse, reason: lesson.synonym);
+          expect(
+            RegExp(r'\d').hasMatch(lesson.synonym!),
+            isFalse,
+            reason: lesson.synonym,
+          );
+          expect(
+            lesson.synonym!.contains('아니라'),
+            isFalse,
+            reason: lesson.synonym,
+          );
+          expect(
+            broken.hasMatch(lesson.synonym!),
+            isFalse,
+            reason: lesson.synonym,
+          );
         }
         expect(
           lesson.aside == null || !RegExp(r'\d').hasMatch(lesson.aside!),
@@ -11293,10 +11624,7 @@ void main() {
     expect(pick('금주', 6).senseLessons.first.aside, contains('이번 주'));
     expect(pick('급수', 3).senseLessons.first.aside, contains('단계'));
     expect(pick('근거', 0).senseLessons.first.aside, isNull);
-    expect(
-      pick('근거', 0).exampleSentence,
-      '그 주장을 뒷받침하는 근거로 통계 자료를 제시했다.',
-    );
+    expect(pick('근거', 0).exampleSentence, '그 주장을 뒷받침하는 근거로 통계 자료를 제시했다.');
     for (final lesson in pick('굴뚝같다', 0).senseLessons) {
       expect(lesson.example, contains('굴뚝같다'));
     }
@@ -11351,12 +11679,20 @@ void main() {
         );
         expect(lesson.example.endsWith('.'), isTrue, reason: lesson.example);
         expect(
-          lesson.example.contains(entry.word),
+          _containsHeadword(lesson.example, entry.word),
           isTrue,
           reason: '${entry.word} ${lesson.example}',
         );
-        expect(broken.hasMatch(lesson.example), isFalse, reason: lesson.example);
-        expect(glossBroken.hasMatch(lesson.gloss), isFalse, reason: lesson.gloss);
+        expect(
+          broken.hasMatch(lesson.example),
+          isFalse,
+          reason: lesson.example,
+        );
+        expect(
+          glossBroken.hasMatch(lesson.gloss),
+          isFalse,
+          reason: lesson.gloss,
+        );
         expect(
           lesson.example.endsWith('함.') ||
               lesson.example.endsWith('음.') ||
@@ -11364,17 +11700,37 @@ void main() {
           isFalse,
           reason: lesson.example,
         );
-        expect(RegExp(r'\d').hasMatch(lesson.gloss), isFalse, reason: lesson.gloss);
-        expect(RegExp(r'\d').hasMatch(lesson.example), isFalse, reason: lesson.example);
+        expect(
+          RegExp(r'\d').hasMatch(lesson.gloss),
+          isFalse,
+          reason: lesson.gloss,
+        );
+        expect(
+          RegExp(r'\d').hasMatch(lesson.example),
+          isFalse,
+          reason: lesson.example,
+        );
         expect(lesson.gloss.contains('아니라'), isFalse, reason: lesson.gloss);
         expect(lesson.example.contains('아니라'), isFalse, reason: lesson.example);
         expect(lesson.gloss.contains('피동사'), isFalse, reason: lesson.gloss);
         expect(lesson.gloss.contains('사동사'), isFalse, reason: lesson.gloss);
         expect(lesson.gloss.contains('준말'), isFalse, reason: lesson.gloss);
         if (lesson.synonym != null) {
-          expect(RegExp(r'\d').hasMatch(lesson.synonym!), isFalse, reason: lesson.synonym);
-          expect(lesson.synonym!.contains('아니라'), isFalse, reason: lesson.synonym);
-          expect(broken.hasMatch(lesson.synonym!), isFalse, reason: lesson.synonym);
+          expect(
+            RegExp(r'\d').hasMatch(lesson.synonym!),
+            isFalse,
+            reason: lesson.synonym,
+          );
+          expect(
+            lesson.synonym!.contains('아니라'),
+            isFalse,
+            reason: lesson.synonym,
+          );
+          expect(
+            broken.hasMatch(lesson.synonym!),
+            isFalse,
+            reason: lesson.synonym,
+          );
         }
         expect(
           lesson.aside == null || !RegExp(r'\d').hasMatch(lesson.aside!),
@@ -11470,4 +11826,12 @@ KoreanVocabularyTrainingEntry _homeworkWord(String word) {
     partOfSpeech: '명사',
     source: '시험',
   );
+}
+
+// Edited usage sentences conjugate -하다 rather than repeating the citation form.
+bool _containsHeadword(String sentence, String word) {
+  if (sentence.contains(word)) return true;
+  if (!word.endsWith('하다') || word.length <= 2) return false;
+  final stem = RegExp.escape(word.substring(0, word.length - 2));
+  return RegExp('${stem}(?:하|했|한|할|해|되|됐|된|될|돼)').hasMatch(sentence);
 }

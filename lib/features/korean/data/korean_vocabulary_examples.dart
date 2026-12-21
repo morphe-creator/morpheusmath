@@ -33,6 +33,20 @@ abstract final class KoreanVocabularyExamples {
     return _glossSentence(head, sense);
   }
 
+  /// A definition generated for legacy display is not an actual usage example.
+  static bool isGeneratedDefinition(
+    String word,
+    String meaning,
+    String example,
+  ) {
+    final head = word.trim();
+    final sense = plainSense(meaning);
+    if (head.isEmpty || sense.isEmpty) return false;
+    return example == _nounSentence(head, sense) ||
+        example == _glossSentence(head, sense) ||
+        example == _homonymFallback(head, sense);
+  }
+
   static String _homonymFallback(String word, String sense) {
     return '문장에서 ‘$word’${_topic(word)} ‘$sense’라는 뜻으로 쓰였어.';
   }
@@ -362,7 +376,6 @@ abstract final class KoreanVocabularyExamples {
     if (next.length >= 8) return next;
     return first;
   }
-
 
   static bool _digit(int code) => code >= 0x30 && code <= 0x39;
 

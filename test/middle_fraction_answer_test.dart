@@ -135,11 +135,33 @@ void main() {
         autoAdvance: const Duration(milliseconds: 10),
       )));
       await tester.pumpAndSettle();
-      for (final p in expected) {
+      var fractionInputs = 0;
+      var scrolledChoices = 0;
+      for (final (index, p) in expected.indexed) {
+        expect(find.textContaining('${index + 1} / ${expected.length} · 기준'), findsOneWidget,
+            reason: '$id: 문제 순서 확인');
         if (p.isChoice) {
-          await tester.tap(find.byKey(ValueKey('elem-choice-${p.choices!.indexOf(p.answer)}')));
+          final answerButton =
+              find.byKey(ValueKey('elem-choice-${p.choices!.indexOf(p.answer)}'));
+          if (answerButton.hitTestable().evaluate().isEmpty) {
+            scrolledChoices++;
+            await tester.scrollUntilVisible(
+              answerButton,
+              100,
+              scrollable: find
+                  .ancestor(of: answerButton, matching: find.byType(Scrollable))
+                  .first,
+            );
+            await tester.pumpAndSettle();
+          }
+          expect(answerButton.hitTestable(), findsOneWidget, reason: p.prompt);
+          await tester.tap(answerButton);
         } else {
-          if (p.isFraction) expect(find.byKey(const ValueKey('elem-frac-bar')), findsOneWidget, reason: p.prompt);
+          if (p.isFraction) {
+            fractionInputs++;
+            expect(find.byKey(const ValueKey('elem-frac-bar')), findsOneWidget,
+                reason: p.prompt);
+          }
           for (final ch in p.answer.split('')) {
             await tester.tap(find.byKey(ValueKey('elem-key-${keyFor(ch)}')));
             await tester.pump();
@@ -153,6 +175,9 @@ void main() {
       await tester.pumpAndSettle();
       expect(find.byKey(const ValueKey('elem-verdict-passed')), findsOneWidget, reason: id);
       expect(store.passed(stage.id), isTrue, reason: id);
+      expect(fractionInputs, greaterThan(0), reason: id);
+      // These landscape fixtures exercise the real scrolling path when needed.
+      debugPrint('$id: fraction entries $fractionInputs, scrolled answers $scrolledChoices');
     }
   });
 }

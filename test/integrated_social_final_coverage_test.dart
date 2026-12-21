@@ -5,7 +5,7 @@ import 'package:morpheusmath/features/social/presentation/social_concept_dialogu
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
-  test('통합사회 29개 단원 개념 자료와 580개 실전을 모두 불러온다', () async {
+  test('통합사회 29개 단원 개념 자료와 600개 실전을 모두 불러온다', () async {
     final expected = {
       for (var i = 1; i <= 12; i++) 'INT1-${i.toString().padLeft(2, '0')}',
       for (var i = 1; i <= 16; i++) 'INT2-${i.toString().padLeft(2, '0')}',
@@ -24,7 +24,11 @@ void main() {
       );
       for (final stage in NewSocialAssessmentKind.values) {
         final items = await SocialReviewedExamBank.load(id, stage);
-        expect(items, hasLength(10), reason: '$id/${stage.name}');
+        expect(
+          items,
+          hasLength(id == 'INT2-01' ? 20 : 10),
+          reason: '$id/${stage.name}',
+        );
         for (final q in items) {
           expect(unique.add(q.id), isTrue, reason: q.id);
           expect(q.why.trim().isNotEmpty, isTrue, reason: q.id);
@@ -32,7 +36,7 @@ void main() {
         }
       }
     }
-    expect(unique, hasLength(580));
+    expect(unique, hasLength(600));
     expect(individuallyExplained, greaterThanOrEqualTo(260));
   });
 }

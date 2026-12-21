@@ -19,7 +19,9 @@ import 'package:morpheusmath/features/social/data/assignment_repository.dart';
 import 'package:morpheusmath/features/social/domain/social_models.dart';
 import 'package:morpheusmath/features/entrance_exam/domain/entrance_teacher_summary.dart';
 import 'package:morpheusmath/features/social/domain/homework_models.dart';
+import 'package:morpheusmath/features/social/presentation/teacher_student_insight_panel.dart';
 import 'package:morpheusmath/features/social/domain/homework_send_cost.dart';
+import 'package:morpheusmath/features/guardian_report/presentation/guardian_report_screen.dart';
 
 class SchoolRecordPage extends ConsumerStatefulWidget {
   const SchoolRecordPage({
@@ -28,11 +30,15 @@ class SchoolRecordPage extends ConsumerStatefulWidget {
     required this.onAssign,
     required this.onChangeRelation,
     this.displayNameOverride,
+    this.analysisStudents,
   });
   final FriendLink friend;
   final Future<void> Function(FriendLink) onAssign;
   final Future<void> Function(FriendLink) onChangeRelation;
   final String? displayNameOverride;
+
+  /// 선생님 담당 학생 목록(리포트에서 학생 전환용). 없으면 이 학생만 보여 준다.
+  final List<FriendLink>? analysisStudents;
   @override
   ConsumerState<SchoolRecordPage> createState() => _SchoolRecordPageState();
 }
@@ -158,6 +164,49 @@ class _SchoolRecordPageState extends ConsumerState<SchoolRecordPage> {
         .watchStudentHomework(widget.friend.uid);
   }
 
+  Future<void> _openAnalysisReport(
+    FriendLink friend,
+    String name,
+    CloudUserProfile? profile,
+  ) async {
+    var roster = widget.analysisStudents ?? const <FriendLink>[];
+    if (roster.isEmpty) {
+      try {
+        roster = await ref.read(friendRepositoryProvider).listMyStudents();
+      } catch (_) {
+        roster = const <FriendLink>[];
+      }
+    }
+    if (!roster.any((s) => s.uid == friend.uid)) {
+      roster = [friend, ...roster];
+    }
+    final students = [
+      for (final s in roster)
+        TeacherReportStudent(
+          uid: s.uid,
+          name: s.uid == friend.uid ? name : s.displayName,
+          inviteCode: s.inviteCode.isNotEmpty
+              ? s.inviteCode
+              : (s.uid == friend.uid ? profile?.inviteCode ?? '' : ''),
+          progress: s.uid == friend.uid ? (profile?.progress ?? s.progress) : s.progress,
+          grade: TeacherReportStudent.gradeFromId(
+            (s.uid == friend.uid ? (profile?.progress ?? s.progress) : s.progress)
+                .entranceExam
+                ?.gradeId,
+          ),
+        ),
+    ];
+    if (!mounted) return;
+    await Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        builder: (_) => GuardianReportScreen.teacher(
+          students: students,
+          initialStudentUid: friend.uid,
+        ),
+      ),
+    );
+  }
+
   Future<void> _cancel(HomeworkAssignment task) async {
     setState(() => _busy = true);
     try {
@@ -253,7 +302,18 @@ class _SchoolRecordPageState extends ConsumerState<SchoolRecordPage> {
         scaffoldBackgroundColor: const Color(0xFFF4F0E6),
       ),
       child: Scaffold(
-        appBar: AppBar(title: const Text('생활기록부')),
+        appBar: AppBar(
+          title: const Text('학생관리 · 생활기록부'),
+          // 밝은 종이색 배경에서 전역 다크 테마의 흰 글씨·아이콘이 묻히지 않게 한다.
+          backgroundColor: const Color(0xFFF4F0E6),
+          foregroundColor: const Color(0xFF214D46),
+          iconTheme: const IconThemeData(color: Color(0xFF214D46)),
+          titleTextStyle: const TextStyle(
+            color: Color(0xFF214D46),
+            fontSize: 20,
+            fontWeight: FontWeight.w700,
+          ),
+        ),
         body: StreamBuilder<List<FriendLink>>(
           stream: _links,
           builder: (context, links) {
@@ -331,6 +391,25 @@ class _SchoolRecordPageState extends ConsumerState<SchoolRecordPage> {
                                       : () => widget.onAssign(friend),
                                   icon: const Icon(Icons.assignment_add),
                                   label: const Text('숙제 전송'),
+                                ),
+                              if (isTeacher)
+                                FilledButton.icon(
+                                  key: const ValueKey(
+                                    'teacher-open-analysis-report',
+                                  ),
+                                  style: FilledButton.styleFrom(
+                                    backgroundColor: Colors.white,
+                                    foregroundColor: const Color(0xFF214D46),
+                                  ),
+                                  onPressed: _busy
+                                      ? null
+                                      : () => _openAnalysisReport(
+                                            friend,
+                                            name,
+                                            profile.data,
+                                          ),
+                                  icon: const Icon(Icons.insights_rounded),
+                                  label: const Text('진도·상태분석 리포트'),
                                 ),
                               OutlinedButton(
                                 style: OutlinedButton.styleFrom(
@@ -435,6 +514,11 @@ class _SchoolRecordPageState extends ConsumerState<SchoolRecordPage> {
                             ),
                         ],
                       ),
+                    ),
+                    TeacherStudentInsightPanel(
+                      studentUid: friend.uid,
+                      progress: progress,
+                      canAssign: isTeacher,
                     ),
                     if (isTeacher) ...[
                       const SizedBox(height: 16),

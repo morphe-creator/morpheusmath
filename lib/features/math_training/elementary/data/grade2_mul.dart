@@ -72,7 +72,7 @@ final ElemTree _mulCount = ElemTree(
       title: '핵심 문답 · 기억할 것',
       lines: [
         ElemLine(ElemLineKind.core, '■씩 ▲묶음 → ■씩 ▲번 뛰어 세요.'),
-        ElemLine(ElemLineKind.remember, '묶음의 개수가 같을 때 묶어 세어요.'),
+        ElemLine(ElemLineKind.remember, '묶음마다 들어 있는 수가 같을 때 묶어 세어요.'),
       ],
       figureOpen: false,
     ),

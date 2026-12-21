@@ -9,6 +9,7 @@ import 'package:morpheusmath/core/constants/admin_config.dart';
 import 'package:morpheusmath/core/constants/app_launch_config.dart';
 import 'package:morpheusmath/core/services/display_name_helper.dart';
 import 'package:morpheusmath/core/services/google_auth_service.dart';
+import 'package:morpheusmath/core/services/installed_app_version.dart';
 import 'package:morpheusmath/core/services/settings_repository.dart';
 import 'package:morpheusmath/features/counsel/data/developer_message_repository.dart';
 import 'package:morpheusmath/templates/math_script/math_script.dart';
@@ -16,6 +17,8 @@ import 'package:morpheusmath/features/math_diagnostic/data/learner_grade_reposit
 import 'package:morpheusmath/core/layout/app_portrait_lock.dart';
 import 'package:morpheusmath/core/layout/responsive_layout.dart';
 import 'package:morpheusmath/core/router/app_router.dart';
+import 'package:morpheusmath/core/services/teacher_entitlement.dart';
+import 'package:morpheusmath/features/social/presentation/progress_friends_tabs.dart';
 import 'package:morpheusmath/features/main/presentation/main_hub_screen.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/hub_tap_object.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/lobby_star_claim.dart';
@@ -228,7 +231,12 @@ class TeachersOfficeScreen extends ConsumerWidget {
       );
       if (go != true || !context.mounted) return;
     }
-    context.push(AppRoutes.progressFriends);
+    final canManage = ref.read(teacherToolsUnlockedProvider);
+    context.push(
+      ProgressFriendsTabs.path(
+        canManage ? ProgressFriendsTabs.students : ProgressFriendsTabs.status,
+      ),
+    );
   }
 }
 
@@ -259,7 +267,8 @@ Future<void> _openDeveloperMessage(BuildContext context, WidgetRef ref) async {
   final prefs = ref.read(sharedPreferencesProvider);
   final nickname = resolveDisplayName(prefs);
   final grade = LearnerGradeRepository(prefs).load()?.labelKo ?? '학년 미선택';
-  final version = AppLaunchConfig.versionLabel;
+  final version = await readInstalledVersionLabel();
+  if (!context.mounted) return;
   final email = ref.read(googleAccountProvider)?.email;
 
   var sentToServer = false;

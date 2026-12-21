@@ -239,8 +239,8 @@ final g1Unit6DayNight = ElemScienceUnit(
     ElemScienceStep(
       id: 'g1-sky-s5',
       title: '달의 모양',
-      lines: const ['달은 날마다 모양이 조금씩 바뀌어요.', '눈썹 같은 초승달, 반쪽 반달, 동그란 보름달이 있어요.'],
-      point: '달은 초승달 → 반달 → 보름달로 차올라요.',
+      lines: const ['달은 날마다 모양이 조금씩 바뀌어요.', '눈썹 같은 초승달, 반쪽 반달, 동그란 보름달이 있어요.', '보름달 뒤엔 어떻게 될까요? 며칠마다 그려 봐요.'],
+      point: '초승달에서 보름달로 갈수록 밝은 부분이 커져요.',
       art: const ElemSciArt(ElemSciBg.night, moon: ElemSciMoon.full),
     ),
   ],

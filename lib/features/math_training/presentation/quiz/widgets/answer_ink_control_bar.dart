@@ -1,3 +1,4 @@
+import 'package:morpheusmath/templates/response/paper_tokens.dart';
 import 'package:flutter/material.dart';
 import 'package:morpheusmath/core/layout/responsive_layout.dart';
 import 'package:morpheusmath/l10n/app_localizations.dart';
@@ -15,6 +16,7 @@ class AnswerInkControlBar extends StatelessWidget {
     this.onEnterPressed,
     this.trailing,
     this.packWithTrailing = false,
+    this.paper = false,
   });
 
   final bool recognizing;
@@ -28,6 +30,7 @@ class AnswerInkControlBar extends StatelessWidget {
 
   /// 인식·지우기와 trailing 버튼을 오른쪽에 한 묶음으로 붙인다.
   final bool packWithTrailing;
+  final bool paper;
 
   static double barHeight(BuildContext context, {bool hasTrailing = false}) {
     final base = quizSpacing(context, 48).clamp(44.0, 56.0);
@@ -40,6 +43,8 @@ class AnswerInkControlBar extends StatelessWidget {
     final l10n = AppLocalizations.of(context)!;
     final height = barHeight(context, hasTrailing: trailing != null);
     final compact = deviceLayoutOf(context) == DeviceLayout.phone;
+    final primary = paper ? PaperTokens.socialAccent : Colors.amber;
+    final secondary = paper ? PaperTokens.inkMuted : Colors.white70;
     final labelStyle = TextStyle(fontSize: compact ? 11 : 12);
     final btnHeight = (height - 10).clamp(36.0, 44.0);
     final btnStyle = OutlinedButton.styleFrom(
@@ -59,7 +64,7 @@ class AnswerInkControlBar extends StatelessWidget {
                   height: 14,
                   child: CircularProgressIndicator(
                     strokeWidth: 2,
-                    color: Colors.amber.withValues(alpha: 0.9),
+                    color: primary.withValues(alpha: 0.9),
                   ),
                 )
               : const Icon(Icons.text_fields, size: 16),
@@ -69,9 +74,9 @@ class AnswerInkControlBar extends StatelessWidget {
             overflow: TextOverflow.ellipsis,
           ),
           style: btnStyle.copyWith(
-            foregroundColor: WidgetStatePropertyAll(Colors.amber),
+            foregroundColor: WidgetStatePropertyAll(primary),
             side: WidgetStatePropertyAll(
-              BorderSide(color: Colors.amber.withValues(alpha: 0.45)),
+              BorderSide(color: primary.withValues(alpha: 0.45)),
             ),
           ),
         ),
@@ -81,9 +86,9 @@ class AnswerInkControlBar extends StatelessWidget {
           icon: const Icon(Icons.delete_outline, size: 16),
           label: Text(l10n.answerInkClear, style: labelStyle),
           style: btnStyle.copyWith(
-            foregroundColor: WidgetStatePropertyAll(Colors.white70),
-            side: const WidgetStatePropertyAll(
-              BorderSide(color: Colors.white30),
+            foregroundColor: WidgetStatePropertyAll(secondary),
+            side: WidgetStatePropertyAll(
+              BorderSide(color: paper ? PaperTokens.border : Colors.white30),
             ),
           ),
         ),
@@ -105,9 +110,12 @@ class AnswerInkControlBar extends StatelessWidget {
         vertical: quizSpacing(context, 3),
       ),
       decoration: BoxDecoration(
-        color: Colors.white.withValues(alpha: 0.06),
-        border: const Border(
-          top: BorderSide(color: Colors.white24, width: 0.5),
+        color: paper ? PaperTokens.card : Colors.white.withValues(alpha: 0.06),
+        border: Border(
+          top: BorderSide(
+            color: paper ? PaperTokens.border : Colors.white24,
+            width: 0.5,
+          ),
         ),
       ),
       child: Row(

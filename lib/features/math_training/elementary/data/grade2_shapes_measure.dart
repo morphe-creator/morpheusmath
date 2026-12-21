@@ -99,7 +99,7 @@ final ElemTree _flatShapes = ElemTree(
       title: '변과 꼭짓점',
       lines: [
         ElemLine(ElemLineKind.student, '변과 꼭짓점이 뭐예요?'),
-        ElemLine(ElemLineKind.teacher, '곧은 선을 변, 두 곧은 선이 만나는 점을 꼭짓점이라고 해요.'),
+        ElemLine(ElemLineKind.teacher, '도형의 바깥을 둘러싼 곧은 선 하나하나가 변이고, 이웃한 두 변이 만나는 점이 꼭짓점이에요.'),
       ],
       figure: ElemShapesFigure([ElemShape.triangle]),
     ),
@@ -865,7 +865,7 @@ ElemProblem _clockQ(Random r, int i) {
       return choiceQ(r, '시계가 나타내는 시각은?', ans, wrongs, '짧은바늘은 ${waGwa(h)} ${h % 12 + 1} 사이, 긴바늘은 $m분을 가리켜요. ${yeyo(ans)}.', figure: fig);
     case 1:
       final k = rnd(r, 1, 11);
-      return numQ('긴바늘이 숫자 ${iGa(k)} 가리키면 몇 분일까요?', k * 5, '숫자 한 칸이 5분이라서 5씩 $k번, ${yeyo('${k * 5}분')}.');
+      return numQ('긴바늘이 숫자 $k 쪽을 가리키면 몇 분일까요?', k * 5, '숫자 한 칸이 5분이라서 5씩 $k번, ${yeyo('${k * 5}분')}.');
     default:
       return numQ('시계가 $h시 몇 분을 나타낼까요? 분만 쓰세요.', m, '긴바늘이 가리키는 작은 눈금을 세면 ${yeyo('$m분')}.', figure: fig);
   }

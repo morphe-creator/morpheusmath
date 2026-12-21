@@ -5,6 +5,8 @@ import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_readable_choice.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_circular_permutation_board.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_text_scale.dart';
 import 'package:flutter/services.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_course.dart' show elemTypeKey, elemUpperTreeId;
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_figure.dart';
@@ -19,6 +21,7 @@ import 'package:morpheusmath/features/math_training/elementary/presentation/elem
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_graph_recall.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_guide_board.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_ink.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_probability_reference.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_scroll_hint.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_solve_aid_view.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_widgets.dart';
@@ -593,10 +596,23 @@ class _ElemStepConceptViewState extends State<ElemStepConceptView> with ElemTwoT
   @override
   Widget build(BuildContext context) {
     final page = _buildPage(context);
-    return widget.figureCanAdvance ? ElemStepAdvance(next: () => _next(), child: page) : page;
+    final withBoardDefault = _plan.treeId == '고3-경우-01'
+        ? ElemTextScaleDefault(
+            left: 0.85,
+            right: ElemTextScaleDefault.maybeOf(context)?.right ?? ElemTextScale.normal,
+            child: page,
+          )
+        : page;
+    return widget.figureCanAdvance
+        ? ElemStepAdvance(next: () => _next(), child: withBoardDefault)
+        : withBoardDefault;
   }
 
   Widget _buildPage(BuildContext context) {
+    final reference = !_inSupplement && !step.isIntro &&
+            ElemPageTypes.resolve(step.type) == ElemPageTypes.dialogue
+        ? elemProbabilityReferenceFor(_plan.treeId, step.title)
+        : null;
     return ElemConceptSpeechHost(
       grade: ElemPrereqMap.unitOfTree(_plan.treeId)?.grade,
       step: step,
@@ -615,6 +631,9 @@ class _ElemStepConceptViewState extends State<ElemStepConceptView> with ElemTwoT
         ],
         body: ElemInkScope(
           session: _ink,
+          toolbarAction: reference == null
+              ? null
+              : ElemProbabilityReferenceButton(reference: reference),
           child: ElemPageTransition(
             key: ValueKey('elem-page-${_inSupplement ? "s" : "m"}-$_index'),
             forward: _forward,
@@ -692,6 +711,27 @@ class _ElemStepConceptViewState extends State<ElemStepConceptView> with ElemTwoT
   }
 
   Widget _board() {
+    final visual = _inSupplement ? null : circularPermutationVisual(_plan.treeId, step.title);
+    if (visual == null || _worked != null || _boardFigure != null) {
+      return _ordinaryBoard();
+    }
+    final view = _boardView();
+    final hasWork = view.expr.isNotEmpty || view.rule.isNotEmpty ||
+        view.current.isNotEmpty || view.done.isNotEmpty;
+    return Column(
+      key: const ValueKey('elem-circular-permutation-left'),
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        if (hasWork) ...[
+          Expanded(flex: 4, child: _ordinaryBoard(compactNotes: true)),
+          const SizedBox(height: 6),
+        ],
+        Expanded(flex: 6, child: CircularPermutationBoard(visual: visual)),
+      ],
+    );
+  }
+
+  Widget _ordinaryBoard({bool compactNotes = false}) {
     final view = _boardView();
     final figure = _boardFigure;
     if (figure is ElemPlaneFigure && figure.guideBoard) {
@@ -713,10 +753,16 @@ class _ElemStepConceptViewState extends State<ElemStepConceptView> with ElemTwoT
     }
     return EyPaperCard(
       key: const ValueKey('elem-chalkboard'),
-      padding: const EdgeInsets.fromLTRB(14, 12, 14, 12),
+      padding: compactNotes
+          ? const EdgeInsets.fromLTRB(12, 8, 12, 8)
+          : const EdgeInsets.fromLTRB(14, 12, 14, 12),
       child: LayoutBuilder(
               builder: (context, c) {
-                final exprSize = ElemText.boardSize(view.expr);
+                final baseExprSize = ElemText.boardSize(view.expr);
+                // Compact notes share the column with the diagram and controls.
+                final exprSize = compactNotes && baseExprSize > 24.0
+                    ? 24.0
+                    : baseExprSize;
                 return ElemScrollHint(
                   child: SingleChildScrollView(
                   child: ConstrainedBox(
@@ -731,7 +777,7 @@ class _ElemStepConceptViewState extends State<ElemStepConceptView> with ElemTwoT
                       children: [
                         ElemPaneLabel(step.title),
                         if (view.expr.isNotEmpty) ...[
-                          const SizedBox(height: 12),
+                          SizedBox(height: compactNotes ? 7 : 12),
                           elemMathText(
                             view.expr,
                             key: const ValueKey('elem-board-expr'),

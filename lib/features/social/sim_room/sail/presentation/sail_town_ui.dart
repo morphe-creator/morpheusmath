@@ -4,12 +4,12 @@ import 'package:flutter/material.dart';
 
 import '../data/sail_sound.dart';
 import '../data/sail_companion_progress.dart';
+import '../domain/sail_companion_stats.dart';
 import '../domain/sail_engine.dart';
 import '../domain/sail_town.dart';
 import '../domain/sail_lodging.dart';
 import '../domain/sail_crew_dialogue.dart';
 import 'sail_crew_line.dart';
-import '../domain/sail_types.dart';
 import '../domain/sail_world.dart';
 import '../domain/sail_curve.dart';
 import 'sail_controller.dart';
@@ -54,6 +54,7 @@ class _SailTownDialogState extends State<SailTownDialog> {
     c.sound?.play(SailSfx.tap);
     if (page == _TownPage.lodging) {
       _crewProgress = SailCompanionProgress.read(c.repo.prefs);
+      c.refreshStudy();
     }
     setState(() {
       _page = page;
@@ -124,9 +125,16 @@ class _SailTownDialogState extends State<SailTownDialog> {
     Widget atRank(String grade, Widget Function() last) {
       final regular = sailCompanionPortrait(role, grade);
       final supplied = role == 'secretary' ? sailVioletPortrait(grade) : null;
-      return asset(regular, () => supplied == null ? last() : asset(supplied, last));
+      return supplied == null ? asset(regular, last) : asset(supplied, () => asset(regular, last));
     }
-    return atRank(rank, () => rank == 'C' ? fallback : atRank('C', () => fallback));
+    // 등급별 그림이 없으면 역할 기본 그림(accountant.webp·guard.webp 등)으로 대신해요.
+    final base = 'assets/images/social_sim/sail/crew/$role.webp';
+    return atRank(
+      rank,
+      () => rank == 'C'
+          ? asset(base, () => fallback)
+          : atRank('C', () => asset(base, () => fallback)),
+    );
   }
 
   List<Widget> _lodging() {
@@ -145,7 +153,7 @@ class _SailTownDialogState extends State<SailTownDialog> {
         _line('바이올렛이나 이네스와 이야기하면 오늘 상인의 질문에서 조언을 구할 수 있어요.'),
         for (final member in sailCompanions)
           _button(
-            '${member.name} · ${member.role} · ${_progress(member).rank.label}등급 · 호감도 ${c.engine.lodgingAffinity(member)}',
+            '${member.name} · ${member.role} · ${_rosterStatus(member)} · 호감도 ${c.engine.lodgingAffinity(member)}',
             () => setState(() {
               _companion = member;
               _lodgingMessage = null;
@@ -156,18 +164,12 @@ class _SailTownDialogState extends State<SailTownDialog> {
       ] else ...[
         Row(
           children: [
-            _portrait(companion.id, progress.rank.label),
-            Expanded(child: _line('${companion.name} · ${companion.role} · ${_progress(companion).rank.label}등급 · 호감도 ${c.engine.lodgingAffinity(companion)}')),
+            _portrait(companion.id, progress.grade),
+            Expanded(child: _line('${companion.name} · ${companion.role} · ${progress.grade}등급 · 호감도 ${c.engine.lodgingAffinity(companion)}')),
           ],
         ),
-        if (progress.source case final source?) ...[
-          _line('${progress.ability} ${progress.score} / 999 · $source 최고 등급 반영'),
-          if (progress.rank.next case final next?)
-            _line('다음 ${next.label}등급까지 ${next.minimum - progress.score}점'),
-          _line('동료 등급은 숙소와 외형에만 표시돼요. 항해 비용과 거래 조건은 그대로예요.'),
-        ] else
-          _line('${progress.ability} ${progress.score} / 999 · 이 직무의 학습 기록 연동은 준비 중이에요.'),
         _line('오늘 남은 대화 ${2 - c.engine.lodgingConversations(companion.id, c.now())}회'),
+        ..._companionStats(companion, progress),
         _button('동료 목록', () => setState(() => _companion = null), key: 'sail-lodging-companions'),
         if (_lodgingMessage != null)
           Semantics(liveRegion: true, child: _line(_lodgingMessage!)),
@@ -189,6 +191,57 @@ class _SailTownDialogState extends State<SailTownDialog> {
             key: 'sail-lodging-story-$i',
           ),
       ],
+    ];
+  }
+
+  /// 동료 목록 한 줄: 고용 여부와 현재 능력치.
+  String _rosterStatus(SailCompanion member) {
+    final perk = sailCompanionPerk(member.id);
+    final p = _progress(member);
+    if (perk == null) return '${p.grade}등급';
+    return c.engine.companionHired(member.id)
+        ? '${p.grade}등급 · ${perk.statName} ${p.stat}'
+        : '미고용(C등급 고용 가능)';
+  }
+
+  /// 동료 능력치 카드: 기본 능력치 + 학습 S 보너스 = 현재 능력치, 적용 중인 효과, C등급 고용 버튼.
+  List<Widget> _companionStats(SailCompanion companion, SailCompanionProgress progress) {
+    final perk = sailCompanionPerk(companion.id);
+    if (perk == null) return const [];
+    final hired = c.engine.companionHired(companion.id);
+    final stat = progress.stat;
+    final effect = SailCrewPerks.effectOf(companion.id, stat);
+    final bonus = progress.studyBonus;
+    final nextGrade = bonus < 4 ? ('B', 4 - bonus) : (bonus < 8 ? ('A', 8 - bonus) : null);
+    return [
+      Text(
+        '${perk.statName}: 기본 $kSailCompanionBaseStat + 학습 S 보너스 +$bonus = 현재 $stat',
+        key: ValueKey('sail-companion-stat-${companion.id}'),
+        style: kSailBody.copyWith(fontWeight: FontWeight.w800, color: SailColors.gold),
+      ),
+      _line('연결 과목: ${perk.subject} S등급 ${progress.sCount}개 · S 1개마다 +1(최대 +$kSailCompanionStudyCap)'),
+      if (nextGrade != null) _line('${nextGrade.$1}등급 외형까지 S등급 ${nextGrade.$2}개 더'),
+      if (hired)
+        Text(
+          '적용 중인 효과: $effect',
+          key: ValueKey('sail-companion-effect-${companion.id}'),
+          style: kSailBody.copyWith(color: SailColors.good, fontWeight: FontWeight.w800),
+        )
+      else ...[
+        _line('고용하면: $effect (능력치 1점당 ${perk.perPoint})'),
+        _button(
+          'C등급으로 고용 · ${sailFmt(kSailCompanionHireCost)}두캇',
+          c.state.gold < kSailCompanionHireCost
+              ? null
+              : () {
+                  final err = c.hireCompanion(companion.id);
+                  setState(() => _lodgingMessage = err ?? '${companion.name}과(와) 함께하게 됐어요! 이제 ${perk.statName} 효과가 실제 거래·항해에 적용돼요.');
+                },
+          key: 'sail-hire-companion-${companion.id}',
+          icon: Icons.handshake_outlined,
+        ),
+      ],
+      _line('고용하지 않아도 매매·출항은 그대로 할 수 있어요. 공부하면 동료 능력치가 올라가요.', color: SailColors.textDim),
     ];
   }
 

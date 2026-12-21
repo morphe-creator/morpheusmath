@@ -18,6 +18,7 @@ import '../domain/sail_world.dart';
 import 'sail_art.dart';
 import 'sail_controller.dart';
 import 'sail_dialogs.dart';
+import 'sail_info_button.dart';
 import 'sail_panels.dart';
 import 'sail_theme.dart';
 
@@ -496,12 +497,21 @@ class SailBrandCard extends StatelessWidget {
             child: Text('브랜드 이미지 $b / 100 · ${g.label}',
                 key: const ValueKey('sail-brand-value'), style: kSailBody.copyWith(fontWeight: FontWeight.w900, color: sailBrandColor(b))),
           ),
+          const SailInfoButton(
+            key: ValueKey('sail-info-brand'),
+            title: '브랜드 이미지',
+            lines: [
+              '등급: 0~19 불매 위기 · 20~39 평판 주의 · 40~69 보통 · 70~84 믿음직한 상단 · 85~ 존경받는 상단',
+              '70 이상이면 프리미엄 판매율↑ · 파는 값↑ · 입항세↓ · 흥정 성공률↑이에요.',
+              '40 미만이면 프리미엄 판매율↓ · 파는 값↓이고, 불매 위기(20 미만)에는 입항세가 올라가요.',
+              '지역 분쟁 때 고른 기업 결정(인도적 지원·고가 판매·중립)이 브랜드 이미지를 바꿔요. 브랜드는 다음 시즌으로 이어져요.',
+            ],
+          ),
         ]),
         const SizedBox(height: 4),
         LinearProgressIndicator(value: b / 100, color: sailBrandColor(b), backgroundColor: SailColors.holoDim, minHeight: 6),
         const SizedBox(height: 4),
         Text('효과: ${g.effect}', style: kSailBody.copyWith(fontSize: 12.5)),
-        const Text('등급: 0~19 불매 위기 · 20~39 평판 주의 · 40~69 보통 · 70~84 믿음직한 상단 · 85~ 존경받는 상단', style: kSailDim),
         if (!c.state.conflictsOn)
           const Text('이번 시즌은 지역 분쟁 이벤트가 꺼져 있어요.', style: kSailDim)
         else if (seen.isEmpty)

@@ -3,6 +3,7 @@ import 'dart:math';
 import 'package:morpheusmath/features/math_training/domain/geometry_diagram.dart';
 import 'package:morpheusmath/features/math_training/domain/geometry_skill_tree.dart';
 import 'package:morpheusmath/features/math_training/domain/math_problem.dart';
+import 'package:morpheusmath/features/math_training/domain/solution_hint_resolver.dart';
 import 'package:morpheusmath/features/math_training/data/elementary_geometry_concept_problem_generator.dart';
 
 class MiddleGeometryProblemGenerator {
@@ -1200,6 +1201,12 @@ class MiddleGeometryProblemGenerator {
     }
     final out = <MathProblem>[];
     final seen = <String>{};
+    if (levelId == 'M-GEO-45' && count > 0) {
+      for (final p in _diagonalComparison().take(count)) {
+        out.add(p);
+        seen.add(p.question);
+      }
+    }
     var sectorIndex = 0;
     var attempts = 0;
     while (out.length < count && attempts < count * 80) {
@@ -1769,6 +1776,56 @@ class MiddleGeometryProblemGenerator {
           labels: const ['trapezoid'],
         );
     }
+  }
+
+  List<MathProblem> _diagonalComparison() {
+    final h = 11 + _random.nextInt(9);
+    final n = 2 * h;
+    final d = 2 + _random.nextInt(3);
+    final common = '볼록사각형 ABCD의 대각선 AC와 BD는 O에서 수직으로 만난다. AC=BD=${n}cm, AO=OC=${h}cm이다.';
+    MathProblem item(String level, String stem, List<String> choices,
+        String prompt, String contrast, String step, String solution) {
+      final entries = choices.indexed.toList()..shuffle(_random);
+      return MathProblem(
+        question: [
+          '[대각선 조건 비교 · $level] $common',
+          stem,
+          for (final (i, option) in entries.indexed) '${i+1}. ${option.$2}',
+        ].join('\n'),
+        answer: '${1 + entries.indexWhere((e) => e.$1 == 0)}',
+        explanation: solution,
+        hint: encodeHorongHint([prompt, contrast, step, solution]),
+        geometryExtras: GeometryDiagramExtras(
+          kind: GeometryDiagramKind.middleQuadrilateral,
+          labels: ['diagonalComparison', if (level == '심화') 'offset'],
+          markedSides: [
+            '$h',
+            if (level != '기본') '${level == '심화' ? h+d : h}',
+            if (level != '기본') '${level == '심화' ? h-d : h}',
+          ],
+        ),
+      );
+    }
+    return [
+      item('기본', 'ABCD가 평행사변형일 때 BO의 길이는?',
+          [for (final j in [0,-2,-1,1,2]) '${h+j}cm'],
+          'ABCD가 이미 평행사변형이라면 O는 BD의 어느 위치일까?',
+          '대각선의 길이가 같아서가 아니라, 평행사변형이기 때문에 서로를 이등분해.',
+          'O는 BD의 중점이므로 BD 전체 길이를 2로 나눠 봐.',
+          '평행사변형의 대각선은 서로를 이등분하므로 BO=$n÷2=${h}cm야.'),
+      item('응용', '사각형의 종류 대신 BO=OD=${h}cm가 주어졌다. ABCD의 가장 구체적인 이름은?',
+          ['정사각형','정사각형이 아닌 직사각형','정사각형이 아닌 마름모','직사각형도 마름모도 아닌 평행사변형','평행사변형이 아닌 사각형'],
+          '이번엔 도형의 이름을 알려 주지 않았어. O가 어떤 선분의 중점인지 하나씩 살펴볼까?',
+          '앞에서는 이름을 보고 성질을 썼어. 이번에는 중점 조건으로 평행사변형인지 먼저 거꾸로 판단해야 해.',
+          'AO=OC, BO=OD라서 평행사변형이야. 두 대각선은 길이가 같고 수직이라는 점을 함께 써 봐.',
+          '서로를 이등분하므로 평행사변형이야. 대각선 길이가 같아 직사각형이고, 서로 수직이라 마름모이기도 해. 따라서 정사각형이야.'),
+      item('심화', '실측 결과 BO=${h+d}cm, OD=${h-d}cm였다. 그 밖의 조건이 같을 때 옳은 판단은?',
+          ['O가 BD의 중점이 아니므로 평행사변형이 아니다.','두 대각선의 길이가 같으므로 직사각형이다.','두 대각선이 수직이므로 마름모다.','O가 AC의 중점이므로 평행사변형이다.','두 대각선의 길이와 직각 조건만으로 정사각형이다.'],
+          '전체 길이와 직각은 그대로야. 앞에서 정사각형이라고 판단하기 전에 어떤 조건을 확인했지?',
+          '앞에서는 O가 두 대각선 모두의 중점이었어. 여기서는 AC만 반으로 나뉘고 BD는 그렇지 않아.',
+          'BO와 OD를 비교해 봐. 두 수의 합이 그대로라고 해서 두 수가 같다는 뜻은 아니야.',
+          'BO=${h+d}cm와 OD=${h-d}cm는 달라. 대각선이 서로를 이등분하지 않으므로 평행사변형이 아니고, 정사각형도 아니야.'),
+    ];
   }
 
   /// M-GEO-45 대각선 · 대각선이 만드는 삼각형 넓이

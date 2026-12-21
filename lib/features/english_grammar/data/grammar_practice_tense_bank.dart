@@ -173,7 +173,7 @@ final b10bPracticeBank = <GrammarPracticeItem>[
   gCompose('b10b-c27', '나는 내일 답을 알게 될 것이다.', ['I', 'will', 'know', 'the', 'answer', 'tomorrow'], 'know는 상태동사이므로 진행형이 아닌 미래의 상태 will know를 씁니다.', distractors: ['will be knowing', 'knowing'], tenseHint: '미래 상태'),
   gCompose('b10b-c28', '다음 주 이 시각 우리는 부산에 머물고 있을 것이다.', ['This', 'time', 'next', 'week', 'we', 'will', 'be', 'staying', 'in', 'Busan'], '다음 주 이 시각에 부산에 머무는 중인 장면이므로 will be staying을 씁니다.', distractors: ['will stay', 'stay'], tenseHint: '미래진행'),
   gCompose('b10b-c29', '그녀는 여덟 시에 Tom과 이야기하고 있을 것이다.', ['She', 'will', 'be', 'talking', 'to', 'Tom', 'at', 'eight'], '여덟 시에 Tom과 대화하는 중인 장면이므로 will be talking을 씁니다.', distractors: ['will talk', 'talks'], tenseHint: '미래진행'),
-  gCompose('b10b-c30', '그는 아홉 시에 일을 시작할 것이다.', ['He', 'will', 'start', 'work', 'at', 'nine'], '아홉 시에 일을 시작하는 한 번의 행동이므로 will start를 씁니다.', distractors: ['will be starting', 'starting'], tenseHint: '단순미래'),
+  gCompose('b10b-c30', '그녀는 정오에 회의를 시작할 것이다.', ['She', 'will', 'start', 'the', 'meeting', 'at', 'noon'], 'at noon은 시작 시각을 나타냅니다. 정오에 회의를 시작하는 한 번의 행동이므로 will start를 씁니다.', distractors: ['will be starting', 'starting'], tenseHint: '단순미래'),
 ];
 
 
@@ -221,7 +221,7 @@ final b11bPracticeBank = <GrammarPracticeItem>[
   gCompose('b11b-c4', '그는 2020년부터 이곳에서 살아왔다.', ['He', 'has', 'lived', 'here', 'since', '2020'], '과거에 시작해 지금까지 이어지는 기간이므로 has studied와 for three years를 함께 씁니다.', distractors: ['lived', 'have lived'], tenseHint: '계속'),
   // Word 작문 5–10 (단순과거 vs 현재완료)
   gCompose('b11b-c5', '나는 어제 그 영화를 봤다.', ['I', 'saw', 'the', 'movie', 'yesterday'], 'yesterday라는 끝난 과거 시점이 있으므로 현재완료가 아니라 단순과거 saw를 씁니다.', distractors: ['have seen', 'has seen'], tenseHint: '그때'),
-  gCompose('b11b-c6', '나는 그 영화를 본 적이 있다.', ['I', 'have', 'seen', 'the', 'movie'], '정확한 시점보다 지금까지의 경험을 말하므로 현재완료 have seen을 씁니다.', distractors: ['saw', 'seen'], tenseHint: '경험'),
+  gCompose('b11b-c6', '나는 전에 그 박물관을 방문한 적이 있다.', ['I', 'have', 'visited', 'the', 'museum', 'before'], 'before로 지금까지의 경험을 말하므로 현재완료 have visited를 씁니다.', distractors: ['has', 'visit'], tenseHint: '경험'),
   gCompose('b11b-c7', '그녀는 열쇠를 잃어버렸다. 지금 열쇠가 없다.', ['She', 'has', 'lost', 'her', 'key'], '열쇠를 잃은 과거의 일이 현재의 분실 상태와 연결되므로 has lost를 씁니다.', distractors: ['lost', 'have lost'], tenseHint: '결과'),
   gCompose('b11b-c8', '우리는 작년에 부산을 방문했다.', ['We', 'visited', 'Busan', 'last', 'year'], 'last year는 이미 끝난 과거 기간이므로 현재완료가 아니라 단순과거 visited를 씁니다.', distractors: ['have visited', 'has visited'], tenseHint: '그때'),
   gCompose('b11b-c9', '나는 중학교 때부터 Tom을 알고 지냈다.', ['I', 'have', 'known', 'Tom', 'since', 'middle', 'school'], '중학교 때라는 시작점부터 지금까지 아는 상태가 이어지므로 have known과 since를 씁니다.', distractors: ['knew', 'have knew'], tenseHint: '계속'),
@@ -232,7 +232,7 @@ final b11bPracticeBank = <GrammarPracticeItem>[
   gCompose('b11b-c13', '나는 열쇠를 잃어버렸다.', ['I', 'have', 'lost', 'my', 'key'], '열쇠를 잃어 지금도 찾지 못하는 결과가 남아 있으므로 have lost를 씁니다.', distractors: ['lost', 'has lost'], tenseHint: '결과'),
   gCompose('b11b-c14', '그녀는 3년 동안 영어를 공부해 왔다.', ['She', 'has', 'studied', 'English', 'for', 'three', 'years'], '3년 전부터 지금까지 이어지는 기간이므로 has studied와 for three years를 씁니다.', distractors: ['studied', 'have studied'], tenseHint: '계속'),
   gCompose('b11b-c15', '나는 어제 Tom을 봤다.', ['I', 'saw', 'Tom', 'yesterday'], 'yesterday가 끝난 과거 시점을 명시하므로 단순과거 saw를 씁니다.', distractors: ['have seen', 'has seen'], tenseHint: '그때'),
-  gCompose('b11b-c16', '나는 그 영화를 본 적이 있다.', ['I', 'have', 'seen', 'the', 'movie'], '언제 보았는지보다 지금까지 본 경험 자체가 중요하므로 have seen을 씁니다.', distractors: ['saw', 'seen'], tenseHint: '경험'),
+  gCompose('b11b-c16', '그는 한 번도 말을 타 본 적이 없다.', ['He', 'has', 'never', 'ridden', 'a', 'horse'], '경험이 없을 때 has never 뒤에 과거분사 ridden을 씁니다.', distractors: ['rode', 'ride'], tenseHint: '경험'),
   gCompose('b11b-c17', 'Tom은 2020년에 서울로 이사했다.', ['Tom', 'moved', 'to', 'Seoul', 'in', '2020'], 'in 2020은 끝난 과거의 시점이므로 현재완료가 아니라 단순과거 moved를 씁니다.', distractors: ['has moved', 'have moved'], tenseHint: '그때'),
   gCompose('b11b-c18', '나는 이곳에서 3년 동안 살아왔다.', ['I', 'have', 'lived', 'here', 'for', 'three', 'years'], '3년 전부터 지금까지 거주가 이어지고 있으므로 have lived와 for three years를 씁니다.', distractors: ['lived', 'has lived'], tenseHint: '계속'),
   gCompose('b11b-c19', '나는 일본에 두 번 가 본 적이 있다.', ['I', 'have', 'been', 'to', 'Japan', 'twice'], '일본에 간 경험의 횟수를 지금까지의 범위에서 말하므로 have been을 씁니다.', distractors: ['went', 'have gone'], tenseHint: '경험'),
@@ -279,10 +279,10 @@ final b11cPracticeBank = <GrammarPracticeItem>[
   gCompose('b11c-c24', '내가 집에 도착했을 때 남동생은 이미 저녁을 먹은 뒤였다.', ['When', 'I', 'arrived', 'home', 'my', 'brother', 'had', 'already', 'eaten', 'dinner'], '내가 집에 도착했을 때를 기준으로 남동생이 저녁을 먼저 먹었으므로 had already eaten을 씁니다.', distractors: ['ate', 'has eaten'], tenseHint: '과거완료'),
   gCompose('b11c-c25', '나는 저녁을 다 먹은 뒤 산책하러 나갔다.', ['After', 'I', 'had', 'finished', 'dinner', 'I', 'went', 'for', 'a', 'walk'], 'after절이 순서를 보여 주지만, 먼저 끝난 일을 강조하려고 had finished를 사용한 문장입니다. 단순과거 finished도 가능합니다.', distractors: ['finish', 'have finished'], tenseHint: '과거완료'),
   gCompose('b11c-c26', 'Tom은 세 시간밖에 자지 못했기 때문에 피곤했다.', ['Tom', 'was', 'tired', 'because', 'he', 'had', 'slept', 'only', 'three', 'hours'], '피곤했던 과거 상태보다 세 시간밖에 자지 못한 일이 앞서 있었으므로 had slept를 씁니다.', distractors: ['slept', 'has slept'], tenseHint: '과거완료'),
-  gCompose('b11c-c27', '그녀는 이전에 비행기를 타 본 적이 없어서 긴장했다.', ['She', 'was', 'nervous', 'because', 'she', 'had', 'never', 'flown', 'before'], '긴장한 시점보다 비행기를 타 본 적이 없었던 경험이 앞서므로 had never flown을 씁니다.', distractors: ['never flew', 'never flown'], tenseHint: '과거완료'),
-  gCompose('b11c-c28', '우리가 도착했을 때 영화는 이미 시작한 뒤였다.', ['When', 'we', 'arrived', 'the', 'movie', 'had', 'started'], '우리가 도착한 과거 기준점보다 영화가 먼저 시작했으므로 had started를 씁니다.', distractors: ['started', 'starts'], tenseHint: '과거완료'),
-  gCompose('b11c-c29', '나는 어제 아홉 시에 역에 도착했다.', ['I', 'arrived', 'at', 'the', 'station', 'at', 'nine', 'yesterday'], '어제 아홉 시에 일어난 한 과거 사건이므로 단순과거 arrived를 씁니다.', distractors: ['had arrived', 'arrive'], tenseHint: '단순과거'),
-  gCompose('b11c-c30', '내가 그녀에게 전화했을 때 그녀는 이미 잠든 뒤였다.', ['When', 'I', 'called', 'her', 'she', 'had', 'fallen', 'asleep'], '전화한 시점보다 그녀가 먼저 잠들었으므로 had fallen asleep를 씁니다.', distractors: ['fell asleep', 'falls asleep'], tenseHint: '과거완료'),
+  gCompose('b11c-c27', '그는 전에 눈을 본 적이 없어서 놀랐다.', ['He', 'was', 'surprised', 'because', 'he', 'had', 'never', 'seen', 'snow', 'before'], '놀란 과거 시점까지 눈을 본 경험이 없었으므로 had never seen을 씁니다.', distractors: ['never saw', 'never seen'], tenseHint: '과거완료'),
+  gCompose('b11c-c28', '우리가 극장에 도착했을 때 공연은 이미 끝나 있었다.', ['When', 'we', 'reached', 'the', 'theater', 'the', 'show', 'had', 'already', 'ended'], '극장에 도착한 과거 기준점보다 공연 종료가 앞서므로 had already ended를 씁니다.', distractors: ['ends', 'has'], tenseHint: '과거완료'),
+  gCompose('b11c-c29', '우리는 어제 여섯 시에 집을 나섰다.', ['We', 'left', 'home', 'at', 'six', 'yesterday'], '어제 여섯 시에 일어난 한 번의 과거 사건이므로 단순과거 left를 씁니다.', distractors: ['had left', 'leave'], tenseHint: '단순과거'),
+  gCompose('b11c-c30', '내가 집에 왔을 때 동생은 이미 떠나고 없었다.', ['When', 'I', 'got', 'home', 'my', 'brother', 'had', 'already', 'left'], '내가 집에 온 과거 시점보다 동생의 출발이 먼저이므로 had already left를 씁니다.', distractors: ['leaves', 'has'], tenseHint: '과거완료'),
 ];
 
 final b11dPracticeBank = <GrammarPracticeItem>[
@@ -300,7 +300,7 @@ final b11dPracticeBank = <GrammarPracticeItem>[
   gCompose('b11d-c10', '다음 달이면 나는 Tom을 안 지 10년이 된다.', ['By', 'next', 'month', 'I', 'will', 'have', 'known', 'Tom', 'for', 'ten', 'years'], '다음 달까지 Tom을 안 기간이 10년이 되므로 will have known을 씁니다. know는 상태동사입니다.', distractors: ['will know', 'have known'], tenseHint: '미래완료'),
   // 확장 11–30
   gCompose('b11d-c11', '다음 주 금요일까지 우리는 그 프로젝트를 끝내 놓았을 것이다.', ['By', 'next', 'Friday', 'we', 'will', 'have', 'finished', 'the', 'project'], '다음 주 금요일이라는 기한까지 프로젝트가 완료된 상태가 될 것이므로 will have finished를 씁니다.', distractors: ['will finish', 'have finished'], tenseHint: '미래완료'),
-  gCompose('b11d-c12', '그녀는 열 시까지는 도착해 있을 것이다.', ['She', 'will', 'have', 'arrived', 'by', 'ten'], '열 시까지 도착을 마친 상태를 말하므로 will have arrived를 씁니다.', distractors: ['will arrive', 'arrived'], tenseHint: '미래완료'),
+  gCompose('b11d-c12', '여덟 시까지는 버스가 이미 떠났을 것이다.', ['The', 'bus', 'will', 'have', 'left', 'by', 'eight'], '여덟 시에는 이미 떠난 상태를 예상하므로 will have left를 씁니다.', distractors: ['will leave', 'leaves'], tenseHint: '미래완료'),
   gCompose('b11d-c13', '정오까지 나는 보고서를 끝내 놓았을 것이다.', ['By', 'noon', 'I', 'will', 'have', 'finished', 'the', 'report'], '정오라는 미래 기준점까지 보고서가 완료된 상태가 될 것이므로 will have finished를 씁니다.', distractors: ['will finish', 'finish'], tenseHint: '미래완료'),
   gCompose('b11d-c14', '내년이 되면 그녀는 열 개 나라를 방문한 경험이 쌓여 있을 것이다.', ['By', 'next', 'year', 'she', 'will', 'have', 'visited', 'ten', 'countries'], '내년까지 방문 경험이 열 나라로 누적되므로 will have visited를 씁니다.', distractors: ['will visit', 'has visited'], tenseHint: '미래완료'),
   gCompose('b11d-c15', '다음 달이 되면 나는 이곳에서 산 지 10년이 된다.', ['By', 'next', 'month', 'I', 'will', 'have', 'lived', 'here', 'for', 'ten', 'years'], '다음 달까지 이곳에 산 기간이 10년이 되므로 will have lived를 씁니다.', distractors: ['will live', 'lived'], tenseHint: '미래완료'),
@@ -308,15 +308,15 @@ final b11dPracticeBank = <GrammarPracticeItem>[
   gCompose('b11d-c17', '나는 열 시까지 일을 끝낼 것이다.', ['I', 'will', 'finish', 'the', 'work', 'by', 'ten'], '열 시까지 끝낼 미래 행동을 말할 뿐 완료된 상태를 기준으로 삼지 않으므로 will finish가 자연스럽습니다.', distractors: ['will have finished', 'finish'], tenseHint: '단순미래'),
   gCompose('b11d-c18', '열 시가 되었을 때는 일을 이미 끝내 놓았을 것이다.', ['By', 'ten', 'I', 'will', 'have', 'finished', 'the', 'work'], '열 시라는 기준점에 이미 일이 끝난 상태를 말하므로 will have finished를 씁니다.', distractors: ['will finish', 'finished'], tenseHint: '미래완료'),
   gCompose('b11d-c19', '네가 도착할 때쯤이면 나는 저녁을 다 먹었을 것이다.', ['By', 'the', 'time', 'you', 'arrive', 'I', 'will', 'have', 'finished', 'dinner'], '네가 도착할 때까지 저녁을 끝낸 상태가 될 것이므로 will have finished를 씁니다.', distractors: ['will finish', 'have finished'], tenseHint: '미래완료'),
-  gCompose('b11d-c20', '그녀는 열 시에 도착할 것이다.', ['She', 'will', 'arrive', 'at', 'ten'], '열 시에 도착하는 행동을 말하므로 단순미래 will arrive를 씁니다. 열 시까지 도착 완료를 강조하면 will have arrived입니다.', distractors: ['will have arrived', 'arrives'], tenseHint: '단순미래'),
+  gCompose('b11d-c20', '버스는 여덟 시에 출발할 것이다.', ['The', 'bus', 'will', 'leave', 'at', 'eight'], '여덟 시라는 출발 시각에 일어날 행동을 말하므로 단순미래 will leave를 씁니다. 여덟 시까지 이미 떠난 상태를 말하면 will have left입니다.', distractors: ['will have left', 'leaves'], tenseHint: '단순미래'),
   gCompose('b11d-c21', '나는 오늘 밤 숙제를 끝낼 것이다.', ['I', 'will', 'finish', 'my', 'homework', 'tonight'], '오늘 밤 숙제를 끝내는 미래 행동 자체를 말하므로 단순미래 will finish를 씁니다.', distractors: ['will have finished', 'have finished'], tenseHint: '단순미래'),
   gCompose('b11d-c22', '나는 열 시까지는 숙제를 다 끝내 놓았을 것이다.', ['I', 'will', 'have', 'finished', 'my', 'homework', 'by', 'ten'], '열 시라는 미래 기준점까지 숙제를 끝낸 상태가 될 것이므로 미래완료 will have finished를 씁니다.', distractors: ['will finish', 'finished'], tenseHint: '미래완료'),
   gCompose('b11d-c23', '그때가 되면 그녀는 파리를 두 번 방문한 경험이 있게 될 것이다.', ['By', 'then', 'she', 'will', 'have', 'visited', 'Paris', 'twice'], '그때까지 파리를 두 번 방문한 경험이 누적되므로 will have visited를 씁니다.', distractors: ['will visit', 'visited'], tenseHint: '미래완료'),
   gCompose('b11d-c24', '금요일까지 보고서를 끝내겠다는 계획이다.', ['I', 'will', 'finish', 'the', 'report', 'by', 'Friday'], '금요일까지 끝내겠다는 미래 행동을 말하므로 will finish를 씁니다. 금요일 시점에 이미 완료된 상태를 강조하면 미래완료가 됩니다.', distractors: ['will have finished', 'finish'], tenseHint: '단순미래'),
   gCompose('b11d-c25', '금요일까지는 보고서를 끝내 놓았을 것이다.', ['I', 'will', 'have', 'finished', 'the', 'report', 'by', 'Friday'], '금요일이라는 미래 기준점에 보고서가 이미 끝난 상태를 말하므로 will have finished를 씁니다.', distractors: ['will finish', 'have finished'], tenseHint: '미래완료'),
-  gCompose('b11d-c26', '우리가 도착할 때쯤이면 영화는 이미 시작했을 것이다.', ['By', 'the', 'time', 'we', 'arrive', 'the', 'movie', 'will', 'have', 'started'], '우리가 도착할 미래 기준점까지 영화가 시작된 상태가 될 것이므로 will have started를 씁니다.', distractors: ['will start', 'started'], tenseHint: '미래완료'),
-  gCompose('b11d-c27', '내년이면 나는 이곳에서 산 지 5년이 된다.', ['By', 'next', 'year', 'I', 'will', 'have', 'lived', 'here', 'for', 'five', 'years'], '내년이라는 기준점까지 이곳에 산 기간이 5년이 되므로 will have lived를 씁니다.', distractors: ['will live', 'lived'], tenseHint: '미래완료'),
-  gCompose('b11d-c28', '그녀는 다음 주까지 그 책을 다 읽었을 것이다.', ['She', 'will', 'have', 'read', 'the', 'book', 'by', 'next', 'week'], '다음 주까지 책 읽기를 끝낸 상태가 될 것이므로 will have read를 씁니다.', distractors: ['will read', 'reads'], tenseHint: '미래완료'),
-  gCompose('b11d-c29', '나는 내일 보고서를 끝낼 것이다.', ['I', 'will', 'finish', 'the', 'report', 'tomorrow'], '내일 보고서를 끝내는 행동을 말하므로 단순미래 will finish를 씁니다.', distractors: ['will have finished', 'finish'], tenseHint: '단순미래'),
-  gCompose('b11d-c30', '네가 집에 도착할 때쯤이면 나는 저녁을 다 먹었을 것이다.', ['By', 'the', 'time', 'you', 'get', 'home', 'I', 'will', 'have', 'eaten', 'dinner'], '네가 도착할 미래 기준점까지 저녁을 먹은 상태가 될 것이므로 will have eaten을 씁니다.', distractors: ['will eat', 'ate'], tenseHint: '미래완료'),
+  gCompose('b11d-c26', '우리가 역에 도착할 때쯤 기차는 이미 떠났을 것이다.', ['By', 'the', 'time', 'we', 'reach', 'the', 'station', 'the', 'train', 'will', 'have', 'left'], '역에 도착하는 미래 시점보다 기차의 출발이 먼저이므로 will have left를 씁니다. 기준 시점을 나타내는 by the time 절에는 현재형 reach를 씁니다.', distractors: ['will leave', 'leaves'], tenseHint: '미래완료'),
+  gCompose('b11d-c27', '오는 6월이면 그는 여기에서 일한 지 2년이 된다.', ['By', 'this', 'coming', 'June', 'he', 'will', 'have', 'worked', 'here', 'for', 'two', 'years'], '6월이라는 기준점까지 일한 기간이 2년으로 쌓이므로 will have worked를 씁니다. 진행형 will have been working도 가능하지만, 이 문항은 단순 미래완료형으로 씁니다.', distractors: ['will work', 'works'], tenseHint: '미래완료 · 진행형 아님'),
+  gCompose('b11d-c28', '토요일까지 그녀는 세 장을 다 읽었을 것이다.', ['She', 'will', 'have', 'read', 'three', 'chapters', 'by', 'Saturday'], '토요일이라는 미래 기준점에 이미 읽은 분량이 세 장이 되므로 will have read를 씁니다.', distractors: ['will read', 'reads'], tenseHint: '미래완료'),
+  gCompose('b11d-c29', '나는 내일 그에게 전화할 것이다.', ['I', 'will', 'call', 'him', 'tomorrow'], '내일 할 행동을 예고하므로 단순미래 will call을 씁니다.', distractors: ['will have called', 'called'], tenseHint: '단순미래'),
+  gCompose('b11d-c30', '네가 돌아올 때쯤 나는 설거지를 끝내 놓았을 것이다.', ['By', 'the', 'time', 'you', 'return', 'I', 'will', 'have', 'finished', 'the', 'dishes'], '네가 돌아오는 미래 기준점까지 설거지를 끝낸 상태가 되므로 will have finished를 씁니다. 기준 시점을 나타내는 시간절에는 현재형 return을 씁니다.', distractors: ['will return', 'finish'], tenseHint: '미래완료'),
 ];

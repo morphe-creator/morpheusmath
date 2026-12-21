@@ -48,6 +48,62 @@ class WordTtsService {
     await _speak(text, language: 'en-US');
   }
 
+  /// 일본어(ja-JP) TTS 사용 가능 여부를 확인한다. 미지원 환경에서는 false를 반환한다.
+  Future<bool> isJapaneseAvailable() async {
+    if (!_ready) await _init();
+    if (!_ready) return false;
+    try {
+      final jaJp = await _tts.isLanguageAvailable('ja-JP');
+      if (jaJp == true || jaJp == 1) return true;
+      final ja = await _tts.isLanguageAvailable('ja');
+      return ja == true || ja == 1;
+    } catch (e) {
+      debugPrint('WordTtsService.isJapaneseAvailable: ');
+      return false;
+    }
+  }
+
+  /// 일본어 발음을 재생한다. 보통 속도(rate=0.45), 느리게(rate=0.29).
+  /// 기기 TTS가 일본어를 지원하지 않거나 오류 시 false를 반환한다.
+  Future<bool> speakJapanese(
+    String text, {
+    double rate = 0.45,
+    double? volume,
+  }) async {
+    if (text.trim().isEmpty) return false;
+    if (!_ready) await _init();
+    if (!_ready) return false;
+    try {
+      await _tts.stop();
+      var lang = 'ja-JP';
+      try {
+        final ok = await _tts.isLanguageAvailable('ja-JP');
+        if (ok != true && ok != 1) {
+          final okJa = await _tts.isLanguageAvailable('ja');
+          if (okJa == true || okJa == 1) {
+            lang = 'ja';
+          } else {
+            return false;
+          }
+        }
+      } catch (_) {
+        // 일부 플랫폼은 isLanguageAvailable 조회가 실패해도 setLanguage가 동작할 수 있다.
+      }
+      await _tts.setLanguage(lang);
+      await _tts.setPitch(1.0);
+      await _tts.setVolume((volume ?? 1.0).clamp(0.0, 1.0));
+      await _tts.setSpeechRate(rate);
+      await _tts.speak(text);
+      return true;
+    } catch (e) {
+      debugPrint('WordTtsService.speakJapanese: ');
+      return false;
+    }
+  }
+
+  /// 일본어 느리게(약 0.65x) 재생.
+  Future<bool> speakJapaneseSlow(String text, {double? volume}) =>
+      speakJapanese(text, rate: 0.29, volume: volume);
   Future<void> speakKorean(String text, {double rate = 0.45, double? volume}) async {
     await _speak(koreanSpeechText(text), language: 'ko-KR', rate: rate, volume: volume);
   }
@@ -56,6 +112,18 @@ class WordTtsService {
   Future<void> speakKoreanWhile(String text, bool Function() shouldSpeak) =>
       _speak(koreanSpeechText(text), language: 'ko-KR', rate: 0.45,
           shouldSpeak: shouldSpeak);
+
+  /// 화면을 떠나면 대기 중인 한국어 음성을 취소한다.
+  Future<void> speakKoreanAtRateWhile(
+    String text,
+    bool Function() shouldSpeak, {
+    required double rate,
+  }) => _speak(
+    koreanSpeechText(text),
+    language: 'ko-KR',
+    rate: rate,
+    shouldSpeak: shouldSpeak,
+  );
 
   /// 기기 TTS 목소리 목록. 실패하면 빈 목록(앱은 기본 ko-KR로 읽으면 된다).
   Future<List<Map<String, String>>> listVoices() async {

@@ -32,7 +32,7 @@ const grammarParticipleSummaryLevels = <GrammarLevel>[
 const d52uGlossary = <GrammarGlossaryEntry>[
   GrammarGlossaryEntry(
     term: '완전한 절',
-    definition: '주어와 핵심 동사가 갖춰져 하나의 사건이나 상태 관계가 완성된 절입니다. Mina finished her homework.',
+    definition: '주어·동사와 그 동사가 요구하는 자리가 갖춰진 절이에요. Mina finished her homework.에서 her homework까지 채워져 있어요. when을 붙이면 성분은 그대로지만 시간 부사절로 주절과 함께 써요.',
   ),
   GrammarGlossaryEntry(
     term: '중심 문장',

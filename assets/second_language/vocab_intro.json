@@ -1,0 +1,1128 @@
+{
+  "units": [
+    {
+      "id": "vocab_greetings",
+      "title": "시간과 상황에 맞는 인사",
+      "summary": "아침·낮·저녁 인사와 감사, 사과를 상황별로 들어요.",
+      "isReady": true,
+      "words": [
+        {
+          "word": "おはようございます",
+          "reading": "おはようございます",
+          "romaji": "ohayou gozaimasu",
+          "meaningKo": "안녕하세요(아침의 공손한 인사)"
+        },
+        {
+          "word": "こんにちは",
+          "reading": "こんにちは",
+          "romaji": "konnichiwa",
+          "meaningKo": "안녕하세요(낮 인사)"
+        },
+        {
+          "word": "こんばんは",
+          "reading": "こんばんは",
+          "romaji": "konbanwa",
+          "meaningKo": "안녕하세요(저녁 인사)"
+        },
+        {
+          "word": "ありがとうございます",
+          "reading": "ありがとうございます",
+          "romaji": "arigatou gozaimasu",
+          "meaningKo": "감사합니다."
+        },
+        {
+          "word": "すみません",
+          "reading": "すみません",
+          "romaji": "sumimasen",
+          "meaningKo": "실례합니다 또는 죄송합니다."
+        },
+        {
+          "word": "また明日。",
+          "reading": "またあした",
+          "romaji": "mata ashita",
+          "meaningKo": "내일 또 봐요."
+        },
+        {
+          "word": "ごめんなさい",
+          "reading": "ごめんなさい",
+          "romaji": "gomen nasai",
+          "meaningKo": "미안해요."
+        },
+        {
+          "word": "失礼します。",
+          "reading": "しつれいします",
+          "romaji": "shitsurei shimasu",
+          "meaningKo": "실례하겠습니다."
+        }
+      ],
+      "questions": [],
+      "number": 1
+    },
+    {
+      "id": "vocab_daily",
+      "title": "이름과 출신 소개",
+      "summary": "처음 만난 상대에게 인사하고 내 소개를 한 문장씩 말해요.",
+      "isReady": true,
+      "words": [
+        {
+          "word": "はじめまして。",
+          "reading": "はじめまして",
+          "romaji": "hajimemashite",
+          "meaningKo": "처음 뵙겠습니다."
+        },
+        {
+          "word": "私はミナです。",
+          "reading": "わたしはみなです",
+          "romaji": "watashi wa Mina desu",
+          "meaningKo": "저는 미나예요."
+        },
+        {
+          "word": "名前は何ですか。",
+          "reading": "なまえはなんですか",
+          "romaji": "namae wa nan desu ka",
+          "meaningKo": "이름이 뭐예요?"
+        },
+        {
+          "word": "韓国から来ました。",
+          "reading": "かんこくからきました",
+          "romaji": "Kankoku kara kimashita",
+          "meaningKo": "한국에서 왔어요."
+        },
+        {
+          "word": "中学生です。",
+          "reading": "ちゅうがくせいです",
+          "romaji": "chuugakusei desu",
+          "meaningKo": "중학생이에요."
+        },
+        {
+          "word": "高校生です。",
+          "reading": "こうこうせいです",
+          "romaji": "koukousei desu",
+          "meaningKo": "고등학생이에요."
+        },
+        {
+          "word": "よろしくお願いします。",
+          "reading": "よろしくおねがいします",
+          "romaji": "yoroshiku onegai shimasu",
+          "meaningKo": "잘 부탁드립니다."
+        }
+      ],
+      "questions": [],
+      "number": 2
+    },
+    {
+      "id": "vocab_numbers_1",
+      "title": "숫자 1~20",
+      "summary": "1부터 읽고 10 뒤에 일의 자리 숫자가 붙는 규칙을 찾아요. 4·7·9는 기본형 よん·なな·きゅう로 익혀요.",
+      "isReady": true,
+      "words": [
+        {
+          "word": "一",
+          "reading": "いち",
+          "romaji": "ichi",
+          "meaningKo": "1"
+        },
+        {
+          "word": "二",
+          "reading": "に",
+          "romaji": "ni",
+          "meaningKo": "2"
+        },
+        {
+          "word": "三",
+          "reading": "さん",
+          "romaji": "san",
+          "meaningKo": "3"
+        },
+        {
+          "word": "四",
+          "reading": "よん",
+          "romaji": "yon",
+          "meaningKo": "4"
+        },
+        {
+          "word": "五",
+          "reading": "ご",
+          "romaji": "go",
+          "meaningKo": "5"
+        },
+        {
+          "word": "六",
+          "reading": "ろく",
+          "romaji": "roku",
+          "meaningKo": "6"
+        },
+        {
+          "word": "七",
+          "reading": "なな",
+          "romaji": "nana",
+          "meaningKo": "7"
+        },
+        {
+          "word": "八",
+          "reading": "はち",
+          "romaji": "hachi",
+          "meaningKo": "8"
+        },
+        {
+          "word": "九",
+          "reading": "きゅう",
+          "romaji": "kyuu",
+          "meaningKo": "9"
+        },
+        {
+          "word": "十",
+          "reading": "じゅう",
+          "romaji": "juu",
+          "meaningKo": "10"
+        },
+        {
+          "word": "十一",
+          "reading": "じゅういち",
+          "romaji": "juuichi",
+          "meaningKo": "11"
+        },
+        {
+          "word": "十二",
+          "reading": "じゅうに",
+          "romaji": "juuni",
+          "meaningKo": "12"
+        },
+        {
+          "word": "十三",
+          "reading": "じゅうさん",
+          "romaji": "juusan",
+          "meaningKo": "13"
+        },
+        {
+          "word": "十四",
+          "reading": "じゅうよん",
+          "romaji": "juuyon",
+          "meaningKo": "14"
+        },
+        {
+          "word": "十五",
+          "reading": "じゅうご",
+          "romaji": "juugo",
+          "meaningKo": "15"
+        },
+        {
+          "word": "十六",
+          "reading": "じゅうろく",
+          "romaji": "juuroku",
+          "meaningKo": "16"
+        },
+        {
+          "word": "十七",
+          "reading": "じゅうなな",
+          "romaji": "juunana",
+          "meaningKo": "17"
+        },
+        {
+          "word": "十八",
+          "reading": "じゅうはち",
+          "romaji": "juuhachi",
+          "meaningKo": "18"
+        },
+        {
+          "word": "十九",
+          "reading": "じゅうきゅう",
+          "romaji": "juukyuu",
+          "meaningKo": "19"
+        },
+        {
+          "word": "二十",
+          "reading": "にじゅう",
+          "romaji": "nijuu",
+          "meaningKo": "20"
+        }
+      ],
+      "questions": [],
+      "number": 3
+    },
+    {
+      "id": "vocab_numbers_2",
+      "title": "숫자 21~40",
+      "summary": "십의 자리와 일의 자리를 이어 읽어요.",
+      "isReady": true,
+      "words": [
+        {
+          "word": "二十一",
+          "reading": "にじゅういち",
+          "romaji": "nijuuichi",
+          "meaningKo": "21"
+        },
+        {
+          "word": "二十二",
+          "reading": "にじゅうに",
+          "romaji": "nijuuni",
+          "meaningKo": "22"
+        },
+        {
+          "word": "二十三",
+          "reading": "にじゅうさん",
+          "romaji": "nijuusan",
+          "meaningKo": "23"
+        },
+        {
+          "word": "二十四",
+          "reading": "にじゅうよん",
+          "romaji": "nijuuyon",
+          "meaningKo": "24"
+        },
+        {
+          "word": "二十五",
+          "reading": "にじゅうご",
+          "romaji": "nijuugo",
+          "meaningKo": "25"
+        },
+        {
+          "word": "二十六",
+          "reading": "にじゅうろく",
+          "romaji": "nijuuroku",
+          "meaningKo": "26"
+        },
+        {
+          "word": "二十七",
+          "reading": "にじゅうなな",
+          "romaji": "nijuunana",
+          "meaningKo": "27"
+        },
+        {
+          "word": "二十八",
+          "reading": "にじゅうはち",
+          "romaji": "nijuuhachi",
+          "meaningKo": "28"
+        },
+        {
+          "word": "二十九",
+          "reading": "にじゅうきゅう",
+          "romaji": "nijuukyuu",
+          "meaningKo": "29"
+        },
+        {
+          "word": "三十",
+          "reading": "さんじゅう",
+          "romaji": "sanjuu",
+          "meaningKo": "30"
+        },
+        {
+          "word": "三十一",
+          "reading": "さんじゅういち",
+          "romaji": "sanjuuichi",
+          "meaningKo": "31"
+        },
+        {
+          "word": "三十二",
+          "reading": "さんじゅうに",
+          "romaji": "sanjuuni",
+          "meaningKo": "32"
+        },
+        {
+          "word": "三十三",
+          "reading": "さんじゅうさん",
+          "romaji": "sanjuusan",
+          "meaningKo": "33"
+        },
+        {
+          "word": "三十四",
+          "reading": "さんじゅうよん",
+          "romaji": "sanjuuyon",
+          "meaningKo": "34"
+        },
+        {
+          "word": "三十五",
+          "reading": "さんじゅうご",
+          "romaji": "sanjuugo",
+          "meaningKo": "35"
+        },
+        {
+          "word": "三十六",
+          "reading": "さんじゅうろく",
+          "romaji": "sanjuuroku",
+          "meaningKo": "36"
+        },
+        {
+          "word": "三十七",
+          "reading": "さんじゅうなな",
+          "romaji": "sanjuunana",
+          "meaningKo": "37"
+        },
+        {
+          "word": "三十八",
+          "reading": "さんじゅうはち",
+          "romaji": "sanjuuhachi",
+          "meaningKo": "38"
+        },
+        {
+          "word": "三十九",
+          "reading": "さんじゅうきゅう",
+          "romaji": "sanjuukyuu",
+          "meaningKo": "39"
+        },
+        {
+          "word": "四十",
+          "reading": "よんじゅう",
+          "romaji": "yonjuu",
+          "meaningKo": "40"
+        }
+      ],
+      "number": 4,
+      "questions": [
+        {
+          "id": "vocab_numbers_2_q01",
+          "badge": "숫자 · 듣기",
+          "prompt": "숫자 21~40 · 듣기 1",
+          "subPrompt": "일본어 음성을 듣고 알맞은 수를 고르세요.",
+          "choices": [
+            "22",
+            "21",
+            "31",
+            "32"
+          ],
+          "correctIndex": 1,
+          "explanation": "二十一 (にじゅういち) = 21",
+          "ttsText": "にじゅういち",
+          "isListening": true
+        },
+        {
+          "id": "vocab_numbers_2_q02",
+          "badge": "숫자 · 듣기",
+          "prompt": "숫자 21~40 · 듣기 2",
+          "subPrompt": "일본어 음성을 듣고 알맞은 수를 고르세요.",
+          "choices": [
+            "24",
+            "36",
+            "40",
+            "34"
+          ],
+          "correctIndex": 3,
+          "explanation": "三十四 (さんじゅうよん) = 34",
+          "ttsText": "さんじゅうよん",
+          "isListening": true
+        },
+        {
+          "id": "vocab_numbers_2_q03",
+          "badge": "숫자 · 읽기",
+          "prompt": "二十八",
+          "subPrompt": "일본어 표기를 읽고 알맞은 수를 고르세요.",
+          "choices": [
+            "38",
+            "29",
+            "28",
+            "23"
+          ],
+          "correctIndex": 2,
+          "explanation": "二十八 (にじゅうはち) = 28"
+        },
+        {
+          "id": "vocab_numbers_2_q04",
+          "badge": "숫자 · 읽기",
+          "prompt": "三十九",
+          "subPrompt": "일본어 표기를 읽고 알맞은 수를 고르세요.",
+          "choices": [
+            "39",
+            "29",
+            "33",
+            "37"
+          ],
+          "correctIndex": 0,
+          "explanation": "三十九 (さんじゅうきゅう) = 39"
+        },
+        {
+          "id": "vocab_numbers_2_q05",
+          "badge": "숫자 · 읽기",
+          "prompt": "四十",
+          "subPrompt": "일본어 표기를 읽고 알맞은 수를 고르세요.",
+          "choices": [
+            "30",
+            "40",
+            "34",
+            "36"
+          ],
+          "correctIndex": 1,
+          "explanation": "四十 (よんじゅう) = 40"
+        }
+      ]
+    },
+    {
+      "id": "vocab_numbers_3",
+      "title": "숫자 41~60",
+      "summary": "십의 자리와 일의 자리를 이어 읽어요.",
+      "isReady": true,
+      "words": [
+        {
+          "word": "四十一",
+          "reading": "よんじゅういち",
+          "romaji": "yonjuuichi",
+          "meaningKo": "41"
+        },
+        {
+          "word": "四十二",
+          "reading": "よんじゅうに",
+          "romaji": "yonjuuni",
+          "meaningKo": "42"
+        },
+        {
+          "word": "四十三",
+          "reading": "よんじゅうさん",
+          "romaji": "yonjuusan",
+          "meaningKo": "43"
+        },
+        {
+          "word": "四十四",
+          "reading": "よんじゅうよん",
+          "romaji": "yonjuuyon",
+          "meaningKo": "44"
+        },
+        {
+          "word": "四十五",
+          "reading": "よんじゅうご",
+          "romaji": "yonjuugo",
+          "meaningKo": "45"
+        },
+        {
+          "word": "四十六",
+          "reading": "よんじゅうろく",
+          "romaji": "yonjuuroku",
+          "meaningKo": "46"
+        },
+        {
+          "word": "四十七",
+          "reading": "よんじゅうなな",
+          "romaji": "yonjuunana",
+          "meaningKo": "47"
+        },
+        {
+          "word": "四十八",
+          "reading": "よんじゅうはち",
+          "romaji": "yonjuuhachi",
+          "meaningKo": "48"
+        },
+        {
+          "word": "四十九",
+          "reading": "よんじゅうきゅう",
+          "romaji": "yonjuukyuu",
+          "meaningKo": "49"
+        },
+        {
+          "word": "五十",
+          "reading": "ごじゅう",
+          "romaji": "gojuu",
+          "meaningKo": "50"
+        },
+        {
+          "word": "五十一",
+          "reading": "ごじゅういち",
+          "romaji": "gojuuichi",
+          "meaningKo": "51"
+        },
+        {
+          "word": "五十二",
+          "reading": "ごじゅうに",
+          "romaji": "gojuuni",
+          "meaningKo": "52"
+        },
+        {
+          "word": "五十三",
+          "reading": "ごじゅうさん",
+          "romaji": "gojuusan",
+          "meaningKo": "53"
+        },
+        {
+          "word": "五十四",
+          "reading": "ごじゅうよん",
+          "romaji": "gojuuyon",
+          "meaningKo": "54"
+        },
+        {
+          "word": "五十五",
+          "reading": "ごじゅうご",
+          "romaji": "gojuugo",
+          "meaningKo": "55"
+        },
+        {
+          "word": "五十六",
+          "reading": "ごじゅうろく",
+          "romaji": "gojuuroku",
+          "meaningKo": "56"
+        },
+        {
+          "word": "五十七",
+          "reading": "ごじゅうなな",
+          "romaji": "gojuunana",
+          "meaningKo": "57"
+        },
+        {
+          "word": "五十八",
+          "reading": "ごじゅうはち",
+          "romaji": "gojuuhachi",
+          "meaningKo": "58"
+        },
+        {
+          "word": "五十九",
+          "reading": "ごじゅうきゅう",
+          "romaji": "gojuukyuu",
+          "meaningKo": "59"
+        },
+        {
+          "word": "六十",
+          "reading": "ろくじゅう",
+          "romaji": "rokujuu",
+          "meaningKo": "60"
+        }
+      ],
+      "number": 5,
+      "questions": [
+        {
+          "id": "vocab_numbers_3_q01",
+          "badge": "숫자 · 듣기",
+          "prompt": "숫자 41~60 · 듣기 1",
+          "subPrompt": "일본어 음성을 듣고 알맞은 수를 고르세요.",
+          "choices": [
+            "56",
+            "42",
+            "48",
+            "46"
+          ],
+          "correctIndex": 3,
+          "explanation": "四十六 (よんじゅうろく) = 46",
+          "ttsText": "よんじゅうろく",
+          "isListening": true
+        },
+        {
+          "id": "vocab_numbers_3_q02",
+          "badge": "숫자 · 듣기",
+          "prompt": "숫자 41~60 · 듣기 2",
+          "subPrompt": "일본어 음성을 듣고 알맞은 수를 고르세요.",
+          "choices": [
+            "50",
+            "60",
+            "56",
+            "53"
+          ],
+          "correctIndex": 1,
+          "explanation": "六十 (ろくじゅう) = 60",
+          "ttsText": "ろくじゅう",
+          "isListening": true
+        },
+        {
+          "id": "vocab_numbers_3_q03",
+          "badge": "숫자 · 읽기",
+          "prompt": "五十一",
+          "subPrompt": "일본어 표기를 읽고 알맞은 수를 고르세요.",
+          "choices": [
+            "51",
+            "55",
+            "59",
+            "41"
+          ],
+          "correctIndex": 0,
+          "explanation": "五十一 (ごじゅういち) = 51"
+        },
+        {
+          "id": "vocab_numbers_3_q04",
+          "badge": "숫자 · 읽기",
+          "prompt": "四十三",
+          "subPrompt": "일본어 표기를 읽고 알맞은 수를 고르세요.",
+          "choices": [
+            "53",
+            "47",
+            "43",
+            "49"
+          ],
+          "correctIndex": 2,
+          "explanation": "四十三 (よんじゅうさん) = 43"
+        },
+        {
+          "id": "vocab_numbers_3_q05",
+          "badge": "숫자 · 읽기",
+          "prompt": "五十八",
+          "subPrompt": "일본어 표기를 읽고 알맞은 수를 고르세요.",
+          "choices": [
+            "48",
+            "57",
+            "58",
+            "52"
+          ],
+          "correctIndex": 2,
+          "explanation": "五十八 (ごじゅうはち) = 58"
+        }
+      ]
+    },
+    {
+      "id": "vocab_numbers_4",
+      "title": "숫자 61~80",
+      "summary": "십의 자리와 일의 자리를 이어 읽어요.",
+      "isReady": true,
+      "words": [
+        {
+          "word": "六十一",
+          "reading": "ろくじゅういち",
+          "romaji": "rokujuuichi",
+          "meaningKo": "61"
+        },
+        {
+          "word": "六十二",
+          "reading": "ろくじゅうに",
+          "romaji": "rokujuuni",
+          "meaningKo": "62"
+        },
+        {
+          "word": "六十三",
+          "reading": "ろくじゅうさん",
+          "romaji": "rokujuusan",
+          "meaningKo": "63"
+        },
+        {
+          "word": "六十四",
+          "reading": "ろくじゅうよん",
+          "romaji": "rokujuuyon",
+          "meaningKo": "64"
+        },
+        {
+          "word": "六十五",
+          "reading": "ろくじゅうご",
+          "romaji": "rokujuugo",
+          "meaningKo": "65"
+        },
+        {
+          "word": "六十六",
+          "reading": "ろくじゅうろく",
+          "romaji": "rokujuuroku",
+          "meaningKo": "66"
+        },
+        {
+          "word": "六十七",
+          "reading": "ろくじゅうなな",
+          "romaji": "rokujuunana",
+          "meaningKo": "67"
+        },
+        {
+          "word": "六十八",
+          "reading": "ろくじゅうはち",
+          "romaji": "rokujuuhachi",
+          "meaningKo": "68"
+        },
+        {
+          "word": "六十九",
+          "reading": "ろくじゅうきゅう",
+          "romaji": "rokujuukyuu",
+          "meaningKo": "69"
+        },
+        {
+          "word": "七十",
+          "reading": "ななじゅう",
+          "romaji": "nanajuu",
+          "meaningKo": "70"
+        },
+        {
+          "word": "七十一",
+          "reading": "ななじゅういち",
+          "romaji": "nanajuuichi",
+          "meaningKo": "71"
+        },
+        {
+          "word": "七十二",
+          "reading": "ななじゅうに",
+          "romaji": "nanajuuni",
+          "meaningKo": "72"
+        },
+        {
+          "word": "七十三",
+          "reading": "ななじゅうさん",
+          "romaji": "nanajuusan",
+          "meaningKo": "73"
+        },
+        {
+          "word": "七十四",
+          "reading": "ななじゅうよん",
+          "romaji": "nanajuuyon",
+          "meaningKo": "74"
+        },
+        {
+          "word": "七十五",
+          "reading": "ななじゅうご",
+          "romaji": "nanajuugo",
+          "meaningKo": "75"
+        },
+        {
+          "word": "七十六",
+          "reading": "ななじゅうろく",
+          "romaji": "nanajuuroku",
+          "meaningKo": "76"
+        },
+        {
+          "word": "七十七",
+          "reading": "ななじゅうなな",
+          "romaji": "nanajuunana",
+          "meaningKo": "77"
+        },
+        {
+          "word": "七十八",
+          "reading": "ななじゅうはち",
+          "romaji": "nanajuuhachi",
+          "meaningKo": "78"
+        },
+        {
+          "word": "七十九",
+          "reading": "ななじゅうきゅう",
+          "romaji": "nanajuukyuu",
+          "meaningKo": "79"
+        },
+        {
+          "word": "八十",
+          "reading": "はちじゅう",
+          "romaji": "hachijuu",
+          "meaningKo": "80"
+        }
+      ],
+      "number": 6,
+      "questions": [
+        {
+          "id": "vocab_numbers_4_q01",
+          "badge": "숫자 · 듣기",
+          "prompt": "숫자 61~80 · 듣기 1",
+          "subPrompt": "일본어 음성을 듣고 알맞은 수를 고르세요.",
+          "choices": [
+            "67",
+            "77",
+            "63",
+            "68"
+          ],
+          "correctIndex": 0,
+          "explanation": "六十七 (ろくじゅうなな) = 67",
+          "ttsText": "ろくじゅうなな",
+          "isListening": true
+        },
+        {
+          "id": "vocab_numbers_4_q02",
+          "badge": "숫자 · 듣기",
+          "prompt": "숫자 61~80 · 듣기 2",
+          "subPrompt": "일본어 음성을 듣고 알맞은 수를 고르세요.",
+          "choices": [
+            "65",
+            "74",
+            "75",
+            "79"
+          ],
+          "correctIndex": 2,
+          "explanation": "七十五 (ななじゅうご) = 75",
+          "ttsText": "ななじゅうご",
+          "isListening": true
+        },
+        {
+          "id": "vocab_numbers_4_q03",
+          "badge": "숫자 · 읽기",
+          "prompt": "六十二",
+          "subPrompt": "일본어 표기를 읽고 알맞은 수를 고르세요.",
+          "choices": [
+            "72",
+            "62",
+            "64",
+            "66"
+          ],
+          "correctIndex": 1,
+          "explanation": "六十二 (ろくじゅうに) = 62"
+        },
+        {
+          "id": "vocab_numbers_4_q04",
+          "badge": "숫자 · 읽기",
+          "prompt": "七十三",
+          "subPrompt": "일본어 표기를 읽고 알맞은 수를 고르세요.",
+          "choices": [
+            "63",
+            "78",
+            "70",
+            "73"
+          ],
+          "correctIndex": 3,
+          "explanation": "七十三 (ななじゅうさん) = 73"
+        },
+        {
+          "id": "vocab_numbers_4_q05",
+          "badge": "숫자 · 읽기",
+          "prompt": "八十",
+          "subPrompt": "일본어 표기를 읽고 알맞은 수를 고르세요.",
+          "choices": [
+            "80",
+            "70",
+            "68",
+            "78"
+          ],
+          "correctIndex": 0,
+          "explanation": "八十 (はちじゅう) = 80"
+        }
+      ]
+    },
+    {
+      "id": "vocab_numbers_5",
+      "title": "숫자 81~100",
+      "summary": "십의 자리와 일의 자리를 이어 읽어요. 100은 ひゃく로 읽어요.",
+      "isReady": true,
+      "words": [
+        {
+          "word": "八十一",
+          "reading": "はちじゅういち",
+          "romaji": "hachijuuichi",
+          "meaningKo": "81"
+        },
+        {
+          "word": "八十二",
+          "reading": "はちじゅうに",
+          "romaji": "hachijuuni",
+          "meaningKo": "82"
+        },
+        {
+          "word": "八十三",
+          "reading": "はちじゅうさん",
+          "romaji": "hachijuusan",
+          "meaningKo": "83"
+        },
+        {
+          "word": "八十四",
+          "reading": "はちじゅうよん",
+          "romaji": "hachijuuyon",
+          "meaningKo": "84"
+        },
+        {
+          "word": "八十五",
+          "reading": "はちじゅうご",
+          "romaji": "hachijuugo",
+          "meaningKo": "85"
+        },
+        {
+          "word": "八十六",
+          "reading": "はちじゅうろく",
+          "romaji": "hachijuuroku",
+          "meaningKo": "86"
+        },
+        {
+          "word": "八十七",
+          "reading": "はちじゅうなな",
+          "romaji": "hachijuunana",
+          "meaningKo": "87"
+        },
+        {
+          "word": "八十八",
+          "reading": "はちじゅうはち",
+          "romaji": "hachijuuhachi",
+          "meaningKo": "88"
+        },
+        {
+          "word": "八十九",
+          "reading": "はちじゅうきゅう",
+          "romaji": "hachijuukyuu",
+          "meaningKo": "89"
+        },
+        {
+          "word": "九十",
+          "reading": "きゅうじゅう",
+          "romaji": "kyuujuu",
+          "meaningKo": "90"
+        },
+        {
+          "word": "九十一",
+          "reading": "きゅうじゅういち",
+          "romaji": "kyuujuuichi",
+          "meaningKo": "91"
+        },
+        {
+          "word": "九十二",
+          "reading": "きゅうじゅうに",
+          "romaji": "kyuujuuni",
+          "meaningKo": "92"
+        },
+        {
+          "word": "九十三",
+          "reading": "きゅうじゅうさん",
+          "romaji": "kyuujuusan",
+          "meaningKo": "93"
+        },
+        {
+          "word": "九十四",
+          "reading": "きゅうじゅうよん",
+          "romaji": "kyuujuuyon",
+          "meaningKo": "94"
+        },
+        {
+          "word": "九十五",
+          "reading": "きゅうじゅうご",
+          "romaji": "kyuujuugo",
+          "meaningKo": "95"
+        },
+        {
+          "word": "九十六",
+          "reading": "きゅうじゅうろく",
+          "romaji": "kyuujuuroku",
+          "meaningKo": "96"
+        },
+        {
+          "word": "九十七",
+          "reading": "きゅうじゅうなな",
+          "romaji": "kyuujuunana",
+          "meaningKo": "97"
+        },
+        {
+          "word": "九十八",
+          "reading": "きゅうじゅうはち",
+          "romaji": "kyuujuuhachi",
+          "meaningKo": "98"
+        },
+        {
+          "word": "九十九",
+          "reading": "きゅうじゅうきゅう",
+          "romaji": "kyuujuukyuu",
+          "meaningKo": "99"
+        },
+        {
+          "word": "百",
+          "reading": "ひゃく",
+          "romaji": "hyaku",
+          "meaningKo": "100"
+        }
+      ],
+      "number": 7,
+      "questions": [
+        {
+          "id": "vocab_numbers_5_q01",
+          "badge": "숫자 · 듣기",
+          "prompt": "숫자 81~100 · 듣기 1",
+          "subPrompt": "일본어 음성을 듣고 알맞은 수를 고르세요.",
+          "choices": [
+            "92",
+            "81",
+            "86",
+            "82"
+          ],
+          "correctIndex": 3,
+          "explanation": "八十二 (はちじゅうに) = 82",
+          "ttsText": "はちじゅうに",
+          "isListening": true
+        },
+        {
+          "id": "vocab_numbers_5_q02",
+          "badge": "숫자 · 듣기",
+          "prompt": "숫자 81~100 · 듣기 2",
+          "subPrompt": "일본어 음성을 듣고 알맞은 수를 고르세요.",
+          "choices": [
+            "84",
+            "94",
+            "96",
+            "99"
+          ],
+          "correctIndex": 1,
+          "explanation": "九十四 (きゅうじゅうよん) = 94",
+          "ttsText": "きゅうじゅうよん",
+          "isListening": true
+        },
+        {
+          "id": "vocab_numbers_5_q03",
+          "badge": "숫자 · 읽기",
+          "prompt": "八十五",
+          "subPrompt": "일본어 표기를 읽고 알맞은 수를 고르세요.",
+          "choices": [
+            "85",
+            "95",
+            "86",
+            "89"
+          ],
+          "correctIndex": 0,
+          "explanation": "八十五 (はちじゅうご) = 85"
+        },
+        {
+          "id": "vocab_numbers_5_q04",
+          "badge": "숫자 · 읽기",
+          "prompt": "九十七",
+          "subPrompt": "일본어 표기를 읽고 알맞은 수를 고르세요.",
+          "choices": [
+            "87",
+            "91",
+            "97",
+            "93"
+          ],
+          "correctIndex": 2,
+          "explanation": "九十七 (きゅうじゅうなな) = 97"
+        },
+        {
+          "id": "vocab_numbers_5_q05",
+          "badge": "숫자 · 읽기",
+          "prompt": "百",
+          "subPrompt": "일본어 표기를 읽고 알맞은 수를 고르세요.",
+          "choices": [
+            "90",
+            "98",
+            "99",
+            "100"
+          ],
+          "correctIndex": 3,
+          "explanation": "百 (ひゃく) = 100"
+        }
+      ]
+    },
+    {
+      "id": "vocab_weekdays",
+      "title": "요일과 일정",
+      "summary": "오늘이 무슨 요일인지 묻고 약속할 요일을 답해요.",
+      "isReady": true,
+      "words": [
+        {
+          "word": "月曜日",
+          "reading": "げつようび",
+          "romaji": "getsuyoubi",
+          "meaningKo": "월요일"
+        },
+        {
+          "word": "火曜日",
+          "reading": "かようび",
+          "romaji": "kayoubi",
+          "meaningKo": "화요일"
+        },
+        {
+          "word": "水曜日",
+          "reading": "すいようび",
+          "romaji": "suiyoubi",
+          "meaningKo": "수요일"
+        },
+        {
+          "word": "木曜日",
+          "reading": "もくようび",
+          "romaji": "mokuyoubi",
+          "meaningKo": "목요일"
+        },
+        {
+          "word": "金曜日",
+          "reading": "きんようび",
+          "romaji": "kinyoubi",
+          "meaningKo": "금요일"
+        },
+        {
+          "word": "土曜日",
+          "reading": "どようび",
+          "romaji": "doyoubi",
+          "meaningKo": "토요일"
+        },
+        {
+          "word": "日曜日",
+          "reading": "にちようび",
+          "romaji": "nichiyoubi",
+          "meaningKo": "일요일"
+        },
+        {
+          "word": "今日は何曜日ですか。",
+          "reading": "きょうはなんようびですか",
+          "romaji": "kyou wa nanyoubi desu ka",
+          "meaningKo": "오늘은 무슨 요일이에요?"
+        },
+        {
+          "word": "土曜日はどうですか。",
+          "reading": "どようびはどうですか",
+          "romaji": "doyoubi wa dou desu ka",
+          "meaningKo": "토요일은 어때요?"
+        }
+      ],
+      "questions": [],
+      "number": 8
+    }
+  ]
+}

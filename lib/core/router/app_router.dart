@@ -11,6 +11,7 @@ import 'package:morpheusmath/features/main/presentation/classroom_hub_screen.dar
 import 'package:morpheusmath/features/main/presentation/children_learning_annex_screen.dart';
 import 'package:morpheusmath/features/main/presentation/floor2_hub_screen.dart';
 import 'package:morpheusmath/features/informatics/presentation/informatics_classroom_screen.dart';
+import 'package:morpheusmath/features/second_language/presentation/second_language_hub_screen.dart';
 import 'package:morpheusmath/features/counsel/domain/counsel_character.dart';
 import 'package:morpheusmath/features/counsel/presentation/counsel_desk_screen.dart';
 import 'package:morpheusmath/features/counsel/presentation/counsel_room_screen.dart';
@@ -49,16 +50,20 @@ import 'package:morpheusmath/features/math_training/presentation/practical_exam_
 import 'package:morpheusmath/features/math_training/domain/math_problem.dart';
 import 'package:morpheusmath/features/math_training/presentation/quiz/quiz_screen.dart';
 import 'package:morpheusmath/features/math_training/presentation/result/quiz_result_screen.dart';
+import 'package:morpheusmath/features/english/presentation/elementary_english_reading_screen.dart';
 import 'package:morpheusmath/features/word_training/domain/word_quiz_mode.dart';
 import 'package:morpheusmath/features/word_training/presentation/verb_conjugation_intro_screen.dart';
 import 'package:morpheusmath/features/word_training/presentation/verb_conjugation_quiz_screen.dart';
 import 'package:morpheusmath/features/word_training/presentation/verb_conjugation_study_screen.dart';
 import 'package:morpheusmath/features/word_training/presentation/word_quiz_screen.dart';
+import 'package:morpheusmath/features/word_training/presentation/word_speaking_test_screen.dart';
 import 'package:morpheusmath/features/word_training/presentation/word_study_screen.dart';
 import 'package:morpheusmath/features/word_training/presentation/word_training_screen.dart';
 import 'package:morpheusmath/features/english_grammar/presentation/grammar_training_screen.dart';
 import 'package:morpheusmath/features/english_combo_writing/presentation/combo_writing_map_screen.dart';
 import 'package:morpheusmath/features/english_grammar/presentation/grammar_theory_screen.dart';
+import 'package:morpheusmath/features/english_grammar/presentation/grammar_concept_lesson_screen.dart';
+import 'package:morpheusmath/features/english_grammar/data/lessons/grammar_lesson_registry.dart';
 import 'package:morpheusmath/features/english_grammar/presentation/grammar_practice_screen.dart';
 import 'package:morpheusmath/features/science/domain/science_models.dart';
 import 'package:morpheusmath/features/science/presentation/boat_lab_screen.dart';
@@ -122,6 +127,8 @@ import 'package:morpheusmath/core/services/google_auth_service.dart';
 import 'package:morpheusmath/features/shop/presentation/shop_screen.dart';
 import 'package:morpheusmath/features/social/presentation/admin_gift_screen.dart';
 import 'package:morpheusmath/features/social/presentation/admin_star_anomalies_screen.dart';
+import 'package:morpheusmath/features/guardian_report/presentation/guardian_report_screen.dart';
+import 'package:morpheusmath/features/learning_status/presentation/learning_status_screen.dart';
 import 'package:morpheusmath/features/social/presentation/progress_friends_screen.dart';
 import 'package:morpheusmath/features/duel/domain/duel_online.dart';
 import 'package:morpheusmath/features/duel/presentation/duel_hub_screen.dart';
@@ -233,6 +240,7 @@ abstract final class AppRoutes {
   static const mathGraphLabCircle = '/math-graph-lab/circle';
   static const mathQuiz = '/math-training/quiz';
   static const mathResult = '/math-training/result';
+  static const elementaryEnglishReading = '/english-reading/elementary';
   static const wordTraining = '/word-training';
   static const wordQuiz = '/word-training/quiz';
   static const wordStudy = '/word-training/study';
@@ -281,6 +289,8 @@ abstract final class AppRoutes {
   static const shop = '/shop';
   static const storeProductsMissing = '/store-products';
   static const progressFriends = '/progress-friends';
+  static const learningStatus = '/learning-status';
+  static const guardianReport = '/guardian-report';
   static const duel = '/duel';
   static const duelFriends = '/duel/friends';
   static const duelOnline = '/duel/online';
@@ -610,6 +620,23 @@ final routerProvider = Provider<GoRouter>((ref) {
         ),
       ),
       GoRoute(
+        path: SecondLanguageHubScreen.route,
+        redirect: (context, state) {
+          final isDeveloper = AdminConfig.isAdminEmail(
+            ref.read(googleAccountProvider)?.email,
+          );
+          // 기본값 true: 일반 학생도 제2외국어관에 들어간다(2026-12-22 개방).
+          if (Floor5HubScreen.secondLanguageReadyByBuild || isDeveloper) {
+            return null;
+          }
+          return AppRoutes.lobbyFloor5;
+        },
+        pageBuilder: (context, state) => classroomHubPage(
+          key: state.pageKey,
+          child: const SecondLanguageHubScreen(),
+        ),
+      ),
+      GoRoute(
         path: AppRoutes.classroomSocial,
         pageBuilder: (context, state) => classroomHubPage(
           key: state.pageKey,
@@ -891,6 +918,10 @@ final routerProvider = Provider<GoRouter>((ref) {
         ],
       ),
       GoRoute(
+        path: AppRoutes.elementaryEnglishReading,
+        builder: (context, state) => const ElementaryEnglishReadingScreen(),
+      ),
+      GoRoute(
         path: AppRoutes.wordTraining,
         builder: (context, state) => const WordTrainingScreen(),
         routes: [
@@ -916,6 +947,12 @@ final routerProvider = Provider<GoRouter>((ref) {
                   .map((s) => s.trim())
                   .where((s) => s.isNotEmpty)
                   .toList();
+              if (!isWrongPool && testFormat == WordTestFormat.speaking) {
+                return WordSpeakingTestScreen(
+                  themeIds: themeIds.isEmpty ? [themeId] : themeIds,
+                  count: count,
+                );
+              }
               return WordQuizScreen(
                 themeId: themeId,
                 count: count,
@@ -1000,7 +1037,9 @@ final routerProvider = Provider<GoRouter>((ref) {
             builder: (context, state) {
               final levelId =
                   state.uri.queryParameters['levelId'] ?? 'E-GR-B-00-T';
-              return GrammarTheoryScreen(levelId: levelId);
+              return hasGrammarLesson(levelId)
+                  ? GrammarConceptLessonScreen(levelId: levelId)
+                  : GrammarTheoryScreen(levelId: levelId);
             },
           ),
           GoRoute(
@@ -1365,6 +1404,14 @@ final routerProvider = Provider<GoRouter>((ref) {
       GoRoute(
         path: AppRoutes.progressFriends,
         builder: (context, state) => const ProgressFriendsScreen(),
+      ),
+      GoRoute(
+        path: AppRoutes.learningStatus,
+        builder: (context, state) => const LearningStatusScreen(),
+      ),
+      GoRoute(
+        path: AppRoutes.guardianReport,
+        builder: (context, state) => const GuardianReportScreen(),
       ),
       GoRoute(
         path: AppRoutes.duel,

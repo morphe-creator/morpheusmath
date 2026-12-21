@@ -2,6 +2,7 @@ import 'dart:math';
 
 import 'package:morpheusmath/features/iq_lab/data/generators/iq_generators.dart';
 import 'package:morpheusmath/features/iq_lab/data/iq_curated_items.dart';
+import 'package:morpheusmath/features/iq_lab/data/iq_supplemental_items.dart';
 import 'package:morpheusmath/features/iq_lab/domain/iq_generator.dart';
 import 'package:morpheusmath/features/iq_lab/domain/iq_appear.dart';
 import 'package:morpheusmath/features/iq_lab/domain/iq_item.dart';
@@ -66,9 +67,11 @@ abstract final class IqItemBank {
     return out;
   }
 
-
   static int curatedCount(String typeId, int level) {
-    return itemsFor(typeId, level).where((e) => e.id.startsWith('curated-')).length;
+    return itemsFor(
+      typeId,
+      level,
+    ).where((e) => e.id.startsWith('curated-')).length;
   }
 
   static Map<String, Map<String, int>> sourceCounts() {
@@ -88,6 +91,7 @@ abstract final class IqItemBank {
     }
     return out;
   }
+
   static List<IqItem> _fillBucket(String typeId, int level) {
     final seen = <String>{};
     final items = <IqItem>[];
@@ -113,6 +117,10 @@ abstract final class IqItemBank {
       seed++;
       attempts++;
     }
+    // Add these distinct families on top of the existing reservoir.
+    for (final item in IqSupplementalItems.forBucket(typeId, level)) {
+      tryAdd(item);
+    }
     return items;
   }
 
@@ -124,7 +132,9 @@ abstract final class IqItemBank {
     for (var level = 1; level <= IqSessionPlan.diagnosticLevels; level++) {
       final picked = <IqItem>[];
       for (final typeId in IqSessionPlan.composition[level - 1]) {
-        final bucket = [...(bank[bucketKey(typeId, level)] ?? const <IqItem>[])];
+        final bucket = [
+          ...(bank[bucketKey(typeId, level)] ?? const <IqItem>[]),
+        ];
         _shuffle(bucket, rng);
         IqItem? chosen;
         for (final item in bucket) {
@@ -189,16 +199,19 @@ abstract final class IqItemBank {
       session.routedLevel = level;
       if (level == 0) return false;
       final used = session.items.map((item) => item.puzzleKey).toSet();
-      session.appendItems(_buildLevelItems(
-        seed: session.id.hashCode ^ (level * 7919),
-        level: level,
-        composition: IqSessionPlan.advancedComposition,
-        used: used,
-      ));
+      session.appendItems(
+        _buildLevelItems(
+          seed: session.id.hashCode ^ (level * 7919),
+          level: level,
+          composition: IqSessionPlan.advancedComposition,
+          used: used,
+        ),
+      );
       return true;
     }
 
-    final advancedEnd = IqSessionPlan.diagnosticItemCount + IqSessionPlan.advancedItemCount;
+    final advancedEnd =
+        IqSessionPlan.diagnosticItemCount + IqSessionPlan.advancedItemCount;
     if (session.length == advancedEnd &&
         session.routedLevel > 0 &&
         session.routedLevel < IqSessionPlan.levels &&
@@ -206,12 +219,14 @@ abstract final class IqItemBank {
         !session.challengeAdded) {
       final used = session.items.map((item) => item.puzzleKey).toSet();
       final nextLevel = session.routedLevel + 1;
-      session.appendItems(_buildLevelItems(
-        seed: session.id.hashCode ^ (nextLevel * 104729),
-        level: nextLevel,
-        composition: IqSessionPlan.challengeComposition,
-        used: used,
-      ));
+      session.appendItems(
+        _buildLevelItems(
+          seed: session.id.hashCode ^ (nextLevel * 104729),
+          level: nextLevel,
+          composition: IqSessionPlan.challengeComposition,
+          used: used,
+        ),
+      );
       session.challengeAdded = true;
       return true;
     }

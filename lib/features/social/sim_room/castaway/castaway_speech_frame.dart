@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 
 import 'castaway_salt_stage.dart';
 import 'castaway_script.dart';
+import 'castaway_shore_backdrop.dart';
 import 'elia_beach_sprite.dart';
 
 class CastawaySpeechFrame extends StatelessWidget {
@@ -24,13 +25,21 @@ class CastawaySpeechFrame extends StatelessWidget {
       'assets/images/social_sim/castaway/elia-v9-portrait.webp';
   static const horongPortrait =
       'assets/images/social_sim/castaway/horong-v9-portrait.webp';
-  static const dusk =
-      'assets/images/social_sim/castaway/shore-v9-dialogue.webp';
-  static const _firstShore = {'beach', 'bag', 'drank', 'shared', 'names'};
+  static const dusk = CastawayShoreBackdrop.asset;
   static const lineKey = ValueKey('castaway-line');
+  static const _cuts = <String, (String, String)>{
+    'apple_offer': ('cut-apple-offer.webp', '엘리아가 한 입 베어 문 사과를 건네요.'),
+    'apple_snatch': ('cut-apple-snatch.webp', '호롱이가 흰 날개를 펼치고 사과를 낚아채요.'),
+    'apple_return': ('cut-apple-return.webp', '호롱이가 새 사과를 가져와 내려놓아요.'),
+    'wood_reaction': (
+      'cut-wood-reaction.webp',
+      '호롱이가 막대기 앞에서 놀라고 엘리아가 웃음을 참아요.',
+    ),
+  };
 
   @override
   Widget build(BuildContext context) {
+    final cut = _cuts[line.cutIn];
     final characterLine = line.speaker != '묘사';
     final bubble = line.usesBubble;
     final isElia = line.speaker == '엘리아';
@@ -43,36 +52,36 @@ class CastawaySpeechFrame extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        if (sceneId != 'storm')
+        if (cut != null)
+          ClipRRect(
+            key: ValueKey('castaway-cut-${line.cutIn}'),
+            borderRadius: const BorderRadius.vertical(top: Radius.circular(14)),
+            child: AspectRatio(
+              aspectRatio: 16 / 9,
+              child: Image.asset(
+                'assets/images/social_sim/castaway/intro/${cut.$1}',
+                fit: BoxFit.contain,
+                semanticLabel: cut.$2,
+              ),
+            ),
+          )
+        else if (sceneId != 'storm')
           ClipRRect(
             borderRadius: bubble
                 ? BorderRadius.circular(14)
                 : const BorderRadius.vertical(top: Radius.circular(14)),
             child: Stack(
               children: [
-                Positioned.fill(
-                  child: Image.asset(
-                    _firstShore.contains(sceneId) ? dusk : beach,
-                    fit: BoxFit.cover,
-                    alignment: const Alignment(0, -.35),
-                    excludeFromSemantics: true,
-                  ),
-                ),
-                if (!bubble)
+                if (!CastawayShoreBackdrop.sceneIds.contains(sceneId))
                   Positioned.fill(
-                    child: DecoratedBox(
-                      decoration: BoxDecoration(
-                        gradient: LinearGradient(
-                          begin: Alignment.topCenter,
-                          end: Alignment.bottomCenter,
-                          colors: [
-                            const Color(0xff183a49).withAlpha(11),
-                            const Color(0xff172d3c).withAlpha(65),
-                          ],
-                        ),
-                      ),
+                    child: Image.asset(
+                      beach,
+                      fit: BoxFit.cover,
+                      alignment: const Alignment(0, -.35),
+                      excludeFromSemantics: true,
                     ),
                   ),
+
                 Column(
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [

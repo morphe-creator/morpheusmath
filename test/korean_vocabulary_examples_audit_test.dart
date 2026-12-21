@@ -6,6 +6,9 @@ void main() {
 
   test('국어 어휘 예문 적용 현황을 점검한다', () async {
     final entries = await KoreanVocabularyTrainingRepository.load();
+    final hiddenLegacy = entries
+        .where((entry) => entry.displayExample == null)
+        .length;
     final fallback = entries
         .where((entry) => entry.exampleSentence.contains('이 글에서는'))
         .toList(growable: false);
@@ -25,10 +28,13 @@ void main() {
       '어휘 ${entries.length}개 · 기본 fallback ${fallback.length}개 · '
       '정의형 생성 예문 ${definitionStyle.length}개 · '
       '반복 안내형 ${practical.length}개 · '
-      '동음이의어 fallback ${homonymFallback.length}개',
+      '동음이의어 fallback ${homonymFallback.length}개 · 대표 예문 표시 제외 ${hiddenLegacy}개',
     );
     expect(entries, isNotEmpty);
     expect(fallback, isEmpty);
-    expect(entries.every((entry) => entry.exampleSentence.trim().isNotEmpty), isTrue);
+    expect(
+      entries.every((entry) => entry.exampleSentence.trim().isNotEmpty),
+      isTrue,
+    );
   });
 }

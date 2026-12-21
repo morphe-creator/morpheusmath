@@ -42,6 +42,8 @@ import 'package:morpheusmath/features/math_training/elementary/data/h3_geo_unit_
 import 'package:morpheusmath/features/horong_orb/data/horong_orb_wallet.dart';
 import 'package:morpheusmath/features/horong_orb/data/grade_reward_policy.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/elem_advanced_registry.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/elem_advanced_study_catalog.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_advanced_study_screen.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/elem_advanced_rewards.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/h3_ai_unit_rewards.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/h3_ai_core_exam.dart';
@@ -59,6 +61,7 @@ import 'package:morpheusmath/features/math_training/elementary/presentation/h1_m
 import 'package:morpheusmath/features/math_training/elementary/data/elem_drill_source.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/elem_progress_store.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_course.dart';
+import 'package:morpheusmath/features/math_training/elementary/domain/elem_high_subject.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_math_text.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_final_assessment.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_stage_flow.dart';
@@ -82,12 +85,17 @@ class ElemCourseScreen extends ConsumerStatefulWidget {
     this.initialUnitId,
     this.initialTreeId,
     this.h3AiOnly = false,
+    this.subject,
     this.mapHeader,
     this.onMapBack,
-  }) : assert(!h3AiOnly || grade == 12);
+  }) : assert(!h3AiOnly || grade == 12),
+       assert(!h3AiOnly || subject == null);
 
   /// 5층 정보교실의 보조 입구. 학습소 화면·시험 범위만 좁힌다.
   final bool h3AiOnly;
+
+  /// Limits visible units and mock-exam scope, without changing progress keys.
+  final ElemHighSubject? subject;
 
   /// Optional navigation supplied by the classroom hosting this map.
   final Widget? mapHeader;
@@ -140,10 +148,18 @@ class _ElemCourseScreenState extends ConsumerState<ElemCourseScreen> {
   // resolve against the canonical grade course, just like the main math entry.
   ElemGradeCourse? get _visibleCourse {
     final course = _course;
-    if (course == null || !widget.h3AiOnly) return course;
+    final subject = widget.subject;
+    if (course == null || (!widget.h3AiOnly && subject == null)) return course;
+    assert(subject == null || subject.grade == course.grade);
     return ElemGradeCourse(
       grade: course.grade,
-      units: [for (final unit in course.units) if (H3AiCoreExam.supports(unit.id)) unit],
+      units: [
+        for (final unit in course.units)
+          if (widget.h3AiOnly
+              ? H3AiCoreExam.supports(unit.id)
+              : subject!.unitIds.contains(unit.id))
+            unit,
+      ],
     );
   }
 
@@ -842,6 +858,7 @@ class _ElemCourseScreenState extends ConsumerState<ElemCourseScreen> {
     if (!mounted) return;
     final row = _advancedRowsFor(unit, ladder).firstWhere((r) => r.level.number == level);
     final guide = step.guideScreens;
+    final plans = ElemAdvancedStudyCatalog.plans(unit.id, step);
     final pick = await showElemAdvancedLevelSheet(
       context: context,
       unitTitle: unit.title,
@@ -849,9 +866,18 @@ class _ElemCourseScreenState extends ConsumerState<ElemCourseScreen> {
       step: step,
       lockedWhy: '',
       hasGuide: guide.isNotEmpty,
+      hasTypeStudy: plans != null,
     );
     if (pick == null || !mounted) return;
     _rememberLast(unit: unit, tree: base, activity: step.level.badge);
+    if (pick == ElemAdvancedEntry.types && plans != null && !row.locked) {
+      await Navigator.of(context).push<void>(MaterialPageRoute(builder: (_) =>
+        ElemAdvancedStudyScreen(base: base, step: step, plans: plans,
+          store: _store, enableSound: widget.enableSound, practiceCount: _count,
+          contentGrade: widget.grade,
+          levelLabel: step.level.badgeForGrade(widget.grade))));
+      return;
+    }
     if (pick == ElemAdvancedEntry.concept) {
       final go = await _push(ElemConceptScreen(
         title: '${unit.title} · ${step.level.badge} 개념정리',
@@ -1126,7 +1152,7 @@ class _ElemCourseScreenState extends ConsumerState<ElemCourseScreen> {
     return ElemPageScaffold(
       title: widget.h3AiOnly
           ? '고3 인공지능 수학'
-          : '${elemCourseTitle(course.grade)} · 개념정리와 연산',
+          : '${widget.subject?.label ?? elemCourseTitle(course.grade)} · 개념정리와 연산',
       onBack: widget.onMapBack,
       trailing: TextButton.icon(
         key: const ValueKey('math-range-mock-open'),
@@ -1203,10 +1229,11 @@ class _ElemCourseScreenState extends ConsumerState<ElemCourseScreen> {
     }
 
     final prefix = course.grade <= 6 ? '초' : course.grade <= 9 ? '중' : '고';
-    final id = '$prefix-range-mock-${course.grade}';
+    final suffix = widget.subject == null ? '' : '-${widget.subject!.name}';
+    final id = '$prefix-range-mock-${course.grade}$suffix';
     final tree = ElemTree(
       id: id,
-      title: elemCourseTitle(course.grade),
+      title: widget.subject?.label ?? elemCourseTitle(course.grade),
       cycle: ElemCycle.foundation,
       achievementCodes: const [],
       summary: '선택한 범위의 모의시험',

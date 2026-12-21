@@ -32,9 +32,15 @@ class EntranceExamRepository {
   }
 
   Future<void> save(EntranceExamState state) async {
-    await _prefs.setString(StorageKeys.entranceExam, jsonEncode(state.toJson()));
+    final stored = await _prefs.setString(
+      StorageKeys.entranceExam,
+      jsonEncode(state.toJson()),
+    );
+    if (!stored) throw StateError('Cannot save entrance assessment');
   }
 }
+
+enum EntranceRestartResult { started, insufficientStars, unavailable, failed }
 
 /// 화면이 구독하는 입학시험 상태. 바꿀 때마다 바로 저장한다.
 class EntranceExamController extends Notifier<EntranceExamState> {
@@ -67,8 +73,9 @@ class EntranceExamController extends Notifier<EntranceExamState> {
   }
 
   Future<void> complete(EntranceSubject subject, EntranceSubjectResult result) {
-    final grantFirstRewards =
-        !ref.read(entranceExamRetakeControllerProvider).contains(subject);
+    final grantFirstRewards = !ref
+        .read(entranceExamRetakeControllerProvider)
+        .contains(subject);
     return _set(
       state.withCompleted(
         subject,
@@ -90,6 +97,116 @@ class EntranceExamController extends Notifier<EntranceExamState> {
     return true;
   }
 
+  bool _restarting = false;
+
+  /// Reserve the attempt after payment. Reopening this in-progress attempt
+  /// is free, including if question preparation needs to retry.
+  Future<EntranceRestartResult> beginPaidDiagnostic(
+    EntranceSubject subject, {
+    required Future<bool> Function() spend,
+    required Future<void> Function() refund,
+  }) async {
+    final status = state.statusOf(subject);
+    if (_restarting ||
+        subject.isComingSoon ||
+        status.isInProgress ||
+        status.isCompleted) {
+      return EntranceRestartResult.unavailable;
+    }
+    _restarting = true;
+    final repository = ref.read(entranceExamRepositoryProvider);
+    var paid = false;
+    try {
+      if (!await spend()) return EntranceRestartResult.insufficientStars;
+      paid = true;
+      final current = state.statusOf(subject);
+      if (current.isInProgress || current.isCompleted) {
+        paid = false;
+        await refund();
+        return EntranceRestartResult.unavailable;
+      }
+      final next = state.withProgress(subject, nextIndex: 0);
+      await repository.save(next);
+      state = next;
+      return EntranceRestartResult.started;
+    } catch (_) {
+      if (paid) {
+        try {
+          await refund();
+        } catch (_) {
+          // Report failed start even if the wallet compensation fails.
+        }
+      }
+      return EntranceRestartResult.failed;
+    } finally {
+      _restarting = false;
+    }
+  }
+
+  /// The picker resets only the selected subject; starting it is a separate
+  /// action. Keep the existing one-retake limit for completed assessments.
+  Future<EntranceRestartResult> resetDiagnostic(EntranceSubject subject) =>
+      restartDiagnostic(subject, spend: () async => true, refund: () async {});
+
+  /// Keep one paid restart in flight. A first attempt still in progress
+  /// may restart without consuming the one post-completion retake.
+  Future<EntranceRestartResult> restartDiagnostic(
+    EntranceSubject subject, {
+    required Future<bool> Function() spend,
+    required Future<void> Function() refund,
+  }) async {
+    final previousStatus = state.statusOf(subject);
+    if (_restarting ||
+        subject.isComingSoon ||
+        (!previousStatus.isCompleted && !previousStatus.isInProgress) ||
+        ref.read(entranceExamRetakeControllerProvider).contains(subject)) {
+      return EntranceRestartResult.unavailable;
+    }
+    _restarting = true;
+    final repository = ref.read(entranceExamRepositoryProvider);
+    final retakes = ref.read(entranceExamRetakeControllerProvider.notifier);
+    var paid = false;
+    EntranceExamState? beforeReset;
+    try {
+      if (!await spend()) return EntranceRestartResult.insufficientStars;
+      paid = true;
+      if (!identical(state.statusOf(subject), previousStatus) ||
+          retakes.hasUsed(subject)) {
+        paid = false;
+        await refund();
+        return EntranceRestartResult.unavailable;
+      }
+      beforeReset = state;
+      final next = beforeReset.resetSubjectForRetake(subject);
+      await repository.save(next);
+      if (previousStatus.isCompleted && !await retakes.markUsed(subject)) {
+        throw StateError('Entrance assessment retake already used');
+      }
+      state = next;
+      return EntranceRestartResult.started;
+    } catch (_) {
+      // A write error must not burn a restart. Restore only the prior
+      // assessment snapshot and compensate the successful wallet debit.
+      if (beforeReset != null) {
+        try {
+          await repository.save(beforeReset);
+        } catch (_) {
+          // A storage failure must not prevent the refund attempt.
+        }
+      }
+      if (paid) {
+        try {
+          await refund();
+        } catch (_) {
+          // A failed wallet operation is reported as a failed restart.
+        }
+      }
+      return EntranceRestartResult.failed;
+    } finally {
+      _restarting = false;
+    }
+  }
+
   Future<void> applyPromotion(EntranceSubject subject, int score) {
     return _set(state.withPromotionResult(subject, score));
   }
@@ -105,8 +222,8 @@ class EntranceExamController extends Notifier<EntranceExamState> {
 
 final entranceExamControllerProvider =
     NotifierProvider<EntranceExamController, EntranceExamState>(
-  EntranceExamController.new,
-);
+      EntranceExamController.new,
+    );
 
 /// 매일 학습·3+1 미션에 넣을 과목(진단 완료 과목만).
 final entranceUnlockedSubjectsProvider = Provider<List<EntranceSubject>>((ref) {
@@ -121,20 +238,20 @@ final entranceFirstMissionLevelIdProvider = Provider<String?>((ref) {
 });
 
 /// 과목별 첫 미션 단원. 진단 전이면 null.
-final entranceFirstMissionProvider =
-    Provider.family<String?, EntranceSubject>((ref, subject) {
+final entranceFirstMissionProvider = Provider.family<String?, EntranceSubject>((
+  ref,
+  subject,
+) {
   return ref
       .watch(entranceExamControllerProvider)
       .firstMissionLevelIdOf(subject);
 });
 
 /// 학습 허브·미션함에 올릴 입학 매일 학습 판.
-final entranceDailyMissionBoardProvider =
-    Provider<EntranceDailyMissionBoard>((ref) {
+final entranceDailyMissionBoardProvider = Provider<EntranceDailyMissionBoard>((
+  ref,
+) {
   final state = ref.watch(entranceExamControllerProvider);
   final grade = ref.watch(learnerGradeRepositoryProvider).load();
-  return entranceDailyMissionBoard(
-    state: state,
-    band: entranceBandFor(grade),
-  );
+  return entranceDailyMissionBoard(state: state, band: entranceBandFor(grade));
 });

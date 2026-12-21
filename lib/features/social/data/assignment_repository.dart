@@ -10,6 +10,8 @@ import 'package:morpheusmath/core/services/display_name_helper.dart';
 import 'package:morpheusmath/core/services/settings_repository.dart';
 import 'package:morpheusmath/features/social/data/cloud_sync_service.dart';
 import 'package:morpheusmath/features/social/domain/homework_bulk_plan.dart';
+import 'package:morpheusmath/features/guardian_report/data/guardian_children_repository.dart';
+import 'package:morpheusmath/features/guardian_report/data/guardian_homework_repository.dart';
 import 'package:morpheusmath/features/social/domain/homework_models.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -56,11 +58,36 @@ class AssignmentRepository {
   bool get isAvailable => _sync.isCloudAvailable;
 
   /// 학생이 스테이지를 클리어했을 때 열린 숙제 완료 + 지도 메일.
+  /// 보호자가 현재 기기 자녀에게 보낸 숙제(학생의 기존 숙제 목록에 함께 표시).
+  List<HomeworkAssignment> _guardianLocalHomework() {
+    final children = GuardianChildrenRepository(_prefs).loadAll();
+    final records = GuardianHomeworkRepository(_prefs).localDeviceRecords(children);
+    return [for (final r in records) r.toAssignment()];
+  }
+
+  List<HomeworkAssignment> _mergeGuardianLocal(List<HomeworkAssignment> cloud) {
+    final local = _guardianLocalHomework();
+    if (local.isEmpty) return cloud;
+    final merged = [...cloud, ...local];
+    merged.sort((a, b) => (b.assignedAt ?? DateTime(1970))
+        .compareTo(a.assignedAt ?? DateTime(1970)));
+    return merged;
+  }
+
   Future<void> checkOpenAssignmentsAndNotify({
     required String stageId,
     required String subject,
     required int score,
   }) async {
+    try {
+      await GuardianHomeworkRepository(_prefs).markStageComplete(
+        subjectWire: subject,
+        stageId: stageId,
+        score: score,
+      );
+    } catch (e) {
+      debugPrint('GuardianHomework markStageComplete: $e');
+    }
     if (!isAvailable) return;
     final me = _user;
     final db = _db;
@@ -290,7 +317,7 @@ class AssignmentRepository {
   Future<List<HomeworkAssignment>> listMyHomework() async {
     final me = _user;
     final db = _db;
-    if (me == null || db == null) return const [];
+    if (me == null || db == null) return _guardianLocalHomework();
     await expireOverdueAssignments();
     final q = await db
         .collection('assignments')
@@ -304,7 +331,7 @@ class AssignmentRepository {
       final bt = b.assignedAt ?? DateTime.fromMillisecondsSinceEpoch(0);
       return bt.compareTo(at);
     });
-    return list;
+    return _mergeGuardianLocal(list);
   }
 
   Future<List<HomeworkAssignment>> listStudentHomework(
@@ -362,13 +389,15 @@ class AssignmentRepository {
   Stream<List<HomeworkAssignment>> watchMyHomework() {
     final me = _user;
     final db = _db;
-    if (me == null || db == null) return Stream.value(const []);
+    if (me == null || db == null) {
+      return Stream.value(_guardianLocalHomework());
+    }
     unawaited(expireOverdueAssignments());
     return db
         .collection('assignments')
         .where('studentUid', isEqualTo: me.uid)
         .snapshots()
-        .map(_parseHomework);
+        .map((s) => _mergeGuardianLocal(_parseHomework(s)));
   }
 
   /// 제출기한이 지난 미완료 숙제를 학생별로 미제출 처리한다.
@@ -428,6 +457,10 @@ class AssignmentRepository {
         return '학습 단원을 완료해 주세요';
       }
       if (score != null && (score < 0 || score > 200)) return '점수 범위를 확인하세요';
+      final minScore = (data['minScore'] as num?)?.toInt();
+      if (minScore != null && score != null && score < minScore) {
+        return '목표 점수에 도달하지 못했습니다';
+      }
       final now = DateTime.now().toIso8601String();
       tx.update(assignmentRef, {
         'status': 'completed',

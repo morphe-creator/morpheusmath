@@ -595,6 +595,11 @@ class SailEstimateDialog extends StatelessWidget {
           key: const ValueKey('sail-departure-costs'),
           style: kSailBody,
         ),
+        if (est.freeDeparturesRemaining > 0)
+          Text(
+            '첫 출항 지원 ${est.freeDeparturesRemaining}회 남음. 고용 수수료와 기본 보급품은 무료예요. 급여·정비비·입항세 등은 도착할 때 정산해요.',
+            style: kSailDim,
+          ),
         Text(
           sailDepartureChecklist(autoSell: autoSell, crates: plannedCrates, prices: prices),
           key: const ValueKey('sail-estimate-guidance'),

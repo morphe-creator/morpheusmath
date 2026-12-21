@@ -19,6 +19,7 @@ import 'package:morpheusmath/core/services/account_entitlement_guard.dart';
 import 'package:morpheusmath/core/services/content_progression.dart';
 import 'package:morpheusmath/core/services/display_name_helper.dart';
 import 'package:morpheusmath/core/services/device_session_service.dart';
+import 'package:morpheusmath/core/services/google_auth_service.dart';
 import 'package:morpheusmath/core/services/entitlement_sync_codec.dart';
 import 'package:morpheusmath/core/services/purchase_recorder.dart';
 import 'package:morpheusmath/core/services/teacher_entitlement.dart';
@@ -40,6 +41,7 @@ import 'package:morpheusmath/features/word_training/data/word_score_repository.d
 import 'package:shared_preferences/shared_preferences.dart';
 
 final cloudSyncServiceProvider = Provider<CloudSyncService>((ref) {
+  // 모든 로그아웃 경로(signOut)가 Firebase 로그아웃 전에 이 설치의 기기 선점을 비우도록 연결한다.
   final service = CloudSyncService(
     prefs: ref.watch(sharedPreferencesProvider),
     gamification: ref.watch(gamificationRepositoryProvider),
@@ -65,6 +67,10 @@ final cloudSyncServiceProvider = Provider<CloudSyncService>((ref) {
     }
   }
 
+  Future<void> releaseDeviceBeforeSignOut() async {
+    await service.releaseActiveDeviceIfOwned();
+  }
+  GoogleAuthService.beforeSignOutReleaseDevice = releaseDeviceBeforeSignOut;
   KoreanVocabularyCloudProgress.onChanged = onKoreanVocabularyChanged;
   NonfictionCloudProgress.onChanged = onNonfictionChanged;
   LessonMasteryStore.onBestStarsChanged = onLessonStarsChanged;
@@ -80,6 +86,12 @@ final cloudSyncServiceProvider = Provider<CloudSyncService>((ref) {
     }
     if (identical(LessonMasteryStore.onBestStarsChanged, onLessonStarsChanged)) {
       LessonMasteryStore.onBestStarsChanged = null;
+    }
+    if (identical(
+      GoogleAuthService.beforeSignOutReleaseDevice,
+      releaseDeviceBeforeSignOut,
+    )) {
+      GoogleAuthService.beforeSignOutReleaseDevice = null;
     }
     service.dispose();
   });
@@ -609,6 +621,44 @@ class CloudSyncService {
     }
   }
 
+  /// 로그아웃 직전: 서버의 활성 기기가 이 설치일 때만 선점을 비운다.
+  /// 다른 기기가 이미 선점했으면(중복 로그인 안내로 로그아웃하는 경우 등) 건드리지 않는다.
+  /// 네트워크 오류 등으로 실패해도 로그아웃은 계속되도록 예외를 삼킨다.
+  /// 반드시 [FirebaseAuth] 로그아웃 전에 호출해야 한다(인증이 살아 있어야 본인 문서를 쓸 수 있다).
+  Future<bool> releaseActiveDeviceIfOwned() async {
+    try {
+      final user = _user;
+      final db = _db;
+      if (user == null || db == null) return false;
+      // 로그아웃하는 설치에 남은 선점 보류 기록은 정리한다.
+      if (_prefs.getString(StorageKeys.deviceClaimPendingUid) == user.uid) {
+        await _prefs.remove(StorageKeys.deviceClaimPendingUid);
+      }
+      final localId =
+          _prefs.getString(StorageKeys.deviceInstallId)?.trim() ?? '';
+      if (localId.isEmpty) return false;
+      final ref = db.collection('users').doc(user.uid);
+      return await db
+          .runTransaction<bool>((tx) async {
+            final snapshot = await tx.get(ref);
+            if (!snapshot.exists) return false;
+            final raw = snapshot.data()?['activeDeviceId'];
+            final remote = raw is String ? raw.trim() : '';
+            if (remote != localId) return false;
+            tx.update(ref, {
+              'activeDeviceId': FieldValue.delete(),
+              'activeDeviceAt': FieldValue.delete(),
+              'activeDevicePlatform': FieldValue.delete(),
+            });
+            return true;
+          })
+          .timeout(const Duration(seconds: 6));
+    } catch (e) {
+      debugPrint('CloudSyncService.releaseActiveDeviceIfOwned: $e');
+      return false;
+    }
+  }
+
   /// 앱 시작·복귀 때 서버의 활성 기기를 비교한다. 읽기 실패·오프라인은 무시한다.
   Future<DeviceSessionDecision> checkActiveDevice() async {
     final user = _user;
@@ -785,17 +835,20 @@ class CloudSyncService {
       final data = snap.data() ?? {};
       var code = (data['inviteCode'] as String?) ?? '';
       if (code.isEmpty) {
-        code = _generateInviteCode(user.uid);
+        // inviteIndex 에 이미 있는 코드와 겹치지 않는 코드를 고른다(최대 5회).
+        code = await _pickUnusedInviteCode(user.uid) ?? _generateInviteCode(user.uid);
         await ref.set({'inviteCode': code}, SetOptions(merge: true));
       }
-      await _prefs.setString(StorageKeys.userInviteCodeCache, code);
       try {
-        await _writeInviteIndex(code, user.uid);
+        // 인덱스가 다른 계정 것이면(드물게 코드가 겹친 경우) 규칙상 코드를 바꿀 수
+        // 없으므로 기록만 남기고, 비어 있으면 등록, 내 것이면 그대로 둔다.
+        await _ensureInviteIndex(code, user.uid);
         await _writeEmailIndex(user.email, user.uid);
       } catch (e, st) {
         debugPrint('CloudSyncService.ensureUserProfile index: $e\n$st');
         // 프로필·코드는 유지. 인덱스만 실패해도 코드는 반환.
       }
+      await _prefs.setString(StorageKeys.userInviteCodeCache, code);
       // 로컬 닉네임이 비어 있으면(업데이트·재설치로 유실) 서버 닉네임을 복원한다.
       // 그대로 두면 아래 set 이 서버 nickname 을 지워 버린다.
       final localNick =
@@ -812,7 +865,8 @@ class CloudSyncService {
       return code;
     }
 
-    final code = _generateInviteCode(user.uid);
+    final code =
+        await _pickUnusedInviteCode(user.uid) ?? _generateInviteCode(user.uid);
     await ref.set({
       ..._profileNameFields(user, deleteNicknameIfEmpty: false),
       ..._lookFieldsToBackfill(const <String, dynamic>{}),
@@ -836,6 +890,49 @@ class CloudSyncService {
     await db.collection('inviteIndex').doc(code.toUpperCase()).set({
       'uid': uid,
     });
+  }
+
+  static const int _inviteCodeMaxAttempts = 5;
+
+  /// inviteIndex 에 아직 없는(또는 이미 내 것인) 아이디코드를 고른다.
+  /// 최대 [_inviteCodeMaxAttempts]회 새로 뽑아 보고, 모두 겹치거나 조회에 실패하면
+  /// null 을 돌려 호출한 쪽이 기존 방식으로 코드를 만들게 한다.
+  Future<String?> _pickUnusedInviteCode(String uid) async {
+    final db = _db;
+    if (db == null) return null;
+    for (var attempt = 0; attempt < _inviteCodeMaxAttempts; attempt++) {
+      final candidate = _generateInviteCode(uid);
+      try {
+        final idx =
+            await db.collection('inviteIndex').doc(candidate.toUpperCase()).get();
+        if (!idx.exists || idx.data()?['uid'] == uid) return candidate;
+        debugPrint(
+          'CloudSyncService invite code collision: $candidate (attempt ${attempt + 1})',
+        );
+      } catch (e) {
+        debugPrint('CloudSyncService invite index check: $e');
+        return null;
+      }
+    }
+    return null;
+  }
+
+  /// 기존 코드의 inviteIndex 를 확인한다. 없으면 등록하고, 다른 계정 것이면
+  /// 덮어쓰지 않고 기록만 남긴다(규칙상 이미 정해진 inviteCode 는 바꿀 수 없음).
+  Future<void> _ensureInviteIndex(String code, String uid) async {
+    final db = _db;
+    if (db == null || code.isEmpty) return;
+    final idx = await db.collection('inviteIndex').doc(code.toUpperCase()).get();
+    if (idx.exists) {
+      final owner = idx.data()?['uid'];
+      if (owner != uid) {
+        debugPrint(
+          'CloudSyncService invite index $code belongs to another account',
+        );
+      }
+      return;
+    }
+    await _writeInviteIndex(code, uid);
   }
 
   static String? normalizeEmail(String? raw) {

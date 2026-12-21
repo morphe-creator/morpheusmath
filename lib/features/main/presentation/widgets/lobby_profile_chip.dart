@@ -3,6 +3,7 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:morpheusmath/features/profile/data/profile_repository.dart';
+import 'package:morpheusmath/features/profile/data/user_profile_role_repository.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/lobby_button_style.dart';
 import 'package:morpheusmath/features/profile/widgets/profile_composer.dart';
 
@@ -57,6 +58,7 @@ class LobbyProfileChip extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final repo = ref.watch(profileRepositoryProvider);
     final characterId = repo.resolvedCharacterId;
+    final roleBadge = ref.watch(userProfileRoleRepositoryProvider).displayBadgeKo();
     return LayoutBuilder(
       builder: (context, box) {
         final chipH = math.min(20.0, math.max(14.0, box.maxHeight * 0.24));
@@ -124,7 +126,7 @@ class LobbyProfileChip extends ConsumerWidget {
                       vertical: 2,
                     ),
                     child: Text(
-                      '프로필',
+                      roleBadge,
                       maxLines: 1,
                       style: LobbyChromeStyle.labelStyle.copyWith(
                         fontSize: math.min(11, chipH - 3),

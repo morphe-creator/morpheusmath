@@ -6,6 +6,7 @@ import 'package:morpheusmath/features/math_training/domain/dual_pane_text.dart';
 import 'package:morpheusmath/features/math_training/domain/geometry_diagram.dart';
 import 'package:morpheusmath/features/math_training/domain/math_problem.dart';
 import 'package:morpheusmath/features/math_training/domain/exponent_superscript.dart';
+import 'package:morpheusmath/features/math_training/domain/solution_hint_resolver.dart' show encodeHorongHint;
 
 /// 고등 미적분 — 극한·연속·미분·적분.
 ///
@@ -76,13 +77,13 @@ class HighCalculusProblemGenerator {
       return List.generate(count, (i) => _cont2At(i));
     }
     if (levelId == 'H-CONT-03') {
-      return List.generate(count, (i) => _cont3At(i));
+      return _continuityWithBridge(levelId, count, _cont3At);
     }
     if (levelId == 'H-CONT-04') {
       return List.generate(count, (i) => _cont4At(i));
     }
     if (levelId == 'H-CONT-05') {
-      return List.generate(count, (i) => _cont5At(i));
+      return _continuityWithBridge(levelId, count, _cont5At);
     }
     if (levelId == 'H-CONT-06') {
       return List.generate(count, (i) => _cont6At(i));
@@ -97,7 +98,7 @@ class HighCalculusProblemGenerator {
       return List.generate(count, (i) => _cont9AlgebraAt(i));
     }
     if (levelId == 'H-CONT-10') {
-      return List.generate(count, (i) => _cont10MixedAt(i));
+      return _continuityWithBridge(levelId, count, _cont10MixedAt);
     }
     // 고3 확장 미분은 숫자 ID 파싱보다 먼저 분기한다.
     if (levelId == 'H-DER-06-H3') {
@@ -355,6 +356,7 @@ class HighCalculusProblemGenerator {
     required List<String> distractors,
     required String explanation,
     GeometryDiagramExtras? extras,
+    String? stagedHint,
   }) {
     // 극한 전용: 5지선다 (①~⑤), UI는 3행×2열·원문자 인라인
     final opts = <String>[correct];
@@ -409,6 +411,7 @@ class HighCalculusProblemGenerator {
     return MathProblem(
       question: buf.toString().trimRight(),
       answer: '${idx + 1}',
+      hint: stagedHint,
       explanation: dualExpl,
       horizontalLayout: true,
       geometryExtras: extras,
@@ -5445,6 +5448,109 @@ class HighCalculusProblemGenerator {
     }
     return out;
   }
+
+
+  // Sample the workbook-inspired bridge once per eight problems without
+  // dropping any old template from the rotating stream.
+  List<MathProblem> _continuityWithBridge(
+    String levelId,
+    int count,
+    MathProblem Function(int index) existing,
+  ) {
+    var oldIndex = 0;
+    return List.generate(count, (index) {
+      if (index % 8 != 3) return existing(oldIndex++);
+      return _continuityBridge(levelId, index ~/ 8);
+    });
+  }
+
+  MathProblem _continuityBridge(String levelId, int variant) {
+    final rng = Random(_contSeed(31, variant));
+    final a = 1 + rng.nextInt(6);
+    final c = 2 + rng.nextInt(8);
+    final m = 1 + rng.nextInt(4);
+    final n = m + 1 + rng.nextInt(4);
+    const impossible = '그런 k는 없다.';
+    const cannotFill = '이 점의 값만으로는 이을 수 없다.';
+
+    if (levelId == 'H-CONT-03') {
+      final left = '${m == 1 ? '' : m}(x−$a)+$c';
+      final right = '$n(x−$a)+$c';
+      final answer = 'k=$c';
+      final explanation =
+          '왼쪽과 오른쪽에서 x가 $a에 가까워지면 x−$a는 0에 가까워져. '
+          '따라서 좌극한과 우극한이 모두 $c야. '
+          '실제로 그 점의 값은 f($a)=k이므로, 연속이 되려면 $answer야.';
+      return _choice(
+        question: 'f(x) = { $left  (x < $a)\n'
+            '            k  (x = $a)\n'
+            '            $right  (x > $a) }\n'
+            'f가 x=$a에서 연속이 되도록 하는 k의 값은?',
+        correct: answer,
+        distractors: [impossible, 'k=$a', 'k=0', 'k=${c + a}', 'k=${c + 1}'],
+        explanation: explanation,
+        stagedHint: encodeHorongHint([
+          '양쪽 식의 기울기가 다른데도 이 점에서 연속이 될 수 있을까?',
+          '등호가 어느 한쪽 식에 붙어 있었다면 그 식으로 함숫값을 구했지. 여기서는 x=$a일 때의 값 k를 따로 확인해야 해.',
+          '먼저 양쪽 식에서 x−$a가 0에 가까워질 때 남는 값을 각각 찾아보자.',
+          explanation,
+        ]),
+      );
+    }
+
+    final matches = variant.isEven;
+    final gap = 1 + rng.nextInt(4);
+
+    if (levelId == 'H-CONT-05') {
+      final d = matches ? c : c + gap;
+      final answer = matches ? '$c' : cannotFill;
+      final explanation =
+          '왼쪽 식은 x<$a에서 x−$a를 약분하면 (x−$a)+$c이어서 좌극한은 $c야. '
+          '오른쪽 식의 우극한은 $d야. '
+          '${matches ? '두 값이 같으므로 f($a)를 $c로 정하면 연속이야.' : '두 값이 다르므로 양쪽 극한이 하나로 정해지지 않아. $cannotFill'}';
+      return _choice(
+        question: 'f(x) = { ((x−$a)²+$c(x−$a))/(x−$a)  (x < $a)\n'
+            '            $n(x−$a)+$d  (x > $a) }\n'
+            'x=$a에서 함수가 연속이 되도록 f($a)를 정하시오. '
+            '그럴 수 없다면 그 보기를 고르시오.',
+        correct: answer,
+        distractors: ['$c', '$d', '0', '${c + d}', '${c + d + 1}', cannotFill],
+        explanation: explanation,
+        stagedHint: encodeHorongHint([
+          '약분할 수 있다는 사실만으로 빈 점 하나를 채울 수 있을까?',
+          '앞에서는 두 조각의 접근값이 같아서 함숫값만 정했지. 이번엔 왼쪽 식을 약분해도 오른쪽 접근값과 같은지는 별개야.',
+          'x<$a에서 x−$a를 약분한 뒤 좌극한을 구하고, 오른쪽 식에서 구한 우극한과 먼저 비교하자.',
+          explanation,
+        ]),
+      );
+    }
+
+    final b = a + gap;
+    final span = m * gap;
+    final d = c + span + (matches ? 0 : 1 + rng.nextInt(4));
+    final kRight = d - span;
+    final answer = matches ? 'k=$c' : impossible;
+    final explanation =
+        'x=$a에서는 가운데 식의 우극한 k가 바깥 조각의 값 $c와 같아야 해. '
+        'x=$b에서는 가운데 식의 좌극한 k+$span이 바깥 조각의 값 $d와 같아야 하므로 k=$kRight야. '
+        '${matches ? '두 조건이 같은 k를 요구하므로 $answer이 두 곳에서 연속이야.' : '두 조건이 다른 k를 요구하므로 두 곳이 동시에 연속일 수 없어. $impossible'}';
+    return _choice(
+      question: 'f(x) = { $c  (x ≤ $a)\n'
+          '            k+${m == 1 ? '' : m}(x−$a)  ($a < x < $b)\n'
+          '            $d  (x ≥ $b) }\n'
+          '모든 실수에서 f가 연속이 되도록 하는 k는?',
+      correct: answer,
+      distractors: ['k=$c', 'k=$kRight', 'k=$d', 'k=${c + d}', 'k=0', impossible],
+      explanation: explanation,
+      stagedHint: encodeHorongHint([
+        '한쪽 이음매가 이어지는 k를 구했어. 그러면 다른 이음매도 자동으로 이어질까?',
+        '한 점만 확인하는 방식은 그 점에서만 통과야. 두 이음매에는 서로 다른 k를 쓸 수 없으니 조건을 둘 다 적어야 해.',
+        'x=$a와 x=$b를 가운데 식에 각각 가까이 대입해, 양쪽 바깥 조각의 값과 비교하자.',
+        explanation,
+      ]),
+    );
+  }
+
 
   MathProblem _cont3At(int index) {
     final rng = Random(_contSeed(3, index));

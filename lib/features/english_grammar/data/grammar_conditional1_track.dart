@@ -89,6 +89,7 @@ final d52zTheory = <GrammarTheoryPage>[
       '<<If it rains tomorrow, I will stay home.>>  →  실제로 내일 비가 올 가능성을 열어 둡니다. 아직 일어나지 않았지만 현실적인 조건입니다.',
       '<<If I were a bird, I would fly around the world.>>  →  실제로 나는 새가 아닙니다. 현실과 거리를 둔 상상입니다.',
       '두 문장 모두 if가 있지만 기능은 다릅니다. 첫 문장은 실제 가능성을 조건으로 두고, 두 번째 문장은 현실과 다른 상황을 상상합니다.',
+      '<<If it rains tomorrow, I’ll stay home.>> / <<If it rained tomorrow, I’d stay home.>>  →  둘 다 언제의 이야기일까요? 둘 다 내일이에요. 첫 문장은 비가 올 가능성을 열어 두고, 두 번째는 말하는 사람이 그 가능성을 좀 더 멀게 보고 가정해요. rained를 보고 어제라고 판단하지 말고 tomorrow도 같이 확인해요.',
       '한 줄 정리 : if의 모양보다 “이 상황을 실제 가능성으로 보는가, 현실에서 거리를 둔 상상으로 보는가?”를 먼저 확인합니다.',
     ],
     tables: [

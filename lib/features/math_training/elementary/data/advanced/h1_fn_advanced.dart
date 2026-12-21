@@ -120,7 +120,6 @@ ElemAdvancedItem _lv2Compare(Random r) {
     '풀이 2만 옳다.',
     '두 풀이 모두 옳다.',
     '두 풀이 모두 옳지 않다.',
-    '두 풀이의 답은 같지만 풀이 2는 성립하지 않는 성질을 썼다.',
   ];
   final answer = switch (variant) { 0 => choices[2], 1 => choices[0], 2 => choices[1], _ => choices[3] };
   final why = switch (variant) {

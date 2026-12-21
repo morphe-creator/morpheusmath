@@ -60,7 +60,10 @@ class _WordThemeLaunchDialogState extends State<WordThemeLaunchDialog> {
   WordVocabMode _vocabMode = WordVocabMode.basic;
   /// 테스트 기본: 객관식 (주관식은 선택)
   WordTestFormat _testFormat = WordTestFormat.multipleChoice;
+  bool _speak = false;
   late int _count;
+  bool get _speaking => _mode == WordLaunchMode.test &&
+      _testFormat == WordTestFormat.subjective && _speak;
 
   @override
   void initState() {
@@ -69,7 +72,7 @@ class _WordThemeLaunchDialogState extends State<WordThemeLaunchDialog> {
     _count = opts.isNotEmpty ? opts.first : _totalWords;
   }
 
-  int get _totalWords => widget.theme.isClozeHandwriting
+  int get _totalWords => !_speaking && widget.theme.isClozeHandwriting
       ? widget.theme.vocabCountFor(_vocabMode)
       : widget.theme.words.length;
 
@@ -158,7 +161,7 @@ class _WordThemeLaunchDialogState extends State<WordThemeLaunchDialog> {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.stretch,
                     children: [
-                      if (_mode == WordLaunchMode.test) ...[
+                      if (_mode == WordLaunchMode.test && !_speaking) ...[
                         const SizedBox(height: 10),
                         WordGradingInfo(testFormat: _testFormat),
                         const SizedBox(height: 10),
@@ -211,7 +214,18 @@ class _WordThemeLaunchDialogState extends State<WordThemeLaunchDialog> {
                               setState(() => _testFormat = s.first),
                         ),
                       ],
-                      if (widget.theme.isClozeHandwriting) ...[
+                      if (_mode == WordLaunchMode.test && _testFormat == WordTestFormat.subjective)
+                        CheckboxListTile(
+                          key: const ValueKey('word-theme-speaking'),
+                          title: const Text('말하기 시험', style: TextStyle(color: Colors.white)),
+                          subtitle: const Text('뜻을 보고 영어로 답해요 · 별 미소모', style: TextStyle(color: Colors.white70)),
+                          value: _speak,
+                          onChanged: (v) => setState(() {
+                            _speak = v ?? false;
+                            _count = _countOptions.firstOrNull ?? _totalWords;
+                          }),
+                        ),
+                      if (widget.theme.isClozeHandwriting && !_speaking) ...[
                         const SizedBox(height: 14),
                         Text(
                           l10n.wordVocabModeLabel,
@@ -473,7 +487,7 @@ class _WordThemeLaunchDialogState extends State<WordThemeLaunchDialog> {
                       _count,
                       _vocabMode,
                       _mode == WordLaunchMode.test
-                          ? _testFormat
+                          ? (_speaking ? WordTestFormat.speaking : _testFormat)
                           : WordTestFormat.subjective,
                     );
                   }

@@ -55,6 +55,7 @@ void main() {
   ProfileComposer preview(WidgetTester tester) =>
       tester.widget<ProfileComposer>(find.byType(ProfileComposer));
 
+
   const sizes = [Size(360, 640), Size(320, 568)];
   for (final size in sizes) {
     for (final scale in [1.0, 1.4]) {

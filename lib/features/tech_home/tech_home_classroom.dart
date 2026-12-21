@@ -2,6 +2,11 @@ import 'dart:convert';
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:morpheusmath/core/widgets/study_wrong_note_button.dart';
+
+import 'tech_home_recap_note.dart';
+import 'package:morpheusmath/features/social/presentation/revised_classroom_result.dart';
+import 'package:morpheusmath/features/social/presentation/social_course_tree.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_concept_markdown.dart';
 import 'package:morpheusmath/features/social/domain/social_concept_txt.dart';
 import 'package:morpheusmath/features/social/presentation/elective_classroom.dart';
@@ -10,6 +15,7 @@ import 'package:morpheusmath/templates/concept_recap/concept_recap.dart';
 import 'package:morpheusmath/templates/concept_recap/concept_recap_view.dart';
 import 'package:morpheusmath/templates/practice_txt/practice_txt.dart';
 import 'package:morpheusmath/templates/response/assessment_screen.dart';
+import 'package:morpheusmath/templates/unit_select/unit_select_split_view.dart';
 
 enum TechHomeLevel {
   middle('중학교 기술·가정', 'THM'),
@@ -63,8 +69,8 @@ class TechHomeCatalog {
     if (!RegExp('^${chapter.level.prefix}-[0-9]{2}\$').hasMatch(id)) {
       throw FormatException('기술·가정 단원 번호 오류: $id');
     }
-    final raw = await bundle.loadString('${assetRoot}$id.txt');
-    final practice = await bundle.loadString('${assetRoot}$id.practice.txt');
+    final raw = await bundle.loadString('$assetRoot$id.txt');
+    final practice = await bundle.loadString('$assetRoot$id.practice.txt');
     final manifest = await AssetManifest.loadFromAssetBundle(bundle);
     const titleHeader = '@교과 기술·가정';
     if (!raw
@@ -122,10 +128,18 @@ class TechHomeClassroom extends StatefulWidget {
 }
 
 class _TechHomeClassroomState extends State<TechHomeClassroom> {
+  static const _accent = Color(0xff315f57);
+  static const _progressSubject = 'tech_home';
+  static const _returnLabel = '기술·가정으로 돌아가기';
+
   AssetBundle? _bundle;
   late TechHomeCatalog _catalog;
   late Future<List<TechHomeChapter>> _chapters;
   TechHomeLevel _level = TechHomeLevel.middle;
+
+  /// 단원별 원고. 단계 카드를 누를 때 읽고, 한 줄 요약에도 쓴다.
+  final _units = <String, Future<SocialElectiveUnit>>{};
+  final _summaries = <String, String>{};
 
   @override
   void didChangeDependencies() {
@@ -138,153 +152,264 @@ class _TechHomeClassroomState extends State<TechHomeClassroom> {
     }
   }
 
-  @override
-  Widget build(BuildContext context) => Scaffold(
-    appBar: AppBar(title: const Text('기술·가정 학습실')),
-    body: SafeArea(
-      child: FutureBuilder<List<TechHomeChapter>>(
-        future: _chapters,
-        builder: (context, snapshot) {
-          if (snapshot.hasError) {
-            return const Center(child: Text('단원 목록을 불러오지 못했어요.'));
-          }
-          if (!snapshot.hasData) {
-            return const Center(child: CircularProgressIndicator());
-          }
-          final visible = snapshot.requireData
-              .where((chapter) => chapter.level == _level)
-              .toList(growable: false);
-          return ListView(
-            padding: const EdgeInsets.all(16),
-            children: [
-              Wrap(
-                spacing: 8,
-                children: [
-                  for (final level in TechHomeLevel.values)
-                    ChoiceChip(
-                      key: ValueKey(level),
-                      label: Text(
-                        level == TechHomeLevel.middle ? '중학교' : '고등학교',
-                      ),
-                      selected: _level == level,
-                      onSelected: (_) => setState(() => _level = level),
-                    ),
-                ],
-              ),
-              for (final chapter in visible)
-                ListTile(
-                  key: ValueKey(chapter.id),
-                  title: Text(chapter.title),
-                  trailing: const Icon(Icons.chevron_right),
-                  onTap: () => Navigator.of(context).push<void>(
-                    MaterialPageRoute(
-                      builder: (_) =>
-                          _TechHomeLesson(chapter: chapter, catalog: _catalog),
-                    ),
-                  ),
-                ),
-            ],
-          );
+  Future<SocialElectiveUnit> _unit(TechHomeChapter chapter) =>
+      _units.putIfAbsent(chapter.id, () => _catalog.load(chapter));
+
+  void _loadSummary(TechHomeChapter chapter) {
+    if (_summaries.containsKey(chapter.id)) return;
+    _summaries[chapter.id] = '';
+    _unit(chapter)
+        .then((unit) {
+          final text = techHomeUnitSummary(unit);
+          if (!mounted || text == null) return;
+          setState(() => _summaries[chapter.id] = text);
+        })
+        .catchError((Object _) {
+          // 원고 오류는 단계 화면을 열 때 안내한다.
+        });
+  }
+
+  String _noteSubject(TechHomeLevel level) =>
+      'tech_home_${level.prefix.toLowerCase()}';
+
+  bool _done(String unit, String part) =>
+      classroomStatus(context, _progressSubject, unit, part, '').isNotEmpty;
+
+  Future<void> _push(WidgetBuilder builder) =>
+      Navigator.of(context).push<void>(MaterialPageRoute(builder: builder));
+
+  Future<void> _openStage(TechHomeChapter chapter, String part) async {
+    final SocialElectiveUnit data;
+    try {
+      data = await _unit(chapter);
+    } catch (_) {
+      if (!mounted) return;
+      ScaffoldMessenger.of(
+        context,
+      ).showSnackBar(const SnackBar(content: Text('이 단원의 원고를 불러오지 못했어요.')));
+      return;
+    }
+    if (!mounted) return;
+    if (part == 'concept') {
+      await _push(
+        (route) => SocialConceptDialogueScreen(
+          title: chapter.title,
+          plan: data.plan,
+          recap: data.recap,
+          useUnitRecap: false,
+          recapImageBuilder: techHomeRecapFigureBuilder(chapter.id, chapter.title),
+          finishLabel: _returnLabel,
+          onFinish: () {
+            classroomResult(route, _progressSubject, chapter.id, 'concept')(
+              1,
+              1,
+            );
+            Navigator.of(route).pop();
+          },
+        ),
+      );
+      return;
+    }
+    if (part == 'memory') {
+      final recap = data.recap;
+      if (recap == null) return;
+      await _push(
+        (route) => ConceptRecapView(
+          title: chapter.title,
+          recap: recap,
+          imageBuilder: techHomeRecapFigureBuilder(chapter.id, chapter.title),
+          finishLabel: _returnLabel,
+          onFinish: () {
+            classroomResult(route, _progressSubject, chapter.id, 'memory')(
+              1,
+              1,
+            );
+            Navigator.of(route).pop();
+          },
+        ),
+      );
+      return;
+    }
+    final stage = PracticeStage.values.singleWhere((s) => s.name == part);
+    await _push(
+      (_) => AssessmentScreen(
+        unit: chapter.title,
+        heading: techHomeAssessmentLabels[stage]!,
+        mode: switch (stage) {
+          PracticeStage.ox => AssessmentMode.ox,
+          PracticeStage.evidence ||
+          PracticeStage.practicalOne => AssessmentMode.practice1,
+          PracticeStage.practicalTwo => AssessmentMode.practice2,
         },
+        items: data.items(stage, round: DateTime.now().microsecondsSinceEpoch),
+        subjectBadge: '기술·가정',
+        subjectAccent: _accent,
+        wrongNoteSubject: _noteSubject(chapter.level),
+        exitLabel: _returnLabel,
+        onCompleted: classroomResult(
+          context,
+          _progressSubject,
+          chapter.id,
+          stage.name,
+        ),
       ),
+    );
+  }
+
+  UnitSelectStage _studyStage(
+    TechHomeChapter chapter,
+    String part,
+    String title,
+    String description,
+    IconData icon,
+  ) {
+    final done = _done(chapter.id, part);
+    return UnitSelectStage(
+      id: '${chapter.id}-$part',
+      title: title,
+      description: description,
+      icon: icon,
+      completed: done,
+      statusLabel: done ? '학습 완료' : '학습 가능',
+      tone: done ? UnitSelectChipTone.done : UnitSelectChipTone.todo,
+      onOpen: (_) => _openStage(chapter, part),
+    );
+  }
+
+  UnitSelectStage _practiceStage(TechHomeChapter chapter, PracticeStage stage) {
+    final status = classroomStatus(
+      context,
+      _progressSubject,
+      chapter.id,
+      stage.name,
+      '풀이 가능',
+    );
+    final done = status != '풀이 가능';
+    return UnitSelectStage(
+      id: '${chapter.id}-${stage.name}',
+      title: techHomeAssessmentLabels[stage]!,
+      description: switch (stage) {
+        PracticeStage.ox => '문장이 맞는지 판단해요.',
+        PracticeStage.evidence => '자료에서 판단의 근거를 찾아요.',
+        PracticeStage.practicalOne => '배운 내용을 생활에 적용해요.',
+        PracticeStage.practicalTwo => '처음 보는 자료에서도 풀어봐요.',
+      },
+      icon: switch (stage) {
+        PracticeStage.ox => Icons.fact_check_outlined,
+        PracticeStage.evidence => Icons.insert_chart_outlined,
+        PracticeStage.practicalOne => Icons.edit_outlined,
+        PracticeStage.practicalTwo => Icons.task_alt,
+      },
+      completed: done,
+      statusLabel: status,
+      tone: done ? UnitSelectChipTone.score : UnitSelectChipTone.todo,
+      onOpen: (_) => _openStage(chapter, stage.name),
+    );
+  }
+
+  UnitSelectUnit _model(TechHomeChapter chapter, int index) {
+    _loadSummary(chapter);
+    final summary = _summaries[chapter.id];
+    final number = int.parse(chapter.id.split('-').last);
+    return UnitSelectUnit(
+      id: chapter.id,
+      number: index + 1,
+      title: chapter.title,
+      eyebrow: '${chapter.level.label} · $number차시',
+      summary: summary == null || summary.isEmpty ? null : summary,
+      stages: [
+        _studyStage(
+          chapter,
+          'concept',
+          '호롱이와 개념 학습',
+          '생활 속 예에서 원리를 찾아봐요.',
+          Icons.chat_bubble_outline,
+        ),
+        _studyStage(
+          chapter,
+          'memory',
+          '기억 카드 · 가리고 떠올리기',
+          '정답을 보기 전에 이유부터 떠올려 봐요.',
+          Icons.style_outlined,
+        ),
+        for (final stage in PracticeStage.values)
+          _practiceStage(chapter, stage),
+      ],
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) => _TechHomePaper(
+    title: '기술·가정 학습실',
+    child: FutureBuilder<List<TechHomeChapter>>(
+      future: _chapters,
+      builder: (context, snapshot) {
+        if (snapshot.hasError) {
+          return const Center(child: Text('단원 목록을 불러오지 못했어요.'));
+        }
+        if (!snapshot.hasData) {
+          return const Center(child: CircularProgressIndicator());
+        }
+        final visible = snapshot.requireData
+            .where((chapter) => chapter.level == _level)
+            .toList(growable: false);
+        final conceptDone = visible
+            .where((chapter) => _done(chapter.id, 'concept'))
+            .length;
+        return UnitSelectSplitView(
+          accentColor: _accent,
+          segments: [
+            for (final level in TechHomeLevel.values)
+              UnitSelectSegment(
+                id: level,
+                label: level == TechHomeLevel.middle ? '중학교' : '고등학교',
+              ),
+          ],
+          selectedSegment: _level,
+          onSegmentChanged: (id) {
+            if (id is TechHomeLevel) setState(() => _level = id);
+          },
+          actions: [
+            StudyWrongNoteButton(
+              subject: _noteSubject(_level),
+              title: '${_level.label} 오답노트',
+              accent: _accent,
+            ),
+          ],
+          listTitle: _level.label,
+          listMeta: '${visible.length}차시 · 개념 완료 $conceptDone',
+          legend: '단계별 완료 (개념 · 기억 카드 · OX · 자료 해석 · 실전 1 · 실전 2)',
+          units: [
+            for (final (index, chapter) in visible.indexed)
+              _model(chapter, index),
+          ],
+        );
+      },
     ),
   );
 }
 
-class _TechHomeLesson extends StatefulWidget {
-  const _TechHomeLesson({required this.catalog, required this.chapter});
-  final TechHomeCatalog catalog;
-  final TechHomeChapter chapter;
-
-  @override
-  State<_TechHomeLesson> createState() => _TechHomeLessonState();
+/// 상세 카드의 한 줄 요약: 개념 대화 Step 제목을 흐름 순서로 이어 보여 준다.
+String? techHomeUnitSummary(SocialElectiveUnit unit) {
+  final titles = [
+    for (final step in unit.plan.steps)
+      if (!step.isIntro && step.title.trim().isNotEmpty) step.title.trim(),
+  ];
+  if (titles.isEmpty) return null;
+  return '${titles.join(' → ')} 순서로 배워요.';
 }
 
-class _TechHomeLessonState extends State<_TechHomeLesson> {
-  late final Future<SocialElectiveUnit> _data = widget.catalog.load(
-    widget.chapter,
-  );
+class _TechHomePaper extends StatelessWidget {
+  const _TechHomePaper({required this.title, required this.child});
+  final String title;
+  final Widget child;
 
   @override
-  Widget build(BuildContext context) => Scaffold(
-    appBar: AppBar(title: Text(widget.chapter.title)),
-    body: SafeArea(
-      child: FutureBuilder<SocialElectiveUnit>(
-        future: _data,
-        builder: (context, snapshot) {
-          if (snapshot.hasError) {
-            return const Center(child: Text('이 단원의 원고를 불러오지 못했어요.'));
-          }
-          if (!snapshot.hasData) {
-            return const Center(child: CircularProgressIndicator());
-          }
-          final data = snapshot.requireData;
-          return ListView(
-            padding: const EdgeInsets.all(16),
-            children: [
-              ListTile(
-                title: const Text('호롱이와 개념 학습'),
-                onTap: () => Navigator.of(context).push<void>(
-                  MaterialPageRoute(
-                    builder: (dialogueContext) => SocialConceptDialogueScreen(
-                      title: widget.chapter.title,
-                      plan: data.plan,
-                      recap: data.recap,
-                      useUnitRecap: false,
-                      finishLabel: '기술·가정으로 돌아가기',
-                      onFinish: () => Navigator.of(dialogueContext).pop(),
-                    ),
-                  ),
-                ),
-              ),
-              if (data.recap case final recap?)
-                ListTile(
-                  title: const Text('기억 카드 · 가리고 떠올리기'),
-                  subtitle: const Text('정답을 보기 전에 이유부터 떠올려 봐요.'),
-                  onTap: () => Navigator.of(context).push<void>(
-                    MaterialPageRoute(
-                      builder: (recapContext) => ConceptRecapView(
-                        title: widget.chapter.title,
-                        recap: recap,
-                        finishLabel: '학습 메뉴로 돌아가기',
-                        onFinish: () => Navigator.of(recapContext).pop(),
-                      ),
-                    ),
-                  ),
-                ),
-              for (final stage in PracticeStage.values)
-                ListTile(
-                  title: Text(techHomeAssessmentLabels[stage]!),
-                  onTap: () => Navigator.of(context).push<void>(
-                    MaterialPageRoute(
-                      builder: (_) => AssessmentScreen(
-                        unit: widget.chapter.title,
-                        heading: techHomeAssessmentLabels[stage]!,
-                        mode: switch (stage) {
-                          PracticeStage.ox => AssessmentMode.ox,
-                          PracticeStage.evidence ||
-                          PracticeStage.practicalOne =>
-                            AssessmentMode.practice1,
-                          PracticeStage.practicalTwo =>
-                            AssessmentMode.practice2,
-                        },
-                        items: data.items(
-                          stage,
-                          round: DateTime.now().microsecondsSinceEpoch,
-                        ),
-                        subjectBadge: '기술·가정',
-                        subjectAccent: const Color(0xff315f57),
-                        wrongNoteSubject:
-                            'tech_home_${widget.chapter.level.prefix.toLowerCase()}',
-                        exitLabel: '기술·가정으로 돌아가기',
-                      ),
-                    ),
-                  ),
-                ),
-            ],
-          );
-        },
-      ),
+  Widget build(BuildContext context) => Theme(
+    data: socialCourseTreeTheme(context),
+    child: Scaffold(
+      appBar: AppBar(title: Text(title)),
+      body: SafeArea(child: child),
     ),
   );
 }

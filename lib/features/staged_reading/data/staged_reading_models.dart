@@ -80,6 +80,24 @@ class StagedReadingQuestion {
   final int answerIndex;
   final String explanation;
 
+  /// Cleans the explicit answer/reason/evidence export format for learners.
+  String get learnerExplanation {
+    const reasonMarker = '왜 정답일까요?';
+    const evidenceMarker = '근거 찾기';
+    final start = explanation.indexOf(reasonMarker);
+    if (start < 0) return explanation;
+    final reasonStart = start + reasonMarker.length;
+    final end = explanation.indexOf(evidenceMarker, reasonStart);
+    if (end < 0) return explanation;
+    final reason = explanation.substring(reasonStart, end).trim();
+    if (reason.isEmpty) return explanation;
+    final evidence = explanation.substring(end + evidenceMarker.length)
+        .trim()
+        .replaceFirst(RegExp(r'^\|\s*'), '');
+    return evidence.isEmpty ? reason : '$reason\n근거: $evidence';
+  }
+
+
   /// 단원 문항: 'story' 또는 'explain'.
   final String? passageRef;
   final String passageTitle;

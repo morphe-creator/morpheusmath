@@ -23,6 +23,8 @@ import '../domain/sail_world.dart';
 import 'sail_art.dart';
 import 'sail_controller.dart';
 import 'sail_corp_ui.dart';
+import 'sail_info_button.dart';
+import 'sail_onboarding.dart';
 import 'sail_overlays.dart';
 import 'sail_panels.dart';
 import 'sail_practice_ranking_dialog.dart';
@@ -85,9 +87,38 @@ class _SailGameScreenState extends State<SailGameScreen> with WidgetsBindingObse
       _c = widget.controller;
       _sound = widget.sound ?? widget.controller!.sound;
       _sound?.enter();
+      _scheduleSaveRecoveryNotice();
     } else {
       _load();
     }
+  }
+
+  /// 이전 저장이 손상되어 백업 후 새로 시작했으면 학생에게 한 번 알려 줘요.
+  void _scheduleSaveRecoveryNotice() {
+    final c = _c;
+    if (c == null || !c.takeSaveRecoveryNotice()) return;
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted) return;
+      showDialog<void>(
+        context: context,
+        builder: (ctx) => AlertDialog(
+          key: const ValueKey('sail-save-recovered'),
+          backgroundColor: SailColors.ink,
+          title: const Text('저장 데이터 안내', style: kSailTitle),
+          content: const Text(
+            '이전 저장 데이터가 손상되어 백업해 두고 새로 시작했어요.',
+            style: kSailBody,
+          ),
+          actions: [
+            TextButton(
+              key: const ValueKey('sail-save-recovered-ok'),
+              onPressed: () => Navigator.of(ctx).pop(),
+              child: const Text('확인'),
+            ),
+          ],
+        ),
+      );
+    });
   }
 
   @override
@@ -123,6 +154,7 @@ class _SailGameScreenState extends State<SailGameScreen> with WidgetsBindingObse
       if (widget.sharedOrbBalance case final balance?) _c!.orbs = balance;
     });
     sound.enter();
+    _scheduleSaveRecoveryNotice();
   }
 
   @override
@@ -237,6 +269,18 @@ class _Game extends StatelessWidget {
                   SailPanel.none => const SizedBox.shrink(),
                 },
               ),
+            // 첫 항해 안내(새 게임에서만, 건너뛰기 가능)
+            if (c.view == SailView.port && c.onboardingActive && c.openSettlement == null && !c.showReport)
+              Positioned(
+                left: 12,
+                bottom: c.panel == SailPanel.none ? bottomH + 14 : 8,
+                width: c.panel == SailPanel.none
+                    ? math.min(360.0, w * 0.42)
+                    : math.max(0.0, math.min(320.0, w - panelW - 36)),
+                child: c.panel != SailPanel.none && w - panelW - 36 < 200
+                    ? const SizedBox.shrink()
+                    : SailOnboardingCard(c: c),
+              ),
             // 사건 배너
             Positioned(
               top: c.view == SailView.port ? hudH + 12 : null,
@@ -299,6 +343,17 @@ class _Hud extends StatelessWidget {
               if (c.devFast) item(Icons.fast_forward_rounded, '×60', color: SailColors.danger),
             ]),
           ),
+        ),
+        SailInfoButton(
+          key: const ValueKey('sail-hud-info'),
+          title: '상단 정보 읽는 법',
+          lines: [
+            '두캇: 지금 가진 돈이에요. 시즌 성적은 「총자산(두캇+배+창고 화물 원가−빚) − 시작 자산」인 순이익으로 매겨요.',
+            '등급 컷(7일 시즌): ${[for (final g in kSailGradeCut) '${g.$1} ${sailFmt(g.$2)}'].join(' · ')}두캇',
+            '평판은 상관을 연 항구들의 신뢰도 평균이에요. 신뢰도가 높을수록 흥정 성공 확률이 올라가요.',
+            '브랜드는 지역 분쟁 때 고른 기업 결정으로 바뀌어요. 자세한 효과는 「정보」 패널의 브랜드 카드 ⓘ에서 볼 수 있어요.',
+            '푹 쉰 선원 보너스: 배가 항구에서 $kSailRestFreeHours시간 넘게 쉬었다 떠나면 1시간마다 $kSailRestPctPerHour%씩(최대 $kSailRestMaxPct%) 도착 때 남은 화물 원가만큼 보너스를 받아요.',
+          ],
         ),
         if (e.pendingConflict(now) != null)
           Padding(

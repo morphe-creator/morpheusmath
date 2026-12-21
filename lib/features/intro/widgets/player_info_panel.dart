@@ -5,10 +5,13 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:morpheusmath/core/layout/responsive_layout.dart';
 import 'package:morpheusmath/core/theme/app_typography.dart';
 import 'package:morpheusmath/features/intro/data/player_stats_provider.dart';
-import 'package:morpheusmath/features/math_training/domain/grade_band.dart';
+import 'package:morpheusmath/features/intro/widgets/player_info_analysis_panel.dart';
 import 'package:morpheusmath/features/profile/data/profile_repository.dart';
 import 'package:morpheusmath/features/profile/widgets/profile_composer.dart';
+import 'package:go_router/go_router.dart';
+import 'package:morpheusmath/core/router/app_router.dart';
 import 'package:morpheusmath/features/math_diagnostic/presentation/learner_grade_prompt.dart';
+import 'package:morpheusmath/features/profile/data/user_profile_role_repository.dart';
 
 Future<void> showPlayerInfoPopup(
   BuildContext context, {
@@ -22,7 +25,12 @@ Future<void> showPlayerInfoPopup(
       final size = MediaQuery.sizeOf(ctx);
       final width = math.min(
         size.width - 24,
-        size.shortestSide >= 600 ? 820.0 : 640.0,
+        size.shortestSide >= 600 ? 860.0 : 700.0,
+      );
+      // 3탭 분석(레이더·진단·최근 학습)이 넉넉히 보이도록 높이를 고정한다.
+      final height = math.min(
+        size.height - 32,
+        math.max(size.height * 0.9, 300.0),
       );
       return Dialog(
         backgroundColor: Colors.transparent,
@@ -35,6 +43,7 @@ Future<void> showPlayerInfoPopup(
           child: SizedBox(
             key: const ValueKey('player-info-card'),
             width: width,
+            height: height,
             child: DecoratedBox(
               decoration: BoxDecoration(
                 color: const Color(0xFF3D2A16),
@@ -93,48 +102,50 @@ class _PlayerInfoBody extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return LayoutBuilder(
-      builder: (context, constraints) {
-        final sideBySide = constraints.maxWidth >= 520;
-        final recent = _RecentLearningView(records: stats.recent);
-        final achievement = _CumulativeAchievement(stats: stats);
-        final body = sideBySide
-            ? Row(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Expanded(child: recent),
-                  const SizedBox(width: 18),
-                  Expanded(child: achievement),
-                ],
-              )
-            : Column(
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [recent, const SizedBox(height: 12), achievement],
-              );
-        return SingleChildScrollView(
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
-              _InfoHeader(onClose: onClose, onCustomize: onCustomize),
-              const SizedBox(height: 10),
-              body,
-            ],
-          ),
-        );
-      },
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        _InfoHeader(onClose: onClose, onCustomize: onCustomize),
+        const SizedBox(height: 8),
+        Expanded(child: PlayerInfoAnalysisPanel(stats: stats)),
+      ],
     );
   }
 }
 
-class _InfoHeader extends StatelessWidget {
+class _InfoHeader extends ConsumerWidget {
   const _InfoHeader({required this.onClose, this.onCustomize});
 
   final VoidCallback onClose;
   final VoidCallback? onCustomize;
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
+    final roleRepo = ref.watch(userProfileRoleRepositoryProvider);
+    final badgeLabel = roleRepo.displayBadgeKo();
+    final isGuardian = roleRepo.loadSavedRole() == UserProfileRole.guardian;
+    return LayoutBuilder(
+      builder: (context, constraints) {
+        final row = _buildRow(context, ref, badgeLabel, isGuardian);
+        // 좁은 세로 화면에서는 헤더 전체를 비율대로 줄여 오버플로를 막는다.
+        if (constraints.maxWidth < 560) {
+          return FittedBox(
+            fit: BoxFit.scaleDown,
+            alignment: Alignment.centerLeft,
+            child: SizedBox(width: 560, child: row),
+          );
+        }
+        return row;
+      },
+    );
+  }
+
+  Widget _buildRow(
+    BuildContext context,
+    WidgetRef ref,
+    String badgeLabel,
+    bool isGuardian,
+  ) {
     return Row(
       crossAxisAlignment: CrossAxisAlignment.center,
       children: [
@@ -151,7 +162,7 @@ class _InfoHeader extends StatelessWidget {
           ),
         ),
         IconButton(
-          tooltip: '학년 설정',
+          tooltip: '역할·학년 설정 ()',
           onPressed: () {
             Navigator.of(context).push(
               MaterialPageRoute<void>(
@@ -160,9 +171,9 @@ class _InfoHeader extends StatelessWidget {
             );
           },
           visualDensity: VisualDensity.compact,
-          icon: const Icon(Icons.school_outlined, color: Color(0xFFFFD76A)),
+          icon: Row(mainAxisSize: MainAxisSize.min, children: [const Icon(Icons.school_outlined, color: Color(0xFFFFD76A), size: 18), const SizedBox(width: 4), Text(badgeLabel == '프로필' ? '역할·학년' : badgeLabel, style: const TextStyle(color: Color(0xFFFFD76A), fontSize: 12, fontWeight: FontWeight.w700))]),
         ),
-        if (onCustomize != null) ...[
+        if (isGuardian) ...[const SizedBox(width: 4), OutlinedButton.icon(onPressed: () { onClose(); context.push(AppRoutes.guardianReport); }, icon: const Icon(Icons.lock_outline_rounded, size: 15), label: const Text('보호자 리포트'), style: OutlinedButton.styleFrom(foregroundColor: const Color(0xFFFFD76A), side: BorderSide(color: Colors.white.withValues(alpha: 0.3)), visualDensity: VisualDensity.compact, padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 6), tapTargetSize: MaterialTapTargetSize.shrinkWrap))], if (onCustomize != null) ...[
           const SizedBox(width: 8),
           OutlinedButton.icon(
             onPressed: onCustomize,
@@ -208,337 +219,3 @@ class _LiveProfileMark extends ConsumerWidget {
     );
   }
 }
-
-class _RecentLearningView extends StatelessWidget {
-  const _RecentLearningView({required this.records});
-
-  final List<RecentPlayRecord> records;
-
-  @override
-  Widget build(BuildContext context) {
-    final titleStyle = AppTypography.statValue(
-      context,
-    ).copyWith(fontSize: scaled(context, 14), color: Colors.amberAccent);
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        Text('최근 학습', style: titleStyle),
-        const SizedBox(height: 6),
-        if (records.isEmpty)
-          Text(
-            '아직 학습 기록이 없어요. 첫 문제를 시작해 보세요!',
-            style: AppTypography.chalkLabel(context).copyWith(
-              fontSize: scaled(context, 13),
-              color: Colors.white.withValues(alpha: 0.78),
-            ),
-          )
-        else
-          for (final record in records)
-            Padding(
-              padding: const EdgeInsets.symmetric(vertical: 3),
-              child: Row(
-                children: [
-                  Container(
-                    padding: const EdgeInsets.symmetric(
-                      horizontal: 6,
-                      vertical: 2,
-                    ),
-                    decoration: BoxDecoration(
-                      color: Colors.white.withValues(alpha: 0.12),
-                      borderRadius: BorderRadius.circular(6),
-                    ),
-                    child: Text(
-                      record.subject,
-                      style: TextStyle(
-                        fontSize: scaled(context, 11),
-                        color: Colors.white70,
-                      ),
-                    ),
-                  ),
-                  const SizedBox(width: 8),
-                  Expanded(
-                    child: Text(
-                      record.title,
-                      maxLines: 1,
-                      overflow: TextOverflow.ellipsis,
-                      style: AppTypography.chalkLabel(
-                        context,
-                      ).copyWith(fontSize: scaled(context, 13)),
-                    ),
-                  ),
-                  const SizedBox(width: 8),
-                  Text(
-                    '${record.score}점',
-                    style: TextStyle(
-                      fontSize: scaled(context, 12),
-                      color: Colors.white70,
-                    ),
-                  ),
-                  const SizedBox(width: 8),
-                  Text(
-                    _recentTimeLabel(record.playedAt),
-                    style: TextStyle(
-                      fontSize: scaled(context, 11),
-                      color: Colors.white54,
-                    ),
-                  ),
-                ],
-              ),
-            ),
-      ],
-    );
-  }
-}
-
-String _recentTimeLabel(DateTime value) {
-  final now = DateTime.now();
-  final local = value.toLocal();
-  final days = DateTime(
-    now.year,
-    now.month,
-    now.day,
-  ).difference(DateTime(local.year, local.month, local.day)).inDays;
-  if (days <= 0) return '오늘';
-  if (days == 1) return '어제';
-  if (days < 7) return '$days일 전';
-  return '${local.month}/${local.day}';
-}
-
-class _CumulativeAchievement extends StatefulWidget {
-  const _CumulativeAchievement({required this.stats});
-
-  final PlayerStats stats;
-
-  @override
-  State<_CumulativeAchievement> createState() =>
-      _CumulativeAchievementState();
-}
-
-class _CumulativeAchievementState extends State<_CumulativeAchievement> {
-  int _selectedSubjectIndex = 0;
-
-  List<_SubjectAchievement> get _subjects => [
-    _SubjectAchievement(label: '수학', stats: widget.stats.math),
-    _SubjectAchievement(label: '영단어', stats: widget.stats.word),
-  ];
-
-  void _moveSubject(int direction) {
-    final next = (_selectedSubjectIndex + direction) % _subjects.length;
-    setState(() {
-      _selectedSubjectIndex = next < 0 ? _subjects.length - 1 : next;
-    });
-  }
-
-  @override
-  Widget build(BuildContext context) {
-    final subject = _subjects[_selectedSubjectIndex];
-    final recent = widget.stats.recent
-        .where((record) => record.subject == subject.label)
-        .toList(growable: false);
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        Text(
-          '과목별 성취',
-          style: AppTypography.statValue(
-            context,
-          ).copyWith(fontSize: scaled(context, 14), color: Colors.amberAccent),
-        ),
-        const SizedBox(height: 6),
-        DecoratedBox(
-          decoration: BoxDecoration(
-            color: const Color(0x3320100A),
-            borderRadius: BorderRadius.circular(12),
-            border: Border.all(color: const Color(0x66D4A574)),
-          ),
-          child: Padding(
-            padding: const EdgeInsets.fromLTRB(8, 5, 8, 9),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                Row(
-                  children: [
-                    IconButton(
-                      key: const ValueKey('previous-subject'),
-                      onPressed: () => _moveSubject(-1),
-                      tooltip: '이전 과목',
-                      visualDensity: VisualDensity.compact,
-                      icon: const Icon(Icons.chevron_left,
-                          color: Color(0xFFF6EED4)),
-                    ),
-                    Expanded(
-                      child: Column(
-                        children: [
-                          Text(
-                            key: const ValueKey('selected-subject-label'),
-                            subject.label,
-                            textAlign: TextAlign.center,
-                            style: AppTypography.statValue(context).copyWith(
-                              fontSize: scaled(context, 16),
-                              color: const Color(0xFFFFD76A),
-                              fontWeight: FontWeight.bold,
-                            ),
-                          ),
-                          Text(
-                            '단원별 S·A 성취',
-                            style: TextStyle(
-                              fontSize: scaled(context, 10),
-                              color: Colors.white.withValues(alpha: 0.62),
-                            ),
-                          ),
-                        ],
-                      ),
-                    ),
-                    IconButton(
-                      key: const ValueKey('next-subject'),
-                      onPressed: () => _moveSubject(1),
-                      tooltip: '다음 과목',
-                      visualDensity: VisualDensity.compact,
-                      icon: const Icon(Icons.chevron_right,
-                          color: Color(0xFFF6EED4)),
-                    ),
-                  ],
-                ),
-                const SizedBox(height: 2),
-                _SubjectSummary(stats: subject.stats),
-                const SizedBox(height: 7),
-                _PlayerAreaStatsView(stats: subject.stats),
-                const SizedBox(height: 5),
-                Text(
-                  recent.isEmpty
-                      ? '최근 학습 기록이 아직 없어요.'
-                      : '최근 ${recent.first.title} · ${recent.first.score}점',
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
-                  textAlign: TextAlign.center,
-                  style: TextStyle(
-                    fontSize: scaled(context, 11),
-                    color: Colors.white.withValues(alpha: 0.65),
-                  ),
-                ),
-              ],
-            ),
-          ),
-        ),
-      ],
-    );
-  }
-}
-
-class _SubjectAchievement {
-  const _SubjectAchievement({required this.label, required this.stats});
-
-  final String label;
-  final PlayerAreaStats stats;
-}
-
-class _SubjectSummary extends StatelessWidget {
-  const _SubjectSummary({required this.stats});
-
-  final PlayerAreaStats stats;
-
-  @override
-  Widget build(BuildContext context) {
-    var s = 0;
-    var a = 0;
-    for (final band in GradeBand.values) {
-      final counts = stats.countsFor(band);
-      s += counts.s;
-      a += counts.a;
-    }
-    return Row(
-      mainAxisAlignment: MainAxisAlignment.center,
-      children: [
-        _AchievementChip(label: 'S등급 $s개', color: const Color(0xFFFFD76A)),
-        const SizedBox(width: 8),
-        _AchievementChip(label: 'A등급 $a개', color: const Color(0xFFA8E6CF)),
-      ],
-    );
-  }
-}
-
-class _AchievementChip extends StatelessWidget {
-  const _AchievementChip({required this.label, required this.color});
-
-  final String label;
-  final Color color;
-
-  @override
-  Widget build(BuildContext context) {
-    return Container(
-      padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 3),
-      decoration: BoxDecoration(
-        color: color.withValues(alpha: 0.12),
-        borderRadius: BorderRadius.circular(20),
-        border: Border.all(color: color.withValues(alpha: 0.35)),
-      ),
-      child: Text(
-        label,
-        style: TextStyle(
-          fontSize: scaled(context, 12),
-          color: color,
-          fontWeight: FontWeight.bold,
-        ),
-      ),
-    );
-  }
-}
-
-class _PlayerAreaStatsView extends StatelessWidget {
-  const _PlayerAreaStatsView({required this.stats});
-
-  final PlayerAreaStats stats;
-
-  @override
-  Widget build(BuildContext context) {
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        for (final band in GradeBand.values)
-          _GradeBandStatsRow(
-            label: _gradeBandLabel(band),
-            counts: stats.countsFor(band),
-          ),
-      ],
-    );
-  }
-}
-
-class _GradeBandStatsRow extends StatelessWidget {
-  const _GradeBandStatsRow({required this.label, required this.counts});
-
-  final String label;
-  final GradeAchievementCounts counts;
-
-  @override
-  Widget build(BuildContext context) {
-    final style = AppTypography.statLabel(context).copyWith(
-      fontSize: scaled(context, 12),
-      color: Colors.white.withValues(alpha: 0.82),
-    );
-    final valueStyle = AppTypography.statValue(
-      context,
-    ).copyWith(fontSize: scaled(context, 12));
-    return Padding(
-      padding: const EdgeInsets.symmetric(vertical: 2),
-      child: Row(
-        children: [
-          SizedBox(
-            width: 36,
-            child: Text(label, style: style, maxLines: 1, softWrap: false),
-          ),
-          const Spacer(),
-          Text('S ${counts.s}', style: valueStyle),
-          const SizedBox(width: 8),
-          Text('A ${counts.a}', style: valueStyle),
-        ],
-      ),
-    );
-  }
-}
-
-String _gradeBandLabel(GradeBand band) => switch (band) {
-  GradeBand.elementary => '초등',
-  GradeBand.middle => '중등',
-  GradeBand.high => '고등',
-};

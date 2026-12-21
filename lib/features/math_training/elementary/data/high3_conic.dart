@@ -405,8 +405,8 @@ final ElemTree _h3Conic1 = manuscriptTree(
   id: '고3-이차곡선-01',
   title: '포물선',
   codes: _codesPara,
-  summary: '초점 F와 준선 l에 이르는 거리가 같은 점들이 포물선이에요. 초점 (p, 0) · 준선 x = −p이면 y² = 4px, 초점 (0, p) · 준선 y = −p이면 x² = 4py예요. '
-      '포물선 위의 점에서 초점까지의 거리는 준선까지의 거리로 바꿔 계산해요.',
+  summary: '초점 F와 준선 l에 이르는 거리가 같은 점들이 포물선이에요. p ≠ 0에서 초점 (p, 0) · 준선 x = −p이면 y² = 4px, 초점 (0, p) · 준선 y = −p이면 x² = 4py예요. '
+      '포물선 y² = 4px 위의 점 (x, y)에서 초점까지의 거리는 준선까지의 거리 |x + p|와 같아요.',
   stages: [
     stage('고3-이차곡선-01', 'check', _check, '개념 이해', 25, 'H3-CN-01-K', _t1Check),
     stage('고3-이차곡선-01', 'compute', _c, '초점 · 준선 · 포물선의 방정식', 45, 'H3-CN-01-C', _t1Calc),

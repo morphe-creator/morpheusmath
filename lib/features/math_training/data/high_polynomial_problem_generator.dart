@@ -1,6 +1,12 @@
 import 'dart:math';
 
 import 'package:morpheusmath/features/math_training/data/high_geometry_explanation.dart';
+import 'package:morpheusmath/features/math_training/data/high_polynomial_gap_batch_a01.dart';
+import 'package:morpheusmath/features/math_training/data/high_polynomial_gap_batch_a02.dart';
+import 'package:morpheusmath/features/math_training/data/high_polynomial_gap_batch_a03.dart';
+import 'package:morpheusmath/features/math_training/data/high_polynomial_gap_batch_a04.dart';
+import 'package:morpheusmath/features/math_training/data/high_polynomial_gap_batch_a05.dart';
+import 'package:morpheusmath/features/math_training/data/high_polynomial_gap_batch_a06.dart';
 import 'package:morpheusmath/features/math_training/domain/geometry_diagram.dart';
 import 'package:morpheusmath/features/math_training/domain/math_problem.dart';
 import 'package:morpheusmath/features/math_training/domain/synthetic_division_answer.dart';
@@ -21,7 +27,16 @@ class HighPolynomialProblemGenerator {
       final key = _stemOf(p.question);
       if (seen.add(key)) out.add(p);
     }
-    return out;
+    return mixMathGapA06(
+      levelId,
+      mixMathGapA05(
+        levelId,
+        mixMathGapA04(
+          levelId,
+          mixMathGapA03(levelId, mixMathGapA02(levelId, mixMathGapBatch(levelId, out))),
+        ),
+      ),
+    );
   }
 
   String _stemOf(String question) {

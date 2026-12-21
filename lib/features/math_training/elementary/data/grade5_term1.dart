@@ -734,18 +734,18 @@ final ElemTree _g5Perim = conceptTree(
     stage('초5-넓이-01', 'compute', _c, '둘레 · 넓이 구하기', 12, 'E5-AREA-01-C', (r, i) {
       final w = rnd(r, 3, 25), h = rnd(r, 2, 20), s = rnd(r, 2, 20);
       return switch (i % 5) {
-        0 => numQ('가로 ${w}cm, 세로 ${h}cm인 직사각형의 둘레는 몇 cm일까요?', 2 * (w + h), '($w + $h) × 2 = ${2 * (w + h)}',
+        0 => numQ('가로 ${w}cm, 세로 ${h}cm인 직사각형의 둘레는 몇 cm일까요?', 2 * (w + h), '($w + $h) × 2 = ${2 * (w + h)} cm',
             figure: ElemPolyFigure(kRectPts, sideLabels: ['${w}cm', '${h}cm', '', ''])),
-        1 => numQ('가로 ${w}cm, 세로 ${h}cm인 직사각형의 넓이는 몇 cm²일까요?', w * h, '${times(w, h)} = ${w * h}',
+        1 => numQ('가로 ${w}cm, 세로 ${h}cm인 직사각형의 넓이는 몇 cm²일까요?', w * h, '${times(w, h)} = ${w * h} cm²',
             figure: ElemPolyFigure(kRectPts, sideLabels: ['${w}cm', '${h}cm', '', ''])),
-        2 => numQ('한 변이 ${s}cm인 정사각형의 넓이는 몇 cm²일까요?', s * s, '${times(s, s)} = ${s * s}',
+        2 => numQ('한 변이 ${s}cm인 정사각형의 넓이는 몇 cm²일까요?', s * s, '${times(s, s)} = ${s * s} cm²',
             figure: ElemPolyFigure(kSquarePts, sideLabels: ['${s}cm', '', '', ''])),
-        3 => numQ('넓이가 ${w * h}cm²이고 가로가 ${w}cm인 직사각형의 세로는 몇 cm일까요?', h, '${divide(w * h, w)} = $h'),
+        3 => numQ('넓이가 ${w * h}cm²이고 가로가 ${w}cm인 직사각형의 세로는 몇 cm일까요?', h, '${divide(w * h, w)} = $h cm'),
         _ => () {
             final m = rnd(r, 2, 30);
             return i % 10 == 4
-                ? numQ('$m m²는 몇 cm²일까요?', m * 10000, '1m² = 10000cm², ${times(m, 10000)} = ${m * 10000}')
-                : numQ('가로 ${m}m, 세로 ${s}m인 꽃밭의 넓이는 몇 m²일까요?', m * s, '${times(m, s)} = ${m * s}');
+                ? numQ('$m m²는 몇 cm²일까요?', m * 10000, '1 m² = 10000 cm², ${times(m, 10000)} = ${m * 10000} cm²')
+                : numQ('가로 ${m}m, 세로 ${s}m인 꽃밭의 넓이는 몇 m²일까요?', m * s, '${times(m, s)} = ${m * s} m²');
           }(),
       };
     }),

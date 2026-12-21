@@ -9,7 +9,7 @@ const _hi = Color(0xFF0E96A3);
 
 // Step 1: 해수 1 kg에 녹아 있는 염류 (염분비 일정, 어림값)
 List<List<String>> _saltRows(int s, int q, {bool answer = false}) => [
-      ['해수 (1 kg)', '염분 (psu)', '염화 나트륨 (g)', '염화 마그네슘 · 기타 (g)'],
+      ['해수 (1 kg)', '염류의 총질량 (g)', '염화 나트륨 (g)', '염화 마그네슘 · 기타 (g)'],
       ['해수 A', '35', '28', '7'],
       ['해수 B', '$s', q == 0 && !answer ? '?' : '${s * 4 ~/ 5}', q == 0 && !answer ? '?' : '${s ~/ 5}'],
     ];
@@ -60,9 +60,10 @@ final g3u18 = UnitSpec(
       '**지하수**는 땅속에 저장돼 가뭄에도 쓸 수 있는 소중한 수자원이에요.',
     ], terms: ['수권', '해수', '담수', '지하수']),
     StudyScreen(image: _oce, tag: StudyTag.principle, headline: '바닷물의 **염분**', steps: [
-      '**염분**: 해수 1 kg에 녹아 있는 염류의 양(g) — 단위 psu, 평균 약 35 psu',
+      '**염분**: 바닷물 1 kg에는 평균 약 35 g의 염류가 녹아 있어요. 이 예시에서는 바닷물 1 kg에 녹은 염류의 질량을 비교해요.',
+      '**더 알아보기**: 바닷물이 전기를 얼마나 잘 통하는지로 구하는 실용염분은 단위 없는 값이에요. 자료에 35 psu라고 적혀 있어도 정확히 35 g/kg을 뜻하지는 않아요.',
       '염류 중 가장 많은 것은 염화 나트륨(짠맛), 다음은 염화 마그네슘(쓴맛)이에요.',
-      '**염분비 일정 법칙**: 염분이 달라도 염류끼리의 비율은 어디서나 같아요.',
+      '**염분비 일정 법칙**: 넓은 바다에서는 염분이 달라도 주요 염류가 차지하는 비율이 거의 일정해요. 강물이 많이 섞이는 하구에서는 이 비율이 달라질 수 있어요.',
       '증발이 많으면 염분이 높고, 강물 · 빙하가 녹은 물이 들어오면 낮아요.',
     ], terms: ['염분', '염류', '염분비 일정 법칙']),
     StudyScreen(image: _oce, tag: StudyTag.principle, headline: '깊이에 따른 **수온** 분포', steps: [
@@ -80,8 +81,8 @@ final g3u18 = UnitSpec(
   dialogue: const [
     DialogueTurn(image: _wat, ask: '지구의 물 중 가장 많은 것은?', choices: ['해수', '빙하', '지하수'], correct: 0,
         hints: {1: '빙하는 담수 중에서 가장 많아요.', 2: '지하수는 전체의 1 % 정도예요.'}, right: '맞아요! **해수**가 약 97 %를 차지해요.'),
-    DialogueTurn(image: _oce, ask: '염분 35 psu는 무엇을 뜻할까요?', choices: ['해수 1 kg에 염류 35 g', '해수 1 L에 소금 3.5 g', '물 35 kg에 염류 1 g'], correct: 0,
-        hints: {1: '염분은 1 kg당 g으로 나타내요.', 2: '기준은 해수 1 kg이에요.'}, right: '정답! 해수 **1 kg에 염류 35 g**이 녹아 있다는 뜻이에요.'),
+    DialogueTurn(image: _oce, ask: '바닷물에 든 염류의 질량이 35 g/kg이라는 말은 무슨 뜻일까요?', choices: ['바닷물 1 kg에 염류 35 g이 녹아 있어요.', '해수 1 L에 소금 3.5 g', '물 35 kg에 염류 1 g'], correct: 0,
+        hints: {1: '기준은 바닷물 1 kg이에요. 1 kg을 1 L로 바꾸어 읽지 않아요.', 2: '기준은 바닷물 전체의 질량이에요.'}, right: '바닷물 **1 kg에 염류 35 g**이 녹아 있어요. 기준은 물만의 질량이 아니라 염류가 녹아 있는 바닷물 전체의 질량이에요. 1 kg을 1 L로 바꾸어 읽지 않아요.'),
     DialogueTurn(image: _oce, ask: '깊어질수록 수온이 급격히 낮아지는 층은?', choices: ['혼합층', '수온 약층', '심해층'], correct: 1,
         hints: {0: '혼합층은 수온이 거의 일정해요.', 2: '심해층은 낮은 수온으로 일정해요.'}, right: '맞아요! **수온 약층**이라 위아래 물이 잘 섞이지 않아요.'),
     DialogueTurn(image: _oce, ask: '표층 해류를 일으키는 주된 원인은?', choices: ['지속적으로 부는 바람', '달의 인력', '해저 화산'], correct: 0,
@@ -104,26 +105,26 @@ final g3u18 = UnitSpec(
       title: '염분과 염분비 일정 법칙',
       kind: '표 자료 · 해수의 염분',
       icon: Icons.table_chart_rounded,
-      hint: '염분은 해수 1 kg당 염류(g), 염류끼리의 비율은 어느 바다나 같아요.',
+      hint: '염분은 해수 1 kg당 염류(g), 넓은 바다에서 주요 염류끼리의 비율은 거의 일정해요.',
       talks: [
         DataTalk(
-          lead: '해수 A 1 kg에는 염류가 35 g 녹아 있어 염분이 35 psu예요. 그중 염화 나트륨이 28 g으로 염류의 5분의 4를 차지해요.',
+          lead: '가상 해수 A 1 kg에 녹은 염류 35 g 중 염화 나트륨이 28 g이에요. 나머지 염류는 7 g이에요.',
           materials: [TableSpec(_saltRows(30, 1, answer: true))],
           ask: '해수 A에서 염화 나트륨 : 나머지 염류의 비는?',
           choices: const ['1 : 4', '4 : 1', '5 : 1'],
           correct: 1,
           hints: const {0: '염화 나트륨이 더 많아요.', 2: '28 : 7을 간단히 해 봐요.'},
-          explain: '28 : 7 = **4 : 1** — 염분이 다른 해수 B도 30 psu 중 24 : 6 = 4 : 1이에요.',
-          keyPoint: '염분비 일정 법칙: 염류끼리의 비율은 어디서나 같아요',
+          explain: '28 : 7 = **4 : 1** — 두 가상 시료에서 염화 나트륨과 나머지 염류의 질량비를 4 대 1로 가정해요. 이 비는 이 문제의 계산 조건이에요.',
+          keyPoint: '염분비 일정 법칙: 넓은 바다에서 주요 염류끼리의 비율은 거의 일정해요',
         ),
         DataTalk(
-          lead: '염분이 낮은 바다는 물이 더 섞였을 뿐 염류의 비율은 같아요. 그래서 염분만 알면 비율로 각 염류의 양을 구할 수 있어요.',
+          lead: '두 가상 시료에서 염화 나트륨과 나머지 염류의 질량비를 4 대 1로 가정해요. 이 비는 이 문제의 계산 조건이에요.',
           materials: [TableSpec(_saltRows(30, 0), hiRows: {1: _hi})],
-          ask: '염분이 30 psu인 해수 B 1 kg 속 염화 나트륨은?',
+          ask: '해수 B 1 kg에 녹은 염류가 총 30 g이라면 그중 염화 나트륨은 몇 g일까요?',
           choices: const ['6 g', '24 g', '28 g'],
           correct: 1,
           hints: const {0: '6 g은 나머지 염류예요.', 2: '28 g은 해수 A의 값이에요.'},
-          explain: '30 × 4 ÷ 5 = **24 g**',
+          explain: '전체 5부분 중 4부분이므로 30 g × 4/5 = **24 g**이에요.',
         ),
       ],
       rule: VariantRule(
@@ -136,17 +137,17 @@ final g3u18 = UnitSpec(
           final ans = q == 0 ? na : s * m;
           return PracticeInstance(
             stem: q == 0
-                ? '표는 두 해수 A, B 1 kg에 녹아 있는 염류이다. 염분이 **$s psu**인 해수 B 1 kg에 녹아 있는 염화 나트륨은 몇 g인가?'
-                : '표는 두 해수 A, B 1 kg에 녹아 있는 염류이다. 해수 B **$m kg**을 모두 증발시키면 얻는 염류는 몇 g인가?',
+                ? '표는 두 가상 해수 A, B 1 kg에 녹아 있는 염류이다. 해수 B 1 kg에 녹은 염류의 총질량이 **$s g**이라면 그중 염화 나트륨은 몇 g인가?'
+                : '표는 두 가상 해수 A, B 1 kg에 녹아 있는 염류이다. 해수 B **$m kg**을 모두 증발시키면 얻는 염류는 몇 g인가?',
             questionMaterials: [TableSpec(_saltRows(s, q))],
-            solutionMaterials: [TableSpec(_saltRows(s, q, answer: true), hiRows: {2: _hi}, caption: '해설: 염화 나트륨 : 나머지 = 4 : 1')],
+            solutionMaterials: [TableSpec(_saltRows(s, q, answer: true), hiRows: {2: _hi}, caption: '해설: 염화 나트륨 : 나머지 = 4 : 1 (이 문제의 계산 조건)')],
             correct: ans,
             distractors: q == 0 ? [s ~/ 5, 28, s] : [s, na * m, s * (m + 1)],
             fillStep: q == 0 ? 2 : 5,
             unit: 'g',
             solution: q == 0
-                ? [const SolStep('해수 A: 28 : 7 = 4 : 1 (염분비 일정)'), SolStep('해수 B: $s × 4 ÷ 5 = **$na g**')]
-                : [SolStep('염분 $s psu → 1 kg에 염류 $s g'), SolStep('$m kg이면 $s × $m = **$ans g**')],
+                ? [const SolStep('가상 해수 A: 28 : 7 = 4 : 1 (이 문제의 계산 조건)'), SolStep('해수 B: $s × 4 ÷ 5 = **$na g**')]
+                : [SolStep('해수 B 1 kg에 녹은 염류의 총질량 $s g'), SolStep('$m kg이면 $s × $m = **$ans g**')],
             trap: q == 0 ? '해수 A의 값(28 g)을 그대로 쓰지 않기 — 염분이 달라요.' : '염분은 1 kg 기준이에요. 해수의 양을 곱해요.',
           );
         },

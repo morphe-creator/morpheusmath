@@ -402,7 +402,7 @@ final ElemTree _g6Ratio = conceptTree(
       final v = a * 1000 ~/ b;
       return switch (i % 4) {
         0 => strQ('$a : $b의 비율을 소수로 나타내면?', dec(v, 3), '$a ÷ $b = ${dec(v, 3)}'),
-        1 => fracAnyQ(r, '$a : $b의 비율을 기약분수로 나타내면?', a, b, '${fr(a, b)} = ${frMixedS(a, b)}'),
+        1 => fracAnyQ(r, '$a : $b의 비율을 분수로 나타내면? 1보다 크고 자연수가 아니면 대분수로 나타내세요.', a, b, '${fr(a, b)} = ${frMixedS(a, b)}'),
         2 => () {
             final boys = rnd(r, 5, 20), girls = rnd(r, 5, 20);
             return pickWord(r, '남학생 $boys명, 여학생 $girls명이에요. 여학생 수에 대한 남학생 수의 비는?', '$boys : $girls',
@@ -677,11 +677,11 @@ final ElemTree _g6Surface = conceptTree(
   id: '초6-부피-01',
   title: '직육면체의 겉넓이',
   codes: const ['6수03-17'],
-  summary: '여섯 면의 넓이를 모두 더하거나, 세 쌍의 면으로 겉넓이를 구해요.',
+  summary: '여섯 면의 넓이를 모두 더해요. 마주 보는 세 쌍에서 한 면씩 골라 넓이를 더한 뒤 두 배 해도 돼요.',
   legacy: const ['E-SOL-03', 'E-SOL-01', 'E-SOL-02'],
   intro: introScreen('상자를 포장지로 빈틈없이 싸려면 포장지가 얼마나 필요할까요?', figure: const ElemCuboidFigure(w: '5cm', d: '3cm', h: '4cm')),
   teach: [
-    talk('겉넓이', '여섯 면의 넓이의 합은요?', '겉넓이예요. 마주 보는 면은 합동이라 세 면의 넓이를 2배 해요.'),
+    talk('겉넓이', '여섯 면의 넓이의 합은요?', '겉넓이예요. 마주 보는 세 쌍에서 한 면씩 골라 넓이를 더한 뒤 두 배 해요.'),
     talk('계산', '가로 5, 세로 3, 높이 4이면요?', '(5 × 3 + 5 × 4 + 3 × 4) × 2 = 94cm²예요.', figure: const ElemCuboidFigure(w: '5cm', d: '3cm', h: '4cm')),
     talk('정육면체', '한 모서리 ■이면요?', '(■ × ■) × 6이에요.'),
   ],

@@ -1,0 +1,428 @@
+{
+  "tracks": [
+    {
+      "id": "jlpt_n5_mock",
+      "level": "N5",
+      "number": 6,
+      "title": "JLPT N5 · 통합 미니 모의시험",
+      "summary": "공식 출제 구성을 참고한 축약형 20문항 · 어휘 6 / 문법 5 / 독해 2 / 청해 7 · 실제 시간·환산 점수 미재현",
+      "isReady": true,
+      "questions": [
+        {
+          "id": "n5_mock_vocab_01",
+          "badge": "JLPT N5 · 어휘·한자",
+          "prompt": "バスが「来ます」。\n「来ます」の読み方は？",
+          "subPrompt": "가장 알맞은 답을 고르세요.",
+          "choices": [
+            "きます",
+            "います",
+            "いきます",
+            "みます"
+          ],
+          "correctIndex": 0,
+          "explanation": "来る(くる)의 정중형은 来ます(きます)예요."
+        },
+        {
+          "id": "n5_mock_vocab_02",
+          "badge": "JLPT N5 · 어휘·한자",
+          "prompt": "母は「本」を読みます。\n「本」の読み方は？",
+          "subPrompt": "가장 알맞은 답을 고르세요.",
+          "choices": [
+            "ばん",
+            "ほん",
+            "ぼん",
+            "はん"
+          ],
+          "correctIndex": 1,
+          "explanation": "책을 뜻하는 本은 ほん으로 읽어요."
+        },
+        {
+          "id": "n5_mock_vocab_03",
+          "badge": "JLPT N5 · 어휘·한자",
+          "prompt": "「やま」が見えます。\n「やま」の漢字は？",
+          "subPrompt": "가장 알맞은 답을 고르세요.",
+          "choices": [
+            "田",
+            "山",
+            "川",
+            "目"
+          ],
+          "correctIndex": 1,
+          "explanation": "山은 やま(산), 川은 かわ(강), 目는 め(눈), 田은 た(논)예요."
+        },
+        {
+          "id": "n5_mock_vocab_04",
+          "badge": "JLPT N5 · 어휘·한자",
+          "prompt": "へやが くらいです。電気を（　）ください。",
+          "subPrompt": "가장 알맞은 답을 고르세요.",
+          "choices": [
+            "すわって",
+            "よんで",
+            "つけて",
+            "のんで"
+          ],
+          "correctIndex": 2,
+          "explanation": "방이 어두울 때 전등을 켜는 동작은 電気をつける예요."
+        },
+        {
+          "id": "n5_mock_vocab_05",
+          "badge": "JLPT N5 · 어휘·한자",
+          "prompt": "まいあさ 歯を（　）。",
+          "subPrompt": "가장 알맞은 답을 고르세요.",
+          "choices": [
+            "きります",
+            "かけます",
+            "あけます",
+            "みがきます"
+          ],
+          "correctIndex": 3,
+          "explanation": "歯をみがく는 이를 닦는다는 뜻으로 함께 외우면 좋아요."
+        },
+        {
+          "id": "n5_mock_vocab_06",
+          "badge": "JLPT N5 · 어휘·한자",
+          "prompt": "「大きい」の反対のことばは？",
+          "subPrompt": "가장 알맞은 답을 고르세요.",
+          "choices": [
+            "遠い",
+            "新しい",
+            "高い",
+            "小さい"
+          ],
+          "correctIndex": 3,
+          "explanation": "크다의 반대는 작다(小さい)예요."
+        },
+        {
+          "id": "n5_mock_grammar_01",
+          "badge": "JLPT N5 · 문법",
+          "prompt": "駅の近く（　）新しい店が あります。",
+          "subPrompt": "가장 알맞은 답을 고르세요.",
+          "choices": [
+            "で",
+            "に",
+            "と",
+            "を"
+          ],
+          "correctIndex": 1,
+          "explanation": "가게가 있는 위치를 나타내므로 に를 써요."
+        },
+        {
+          "id": "n5_mock_grammar_03",
+          "badge": "JLPT N5 · 문법",
+          "prompt": "日曜日は しごとを（　）。\n일요일은 일하지 않아요.",
+          "subPrompt": "가장 알맞은 답을 고르세요.",
+          "choices": [
+            "します",
+            "しました",
+            "しましょう",
+            "しません"
+          ],
+          "correctIndex": 3,
+          "explanation": "현재의 부정 또는 반복되지 않는 습관은 しません으로 나타내요."
+        },
+        {
+          "id": "n5_mock_grammar_04",
+          "badge": "JLPT N5 · 문법",
+          "prompt": "宿題を（　）、テレビを 見ます。\n숙제를 한 다음에 봐요.",
+          "subPrompt": "가장 알맞은 답을 고르세요.",
+          "choices": [
+            "してから",
+            "したいから",
+            "してでも",
+            "しますが"
+          ],
+          "correctIndex": 0,
+          "explanation": "어떤 동작을 한 다음을 나타낼 때 「～てから」를 써요."
+        },
+        {
+          "id": "n5_mock_grammar_05",
+          "badge": "JLPT N5 · 문법",
+          "prompt": "この かばん（　）その かばんの ほうが やすいです。",
+          "subPrompt": "가장 알맞은 답을 고르세요.",
+          "choices": [
+            "しか",
+            "より",
+            "から",
+            "まで"
+          ],
+          "correctIndex": 1,
+          "explanation": "비교 기준은 「AよりBのほうが…」 형태로 나타내요."
+        },
+        {
+          "id": "n5_mock_grammar_06",
+          "badge": "JLPT N5 · 문법",
+          "prompt": "「학교에 누구도 없어요」가 되게 ★를 고르세요。\n学校 [　][　][ ★ ][　]。",
+          "subPrompt": "가장 알맞은 답을 고르세요.",
+          "choices": [
+            "だれ",
+            "いません",
+            "には",
+            "も"
+          ],
+          "correctIndex": 3,
+          "explanation": "には → だれ → も → いません 순서예요. 「だれもいません」은 아무도 없다는 뜻이에요."
+        },
+        {
+          "id": "n5_mock_reading_01",
+          "badge": "JLPT N5 · 독해",
+          "prompt": "【スーパー】\n牛乳：180円。ジュース：150円。パン：130円。\n牛乳と パンを 一つずつ 買います。ぜんぶで いくらですか。",
+          "subPrompt": "가장 알맞은 답을 고르세요.",
+          "choices": [
+            "330円",
+            "280円",
+            "310円",
+            "460円"
+          ],
+          "correctIndex": 2,
+          "explanation": "우유 180엔과 빵 130엔을 더하면 310엔이에요."
+        },
+        {
+          "id": "n5_mock_reading_02",
+          "badge": "JLPT N5 · 독해",
+          "prompt": "サトさんへ\n午後、いっしょに 自転車で 公園へ 行きませんか。二時に わたしの 家の 前で 会いましょう。\nリナ\n二人は どこで 会いますか。",
+          "subPrompt": "가장 알맞은 답을 고르세요.",
+          "choices": [
+            "公園の入口",
+            "駅の前",
+            "リナさんの 家の 前",
+            "サトさんの 家の 前"
+          ],
+          "correctIndex": 2,
+          "explanation": "공원은 도착할 곳이고 약속 장소는 메모를 보낸 리나의 집 앞이에요."
+        },
+        {
+          "id": "n5_mock_listening_01",
+          "badge": "JLPT N5 · 청해",
+          "listeningType": "과제 이해",
+          "audioAsset": "assets/second_language/audio/jlpt/n5_mock_listening_01.mp3",
+          "prompt": "남자는 지금 무엇을 먼저 하나요?",
+          "subPrompt": "행동의 순서(〜てから)에 집중해 들으세요.",
+          "ttsText": "これから図書室へ行きますか。\nはい。でも、水を飲んでから、図書室へ行きます。",
+          "isListening": true,
+          "listeningLines": [
+            {
+              "speaker": "F",
+              "ja": "これから図書室へ行きますか。",
+              "ko": "지금부터 도서실에 가요?"
+            },
+            {
+              "speaker": "M",
+              "ja": "はい。でも、水を飲んでから、図書室へ行きます。",
+              "ko": "네. 하지만 물을 마신 다음에 도서실에 갈 거예요."
+            }
+          ],
+          "choices": [
+            "도서실에 간다",
+            "책을 빌린다",
+            "친구를 만난다",
+            "물을 마신다"
+          ],
+          "correctIndex": 3,
+          "explanation": "「Aてから、B」는 'A를 한 뒤에 B를 한다'는 순서 표현입니다. 물을 마신 뒤 도서실에 가므로 먼저 하는 일은 '물을 마신다'입니다.",
+          "listeningPoint": "「〜てから」 앞의 동작이 1순위, 뒤의 동작이 2순위입니다!",
+          "trapAnalysis": "문장 마지막에 들린 '図書室へ行きます'는 나중 행동이므로 함정입니다."
+        },
+        {
+          "id": "n5_mock_listening_02",
+          "badge": "JLPT N5 · 청해",
+          "listeningType": "포인트 이해",
+          "audioAsset": "assets/second_language/audio/jlpt/n5_mock_listening_02.mp3",
+          "prompt": "두 사람이 만나기로 한 장소는 어디인가요?",
+          "subPrompt": "처음 제안한 장소가 어떻게 바뀌는지 끝까지 들으세요.",
+          "ttsText": "あした、駅の前で会いますか。\nいいえ、駅は人が多いから、駅のとなりの本屋の前で会いましょう。",
+          "isListening": true,
+          "listeningLines": [
+            {
+              "speaker": "M",
+              "ja": "あした、駅の前で会いますか。",
+              "ko": "내일 역 앞에서 만날까요?"
+            },
+            {
+              "speaker": "F",
+              "ja": "いいえ、駅は人が多いから、駅のとなりの本屋の前で会いましょう。",
+              "ko": "아니요, 역은 사람이 많으니까 역 옆 서점 앞에서 만나요."
+            }
+          ],
+          "choices": [
+            "역 안",
+            "역 옆 서점 앞",
+            "도서관 앞",
+            "공원 입구"
+          ],
+          "correctIndex": 1,
+          "explanation": "역은 사람이 많다고 하여 「駅のとなりの本屋の前」(역 옆 서점 앞)로 장소를 정했습니다.",
+          "listeningPoint": "「いいえ」 뒤에 나오는 수정된 장소 명사(本屋の前)를 정확히 잡으세요.",
+          "trapAnalysis": "앞부분의 '駅(역)'만 듣고 1번을 고르면 안 됩니다."
+        },
+        {
+          "id": "n5_mock_listening_03",
+          "badge": "JLPT N5 · 청해",
+          "listeningType": "포인트 이해",
+          "audioAsset": "assets/second_language/audio/jlpt/n5_mock_listening_03.mp3",
+          "prompt": "손님이 고른 수건은 어떤 것인가요?",
+          "subPrompt": "색깔과 크기 두 가지 조건을 모두 확인하세요.",
+          "ttsText": "いらっしゃいませ。白いタオルは、大きいのと小さいのがあります。\nじゃあ、白くて小さいほうをください。",
+          "isListening": true,
+          "listeningLines": [
+            {
+              "speaker": "M",
+              "ja": "いらっしゃいませ。白いタオルは、大きいのと小さいのがあります。",
+              "ko": "어서 오세요. 흰 수건은 큰 것과 작은 것이 있습니다."
+            },
+            {
+              "speaker": "F",
+              "ja": "じゃあ、白くて小さいほうをください。",
+              "ko": "그럼 하얗고 작은 쪽으로 주세요."
+            }
+          ],
+          "choices": [
+            "파랗고 큰 수건",
+            "하얗고 큰 수건",
+            "하얗고 작은 수건",
+            "파랗고 작은 수건"
+          ],
+          "correctIndex": 2,
+          "explanation": "손님이 「白くて小さいほう」(하얗고 작은 쪽)를 달라고 주문했습니다.",
+          "listeningPoint": "형용사가 두 개 연결될 때(白くて + 小さい) 두 조건을 모두 체크하세요.",
+          "trapAnalysis": "점원이 먼저 말한 '大きいの(큰 것)'와 헷갈리지 마세요."
+        },
+        {
+          "id": "n5_mock_listening_04",
+          "badge": "JLPT N5 · 청해",
+          "listeningType": "즉시 응답",
+          "audioAsset": "assets/second_language/audio/jlpt/n5_mock_listening_04.mp3",
+          "prompt": "음성을 듣고 가장 자연스러운 대답을 고르세요.",
+          "subPrompt": "상대의 질문 의문사를 정확히 듣고 답하세요.",
+          "ttsText": "すみません。今、何時ですか。",
+          "isListening": true,
+          "listeningLines": [
+            {
+              "speaker": "F",
+              "ja": "すみません。今、何時ですか。",
+              "ko": "저기요. 지금 몇 시인가요?"
+            }
+          ],
+          "choices": [
+            "三時半です。",
+            "水曜日です。",
+            "五百円です。",
+            "駅の近くです。"
+          ],
+          "correctIndex": 0,
+          "explanation": "「何時ですか」(몇 시인가요?)라고 시각을 물었으므로 「三時半です」(3시 반입니다)가 정답입니다.",
+          "listeningPoint": "의문사 「何時(시각) / 何曜日(요일) / いくら(가격) / どこ(장소)」만 정확히 잡아도 즉시 응답은 100% 맞힙니다.",
+          "trapAnalysis": "요일(水曜日), 가격(五百円), 장소(駅の近く) 보기는 의문사가 서로 다릅니다."
+        },
+        {
+          "id": "n5_mock_listening_05",
+          "badge": "JLPT N5 · 청해",
+          "listeningType": "과제 이해",
+          "audioAsset": "assets/second_language/audio/jlpt/n5_mock_listening_05.mp3",
+          "prompt": "두 사람의 목요일 오후 약속은 몇 시로 정해졌나요?",
+          "subPrompt": "일정 조율 대화를 끝까지 듣고 확정 시각을 고르세요.",
+          "ttsText": "木曜日の三時はどうですか。\n三時はちょっとだめです。四時なら大丈夫です。\nわかりました。では、四時に会いましょう。",
+          "isListening": true,
+          "listeningLines": [
+            {
+              "speaker": "M",
+              "ja": "木曜日の三時はどうですか。",
+              "ko": "목요일 3시는 어때요?"
+            },
+            {
+              "speaker": "F",
+              "ja": "三時はちょっとだめです。四時なら大丈夫です。",
+              "ko": "3시는 좀 안 돼요. 4시라면 괜찮아요."
+            },
+            {
+              "speaker": "M",
+              "ja": "わかりました。では、四時に会いましょう。",
+              "ko": "알겠습니다. 그럼 4시에 만나요."
+            }
+          ],
+          "choices": [
+            "오후 2시",
+            "오후 3시",
+            "오후 4시",
+            "오후 5시"
+          ],
+          "correctIndex": 2,
+          "explanation": "3시는 불가(だめ)이고 「四時なら大丈夫です」(4시라면 괜찮아요)에 동의했으므로 최종 약속은 오후 4시입니다.",
+          "listeningPoint": "「〜なら大丈夫です(~라면 괜찮아요)」가 일정 조율 대화의 확정 신호입니다.",
+          "trapAnalysis": "처음 제안된 3시는 거절된 시각입니다."
+        },
+        {
+          "id": "n5_mock_listening_06",
+          "badge": "JLPT N5 · 청해",
+          "listeningType": "발화 표현",
+          "audioAsset": "assets/second_language/audio/jlpt/n5_mock_listening_06.mp3",
+          "prompt": "【상황】 수업 중 선생님 설명이 너무 빨라서, 한 번 더 천천히 말씀해 달라고 정중히 부탁하고 싶습니다. 가장 알맞은 말은?",
+          "subPrompt": "상황 안내 음성을 듣고 적절한 부탁 표현을 고르세요.",
+          "ttsText": "先生の話が速くてよく分かりませんでした。もう一度ゆっくり話してほしいです。何と言いますか。",
+          "isListening": true,
+          "listeningLines": [
+            {
+              "speaker": "N",
+              "ja": "先生の話が速くてよく分かりませんでした。もう一度ゆっくり話してほしいです。何と言いますか。",
+              "ko": "선생님 말씀이 빨라서 잘 이해하지 못했습니다. 한 번 더 천천히 말씀해 주시길 바랍니다. 무엇이라고 말할까요?"
+            }
+          ],
+          "choices": [
+            "すみません、もう一度ゆっくりお願いします。",
+            "すみません、早く話してください。",
+            "もう全部わかりました。",
+            "静かにしてください。"
+          ],
+          "correctIndex": 0,
+          "explanation": "다시 한 번 천천히 부탁할 때는 「すみません、もう一度ゆっくりお願いします」(죄송하지만 한 번 더 천천히 부탁드립니다)가 가장 공손하고 자연스럽습니다.",
+          "listeningPoint": "「もう一度(한 번 더)」 + 「ゆっくり(천천히)」 + 「お願いします(부탁합니다)」 조합을 기억하세요.",
+          "trapAnalysis": "2번 '早く(빨리)'는 상황과 반대이고, 4번 '静かにしてください(조용히 해 주세요)'는 선생님께 실례되는 표현입니다."
+        },
+        {
+          "id": "n5_mock_listening_07",
+          "badge": "JLPT N5 · 청해",
+          "listeningType": "즉시 응답",
+          "audioAsset": "assets/second_language/audio/jlpt/n5_mock_listening_07.mp3",
+          "prompt": "음성을 듣고 이어질 대답으로 가장 자연스러운 것을 고르세요.",
+          "subPrompt": "사과를 어디에 둘지 묻는 질문에 자연스럽게 답하세요.",
+          "ttsText": "このりんご、冷蔵庫に入れますか。",
+          "isListening": true,
+          "listeningLines": [
+            {
+              "speaker": "M",
+              "ja": "このりんご、冷蔵庫に入れますか。",
+              "ko": "이 사과, 냉장고에 넣을까요?"
+            }
+          ],
+          "choices": [
+            "いいえ、机の上のお皿に置いてください。",
+            "はい、りんごは赤いです。",
+            "いいえ、きのう買いました。",
+            "はい、冷蔵庫は大きいです。"
+          ],
+          "correctIndex": 0,
+          "explanation": "냉장고에 넣을지(入れますか) 물었으므로, 다른 위치를 안내하는 「いいえ、机の上のお皿に置いてください」(아니요, 책상 위 접시에 놓아 주세요)가 정확합니다.",
+          "listeningPoint": "「〜ますか(할까요?)」로 지시를 물을 때는 「はい、お願いします」 또는 「いいえ、〜してください」로 행동 지시를 답합니다.",
+          "trapAnalysis": "단순 묘사('빨갛다', '크다')나 시점('어제 샀다')은 행동 질문의 답이 될 수 없습니다."
+        }
+      ],
+      "horongGuide": {
+        "title": "호롱이의 N5 통합 미니 모의시험 전략",
+        "greeting": "드디어 N5 실전 모의시험이야! 어휘·문법·독해·청해가 실제 시험 순서대로 나오니까, 배운 공략을 한 번에 써먹어 보자.",
+        "examPurpose": "JLPT N5 전 영역(어휘·한자, 문법·★배열, 독해·안내문, 청해 4대 유형)을 실전처럼 통합 점검하여 합격선(80/180점 이상) 실력을 다집니다.",
+        "solvingSteps": [
+          "어휘·문법은 빠르게 풀고, ★ 문장 배열과 독해 안내문에 시간을 조금 더 배분하세요.",
+          "청해 문항이 나오면 재생 버튼을 누르기 전에 질문 문장을 먼저 읽어 두세요.",
+          "틀린 문제는 결과 화면의 '오답 복습'으로 바로 다시 풀며 함정 패턴을 정리하세요."
+        ],
+        "listeningPoints": [
+          "청해 7문항에 과제 이해·포인트 이해·발화 표현·즉시 응답이 고루 들어 있어요.",
+          "대화 끝부분의 결론 표현(では / じゃ / ～にしましょう)을 놓치지 마세요."
+        ],
+        "trapPatterns": [
+          "앞 영역에서 풀던 리듬 그대로 청해 질문을 안 읽고 바로 재생하는 실수!",
+          "조건이 두 개 이상 나올 때 하나만 확인하고 성급히 고르는 함정에 주의하세요."
+        ]
+      }
+    }
+  ]
+}

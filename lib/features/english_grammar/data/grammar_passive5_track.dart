@@ -430,7 +430,7 @@ final b14dPracticeBank = <GrammarPracticeItem>[
   gCompose('b14d-w22', '회의가 시작되었습니다. (자동사 start)', ['The', 'meeting', 'started'], '자동사. was started가 아닙니다.', distractors: ['was', 'starts', 'is']),
   gCompose('b14d-w23', '회의는 관리자가 시작했습니다.', ['The', 'meeting', 'was', 'started', 'by', 'the', 'manager'], '타동사 start의 수동 + by.', distractors: ['starts', 'start', 'is']),
   gCompose('b14d-w24', '그 문제는 팀에 의해 빨리 처리되어야 합니다.', ['The', 'problem', 'must', 'be', 'dealt', 'with', 'quickly', 'by', 'the', 'team'], 'must be dealt with. with와 by를 가릅니다.', distractors: ['is', 'being', 'been']),
-  gCompose('b14d-w25', 'Tom은 반 친구들에게 비웃음을 당했습니다.', ['Tom', 'was', 'laughed', 'at', 'by', 'his', 'classmates'], '[laughed at] + [by his classmates].', distractors: ['laugh', 'laughs', 'is']),
+  gCompose('b14d-w25', '그 아기는 할머니의 보살핌을 받았다.', ['The', 'baby', 'was', 'looked', 'after', 'by', 'her', 'grandmother'], 'look after의 after를 수동태에서도 남깁니다. [looked after] + [by her grandmother].', distractors: ['look', 'looks', 'is']),
   gCompose('b14d-w26', '그 아이는 지금 돌봄을 받고 있습니다.', ['The', 'child', 'is', 'being', 'looked', 'after'], 'is being looked after. after를 남깁니다.', distractors: ['been', 'be', 'was']),
   gCompose('b14d-w27', '그 문제는 이야기되고 있습니다.', ['The', 'problem', 'is', 'being', 'talked', 'about'], '진행 + talk about.', distractors: ['been', 'be', 'was']),
   gCompose('b14d-w28', '그 문제는 처리되어야 합니다.', ['The', 'problem', 'must', 'be', 'dealt', 'with'], 'must be dealt with.', distractors: ['is', 'being', 'been']),

@@ -133,7 +133,7 @@ final ElemTree _m2Exp1 = manuscriptTree(
   id: '중2-식-01',
   title: '지수법칙',
   codes: const ['9수02-08'],
-  summary: '밑이 같은 거듭제곱의 곱은 지수끼리 더하고, 거듭제곱의 거듭제곱은 지수끼리 곱해요. 나눗셈은 지수끼리 빼고, 곱의 거듭제곱은 각각 거듭제곱해요.',
+  summary: '밑이 같은 거듭제곱의 곱은 지수끼리 더하고, 거듭제곱의 거듭제곱은 지수끼리 곱해요. 같은 밑의 나눗셈은 밑이 0이 아닐 때 지수끼리 빼고, 곱의 거듭제곱은 각각 거듭제곱해요.',
   legacy: const ['M-EXP-02', 'M-EXP-03', 'M-EXP-04', 'M-EXP-05', 'M-EXP-07'],
   stages: [
     stage('중2-식-01', 'compute', _c, '거듭제곱의 곱 · 거듭제곱의 거듭제곱', 12, 'M2-EXP-01-C', (r, i) {
@@ -141,11 +141,11 @@ final ElemTree _m2Exp1 = manuscriptTree(
       switch (i % 4) {
         case 0:
           final m = rnd(r, 2, 9), n = rnd(r, 2, 9);
-          return numQ('$l^{$m} × $l^{$n} = $l^{□}에서 □에 알맞은 수는?', m + n,
+          return numQ('지수법칙으로 한 거듭제곱으로 나타낼 때, $l^{$m} × $l^{$n} = $l^{□}에서 □에 알맞은 수는?', m + n,
               '밑이 같은 거듭제곱의 곱은 지수끼리 더해요. $m + $n = ${m + n}');
         case 1:
           final m = rnd(r, 2, 6), n = rnd(r, 2, 5);
-          return numQ('($l^{$m})^{$n} = $l^{□}에서 □에 알맞은 수는?', m * n,
+          return numQ('지수법칙으로 한 거듭제곱으로 나타낼 때, ($l^{$m})^{$n} = $l^{□}에서 □에 알맞은 수는?', m * n,
               '$l^{$m}을 $n번 곱하니까 지수끼리 곱해요. $m × $n = ${m * n}');
         case 2:
           while (true) {
@@ -170,8 +170,8 @@ final ElemTree _m2Exp1 = manuscriptTree(
       switch (i % 4) {
         case 0:
           final m = rnd(r, 5, 12), n = rnd(r, 2, m - 2);
-          return numQ('$l^{$m} ÷ $l^{$n} = $l^{□}에서 □에 알맞은 수는?', m - n,
-              '분자의 지수가 더 크면 남는 쪽이 분자예요. $m − $n = ${m - n}');
+          return numQ('$l ≠ 0일 때, 지수법칙으로 정리한 $l^{$m} ÷ $l^{$n} = $l^{□}에서 □에 알맞은 수는?', m - n,
+              '$l ≠ 0이므로 공통인 밑을 약분해요. $m − $n = ${m - n}');
         case 1:
           var m = rnd(r, 2, 9), n = rnd(r, 2, 9);
           while ((m - n).abs() == 1) {
@@ -185,9 +185,9 @@ final ElemTree _m2Exp1 = manuscriptTree(
           final why = m > n
               ? '지수끼리 빼요. $m − $n = $d'
               : m == n
-                  ? '똑같은 식으로 나누면 1이에요. 0이 아니에요.'
+                  ? '같은 밑이 0이 아니므로, 0이 아닌 같은 식을 나누면 1이에요.'
                   : '나누는 쪽의 지수가 더 커서 분모에 $l^{$d}이 남아요.';
-          return midChoiceQ(r, '$q${_eul(q)} 간단히 하면?', ans, _wrongs(ans, cands)!, '{$l^{$m}/$l^{$n}}에서 $why');
+          return midChoiceQ(r, '$l ≠ 0일 때 $q${_eul(q)} 지수법칙으로 간단히 하면?', ans, _wrongs(ans, cands)!, '$l ≠ 0이므로 {$l^{$m}/$l^{$n}}에서 $why');
         case 2:
           final (p1, p2) = _pick(r, _pairs);
           final p = rnd(r, 1, 4), q = rnd(r, 2, 4), n = rnd(r, 2, 4);
@@ -221,7 +221,7 @@ final ElemTree _m2Exp1 = manuscriptTree(
             '{$top/${_vars({p2: q * n})}}',
           ])!;
           final qq = '({$top/$bot})^{$n}';
-          return midChoiceQ(r, '$qq${_eul(qq)} 간단히 하면?', ans, w, '분자와 분모를 각각 $n제곱해요.');
+          return midChoiceQ(r, '$p2 ≠ 0일 때 $qq${_eul(qq)} 지수법칙으로 간단히 하면?', ans, w, '분모의 밑 $p2가 0이 아니므로 분자와 분모를 각각 $n제곱해요.');
       }
     }),
   ],
@@ -479,7 +479,7 @@ final ElemTree _m2ExpApplied = appliedTree(
   codes: const ['9수02-08', '9수02-09', '9수02-10'],
   summary: '지수법칙을 거꾸로 쓰고, 넓이·부피에서 모르는 길이를 단항식의 나눗셈으로 구해요.',
   legacy: const ['M-MONO-08'],
-  remember: '밑이 같으면 곱은 지수의 합, 나눗셈은 지수의 차',
+  remember: '같은 밑의 곱은 지수의 합, 밑이 0이 아닌 경우의 나눗셈은 지수의 차',
   core: '모르는 식은 곱셈과 나눗셈의 관계로 구한다',
   typePrefix: 'M2-EXPX',
   titles: const ['□ 안의 지수', '어떤 식 구하기', '분배법칙 두 번', '넓이 · 부피와 길이', '시간 단축 도전'],
@@ -494,7 +494,7 @@ final ElemTree _m2ExpApplied = appliedTree(
     final m = rnd(r, 2, 6), n = rnd(r, 2, 5);
     final k = rnd(r, max(2, n - m + 2), 12);
     final res = k + m - n;
-    return numQ('$l1^{□} ÷ $l1^{$m} × $l1^{$n} = $l1^{$k}에서 □에 알맞은 수는?', res,
+    return numQ('$l1 ≠ 0일 때, 지수법칙으로 정리한 $l1^{□} ÷ $l1^{$m} × $l1^{$n} = $l1^{$k}에서 □에 알맞은 수는?', res,
         '□ − $m + $n = $k이니까 □ = $k + $m − $n = $res');
   },
   reverse: (r, i) {
@@ -571,12 +571,12 @@ final ElemTree _m2ExpApplied = appliedTree(
     final m = rnd(r, 2, 9), n = rnd(r, 2, 9);
     switch (i % 3) {
       case 0:
-        return numQ('$l^{$m} × $l^{$n} = $l^{□}에서 □에 알맞은 수는?', m + n, '지수끼리 더해요: ${m + n}');
+        return numQ('지수법칙으로 한 거듭제곱으로 나타낼 때, $l^{$m} × $l^{$n} = $l^{□}에서 □에 알맞은 수는?', m + n, '지수끼리 더해요: ${m + n}');
       case 1:
-        return numQ('($l^{$m})^{$n} = $l^{□}에서 □에 알맞은 수는?', m * n, '지수끼리 곱해요: ${m * n}');
+        return numQ('지수법칙으로 한 거듭제곱으로 나타낼 때, ($l^{$m})^{$n} = $l^{□}에서 □에 알맞은 수는?', m * n, '지수끼리 곱해요: ${m * n}');
       default:
         final big = m + n;
-        return numQ('$l^{$big} ÷ $l^{$n} = $l^{□}에서 □에 알맞은 수는?', m, '지수끼리 빼요: $big − $n = $m');
+        return numQ('$l ≠ 0일 때, 지수법칙으로 정리한 $l^{$big} ÷ $l^{$n} = $l^{□}에서 □에 알맞은 수는?', m, '$l ≠ 0이므로 지수끼리 빼요: $big − $n = $m');
     }
   },
   speedSeconds: 7,
@@ -691,7 +691,8 @@ final ElemTree _m2Ineq1 = manuscriptTree(
               }
             }
             final ans = ineq(true);
-            final w = [ineq(false), ineq(false)];
+            // All four distractors must fail at the proposed solution.
+            final w = [for (var j = 0; j < 4; j++) ineq(false)];
             final vs = midMn(v);
             return midChoiceQ(r, '다음 중 x = $vs${_ga(vs)} 해인 부등식은?', ans, w,
                 'x에 $vs${_eul(vs)} 넣어 참이 되는 것을 찾아요. $ans에서 좌변은 ${midMn(_evalLin(ans, v))}');

@@ -10,6 +10,7 @@ import 'package:morpheusmath/core/layout/responsive_layout.dart';
 import 'package:morpheusmath/core/services/cloud_ai_provider_utils.dart';
 import 'package:morpheusmath/core/services/display_name_helper.dart';
 import 'package:morpheusmath/core/services/google_auth_service.dart';
+import 'package:morpheusmath/core/services/installed_app_version.dart';
 import 'package:morpheusmath/core/widgets/apple_sign_in_button.dart';
 import 'package:morpheusmath/core/constants/storage_keys.dart';
 import 'package:morpheusmath/core/services/app_sound_apply.dart';
@@ -936,7 +937,10 @@ class _SettingsDialogState extends ConsumerState<_SettingsDialog> {
                             children: [
                               Text(
                                 l10n.settingsAppVersion(
-                                  AppLaunchConfig.versionLabel,
+                                  ref
+                                          .watch(installedVersionLabelProvider)
+                                          .value ??
+                                      AppLaunchConfig.versionLabel,
                                 ),
                                 style: AppTypography.statValue(context),
                               ),

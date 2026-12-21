@@ -1,12 +1,22 @@
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
+import 'package:morpheusmath/core/docx/morphe_closing_notice.dart';
 import 'package:morpheusmath/features/social/elementary/data/elem_social_courses.dart';
 import 'package:morpheusmath/features/worksheet_export/unified_worksheet_exporter.dart';
 
 import 'support.dart';
 
 void main() {
+  test('학습지 공용 문구는 현재 출시된 스토어만 안내한다', () {
+    for (final text in [MorpheClosingNotice.storeLine, MorpheClosingNotice.promoLine]) {
+      expect(text, contains('Google Play'));
+      expect(text, isNot(contains('앱스토어')));
+      expect(text, isNot(contains('App Store')));
+    }
+  });
+
+
   testWidgets('초4 생산과 소비: 실제 학습지 질문과 정답 검증', (tester) async {
     await tester.runAsync(loadAppFonts);
     final adapter = registry.adapters.singleWhere((a) => a.id == 'elem_social');

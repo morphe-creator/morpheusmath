@@ -32,7 +32,7 @@
 채움: sin A = {3/5}
 
 ## Step 3 cos A와 tan A
-호롱: {밑변/빗변}을 cos A(코사인 A), {높이/밑변}을 tan A(탄젠트 A)라고 해. 세 변이 AB = 5 cm, BC = 4 cm, AC = 3 cm이면 cos A = {3/5}, tan A = {4/3}이야. sin A, cos A, tan A를 통틀어 ∠A의 삼각비라고 해.
+호롱: 이번에는 앞의 예와 다른 직각삼각형을 보자. {밑변/빗변}은 cos A(코사인 A), {높이/밑변}은 tan A(탄젠트 A)야. 이 삼각형에서 AB = 5 cm, BC = 4 cm, AC = 3 cm이므로 cos A = {3/5}, tan A = {4/3}이야. sin A, cos A, tan A를 통틀어 ∠A의 삼각비라고 해.
 그림: geo:C=0:0,B=4:0,A=0:3,poly=ABC,right=ACB,ang=CAB,side=AB:5 cm,side=BC:4 cm,side=AC:3 cm | cos A = {AC/AB}, tan A = {BC/AC}
 칠판: cos A = {밑변/빗변} = {AC/AB},  tan A = {높이/밑변} = {BC/AC}
 규칙: cos A는 빗변에 대한 밑변의 비, tan A는 밑변에 대한 높이의 비이다
@@ -43,7 +43,7 @@
 채움: tan A = {4/3}
 
 ## Step 4 기준각이 바뀌면 높이와 밑변도 바뀐다
-호롱: 같은 삼각형에서 ∠B를 기준각으로 하면 ∠B와 마주 보는 AC가 높이, ∠B를 낀 BC가 밑변이 돼. 그래서 sin B = {AC/AB}, cos B = {BC/AB}, tan B = {AC/BC}야.
+호롱: 바로 앞에서 본 AB = 5 cm, BC = 4 cm, AC = 3 cm인 삼각형에서 ∠B를 기준각으로 하면 ∠B와 마주 보는 AC가 높이, ∠B를 낀 BC가 밑변이 돼. 그래서 sin B = {AC/AB}, cos B = {BC/AB}, tan B = {AC/BC}야.
 그림: geo:C=0:0,B=4:0,A=0:3,poly=ABC,right=ACB,ang=CBA,side=AC:높이,side=BC:밑변,side=AB:빗변 | ∠B를 기준각으로 한 높이 · 밑변
 칠판: 기준각 B  →  높이 AC, 밑변 BC
 규칙: 기준각이 바뀌면 높이와 밑변이 서로 바뀐다(빗변은 그대로)
@@ -133,7 +133,7 @@
 
 ## Step 5 왜 그런지: 비를 곱셈으로 바꾸는 까닭
 학생: 왜 빗변에 sin A를 곱하면 높이가 나와요?
-호롱: sin A = {3/5}이라는 건 높이가 빗변의 {3/5}배라는 뜻이야. 빗변이 5칸이면 높이는 3칸, 빗변이 26이면 높이는 26의 {5/13}배처럼 같은 비율로 줄어드는 거지. 그래서 높이 = 빗변 × sin A야.
+호롱: sin A = {높이/빗변}이므로 높이 = 빗변 × sin A야. 예를 들어 sin A = {3/5}이고 빗변이 5칸이면 높이는 3칸이야. 아래 그림은 sin A = {5/13}인 다른 예라서, 빗변이 26 cm이면 높이는 26 × {5/13} = 10 cm야.
 그림: geo:C=0:0,B=10:0,A=0:24,poly=ABC,right=ACB,ang=CAB,side=AB:26 cm,side=BC:? | sin A = {5/13}: 높이는 빗변의 {5/13}배
 칠판: sin A = {BC/AB}  →  BC = AB × sin A
 규칙: 삼각비는 「빗변의 몇 배인지」를 나타내는 수이다

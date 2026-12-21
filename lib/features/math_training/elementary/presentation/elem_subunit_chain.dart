@@ -30,6 +30,7 @@ class ElemSubunitNode extends StatelessWidget {
     this.applied = false,
     this.available = true,
     this.statusText,
+    this.circleAccent,
   });
 
   static const double width = 108;
@@ -47,12 +48,13 @@ class ElemSubunitNode extends StatelessWidget {
   final bool applied;
   final bool available;
   final String? statusText;
+  final Color? circleAccent;
   final VoidCallback onTap;
 
   @override
   Widget build(BuildContext context) {
     final done = total > 0 && passed >= total;
-    final ring = done ? EyChrome.seal : EyChrome.line;
+    final ring = circleAccent ?? (done ? EyChrome.seal : EyChrome.line);
     final flag = switch (finalState) {
       ElemFinalState.passed => EyChrome.seal,
       ElemFinalState.open => const Color(0xFFE0A106),
@@ -82,8 +84,8 @@ class ElemSubunitNode extends StatelessWidget {
                             ? 0
                             : (passed / total).clamp(0.0, 1.0),
                         strokeWidth: 4,
-                        backgroundColor: EyChrome.line,
-                        color: EyChrome.seal,
+                        backgroundColor: circleAccent ?? EyChrome.line,
+                        color: circleAccent ?? EyChrome.seal,
                       ),
                     ),
                     Container(
@@ -93,7 +95,7 @@ class ElemSubunitNode extends StatelessWidget {
                       decoration: BoxDecoration(
                         shape: BoxShape.circle,
                         color: available
-                            ? EyChrome.paperCard
+                            ? (circleAccent ?? EyChrome.paperCard)
                             : EyChrome.disabledFill,
                         border: Border.all(
                           color: ring,
@@ -116,7 +118,9 @@ class ElemSubunitNode extends StatelessWidget {
                               label,
                               style: TextStyle(
                                 color: available
-                                    ? EyChrome.seal
+                                    ? (circleAccent == null
+                                          ? EyChrome.seal
+                                          : Colors.white)
                                     : EyChrome.disabledInk,
                                 fontWeight: FontWeight.w900,
                                 fontSize: applied ? 13 : 18,

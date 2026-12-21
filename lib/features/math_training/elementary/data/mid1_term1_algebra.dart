@@ -37,7 +37,7 @@ final ElemTree _m1Letter1 = manuscriptTree(
   id: '중1-문식-01',
   title: '문자의 사용과 식의 값',
   codes: const ['9수02-01'],
-  summary: '바뀌는 수를 문자로 쓰고, 곱셈·나눗셈 기호를 생략해 간단히 나타내요. 문자에 수를 넣어 식의 값을 구해요.',
+  summary: '바뀌는 수를 문자로 써요. 곱셈에서 ×는 생략하고, 나눗셈은 나누는 수를 분모에 둔 분수로 나타내요. x ÷ 3 = {x/3}이에요. 문자에 수를 넣어 식의 값을 구해요.',
   legacy: const ['M-MONO-01', 'M-MONO-07'],
   stages: [
     stage('중1-문식-01', 'compute', _c, '문자식 · 식의 값', 10, 'M1-LET-01-C', (r, i) {
@@ -49,7 +49,7 @@ final ElemTree _m1Letter1 = manuscriptTree(
         case 1:
           final l = const ['x', 'y', 'a', 'b'][r.nextInt(4)];
           final a = rnd(r, 2, 9);
-          return midChoiceQ(r, '$a × $l를 곱셈 기호를 생략해 나타낸 것은?', '$a$l', ['$l$a', '$a + $l'],
+          return midChoiceQ(r, '곱 $a × $l에서 곱셈 기호를 빼고, 수를 문자 앞에 쓰는 약속에 맞게 나타낸 것은?', '$a$l', ['$l$a', '$a + $l'],
               '수를 문자 앞에 써요: $a × $l = $a$l');
         case 2:
           final m = rnd(r, 2, 9), q = _nz(r, 9);
@@ -190,22 +190,30 @@ final ElemTree _m1Eq1 = manuscriptTree(
   id: '중1-일방-01',
   title: '등식과 등식의 성질',
   codes: const ['9수02-03'],
-  summary: '양변에 같은 수를 더하고 빼고 곱하고(0 제외) 나눠도 등식이 성립해요. 해는 방정식을 참으로 만드는 값이에요.',
+  summary: '해는 방정식을 참으로 만드는 값이에요. 양변에 같은 수를 더하거나 빼면 해가 그대로예요. 양변을 같은 수로 곱하거나 나눌 때 해가 유지되려면 그 수가 0이 아니어야 해요.',
   legacy: const ['M-EQ-01', 'M-EQ-12'],
   stages: [
     stage('중1-일방-01', 'compute', _c, '등식의 성질 · 해 확인', 10, 'M1-EQ-01-C', (r, i) {
       switch (i % 4) {
         case 0:
           final x = _nz(r, 12), a = _nz(r, 12);
-          return intQ('${midLin(1, a)} = ${midMn(x + a)}의 해는?', x, '양변에서 ${midMn(a)}을 빼요: x = ${midMn(x + a)} − ${_p(a)} = ${midMn(x)}');
+          final result = midMn(x);
+          final rhs = midMn(x + a);
+          final explanation = a < 0
+              ? '양변에 ${eulReul(-a)} 더하면 x = $rhs + ${-a} = ${yeyo(result)}.'
+              : '양변에서 ${eulReul(a)} 빼면 x = $rhs − $a = ${yeyo(result)}.';
+          return intQ('${midLin(1, a)} = ${rhs}의 해는?', x, explanation);
         case 1:
           final x = _nz(r, 9), a = _nz(r, 9, lo: 2);
-          return intQ('${midLin(a, 0)} = ${midMn(a * x)}의 해는?', x, '양변을 ${midMn(a)}으로 나눠요: x = ${midMn(a * x)} ÷ ${_p(a)} = ${midMn(x)}');
+          return intQ('${midLin(a, 0)} = ${midMn(a * x)}의 해는?', x, '양변을 ${euro(midMn(a))} 나눠요: x = ${_p(a * x)} ÷ ${_p(a)} = ${midMn(x)}');
         case 2:
           final k = _nz(r, 6);
           final (a, b, c) = _lin1(r, _nz(r, 6));
-          return intQ('${midLin(a, b)} = ${midMn(c)}에 x = ${midMn(k)}를 넣으면 왼쪽의 값은?', a * k + b,
-              '$a × ${_p(k)} ${b < 0 ? '−' : '+'} ${b.abs()} = ${midMn(a * k + b)}');
+          final lhs = a * k + b;
+          final tried = eunNeun(midMn(k));
+          final verdict = lhs == c ? '대입한 $tried 이 방정식의 해예요.' : '대입한 $tried 이 방정식의 해가 아니에요.';
+          return intQ('${midLin(a, b)} = ${midMn(c)}에서 x = ${midMn(k)}일 때, 왼쪽 식의 값은?', lhs,
+              '좌변: ${_p(a)} × ${_p(k)} ${b < 0 ? '−' : '+'} ${b.abs()} = ${midMn(lhs)}. 우변은 ${yeyo(midMn(c))}. $verdict');
         default:
           final x = _nz(r, 6);
           final yes = r.nextBool();

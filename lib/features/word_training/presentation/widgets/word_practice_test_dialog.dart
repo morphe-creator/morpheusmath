@@ -54,6 +54,8 @@ class WordPracticeTestDialog extends StatefulWidget {
 
 class _WordPracticeTestDialogState extends State<WordPracticeTestDialog> {
   WordTestFormat _format = WordTestFormat.multipleChoice;
+  bool _speak = false;
+  bool get _speaking => _format == WordTestFormat.subjective && _speak;
   int _count = 20;
   /// 직접 입력(1~100). null 이면 프리셋 칩 사용
   int? _customCount;
@@ -232,7 +234,7 @@ class _WordPracticeTestDialogState extends State<WordPracticeTestDialog> {
                     ),
                   ),
                   const SizedBox(height: 6),
-                  Text(
+                  if (!_speaking) Text(
                     '★ 시작 시 하늘 별 ${StarEconomy.wordTestAttemptCost}개 '
                     '(A·S 환급 · 만능1→하늘${StarEconomy.redToBlueRate})',
                     style: const TextStyle(
@@ -309,6 +311,14 @@ class _WordPracticeTestDialogState extends State<WordPracticeTestDialog> {
                     onSelectionChanged: (s) =>
                         setState(() => _format = s.first),
                   ),
+                  if (_format == WordTestFormat.subjective)
+                    CheckboxListTile(
+                      key: const ValueKey('word-practice-speaking'),
+                      title: const Text('말하기 시험', style: TextStyle(color: Colors.white)),
+                      subtitle: const Text('뜻을 보고 영어로 답해요 · 별 미소모', style: TextStyle(color: Colors.white70)),
+                      value: _speak,
+                      onChanged: (v) => setState(() => _speak = v ?? false),
+                    ),
                   const SizedBox(height: 14),
                   Text(
                     '문항 수 (최대 $_maxCount)',
@@ -373,7 +383,7 @@ class _WordPracticeTestDialogState extends State<WordPracticeTestDialog> {
                                   widget.onStart(
                                     selectedThemes: widget.selectedThemes,
                                     count: n,
-                                    testFormat: _format,
+                                    testFormat: _speaking ? WordTestFormat.speaking : _format,
                                   );
                                 },
                           padding: const EdgeInsets.symmetric(vertical: 12),

@@ -10,10 +10,12 @@ class SolutionHintButton extends StatelessWidget {
     super.key,
     required this.onPressed,
     this.enabled = true,
+    this.horong = false,
   });
 
   final VoidCallback onPressed;
   final bool enabled;
+  final bool horong;
 
   @override
   Widget build(BuildContext context) {
@@ -37,7 +39,7 @@ class SolutionHintButton extends StatelessWidget {
           ),
           SizedBox(width: scaledSpacing(context, 4)),
           Text(
-            l10n.solutionHintButton,
+            horong ? '호롱이에게 도움 요청' : l10n.solutionHintButton,
             style: TextStyle(
               color: Colors.amber.shade100,
               fontSize: scaledFont(context, 12),

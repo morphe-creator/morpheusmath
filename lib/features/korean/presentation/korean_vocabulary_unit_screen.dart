@@ -339,21 +339,23 @@ class _ConceptStudy extends StatelessWidget {
                           ),
                         ),
                         const SizedBox(height: 16),
-                        const Text(
-                          '예문',
-                          style: TextStyle(
-                            color: SocialStudyChrome.seal,
-                            fontWeight: FontWeight.w800,
+                        if (entry.displayExample case final example?) ...[
+                          const Text(
+                            '예문',
+                            style: TextStyle(
+                              color: SocialStudyChrome.seal,
+                              fontWeight: FontWeight.w800,
+                            ),
                           ),
-                        ),
-                        const SizedBox(height: 6),
-                        Text(
-                          entry.exampleSentence,
-                          style: const TextStyle(
-                            color: SocialStudyChrome.ink,
-                            height: 1.45,
+                          const SizedBox(height: 6),
+                          Text(
+                            example,
+                            style: const TextStyle(
+                              color: SocialStudyChrome.ink,
+                              height: 1.45,
+                            ),
                           ),
-                        ),
+                        ],
                         KoreanVocabularyConfusionBlock(
                           note: entry.confusionNote,
                           titleColor: SocialStudyChrome.seal,

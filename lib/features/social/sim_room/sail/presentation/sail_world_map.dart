@@ -475,7 +475,7 @@ class _SailPortCardState extends State<SailPortCard> {
                     if (!hasPost && c.state.rumors[portId] == null)
                       SailHoloButton(
                         key: const ValueKey('sail-card-rumor'),
-                        label: '소문 사기 · ${SailEngine.rumorFee}두캇',
+                        label: '소문 사기 · ${c.engine.rumorFeeNow}두캇',
                         icon: Icons.hearing_rounded,
                         dense: true,
                         onPressed: _buyRumor,

@@ -117,7 +117,7 @@ final ElemTree _g3Add = conceptTree(
   id: '초3-덧뺄-01',
   title: '세 자리 수의 덧셈',
   codes: const ['4수01-03'],
-  summary: '일의 자리부터 더하고, 10이 넘으면 윗자리로 받아올려요.',
+  summary: '일의 자리부터 더해요. 올린 수까지 합해 10 이상이면 윗자리로 1을 올려요.',
   legacy: const ['add_12', 'add_11'],
   intro: introScreen('도서관에 책이 248권 있는데 165권을 더 사 왔어요. 모두 몇 권일까요?',
       figure: const ElemPlaceValueFigure(hundreds: 3, tens: 10, ones: 13)),
@@ -127,7 +127,7 @@ final ElemTree _g3Add = conceptTree(
         why: '일 모형 10개는 십 모형 1개와 같기 때문이에요.'),
     talk('받아올림 여러 번', '672 + 459는요?', '2 + 9 = 11, 7 + 5 + 1 = 13, 6 + 4 + 1 = 11. 합은 1131, 네 자리 수가 돼요.'),
   ],
-  core: coreScreen('일 → 십 → 백 순서로 더하고, 10이 되면 1을 올려요.', '올린 1을 꼭 더해요.'),
+  core: coreScreen('일 → 십 → 백 순서로 더하고, 올린 수까지 합해 10 이상이면 1을 올려요.', '올린 1을 꼭 더해요.'),
   check: checkScreen('385 + 467 = ?', const ['742', '852', '842'], 1, '5 + 7 = 12, 8 + 6 + 1 = 15, 3 + 4 + 1 = 8. 852예요.'),
   stages: [
     stage('초3-덧뺄-01', 'compute', _c, '세 자리 수의 덧셈', 10, 'E3-ADD-01-C', (r, i) {
@@ -1018,7 +1018,7 @@ final ElemTree _g3FracIntro = conceptTree(
   summary: '전체를 똑같이 나눈 것 중의 몇을 분수로 나타내요.',
   intro: introScreen('피자 한 판을 4조각으로 똑같이 나누어 1조각을 먹었어요.', figure: const ElemFractionFigure(1, 4, shape: ElemFracShape.circle)),
   teach: [
-    talk('똑같이 나누기', '모양이 같으면 똑같이 나눈 거예요?', '크기와 모양이 같게 나누어야 해요. 크기가 다르면 똑같이 나눈 게 아니에요.'),
+    talk('똑같이 나누기', '모양이 같으면 똑같이 나눈 거예요?', '모양은 달라도 괜찮아요. 나눈 각 조각의 양이 같아야 해요.'),
     talk('분수', '4로 똑같이 나눈 것 중의 1은요?', '1/4(4분의 1)이라고 써요. 아래가 분모 4, 위가 분자 1이에요.',
         figure: const ElemFractionFigure(1, 4)),
     talk('남은 부분', '먹고 남은 부분은요?', '4조각 중 3조각, 3/4이에요.', figure: const ElemFractionFigure(3, 4, shape: ElemFracShape.circle)),

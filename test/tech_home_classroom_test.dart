@@ -1,6 +1,11 @@
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:morpheusmath/core/constants/storage_keys.dart';
+import 'package:morpheusmath/core/services/settings_repository.dart';
+import 'package:morpheusmath/features/social/data/revised_classroom_progress.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -112,9 +117,125 @@ void main() {
     expect(find.byType(SocialConceptDialogueScreen), findsOneWidget);
     Navigator.of(t.element(find.byType(SocialConceptDialogueScreen))).pop();
     await t.pumpAndSettle();
+    await t.ensureVisible(find.text('자료 해석'));
+    await t.pumpAndSettle();
     await t.tap(find.text('자료 해석'));
     await t.pumpAndSettle();
     expect(find.byType(AssessmentScreen), findsOneWidget);
     expect(t.takeException(), isNull);
+  });
+
+  testWidgets('가로 학습교실은 두 열로 배치하고 모든 평가로 들어간다', (t) async {
+    t.view.physicalSize = const Size(800, 360);
+    t.view.devicePixelRatio = 1;
+    addTearDown(t.view.resetPhysicalSize);
+    addTearDown(t.view.resetDevicePixelRatio);
+    await t.pumpWidget(
+      DefaultAssetBundle(
+        bundle: _DraftAssets(),
+        child: MaterialApp(
+          theme: ThemeData.dark(),
+          home: const TechHomeClassroom(),
+        ),
+      ),
+    );
+    await t.pumpAndSettle();
+    final bar = t.widget<AppBar>(find.byType(AppBar));
+    final chrome = AppBarTheme.of(t.element(find.byWidget(bar)));
+    expect(chrome.foregroundColor, isNot(Colors.white));
+    await t.scrollUntilVisible(
+      find.byKey(const ValueKey('THM-07')),
+      180,
+      scrollable: find.descendant(
+        of: find.byKey(
+          const PageStorageKey('unitSelectList_TechHomeLevel.middle'),
+        ),
+        matching: find.byType(Scrollable),
+      ),
+    );
+    await t.ensureVisible(find.byKey(const ValueKey('THM-07')));
+    await t.pumpAndSettle();
+    await t.tap(find.byKey(const ValueKey('THM-07')));
+    await t.pumpAndSettle();
+    final concept = find.text('호롱이와 개념 학습');
+    final memory = find.text('기억 카드 · 가리고 떠올리기');
+    expect(t.getTopLeft(concept).dy, t.getTopLeft(memory).dy);
+    expect(t.getTopLeft(memory).dx, greaterThan(t.getTopLeft(concept).dx));
+    for (final label in techHomeAssessmentLabels.values) {
+      final target = find.text(label);
+      await t.ensureVisible(target);
+      await t.pumpAndSettle();
+      await t.tap(target);
+      await t.pumpAndSettle();
+      expect(find.byType(AssessmentScreen), findsOneWidget);
+      Navigator.of(t.element(find.byType(AssessmentScreen))).pop();
+      await t.pumpAndSettle();
+      expect(t.takeException(), isNull);
+    }
+  });
+
+  testWidgets('시안 B: 오답노트는 현재 학년에 맞고, 저장된 진도가 도트·칩에 보인다', (t) async {
+    t.view.physicalSize = const Size(1280, 720);
+    t.view.devicePixelRatio = 1;
+    addTearDown(t.view.resetPhysicalSize);
+    addTearDown(t.view.resetDevicePixelRatio);
+    SharedPreferences.setMockInitialValues({
+      StorageKeys.progressOwnerUid: 'student-a',
+      'classroom_result_v1:tech_home:THM-01:concept': 100,
+      'classroom_result_v1:tech_home:THM-01:memory': 100,
+      'classroom_result_v1:tech_home:THM-01:ox': 90,
+    });
+    final prefs = await SharedPreferences.getInstance();
+    await t.pumpWidget(
+      ProviderScope(
+        overrides: [sharedPreferencesProvider.overrideWithValue(prefs)],
+        child: DefaultAssetBundle(
+          bundle: _DraftAssets(),
+          child: const MaterialApp(home: TechHomeClassroom()),
+        ),
+      ),
+    );
+    await t.pumpAndSettle();
+    expect(find.text('기술·가정 학습실'), findsOneWidget);
+    expect(
+      find.byKey(const ValueKey('studyWrongNote_tech_home_thm')),
+      findsOneWidget,
+    );
+    expect(find.text('시험 보기'), findsNothing);
+    expect(find.text('학습지 만들기'), findsNothing);
+    expect(find.text('✓ 학습 완료'), findsNWidgets(2));
+    expect(find.text('최고 90점'), findsOneWidget);
+    expect(find.text('진행 3 / 6단계'), findsOneWidget);
+    expect(find.textContaining('개념 완료 1'), findsOneWidget);
+
+    await t.tap(find.byKey(const ValueKey(TechHomeLevel.high)));
+    await t.pumpAndSettle();
+    expect(
+      find.byKey(const ValueKey('studyWrongNote_tech_home_thh')),
+      findsOneWidget,
+    );
+    await t.tap(find.byKey(const ValueKey('studyWrongNote_tech_home_thh')));
+    await t.pumpAndSettle();
+    expect(t.takeException(), isNull);
+  });
+
+  test('진도 저장 키는 기술·가정 과목도 계정 동기화 대상으로 인정한다', () async {
+    SharedPreferences.setMockInitialValues({});
+    final prefs = await SharedPreferences.getInstance();
+    await RevisedClassroomProgress.record(
+      prefs,
+      subject: 'tech_home',
+      unit: 'THM-02',
+      part: 'concept',
+      correct: 1,
+      total: 1,
+    );
+    expect(prefs.getInt('classroom_result_v1:tech_home:THM-02:concept'), 100);
+    expect(
+      RevisedClassroomProgress.export(
+        prefs,
+      ).containsKey('classroom_result_v1:tech_home:THM-02:concept'),
+      isTrue,
+    );
   });
 }

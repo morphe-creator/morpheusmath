@@ -14,6 +14,7 @@ import 'package:flutter/material.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/elem_courses.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/elem_progress_store.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_course.dart';
+import 'package:morpheusmath/features/math_training/elementary/domain/elem_high_subject.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_grade_label.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_course_screen.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_hollong.dart';
@@ -151,6 +152,7 @@ class ElemLabGradePicker extends StatefulWidget {
     this.store,
     this.corner,
     this.combined = false,
+    this.showSubjectPickerOnEntry = false,
   }) : assert(!(middle && high) && !(combined && (middle || high)));
 
   /// true 이면 중1~중3.
@@ -177,6 +179,7 @@ class ElemLabGradePicker extends StatefulWidget {
   /// true 이면 「중고등 학습소」: 위 줄 중1~중3, 아래 줄 고1~고3(2×3).
   /// 고1은 모든 사용자가 열 수 있고, 아직 과정이 없는 고2·고3은 「준비중」이다.
   final bool combined;
+  final bool showSubjectPickerOnEntry;
 
   @override
   State<ElemLabGradePicker> createState() => _ElemLabGradePickerState();
@@ -190,6 +193,8 @@ class _ElemLabGradePickerState extends State<ElemLabGradePicker> {
   bool get _upper => _band != ElemLabBand.elementary;
 
   bool get _combined => widget.combined;
+  bool get _hasSubjectPicker => _combined || widget.high;
+  bool _subjectDialogOpen = false;
 
   /// 2행 3열 격자로 그리는 화면(초등 · 중고등).
   bool get _grid => _combined || _band == ElemLabBand.elementary;
@@ -214,6 +219,11 @@ class _ElemLabGradePickerState extends State<ElemLabGradePicker> {
     }
     if (_combined) {
       unawaited(_loadCombinedPrefs());
+    }
+    if (_hasSubjectPicker && widget.showSubjectPickerOnEntry) {
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (mounted) unawaited(_pickSubject());
+      });
     }
   }
 
@@ -279,7 +289,63 @@ class _ElemLabGradePickerState extends State<ElemLabGradePicker> {
     return elemLabInferRecent(store, band: _band);
   }
 
-  Future<void> _openGrade(int grade, {String? unitId, bool rememberGrade = true}) async {
+  Future<void> _pickSubject() async {
+    if (!mounted || _subjectDialogOpen || ModalRoute.of(context)?.isCurrent == false) return;
+    _subjectDialogOpen = true;
+    ElemHighSubject? subject;
+    try {
+      subject = await showDialog<ElemHighSubject>(
+        context: context,
+        builder: (dialogContext) => AlertDialog(
+          key: const ValueKey('math-lab-subject-dialog'),
+          title: const Text('어떤 과목을 공부할까요?'),
+          scrollable: true,
+          content: SizedBox(
+            width: 430,
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                for (final option in ElemHighSubject.values)
+                  ListTile(
+                    key: ValueKey('math-lab-subject-'+option.name),
+                    contentPadding: EdgeInsets.zero,
+                    dense: true,
+                    leading: Icon(switch (option) {
+                      ElemHighSubject.calculus1 => Icons.show_chart,
+                      ElemHighSubject.calculus2 => Icons.timeline,
+                      ElemHighSubject.probability => Icons.bar_chart,
+                      ElemHighSubject.geometry => Icons.category_outlined,
+                    }),
+                    title: Text(option.label),
+                    subtitle: Text(option.description),
+                    trailing: const Icon(Icons.chevron_right),
+                    onTap: () => Navigator.pop(dialogContext, option),
+                  ),
+              ],
+            ),
+          ),
+          actions: [
+            TextButton(
+              key: const ValueKey('math-lab-subject-all'),
+              onPressed: () => Navigator.pop(dialogContext),
+              child: const Text('학년별 전체 보기'),
+            ),
+          ],
+        ),
+      );
+    } finally {
+      _subjectDialogOpen = false;
+    }
+    if (!mounted || subject == null) return;
+    await _openGrade(subject.grade, subject: subject, rememberGrade: false);
+  }
+
+  Future<void> _openGrade(
+    int grade, {
+    String? unitId,
+    bool rememberGrade = true,
+    ElemHighSubject? subject,
+  }) async {
     if (ElemCourses.forGrade(grade) == null) return;
     if (_combined && !_gradeReady(grade)) {
       _showSoon(grade);
@@ -303,6 +369,7 @@ class _ElemLabGradePickerState extends State<ElemLabGradePicker> {
           grade: grade,
           store: _store,
           enableSound: widget.enableSound,
+          subject: subject,
           initialUnitId: (unitId != null && unitId.isNotEmpty) ? unitId : null,
         ),
       ),
@@ -326,6 +393,14 @@ class _ElemLabGradePickerState extends State<ElemLabGradePicker> {
       },
       showLeftScale: false,
       showRightScale: false,
+      trailing: _hasSubjectPicker
+          ? TextButton.icon(
+              key: const ValueKey('math-lab-subject-open'),
+              onPressed: _pickSubject,
+              icon: const Icon(Icons.category_outlined, size: 18),
+              label: const Text('과목 선택'),
+            )
+          : null,
       body: Stack(
         children: [
           Padding(

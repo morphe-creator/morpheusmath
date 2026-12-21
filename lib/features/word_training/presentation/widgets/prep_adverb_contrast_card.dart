@@ -1,3 +1,5 @@
+import 'package:morpheusmath/templates/response/paper_tokens.dart';
+import 'package:morpheusmath/features/word_training/presentation/widgets/word_notebook.dart';
 import 'package:flutter/material.dart';
 import 'package:morpheusmath/features/word_training/domain/prep_adverb_contrast.dart';
 import 'package:morpheusmath/features/word_training/presentation/word_library_theme.dart';
@@ -22,20 +24,15 @@ class PrepAdverbQuestionHint extends StatelessWidget {
     required String lemma,
     String? pos,
     String? clozeSentence,
-  }) =>
-      PrepAdverbContrastGuide.questionHint(
-        lemma: lemma,
-        pos: pos,
-        clozeSentence: clozeSentence,
-      );
+  }) => PrepAdverbContrastGuide.questionHint(
+    lemma: lemma,
+    pos: pos,
+    clozeSentence: clozeSentence,
+  );
 
   @override
   Widget build(BuildContext context) {
-    final text = textFor(
-      lemma: lemma,
-      pos: pos,
-      clozeSentence: clozeSentence,
-    );
+    final text = textFor(lemma: lemma, pos: pos, clozeSentence: clozeSentence);
     if (text == null || text.trim().isEmpty) {
       return const SizedBox.shrink();
     }
@@ -52,7 +49,9 @@ class PrepAdverbQuestionHint extends StatelessWidget {
       child: Text(
         text,
         style: TextStyle(
-          color: WordLibraryPalette.moonLight,
+          color: WordNotebook.active(context)
+              ? PaperTokens.socialAccent
+              : WordLibraryPalette.moonLight,
           fontSize: fontSize,
           height: 1.35,
           fontWeight: FontWeight.w600,
@@ -131,7 +130,9 @@ class PrepAdverbContrastCard extends StatelessWidget {
               child: Text(
                 PrepAdverbContrastGuide.titleKo,
                 style: TextStyle(
-                  color: WordLibraryPalette.violetLight,
+                  color: WordNotebook.active(context)
+                      ? PaperTokens.socialAccent
+                      : WordLibraryPalette.violetLight,
                   fontWeight: FontWeight.w800,
                   fontSize: metrics?.fs(12) ?? 12,
                 ),
@@ -140,7 +141,9 @@ class PrepAdverbContrastCard extends StatelessWidget {
           Text(
             text,
             style: TextStyle(
-              color: Colors.white.withValues(alpha: 0.9),
+              color: WordNotebook.active(context)
+                  ? PaperTokens.ink
+                  : Colors.white.withValues(alpha: 0.9),
               fontSize: fs,
               height: 1.4,
             ),

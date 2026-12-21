@@ -23,11 +23,11 @@ class MorpheClosingNotice {
       '© ${y ?? year} 모페스쿨 (MorpheusMath). 무단 복제·배포를 금지합니다.';
 
   static const storeLine =
-      '앱 받기: 구글 플레이, 앱스토어에서 「모페스쿨」을 검색하세요.';
+      '앱 받기: Google Play에서 「모페스쿨」을 검색하세요.';
 
   /// 학습지·시험지·정답해설 마지막 쪽 하단 안내 문구.
   static const promoLine =
-      "모페스쿨 앱에서 만든 학습지예요. 앱스토어나 Google Play에서 '모페스쿨'을 받으면 개념정리, 문제 풀이, 약점 진단까지 더 많이 공부할 수 있어요.";
+      "모페스쿨 앱에서 만든 학습지예요. Google Play에서 '모페스쿨'을 받으면 개념정리, 문제 풀이, 약점 진단까지 더 많이 공부할 수 있어요.";
 
   static const shortFooter = '© 모페스쿨';
 

@@ -6,10 +6,12 @@ class CastawayLine {
     this.speaker,
     this.text, [
     this.speech = CastawaySpeech.automatic,
+    this.cutIn,
   ]);
   final String speaker;
   final String text;
   final CastawaySpeech speech;
+  final String? cutIn;
 
   bool get usesBubble =>
       speaker != '묘사' &&
@@ -62,6 +64,13 @@ class CastawayScript {
   };
   static final _header = RegExp(r'^\[([a-z][a-z0-9_]*)\]$');
   static const _speakers = {'엘리아', '호롱이', '묘사'};
+  static const cutIds = {
+    'apple_offer',
+    'apple_snatch',
+    'apple_return',
+    'wood_reaction',
+  };
+  static final _cutTag = RegExp(r'^(엘리아|호롱이|묘사)\(컷=([a-z_]+)\)$');
   static final _speechTag = RegExp(r'^(엘리아|호롱이)\((말풍선|대화)\)$');
 
   static Map<String, CastawayScene> parse(
@@ -112,6 +121,11 @@ class CastawayScript {
         title = value;
       } else if (_speakers.contains(key)) {
         lines.add(CastawayLine(key, value));
+      } else if (_cutTag.hasMatch(key)) {
+        final tag = _cutTag.firstMatch(key)!;
+        final art = tag[2]!;
+        if (!cutIds.contains(art)) throw FormatException('$n줄: 알 수 없는 삽화 $art');
+        lines.add(CastawayLine(tag[1]!, value, CastawaySpeech.dialogue, art));
       } else if (_speechTag.hasMatch(key)) {
         final tag = _speechTag.firstMatch(key)!;
         lines.add(

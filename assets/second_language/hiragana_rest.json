@@ -1,0 +1,6291 @@
+{
+  "sourceNotes": {
+    "strokeReferences": [
+      "https://classroomresources.sydney.jpf.go.jp/resources/hiragana-memory-hint-worksheets/",
+      "https://www.education.vic.gov.au/languagesonline/japanese/topic_06/resources/hiragana_strokeorder.pdf"
+    ],
+    "note": "획수·순서는 공개 획순표와 대조했습니다. 경로 좌표, 한국어 안내, 단어 편성과 문항은 별도로 작성했습니다."
+  },
+  "units": [
+    {
+      "id": "hira_sa",
+      "number": 3,
+      "title": "히라가나 さ행 (さ · し · す · せ · そ)",
+      "script": "hiragana",
+      "summary": "모양 이야기로 기억하고, 소리·획순을 익힌 뒤 배운 글자로 미니 보스전에 도전해요.",
+      "isReady": true,
+      "characters": [
+        {
+          "id": "hira_sa_1",
+          "char": "さ",
+          "script": "hiragana",
+          "rowId": "hira_sa",
+          "romaji": "sa",
+          "koreanPronunciation": "사",
+          "mnemonic": "호롱이: 가로로 그은 빨랫줄 아래 빗금이 지나가고, 아래엔 사뿐히 흔들리는 작은 그릇이 있어.",
+          "strokes": [
+            {
+              "hint": "왼쪽에서 오른쪽으로 그어요",
+              "points": [
+                [
+                  0.24,
+                  0.38
+                ],
+                [
+                  0.77,
+                  0.33
+                ]
+              ]
+            },
+            {
+              "hint": "2번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.48,
+                  0.19
+                ],
+                [
+                  0.54,
+                  0.35
+                ],
+                [
+                  0.65,
+                  0.49
+                ],
+                [
+                  0.69,
+                  0.58
+                ]
+              ]
+            },
+            {
+              "hint": "3번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.23,
+                  0.57
+                ],
+                [
+                  0.21,
+                  0.67
+                ],
+                [
+                  0.27,
+                  0.75
+                ],
+                [
+                  0.4,
+                  0.79
+                ],
+                [
+                  0.56,
+                  0.79
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "かさ",
+              "reading": "かさ (카사)",
+              "romaji": "kasa",
+              "meaningKo": "우산"
+            },
+            {
+              "word": "あさ",
+              "reading": "あさ (아사)",
+              "romaji": "asa",
+              "meaningKo": "아침"
+            },
+            {
+              "word": "さか",
+              "reading": "さか (사카)",
+              "romaji": "saka",
+              "meaningKo": "비탈길"
+            }
+          ]
+        },
+        {
+          "id": "hira_sa_2",
+          "char": "し",
+          "script": "hiragana",
+          "rowId": "hira_sa",
+          "romaji": "shi",
+          "koreanPronunciation": "시",
+          "mnemonic": "호롱이: 낚싯바늘처럼 아래를 돌아 오른쪽 위를 가리켜. 쉬잇, 물고기가 오나 봐!",
+          "strokes": [
+            {
+              "hint": "1번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.33,
+                  0.18
+                ],
+                [
+                  0.3,
+                  0.37
+                ],
+                [
+                  0.28,
+                  0.49
+                ],
+                [
+                  0.28,
+                  0.59
+                ],
+                [
+                  0.31,
+                  0.7
+                ],
+                [
+                  0.38,
+                  0.77
+                ],
+                [
+                  0.5,
+                  0.79
+                ],
+                [
+                  0.64,
+                  0.75
+                ],
+                [
+                  0.77,
+                  0.65
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "しお",
+              "reading": "しお (시오)",
+              "romaji": "shio",
+              "meaningKo": "소금"
+            },
+            {
+              "word": "あし",
+              "reading": "あし (아시)",
+              "romaji": "ashi",
+              "meaningKo": "발"
+            },
+            {
+              "word": "うし",
+              "reading": "うし (우시)",
+              "romaji": "ushi",
+              "meaningKo": "소"
+            }
+          ]
+        },
+        {
+          "id": "hira_sa_3",
+          "char": "す",
+          "script": "hiragana",
+          "rowId": "hira_sa",
+          "romaji": "su",
+          "koreanPronunciation": "스",
+          "mnemonic": "호롱이: 가로줄에 줄넘기 손잡이를 달아 아래로 늘어뜨린 모양이야. 스윽, 중간에서 작게 고리를 돌려 봐.",
+          "strokes": [
+            {
+              "hint": "왼쪽에서 오른쪽으로 그어요",
+              "points": [
+                [
+                  0.25,
+                  0.38
+                ],
+                [
+                  0.8,
+                  0.33
+                ]
+              ]
+            },
+            {
+              "hint": "2번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.55,
+                  0.16
+                ],
+                [
+                  0.56,
+                  0.49
+                ],
+                [
+                  0.54,
+                  0.57
+                ],
+                [
+                  0.49,
+                  0.59
+                ],
+                [
+                  0.44,
+                  0.56
+                ],
+                [
+                  0.42,
+                  0.5
+                ],
+                [
+                  0.46,
+                  0.46
+                ],
+                [
+                  0.52,
+                  0.5
+                ],
+                [
+                  0.56,
+                  0.61
+                ],
+                [
+                  0.52,
+                  0.69
+                ],
+                [
+                  0.45,
+                  0.79
+                ],
+                [
+                  0.39,
+                  0.85
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "すし",
+              "reading": "すし (스시)",
+              "romaji": "sushi",
+              "meaningKo": "초밥"
+            },
+            {
+              "word": "す",
+              "reading": "す (스)",
+              "romaji": "su",
+              "meaningKo": "식초"
+            }
+          ]
+        },
+        {
+          "id": "hira_sa_4",
+          "char": "せ",
+          "script": "hiragana",
+          "rowId": "hira_sa",
+          "romaji": "se",
+          "koreanPronunciation": "세",
+          "mnemonic": "호롱이: 가로 빨랫줄에 두 줄을 걸었어. 오른쪽 줄은 짧고, 왼쪽 줄은 아래에서 오른쪽으로 돌아. 세탁 바구니 같지?",
+          "strokes": [
+            {
+              "hint": "왼쪽에서 오른쪽으로 그어요",
+              "points": [
+                [
+                  0.23,
+                  0.42
+                ],
+                [
+                  0.79,
+                  0.4
+                ]
+              ]
+            },
+            {
+              "hint": "2번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.59,
+                  0.17
+                ],
+                [
+                  0.58,
+                  0.46
+                ],
+                [
+                  0.54,
+                  0.55
+                ],
+                [
+                  0.47,
+                  0.53
+                ]
+              ]
+            },
+            {
+              "hint": "3번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.36,
+                  0.19
+                ],
+                [
+                  0.34,
+                  0.61
+                ],
+                [
+                  0.36,
+                  0.71
+                ],
+                [
+                  0.45,
+                  0.77
+                ],
+                [
+                  0.58,
+                  0.79
+                ],
+                [
+                  0.71,
+                  0.77
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "せき",
+              "reading": "せき (세키)",
+              "romaji": "seki",
+              "meaningKo": "자리·좌석"
+            },
+            {
+              "word": "あせ",
+              "reading": "あせ (아세)",
+              "romaji": "ase",
+              "meaningKo": "땀"
+            }
+          ]
+        },
+        {
+          "id": "hira_sa_5",
+          "char": "そ",
+          "script": "hiragana",
+          "rowId": "hira_sa",
+          "romaji": "so",
+          "koreanPronunciation": "소",
+          "mnemonic": "호롱이: 바람에 종이가 지그재그로 접혔다가 아래에서 둥글게 휘었어. 소용돌이 끝을 잇듯 한 번에 써 봐.",
+          "strokes": [
+            {
+              "hint": "1번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.31,
+                  0.23
+                ],
+                [
+                  0.62,
+                  0.2
+                ],
+                [
+                  0.52,
+                  0.34
+                ],
+                [
+                  0.41,
+                  0.39
+                ],
+                [
+                  0.7,
+                  0.37
+                ],
+                [
+                  0.52,
+                  0.47
+                ],
+                [
+                  0.44,
+                  0.58
+                ],
+                [
+                  0.45,
+                  0.68
+                ],
+                [
+                  0.5,
+                  0.75
+                ],
+                [
+                  0.64,
+                  0.79
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "そこ",
+              "reading": "そこ (소코)",
+              "romaji": "soko",
+              "meaningKo": "거기"
+            },
+            {
+              "word": "うそ",
+              "reading": "うそ (우소)",
+              "romaji": "uso",
+              "meaningKo": "거짓말"
+            }
+          ]
+        }
+      ],
+      "reviewWords": [
+        {
+          "word": "かさ",
+          "reading": "かさ (카사)",
+          "romaji": "kasa",
+          "meaningKo": "우산"
+        },
+        {
+          "word": "あさ",
+          "reading": "あさ (아사)",
+          "romaji": "asa",
+          "meaningKo": "아침"
+        },
+        {
+          "word": "さか",
+          "reading": "さか (사카)",
+          "romaji": "saka",
+          "meaningKo": "비탈길"
+        },
+        {
+          "word": "しお",
+          "reading": "しお (시오)",
+          "romaji": "shio",
+          "meaningKo": "소금"
+        },
+        {
+          "word": "あし",
+          "reading": "あし (아시)",
+          "romaji": "ashi",
+          "meaningKo": "발"
+        },
+        {
+          "word": "うし",
+          "reading": "うし (우시)",
+          "romaji": "ushi",
+          "meaningKo": "소"
+        },
+        {
+          "word": "すし",
+          "reading": "すし (스시)",
+          "romaji": "sushi",
+          "meaningKo": "초밥"
+        },
+        {
+          "word": "す",
+          "reading": "す (스)",
+          "romaji": "su",
+          "meaningKo": "식초"
+        },
+        {
+          "word": "せき",
+          "reading": "せき (세키)",
+          "romaji": "seki",
+          "meaningKo": "자리·좌석"
+        },
+        {
+          "word": "あせ",
+          "reading": "あせ (아세)",
+          "romaji": "ase",
+          "meaningKo": "땀"
+        },
+        {
+          "word": "そこ",
+          "reading": "そこ (소코)",
+          "romaji": "soko",
+          "meaningKo": "거기"
+        },
+        {
+          "word": "うそ",
+          "reading": "うそ (우소)",
+          "romaji": "uso",
+          "meaningKo": "거짓말"
+        }
+      ],
+      "questions": [
+        {
+          "id": "hira_pair_sa_ki",
+          "badge": "히라가나 · 쌍둥이 글자",
+          "prompt": "가로선이 하나이고 아래가 따로 굽은 글자는?",
+          "subPrompt": "모양의 차이를 보고 고르세요.",
+          "choices": [
+            "き",
+            "さ",
+            "す",
+            "そ"
+          ],
+          "correctIndex": 1,
+          "explanation": "さ는 가로선 하나, き는 가로선 두 개예요."
+        },
+        {
+          "id": "hira_pair_ki_sa",
+          "badge": "히라가나 · 쌍둥이 글자",
+          "prompt": "さ와 비슷하지만 가로선이 두 개인 글자는?",
+          "subPrompt": "모양의 차이를 보고 고르세요.",
+          "choices": [
+            "さ",
+            "す",
+            "せ",
+            "き"
+          ],
+          "correctIndex": 3,
+          "explanation": "き는 가로선이 두 개이고, さ는 하나예요. 두 글자 모두 손글씨에서 아래 굽은 획을 분리해요."
+        }
+      ],
+      "comparisonCards": [
+        {
+          "glyphs": [
+            "さ",
+            "き"
+          ],
+          "title": "위쪽 가로선을 세어 봐요",
+          "text": "さ는 위에 가로선 하나, き는 두 줄이에요. 이 교실의 손글씨에서는 둘 다 아래 굽은 획을 떼어 써요."
+        }
+      ]
+    },
+    {
+      "id": "hira_ta",
+      "number": 4,
+      "title": "히라가나 た행 (た · ち · つ · て · と)",
+      "script": "hiragana",
+      "summary": "모양 이야기로 기억하고, 소리·획순을 익힌 뒤 배운 글자로 미니 보스전에 도전해요.",
+      "isReady": true,
+      "characters": [
+        {
+          "id": "hira_ta_1",
+          "char": "た",
+          "script": "hiragana",
+          "rowId": "hira_ta",
+          "romaji": "ta",
+          "koreanPronunciation": "타",
+          "mnemonic": "호롱이: 왼쪽은 십자 표지판, 오른쪽은 작은 두 획이야. 타박타박, 두 구역을 나눠 써 봐.",
+          "strokes": [
+            {
+              "hint": "왼쪽에서 오른쪽으로 그어요",
+              "points": [
+                [
+                  0.19,
+                  0.36
+                ],
+                [
+                  0.51,
+                  0.32
+                ]
+              ]
+            },
+            {
+              "hint": "2번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.39,
+                  0.18
+                ],
+                [
+                  0.31,
+                  0.46
+                ],
+                [
+                  0.2,
+                  0.59
+                ],
+                [
+                  0.16,
+                  0.74
+                ]
+              ]
+            },
+            {
+              "hint": "3번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.52,
+                  0.47
+                ],
+                [
+                  0.64,
+                  0.5
+                ],
+                [
+                  0.75,
+                  0.49
+                ]
+              ]
+            },
+            {
+              "hint": "4번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.52,
+                  0.67
+                ],
+                [
+                  0.54,
+                  0.69
+                ],
+                [
+                  0.63,
+                  0.75
+                ],
+                [
+                  0.77,
+                  0.76
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "たこ",
+              "reading": "たこ (타코)",
+              "romaji": "tako",
+              "meaningKo": "문어"
+            },
+            {
+              "word": "うた",
+              "reading": "うた (우타)",
+              "romaji": "uta",
+              "meaningKo": "노래"
+            }
+          ]
+        },
+        {
+          "id": "hira_ta_2",
+          "char": "ち",
+          "script": "hiragana",
+          "rowId": "hira_ta",
+          "romaji": "chi",
+          "koreanPronunciation": "치",
+          "mnemonic": "호롱이: 가로 막대를 빗겨 내려오다 오른쪽으로 크게 감으면 치마자락이 펄럭여.",
+          "strokes": [
+            {
+              "hint": "왼쪽에서 오른쪽으로 그어요",
+              "points": [
+                [
+                  0.24,
+                  0.36
+                ],
+                [
+                  0.76,
+                  0.3
+                ]
+              ]
+            },
+            {
+              "hint": "2번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.5,
+                  0.17
+                ],
+                [
+                  0.45,
+                  0.34
+                ],
+                [
+                  0.37,
+                  0.52
+                ],
+                [
+                  0.48,
+                  0.53
+                ],
+                [
+                  0.68,
+                  0.53
+                ],
+                [
+                  0.75,
+                  0.58
+                ],
+                [
+                  0.76,
+                  0.66
+                ],
+                [
+                  0.7,
+                  0.74
+                ],
+                [
+                  0.6,
+                  0.8
+                ],
+                [
+                  0.47,
+                  0.84
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "ちかてつ",
+              "reading": "ちかてつ (치카테쓰)",
+              "romaji": "chikatetsu",
+              "meaningKo": "지하철"
+            },
+            {
+              "word": "ち",
+              "reading": "ち (치)",
+              "romaji": "chi",
+              "meaningKo": "피"
+            }
+          ]
+        },
+        {
+          "id": "hira_ta_3",
+          "char": "つ",
+          "script": "hiragana",
+          "rowId": "hira_ta",
+          "romaji": "tsu",
+          "koreanPronunciation": "쓰",
+          "mnemonic": "호롱이: 왼쪽에서 넓게 달려 오른쪽을 돌고 아래로 휘어. 쓰윽, 큰 파도를 한 획에 타 봐.",
+          "strokes": [
+            {
+              "hint": "1번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.19,
+                  0.39
+                ],
+                [
+                  0.36,
+                  0.36
+                ],
+                [
+                  0.56,
+                  0.4
+                ],
+                [
+                  0.74,
+                  0.4
+                ],
+                [
+                  0.8,
+                  0.51
+                ],
+                [
+                  0.78,
+                  0.59
+                ],
+                [
+                  0.69,
+                  0.69
+                ],
+                [
+                  0.52,
+                  0.77
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "つき",
+              "reading": "つき (쓰키)",
+              "romaji": "tsuki",
+              "meaningKo": "달"
+            },
+            {
+              "word": "つち",
+              "reading": "つち (쓰치)",
+              "romaji": "tsuchi",
+              "meaningKo": "흙"
+            }
+          ]
+        },
+        {
+          "id": "hira_ta_4",
+          "char": "て",
+          "script": "hiragana",
+          "rowId": "hira_ta",
+          "romaji": "te",
+          "koreanPronunciation": "테",
+          "mnemonic": "호롱이: 위에 길게 지붕을 긋다가 오른쪽에서 되돌아 내려와. 테이블 아래 손이 쏙 들어가는 모양이야.",
+          "strokes": [
+            {
+              "hint": "1번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.24,
+                  0.35
+                ],
+                [
+                  0.78,
+                  0.3
+                ],
+                [
+                  0.66,
+                  0.5
+                ],
+                [
+                  0.59,
+                  0.61
+                ],
+                [
+                  0.6,
+                  0.68
+                ],
+                [
+                  0.69,
+                  0.75
+                ],
+                [
+                  0.75,
+                  0.8
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "て",
+              "reading": "て (테)",
+              "romaji": "te",
+              "meaningKo": "손"
+            },
+            {
+              "word": "たて",
+              "reading": "たて (타테)",
+              "romaji": "tate",
+              "meaningKo": "세로"
+            }
+          ]
+        },
+        {
+          "id": "hira_ta_5",
+          "char": "と",
+          "script": "hiragana",
+          "rowId": "hira_ta",
+          "romaji": "to",
+          "koreanPronunciation": "토",
+          "mnemonic": "호롱이: 윗줄 끝에서 아랫줄이 비스듬히 이어져 토끼 접시가 돼. 둘째 획은 오른쪽 위에서 출발!",
+          "strokes": [
+            {
+              "hint": "1번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.43,
+                  0.19
+                ],
+                [
+                  0.44,
+                  0.4
+                ],
+                [
+                  0.5,
+                  0.5
+                ]
+              ]
+            },
+            {
+              "hint": "2번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.74,
+                  0.4
+                ],
+                [
+                  0.59,
+                  0.45
+                ],
+                [
+                  0.45,
+                  0.49
+                ],
+                [
+                  0.31,
+                  0.6
+                ],
+                [
+                  0.3,
+                  0.69
+                ],
+                [
+                  0.37,
+                  0.76
+                ],
+                [
+                  0.49,
+                  0.79
+                ],
+                [
+                  0.62,
+                  0.79
+                ],
+                [
+                  0.74,
+                  0.8
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "とし",
+              "reading": "とし (토시)",
+              "romaji": "toshi",
+              "meaningKo": "나이"
+            },
+            {
+              "word": "おと",
+              "reading": "おと (오토)",
+              "romaji": "oto",
+              "meaningKo": "소리"
+            }
+          ]
+        }
+      ],
+      "reviewWords": [
+        {
+          "word": "たこ",
+          "reading": "たこ (타코)",
+          "romaji": "tako",
+          "meaningKo": "문어"
+        },
+        {
+          "word": "うた",
+          "reading": "うた (우타)",
+          "romaji": "uta",
+          "meaningKo": "노래"
+        },
+        {
+          "word": "ちかてつ",
+          "reading": "ちかてつ (치카테쓰)",
+          "romaji": "chikatetsu",
+          "meaningKo": "지하철"
+        },
+        {
+          "word": "ち",
+          "reading": "ち (치)",
+          "romaji": "chi",
+          "meaningKo": "피"
+        },
+        {
+          "word": "つき",
+          "reading": "つき (쓰키)",
+          "romaji": "tsuki",
+          "meaningKo": "달"
+        },
+        {
+          "word": "つち",
+          "reading": "つち (쓰치)",
+          "romaji": "tsuchi",
+          "meaningKo": "흙"
+        },
+        {
+          "word": "て",
+          "reading": "て (테)",
+          "romaji": "te",
+          "meaningKo": "손"
+        },
+        {
+          "word": "たて",
+          "reading": "たて (타테)",
+          "romaji": "tate",
+          "meaningKo": "세로"
+        },
+        {
+          "word": "とし",
+          "reading": "とし (토시)",
+          "romaji": "toshi",
+          "meaningKo": "나이"
+        },
+        {
+          "word": "おと",
+          "reading": "おと (오토)",
+          "romaji": "oto",
+          "meaningKo": "소리"
+        }
+      ]
+    },
+    {
+      "id": "hira_na",
+      "number": 5,
+      "title": "히라가나 な행 (な · に · ぬ · ね · の)",
+      "script": "hiragana",
+      "summary": "모양 이야기로 기억하고, 소리·획순을 익힌 뒤 배운 글자로 미니 보스전에 도전해요.",
+      "isReady": true,
+      "characters": [
+        {
+          "id": "hira_na_1",
+          "char": "な",
+          "script": "hiragana",
+          "rowId": "hira_na",
+          "romaji": "na",
+          "koreanPronunciation": "나",
+          "mnemonic": "호롱이: 왼쪽 표지판을 지나 오른쪽에 점 하나, 아래엔 묶인 끈이 나타나. ‘나’만의 끈 고리를 기억해.",
+          "strokes": [
+            {
+              "hint": "왼쪽에서 오른쪽으로 그어요",
+              "points": [
+                [
+                  0.2,
+                  0.36
+                ],
+                [
+                  0.54,
+                  0.3
+                ]
+              ]
+            },
+            {
+              "hint": "2번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.41,
+                  0.16
+                ],
+                [
+                  0.33,
+                  0.42
+                ],
+                [
+                  0.2,
+                  0.58
+                ]
+              ]
+            },
+            {
+              "hint": "3번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.61,
+                  0.29
+                ],
+                [
+                  0.7,
+                  0.32
+                ],
+                [
+                  0.79,
+                  0.36
+                ]
+              ]
+            },
+            {
+              "hint": "4번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.57,
+                  0.48
+                ],
+                [
+                  0.57,
+                  0.58
+                ],
+                [
+                  0.61,
+                  0.69
+                ],
+                [
+                  0.58,
+                  0.69
+                ],
+                [
+                  0.49,
+                  0.66
+                ],
+                [
+                  0.41,
+                  0.69
+                ],
+                [
+                  0.39,
+                  0.75
+                ],
+                [
+                  0.44,
+                  0.79
+                ],
+                [
+                  0.55,
+                  0.79
+                ],
+                [
+                  0.6,
+                  0.74
+                ],
+                [
+                  0.61,
+                  0.69
+                ],
+                [
+                  0.69,
+                  0.72
+                ],
+                [
+                  0.76,
+                  0.76
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "なつ",
+              "reading": "なつ (나쓰)",
+              "romaji": "natsu",
+              "meaningKo": "여름"
+            },
+            {
+              "word": "なか",
+              "reading": "なか (나카)",
+              "romaji": "naka",
+              "meaningKo": "안쪽"
+            }
+          ]
+        },
+        {
+          "id": "hira_na_2",
+          "char": "に",
+          "script": "hiragana",
+          "rowId": "hira_na",
+          "romaji": "ni",
+          "koreanPronunciation": "니",
+          "mnemonic": "호롱이: 왼편 기둥에 오른편 선 두 개를 달면 니은처럼 돌아서는 아래 길이 보여.",
+          "strokes": [
+            {
+              "hint": "1번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.33,
+                  0.2
+                ],
+                [
+                  0.27,
+                  0.37
+                ],
+                [
+                  0.23,
+                  0.54
+                ],
+                [
+                  0.23,
+                  0.69
+                ],
+                [
+                  0.27,
+                  0.77
+                ],
+                [
+                  0.32,
+                  0.7
+                ]
+              ]
+            },
+            {
+              "hint": "2번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.49,
+                  0.37
+                ],
+                [
+                  0.6,
+                  0.35
+                ],
+                [
+                  0.7,
+                  0.35
+                ],
+                [
+                  0.77,
+                  0.34
+                ]
+              ]
+            },
+            {
+              "hint": "3번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.48,
+                  0.6
+                ],
+                [
+                  0.49,
+                  0.69
+                ],
+                [
+                  0.56,
+                  0.74
+                ],
+                [
+                  0.66,
+                  0.76
+                ],
+                [
+                  0.76,
+                  0.73
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "にく",
+              "reading": "にく (니쿠)",
+              "romaji": "niku",
+              "meaningKo": "고기"
+            },
+            {
+              "word": "にし",
+              "reading": "にし (니시)",
+              "romaji": "nishi",
+              "meaningKo": "서쪽"
+            }
+          ]
+        },
+        {
+          "id": "hira_na_3",
+          "char": "ぬ",
+          "script": "hiragana",
+          "rowId": "hira_na",
+          "romaji": "nu",
+          "koreanPronunciation": "누",
+          "mnemonic": "호롱이: 두 줄이 포개진 뒤 오른쪽 끝에 누에고치 같은 작은 고리가 생겨. 옆집 め엔 고리가 없대!",
+          "strokes": [
+            {
+              "hint": "1번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.31,
+                  0.27
+                ],
+                [
+                  0.33,
+                  0.39
+                ],
+                [
+                  0.39,
+                  0.49
+                ],
+                [
+                  0.47,
+                  0.58
+                ],
+                [
+                  0.54,
+                  0.62
+                ]
+              ]
+            },
+            {
+              "hint": "2번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.63,
+                  0.22
+                ],
+                [
+                  0.57,
+                  0.51
+                ],
+                [
+                  0.49,
+                  0.67
+                ],
+                [
+                  0.39,
+                  0.75
+                ],
+                [
+                  0.29,
+                  0.75
+                ],
+                [
+                  0.23,
+                  0.7
+                ],
+                [
+                  0.23,
+                  0.59
+                ],
+                [
+                  0.3,
+                  0.47
+                ],
+                [
+                  0.43,
+                  0.4
+                ],
+                [
+                  0.62,
+                  0.37
+                ],
+                [
+                  0.74,
+                  0.39
+                ],
+                [
+                  0.8,
+                  0.5
+                ],
+                [
+                  0.79,
+                  0.58
+                ],
+                [
+                  0.7,
+                  0.65
+                ],
+                [
+                  0.62,
+                  0.64
+                ],
+                [
+                  0.55,
+                  0.68
+                ],
+                [
+                  0.55,
+                  0.75
+                ],
+                [
+                  0.62,
+                  0.79
+                ],
+                [
+                  0.7,
+                  0.77
+                ],
+                [
+                  0.75,
+                  0.72
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "いぬ",
+              "reading": "いぬ (이누)",
+              "romaji": "inu",
+              "meaningKo": "개"
+            },
+            {
+              "word": "ぬの",
+              "reading": "ぬの (누노)",
+              "romaji": "nuno",
+              "meaningKo": "천"
+            }
+          ]
+        },
+        {
+          "id": "hira_na_4",
+          "char": "ね",
+          "script": "hiragana",
+          "rowId": "hira_na",
+          "romaji": "ne",
+          "koreanPronunciation": "네",
+          "mnemonic": "호롱이: 왼쪽에 기둥을 세우고 오른쪽으로 돌다가 끝을 리본 고리로 묶어. 네, 끝 고리가 열쇠야!",
+          "strokes": [
+            {
+              "hint": "1번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.36,
+                  0.19
+                ],
+                [
+                  0.34,
+                  0.38
+                ],
+                [
+                  0.32,
+                  0.61
+                ],
+                [
+                  0.33,
+                  0.8
+                ]
+              ]
+            },
+            {
+              "hint": "2번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.22,
+                  0.38
+                ],
+                [
+                  0.42,
+                  0.35
+                ],
+                [
+                  0.33,
+                  0.53
+                ],
+                [
+                  0.25,
+                  0.59
+                ],
+                [
+                  0.36,
+                  0.53
+                ],
+                [
+                  0.51,
+                  0.42
+                ],
+                [
+                  0.65,
+                  0.42
+                ],
+                [
+                  0.75,
+                  0.48
+                ],
+                [
+                  0.78,
+                  0.57
+                ],
+                [
+                  0.75,
+                  0.68
+                ],
+                [
+                  0.68,
+                  0.69
+                ],
+                [
+                  0.62,
+                  0.59
+                ],
+                [
+                  0.56,
+                  0.6
+                ],
+                [
+                  0.55,
+                  0.68
+                ],
+                [
+                  0.62,
+                  0.74
+                ],
+                [
+                  0.72,
+                  0.73
+                ],
+                [
+                  0.81,
+                  0.8
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "ねこ",
+              "reading": "ねこ (네코)",
+              "romaji": "neko",
+              "meaningKo": "고양이"
+            },
+            {
+              "word": "たね",
+              "reading": "たね (타네)",
+              "romaji": "tane",
+              "meaningKo": "씨앗"
+            }
+          ]
+        },
+        {
+          "id": "hira_na_5",
+          "char": "の",
+          "script": "hiragana",
+          "rowId": "hira_na",
+          "romaji": "no",
+          "koreanPronunciation": "노",
+          "mnemonic": "호롱이: 안에서 시작한 펜이 왼쪽 아래로 내려갔다가 바깥을 둥글게 돌아. 한 획으로 노는 팽이 같아.",
+          "strokes": [
+            {
+              "hint": "1번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.51,
+                  0.27
+                ],
+                [
+                  0.49,
+                  0.51
+                ],
+                [
+                  0.41,
+                  0.65
+                ],
+                [
+                  0.31,
+                  0.72
+                ],
+                [
+                  0.24,
+                  0.7
+                ],
+                [
+                  0.21,
+                  0.62
+                ],
+                [
+                  0.22,
+                  0.5
+                ],
+                [
+                  0.3,
+                  0.42
+                ],
+                [
+                  0.44,
+                  0.35
+                ],
+                [
+                  0.55,
+                  0.33
+                ],
+                [
+                  0.67,
+                  0.37
+                ],
+                [
+                  0.76,
+                  0.45
+                ],
+                [
+                  0.79,
+                  0.56
+                ],
+                [
+                  0.75,
+                  0.67
+                ],
+                [
+                  0.64,
+                  0.77
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "きのこ",
+              "reading": "きのこ (키노코)",
+              "romaji": "kinoko",
+              "meaningKo": "버섯"
+            },
+            {
+              "word": "のき",
+              "reading": "のき (노키)",
+              "romaji": "noki",
+              "meaningKo": "처마"
+            }
+          ]
+        }
+      ],
+      "reviewWords": [
+        {
+          "word": "なつ",
+          "reading": "なつ (나쓰)",
+          "romaji": "natsu",
+          "meaningKo": "여름"
+        },
+        {
+          "word": "なか",
+          "reading": "なか (나카)",
+          "romaji": "naka",
+          "meaningKo": "안쪽"
+        },
+        {
+          "word": "にく",
+          "reading": "にく (니쿠)",
+          "romaji": "niku",
+          "meaningKo": "고기"
+        },
+        {
+          "word": "にし",
+          "reading": "にし (니시)",
+          "romaji": "nishi",
+          "meaningKo": "서쪽"
+        },
+        {
+          "word": "いぬ",
+          "reading": "いぬ (이누)",
+          "romaji": "inu",
+          "meaningKo": "개"
+        },
+        {
+          "word": "ぬの",
+          "reading": "ぬの (누노)",
+          "romaji": "nuno",
+          "meaningKo": "천"
+        },
+        {
+          "word": "ねこ",
+          "reading": "ねこ (네코)",
+          "romaji": "neko",
+          "meaningKo": "고양이"
+        },
+        {
+          "word": "たね",
+          "reading": "たね (타네)",
+          "romaji": "tane",
+          "meaningKo": "씨앗"
+        },
+        {
+          "word": "きのこ",
+          "reading": "きのこ (키노코)",
+          "romaji": "kinoko",
+          "meaningKo": "버섯"
+        },
+        {
+          "word": "のき",
+          "reading": "のき (노키)",
+          "romaji": "noki",
+          "meaningKo": "처마"
+        }
+      ]
+    },
+    {
+      "id": "hira_ha",
+      "number": 6,
+      "title": "히라가나 は행 (は · ひ · ふ · へ · ほ)",
+      "script": "hiragana",
+      "summary": "모양 이야기로 기억하고, 소리·획순을 익힌 뒤 배운 글자로 미니 보스전에 도전해요.",
+      "isReady": true,
+      "characters": [
+        {
+          "id": "hira_ha_1",
+          "char": "は",
+          "script": "hiragana",
+          "rowId": "hira_ha",
+          "romaji": "ha",
+          "koreanPronunciation": "하",
+          "mnemonic": "호롱이: 왼쪽에는 울타리 기둥, 오른쪽에는 가로 한 줄과 고리야. 하나만 있으면 は!",
+          "strokes": [
+            {
+              "hint": "1번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.3,
+                  0.21
+                ],
+                [
+                  0.26,
+                  0.38
+                ],
+                [
+                  0.23,
+                  0.6
+                ],
+                [
+                  0.24,
+                  0.76
+                ],
+                [
+                  0.29,
+                  0.69
+                ]
+              ]
+            },
+            {
+              "hint": "왼쪽에서 오른쪽으로 그어요",
+              "points": [
+                [
+                  0.47,
+                  0.37
+                ],
+                [
+                  0.77,
+                  0.4
+                ]
+              ]
+            },
+            {
+              "hint": "3번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.62,
+                  0.18
+                ],
+                [
+                  0.62,
+                  0.43
+                ],
+                [
+                  0.63,
+                  0.66
+                ],
+                [
+                  0.6,
+                  0.75
+                ],
+                [
+                  0.54,
+                  0.78
+                ],
+                [
+                  0.48,
+                  0.76
+                ],
+                [
+                  0.46,
+                  0.71
+                ],
+                [
+                  0.49,
+                  0.7
+                ],
+                [
+                  0.57,
+                  0.7
+                ],
+                [
+                  0.67,
+                  0.68
+                ],
+                [
+                  0.77,
+                  0.75
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "はな",
+              "reading": "はな (하나)",
+              "romaji": "hana",
+              "meaningKo": "꽃"
+            },
+            {
+              "word": "はし",
+              "reading": "はし (하시)",
+              "romaji": "hashi",
+              "meaningKo": "다리(교량)"
+            }
+          ]
+        },
+        {
+          "id": "hira_ha_2",
+          "char": "ひ",
+          "script": "hiragana",
+          "rowId": "hira_ha",
+          "romaji": "hi",
+          "koreanPronunciation": "히",
+          "mnemonic": "호롱이: 양 끝이 올라간 넓은 그릇을 한 획으로 돌아 나가. 히죽 웃는 입처럼!",
+          "strokes": [
+            {
+              "hint": "1번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.18,
+                  0.4
+                ],
+                [
+                  0.34,
+                  0.4
+                ],
+                [
+                  0.43,
+                  0.35
+                ],
+                [
+                  0.32,
+                  0.48
+                ],
+                [
+                  0.29,
+                  0.59
+                ],
+                [
+                  0.28,
+                  0.69
+                ],
+                [
+                  0.34,
+                  0.77
+                ],
+                [
+                  0.45,
+                  0.79
+                ],
+                [
+                  0.6,
+                  0.75
+                ],
+                [
+                  0.67,
+                  0.7
+                ],
+                [
+                  0.69,
+                  0.61
+                ],
+                [
+                  0.65,
+                  0.48
+                ],
+                [
+                  0.58,
+                  0.37
+                ],
+                [
+                  0.68,
+                  0.61
+                ],
+                [
+                  0.78,
+                  0.66
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "ひ",
+              "reading": "ひ (히)",
+              "romaji": "hi",
+              "meaningKo": "불"
+            },
+            {
+              "word": "ひと",
+              "reading": "ひと (히토)",
+              "romaji": "hito",
+              "meaningKo": "사람"
+            }
+          ]
+        },
+        {
+          "id": "hira_ha_3",
+          "char": "ふ",
+          "script": "hiragana",
+          "rowId": "hira_ha",
+          "romaji": "fu",
+          "koreanPronunciation": "후",
+          "mnemonic": "호롱이: 위에 작은 점을 얹고 가운데 안쪽으로 꼬리를 말아. 양쪽으로 후 하고 바람 자국 두 개!",
+          "strokes": [
+            {
+              "hint": "1번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.44,
+                  0.2
+                ],
+                [
+                  0.53,
+                  0.25
+                ],
+                [
+                  0.61,
+                  0.29
+                ]
+              ]
+            },
+            {
+              "hint": "2번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.53,
+                  0.38
+                ],
+                [
+                  0.46,
+                  0.51
+                ],
+                [
+                  0.55,
+                  0.61
+                ],
+                [
+                  0.62,
+                  0.68
+                ],
+                [
+                  0.59,
+                  0.69
+                ],
+                [
+                  0.5,
+                  0.72
+                ],
+                [
+                  0.42,
+                  0.7
+                ]
+              ]
+            },
+            {
+              "hint": "3번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.32,
+                  0.58
+                ],
+                [
+                  0.24,
+                  0.67
+                ],
+                [
+                  0.16,
+                  0.68
+                ]
+              ]
+            },
+            {
+              "hint": "4번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.7,
+                  0.61
+                ],
+                [
+                  0.77,
+                  0.59
+                ],
+                [
+                  0.82,
+                  0.69
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "ふね",
+              "reading": "ふね (후네)",
+              "romaji": "fune",
+              "meaningKo": "배"
+            },
+            {
+              "word": "ふた",
+              "reading": "ふた (후타)",
+              "romaji": "futa",
+              "meaningKo": "뚜껑"
+            }
+          ]
+        },
+        {
+          "id": "hira_ha_4",
+          "char": "へ",
+          "script": "hiragana",
+          "rowId": "hira_ha",
+          "romaji": "he",
+          "koreanPronunciation": "헤",
+          "mnemonic": "호롱이: 산을 올라 꼭짓점을 지나 긴 내리막을 한 획에 달려. 헤엄치듯 올라갔다 내려가자.",
+          "strokes": [
+            {
+              "hint": "1번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.19,
+                  0.55
+                ],
+                [
+                  0.37,
+                  0.5
+                ],
+                [
+                  0.46,
+                  0.41
+                ],
+                [
+                  0.54,
+                  0.4
+                ],
+                [
+                  0.62,
+                  0.6
+                ],
+                [
+                  0.79,
+                  0.69
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "へた",
+              "reading": "へた (헤타)",
+              "romaji": "heta",
+              "meaningKo": "서투름"
+            },
+            {
+              "word": "へい",
+              "reading": "へい (헤이)",
+              "romaji": "hei",
+              "meaningKo": "울타리"
+            }
+          ]
+        },
+        {
+          "id": "hira_ha_5",
+          "char": "ほ",
+          "script": "hiragana",
+          "rowId": "hira_ha",
+          "romaji": "ho",
+          "koreanPronunciation": "호",
+          "mnemonic": "호롱이: 왼쪽 울타리와 오른쪽 고리는 は와 비슷해. 호롱이는 오른쪽 가로선 두 줄을 먼저 세어 봐.",
+          "strokes": [
+            {
+              "hint": "1번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.29,
+                  0.2
+                ],
+                [
+                  0.26,
+                  0.38
+                ],
+                [
+                  0.24,
+                  0.59
+                ],
+                [
+                  0.24,
+                  0.76
+                ],
+                [
+                  0.29,
+                  0.68
+                ]
+              ]
+            },
+            {
+              "hint": "왼쪽에서 오른쪽으로 그어요",
+              "points": [
+                [
+                  0.47,
+                  0.19
+                ],
+                [
+                  0.75,
+                  0.21
+                ]
+              ]
+            },
+            {
+              "hint": "왼쪽에서 오른쪽으로 그어요",
+              "points": [
+                [
+                  0.47,
+                  0.38
+                ],
+                [
+                  0.76,
+                  0.38
+                ]
+              ]
+            },
+            {
+              "hint": "4번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.6,
+                  0.2
+                ],
+                [
+                  0.6,
+                  0.39
+                ],
+                [
+                  0.6,
+                  0.65
+                ],
+                [
+                  0.57,
+                  0.75
+                ],
+                [
+                  0.52,
+                  0.78
+                ],
+                [
+                  0.47,
+                  0.76
+                ],
+                [
+                  0.45,
+                  0.72
+                ],
+                [
+                  0.49,
+                  0.7
+                ],
+                [
+                  0.59,
+                  0.69
+                ],
+                [
+                  0.68,
+                  0.69
+                ],
+                [
+                  0.79,
+                  0.77
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "ほし",
+              "reading": "ほし (호시)",
+              "romaji": "hoshi",
+              "meaningKo": "별"
+            },
+            {
+              "word": "ほね",
+              "reading": "ほね (호네)",
+              "romaji": "hone",
+              "meaningKo": "뼈"
+            }
+          ]
+        }
+      ],
+      "reviewWords": [
+        {
+          "word": "はな",
+          "reading": "はな (하나)",
+          "romaji": "hana",
+          "meaningKo": "꽃"
+        },
+        {
+          "word": "はし",
+          "reading": "はし (하시)",
+          "romaji": "hashi",
+          "meaningKo": "다리(교량)"
+        },
+        {
+          "word": "ひ",
+          "reading": "ひ (히)",
+          "romaji": "hi",
+          "meaningKo": "불"
+        },
+        {
+          "word": "ひと",
+          "reading": "ひと (히토)",
+          "romaji": "hito",
+          "meaningKo": "사람"
+        },
+        {
+          "word": "ふね",
+          "reading": "ふね (후네)",
+          "romaji": "fune",
+          "meaningKo": "배"
+        },
+        {
+          "word": "ふた",
+          "reading": "ふた (후타)",
+          "romaji": "futa",
+          "meaningKo": "뚜껑"
+        },
+        {
+          "word": "へた",
+          "reading": "へた (헤타)",
+          "romaji": "heta",
+          "meaningKo": "서투름"
+        },
+        {
+          "word": "へい",
+          "reading": "へい (헤이)",
+          "romaji": "hei",
+          "meaningKo": "울타리"
+        },
+        {
+          "word": "ほし",
+          "reading": "ほし (호시)",
+          "romaji": "hoshi",
+          "meaningKo": "별"
+        },
+        {
+          "word": "ほね",
+          "reading": "ほね (호네)",
+          "romaji": "hone",
+          "meaningKo": "뼈"
+        }
+      ],
+      "questions": [
+        {
+          "id": "hira_pair_ha_ho",
+          "badge": "히라가나 · 쌍둥이 글자",
+          "prompt": "오른쪽에 가로선이 하나인 글자는?",
+          "subPrompt": "모양의 차이를 보고 고르세요.",
+          "choices": [
+            "は",
+            "ほ",
+            "ひ",
+            "ふ"
+          ],
+          "correctIndex": 0,
+          "explanation": "は는 오른쪽에 가로선 하나와 고리, ほ는 가로선 두 개와 고리가 있어요."
+        },
+        {
+          "id": "hira_pair_ho_ha",
+          "badge": "히라가나 · 쌍둥이 글자",
+          "prompt": "は와 비슷하지만 오른쪽에 가로선이 두 개인 글자는?",
+          "subPrompt": "모양의 차이를 보고 고르세요.",
+          "choices": [
+            "は",
+            "へ",
+            "ふ",
+            "ほ"
+          ],
+          "correctIndex": 3,
+          "explanation": "ほ의 오른쪽에는 가로선이 두 개예요."
+        }
+      ],
+      "comparisonCards": [
+        {
+          "glyphs": [
+            "は",
+            "ほ"
+          ],
+          "title": "오른쪽 가로선 하나와 둘",
+          "text": "は와 ほ 모두 왼쪽은 세로 기둥, 오른쪽 아래는 고리예요. 오른쪽 위 가로선이 하나면 は, 두 개면 ほ예요."
+        }
+      ]
+    },
+    {
+      "id": "hira_ma",
+      "number": 7,
+      "title": "히라가나 ま행 (ま · み · む · め · も)",
+      "script": "hiragana",
+      "summary": "모양 이야기로 기억하고, 소리·획순을 익힌 뒤 배운 글자로 미니 보스전에 도전해요.",
+      "isReady": true,
+      "characters": [
+        {
+          "id": "hira_ma_1",
+          "char": "ま",
+          "script": "hiragana",
+          "rowId": "hira_ma",
+          "romaji": "ma",
+          "koreanPronunciation": "마",
+          "mnemonic": "호롱이: 두 가로 막대 아래로 가운데 줄이 내려와 마법 끈을 한 바퀴 돌려.",
+          "strokes": [
+            {
+              "hint": "왼쪽에서 오른쪽으로 그어요",
+              "points": [
+                [
+                  0.26,
+                  0.33
+                ],
+                [
+                  0.73,
+                  0.31
+                ]
+              ]
+            },
+            {
+              "hint": "왼쪽에서 오른쪽으로 그어요",
+              "points": [
+                [
+                  0.29,
+                  0.48
+                ],
+                [
+                  0.7,
+                  0.44
+                ]
+              ]
+            },
+            {
+              "hint": "3번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.5,
+                  0.17
+                ],
+                [
+                  0.51,
+                  0.51
+                ],
+                [
+                  0.52,
+                  0.63
+                ],
+                [
+                  0.5,
+                  0.69
+                ],
+                [
+                  0.42,
+                  0.74
+                ],
+                [
+                  0.34,
+                  0.74
+                ],
+                [
+                  0.3,
+                  0.69
+                ],
+                [
+                  0.36,
+                  0.65
+                ],
+                [
+                  0.46,
+                  0.64
+                ],
+                [
+                  0.59,
+                  0.68
+                ],
+                [
+                  0.72,
+                  0.76
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "まち",
+              "reading": "まち (마치)",
+              "romaji": "machi",
+              "meaningKo": "동네"
+            },
+            {
+              "word": "まめ",
+              "reading": "まめ (마메)",
+              "romaji": "mame",
+              "meaningKo": "콩"
+            }
+          ]
+        },
+        {
+          "id": "hira_ma_2",
+          "char": "み",
+          "script": "hiragana",
+          "rowId": "hira_ma",
+          "romaji": "mi",
+          "koreanPronunciation": "미",
+          "mnemonic": "호롱이: 첫 선은 작게 접혀 왼쪽 고리를 만들고 오른쪽으로 길게 뻗어. 짧은 둘째 선이 미끄럼틀 끝을 가로질러!",
+          "strokes": [
+            {
+              "hint": "1번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.33,
+                  0.25
+                ],
+                [
+                  0.62,
+                  0.21
+                ],
+                [
+                  0.55,
+                  0.53
+                ],
+                [
+                  0.49,
+                  0.67
+                ],
+                [
+                  0.42,
+                  0.69
+                ],
+                [
+                  0.36,
+                  0.61
+                ],
+                [
+                  0.37,
+                  0.57
+                ],
+                [
+                  0.49,
+                  0.55
+                ],
+                [
+                  0.62,
+                  0.6
+                ],
+                [
+                  0.73,
+                  0.63
+                ],
+                [
+                  0.8,
+                  0.67
+                ]
+              ]
+            },
+            {
+              "hint": "2번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.73,
+                  0.51
+                ],
+                [
+                  0.69,
+                  0.68
+                ],
+                [
+                  0.59,
+                  0.79
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "みみ",
+              "reading": "みみ (미미)",
+              "romaji": "mimi",
+              "meaningKo": "귀"
+            },
+            {
+              "word": "みせ",
+              "reading": "みせ (미세)",
+              "romaji": "mise",
+              "meaningKo": "가게"
+            }
+          ]
+        },
+        {
+          "id": "hira_ma_3",
+          "char": "む",
+          "script": "hiragana",
+          "rowId": "hira_ma",
+          "romaji": "mu",
+          "koreanPronunciation": "무",
+          "mnemonic": "호롱이: 옆으로 묶어 만든 작은 고리에서 큰 바닥선을 오른쪽으로 끌어. 무인 우주선 안테나는 마지막 점 하나!",
+          "strokes": [
+            {
+              "hint": "왼쪽에서 오른쪽으로 그어요",
+              "points": [
+                [
+                  0.22,
+                  0.33
+                ],
+                [
+                  0.51,
+                  0.3
+                ]
+              ]
+            },
+            {
+              "hint": "2번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.45,
+                  0.17
+                ],
+                [
+                  0.42,
+                  0.45
+                ],
+                [
+                  0.42,
+                  0.49
+                ],
+                [
+                  0.39,
+                  0.58
+                ],
+                [
+                  0.34,
+                  0.59
+                ],
+                [
+                  0.29,
+                  0.64
+                ],
+                [
+                  0.3,
+                  0.69
+                ],
+                [
+                  0.37,
+                  0.7
+                ],
+                [
+                  0.41,
+                  0.63
+                ],
+                [
+                  0.44,
+                  0.49
+                ],
+                [
+                  0.4,
+                  0.64
+                ],
+                [
+                  0.39,
+                  0.73
+                ],
+                [
+                  0.43,
+                  0.77
+                ],
+                [
+                  0.54,
+                  0.79
+                ],
+                [
+                  0.66,
+                  0.76
+                ],
+                [
+                  0.72,
+                  0.7
+                ],
+                [
+                  0.7,
+                  0.62
+                ]
+              ]
+            },
+            {
+              "hint": "3번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.68,
+                  0.3
+                ],
+                [
+                  0.77,
+                  0.34
+                ],
+                [
+                  0.8,
+                  0.39
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "むし",
+              "reading": "むし (무시)",
+              "romaji": "mushi",
+              "meaningKo": "벌레"
+            },
+            {
+              "word": "むね",
+              "reading": "むね (무네)",
+              "romaji": "mune",
+              "meaningKo": "가슴"
+            }
+          ]
+        },
+        {
+          "id": "hira_ma_4",
+          "char": "め",
+          "script": "hiragana",
+          "rowId": "hira_ma",
+          "romaji": "me",
+          "koreanPronunciation": "메",
+          "mnemonic": "호롱이: 왼쪽 선을 지나 둥근 그릇이 오른쪽 위에서 아래로 돌아나와. め에는 끝 고리가 없어.",
+          "strokes": [
+            {
+              "hint": "1번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.3,
+                  0.28
+                ],
+                [
+                  0.32,
+                  0.39
+                ],
+                [
+                  0.38,
+                  0.49
+                ],
+                [
+                  0.45,
+                  0.56
+                ],
+                [
+                  0.53,
+                  0.59
+                ]
+              ]
+            },
+            {
+              "hint": "2번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.63,
+                  0.22
+                ],
+                [
+                  0.59,
+                  0.5
+                ],
+                [
+                  0.51,
+                  0.59
+                ],
+                [
+                  0.45,
+                  0.69
+                ],
+                [
+                  0.33,
+                  0.77
+                ],
+                [
+                  0.26,
+                  0.75
+                ],
+                [
+                  0.21,
+                  0.69
+                ],
+                [
+                  0.23,
+                  0.61
+                ],
+                [
+                  0.31,
+                  0.48
+                ],
+                [
+                  0.46,
+                  0.41
+                ],
+                [
+                  0.58,
+                  0.4
+                ],
+                [
+                  0.7,
+                  0.5
+                ],
+                [
+                  0.78,
+                  0.53
+                ],
+                [
+                  0.79,
+                  0.59
+                ],
+                [
+                  0.75,
+                  0.67
+                ],
+                [
+                  0.69,
+                  0.69
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "め",
+              "reading": "め (메)",
+              "romaji": "me",
+              "meaningKo": "눈"
+            },
+            {
+              "word": "あめ",
+              "reading": "あめ (아메)",
+              "romaji": "ame",
+              "meaningKo": "비"
+            }
+          ]
+        },
+        {
+          "id": "hira_ma_5",
+          "char": "も",
+          "script": "hiragana",
+          "rowId": "hira_ma",
+          "romaji": "mo",
+          "koreanPronunciation": "모",
+          "mnemonic": "호롱이: 먼저 큰 낚싯바늘을 쓱 그린 뒤 가로줄 두 개를 달면 모양이 또렷해져.",
+          "strokes": [
+            {
+              "hint": "1번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.5,
+                  0.16
+                ],
+                [
+                  0.45,
+                  0.35
+                ],
+                [
+                  0.41,
+                  0.52
+                ],
+                [
+                  0.39,
+                  0.57
+                ],
+                [
+                  0.37,
+                  0.69
+                ],
+                [
+                  0.41,
+                  0.77
+                ],
+                [
+                  0.53,
+                  0.79
+                ],
+                [
+                  0.62,
+                  0.76
+                ],
+                [
+                  0.69,
+                  0.7
+                ],
+                [
+                  0.7,
+                  0.61
+                ]
+              ]
+            },
+            {
+              "hint": "2번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.27,
+                  0.36
+                ],
+                [
+                  0.39,
+                  0.4
+                ],
+                [
+                  0.52,
+                  0.39
+                ],
+                [
+                  0.63,
+                  0.37
+                ]
+              ]
+            },
+            {
+              "hint": "3번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.27,
+                  0.52
+                ],
+                [
+                  0.38,
+                  0.56
+                ],
+                [
+                  0.51,
+                  0.56
+                ],
+                [
+                  0.62,
+                  0.52
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "もも",
+              "reading": "もも (모모)",
+              "romaji": "momo",
+              "meaningKo": "복숭아"
+            },
+            {
+              "word": "いも",
+              "reading": "いも (이모)",
+              "romaji": "imo",
+              "meaningKo": "감자·고구마 따위를 두루 이르는 말"
+            }
+          ]
+        }
+      ],
+      "reviewWords": [
+        {
+          "word": "まち",
+          "reading": "まち (마치)",
+          "romaji": "machi",
+          "meaningKo": "동네"
+        },
+        {
+          "word": "まめ",
+          "reading": "まめ (마메)",
+          "romaji": "mame",
+          "meaningKo": "콩"
+        },
+        {
+          "word": "みみ",
+          "reading": "みみ (미미)",
+          "romaji": "mimi",
+          "meaningKo": "귀"
+        },
+        {
+          "word": "みせ",
+          "reading": "みせ (미세)",
+          "romaji": "mise",
+          "meaningKo": "가게"
+        },
+        {
+          "word": "むし",
+          "reading": "むし (무시)",
+          "romaji": "mushi",
+          "meaningKo": "벌레"
+        },
+        {
+          "word": "むね",
+          "reading": "むね (무네)",
+          "romaji": "mune",
+          "meaningKo": "가슴"
+        },
+        {
+          "word": "め",
+          "reading": "め (메)",
+          "romaji": "me",
+          "meaningKo": "눈"
+        },
+        {
+          "word": "あめ",
+          "reading": "あめ (아메)",
+          "romaji": "ame",
+          "meaningKo": "비"
+        },
+        {
+          "word": "もも",
+          "reading": "もも (모모)",
+          "romaji": "momo",
+          "meaningKo": "복숭아"
+        },
+        {
+          "word": "いも",
+          "reading": "いも (이모)",
+          "romaji": "imo",
+          "meaningKo": "감자·고구마 따위를 두루 이르는 말"
+        }
+      ],
+      "questions": [
+        {
+          "id": "hira_pair_nu_me",
+          "badge": "히라가나 · 쌍둥이 글자",
+          "prompt": "め와 비슷하지만 오른쪽 끝에 작은 고리가 있는 글자는?",
+          "subPrompt": "모양의 차이를 보고 고르세요.",
+          "choices": [
+            "め",
+            "む",
+            "ぬ",
+            "の"
+          ],
+          "correctIndex": 2,
+          "explanation": "ぬ는 오른쪽 끝에 작은 고리를 만들고, め는 고리를 만들지 않아요."
+        },
+        {
+          "id": "hira_pair_me_nu",
+          "badge": "히라가나 · 쌍둥이 글자",
+          "prompt": "ぬ와 비슷하지만 오른쪽 끝에 작은 고리가 없는 글자는?",
+          "subPrompt": "모양의 차이를 보고 고르세요.",
+          "choices": [
+            "め",
+            "ぬ",
+            "む",
+            "ね"
+          ],
+          "correctIndex": 0,
+          "explanation": "め는 고리를 만들지 않고 둥글게 끝나요. ぬ의 오른쪽 끝에는 고리가 있어요."
+        }
+      ],
+      "comparisonCards": [
+        {
+          "glyphs": [
+            "ぬ",
+            "め"
+          ],
+          "title": "오른쪽 끝 고리의 유무",
+          "text": "ぬ의 둘째 획은 오른쪽 아래에서 작은 고리를 만들어요. め의 둘째 획은 고리 없이 끝나요."
+        }
+      ]
+    },
+    {
+      "id": "hira_ya",
+      "number": 8,
+      "title": "히라가나 や행 (や · ゆ · よ)",
+      "script": "hiragana",
+      "summary": "모양 이야기로 기억하고, 소리·획순을 익힌 뒤 배운 글자로 미니 보스전에 도전해요.",
+      "isReady": true,
+      "characters": [
+        {
+          "id": "hira_ya_1",
+          "char": "や",
+          "script": "hiragana",
+          "rowId": "hira_ya",
+          "romaji": "ya",
+          "koreanPronunciation": "야",
+          "mnemonic": "호롱이: 첫 획은 가로로 날아 둥글게 돌아오고, 위에 짧은 점 하나. 마지막에는 야트막한 언덕을 비껴 내려가!",
+          "strokes": [
+            {
+              "hint": "1번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.22,
+                  0.39
+                ],
+                [
+                  0.44,
+                  0.42
+                ],
+                [
+                  0.59,
+                  0.34
+                ],
+                [
+                  0.7,
+                  0.33
+                ],
+                [
+                  0.77,
+                  0.39
+                ],
+                [
+                  0.8,
+                  0.46
+                ],
+                [
+                  0.75,
+                  0.49
+                ],
+                [
+                  0.69,
+                  0.53
+                ]
+              ]
+            },
+            {
+              "hint": "위에서 아래로 내려요",
+              "points": [
+                [
+                  0.55,
+                  0.19
+                ],
+                [
+                  0.56,
+                  0.31
+                ]
+              ]
+            },
+            {
+              "hint": "3번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.33,
+                  0.19
+                ],
+                [
+                  0.39,
+                  0.46
+                ],
+                [
+                  0.48,
+                  0.62
+                ],
+                [
+                  0.56,
+                  0.79
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "やま",
+              "reading": "やま (야마)",
+              "romaji": "yama",
+              "meaningKo": "산"
+            },
+            {
+              "word": "やさい",
+              "reading": "やさい (야사이)",
+              "romaji": "yasai",
+              "meaningKo": "채소"
+            }
+          ]
+        },
+        {
+          "id": "hira_ya_2",
+          "char": "ゆ",
+          "script": "hiragana",
+          "rowId": "hira_ya",
+          "romaji": "yu",
+          "koreanPronunciation": "유",
+          "mnemonic": "호롱이: 왼편 기둥에서 크게 오른쪽으로 돌고, 가운데에서 긴 줄을 아래로 내려. 유원지 회전 놀이기구 같아.",
+          "strokes": [
+            {
+              "hint": "1번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.24,
+                  0.19
+                ],
+                [
+                  0.22,
+                  0.39
+                ],
+                [
+                  0.23,
+                  0.57
+                ],
+                [
+                  0.33,
+                  0.47
+                ],
+                [
+                  0.47,
+                  0.4
+                ],
+                [
+                  0.62,
+                  0.4
+                ],
+                [
+                  0.73,
+                  0.37
+                ],
+                [
+                  0.81,
+                  0.51
+                ],
+                [
+                  0.8,
+                  0.59
+                ],
+                [
+                  0.73,
+                  0.66
+                ],
+                [
+                  0.63,
+                  0.67
+                ],
+                [
+                  0.51,
+                  0.59
+                ]
+              ]
+            },
+            {
+              "hint": "2번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.55,
+                  0.16
+                ],
+                [
+                  0.58,
+                  0.67
+                ],
+                [
+                  0.54,
+                  0.74
+                ],
+                [
+                  0.45,
+                  0.79
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "ゆき",
+              "reading": "ゆき (유키)",
+              "romaji": "yuki",
+              "meaningKo": "눈(날씨)"
+            },
+            {
+              "word": "おゆ",
+              "reading": "おゆ (오유)",
+              "romaji": "oyu",
+              "meaningKo": "뜨거운 물"
+            }
+          ]
+        },
+        {
+          "id": "hira_ya_3",
+          "char": "よ",
+          "script": "hiragana",
+          "rowId": "hira_ya",
+          "romaji": "yo",
+          "koreanPronunciation": "요",
+          "mnemonic": "호롱이: 위의 짧은 가로선, 아래에 동그랗게 도는 줄. ‘요’ 하고 인사하며 발끝을 돌려 봐.",
+          "strokes": [
+            {
+              "hint": "왼쪽에서 오른쪽으로 그어요",
+              "points": [
+                [
+                  0.52,
+                  0.4
+                ],
+                [
+                  0.71,
+                  0.4
+                ]
+              ]
+            },
+            {
+              "hint": "2번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.51,
+                  0.18
+                ],
+                [
+                  0.51,
+                  0.43
+                ],
+                [
+                  0.52,
+                  0.67
+                ],
+                [
+                  0.47,
+                  0.77
+                ],
+                [
+                  0.39,
+                  0.78
+                ],
+                [
+                  0.32,
+                  0.74
+                ],
+                [
+                  0.31,
+                  0.7
+                ],
+                [
+                  0.38,
+                  0.68
+                ],
+                [
+                  0.48,
+                  0.69
+                ],
+                [
+                  0.6,
+                  0.69
+                ],
+                [
+                  0.74,
+                  0.77
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "よい",
+              "reading": "よい (요이)",
+              "romaji": "yoi",
+              "meaningKo": "좋다"
+            },
+            {
+              "word": "よこ",
+              "reading": "よこ (요코)",
+              "romaji": "yoko",
+              "meaningKo": "옆"
+            }
+          ]
+        }
+      ],
+      "reviewWords": [
+        {
+          "word": "やま",
+          "reading": "やま (야마)",
+          "romaji": "yama",
+          "meaningKo": "산"
+        },
+        {
+          "word": "やさい",
+          "reading": "やさい (야사이)",
+          "romaji": "yasai",
+          "meaningKo": "채소"
+        },
+        {
+          "word": "ゆき",
+          "reading": "ゆき (유키)",
+          "romaji": "yuki",
+          "meaningKo": "눈(날씨)"
+        },
+        {
+          "word": "おゆ",
+          "reading": "おゆ (오유)",
+          "romaji": "oyu",
+          "meaningKo": "뜨거운 물"
+        },
+        {
+          "word": "よい",
+          "reading": "よい (요이)",
+          "romaji": "yoi",
+          "meaningKo": "좋다"
+        },
+        {
+          "word": "よこ",
+          "reading": "よこ (요코)",
+          "romaji": "yoko",
+          "meaningKo": "옆"
+        }
+      ]
+    },
+    {
+      "id": "hira_ra",
+      "number": 9,
+      "title": "히라가나 ら행 (ら · り · る · れ · ろ)",
+      "script": "hiragana",
+      "summary": "모양 이야기로 기억하고, 소리·획순을 익힌 뒤 배운 글자로 미니 보스전에 도전해요.",
+      "isReady": true,
+      "characters": [
+        {
+          "id": "hira_ra_1",
+          "char": "ら",
+          "script": "hiragana",
+          "rowId": "hira_ra",
+          "romaji": "ra",
+          "koreanPronunciation": "라",
+          "mnemonic": "호롱이: 위에 작은 점을 찍고 아래에서는 라운드를 크게 돌아. 모자 아래 달리는 꼬리 같아.",
+          "strokes": [
+            {
+              "hint": "1번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.44,
+                  0.2
+                ],
+                [
+                  0.52,
+                  0.25
+                ],
+                [
+                  0.63,
+                  0.29
+                ]
+              ]
+            },
+            {
+              "hint": "2번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.35,
+                  0.35
+                ],
+                [
+                  0.3,
+                  0.49
+                ],
+                [
+                  0.28,
+                  0.57
+                ],
+                [
+                  0.36,
+                  0.55
+                ],
+                [
+                  0.51,
+                  0.6
+                ],
+                [
+                  0.65,
+                  0.53
+                ],
+                [
+                  0.74,
+                  0.61
+                ],
+                [
+                  0.72,
+                  0.67
+                ],
+                [
+                  0.67,
+                  0.72
+                ],
+                [
+                  0.56,
+                  0.77
+                ],
+                [
+                  0.47,
+                  0.79
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "さくら",
+              "reading": "さくら (사쿠라)",
+              "romaji": "sakura",
+              "meaningKo": "벚꽃"
+            },
+            {
+              "word": "そら",
+              "reading": "そら (소라)",
+              "romaji": "sora",
+              "meaningKo": "하늘"
+            }
+          ]
+        },
+        {
+          "id": "hira_ra_2",
+          "char": "り",
+          "script": "hiragana",
+          "rowId": "hira_ra",
+          "romaji": "ri",
+          "koreanPronunciation": "리",
+          "mnemonic": "호롱이: 왼쪽 줄은 짧게 끊고 오른쪽 줄은 길게 내려. 리본 끝 두 줄이 길이가 달라!",
+          "strokes": [
+            {
+              "hint": "1번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.35,
+                  0.21
+                ],
+                [
+                  0.32,
+                  0.4
+                ],
+                [
+                  0.33,
+                  0.54
+                ],
+                [
+                  0.37,
+                  0.47
+                ]
+              ]
+            },
+            {
+              "hint": "2번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.63,
+                  0.2
+                ],
+                [
+                  0.65,
+                  0.38
+                ],
+                [
+                  0.62,
+                  0.57
+                ],
+                [
+                  0.55,
+                  0.7
+                ],
+                [
+                  0.47,
+                  0.79
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "とり",
+              "reading": "とり (토리)",
+              "romaji": "tori",
+              "meaningKo": "새"
+            },
+            {
+              "word": "くり",
+              "reading": "くり (쿠리)",
+              "romaji": "kuri",
+              "meaningKo": "밤(열매)"
+            }
+          ]
+        },
+        {
+          "id": "hira_ra_3",
+          "char": "る",
+          "script": "hiragana",
+          "rowId": "hira_ra",
+          "romaji": "ru",
+          "koreanPronunciation": "루",
+          "mnemonic": "호롱이: 위에서 접고 뱅 돌아 맨 아래에 작은 고리로 묶어. 루프(loop)의 루를 기억해.",
+          "strokes": [
+            {
+              "hint": "1번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.3,
+                  0.29
+                ],
+                [
+                  0.66,
+                  0.23
+                ],
+                [
+                  0.58,
+                  0.4
+                ],
+                [
+                  0.43,
+                  0.48
+                ],
+                [
+                  0.53,
+                  0.5
+                ],
+                [
+                  0.65,
+                  0.49
+                ],
+                [
+                  0.73,
+                  0.55
+                ],
+                [
+                  0.76,
+                  0.63
+                ],
+                [
+                  0.72,
+                  0.68
+                ],
+                [
+                  0.65,
+                  0.75
+                ],
+                [
+                  0.52,
+                  0.76
+                ],
+                [
+                  0.45,
+                  0.72
+                ],
+                [
+                  0.46,
+                  0.68
+                ],
+                [
+                  0.52,
+                  0.67
+                ],
+                [
+                  0.57,
+                  0.7
+                ],
+                [
+                  0.62,
+                  0.76
+                ],
+                [
+                  0.66,
+                  0.77
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "よる",
+              "reading": "よる (요루)",
+              "romaji": "yoru",
+              "meaningKo": "밤(저녁 뒤)"
+            },
+            {
+              "word": "ひる",
+              "reading": "ひる (히루)",
+              "romaji": "hiru",
+              "meaningKo": "한낮"
+            }
+          ]
+        },
+        {
+          "id": "hira_ra_4",
+          "char": "れ",
+          "script": "hiragana",
+          "rowId": "hira_ra",
+          "romaji": "re",
+          "koreanPronunciation": "레",
+          "mnemonic": "호롱이: 왼쪽에 기둥 하나를 세운 뒤 오른쪽 끝은 고리 없이 살짝 올려. ‘레’의 끝은 열린 길!",
+          "strokes": [
+            {
+              "hint": "1번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.36,
+                  0.18
+                ],
+                [
+                  0.34,
+                  0.38
+                ],
+                [
+                  0.32,
+                  0.61
+                ],
+                [
+                  0.33,
+                  0.8
+                ]
+              ]
+            },
+            {
+              "hint": "2번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.22,
+                  0.38
+                ],
+                [
+                  0.42,
+                  0.35
+                ],
+                [
+                  0.33,
+                  0.53
+                ],
+                [
+                  0.25,
+                  0.59
+                ],
+                [
+                  0.36,
+                  0.53
+                ],
+                [
+                  0.52,
+                  0.41
+                ],
+                [
+                  0.65,
+                  0.39
+                ],
+                [
+                  0.68,
+                  0.5
+                ],
+                [
+                  0.64,
+                  0.64
+                ],
+                [
+                  0.65,
+                  0.72
+                ],
+                [
+                  0.73,
+                  0.75
+                ],
+                [
+                  0.82,
+                  0.7
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "はれ",
+              "reading": "はれ (하레)",
+              "romaji": "hare",
+              "meaningKo": "맑은 날씨"
+            },
+            {
+              "word": "これ",
+              "reading": "これ (코레)",
+              "romaji": "kore",
+              "meaningKo": "이것"
+            }
+          ]
+        },
+        {
+          "id": "hira_ra_5",
+          "char": "ろ",
+          "script": "hiragana",
+          "rowId": "hira_ra",
+          "romaji": "ro",
+          "koreanPronunciation": "로",
+          "mnemonic": "호롱이: 위에서 접어 아래까지 큰 곡선을 그려. 루프가 없는 ‘로’는 고리를 만들지 않아.",
+          "strokes": [
+            {
+              "hint": "1번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.3,
+                  0.29
+                ],
+                [
+                  0.66,
+                  0.23
+                ],
+                [
+                  0.58,
+                  0.4
+                ],
+                [
+                  0.43,
+                  0.48
+                ],
+                [
+                  0.53,
+                  0.5
+                ],
+                [
+                  0.65,
+                  0.49
+                ],
+                [
+                  0.73,
+                  0.55
+                ],
+                [
+                  0.77,
+                  0.63
+                ],
+                [
+                  0.75,
+                  0.69
+                ],
+                [
+                  0.66,
+                  0.75
+                ],
+                [
+                  0.55,
+                  0.79
+                ],
+                [
+                  0.48,
+                  0.79
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "しろ",
+              "reading": "しろ (시로)",
+              "romaji": "shiro",
+              "meaningKo": "흰색"
+            },
+            {
+              "word": "おふろ",
+              "reading": "おふろ (오후로)",
+              "romaji": "ofuro",
+              "meaningKo": "목욕"
+            }
+          ]
+        }
+      ],
+      "reviewWords": [
+        {
+          "word": "さくら",
+          "reading": "さくら (사쿠라)",
+          "romaji": "sakura",
+          "meaningKo": "벚꽃"
+        },
+        {
+          "word": "そら",
+          "reading": "そら (소라)",
+          "romaji": "sora",
+          "meaningKo": "하늘"
+        },
+        {
+          "word": "とり",
+          "reading": "とり (토리)",
+          "romaji": "tori",
+          "meaningKo": "새"
+        },
+        {
+          "word": "くり",
+          "reading": "くり (쿠리)",
+          "romaji": "kuri",
+          "meaningKo": "밤(열매)"
+        },
+        {
+          "word": "よる",
+          "reading": "よる (요루)",
+          "romaji": "yoru",
+          "meaningKo": "밤(저녁 뒤)"
+        },
+        {
+          "word": "ひる",
+          "reading": "ひる (히루)",
+          "romaji": "hiru",
+          "meaningKo": "한낮"
+        },
+        {
+          "word": "はれ",
+          "reading": "はれ (하레)",
+          "romaji": "hare",
+          "meaningKo": "맑은 날씨"
+        },
+        {
+          "word": "これ",
+          "reading": "これ (코레)",
+          "romaji": "kore",
+          "meaningKo": "이것"
+        },
+        {
+          "word": "しろ",
+          "reading": "しろ (시로)",
+          "romaji": "shiro",
+          "meaningKo": "흰색"
+        },
+        {
+          "word": "おふろ",
+          "reading": "おふろ (오후로)",
+          "romaji": "ofuro",
+          "meaningKo": "목욕"
+        }
+      ],
+      "questions": [
+        {
+          "id": "hira_pair_ru_ro",
+          "badge": "히라가나 · 쌍둥이 글자",
+          "prompt": "ろ와 모양이 비슷하지만 마지막에 작은 고리를 만드는 글자는?",
+          "subPrompt": "모양의 차이를 보고 고르세요.",
+          "choices": [
+            "ろ",
+            "り",
+            "る",
+            "れ"
+          ],
+          "correctIndex": 2,
+          "explanation": "る는 마지막에 작은 고리를 만들고, ろ는 고리 없이 끝나요."
+        },
+        {
+          "id": "hira_pair_ro_ru",
+          "badge": "히라가나 · 쌍둥이 글자",
+          "prompt": "る와 모양이 비슷하지만 마지막에 작은 고리가 없는 글자는?",
+          "subPrompt": "모양의 차이를 보고 고르세요.",
+          "choices": [
+            "る",
+            "ろ",
+            "ら",
+            "り"
+          ],
+          "correctIndex": 1,
+          "explanation": "ろ는 끝에 작은 고리가 없어요. る는 마지막을 작게 한 바퀴 돌아요."
+        }
+      ],
+      "comparisonCards": [
+        {
+          "glyphs": [
+            "る",
+            "ろ"
+          ],
+          "title": "아래쪽에 작은 고리가 있나요?",
+          "text": "る는 한 획의 마지막을 안쪽으로 말아 작은 고리를 만들어요. ろ는 고리 없이 끝나요."
+        }
+      ]
+    },
+    {
+      "id": "hira_wa",
+      "number": 10,
+      "title": "히라가나 わ · を · ん",
+      "script": "hiragana",
+      "summary": "모양 이야기로 기억하고, 소리·획순을 익힌 뒤 배운 글자로 미니 보스전에 도전해요.",
+      "isReady": true,
+      "characters": [
+        {
+          "id": "hira_wa_1",
+          "char": "わ",
+          "script": "hiragana",
+          "rowId": "hira_wa",
+          "romaji": "wa",
+          "koreanPronunciation": "와",
+          "mnemonic": "호롱이: 왼쪽 기둥을 지나 오른쪽으로 크게 돌아 아래까지 와. わ는 끝에 고리를 묶지 않아!",
+          "strokes": [
+            {
+              "hint": "1번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.36,
+                  0.19
+                ],
+                [
+                  0.34,
+                  0.38
+                ],
+                [
+                  0.32,
+                  0.61
+                ],
+                [
+                  0.33,
+                  0.8
+                ]
+              ]
+            },
+            {
+              "hint": "2번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.22,
+                  0.38
+                ],
+                [
+                  0.42,
+                  0.35
+                ],
+                [
+                  0.33,
+                  0.53
+                ],
+                [
+                  0.25,
+                  0.59
+                ],
+                [
+                  0.36,
+                  0.53
+                ],
+                [
+                  0.51,
+                  0.42
+                ],
+                [
+                  0.65,
+                  0.42
+                ],
+                [
+                  0.75,
+                  0.48
+                ],
+                [
+                  0.78,
+                  0.57
+                ],
+                [
+                  0.75,
+                  0.67
+                ],
+                [
+                  0.64,
+                  0.76
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "わに",
+              "reading": "わに (와니)",
+              "romaji": "wani",
+              "meaningKo": "악어"
+            },
+            {
+              "word": "かわ",
+              "reading": "かわ (카와)",
+              "romaji": "kawa",
+              "meaningKo": "강"
+            }
+          ]
+        },
+        {
+          "id": "hira_wa_2",
+          "char": "を",
+          "script": "hiragana",
+          "rowId": "hira_wa",
+          "romaji": "o",
+          "koreanPronunciation": "오",
+          "mnemonic": "호롱이: 가로 표지판부터 곧게 쓰고 두 획을 이어 꾸며. ‘무엇을’의 조사에 쓰며 보통 お와 같은 소리야.",
+          "strokes": [
+            {
+              "hint": "왼쪽에서 오른쪽으로 그어요",
+              "points": [
+                [
+                  0.2,
+                  0.34
+                ],
+                [
+                  0.67,
+                  0.31
+                ]
+              ]
+            },
+            {
+              "hint": "2번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.48,
+                  0.16
+                ],
+                [
+                  0.41,
+                  0.32
+                ],
+                [
+                  0.3,
+                  0.5
+                ],
+                [
+                  0.42,
+                  0.51
+                ],
+                [
+                  0.51,
+                  0.6
+                ],
+                [
+                  0.51,
+                  0.68
+                ]
+              ]
+            },
+            {
+              "hint": "3번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.76,
+                  0.45
+                ],
+                [
+                  0.66,
+                  0.5
+                ],
+                [
+                  0.53,
+                  0.57
+                ],
+                [
+                  0.42,
+                  0.63
+                ],
+                [
+                  0.38,
+                  0.69
+                ],
+                [
+                  0.4,
+                  0.75
+                ],
+                [
+                  0.49,
+                  0.79
+                ],
+                [
+                  0.61,
+                  0.79
+                ],
+                [
+                  0.73,
+                  0.78
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "えをかく",
+              "reading": "えをかく (에오 카쿠)",
+              "romaji": "e o kaku",
+              "meaningKo": "그림을 그리다"
+            }
+          ]
+        },
+        {
+          "id": "hira_wa_3",
+          "char": "ん",
+          "script": "hiragana",
+          "rowId": "hira_wa",
+          "romaji": "n",
+          "koreanPronunciation": "ㄴ(받침)",
+          "mnemonic": "호롱이: 내리막을 탔다가 낮은 파도를 넘어 끝을 위로 올려. 홀로 ‘느’가 아니라 앞 음절 뒤에서 한 박을 차지해.",
+          "strokes": [
+            {
+              "hint": "1번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.49,
+                  0.19
+                ],
+                [
+                  0.38,
+                  0.39
+                ],
+                [
+                  0.28,
+                  0.59
+                ],
+                [
+                  0.19,
+                  0.74
+                ],
+                [
+                  0.36,
+                  0.59
+                ],
+                [
+                  0.48,
+                  0.56
+                ],
+                [
+                  0.54,
+                  0.6
+                ],
+                [
+                  0.55,
+                  0.68
+                ],
+                [
+                  0.58,
+                  0.77
+                ],
+                [
+                  0.68,
+                  0.77
+                ],
+                [
+                  0.78,
+                  0.7
+                ],
+                [
+                  0.82,
+                  0.6
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "ほん",
+              "reading": "ほん (혼)",
+              "romaji": "hon",
+              "meaningKo": "책"
+            },
+            {
+              "word": "さん",
+              "reading": "さん (산)",
+              "romaji": "san",
+              "meaningKo": "셋"
+            },
+            {
+              "word": "せん",
+              "reading": "せん (센)",
+              "romaji": "sen",
+              "meaningKo": "선"
+            }
+          ]
+        }
+      ],
+      "reviewWords": [
+        {
+          "word": "わに",
+          "reading": "わに (와니)",
+          "romaji": "wani",
+          "meaningKo": "악어"
+        },
+        {
+          "word": "かわ",
+          "reading": "かわ (카와)",
+          "romaji": "kawa",
+          "meaningKo": "강"
+        },
+        {
+          "word": "えをかく",
+          "reading": "えをかく (에오 카쿠)",
+          "romaji": "e o kaku",
+          "meaningKo": "그림을 그리다"
+        },
+        {
+          "word": "ほん",
+          "reading": "ほん (혼)",
+          "romaji": "hon",
+          "meaningKo": "책"
+        },
+        {
+          "word": "さん",
+          "reading": "さん (산)",
+          "romaji": "san",
+          "meaningKo": "셋"
+        },
+        {
+          "word": "せん",
+          "reading": "せん (센)",
+          "romaji": "sen",
+          "meaningKo": "선"
+        }
+      ],
+      "questions": [
+        {
+          "id": "hira_pair_wa_re_ne",
+          "badge": "히라가나 · 쌍둥이 글자",
+          "prompt": "わ·れ·ね 중 오른쪽을 크게 둥글게 돌지만 끝에 작은 고리를 만들지 않는 글자는?",
+          "subPrompt": "모양의 차이를 보고 고르세요.",
+          "choices": [
+            "ね",
+            "わ",
+            "れ",
+            "ぬ"
+          ],
+          "correctIndex": 1,
+          "explanation": "わ는 오른쪽을 큰 곡선으로 마무리해요. れ는 열린 꼬리, ね는 작은 끝 고리가 특징이에요."
+        },
+        {
+          "id": "hira_pair_re_wa_ne",
+          "badge": "히라가나 · 쌍둥이 글자",
+          "prompt": "わ·れ·ね 중 오른쪽 끝이 가볍게 뻗어 올라가는 글자는?",
+          "subPrompt": "모양의 차이를 보고 고르세요.",
+          "choices": [
+            "わ",
+            "ね",
+            "ぬ",
+            "れ"
+          ],
+          "correctIndex": 3,
+          "explanation": "れ는 오른쪽으로 열린 꼬리, わ는 큰 곡선, ね는 작은 끝 고리가 특징이에요."
+        },
+        {
+          "id": "hira_pair_ne_wa_re",
+          "badge": "히라가나 · 쌍둥이 글자",
+          "prompt": "わ·れ·ね 중 왼쪽 세로 기둥에 더해 오른쪽 끝에 작은 고리까지 있는 글자는?",
+          "subPrompt": "모양의 차이를 보고 고르세요.",
+          "choices": [
+            "ね",
+            "れ",
+            "わ",
+            "の"
+          ],
+          "correctIndex": 0,
+          "explanation": "ね는 끝 고리가 있어요. わ는 큰 곡선으로 돌고, れ는 열린 꼬리로 끝나요."
+        }
+      ],
+      "comparisonCards": [
+        {
+          "glyphs": [
+            "わ",
+            "れ",
+            "ね"
+          ],
+          "title": "기둥은 같고 오른쪽 꼬리가 달라요",
+          "text": "わ는 오른쪽을 크게 둥글려 내려오고, れ는 마지막을 오른쪽 위로 가볍게 뻗어요. ね는 오른쪽 아래에 작은 고리를 만들어요."
+        }
+      ]
+    },
+    {
+      "id": "hira_dakuten",
+      "number": 11,
+      "title": "대표 탁음·반탁음 (が행 · ぱ행)",
+      "script": "hiragana",
+      "summary": "오른쪽 위 점 두 개(゛)나 작은 동그라미(゜)를 마지막에 더해요. 이번에는 が행과 ぱ행을 읽어요.",
+      "isReady": true,
+      "characters": [
+        {
+          "id": "hira_dakuten_1",
+          "char": "が",
+          "script": "hiragana",
+          "rowId": "hira_dakuten",
+          "romaji": "ga",
+          "koreanPronunciation": "가",
+          "mnemonic": "호롱이: か의 오른쪽 위에 작은 스위치 두 개를 켜면 k 계열이 g로 바뀌어. が, 가!",
+          "strokes": [
+            {
+              "hint": "가로로 가다 꺾어 아래로 내려 살짝 튕기기",
+              "points": [
+                [
+                  0.202,
+                  0.38
+                ],
+                [
+                  0.436,
+                  0.35
+                ],
+                [
+                  0.451,
+                  0.66
+                ],
+                [
+                  0.373,
+                  0.78
+                ],
+                [
+                  0.311,
+                  0.72
+                ]
+              ]
+            },
+            {
+              "hint": "위에서 왼쪽 아래로 비스듬히 내리기",
+              "points": [
+                [
+                  0.358,
+                  0.16
+                ],
+                [
+                  0.288,
+                  0.5
+                ],
+                [
+                  0.21,
+                  0.79
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽 바깥 짧은 점",
+              "points": [
+                [
+                  0.56,
+                  0.3
+                ],
+                [
+                  0.638,
+                  0.45
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽 위에 첫째 짧은 점을 찍어요",
+              "points": [
+                [
+                  0.72,
+                  0.18
+                ],
+                [
+                  0.76,
+                  0.26
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽 위에 둘째 짧은 점을 찍어요",
+              "points": [
+                [
+                  0.79,
+                  0.14
+                ],
+                [
+                  0.83,
+                  0.22
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "ねがい",
+              "reading": "ねがい (네가이)",
+              "romaji": "negai",
+              "meaningKo": "바람·소원"
+            },
+            {
+              "word": "がか",
+              "reading": "がか (가카)",
+              "romaji": "gaka",
+              "meaningKo": "화가"
+            }
+          ]
+        },
+        {
+          "id": "hira_dakuten_2",
+          "char": "ぎ",
+          "script": "hiragana",
+          "rowId": "hira_dakuten",
+          "romaji": "gi",
+          "koreanPronunciation": "기",
+          "mnemonic": "호롱이: き의 오른쪽 위에 작은 스위치 두 개를 켜면 k 계열이 g로 바뀌어. ぎ, 기!",
+          "strokes": [
+            {
+              "hint": "첫 번째 가로선",
+              "points": [
+                [
+                  0.233,
+                  0.29
+                ],
+                [
+                  0.591,
+                  0.25
+                ]
+              ]
+            },
+            {
+              "hint": "두 번째 가로선",
+              "points": [
+                [
+                  0.218,
+                  0.47
+                ],
+                [
+                  0.607,
+                  0.42
+                ]
+              ]
+            },
+            {
+              "hint": "가운데를 비스듬히 가로지르는 세로선",
+              "points": [
+                [
+                  0.366,
+                  0.15
+                ],
+                [
+                  0.459,
+                  0.44
+                ],
+                [
+                  0.521,
+                  0.62
+                ]
+              ]
+            },
+            {
+              "hint": "아래쪽 부드러운 곡선",
+              "points": [
+                [
+                  0.257,
+                  0.68
+                ],
+                [
+                  0.342,
+                  0.81
+                ],
+                [
+                  0.544,
+                  0.81
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽 위에 첫째 짧은 점을 찍어요",
+              "points": [
+                [
+                  0.72,
+                  0.18
+                ],
+                [
+                  0.76,
+                  0.26
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽 위에 둘째 짧은 점을 찍어요",
+              "points": [
+                [
+                  0.79,
+                  0.14
+                ],
+                [
+                  0.83,
+                  0.22
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "ぎん",
+              "reading": "ぎん (긴)",
+              "romaji": "gin",
+              "meaningKo": "은(금속)"
+            },
+            {
+              "word": "かぎ",
+              "reading": "かぎ (카기)",
+              "romaji": "kagi",
+              "meaningKo": "열쇠"
+            }
+          ]
+        },
+        {
+          "id": "hira_dakuten_3",
+          "char": "ぐ",
+          "script": "hiragana",
+          "rowId": "hira_dakuten",
+          "romaji": "gu",
+          "koreanPronunciation": "구",
+          "mnemonic": "호롱이: く의 오른쪽 위에 작은 스위치 두 개를 켜면 k 계열이 g로 바뀌어. ぐ, 구!",
+          "strokes": [
+            {
+              "hint": "오른쪽 위에서 왼쪽 가운데로 내려갔다 오른쪽 아래로 꺾기",
+              "points": [
+                [
+                  0.513,
+                  0.16
+                ],
+                [
+                  0.296,
+                  0.49
+                ],
+                [
+                  0.529,
+                  0.84
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽 위에 첫째 짧은 점을 찍어요",
+              "points": [
+                [
+                  0.72,
+                  0.18
+                ],
+                [
+                  0.76,
+                  0.26
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽 위에 둘째 짧은 점을 찍어요",
+              "points": [
+                [
+                  0.79,
+                  0.14
+                ],
+                [
+                  0.83,
+                  0.22
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "ぐんて",
+              "reading": "ぐんて (군테)",
+              "romaji": "gunte",
+              "meaningKo": "작업용 장갑"
+            },
+            {
+              "word": "かぐ",
+              "reading": "かぐ (카구)",
+              "romaji": "kagu",
+              "meaningKo": "가구"
+            }
+          ]
+        },
+        {
+          "id": "hira_dakuten_4",
+          "char": "げ",
+          "script": "hiragana",
+          "rowId": "hira_dakuten",
+          "romaji": "ge",
+          "koreanPronunciation": "게",
+          "mnemonic": "호롱이: け의 오른쪽 위에 작은 스위치 두 개를 켜면 k 계열이 g로 바뀌어. げ, 게!",
+          "strokes": [
+            {
+              "hint": "왼쪽 세로선을 내려 끝을 살짝 튕기기",
+              "points": [
+                [
+                  0.241,
+                  0.2
+                ],
+                [
+                  0.218,
+                  0.54
+                ],
+                [
+                  0.249,
+                  0.78
+                ],
+                [
+                  0.311,
+                  0.7
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽 가로선",
+              "points": [
+                [
+                  0.397,
+                  0.36
+                ],
+                [
+                  0.638,
+                  0.33
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽 세로선을 내려 왼쪽 아래로 휘기",
+              "points": [
+                [
+                  0.529,
+                  0.18
+                ],
+                [
+                  0.529,
+                  0.58
+                ],
+                [
+                  0.436,
+                  0.82
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽 위에 첫째 짧은 점을 찍어요",
+              "points": [
+                [
+                  0.72,
+                  0.18
+                ],
+                [
+                  0.76,
+                  0.26
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽 위에 둘째 짧은 점을 찍어요",
+              "points": [
+                [
+                  0.79,
+                  0.14
+                ],
+                [
+                  0.83,
+                  0.22
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "げんき",
+              "reading": "げんき (겐키)",
+              "romaji": "genki",
+              "meaningKo": "기운·건강"
+            },
+            {
+              "word": "ひげ",
+              "reading": "ひげ (히게)",
+              "romaji": "hige",
+              "meaningKo": "수염"
+            }
+          ]
+        },
+        {
+          "id": "hira_dakuten_5",
+          "char": "ご",
+          "script": "hiragana",
+          "rowId": "hira_dakuten",
+          "romaji": "go",
+          "koreanPronunciation": "고",
+          "mnemonic": "호롱이: こ의 오른쪽 위에 작은 스위치 두 개를 켜면 k 계열이 g로 바뀌어. ご, 고!",
+          "strokes": [
+            {
+              "hint": "위쪽 가로 곡선(끝을 살짝 안쪽으로)",
+              "points": [
+                [
+                  0.264,
+                  0.26
+                ],
+                [
+                  0.544,
+                  0.26
+                ],
+                [
+                  0.49,
+                  0.35
+                ]
+              ]
+            },
+            {
+              "hint": "아래쪽 부드러운 가로 곡선",
+              "points": [
+                [
+                  0.233,
+                  0.65
+                ],
+                [
+                  0.358,
+                  0.78
+                ],
+                [
+                  0.607,
+                  0.76
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽 위에 첫째 짧은 점을 찍어요",
+              "points": [
+                [
+                  0.72,
+                  0.18
+                ],
+                [
+                  0.76,
+                  0.26
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽 위에 둘째 짧은 점을 찍어요",
+              "points": [
+                [
+                  0.79,
+                  0.14
+                ],
+                [
+                  0.83,
+                  0.22
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "ごま",
+              "reading": "ごま (고마)",
+              "romaji": "goma",
+              "meaningKo": "참깨"
+            },
+            {
+              "word": "りんご",
+              "reading": "りんご (링고)",
+              "romaji": "ringo",
+              "meaningKo": "사과"
+            }
+          ]
+        },
+        {
+          "id": "hira_dakuten_6",
+          "char": "ぱ",
+          "script": "hiragana",
+          "rowId": "hira_dakuten",
+          "romaji": "pa",
+          "koreanPronunciation": "파",
+          "mnemonic": "호롱이: は의 오른쪽 위에 비눗방울을 톡 붙이면 h 계열이 p로 바뀌어. ぱ, 파!",
+          "strokes": [
+            {
+              "hint": "1번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.282,
+                  0.21
+                ],
+                [
+                  0.247,
+                  0.38
+                ],
+                [
+                  0.22,
+                  0.6
+                ],
+                [
+                  0.229,
+                  0.76
+                ],
+                [
+                  0.273,
+                  0.69
+                ]
+              ]
+            },
+            {
+              "hint": "왼쪽에서 오른쪽으로 그어요",
+              "points": [
+                [
+                  0.433,
+                  0.37
+                ],
+                [
+                  0.7,
+                  0.4
+                ]
+              ]
+            },
+            {
+              "hint": "3번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.567,
+                  0.18
+                ],
+                [
+                  0.567,
+                  0.43
+                ],
+                [
+                  0.576,
+                  0.66
+                ],
+                [
+                  0.549,
+                  0.75
+                ],
+                [
+                  0.496,
+                  0.78
+                ],
+                [
+                  0.442,
+                  0.76
+                ],
+                [
+                  0.424,
+                  0.71
+                ],
+                [
+                  0.451,
+                  0.7
+                ],
+                [
+                  0.522,
+                  0.7
+                ],
+                [
+                  0.611,
+                  0.68
+                ],
+                [
+                  0.7,
+                  0.75
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽 위에 작은 동그라미를 그려요",
+              "points": [
+                [
+                  0.805,
+                  0.15
+                ],
+                [
+                  0.765,
+                  0.17
+                ],
+                [
+                  0.75,
+                  0.21
+                ],
+                [
+                  0.77,
+                  0.25
+                ],
+                [
+                  0.81,
+                  0.26
+                ],
+                [
+                  0.85,
+                  0.24
+                ],
+                [
+                  0.86,
+                  0.2
+                ],
+                [
+                  0.84,
+                  0.16
+                ],
+                [
+                  0.805,
+                  0.15
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "ぱん",
+              "reading": "ぱん (판)",
+              "romaji": "pan",
+              "meaningKo": "빵 (보통 パン으로 표기)"
+            }
+          ]
+        },
+        {
+          "id": "hira_dakuten_7",
+          "char": "ぴ",
+          "script": "hiragana",
+          "rowId": "hira_dakuten",
+          "romaji": "pi",
+          "koreanPronunciation": "피",
+          "mnemonic": "호롱이: ひ의 오른쪽 위에 비눗방울을 톡 붙이면 h 계열이 p로 바뀌어. ぴ, 피!",
+          "strokes": [
+            {
+              "hint": "1번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.175,
+                  0.4
+                ],
+                [
+                  0.315,
+                  0.4
+                ],
+                [
+                  0.394,
+                  0.35
+                ],
+                [
+                  0.297,
+                  0.48
+                ],
+                [
+                  0.271,
+                  0.59
+                ],
+                [
+                  0.263,
+                  0.69
+                ],
+                [
+                  0.315,
+                  0.77
+                ],
+                [
+                  0.411,
+                  0.79
+                ],
+                [
+                  0.542,
+                  0.75
+                ],
+                [
+                  0.604,
+                  0.7
+                ],
+                [
+                  0.621,
+                  0.61
+                ],
+                [
+                  0.586,
+                  0.48
+                ],
+                [
+                  0.525,
+                  0.37
+                ],
+                [
+                  0.613,
+                  0.61
+                ],
+                [
+                  0.7,
+                  0.66
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽 위에 작은 동그라미를 그려요",
+              "points": [
+                [
+                  0.805,
+                  0.15
+                ],
+                [
+                  0.765,
+                  0.17
+                ],
+                [
+                  0.75,
+                  0.21
+                ],
+                [
+                  0.77,
+                  0.25
+                ],
+                [
+                  0.81,
+                  0.26
+                ],
+                [
+                  0.85,
+                  0.24
+                ],
+                [
+                  0.86,
+                  0.2
+                ],
+                [
+                  0.84,
+                  0.16
+                ],
+                [
+                  0.805,
+                  0.15
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "ぴかぴか",
+              "reading": "ぴかぴか (피카피카)",
+              "romaji": "pikapika",
+              "meaningKo": "반짝반짝"
+            }
+          ]
+        },
+        {
+          "id": "hira_dakuten_8",
+          "char": "ぷ",
+          "script": "hiragana",
+          "rowId": "hira_dakuten",
+          "romaji": "pu",
+          "koreanPronunciation": "푸",
+          "mnemonic": "호롱이: ふ의 오른쪽 위에 비눗방울을 톡 붙이면 h 계열이 p로 바뀌어. ぷ, 푸!",
+          "strokes": [
+            {
+              "hint": "1번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.387,
+                  0.2
+                ],
+                [
+                  0.461,
+                  0.25
+                ],
+                [
+                  0.527,
+                  0.29
+                ]
+              ]
+            },
+            {
+              "hint": "2번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.461,
+                  0.38
+                ],
+                [
+                  0.404,
+                  0.51
+                ],
+                [
+                  0.478,
+                  0.61
+                ],
+                [
+                  0.535,
+                  0.68
+                ],
+                [
+                  0.511,
+                  0.69
+                ],
+                [
+                  0.436,
+                  0.72
+                ],
+                [
+                  0.371,
+                  0.7
+                ]
+              ]
+            },
+            {
+              "hint": "3번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.288,
+                  0.58
+                ],
+                [
+                  0.222,
+                  0.67
+                ],
+                [
+                  0.156,
+                  0.68
+                ]
+              ]
+            },
+            {
+              "hint": "4번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.601,
+                  0.61
+                ],
+                [
+                  0.659,
+                  0.59
+                ],
+                [
+                  0.7,
+                  0.69
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽 위에 작은 동그라미를 그려요",
+              "points": [
+                [
+                  0.805,
+                  0.15
+                ],
+                [
+                  0.765,
+                  0.17
+                ],
+                [
+                  0.75,
+                  0.21
+                ],
+                [
+                  0.77,
+                  0.25
+                ],
+                [
+                  0.81,
+                  0.26
+                ],
+                [
+                  0.85,
+                  0.24
+                ],
+                [
+                  0.86,
+                  0.2
+                ],
+                [
+                  0.84,
+                  0.16
+                ],
+                [
+                  0.805,
+                  0.15
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "ぷりん",
+              "reading": "ぷりん (푸린)",
+              "romaji": "purin",
+              "meaningKo": "푸딩 (보통 プリン으로 표기)"
+            }
+          ]
+        },
+        {
+          "id": "hira_dakuten_9",
+          "char": "ぺ",
+          "script": "hiragana",
+          "rowId": "hira_dakuten",
+          "romaji": "pe",
+          "koreanPronunciation": "페",
+          "mnemonic": "호롱이: へ의 오른쪽 위에 비눗방울을 톡 붙이면 h 계열이 p로 바뀌어. ぺ, 페!",
+          "strokes": [
+            {
+              "hint": "1번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.183,
+                  0.55
+                ],
+                [
+                  0.338,
+                  0.5
+                ],
+                [
+                  0.416,
+                  0.41
+                ],
+                [
+                  0.485,
+                  0.4
+                ],
+                [
+                  0.554,
+                  0.6
+                ],
+                [
+                  0.7,
+                  0.69
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽 위에 작은 동그라미를 그려요",
+              "points": [
+                [
+                  0.805,
+                  0.15
+                ],
+                [
+                  0.765,
+                  0.17
+                ],
+                [
+                  0.75,
+                  0.21
+                ],
+                [
+                  0.77,
+                  0.25
+                ],
+                [
+                  0.81,
+                  0.26
+                ],
+                [
+                  0.85,
+                  0.24
+                ],
+                [
+                  0.86,
+                  0.2
+                ],
+                [
+                  0.84,
+                  0.16
+                ],
+                [
+                  0.805,
+                  0.15
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "ぺん",
+              "reading": "ぺん (펜)",
+              "romaji": "pen",
+              "meaningKo": "펜 (보통 ペン으로 표기)"
+            }
+          ]
+        },
+        {
+          "id": "hira_dakuten_10",
+          "char": "ぽ",
+          "script": "hiragana",
+          "rowId": "hira_dakuten",
+          "romaji": "po",
+          "koreanPronunciation": "포",
+          "mnemonic": "호롱이: ほ의 오른쪽 위에 비눗방울을 톡 붙이면 h 계열이 p로 바뀌어. ぽ, 포!",
+          "strokes": [
+            {
+              "hint": "1번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.269,
+                  0.2
+                ],
+                [
+                  0.243,
+                  0.38
+                ],
+                [
+                  0.226,
+                  0.59
+                ],
+                [
+                  0.226,
+                  0.76
+                ],
+                [
+                  0.269,
+                  0.68
+                ]
+              ]
+            },
+            {
+              "hint": "왼쪽에서 오른쪽으로 그어요",
+              "points": [
+                [
+                  0.424,
+                  0.19
+                ],
+                [
+                  0.666,
+                  0.21
+                ]
+              ]
+            },
+            {
+              "hint": "왼쪽에서 오른쪽으로 그어요",
+              "points": [
+                [
+                  0.424,
+                  0.38
+                ],
+                [
+                  0.674,
+                  0.38
+                ]
+              ]
+            },
+            {
+              "hint": "4번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.536,
+                  0.2
+                ],
+                [
+                  0.536,
+                  0.39
+                ],
+                [
+                  0.536,
+                  0.65
+                ],
+                [
+                  0.51,
+                  0.75
+                ],
+                [
+                  0.467,
+                  0.78
+                ],
+                [
+                  0.424,
+                  0.76
+                ],
+                [
+                  0.407,
+                  0.72
+                ],
+                [
+                  0.442,
+                  0.7
+                ],
+                [
+                  0.528,
+                  0.69
+                ],
+                [
+                  0.605,
+                  0.69
+                ],
+                [
+                  0.7,
+                  0.77
+                ]
+              ]
+            },
+            {
+              "hint": "오른쪽 위에 작은 동그라미를 그려요",
+              "points": [
+                [
+                  0.805,
+                  0.15
+                ],
+                [
+                  0.765,
+                  0.17
+                ],
+                [
+                  0.75,
+                  0.21
+                ],
+                [
+                  0.77,
+                  0.25
+                ],
+                [
+                  0.81,
+                  0.26
+                ],
+                [
+                  0.85,
+                  0.24
+                ],
+                [
+                  0.86,
+                  0.2
+                ],
+                [
+                  0.84,
+                  0.16
+                ],
+                [
+                  0.805,
+                  0.15
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "ぽすと",
+              "reading": "ぽすと (포스토)",
+              "romaji": "posuto",
+              "meaningKo": "우체통 (보통 ポスト로 표기)"
+            }
+          ]
+        }
+      ],
+      "reviewWords": [
+        {
+          "word": "ねがい",
+          "reading": "ねがい (네가이)",
+          "romaji": "negai",
+          "meaningKo": "바람·소원"
+        },
+        {
+          "word": "がか",
+          "reading": "がか (가카)",
+          "romaji": "gaka",
+          "meaningKo": "화가"
+        },
+        {
+          "word": "ぎん",
+          "reading": "ぎん (긴)",
+          "romaji": "gin",
+          "meaningKo": "은(금속)"
+        },
+        {
+          "word": "かぎ",
+          "reading": "かぎ (카기)",
+          "romaji": "kagi",
+          "meaningKo": "열쇠"
+        },
+        {
+          "word": "ぐんて",
+          "reading": "ぐんて (군테)",
+          "romaji": "gunte",
+          "meaningKo": "작업용 장갑"
+        },
+        {
+          "word": "かぐ",
+          "reading": "かぐ (카구)",
+          "romaji": "kagu",
+          "meaningKo": "가구"
+        },
+        {
+          "word": "げんき",
+          "reading": "げんき (겐키)",
+          "romaji": "genki",
+          "meaningKo": "기운·건강"
+        },
+        {
+          "word": "ひげ",
+          "reading": "ひげ (히게)",
+          "romaji": "hige",
+          "meaningKo": "수염"
+        },
+        {
+          "word": "ごま",
+          "reading": "ごま (고마)",
+          "romaji": "goma",
+          "meaningKo": "참깨"
+        },
+        {
+          "word": "りんご",
+          "reading": "りんご (링고)",
+          "romaji": "ringo",
+          "meaningKo": "사과"
+        },
+        {
+          "word": "ぱん",
+          "reading": "ぱん (판)",
+          "romaji": "pan",
+          "meaningKo": "빵 (보통 パン으로 표기)"
+        },
+        {
+          "word": "ぴかぴか",
+          "reading": "ぴかぴか (피카피카)",
+          "romaji": "pikapika",
+          "meaningKo": "반짝반짝"
+        },
+        {
+          "word": "ぷりん",
+          "reading": "ぷりん (푸린)",
+          "romaji": "purin",
+          "meaningKo": "푸딩 (보통 プリン으로 표기)"
+        },
+        {
+          "word": "ぺん",
+          "reading": "ぺん (펜)",
+          "romaji": "pen",
+          "meaningKo": "펜 (보통 ペン으로 표기)"
+        },
+        {
+          "word": "ぽすと",
+          "reading": "ぽすと (포스토)",
+          "romaji": "posuto",
+          "meaningKo": "우체통 (보통 ポスト로 표기)"
+        }
+      ]
+    },
+    {
+      "id": "hira_yoon",
+      "number": 12,
+      "title": "대표 요음 (きゃ · きゅ · きょ · しゃ · しゅ · しょ)",
+      "script": "hiragana",
+      "summary": "작은 ゃ·ゅ·ょ를 글자 오른쪽 아래에 붙여 한 박으로 읽어요. 큰 や·ゆ·よ와 크기를 비교해요.",
+      "isReady": true,
+      "characters": [
+        {
+          "id": "hira_yoon_1",
+          "char": "きゃ",
+          "script": "hiragana",
+          "rowId": "hira_yoon",
+          "romaji": "kya",
+          "koreanPronunciation": "캬",
+          "mnemonic": "호롱이: き가 앞자리에 앉고 작은 ゃ가 뒤에 꼭 붙었어. き와 や를 따로 읽지 말고 한 박으로 '캬'!",
+          "strokes": [
+            {
+              "hint": "첫 번째 가로선",
+              "points": [
+                [
+                  0.2,
+                  0.29
+                ],
+                [
+                  0.449,
+                  0.25
+                ]
+              ]
+            },
+            {
+              "hint": "두 번째 가로선",
+              "points": [
+                [
+                  0.19,
+                  0.47
+                ],
+                [
+                  0.46,
+                  0.42
+                ]
+              ]
+            },
+            {
+              "hint": "가운데를 비스듬히 가로지르는 세로선",
+              "points": [
+                [
+                  0.292,
+                  0.15
+                ],
+                [
+                  0.357,
+                  0.44
+                ],
+                [
+                  0.4,
+                  0.62
+                ]
+              ]
+            },
+            {
+              "hint": "아래쪽 부드러운 곡선",
+              "points": [
+                [
+                  0.217,
+                  0.68
+                ],
+                [
+                  0.276,
+                  0.81
+                ],
+                [
+                  0.416,
+                  0.81
+                ]
+              ]
+            },
+            {
+              "hint": "작은 や의 1번째 획",
+              "points": [
+                [
+                  0.619,
+                  0.655
+                ],
+                [
+                  0.698,
+                  0.67
+                ],
+                [
+                  0.752,
+                  0.63
+                ],
+                [
+                  0.792,
+                  0.625
+                ],
+                [
+                  0.817,
+                  0.655
+                ],
+                [
+                  0.828,
+                  0.69
+                ],
+                [
+                  0.81,
+                  0.705
+                ],
+                [
+                  0.788,
+                  0.725
+                ]
+              ]
+            },
+            {
+              "hint": "작은 や의 2번째 획",
+              "points": [
+                [
+                  0.738,
+                  0.555
+                ],
+                [
+                  0.742,
+                  0.615
+                ]
+              ]
+            },
+            {
+              "hint": "작은 や의 3번째 획",
+              "points": [
+                [
+                  0.659,
+                  0.555
+                ],
+                [
+                  0.68,
+                  0.69
+                ],
+                [
+                  0.713,
+                  0.77
+                ],
+                [
+                  0.742,
+                  0.855
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "きゃく",
+              "reading": "きゃく (캬쿠)",
+              "romaji": "kyaku",
+              "meaningKo": "손님"
+            }
+          ]
+        },
+        {
+          "id": "hira_yoon_2",
+          "char": "きゅ",
+          "script": "hiragana",
+          "rowId": "hira_yoon",
+          "romaji": "kyu",
+          "koreanPronunciation": "큐",
+          "mnemonic": "호롱이: き가 앞자리에 앉고 작은 ゅ가 뒤에 꼭 붙었어. き와 ゆ를 따로 읽지 말고 한 박으로 '큐'!",
+          "strokes": [
+            {
+              "hint": "첫 번째 가로선",
+              "points": [
+                [
+                  0.2,
+                  0.29
+                ],
+                [
+                  0.449,
+                  0.25
+                ]
+              ]
+            },
+            {
+              "hint": "두 번째 가로선",
+              "points": [
+                [
+                  0.19,
+                  0.47
+                ],
+                [
+                  0.46,
+                  0.42
+                ]
+              ]
+            },
+            {
+              "hint": "가운데를 비스듬히 가로지르는 세로선",
+              "points": [
+                [
+                  0.292,
+                  0.15
+                ],
+                [
+                  0.357,
+                  0.44
+                ],
+                [
+                  0.4,
+                  0.62
+                ]
+              ]
+            },
+            {
+              "hint": "아래쪽 부드러운 곡선",
+              "points": [
+                [
+                  0.217,
+                  0.68
+                ],
+                [
+                  0.276,
+                  0.81
+                ],
+                [
+                  0.416,
+                  0.81
+                ]
+              ]
+            },
+            {
+              "hint": "작은 ゆ의 1번째 획",
+              "points": [
+                [
+                  0.626,
+                  0.555
+                ],
+                [
+                  0.619,
+                  0.655
+                ],
+                [
+                  0.623,
+                  0.745
+                ],
+                [
+                  0.659,
+                  0.695
+                ],
+                [
+                  0.709,
+                  0.66
+                ],
+                [
+                  0.763,
+                  0.66
+                ],
+                [
+                  0.803,
+                  0.645
+                ],
+                [
+                  0.832,
+                  0.715
+                ],
+                [
+                  0.828,
+                  0.755
+                ],
+                [
+                  0.803,
+                  0.79
+                ],
+                [
+                  0.767,
+                  0.795
+                ],
+                [
+                  0.724,
+                  0.755
+                ]
+              ]
+            },
+            {
+              "hint": "작은 ゆ의 2번째 획",
+              "points": [
+                [
+                  0.738,
+                  0.54
+                ],
+                [
+                  0.749,
+                  0.795
+                ],
+                [
+                  0.734,
+                  0.83
+                ],
+                [
+                  0.702,
+                  0.855
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "きゅう",
+              "reading": "きゅう (큐우)",
+              "romaji": "kyuu",
+              "meaningKo": "아홉"
+            }
+          ]
+        },
+        {
+          "id": "hira_yoon_3",
+          "char": "きょ",
+          "script": "hiragana",
+          "rowId": "hira_yoon",
+          "romaji": "kyo",
+          "koreanPronunciation": "쿄",
+          "mnemonic": "호롱이: き가 앞자리에 앉고 작은 ょ가 뒤에 꼭 붙었어. き와 よ를 따로 읽지 말고 한 박으로 '쿄'!",
+          "strokes": [
+            {
+              "hint": "첫 번째 가로선",
+              "points": [
+                [
+                  0.2,
+                  0.29
+                ],
+                [
+                  0.449,
+                  0.25
+                ]
+              ]
+            },
+            {
+              "hint": "두 번째 가로선",
+              "points": [
+                [
+                  0.19,
+                  0.47
+                ],
+                [
+                  0.46,
+                  0.42
+                ]
+              ]
+            },
+            {
+              "hint": "가운데를 비스듬히 가로지르는 세로선",
+              "points": [
+                [
+                  0.292,
+                  0.15
+                ],
+                [
+                  0.357,
+                  0.44
+                ],
+                [
+                  0.4,
+                  0.62
+                ]
+              ]
+            },
+            {
+              "hint": "아래쪽 부드러운 곡선",
+              "points": [
+                [
+                  0.217,
+                  0.68
+                ],
+                [
+                  0.276,
+                  0.81
+                ],
+                [
+                  0.416,
+                  0.81
+                ]
+              ]
+            },
+            {
+              "hint": "작은 よ의 1번째 획",
+              "points": [
+                [
+                  0.727,
+                  0.66
+                ],
+                [
+                  0.796,
+                  0.66
+                ]
+              ]
+            },
+            {
+              "hint": "작은 よ의 2번째 획",
+              "points": [
+                [
+                  0.724,
+                  0.55
+                ],
+                [
+                  0.724,
+                  0.675
+                ],
+                [
+                  0.727,
+                  0.795
+                ],
+                [
+                  0.709,
+                  0.845
+                ],
+                [
+                  0.68,
+                  0.85
+                ],
+                [
+                  0.655,
+                  0.83
+                ],
+                [
+                  0.652,
+                  0.81
+                ],
+                [
+                  0.677,
+                  0.8
+                ],
+                [
+                  0.713,
+                  0.805
+                ],
+                [
+                  0.756,
+                  0.805
+                ],
+                [
+                  0.806,
+                  0.845
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "きょう",
+              "reading": "きょう (쿄오)",
+              "romaji": "kyou",
+              "meaningKo": "오늘"
+            }
+          ]
+        },
+        {
+          "id": "hira_yoon_4",
+          "char": "しゃ",
+          "script": "hiragana",
+          "rowId": "hira_yoon",
+          "romaji": "sha",
+          "koreanPronunciation": "샤",
+          "mnemonic": "호롱이: し가 앞자리에 앉고 작은 ゃ가 뒤에 꼭 붙었어. し와 や를 따로 읽지 말고 한 박으로 '샤'!",
+          "strokes": [
+            {
+              "hint": "1번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.238,
+                  0.18
+                ],
+                [
+                  0.222,
+                  0.37
+                ],
+                [
+                  0.211,
+                  0.49
+                ],
+                [
+                  0.211,
+                  0.59
+                ],
+                [
+                  0.227,
+                  0.7
+                ],
+                [
+                  0.265,
+                  0.77
+                ],
+                [
+                  0.33,
+                  0.79
+                ],
+                [
+                  0.406,
+                  0.75
+                ],
+                [
+                  0.476,
+                  0.65
+                ]
+              ]
+            },
+            {
+              "hint": "작은 や의 1번째 획",
+              "points": [
+                [
+                  0.619,
+                  0.655
+                ],
+                [
+                  0.698,
+                  0.67
+                ],
+                [
+                  0.752,
+                  0.63
+                ],
+                [
+                  0.792,
+                  0.625
+                ],
+                [
+                  0.817,
+                  0.655
+                ],
+                [
+                  0.828,
+                  0.69
+                ],
+                [
+                  0.81,
+                  0.705
+                ],
+                [
+                  0.788,
+                  0.725
+                ]
+              ]
+            },
+            {
+              "hint": "작은 や의 2번째 획",
+              "points": [
+                [
+                  0.738,
+                  0.555
+                ],
+                [
+                  0.742,
+                  0.615
+                ]
+              ]
+            },
+            {
+              "hint": "작은 や의 3번째 획",
+              "points": [
+                [
+                  0.659,
+                  0.555
+                ],
+                [
+                  0.68,
+                  0.69
+                ],
+                [
+                  0.713,
+                  0.77
+                ],
+                [
+                  0.742,
+                  0.855
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "しゃしん",
+              "reading": "しゃしん (샤신)",
+              "romaji": "shashin",
+              "meaningKo": "사진"
+            }
+          ]
+        },
+        {
+          "id": "hira_yoon_5",
+          "char": "しゅ",
+          "script": "hiragana",
+          "rowId": "hira_yoon",
+          "romaji": "shu",
+          "koreanPronunciation": "슈",
+          "mnemonic": "호롱이: し가 앞자리에 앉고 작은 ゅ가 뒤에 꼭 붙었어. し와 ゆ를 따로 읽지 말고 한 박으로 '슈'!",
+          "strokes": [
+            {
+              "hint": "1번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.238,
+                  0.18
+                ],
+                [
+                  0.222,
+                  0.37
+                ],
+                [
+                  0.211,
+                  0.49
+                ],
+                [
+                  0.211,
+                  0.59
+                ],
+                [
+                  0.227,
+                  0.7
+                ],
+                [
+                  0.265,
+                  0.77
+                ],
+                [
+                  0.33,
+                  0.79
+                ],
+                [
+                  0.406,
+                  0.75
+                ],
+                [
+                  0.476,
+                  0.65
+                ]
+              ]
+            },
+            {
+              "hint": "작은 ゆ의 1번째 획",
+              "points": [
+                [
+                  0.626,
+                  0.555
+                ],
+                [
+                  0.619,
+                  0.655
+                ],
+                [
+                  0.623,
+                  0.745
+                ],
+                [
+                  0.659,
+                  0.695
+                ],
+                [
+                  0.709,
+                  0.66
+                ],
+                [
+                  0.763,
+                  0.66
+                ],
+                [
+                  0.803,
+                  0.645
+                ],
+                [
+                  0.832,
+                  0.715
+                ],
+                [
+                  0.828,
+                  0.755
+                ],
+                [
+                  0.803,
+                  0.79
+                ],
+                [
+                  0.767,
+                  0.795
+                ],
+                [
+                  0.724,
+                  0.755
+                ]
+              ]
+            },
+            {
+              "hint": "작은 ゆ의 2번째 획",
+              "points": [
+                [
+                  0.738,
+                  0.54
+                ],
+                [
+                  0.749,
+                  0.795
+                ],
+                [
+                  0.734,
+                  0.83
+                ],
+                [
+                  0.702,
+                  0.855
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "しゅみ",
+              "reading": "しゅみ (슈미)",
+              "romaji": "shumi",
+              "meaningKo": "취미"
+            }
+          ]
+        },
+        {
+          "id": "hira_yoon_6",
+          "char": "しょ",
+          "script": "hiragana",
+          "rowId": "hira_yoon",
+          "romaji": "sho",
+          "koreanPronunciation": "쇼",
+          "mnemonic": "호롱이: し가 앞자리에 앉고 작은 ょ가 뒤에 꼭 붙었어. し와 よ를 따로 읽지 말고 한 박으로 '쇼'!",
+          "strokes": [
+            {
+              "hint": "1번 점에서 시작해 화살표 끝까지 이어 써요",
+              "points": [
+                [
+                  0.238,
+                  0.18
+                ],
+                [
+                  0.222,
+                  0.37
+                ],
+                [
+                  0.211,
+                  0.49
+                ],
+                [
+                  0.211,
+                  0.59
+                ],
+                [
+                  0.227,
+                  0.7
+                ],
+                [
+                  0.265,
+                  0.77
+                ],
+                [
+                  0.33,
+                  0.79
+                ],
+                [
+                  0.406,
+                  0.75
+                ],
+                [
+                  0.476,
+                  0.65
+                ]
+              ]
+            },
+            {
+              "hint": "작은 よ의 1번째 획",
+              "points": [
+                [
+                  0.727,
+                  0.66
+                ],
+                [
+                  0.796,
+                  0.66
+                ]
+              ]
+            },
+            {
+              "hint": "작은 よ의 2번째 획",
+              "points": [
+                [
+                  0.724,
+                  0.55
+                ],
+                [
+                  0.724,
+                  0.675
+                ],
+                [
+                  0.727,
+                  0.795
+                ],
+                [
+                  0.709,
+                  0.845
+                ],
+                [
+                  0.68,
+                  0.85
+                ],
+                [
+                  0.655,
+                  0.83
+                ],
+                [
+                  0.652,
+                  0.81
+                ],
+                [
+                  0.677,
+                  0.8
+                ],
+                [
+                  0.713,
+                  0.805
+                ],
+                [
+                  0.756,
+                  0.805
+                ],
+                [
+                  0.806,
+                  0.845
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "word": "しょく",
+              "reading": "しょく (쇼쿠)",
+              "romaji": "shoku",
+              "meaningKo": "식사·음식"
+            }
+          ]
+        }
+      ],
+      "reviewWords": [
+        {
+          "word": "きゃく",
+          "reading": "きゃく (캬쿠)",
+          "romaji": "kyaku",
+          "meaningKo": "손님"
+        },
+        {
+          "word": "きゅう",
+          "reading": "きゅう (큐우)",
+          "romaji": "kyuu",
+          "meaningKo": "아홉"
+        },
+        {
+          "word": "きょう",
+          "reading": "きょう (쿄오)",
+          "romaji": "kyou",
+          "meaningKo": "오늘"
+        },
+        {
+          "word": "しゃしん",
+          "reading": "しゃしん (샤신)",
+          "romaji": "shashin",
+          "meaningKo": "사진"
+        },
+        {
+          "word": "しゅみ",
+          "reading": "しゅみ (슈미)",
+          "romaji": "shumi",
+          "meaningKo": "취미"
+        },
+        {
+          "word": "しょく",
+          "reading": "しょく (쇼쿠)",
+          "romaji": "shoku",
+          "meaningKo": "식사·음식"
+        }
+      ]
+    }
+  ]
+}

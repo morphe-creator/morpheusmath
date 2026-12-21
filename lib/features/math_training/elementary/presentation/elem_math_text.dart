@@ -243,6 +243,37 @@ Text elemMathText(
   );
 }
 
+/// [elemMathText] 에 대사 강조 「**핵심어**」 를 더한 판. 강조가 없으면 [elemMathText] 와 똑같다.
+/// 강조 조각은 [emphasisStyle] 을 덧입고, 별표는 화면 · 읽기 이름에서 모두 빠진다.
+Text elemEmphasisText(
+  String s, {
+  Key? key,
+  TextStyle? style,
+  required TextStyle emphasisStyle,
+}) {
+  if (!elemHasEmphasis(s)) return elemMathText(s, key: key, style: style);
+  // 구간함수 위젯과 섞이면 강조 없이 그린다(사회 · 과학 대사에서는 쓰지 않는 꼴).
+  if (s.contains('cases{')) return elemMathText(elemStripEmphasis(s), key: key, style: style);
+  s = _normSlash(s);
+  Widget inline(Widget child) => style == null ? child : DefaultTextStyle.merge(style: style, child: child);
+  List<InlineSpan> piece(String t) => elemHasMath(t) ? _mathSpans(t, inline) : elemPlainSpans(t, style == null ? null : inline);
+  final spans = <InlineSpan>[];
+  var last = 0;
+  for (final m in elemEmphasisPattern.allMatches(s)) {
+    if (m.start > last) spans.addAll(piece(s.substring(last, m.start)));
+    spans.add(TextSpan(style: emphasisStyle, children: piece(m[1]!)));
+    last = m.end;
+  }
+  if (last < s.length) spans.addAll(piece(s.substring(last)));
+  final plain = elemStripEmphasis(s);
+  return Text.rich(
+    TextSpan(children: spans),
+    key: key,
+    style: style,
+    semanticsLabel: elemHasMath(plain) ? elemSpokenMath(plain) : null,
+  );
+}
+
 /// 구간함수가 아닌 글 조각의 분수 · 지수 · 근호 · 순환마디 · 극한 기호를 글줄 조각으로.
 List<InlineSpan> _mathSpans(String s, Widget Function(Widget) inline) {
   final spans = <InlineSpan>[];

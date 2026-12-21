@@ -98,6 +98,7 @@ void main() {
   test('밸런스: 접속 빈도별 1주일 기대 수익 곡선', () {
     final patterns = <String, List<int>>{
       '하루 1번(저녁)': [19],
+      '하루 2번(아침·저녁)': [7, 20],
       '하루 3번(아침·하교·저녁)': [7, 16, 20],
       '하루 6번(자주)': [7, 10, 13, 16, 19, 22],
       '매시간(깨어 있는 동안)': [for (var h = 7; h <= 22; h++) h],
@@ -117,5 +118,12 @@ void main() {
     for (final m in meds) {
       expect(m, greaterThan(0));
     }
+    int cut(String g) => kSailGradeCut.firstWhere((c) => c.$1 == g).$2;
+    // P1 밸런스(7일 시즌): 하루 1번도 B 이상, 하루 2번이면 A, 자주 들어오면 S에 닿아요.
+    expect(meds[0], greaterThanOrEqualTo(cut('B')), reason: '하루 1번 중앙값은 B 이상');
+    expect(meds[1], greaterThanOrEqualTo(cut('A')), reason: '하루 2번 중앙값은 A 이상');
+    expect(meds.last, greaterThanOrEqualTo(cut('S')), reason: '매시간 중앙값은 S');
+    // 접속 빈도 격차(매시간 ÷ 하루 1번)는 예전 약 11배 → 6배 이하로 줄여요.
+    expect(meds.last / meds[0], lessThanOrEqualTo(6.0));
   });
 }

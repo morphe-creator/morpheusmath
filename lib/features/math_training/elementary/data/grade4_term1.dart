@@ -199,7 +199,7 @@ final ElemTree _g4AngleMeasure = conceptTree(
   id: '초4-각도-01',
   title: '각의 크기와 각도의 합·차',
   codes: const ['4수03-24', '4수03-25'],
-  summary: '직각을 90°로 나눈 1°를 알고, 각도를 어림하고 더하고 빼요.',
+  summary: '직각을 크기가 같은 90개의 각으로 나눈 것 중 하나가 1°예요. 각도를 어림하고 더하고 빼요.',
   legacy: const ['E-ANG-01', 'E-ANG-02', 'E-ANG-03'],
   intro: introScreen('부채를 펼친 정도처럼 각의 크기도 잴 수 있어요.', figure: const ElemAngleFigure(60, showValue: true)),
   teach: [
@@ -216,12 +216,20 @@ final ElemTree _g4AngleMeasure = conceptTree(
       final deg = rnd(r, 2, 34) * 5;
       const names = ['예각', '직각', '둔각'];
       final kind = deg < 90 ? 0 : (deg == 90 ? 1 : 2);
+      String calculation(int x, int y, bool subtract) {
+        final tens = y ~/ 10 * 10, ones = y % 10;
+        final sign = subtract ? kMinus : '+';
+        final expression = tens != 0 && ones != 0
+            ? '$x° $sign $tens° $sign $ones°'
+            : '$x° $sign $y°';
+        return '$expression = ${subtract ? x - y : x + y}°';
+      }
       return switch (i % 4) {
-        0 => numQ('$a° + $b° = □°', a + b, '${a + b}°'),
-        1 => numQ('${max(a, b) + 90}° − ${min(a, b)}° = □°', max(a, b) + 90 - min(a, b), '${max(a, b) + 90 - min(a, b)}°'),
+        0 => numQ('$a° + $b° = □°', a + b, calculation(a, b, false)),
+        1 => numQ('${max(a, b) + 90}° − ${min(a, b)}° = □°', max(a, b) + 90 - min(a, b), calculation(max(a, b) + 90, min(a, b), true)),
         2 => pickWord(r, '$deg°는 어떤 각일까요?', names[kind], names, '${kind == 0 ? '90°보다 작아' : (kind == 1 ? '90°라서' : '90°보다 커')} ${yeyo(names[kind])}.',
             figure: ElemAngleFigure(deg, showValue: true)),
-        _ => numQ('일직선(180°)에서 $deg°를 빼면 □°', 180 - deg, '${180 - deg}°', figure: ElemAngleFigure(180 - deg, showValue: false)),
+        _ => numQ('일직선(180°)에서 $deg°를 빼면 □°', 180 - deg, calculation(180, deg, true), figure: ElemAngleFigure(180 - deg, showValue: false)),
       };
     }),
   ],
@@ -719,7 +727,7 @@ final ElemTree _g4NumPattern = conceptTree(
         ])),
   ],
   core: coreScreen('이웃한 두 수의 차 또는 몇 배인지 확인해요.', '규칙을 말로 설명할 수 있어야 해요.'),
-  check: checkScreen('5, 15, 45, 135 다음 수는?', const ['145', '270', '405'], 2, '3배씩 커지니까 405예요.'),
+  check: checkScreen('매번 같은 수를 곱할 때, 5, 15, 45, 135 다음 수는?', const ['145', '270', '405'], 2, '3배씩 커지니까 405예요.'),
   stages: [
     stage('초4-규칙-01', 'compute', _c, '다음 수 · 빈칸 수', 10, 'E4-PAT-01-C', (r, i) {
       final start = rnd(r, 1, 50) * pick<int>(r, const [1, 10, 100]);
@@ -728,11 +736,11 @@ final ElemTree _g4NumPattern = conceptTree(
       final blank = rnd(r, 1, 3);
       if (i.isEven) {
         final seq = [for (var k = 0; k < 5; k++) start + step * k];
-        return numQ('규칙에 맞게 □를 채우세요.\n${[for (var k = 0; k < 5; k++) k == blank ? '□' : '${seq[k]}'].join(', ')}', seq[blank], '$step씩 커지는 규칙이에요.');
+        return numQ('앞의 수에 매번 같은 수를 더해 나열했어요. □에 들어갈 수는?\n${[for (var k = 0; k < 5; k++) k == blank ? '□' : '${seq[k]}'].join(', ')}', seq[blank], '$step씩 커지는 규칙이에요.');
       }
       final s0 = rnd(r, 1, 9);
       final seq = [for (var k = 0; k < 5; k++) s0 * pow(mul, k).toInt()];
-      return numQ('규칙에 맞게 □를 채우세요.\n${[for (var k = 0; k < 5; k++) k == 4 ? '□' : '${seq[k]}'].join(', ')}', seq[4], '$mul배씩 커지는 규칙이에요.');
+      return numQ('앞의 수에 매번 같은 수를 곱해 나열했어요. □에 들어갈 수는?\n${[for (var k = 0; k < 5; k++) k == 4 ? '□' : '${seq[k]}'].join(', ')}', seq[4], '$mul배씩 커지는 규칙이에요.');
     }),
   ],
 );

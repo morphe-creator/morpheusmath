@@ -289,7 +289,7 @@ final ElemTree _h3Stat1 = manuscriptTree(
   id: '고3-통계-01',
   title: '이산확률변수와 기댓값 · 분산',
   codes: _codesDisc,
-  summary: '확률변수 X가 가질 수 있는 값마다 확률을 짝지은 것이 확률분포예요. 기댓값 E(X)는 「값 × 확률」의 합, 분산은 V(X) = E(X²) − {E(X)}², '
+  summary: '확률변수 X가 가질 수 있는 값마다 확률을 짝지은 것이 확률분포예요. 가질 수 있는 값이 유한한 이산확률변수의 기댓값 E(X)는 「값 × 확률」의 합, 분산은 V(X) = E(X²) − {E(X)}², '
       '표준편차는 σ(X) = √{V(X)}예요. Y = aX + b이면 E(Y) = aE(X) + b, V(Y) = a²V(X), σ(Y) = |a|σ(X)예요.',
   stages: [
     stage('고3-통계-01', 'check', _check, '개념 이해', 25, 'H3-ST-01-K', _t1Check),

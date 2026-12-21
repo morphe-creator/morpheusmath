@@ -40,23 +40,27 @@ enum WordVocabMode {
       };
 }
 
-/// 단어 테스트 — 주관식(필기) / 객관식(4지선다)
+/// 단어 테스트 — 주관식 필기·말하기 / 객관식
 enum WordTestFormat {
   subjective,
+  speaking,
   multipleChoice;
 
   String get wireName => switch (this) {
         WordTestFormat.subjective => 'subjective',
+        WordTestFormat.speaking => 'speaking',
         WordTestFormat.multipleChoice => 'mc',
       };
 
   String labelKo() => switch (this) {
         WordTestFormat.subjective => '주관식',
+        WordTestFormat.speaking => '말하기 시험',
         WordTestFormat.multipleChoice => '객관식',
       };
 
   String labelEn() => switch (this) {
         WordTestFormat.subjective => 'Written',
+        WordTestFormat.speaking => 'Speaking test',
         WordTestFormat.multipleChoice => 'Multiple choice',
       };
 
@@ -65,6 +69,7 @@ enum WordTestFormat {
 
   static WordTestFormat? tryParse(String? raw) => switch (raw) {
         'subjective' => WordTestFormat.subjective,
+        'speaking' => WordTestFormat.speaking,
         'mc' => WordTestFormat.multipleChoice,
         _ => null,
       };

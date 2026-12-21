@@ -18,7 +18,8 @@ void main() {
         ).readAsStringSync(),
         expectedUnit: id,
       );
-      expect(bank.questions.length, 7);
+      // THH-02 adds P203 (U2, 2026-12-17 review: compare one function across homes).
+      expect(bank.questions.length, id == 'THH-02' ? 8 : 7);
       expect(bank.statements.length, 12);
       for (final q in bank.questions) {
         expect(q.options.toSet().length, 5);
@@ -27,7 +28,9 @@ void main() {
           q.sourceId,
           q.id == 'P103'
               ? 'U1'
-              : (q.stage == PracticeStage.practicalTwo ? 'T1' : 'S1'),
+              : q.id == 'P203'
+                  ? 'U2'
+                  : (q.stage == PracticeStage.practicalTwo ? 'T1' : 'S1'),
         );
       }
       for (var round = 0; round < 10; round++) {

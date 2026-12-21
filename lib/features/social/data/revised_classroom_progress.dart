@@ -11,7 +11,7 @@ abstract final class RevisedClassroomProgress {
   static const elementaryScience = 'elem_science_progress_v1';
 
   static final _scalar = RegExp(
-    r'^(?:(?:elem_social_v1|mid_social_v1):[^:]{1,80}:(?:concept|set[1-4]|act|bonus|math\d{1,2}|node:[^:]{1,80})|(?:high_soc_v2|high_sci_v2):[^:]{1,80}:done|mid_sci_v2_u\d{2}:done|high_is_c[12]_u\d{2}:(?:concept|set[12]|game)|classroom_result_v1:(?:social|science):[A-Za-z0-9_-]{1,80}:[A-Za-z0-9_]{1,40})$',
+    r'^(?:(?:elem_social_v1|mid_social_v1):[^:]{1,80}:(?:concept|set[1-4]|act|bonus|math\d{1,2}|node:[^:]{1,80})|(?:high_soc_v2|high_sci_v2):[^:]{1,80}:done|mid_sci_v2_u\d{2}:done|high_is_c[12]_u\d{2}:(?:concept|set[12]|game)|classroom_result_v1:(?:social|science|tech_home|second_language):[A-Za-z0-9_-]{1,80}:[A-Za-z0-9_]{1,40})$',
   );
   static final _mastery = RegExp(
     r'^(?:socialInt1|socialInt2)\|INT[12]-[A-Za-z0-9_-]{1,60}\|[A-Za-z0-9_]{1,30}$',

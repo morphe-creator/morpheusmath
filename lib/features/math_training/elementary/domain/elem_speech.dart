@@ -42,8 +42,18 @@ String _sino(int n) {
 }
 
 /// 화면 글 하나를 읽기 좋은 우리말로 바꾼다.
+/// 대사 속 강조 표시 「**핵심어**」. 말풍선은 굵게 · 색으로 보여 주고, 읽기 · 인쇄물에서는 별표만 뺀다.
+final RegExp elemEmphasisPattern = RegExp(r'\*\*(.+?)\*\*');
+
+/// [s] 에 「**핵심어**」 강조가 있는지.
+bool elemHasEmphasis(String s) => s.contains('**') && elemEmphasisPattern.hasMatch(s);
+
+/// 「**핵심어**」 → 「핵심어」(강조 별표만 뺀다).
+String elemStripEmphasis(String s) =>
+    s.contains('**') ? s.replaceAllMapped(elemEmphasisPattern, (m) => m[1]!) : s;
+
 String elemSpeechText(String raw) {
-  var s = raw.replaceAll('\r', '').replaceAll('\n', '. ');
+  var s = elemStripEmphasis(raw).replaceAll('\r', '').replaceAll('\n', '. ');
   // 교과서식 구간함수 `f(x) = cases{2x + 1 | x < 1 ; x² | x ≥ 1}` → 「f(x)는 x < 1일 때 2x + 1, x ≥ 1일 때 x²」.
   s = elemPiecewiseSpoken(s);
   s = s.replaceAll(RegExp('[「」『』"]'), '');

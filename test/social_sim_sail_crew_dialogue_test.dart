@@ -1,5 +1,6 @@
 import 'dart:io';
 import 'dart:ui' as ui;
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:morpheusmath/features/social/sim_room/sail/domain/sail_crew_dialogue.dart';
 import 'package:morpheusmath/features/social/sim_room/sail/domain/sail_lodging.dart';
@@ -47,10 +48,18 @@ void main() {
   });
 
   test(
-    'both original Violet rank assets decode; B has no forced replacement',
+    'Violet C, B and A load distinct sprite assets from the Flutter bundle',
     () async {
-      for (final rank in ['C', 'A']) {
-        final data = await File(sailVioletPortrait(rank)!).readAsBytes();
+      final manifest = await AssetManifest.loadFromAssetBundle(rootBundle);
+      final paths = <String>{};
+      for (final rank in ['C', 'B', 'A']) {
+        final path = sailVioletPortrait(rank)!;
+        expect(paths.add(path), isTrue);
+        expect(manifest.listAssets(), contains(path));
+        final bytes = await rootBundle.load(path);
+        final data = bytes.buffer.asUint8List(
+          bytes.offsetInBytes, bytes.lengthInBytes,
+        );
         final codec = await ui.instantiateImageCodec(data);
         try {
           final frame = await codec.getNextFrame();
@@ -63,7 +72,8 @@ void main() {
           codec.dispose();
         }
       }
-      expect(sailVioletPortrait('B'), isNull);
+      expect(sailVioletPortrait('B'), endsWith('/secretary_B.webp'));
+      expect(sailVioletPortrait('S'), isNull);
     },
   );
 }

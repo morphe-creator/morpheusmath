@@ -77,6 +77,7 @@ class SocialConceptDialogueScreen extends StatefulWidget {
     this.finishLabel = '정리노트로 돌아가기',
     this.recap,
     this.useUnitRecap = true,
+    this.recapImageBuilder,
   });
 
   final String title;
@@ -87,6 +88,7 @@ class SocialConceptDialogueScreen extends StatefulWidget {
   /// 본편 뒤에 보여 줄 마지막 정리. null 이면 [useUnitRecap] 일 때 단원 원고에서 찾는다.
   final ConceptRecap? recap;
   final bool useUnitRecap;
+  final Widget Function(BuildContext, String)? recapImageBuilder;
 
   @override
   State<SocialConceptDialogueScreen> createState() =>
@@ -111,6 +113,7 @@ class _SocialConceptDialogueScreenState
         child: ConceptRecapView(
           title: widget.title,
           recap: recap,
+          imageBuilder: widget.recapImageBuilder,
           finishLabel: widget.finishLabel,
           onFinish: widget.onFinish,
           onBack: () => setState(() => _inRecap = false),

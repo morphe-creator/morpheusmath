@@ -204,7 +204,7 @@ void main() {
 
   test('six-subject snapshot round trip and legacy compatibility', () {
     final p = ProgressSummary.fromMap(const {'mathLevelsCompleted': 2});
-    expect(p.subjects.length, 7);
+    expect(p.subjects.length, 8);
     expect(p.science.levelsCompleted, 0);
     final full = ProgressSummary.fromMap(
       const ProgressSummary(

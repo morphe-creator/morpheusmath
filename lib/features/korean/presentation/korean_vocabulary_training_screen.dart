@@ -541,14 +541,16 @@ class _KoreanHomonymDetailScreen extends StatelessWidget {
                                 ),
                               ),
                               const SizedBox(height: 10),
-                              Text(
-                                entry.exampleSentence,
-                                style: const TextStyle(
-                                  color: Color(0xFF294966),
-                                  fontSize: 13,
-                                  height: 1.35,
+                              if (entry.displayExample case final example?) ...[
+                                Text(
+                                  example,
+                                  style: const TextStyle(
+                                    color: Color(0xFF294966),
+                                    fontSize: 13,
+                                    height: 1.35,
+                                  ),
                                 ),
-                              ),
+                              ],
                               KoreanVocabularyConfusionBlock(
                                 note: entry.confusionNote,
                                 titleColor: const Color(0xFF119B87),
@@ -1214,18 +1216,20 @@ class _KoreanVocabularyPracticeViewState
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        const Text(
-          '예문',
-          style: TextStyle(
-            color: Color(0xFF119B87),
-            fontWeight: FontWeight.w800,
+        if (_current.displayExample case final example?) ...[
+          const Text(
+            '예문',
+            style: TextStyle(
+              color: Color(0xFF119B87),
+              fontWeight: FontWeight.w800,
+            ),
           ),
-        ),
-        const SizedBox(height: 4),
-        Text(
-          _current.exampleSentence,
-          style: const TextStyle(color: Color(0xFF12345B), height: 1.35),
-        ),
+          const SizedBox(height: 4),
+          Text(
+            example,
+            style: const TextStyle(color: Color(0xFF12345B), height: 1.35),
+          ),
+        ],
         KoreanVocabularyConfusionBlock(
           note: _current.confusionNote,
           titleColor: const Color(0xFF119B87),

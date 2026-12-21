@@ -16,6 +16,7 @@ import 'sail_voyage_sim.dart';
 import 'sail_world.dart';
 import 'sail_town.dart';
 import 'sail_lodging.dart';
+import 'sail_companion_stats.dart';
 
 // ───────────────────────── 결과 타입 ─────────────────────────
 
@@ -142,6 +143,7 @@ class SailEstimate {
     required this.plannedDays,
     required this.baseDays,
     required this.revenueKnown,
+    this.freeDeparturesRemaining = 0,
   });
   final SailLedger ledger;
   final List<String> errors;
@@ -149,6 +151,7 @@ class SailEstimate {
   final int plannedDays;
   final double baseDays;
   final bool revenueKnown;
+  final int freeDeparturesRemaining;
 
   bool get ok => errors.isEmpty;
 }
@@ -241,7 +244,15 @@ const List<String> kSailShipNames = ['호롱호', '모페호', '반딧불호', '
 final int kSailStartAssets = kSailStartGold + (sailShipType('sloop').price * kSailShipResale).round();
 
 /// 등급 기준(순이익, 두캇). MANIFEST의 밸런스 시뮬레이션으로 정했어요.
-const List<(String, int)> kSailGradeCut = [('S', 30000), ('A', 15000), ('B', 5000), ('C', 1000)];
+/// 7일 시즌 등급 컷(P1 조정: 하루 1~2번 꾸준히 들어와도 A등급에 도전하고, 자주 들어오면 S에 닿아요).
+const List<(String, int)> kSailGradeCut = [('S', 20000), ('A', 6000), ('B', 3000), ('C', 1000)];
+
+/// 푹 쉰 선원 보너스: 배가 항구에 [kSailRestFreeHours]시간 넘게 쉬었다 떠나면
+/// 1시간마다 [kSailRestPctPerHour]%씩(최대 [kSailRestMaxPct]%) 도착 때 남은 화물 원가만큼 보너스를 받아요.
+/// 하루 한두 번만 들어오는 학생도 매시간 들어오는 학생과 수익 차이가 너무 벌어지지 않게 해요.
+const int kSailRestFreeHours = 6;
+const int kSailRestPctPerHour = 4;
+const int kSailRestMaxPct = 72;
 
 String sailGradeOf(int profit) {
   for (final c in kSailGradeCut) {
@@ -299,6 +310,69 @@ class SailEngine {
   SailEngine(this.state);
 
   SailState state;
+
+  /// 동료 직군 id → 연결 과목의 학습 S등급 개수(저장하지 않아요. 컨트롤러가 학습 기록에서 읽어 넣어요).
+  Map<String, int> studyS = const {};
+
+  // ── 숙소 동료(C등급 고용 + 학습 S등급 보너스) ──
+
+  bool companionHired(String id) => state.hiredCompanions.contains(id);
+
+  /// 현재 능력치(고용 전이면 0).
+  int companionStat(String id) => companionHired(id) ? sailCompanionStat(studyS[id] ?? 0) : 0;
+
+  /// 고용한 동료들의 능력치 → 실제 게임 계산 보정.
+  SailCrewPerks get crewPerks => SailCrewPerks({
+        for (final id in state.hiredCompanions)
+          if (sailCompanionPerk(id) != null) id: sailCompanionStat(studyS[id] ?? 0),
+      });
+
+  /// 동료를 C등급으로 고용해요(두캇). 이미 고용했거나 두캇이 모자라면 실패해요.
+  SailTradeResult hireCompanion(String id, int nowMs) {
+    final perk = sailCompanionPerk(id);
+    if (perk == null) return const SailTradeResult(ok: false, message: '고용할 수 없는 동료예요.');
+    if (companionHired(id)) return const SailTradeResult(ok: false, message: '이미 함께하는 동료예요.');
+    if (state.gold < kSailCompanionHireCost) {
+      return SailTradeResult(ok: false, message: '두캇이 모자라요. ${sailFmt(kSailCompanionHireCost)}두캇이 필요해요.');
+    }
+    state.gold -= kSailCompanionHireCost;
+    state.hiredCompanions.add(id);
+    final name = sailCompanions.where((c) => c.id == id).firstOrNull?.name ?? perk.statName;
+    _feed(nowMs, '$name을(를) C등급 동료로 고용했어요(-${sailFmt(kSailCompanionHireCost)}두캇). ${perk.statName} ${companionStat(id)}', 1);
+    return SailTradeResult(ok: true, message: '$name과(와) 함께하게 됐어요!', total: kSailCompanionHireCost);
+  }
+
+  int _crewBuy(int amount) {
+    final p = crewPerks.buyDiscountPermille;
+    return p == 0 ? amount : (amount * (1000 - p) / 1000).round();
+  }
+
+  int _crewSell(int amount) {
+    final p = crewPerks.sellBonusPermille;
+    return p == 0 ? amount : (amount * (1000 + p) / 1000).round();
+  }
+
+  /// 지금 소문 값(비서 동료가 있으면 깎아 줘요).
+  int get rumorFeeNow => math.max(5, rumorFee - crewPerks.rumorCut);
+
+  // ── 첫 항해 안내(온보딩) ──
+
+  static const int onboardDone = 4;
+
+  bool get onboardingActive => state.onboardStep >= 0 && state.onboardStep < onboardDone;
+
+  /// 새 게임에서만 켜요(예전 저장본은 -1이라 안내가 뜨지 않아요).
+  void startOnboarding() => state.onboardStep = 0;
+
+  void skipOnboarding() {
+    if (onboardingActive) state.onboardStep = onboardDone;
+  }
+
+  /// [step] 단계를 마쳤어요. [jump]이면 앞 단계를 건너뛰어도 넘어가요(예: 소문 없이 바로 출항).
+  void onboardComplete(int step, {bool jump = false}) {
+    if (!onboardingActive) return;
+    if (state.onboardStep == step || (jump && state.onboardStep < step)) state.onboardStep = step + 1;
+  }
 
   // ── 생성 ──
 
@@ -410,7 +484,7 @@ class SailEngine {
     switch (choice) {
       case SailConflictChoice.aid:
         if (state.gold < kSailAidCost) {
-          return SailTradeResult(ok: false, message: '금화가 모자라요. 지원금 ${sailFmt(kSailAidCost)}두캇이 필요해요.');
+          return SailTradeResult(ok: false, message: '두캇이 모자라요. 지원금 ${sailFmt(kSailAidCost)}두캇이 필요해요.');
         }
         state.gold -= kSailAidCost;
         _brand(kSailAidBrand);
@@ -458,6 +532,15 @@ class SailEngine {
     if (items.contains(SailItemKind.tailwind)) {
       daysMul *= kSailTailwindDaysMul;
       notes.add('순풍 부스트: 항해 시간 −${((1 - kSailTailwindDaysMul) * 100).round()}%');
+    }
+    final perks = crewPerks;
+    if (perks.stat('navigator') > 0) {
+      daysMul *= perks.daysMul;
+      notes.add('항해사 동료: 항해 시간 −${perks.stat('navigator')}%');
+    }
+    if (perks.raidCut > 0) {
+      raidAdd -= perks.raidCut;
+      notes.add('호위 동료: 습격 확률 −${perks.stat('guard')}%p');
     }
     final shield = items.contains(SailItemKind.shield);
     if (shield) notes.add('항해 보호막: 폭풍·해적 피해 −${((1 - kSailShieldDamageMul) * 100).round()}%');
@@ -747,7 +830,7 @@ class SailEngine {
     } else if (lot.qty < offered) {
       err = '창고에 그만큼 없어요.';
     } else if (diffCost > state.gold + revenue) {
-      err = '금화가 모자라 포장비 ${sailFmt(diffCost)}두캇을 낼 수 없어요.';
+      err = '두캇이 모자라 포장비 ${sailFmt(diffCost)}두캇을 낼 수 없어요.';
     }
     return SailSalePreview(
       ok: err.isEmpty,
@@ -822,9 +905,10 @@ class SailEngine {
     if (state.posts.contains(targetPort)) {
       return const SailTradeResult(ok: false, message: '상관이 있는 항구라 이미 실시간 시세를 알아요.');
     }
-    if (state.gold < rumorFee) return const SailTradeResult(ok: false, message: '금화가 모자라요.');
+    final fee = rumorFeeNow;
+    if (state.gold < fee) return const SailTradeResult(ok: false, message: '두캇이 모자라요.');
     final day = dayAt(nowMs);
-    state.gold -= rumorFee;
+    state.gold -= fee;
     state.rumors[targetPort] = SailRumor(day, {
       for (final g in kSailGoods)
         g.id: sailBuyUnit(state.seed, targetPort, g.id, day, state.cell(targetPort, g.id).pressureAt(day),
@@ -834,8 +918,9 @@ class SailEngine {
         g.id: sailSellUnit(state.seed, targetPort, g.id, day, state.cell(targetPort, g.id).pressureAt(day),
             conflict: _cf(targetPort, g.id, day), sellMul: _sellMul),
     });
-    _feed(nowMs, '선술집에서 ${sailPort(targetPort).name} 시세 소문을 샀어요(-$rumorFee두캇).', 0);
-    return SailTradeResult(ok: true, message: '${sailPort(targetPort).name} 시세 소문을 들었어요.', total: rumorFee);
+    _feed(nowMs, '선술집에서 ${sailPort(targetPort).name} 시세 소문을 샀어요(-$fee두캇).', 0);
+    onboardComplete(1, jump: true);
+    return SailTradeResult(ok: true, message: '${sailPort(targetPort).name} 시세 소문을 들었어요.', total: fee);
   }
 
   // ── 신뢰도 ──
@@ -948,7 +1033,8 @@ class SailEngine {
       sellMul: _sellMul,
     );
     final tier = pendingDiscount(portId, nowMs);
-    final discounted = buying ? (r.total * (100 - tier) / 100).round() : (r.total * (100 + tier) / 100).round();
+    final discounted =
+        buying ? _crewBuy((r.total * (100 - tier) / 100).round()) : _crewSell((r.total * (100 + tier) / 100).round());
     return (total: r.total, discounted: discounted, tier: tier);
   }
 
@@ -1009,7 +1095,7 @@ class SailEngine {
       first = false;
     }
     return (subtotal: subtotal, paid: paid, boxes: boxes,
-        error: paid > state.gold ? '금화가 모자라요. ${sailFmt(paid)}두캇이 필요해요.' : null);
+        error: paid > state.gold ? '두캇이 모자라요. ${sailFmt(paid)}두캇이 필요해요.' : null);
   }
 
   bool lockTownAnswer(String port, String shopId, int order, int? answer) {
@@ -1075,7 +1161,7 @@ class SailEngine {
     final pv = previewTrade(portId, goodId, qty, true, nowMs);
     final planned = merchantDiscount == 0 ? pv.discounted : _townLinePrice(pv.discounted, merchantDiscount);
     if (planned > state.gold) {
-      return SailTradeResult(ok: false, message: '금화가 모자라요. ${sailFmt(planned)}두캇이 필요해요.');
+      return SailTradeResult(ok: false, message: '두캇이 모자라요. ${sailFmt(planned)}두캇이 필요해요.');
     }
     final r = sailTradeTotal(
       seed: state.seed,
@@ -1088,7 +1174,7 @@ class SailEngine {
       conflict: _cf(portId, goodId, day),
     );
     final tier = _takeDiscount(portId, day);
-    final basePaid = (r.total * (100 - tier) / 100).round();
+    final basePaid = _crewBuy((r.total * (100 - tier) / 100).round());
     final paid = merchantDiscount == 0 ? basePaid : _townLinePrice(basePaid, merchantDiscount);
     state.gold -= paid;
     state.market.putIfAbsent(portId, () => {})[goodId] = SailMarketCell(r.endPressure, day);
@@ -1097,6 +1183,7 @@ class SailEngine {
     lot.qty += qty;
     lot.cost += paid;
     final (gain, hurt) = _onTrade(portId, goodId, paid, purchaseBoxes: qty);
+    onboardComplete(0);
     _feed(nowMs, '${sailPort(portId).name}에서 ${sailGood(goodId).name} $qty상자를 ${sailFmt(paid)}두캇에 샀어요.', 0);
     return SailTradeResult(
       ok: true,
@@ -1127,7 +1214,7 @@ class SailEngine {
       sellMul: _sellMul,
     );
     final tier = _takeDiscount(portId, day);
-    final got = (r.total * (100 + tier) / 100).round();
+    final got = _crewSell((r.total * (100 + tier) / 100).round());
     final costOut = lot.take(qty).cost;
     state.gold += got;
     _recordTradeNet(got - costOut, nowMs);
@@ -1160,7 +1247,7 @@ class SailEngine {
       return const SailTradeResult(ok: false, message: '선단은 다섯 척까지예요.');
     }
     final price = shipPriceAt(portId, typeId);
-    if (state.gold < price) return SailTradeResult(ok: false, message: '금화가 모자라요. ${sailFmt(price)}두캇이 필요해요.');
+    if (state.gold < price) return SailTradeResult(ok: false, message: '두캇이 모자라요. ${sailFmt(price)}두캇이 필요해요.');
     final used = {for (final s in state.ships) s.name};
     final name = kSailShipNames.firstWhere((n) => !used.contains(n), orElse: () => '모페 ${state.nextId}호');
     state.gold -= price;
@@ -1279,10 +1366,17 @@ class SailEngine {
     }
     if (plan.crates > t.capacity) errs.add('적재량(${t.capacity}상자)을 넘었어요.');
     final base = _modDays(sailBaseDays(route, t, c), voyageMods(route, plan.items, dayAt(nowMs ?? state.lastSeenMs)));
-    final pre = sailPrepaid(t, c, sailPlannedDays(base), plan.marginDays);
+    final pre = _freeDeparturesFor(route) > 0
+        ? 0
+        : sailPrepaid(t, c, sailPlannedDays(base), plan.marginDays);
     if (pre > state.gold) errs.add('출발 비용(고용 수수료+보급품) ${sailFmt(pre)}두캇이 모자라요.');
     return errs;
   }
+
+  /// 첫 해상 출항 세 번에 적용하는 정착 지원(육로 제외).
+  int _freeDeparturesFor(SailRoute route) => route.kind == SailRouteKind.sea
+      ? math.max(0, 3 - state.seaDepartures)
+      : 0;
 
   /// 출발 전 예상 정산서.
   SailEstimate estimate(SailPlan plan, int nowMs) {
@@ -1306,6 +1400,7 @@ class SailEngine {
     final mods = voyageMods(route, plan.items, dayAt(nowMs));
     final base = _modDays(sailBaseDays(route, t, plan.crew), mods);
     final planned = sailPlannedDays(base);
+    final freeRemaining = _freeDeparturesFor(route);
     final cargo = {for (final e in plan.cargo.entries) if (e.value > 0) e.key: e.value};
     final costs = sailCostLines(
       taxMul: mods.taxMul,
@@ -1318,6 +1413,7 @@ class SailEngine {
       billedDays: planned,
       prepaidDays: planned + plan.marginDays,
       includeCargo: plan.autoSell,
+      freeDeparture: freeRemaining > 0,
     );
     var known = plan.autoSell;
     final revenues = <SailLedgerLine>[];
@@ -1335,7 +1431,8 @@ class SailEngine {
     return SailEstimate(
       ledger: SailLedger(costs: costs, revenues: revenues),
       errors: errors,
-      prepaid: sailPrepaid(t, plan.crew, planned, plan.marginDays),
+      prepaid: freeRemaining > 0 ? 0 : sailPrepaid(t, plan.crew, planned, plan.marginDays),
+      freeDeparturesRemaining: freeRemaining,
       plannedDays: planned,
       baseDays: base,
       revenueKnown: known && cargo.isNotEmpty,
@@ -1386,6 +1483,7 @@ class SailEngine {
       daysMul: mods.daysMul,
       raidAdd: mods.raidAdd,
       damageMul: mods.damageMul,
+      stormDamageMul: crewPerks.stormMul,
       seed: state.seed,
       voyageId: '${state.seasonNo}-$id',
       route: route,
@@ -1434,15 +1532,34 @@ class SailEngine {
       events: script.events,
       estimate: est.ledger,
       prepaid: est.prepaid,
+      freeDeparture: est.freeDeparturesRemaining > 0,
       quizCorrect: quiz,
       items: [for (final k in SailItemKind.values) if (plan.items.contains(k) && k != SailItemKind.compass) k],
       taxMul: mods.taxMul,
       conflictNote: mods.notes.join(' · '),
     );
     state.voyages.add(v);
+    if (!v.isCaravan) state.seaDepartures++;
+    final rest = _restPct(ship, nowMs);
+    if (rest > 0 && cargo.isNotEmpty) state.restBonus[id] = rest;
+    onboardComplete(2, jump: true);
     _feed(nowMs, '${t.label}이(가) ${sailPort(plan.origin).name} → ${sailPort(plan.dest).name} (${route.name})로 떠났어요.', 0);
     return SailLaunchResult(voyage: v, quizCorrect: quiz);
   }
+
+  /// 배가 마지막으로 도착한(또는 시즌을 시작한) 뒤 쉰 시간으로 푹 쉰 선원 보너스(%)를 정해요.
+  int _restPct(SailShip? ship, int nowMs) {
+    if (ship == null) return 0;
+    var last = state.seasonStartMs;
+    for (final v in state.voyages) {
+      if (v.shipId == ship.id && v.settlement != null && v.arriveMs > last) last = v.arriveMs;
+    }
+    final hours = (nowMs - last) / (60 * 60 * 1000);
+    return ((hours - kSailRestFreeHours) * kSailRestPctPerHour).floor().clamp(0, kSailRestMaxPct).toInt();
+  }
+
+  /// 지금 출항하면 받을 푹 쉰 선원 보너스(%) — 출항 계획 화면 안내용.
+  int restPctFor(String? shipId, int nowMs) => _restPct(shipById(shipId), nowMs);
 
   // ── 진행·정산 ──
 
@@ -1503,6 +1620,7 @@ class SailEngine {
       billedDays: billed,
       prepaidDays: v.plannedDays + v.marginDays,
       includeCargo: v.autoSell,
+      freeDeparture: v.freeDeparture,
       emergency: sumType(SailVoyageEventType.emergencySupplies),
       customs: sumType(SailVoyageEventType.customsCheck),
       bonus: sumType(SailVoyageEventType.guardsRepelled),
@@ -1526,10 +1644,22 @@ class SailEngine {
           sellMul: _sellMul,
         );
         state.market.putIfAbsent(v.dest, () => {})[e.key] = SailMarketCell(r.endPressure, day);
-        revenues.add(SailLedgerLine('sale', '판매: ${sailGood(e.key).name}', r.total,
-            '${e.value}상자 (평균 ${sailFmt((r.total / e.value).round())}두캇)'));
+        final total = _crewSell(r.total);
+        revenues.add(SailLedgerLine('sale', '판매: ${sailGood(e.key).name}', total,
+            '${e.value}상자 (평균 ${sailFmt((total / e.value).round())}두캇)'));
         sold[e.key] = e.value;
-        _onTrade(v.dest, e.key, r.total);
+        _onTrade(v.dest, e.key, total);
+      }
+    }
+    final restPct = state.restBonus.remove(v.id) ?? 0;
+    if (restPct > 0) {
+      var keptCost = 0;
+      for (final e in remaining.entries) {
+        keptCost += ((v.cargoCost[e.key] ?? 0) * e.value / (v.cargo[e.key] ?? e.value)).round();
+      }
+      final bonus = (keptCost * restPct / 100).round();
+      if (bonus > 0) {
+        revenues.add(SailLedgerLine('rest', '푹 쉰 선원 보너스', bonus, '남은 화물 원가 ${sailFmt(keptCost)}두캇 × $restPct%'));
       }
     }
     final ledger = SailLedger(costs: costs, revenues: revenues);
@@ -1567,6 +1697,7 @@ class SailEngine {
       autoSold: v.autoSell,
     );
     v.settlement = s;
+    onboardComplete(3, jump: true);
     _recordTradeNet(sailSettledTradeNet(v, s), at);
     final label = ship == null ? '카라반' : '${sailShipType(ship.typeId).name} \'${ship.name}\'';
     _feed(
@@ -1681,7 +1812,7 @@ class SailEngine {
           kind: SailNoticeKind.dailyReport,
           title: '📜 오늘의 선단 보고',
           body: '오늘 도착 $arrivedSinceDaily척 (순이익 ${netSinceDaily >= 0 ? '+' : ''}${sailFmt(netSinceDaily)}두캇) · '
-              '항해 중 $atSea척 · 금화 ${sailFmt(sim.state.gold)}두캇',
+              '항해 중 $atSea척 · 보유 ${sailFmt(sim.state.gold)}두캇',
         ));
         dailyIdx++;
         arrivedSinceDaily = 0;
@@ -1775,12 +1906,15 @@ class SailEngine {
   /// 다음 시즌 시작(최고 기록은 저장소가 따로 지켜요).
   void startNextSeason(int nowMs) {
     final progress = state.voyageProgress;
+    final seaDepartures = state.seaDepartures;
     final nextSeed = sailHash('${state.seed}-${state.seasonNo + 1}');
     state = newState(
         seed: nextSeed, nowMs: nowMs, seasonNo: state.seasonNo + 1, conflicts: state.conflictsOn, brand: state.brand)
       ..townBooks.addAll(state.townBooks)
       ..lodgingRead.addAll(state.lodgingRead)
-      ..voyageProgress = progress;
+      ..hiredCompanions.addAll(state.hiredCompanions)
+      ..voyageProgress = progress
+      ..seaDepartures = seaDepartures;
   }
 
   // ── 은행(빚과 이자) ──
@@ -1805,7 +1939,7 @@ class SailEngine {
   SailTradeResult repay(int nowMs) {
     if (state.debt <= 0) return const SailTradeResult(ok: false, message: '갚을 빚이 없어요.');
     final pay = math.min(state.debt, state.gold);
-    if (pay <= 0) return const SailTradeResult(ok: false, message: '금화가 없어요.');
+    if (pay <= 0) return const SailTradeResult(ok: false, message: '두캇이 없어요.');
     state.gold -= pay;
     state.debt -= pay;
     _feed(nowMs, '빚 ${sailFmt(pay)}두캇을 갚았어요. 남은 빚 ${sailFmt(state.debt)}두캇.', 1);

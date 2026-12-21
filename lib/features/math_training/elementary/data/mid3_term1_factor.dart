@@ -56,7 +56,7 @@ final ElemTree _m3Fac1 = manuscriptTree(
         case 0:
           final a = _nz(r, 1, 12);
           final e = sqL(1, a);
-          return numQ('$e = x^{2} + □x + ${a * a}일 때, □ 안에 알맞은 수는?', 2 * a,
+          return numQ('${eul(e)} 전개하여 x^{2} + □x + ${a * a}로 나타낼 때, □ 안에 알맞은 수는?', 2 * a,
               '(x + a)^{2} = x^{2} + 2ax + a^{2}에서 a = ${sgn(a)}이니까 □ = 2 × ${pn(a)} = ${sgn(2 * a)}');
         case 1:
           final a = rnd(r, 1, 6), b = rnd(r, 1, 12);

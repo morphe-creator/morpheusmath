@@ -266,7 +266,7 @@ final unitH1Equation = ElemUnit(
       id: _t1,
       title: '복소수와 그 연산',
       codes: const [],
-      summary: '허수단위 i, 복소수가 같을 조건, 켤레복소수와 분모의 실수화, i의 순환, 음수의 제곱근을 대화로 익혀요.',
+      summary: '허수단위 i, 복소수가 같을 조건, 0이 아닌 복소수 분모의 실수화, i의 순환, 음수의 제곱근을 대화로 익혀요.',
       stages: [
         stage(_t1, 'compute', _compute, '복소수의 곱셈과 나눗셈', 60, 'H1-EQ-01-A', _bank(_cpx1, 'CPX-1')),
         stage(_t1, 'compute2', _compute, '복소수가 서로 같을 조건', 60, 'H1-EQ-01-B', _bank(_cpx2, 'CPX-2')),

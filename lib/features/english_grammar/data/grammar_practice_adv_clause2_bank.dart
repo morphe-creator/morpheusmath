@@ -236,9 +236,9 @@ final d52ePracticeBank = <GrammarPracticeItem>[
   ),
   gCompose(
     'd52e-w28',
-    '모두가 이해할 수 있도록 나는 천천히 말했다.',
-    ['I', 'spoke', 'slowly', 'so', 'that', 'everyone', 'could', 'understand'],
-    'so that everyone could understand는 모두가 이해할 수 있도록 말한 목적을 나타냅니다. 결과를 말하는 so ... that과 구별합니다.',
+    '뒷줄 학생들도 들을 수 있도록 나는 큰 소리로 말했다.',
+    ['I', 'spoke', 'loudly', 'so', 'that', 'the', 'students', 'in', 'the', 'back', 'row', 'could', 'hear', 'me'],
+    'so that 뒤에 목적을 나타내는 절이 옵니다. 뒷줄 학생들이 들을 수 있게 하려고 큰 소리로 말했습니다. 결과를 말하는 so ... that과 구별합니다.',
     distractors: ['because', 'although', 'until'],
   ),
   gCompose(

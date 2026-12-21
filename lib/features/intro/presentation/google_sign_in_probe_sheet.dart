@@ -7,6 +7,7 @@ import 'package:morpheusmath/core/constants/google_oauth_config.dart';
 import 'package:morpheusmath/core/firebase/firebase_bootstrap.dart';
 import 'package:morpheusmath/core/services/google_auth_service.dart';
 import 'package:morpheusmath/core/services/google_sign_in_diagnosis.dart';
+import 'package:morpheusmath/core/services/installed_app_version.dart';
 import 'package:morpheusmath/features/social/data/cloud_sync_service.dart';
 import 'package:morpheusmath/features/social/presentation/progress_owner_dialog.dart';
 
@@ -77,12 +78,16 @@ class _GoogleSignInProbeSheetState
     final account = ref.watch(googleAccountProvider);
     final result = _result;
     final diagnosis = result?.resolvedDiagnosis;
+    final versionLabel =
+        ref.watch(installedVersionLabelProvider).value ??
+        AppLaunchConfig.versionLabel;
     final report =
         diagnosis?.buildReport(
           stage: result?.failureStage ?? '점검',
           errorCode: result?.errorCode,
+          versionLabel: versionLabel,
         ) ??
-        _idleReport(account);
+        _idleReport(account, versionLabel);
 
     return SafeArea(
       child: Padding(
@@ -132,7 +137,7 @@ class _GoogleSignInProbeSheetState
                 spacing: 8,
                 runSpacing: 6,
                 children: [
-                  _chip('버전 ${AppLaunchConfig.versionLabel}'),
+                  _chip('버전 $versionLabel'),
                   _chip(kReleaseMode ? 'RELEASE 스토어' : 'DEBUG USB'),
                   _chip(
                     FirebaseBootstrap.isReady ? 'Firebase 준비' : 'Firebase 미준비',
@@ -169,12 +174,13 @@ class _GoogleSignInProbeSheetState
     );
   }
 
-  String _idleReport(GoogleAccountSnapshot? account) {
+  String _idleReport(GoogleAccountSnapshot? account, String versionLabel) {
     return GoogleSignInDiagnosis.fromCodes(
       success: account != null,
     ).buildReport(
       stage: account == null ? '아직 시험 전' : '이미 로그인됨',
       errorCode: account == null ? null : 'OK',
+      versionLabel: versionLabel,
     );
   }
 

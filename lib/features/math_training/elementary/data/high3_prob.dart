@@ -68,7 +68,7 @@ String _pairs(List<(int, int)> ps) => ps.length <= 6 ? '${ps.map((p) => '(${p.$1
 
 /// 두 주사위 장면.
 PSc h3ScTwoDice(Random r) {
-  const lead = '서로 다른 두 개의 주사위를 동시에 던질 때, 나오는 두 눈의 수의';
+  const lead = '서로 구별되는 공정한 6면 주사위 두 개를 독립적으로 던질 때, 나오는 두 눈의 수의';
   final kind = rnd(r, 0, 6);
   late String cond;
   late bool Function(int, int) ok;
@@ -483,7 +483,7 @@ ElemProblem _diceSumOx(Random r) {
   final k = 6 - (s - 7).abs();
   final v = Fr(k, 36);
   final wrong = Fr(k == 1 ? 2 : k + pick(r, const [1, -1]), 36);
-  return _probOx(r, '서로 다른 두 개의 주사위를 동시에 던질 때, 나오는 두 눈의 수의 합이 $s일 확률은', v, wrong,
+  return _probOx(r, '서로 구별되는 공정한 6면 주사위 두 개를 독립적으로 던질 때, 나오는 두 눈의 수의 합이 $s일 확률은', v, wrong,
       '합이 $s인 경우는 $k가지라서 확률은 ${pyo(frStep(k, 36))}.');
 }
 
@@ -555,8 +555,8 @@ final ElemTree _h3Prob1 = manuscriptTree(
   id: '고3-확률-01',
   title: '시행과 사건 · 확률의 뜻',
   codes: _codes1,
-  summary: '시행에서 나올 수 있는 모든 결과의 집합이 표본공간 S, 그 부분집합이 사건이에요. 각 결과가 일어날 가능성이 같으면 '
-      'P(A) = {n(A)/n(S)}로 구하고(수학적 확률), 같은 시행을 많이 반복해 얻은 상대도수가 가까워지는 값이 통계적 확률이에요.',
+  summary: '시행에서 나올 수 있는 모든 결과의 집합이 표본공간 S, 그 부분집합이 사건이에요. 가능한 결과가 유한하고 같은 확률로 일어나면 '
+      'P(A) = {n(A)/n(S)}로 구하고(수학적 확률), 같은 조건에서 시행을 독립적으로 많이 반복해 얻은 상대도수로 확률을 추정할 수 있어요.',
   stages: [
     stage('고3-확률-01', 'check', _check, '개념 이해', 25, 'H3-PB-01-K', _t1Check),
     stage('고3-확률-01', 'compute', _c, '주사위 · 공 꺼내기 · 동전 · 카드의 확률', 45, 'H3-PB-01-C', _t1Calc),
@@ -1316,7 +1316,7 @@ PSc h3ScSeries(Random r) {
   final p = pick(r, const [Fr.c(1, 2), Fr.c(1, 3), Fr.c(2, 3), Fr.c(2, 5), Fr.c(3, 5), Fr.c(3, 4)]);
   final q = fi(1) - p;
   final k = rnd(r, 2, 3);
-  final lead = '두 팀 A, B가 경기를 할 때 각 경기에서 A 팀이 이길 확률은 ${pgo(p.text)} 비기는 경우는 없다. 먼저 $k번 이기는 팀이 우승할 때,';
+  final lead = '두 팀 A, B가 경기를 할 때 각 경기의 결과는 서로 독립이고, 각 경기에서 A 팀이 이길 확률은 ${pgo(p.text)} 비기는 경우는 없다. 먼저 $k번 이기는 팀이 우승할 때,';
   if (r.nextBool()) {
     var v = fi(0);
     final parts = <String>[];

@@ -8,8 +8,8 @@ abstract final class AppLaunchConfig {
   static const storeDisplayNameEn = 'Morpheschool';
 
   /// [pubspec.yaml] version 과 동기화.
-  static const appVersion = '0.1.6';
-  static const buildNumber = 38;
+  static const appVersion = '0.1.8';
+  static const buildNumber = 43;
 
   static String get versionLabel => '$appVersion+$buildNumber';
 

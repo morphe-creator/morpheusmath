@@ -28,6 +28,7 @@ class _RedoxLabScreenState extends State<RedoxLabScreen>
   final _run = RedoxRun();
   final _particles = <RedoxParticle>[];
   final _sparks = <RedoxSpark>[];
+  final _pendingParticles = <RedoxParticle>[];
   Duration _lastTick = Duration.zero;
   var _frameLoop = false;
   var _disposed = false;
@@ -140,7 +141,8 @@ class _RedoxLabScreenState extends State<RedoxLabScreen>
         continue;
       }
 
-      final reacting = _run.running && _run.reacts && p.metal == _run.ion && !p.fromStrip;
+      final reacting =
+          _run.running && _run.reacts && p.metal == _run.ion && !p.fromStrip;
       final rejecting = _run.running && !_run.reacts && !p.fromStrip;
       final jitter = reacting || rejecting ? 0.28 : 1.6;
       p.vx += (_rng.nextDouble() - 0.5) * jitter * dt;
@@ -167,7 +169,11 @@ class _RedoxLabScreenState extends State<RedoxLabScreen>
       if (!_run.running || p.fromStrip) continue;
       final close = (p.x - 0.5).abs() < 0.148 && (p.y - 0.5).abs() < 0.34;
       if (!close) continue;
-      if (reacting && p.armed && _warmup <= 0 && !_handoffBusy() && !_run.finished) {
+      if (reacting &&
+          p.armed &&
+          _warmup <= 0 &&
+          !_handoffBusy() &&
+          !_run.finished) {
         _beginHandoff(p);
       } else if (rejecting) {
         _beginBounce(p);
@@ -177,6 +183,9 @@ class _RedoxLabScreenState extends State<RedoxLabScreen>
         p.vx = side * 0.04;
       }
     }
+    // Do not append released ions while iterating the active list.
+    _particles.addAll(_pendingParticles);
+    _pendingParticles.clear();
     _particles.removeWhere((p) => p.dying && p.fade <= 0.02 && p.handoff < 0);
     _particles.removeWhere((p) => p.handoff >= 1 && p.fade <= 0.04);
   }
@@ -239,7 +248,7 @@ class _RedoxLabScreenState extends State<RedoxLabScreen>
     if (!p.stuck && p.handoff >= _stickAt) {
       p.stuck = true;
       final n = _run.noteDeposit(u: p.contactU, side: p.contactSide);
-      _spawnLeaving(p, math.max(1, n));
+      _spawnLeaving(p, n);
       p.released = true;
       p.dying = true;
     }
@@ -254,19 +263,19 @@ class _RedoxLabScreenState extends State<RedoxLabScreen>
   }
 
   void _spawnLeaving(RedoxParticle src, int n) {
-    final count = n.clamp(1, 3);
+    final count = n.clamp(0, 3);
     for (var i = 0; i < count; i++) {
       final side = src.contactSide;
       final y = (src.anchorY + (i - (count - 1) / 2) * 0.045).clamp(0.14, 0.86);
-      _particles.add(
+      _pendingParticles.add(
         RedoxParticle(
-          x: 0.50 + side * 0.132,
-          y: y,
-          vx: 0,
-          vy: 0,
-          metal: _run.solid,
-          fromStrip: true,
-        )
+            x: 0.50 + side * 0.132,
+            y: y,
+            vx: 0,
+            vy: 0,
+            metal: _run.solid,
+            fromStrip: true,
+          )
           ..leaving = 0
           ..contactSide = side
           ..anchorX = 0.50 + side * 0.132
@@ -365,6 +374,7 @@ class _RedoxLabScreenState extends State<RedoxLabScreen>
 
   void _syncParticles({bool force = false}) {
     if (force) {
+      _pendingParticles.clear();
       _particles
         ..clear()
         ..addAll([
@@ -431,7 +441,7 @@ class _RedoxLabScreenState extends State<RedoxLabScreen>
         p.bounce = -1;
         p.leaving = p.fromStrip ? -1 : p.leaving;
         p.stuck = false;
-        p.armed = false;
+        p.armed = !p.fromStrip;
         p.dying = false;
         p.fade = 1;
         if (!p.fromStrip && (p.x - 0.5).abs() < 0.22) {
@@ -490,8 +500,8 @@ class _RedoxLabScreenState extends State<RedoxLabScreen>
       final extra = _run.ion == LabMetal.silver
           ? ' 은은 바늘처럼 자라 붙는 경우가 많다.'
           : (_run.ion == LabMetal.copper
-              ? ' 구리는 붉은 껍질로 앉고, 푸른 구리 이온은 줄어든다.'
-              : '');
+                ? ' 구리는 붉은 껍질로 앉고, 푸른 구리 이온은 줄어든다.'
+                : '');
       return '${_run.solidSpec.subjectKo} ${_run.ionSpec.nameKo}보다 위다. '
           '${_run.ionSpec.ionLabel} → ${_run.ionSpec.nameKo}(석출), '
           '${_run.solidSpec.symbol} → ${_run.solidSpec.ionLabel}(용해).$extra';
@@ -523,9 +533,7 @@ class _RedoxLabScreenState extends State<RedoxLabScreen>
               }
             },
           ),
-          actions: const [
-            WalletStarAppBarAction(focus: StarKind.blue),
-          ],
+          actions: const [WalletStarAppBarAction(focus: StarKind.blue)],
         ),
         body: SafeArea(
           child: Padding(
@@ -570,11 +578,7 @@ class _RedoxLabScreenState extends State<RedoxLabScreen>
   }
 
   Widget _scene() {
-    return RedoxLabScene(
-      run: _run,
-      particles: _particles,
-      sparks: _sparks,
-    );
+    return RedoxLabScene(run: _run, particles: _particles, sparks: _sparks);
   }
 
   Widget _controls() {
@@ -588,10 +592,7 @@ class _RedoxLabScreenState extends State<RedoxLabScreen>
           children: [
             Text('조건 설정', style: LabChrome.titleStyle(context)),
             const SizedBox(height: 4),
-            Text(
-              '반응성  $_series',
-              style: LabChrome.hintStyle(context),
-            ),
+            Text('반응성  $_series', style: LabChrome.hintStyle(context)),
             const SizedBox(height: 10),
             Text('금속 조각', style: LabChrome.labelStyle(context)),
             const SizedBox(height: 6),
@@ -612,10 +613,7 @@ class _RedoxLabScreenState extends State<RedoxLabScreen>
               '진행 속도  ${_run.pace.toStringAsFixed(1)}×',
               style: LabChrome.titleStyle(context),
             ),
-            Text(
-              '실험이 시작된 뒤에도 바꿀 수 있다',
-              style: LabChrome.hintStyle(context),
-            ),
+            Text('실험이 시작된 뒤에도 바꿀 수 있다', style: LabChrome.hintStyle(context)),
             SliderTheme(
               data: SliderTheme.of(context).copyWith(
                 activeTrackColor: LabChrome.teal,
@@ -631,10 +629,7 @@ class _RedoxLabScreenState extends State<RedoxLabScreen>
             ),
             const SizedBox(height: 8),
             _meter('자리바꿈', _run.reacts ? '일어난다' : '일어나지 않는다'),
-            _meter(
-              '용액 이온',
-              '${_run.ionSpec.ionLabel}  $_solutionCount',
-            ),
+            _meter('용액 이온', '${_run.ionSpec.ionLabel}  $_solutionCount'),
             _meter(
               '녹아 나온 이온',
               _run.reacts
@@ -649,9 +644,7 @@ class _RedoxLabScreenState extends State<RedoxLabScreen>
             ),
             _meter(
               '진행',
-              _run.reacts
-                  ? '${(_run.progress * 100).round()} %'
-                  : '이온만 떠다님',
+              _run.reacts ? '${(_run.progress * 100).round()} %' : '이온만 떠다님',
             ),
             const SizedBox(height: 8),
             Row(
@@ -664,10 +657,7 @@ class _RedoxLabScreenState extends State<RedoxLabScreen>
                 ),
                 const SizedBox(width: 8),
                 Expanded(
-                  child: LabOutlinedButton(
-                    label: '다시',
-                    onPressed: _reset,
-                  ),
+                  child: LabOutlinedButton(label: '다시', onPressed: _reset),
                 ),
               ],
             ),
@@ -706,7 +696,9 @@ class _RedoxLabScreenState extends State<RedoxLabScreen>
     required VoidCallback? onTap,
   }) {
     return Material(
-      color: selected ? LabChrome.tealFill : LabChrome.navy.withValues(alpha: 0.7),
+      color: selected
+          ? LabChrome.tealFill
+          : LabChrome.navy.withValues(alpha: 0.7),
       borderRadius: BorderRadius.circular(999),
       child: InkWell(
         onTap: onTap,
@@ -746,7 +738,15 @@ class _RedoxLabScreenState extends State<RedoxLabScreen>
       child: Row(
         children: [
           Expanded(child: Text(label, style: LabChrome.labelStyle(context))),
-          Text(value, style: LabChrome.titleStyle(context)),
+          const SizedBox(width: 8),
+          Flexible(
+            flex: 2,
+            child: Text(
+              value,
+              textAlign: TextAlign.end,
+              style: LabChrome.titleStyle(context),
+            ),
+          ),
         ],
       ),
     );

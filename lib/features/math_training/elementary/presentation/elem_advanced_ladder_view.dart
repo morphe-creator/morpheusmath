@@ -297,7 +297,7 @@ class ElemUnitExamMapNode extends StatelessWidget {
 }
 
 /// 레벨 노드 시트에서 고른 것.
-enum ElemAdvancedEntry { concept, practice }
+enum ElemAdvancedEntry { concept, practice, types }
 
 /// 레벨 노드를 눌렀을 때: ① 개념정리(호롱이 풀이 요령) ② 문제풀이.
 /// 잠겨 있으면([ElemAdvancedRow.locked]) 이유를 보여 주고 문제풀이는 막는다(개념정리는 미리 볼 수 있다).
@@ -308,6 +308,7 @@ Future<ElemAdvancedEntry?> showElemAdvancedLevelSheet({
   required ElemAdvancedStep step,
   String? lockedWhy,
   bool hasGuide = true,
+  bool hasTypeStudy = false,
 }) {
   final lv = row.level.number;
   final color = elemAdvancedLevelColor(row.level);
@@ -394,6 +395,15 @@ Future<ElemAdvancedEntry?> showElemAdvancedLevelSheet({
                   ElemHollongHint(key: ValueKey('elem-adv-sheet-locked-$lv'), text: lockedWhy),
                 ],
                 const SizedBox(height: 12),
+                if (hasTypeStudy && !row.locked) ...[
+                  FilledButton.icon(
+                    key: ValueKey('elem-adv-type-study-$lv'),
+                    onPressed: () => Navigator.of(ctx).pop(ElemAdvancedEntry.types),
+                    icon: const Icon(Icons.route_outlined),
+                    label: const Text('유형별 학습 · 소단원 평가'),
+                  ),
+                  const SizedBox(height: 8),
+                ],
                 Row(
                   children: [
                     Expanded(

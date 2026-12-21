@@ -128,8 +128,11 @@ class MatrixGenerator implements IqGenerator {
     final cA = rng.nextInt(4);
     var cB = rng.nextInt(4);
     if (cB == cA) cB = (cA + 1) % 4;
-    var cC = rng.nextInt(4);
-    if (cC == cA || cC == cB) cC = (cA + 2) % 4;
+    final remainingFills = [
+      for (var i = 0; i < 4; i++)
+        if (i != cA && i != cB) i,
+    ];
+    final cC = remainingFills[rng.nextInt(remainingFills.length)];
     final shapes = [sA, sB, sC];
     final fills = [cA, cB, cC];
     final miss = d <= 2 ? 8 : rng.nextInt(9);
@@ -148,54 +151,45 @@ class MatrixGenerator implements IqGenerator {
           return iqG(shapes[r], fills[c], turns: (r + c) % 4);
         case 5: // 열 방향으로 회전, 행마다 색
           return iqG(shapes[r % 2 == 0 ? 0 : 1], fills[r], turns: c);
-        case 6: // 셋째 행은 앞 두 행의 색을 더한 값
-          final fill = r < 2
-              ? fills[(r + c) % 3]
-              : (fills[c] + fills[(c + 1) % 3]) % 4;
-          return iqG(shapes[c % 2], fill, turns: d >= 4 ? r : 0);
+        case 6: // 색 줄이 오른쪽으로 한 칸씩 밀린다.
+          return iqG(shapes[c % 2], fills[(c + 3 - r) % 3], turns: r);
         case 7: // 모양이 대각처럼 밀리고 색은 열마다
           return iqG(shapes[(r + c) % 3], fills[c], turns: r);
-        case 8: // 세 규칙: 모양 순환, 색 합, 회전
+        case 8: // 모양과 색의 이동 방향이 반대다.
           return iqG(
             shapes[(r + c) % 3],
-            (fills[r] + fills[c]) % 4,
+            fills[(c + 3 - r) % 3],
             turns: (r * 2 + c) % 4,
           );
-        case 9: // 셋째 줄이 첫째와 둘째의 모양·색을 섞음
-          if (r < 2) return iqG(shapes[r], fills[c], turns: c % 2);
-          return iqG(
-            shapes[c % 2 == 0 ? 1 : 0],
-            (fills[0] + fills[c]) % 4,
-            turns: (c + 1) % 4,
-          );
-        case 10: // 모양·색·회전·표시가 서로 다른 주기로 순환
+        case 9: // 각 행이 같은 모양, 색은 열, 아래로 갈수록 시계 회전
+          return iqG(shapes[r], fills[c], turns: (r + c * 2) % 4);
+        case 10: // 행마다 모양이 한 칸, 색이 두 칸 이동한다.
           return iqG(
             shapes[(2 * r + c) % 3],
-            (fills[r] + 2 * fills[c]) % 4,
+            fills[(r + c) % 3],
             turns: (r + c) % 4,
             mark: (r + c) % 2,
           );
-        case 11: // 행과 열의 속성을 교차 결합
+        case 11: // 같은 대각선의 모양, 행의 색, 회전과 점
           return iqG(
             shapes[(r + 2 * c) % 3],
-            (fills[r] + fills[c]) % 4,
-            turns: (r * c + c) % 4,
-            mirrored: (r + c).isOdd,
+            fills[r],
+            turns: (2 * r + c) % 4,
+            mark: (r + c) % 2,
           );
-        case 12: // 대각선마다 모양·표시가 순환하고 회전은 누적
+        case 12: // 대각선마다 모양이 순환하고 회전은 누적
           return iqG(
             shapes[(r + c) % 3],
             fills[(2 * r + c) % 3],
             turns: (r * 2 + c * 3) % 4,
-            mark: (2 * r + c) % 2,
+            mark: c % 2,
           );
-        default: // 네 속성이 서로 다른 규칙으로 동시에 변함
+        default: // 모양은 왼쪽, 색은 오른쪽으로 이동하고 방향·점도 바뀐다.
           return iqG(
-            shapes[(2 * r + c) % 3],
-            (fills[(r + c) % 3] + r) % 4,
+            shapes[(r + c) % 3],
+            fills[(2 * r + c) % 3],
             turns: (r * 3 + c * 2) % 4,
-            mirrored: (r * 2 + c).isOdd,
-            mark: (r + 2 * c) % 2,
+            mark: (r + c) % 2,
           );
       }
     }
@@ -228,14 +222,14 @@ class MatrixGenerator implements IqGenerator {
       '행의 색과 열의 모양을 따라간다.',
       '모양과 색에 더해 칸마다 조금씩 돌아간다.',
       '행의 색과 열의 회전을 따라간다.',
-      '셋째 줄의 색은 앞 줄의 규칙을 이어 더한 값이다.',
-      '모양은 한 칸씩 밀리고 색은 열을 따른다.',
-      '모양·색·회전 규칙이 함께 적용된다.',
-      '셋째 줄은 첫째와 둘째 줄의 모양과 색을 섞는다.',
-      '모양·색·회전·표시가 서로 다른 주기로 함께 순환한다.',
-      '행과 열의 모양·색·회전·반전 규칙을 교차해 적용한다.',
-      '대각선의 모양·표시 순환과 누적 회전을 함께 적용한다.',
-      '모양·색·회전·반전·표시의 복합 규칙을 모두 적용한다.',
+      '아래 행은 색 순서를 오른쪽으로 한 칸 밀고, 방향도 시계 방향으로 90도 돌린다.',
+      '아래 행은 모양 순서를 왼쪽으로 한 칸 밀고 방향을 시계 방향으로 90도 돌린다. 색은 열마다 같다.',
+      '아래 행은 모양 순서를 왼쪽으로, 색 순서를 오른쪽으로 한 칸 민다. 방향은 오른쪽으로 90도, 아래로 180도 돈다.',
+      '모양은 같은 행, 색은 같은 열에서 같다. 방향은 오른쪽으로 180도, 아래로 시계 방향 90도 돈다.',
+      '아래 행은 모양 순서를 오른쪽으로, 색 순서를 왼쪽으로 한 칸 민다. 오른쪽·아래로 갈 때 90도씩 돌고 점의 유무가 바뀐다.',
+      '아래 행은 모양 순서를 왼쪽으로 두 칸 밀고 행마다 색이 같다. 방향은 오른쪽으로 90도, 아래로 180도 돌고 점은 이웃 칸마다 번갈아 나온다.',
+      '아래 행은 모양 순서를 왼쪽으로, 색 순서를 오른쪽으로 한 칸 민다. 방향은 오른쪽으로 반시계 90도, 아래로 180도 돌고 가운데 열에만 점이 있다.',
+      '아래 행은 모양 순서를 왼쪽으로, 색 순서를 오른쪽으로 한 칸 민다. 방향은 오른쪽으로 180도, 아래로 반시계 90도 돌며 점의 유무가 번갈아 바뀐다.',
     ];
     return IqItem(
       id: 'matrix-$difficulty-$seed',
@@ -283,7 +277,11 @@ class SeriesGenerator implements IqGenerator {
     final shape2 = picked[1];
     final fill = rng.nextInt(4);
     final startTurns = rng.nextInt(4);
-    final len = d >= 4 ? 5 : 4;
+    final len = switch (mode) {
+      1 || 3 || 4 || 6 || 9 => 5,
+      7 || 8 || 10 || 11 => 6,
+      _ => d >= 4 ? 5 : 4,
+    };
     final step = d == 1 ? 1 : (rng.nextBool() ? 1 : 3);
 
     IqGlyph at(int i) {
@@ -329,8 +327,7 @@ class SeriesGenerator implements IqGenerator {
           return iqG(
             i % 3 == 0 ? shape2 : shape,
             (fill + i * 2) % 4,
-            turns: (startTurns + i * i) % 4,
-            mirrored: i.isOdd,
+            turns: (startTurns + i * step) % 4,
             mark: i % 3 == 2 ? 1 : 0,
           );
         default: // 네 속성이 서로 다른 주기로 변화
@@ -338,8 +335,7 @@ class SeriesGenerator implements IqGenerator {
             i.isEven ? shape : shape2,
             (fill + i * 3) % 4,
             turns: (startTurns + i * (i + 1) ~/ 2) % 4,
-            mirrored: i % 3 == 1,
-            mark: i % 2,
+            mark: i % 3 == 1 ? 1 : 0,
           );
       }
     }
@@ -361,17 +357,17 @@ class SeriesGenerator implements IqGenerator {
     );
     const explain = [
       '도형이 같은 각만큼 돌아가며 이어진다.',
-      '색이 한 칸씩 바뀌며 이어진다.',
+      '처음 네 칸의 색 순서가 반복되므로 여섯째 칸은 둘째 칸과 같은 색이다.',
       '두 모양이 번갈아 나온다.',
-      '색과 방향이 함께 바뀐다.',
-      '모양이 순서대로 바뀐다.',
-      '돌아가는 각이 조금씩 커진다.',
-      '모양·색·방향이 함께 바뀐다.',
-      '여러 규칙이 겹치며 이어진다.',
-      '모양·색·방향과 가운데 점이 함께 바뀐다.',
-      '두 모양의 교대와 색·회전 폭·표시 규칙이 함께 이어진다.',
-      '모양·색·회전·반전·표시가 서로 다른 주기로 이어진다.',
-      '네 가지 이상의 속성 변화를 각각 추적해 다음 도형을 찾는다.',
+      '처음 네 칸의 색 순서가 반복되고, 방향은 매번 시계 방향으로 90도 돈다.',
+      '처음 네 칸의 모양 순서가 반복되므로 여섯째 칸은 둘째 칸과 같은 모양이다.',
+      '매번 시계 방향으로 90도씩 더 크게 돌린다. 한 바퀴(360도)는 제자리와 같다.',
+      '두 모양이 번갈아 나오고 처음 네 칸의 색 순서가 반복된다. 방향은 같은 각만큼 돌린다.',
+      '모양은 같은 것 둘과 다른 것 하나가 반복된다. 색과 점의 유무는 번갈아 바뀌고 방향은 일정하게 돈다.',
+      '모양은 같은 것 둘과 다른 것 하나가 반복된다. 색과 점의 유무는 번갈아 바뀌고 방향은 일정하게 돈다.',
+      '두 모양과 점의 유무는 번갈아 나오고, 네 칸의 색 순서는 반복된다. 시계 방향으로 돌리는 각은 매번 90도씩 커진다.',
+      '모양은 세 칸, 색은 두 칸마다 반복된다. 방향은 일정한 각만큼 돌고 매 세 번째 칸에 점을 찍는다.',
+      '모양은 두 칸, 색은 네 칸마다 반복되고 3칸 묶음의 둘째 칸에 점이 있다. 시계 방향으로 돌리는 각은 매번 90도씩 커진다.',
     ];
     return IqItem(
       id: 'series-$difficulty-$seed',
@@ -469,20 +465,30 @@ class AnalogyGenerator implements IqGenerator {
         b = iqG(s1, c2, turns: (t1 + 1) % 4);
         c = iqG(s2, c1, turns: t1);
         ans = iqG(s2, c2, turns: (t1 + 1) % 4);
-        explain = '첫 쌍은 색이 바뀌고 한 번 돌아간다. 같은 규칙으로 빈칸을 채운다.';
+        explain = '왼쪽 쌍과 같은 색으로 바꾸고 시계 방향으로 90도 돌린다.';
         break;
       default: // 회전+대칭
         b = a.rotated(1).flippedHorizontal();
         c = iqG(s2, c2, turns: t1);
         ans = c.rotated(1).flippedHorizontal();
-        explain = '첫 쌍은 돌린 뒤 좌우를 뒤집는다. 같은 규칙으로 빈칸을 채운다.';
+        explain = '시계 방향으로 90도 돌리고, 세로 거울에 비추어 좌우를 뒤집는다.';
         break;
     }
     final raw = iqDistinctGlyphs([
       ans,
-      a,
-      b,
       c,
+      if (mode == 3 || mode == 6) ...[
+        if (mode == 6) c.rotated(1),
+        if (mode == 6) c.rotated(1).flippedVertical() else c.flippedVertical(),
+        c.rotated(2),
+      ],
+      if (mode == 2 || mode == 5) ...[
+        c.rotated(2),
+        ans.rotated(2),
+        ans.copyWith(turns: c.turns),
+      ],
+      b,
+      a,
       iqG(s2, c1, turns: t1),
       ans.rotated(1),
       ans.copyWith(fill: (ans.fill + 1) % 4),
@@ -496,7 +502,13 @@ class AnalogyGenerator implements IqGenerator {
     return IqItem(
       id: 'analogy-$difficulty-$seed',
       typeId: type.id,
-      stem: '왼쪽 쌍과 같은 관계로 빈칸에 알맞은 것은?',
+      stem: switch (mode) {
+        2 => '왼쪽 쌍과 같은 방향으로 같은 각만큼 돌리면, 오른쪽 도형은 어떻게 보일까요?',
+        3 => '왼쪽 쌍과 같은 방향의 거울에 비추면, 오른쪽 도형은 어떻게 보일까요?',
+        5 => '왼쪽 쌍과 같이 색을 바꾸고 같은 각만큼 돌리면, 오른쪽 도형은 어떻게 보일까요?',
+        6 => '왼쪽 첫 도형은 시계 방향으로 90도 돌린 뒤 거울에 비춘 것입니다. 오른쪽에도 같은 순서와 거울 방향을 적용하면?',
+        _ => '왼쪽 쌍과 같은 관계로 빈칸에 알맞은 것은?',
+      },
       choices: _slotLabels,
       answerIndex: shuffled.answerIndex,
       explanationKo: explain,
@@ -579,13 +591,13 @@ class OddOneGenerator implements IqGenerator {
           explain = '넷 중 하나만 방향이 다르다.';
           break;
         case 3:
-          // 네 칸이 90도씩 이어지는 자리에서, 다른 하나만 색이 다르고 각이 180도 어긋난다.
+          // 배열 순서와 무관하게 점이 있는 세 도형을 묶는다.
           cells.add(
             isOdd
-                ? iqG(shape, (fill + 1) % 4, turns: (turns + i + 2) % 4)
-                : iqG(shape, fill, turns: (turns + i) % 4),
+                ? iqG(shape, fill, turns: (turns + i) % 4)
+                : iqG(shape, fill, turns: (turns + i) % 4, mark: 1),
           );
-          explain = '세 도형은 색이 같고 일정하게 돌아가는데, 하나만 색과 각이 어긋난다.';
+          explain = '세 도형에는 가운데 점이 있고 한 도형에만 점이 없다.';
           break;
         case 4:
           cells.add(
@@ -598,10 +610,10 @@ class OddOneGenerator implements IqGenerator {
         default:
           cells.add(
             isOdd
-                ? iqG(shape, (fill + 1) % 4, turns: (turns + i + 2) % 4)
-                : iqG(shape, fill, turns: (turns + i) % 4),
+                ? iqG(shape, fill, turns: (turns + i) % 4)
+                : iqG(shape, fill, turns: (turns + i) % 4, mark: 1),
           );
-          explain = '세 도형은 색이 같고 일정하게 돌아가는데, 하나만 색과 각이 어긋난다.';
+          explain = '세 도형에는 가운데 점이 있고 한 도형에만 점이 없다.';
           break;
       }
     }
@@ -901,8 +913,14 @@ class NumberRuleGenerator implements IqGenerator {
         final a = rng.nextInt(3) + 2;
         final b = a + 1 + rng.nextInt(3);
         final start = rng.nextInt(7) + 2;
-        seq = [start, start + a, start + a + b, start + a + b + a];
-        next = start + a + b + a + b;
+        seq = [
+          start,
+          start + a,
+          start + a + b,
+          start + 2 * a + b,
+          start + 2 * (a + b),
+        ];
+        next = seq.last + a;
         rule = '$a과(와) $b을(를) 번갈아 더한다.';
         break;
       case 6: // n(n+k) 비슷한 곱 후 더하기
@@ -919,14 +937,20 @@ class NumberRuleGenerator implements IqGenerator {
         break;
       case 7: // 두 칸 규칙 (1과 jump-1을 번갈아 더한다)
         final start = rng.nextInt(8) + 2;
-        final jump = rng.nextInt(4) + 2;
+        final jump = rng.nextInt(4) + 3;
         final second = jump - 1;
-        seq = [start, start + 1, start + jump, start + jump + 1];
-        next = start + jump * 2;
-        rule = second == 1 ? '일정한 수 1을 더한다.' : '1과 $second을(를) 번갈아 더한다.';
+        seq = [
+          start,
+          start + 1,
+          start + jump,
+          start + jump + 1,
+          start + jump * 2,
+        ];
+        next = seq.last + 1;
+        rule = "+1과 +$second를 번갈아 적용한다.";
         break;
       default: // 곱하고 빼기
-        final start = rng.nextInt(6) + 3;
+        final start = rng.nextInt(6) + 4;
         final sub = rng.nextInt(3) + 1;
         seq = [
           start,

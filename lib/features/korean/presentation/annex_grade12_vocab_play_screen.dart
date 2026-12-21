@@ -11,6 +11,7 @@ import 'package:morpheusmath/core/services/word_tts_service.dart';
 import 'package:morpheusmath/features/korean/data/annex_grade12_vocab_activities.dart';
 import 'package:morpheusmath/features/korean/data/annex_grade12_vocabulary.dart';
 import 'package:morpheusmath/features/korean/presentation/elementary_sound_settings_sheet.dart';
+import 'package:morpheusmath/features/korean/services/korean_read_aloud_session.dart';
 
 /// 글자 카드 맞추기에서 문제와 보기를 좌우로 두는 최소 너비.
 /// 이보다 좁은 세로 화면에서는 위아래로 두고, 보기는 2행 n열을 유지한다.
@@ -79,6 +80,32 @@ class _AnnexGrade12VocabPlayScreenState
   var _reported = false;
   var _previewing = false;
 
+  WordTtsService? _activeTts;
+  late final KoreanReadAloudSession _readAloud = KoreanReadAloudSession(
+    speak: (text, isCurrent) {
+      final WordTtsService tts = _activeTts ??
+          ref.read<WordTtsService>(wordTtsServiceProvider);
+      _activeTts = tts;
+      return tts.speakKoreanAtRateWhile(
+        text,
+        isCurrent,
+        rate: ref.read(hangulSpeechRateProvider),
+      );
+    },
+    stopAudio: () async {
+      await _activeTts?.stop();
+    },
+    onChanged: () {
+      if (mounted) setState(() {});
+    },
+  );
+
+  @override
+  void dispose() {
+    _readAloud.dispose();
+    super.dispose();
+  }
+
   @override
   void initState() {
     super.initState();
@@ -132,28 +159,22 @@ class _AnnexGrade12VocabPlayScreenState
     return cards;
   }
 
-  Future<void> _speak(String text) async {
-    if (text.trim().isEmpty) return;
-    await ref
-        .read(wordTtsServiceProvider)
-        .speakKorean(text, rate: ref.read(hangulSpeechRateProvider));
-  }
-
   Future<void> _maybeSpeakListen() async {
     if (_session.isEmpty || _session.finished) return;
     if (_session.current.kind != AnnexVocabActivityKind.listenChoice) return;
-    await _speak(_session.current.speakText);
+    await _readAloud.play(_session.current.speakText);
   }
 
   Future<void> _readPrompt() async {
     if (_session.finished || _session.isEmpty) return;
+    if (_readAloud.isReading) {
+      _readAloud.stop();
+      return;
+    }
     final question = _session.current;
-    final text = question.speakText.isNotEmpty
-        ? question.speakText
-        : (question.kind == AnnexVocabActivityKind.meaningChoice
-              ? question.prompt
-              : question.prompt);
-    await _speak(text);
+    await _readAloud.play(
+      question.speakText.isNotEmpty ? question.speakText : question.prompt,
+    );
   }
 
   void _playSound(bool correct) {
@@ -268,6 +289,7 @@ class _AnnexGrade12VocabPlayScreenState
 
   void _next() {
     if (!_session.canAdvance) return;
+    _readAloud.stop();
     _session.next();
     if (_session.finished && !_reported) {
       _reported = true;
@@ -285,6 +307,7 @@ class _AnnexGrade12VocabPlayScreenState
   }
 
   void _restart() {
+    _readAloud.stop();
     setState(() {
       _session = AnnexVocabSession.forLevel(
         widget.levelNumber,
@@ -460,6 +483,7 @@ class _AnnexGrade12VocabPlayScreenState
         selected: _picked,
         resolved: _session.resolved,
         onRead: _readPrompt,
+        isReading: _readAloud.isReading,
         onChoose: _onChoice,
       ),
       AnnexVocabActivityKind.listenChoice => _ChoiceActivity(
@@ -470,6 +494,7 @@ class _AnnexGrade12VocabPlayScreenState
         selected: _picked,
         resolved: _session.resolved,
         onRead: _readPrompt,
+        isReading: _readAloud.isReading,
         onChoose: _onChoice,
         readLabel: '다시 들려 주기',
       ),
@@ -482,6 +507,7 @@ class _AnnexGrade12VocabPlayScreenState
         resolved: _session.resolved,
         onPlace: _placeBlank,
         onRead: _readPrompt,
+        isReading: _readAloud.isReading,
       ),
       AnnexVocabActivityKind.syllableBlocks => _SyllableActivity(
         prompt: question.prompt,
@@ -494,6 +520,7 @@ class _AnnexGrade12VocabPlayScreenState
         onPlace: _placeSyllable,
         onClear: _clearSyllableSlot,
         onRead: _readPrompt,
+        isReading: _readAloud.isReading,
       ),
       AnnexVocabActivityKind.cardMatch => _MatchActivity(
         cards: _cards,
@@ -541,18 +568,28 @@ class _Panel extends StatelessWidget {
 }
 
 class _ReadButton extends StatelessWidget {
-  const _ReadButton({required this.onPressed, this.label = '문제 읽어 주기'});
+  const _ReadButton({
+    required this.onPressed,
+    required this.isReading,
+    this.label = '문제 읽어 주기',
+  });
 
   final VoidCallback onPressed;
   final String label;
+  final bool isReading;
 
   @override
   Widget build(BuildContext context) {
     return OutlinedButton.icon(
       key: const Key('annex-vocab-read'),
       onPressed: onPressed,
-      icon: const Icon(Icons.record_voice_over_rounded),
-      label: FittedBox(fit: BoxFit.scaleDown, child: Text(label)),
+      icon: Icon(
+        isReading ? Icons.stop_rounded : Icons.record_voice_over_rounded,
+      ),
+      label: FittedBox(
+        fit: BoxFit.scaleDown,
+        child: Text(isReading ? '그만 읽기' : label),
+      ),
       style: OutlinedButton.styleFrom(
         foregroundColor: const Color(0xFF287BC1),
         side: const BorderSide(color: Color(0xFF9ED7F2), width: 2),
@@ -573,6 +610,7 @@ class _ChoiceActivity extends StatelessWidget {
     required this.selected,
     required this.resolved,
     required this.onRead,
+    required this.isReading,
     required this.onChoose,
     this.readLabel = '문제 읽어 주기',
   });
@@ -584,6 +622,7 @@ class _ChoiceActivity extends StatelessWidget {
   final String? selected;
   final bool resolved;
   final VoidCallback onRead;
+  final bool isReading;
   final ValueChanged<String> onChoose;
   final String readLabel;
 
@@ -609,7 +648,11 @@ class _ChoiceActivity extends StatelessWidget {
                     ),
                   ),
                   const SizedBox(height: 16),
-                  _ReadButton(onPressed: onRead, label: readLabel),
+                  _ReadButton(
+                    onPressed: onRead,
+                    isReading: isReading,
+                    label: readLabel,
+                  ),
                 ],
               ),
             ),
@@ -720,6 +763,7 @@ class _BlankActivity extends StatelessWidget {
     required this.resolved,
     required this.onPlace,
     required this.onRead,
+    required this.isReading,
   });
 
   final String prompt;
@@ -730,6 +774,7 @@ class _BlankActivity extends StatelessWidget {
   final bool resolved;
   final ValueChanged<String> onPlace;
   final VoidCallback onRead;
+  final bool isReading;
 
   @override
   Widget build(BuildContext context) {
@@ -792,7 +837,7 @@ class _BlankActivity extends StatelessWidget {
                     ),
                   ),
                   const SizedBox(height: 8),
-                  _ReadButton(onPressed: onRead),
+                  _ReadButton(onPressed: onRead, isReading: isReading),
                 ],
               ),
             ),
@@ -846,6 +891,7 @@ class _SyllableActivity extends StatelessWidget {
     required this.onPlace,
     required this.onClear,
     required this.onRead,
+    required this.isReading,
   });
 
   final String prompt;
@@ -858,6 +904,7 @@ class _SyllableActivity extends StatelessWidget {
   final void Function(int slot, String block) onPlace;
   final ValueChanged<int> onClear;
   final VoidCallback onRead;
+  final bool isReading;
 
   @override
   Widget build(BuildContext context) {
@@ -935,7 +982,7 @@ class _SyllableActivity extends StatelessWidget {
                 ],
               ),
               const SizedBox(height: 12),
-              _ReadButton(onPressed: onRead),
+              _ReadButton(onPressed: onRead, isReading: isReading),
             ],
           ),
         );

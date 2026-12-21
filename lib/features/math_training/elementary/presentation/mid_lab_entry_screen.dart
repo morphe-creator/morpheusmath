@@ -19,15 +19,18 @@ class MidLabEntryScreen extends StatelessWidget {
     super.key,
     this.enableSound = true,
     this.store,
+    this.showSubjectPickerOnEntry = false,
   });
 
   final bool enableSound;
   final ElemProgressStore? store;
+  final bool showSubjectPickerOnEntry;
 
   @override
   Widget build(BuildContext context) {
     return ElemLabGradePicker(
       combined: true,
+      showSubjectPickerOnEntry: showSubjectPickerOnEntry,
       enableSound: enableSound,
       store: store,
       corner: FutureBuilder<bool>(

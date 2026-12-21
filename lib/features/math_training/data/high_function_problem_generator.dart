@@ -1,5 +1,7 @@
 import 'dart:math';
 
+import 'rational_horong_supplement.dart';
+
 import 'package:morpheusmath/features/math_training/advanced/function/advanced_function_units.dart';
 import 'package:morpheusmath/features/math_training/data/constant_function_bank.dart';
 import 'package:morpheusmath/features/math_training/data/correspondence_bank.dart';
@@ -279,7 +281,11 @@ class HighFunctionProblemGenerator {
     while (problems.length < count && attempts < count * 160) {
       attempts++;
       _rejectLast = false;
-      final p = _one(levelId, attempts, typeId: typeId);
+      final p = typeId == null &&
+              rationalSupplementIds.contains(levelId) &&
+              attempts % 4 == 0
+          ? rationalSupplement(levelId, attempts ~/ 4 - 1, _random)
+          : _one(levelId, attempts, typeId: typeId);
       if (p == null) continue;
       // 함수 일반: 오답이 정답과 같아지는 수(예: a=c=1)는 버린다.
       if (_rejectLast) continue;

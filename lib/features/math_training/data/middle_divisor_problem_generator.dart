@@ -1,4 +1,5 @@
 import 'dart:math';
+import '../domain/solution_hint_resolver.dart' show encodeHorongHint;
 
 import 'package:morpheusmath/features/math_training/domain/math_problem.dart';
 import 'package:morpheusmath/features/math_training/domain/exponent_superscript.dart';
@@ -82,6 +83,43 @@ class MiddleDivisorProblemGenerator {
       return 19 + n; // 최소공배수-01 → 20
     }
     return null;
+  }
+
+  MathProblem _reviewedDivisorBridge(int level, Random r) {
+    final s = 2 + r.nextInt(7);
+    late final int answer;
+    late final String q, ask, why, step, end;
+    if (level == 13) {
+      final a = 12*s, b = 20*s, g = 4*s, cap = 3*s;
+      answer = 2*s;
+      q = '${a}와 ${b}의 공약수 중 $cap 이하인 가장 큰 수는?';
+      ask = '최대공약수를 바로 답으로 적어도 될까? 이번에는 크기 제한이 있어.';
+      why = '최대공약수 ${g}는 공약수이지만 ${cap}보다 커서 답이 아니야.';
+      step = '${g}의 약수만 확인하자. $g 자체를 빼면 가장 큰 후보는 2로 나눈 ${answer}야.';
+      end = '${answer}는 $cap 이하이므로 답은 ${answer}야.';
+    } else if (level == 18) {
+      final a = 15*s + 2, b = 21*s + 3;
+      final netA = a-2, netB = b-3;
+      answer = 3*s;
+      q = '전시 카드 ${a}장과 안내 카드 ${b}장이 있어. 전시 카드 2장과 안내 카드 3장을 보관하고, 나머지를 같은 구성의 꾸러미로 남김없이 나눈다면 최대 몇 꾸러미를 만들 수 있을까?';
+      ask = '꾸러미 수로 나누어야 하는 건 처음 개수일까, 나중에 담는 개수일까?';
+      why = '기존엔 전부 나눴지만 이번엔 보관하는 카드가 있어. 처음 개수로 최대공약수를 구하면 다른 문제를 푸는 셈이야.';
+      step = '실제로 나누는 ${netA}장과 ${netB}장의 최대공약수를 구하자.';
+      end = '15와 21의 최대공약수가 3이므로 답은 ${answer}야. 각 꾸러미에는 전시 카드 5장과 안내 카드 7장이 들어가.';
+    } else {
+      final a = 4*s, b = 6*s, start = 1+r.nextInt(3), period = 12*s;
+      final once = start+period;
+      final after = once+1+r.nextInt(period-1);
+      answer = once+period;
+      q = '전광판 두 대가 개장 ${start}분 후 처음으로 함께 갱신되었다. 이후 각각 ${a}분, ${b}분 간격으로 갱신된다. 개장 ${after}분 후부터 확인하면 처음으로 함께 갱신되는 때는 개장 몇 분 후인가?';
+      ask = '최소공배수는 함께 갱신되는 간격이야. 그 간격을 개장부터 세면 될까?';
+      why = '기존에는 처음부터 함께 시작했지만, 이번에는 ${start}분 후 함께 시작했어. 공배수를 세는 기준이 달라.';
+      step = '${a}와 ${b}의 최소공배수는 ${period}야. 개장 기준으로는 $start, $once, ${answer}분 순서야.';
+      end = '${once}분은 확인을 시작하는 ${after}분보다 일러. 따라서 답은 ${answer}분 후야.';
+    }
+    return MathProblem(question: q, answer: '$answer',
+      hint: encodeHorongHint([ask, why, step, end]),
+      explanation: '$step\n$end', horizontalLayout: true);
   }
 
   /// 약수의 뜻 + 약수 고르기 (중복 레벨 통합)
@@ -2050,7 +2088,8 @@ class MiddleDivisorProblemGenerator {
         _ => _gcdPrimeFactorTheoryExample(r),
       };
 
-  MathProblem _gcdApplicationVariants(Random r) => switch (r.nextInt(5)) {
+  MathProblem _gcdApplicationVariants(Random r) => switch (r.nextInt(6)) {
+        5 => _reviewedDivisorBridge(18, r),
         0 => _gcdAppCandy(r),
         1 => _gcdAppRopeCut(r),
         2 => _gcdAppSquareTile(r),
@@ -2059,7 +2098,8 @@ class MiddleDivisorProblemGenerator {
       };
 
   /// 공약수 나열·개수 — 주관식 (나열·개수·최댓값)
-  MathProblem _gcdListCommonDivisors(Random r) => switch (r.nextInt(5)) {
+  MathProblem _gcdListCommonDivisors(Random r) => switch (r.nextInt(6)) {
+        5 => _reviewedDivisorBridge(13, r),
         0 => _gcdListCommonDivisorsDirect(r),
         1 => _gcdListCommonDivisorsCount(r),
         2 => _gcdCommonDivisorsCountFromGcd(r),
@@ -2727,7 +2767,8 @@ class MiddleDivisorProblemGenerator {
         _ => _lcmTwoFromGcd(r),
       };
 
-  MathProblem _lcmApplicationVariants(Random r) => switch (r.nextInt(5)) {
+  MathProblem _lcmApplicationVariants(Random r) => switch (r.nextInt(6)) {
+        5 => _reviewedDivisorBridge(28, r),
         0 => _lcmAppBus(r),
         1 => _lcmAppBell(r),
         2 => _lcmAppTrack(r),

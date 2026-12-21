@@ -1,3 +1,4 @@
+import '../data/korean_vocabulary_usage.dart';
 import 'dart:async';
 
 import 'dart:math';
@@ -184,6 +185,44 @@ class _NonfictionConcept extends StatelessWidget {
                   ),
                 ),
               if (term.glossary.isNotEmpty) const SizedBox(height: 12),
+              FutureBuilder<KoreanVocabularyUsage>(
+                future: KoreanVocabularyUsage.load(),
+                initialData: KoreanVocabularyUsage.current,
+                builder: (context, snapshot) {
+                  final sample = snapshot.data?.nonfiction[term.id];
+                  if (sample == null) return const SizedBox.shrink();
+                  return Container(
+                    key: const ValueKey('korean-nfic-reviewed-example'),
+                    margin: const EdgeInsets.only(bottom: 16),
+                    padding: const EdgeInsets.all(12),
+                    decoration: BoxDecoration(
+                      color: SocialStudyChrome.paperDeep,
+                      borderRadius: BorderRadius.circular(12),
+                    ),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        const Text(
+                          '어휘 사용 예시',
+                          style: TextStyle(
+                            color: SocialStudyChrome.seal,
+                            fontWeight: FontWeight.w800,
+                          ),
+                        ),
+                        const SizedBox(height: 6),
+                        Text(
+                          sample,
+                          style: const TextStyle(
+                            color: Color(0xFF12345B),
+                            fontSize: 16,
+                            height: 1.5,
+                          ),
+                        ),
+                      ],
+                    ),
+                  );
+                },
+              ),
               for (final paragraph in term.paragraphs) ...[
                 Text(
                   paragraph,
@@ -212,8 +251,7 @@ class _NonfictionPractice extends StatefulWidget {
 
   final KoreanNonfictionTerm term;
   final int? questionLimit;
-  final void Function(VoidCallback? action, String? label)
-      onNextActionChanged;
+  final void Function(VoidCallback? action, String? label) onNextActionChanged;
 
   @override
   State<_NonfictionPractice> createState() => _NonfictionPracticeState();
@@ -450,10 +488,7 @@ class _NonfictionPracticeState extends State<_NonfictionPractice> {
             const SizedBox(height: 6),
             Text(
               question.note,
-              style: const TextStyle(
-                color: Color(0xFF294966),
-                height: 1.45,
-              ),
+              style: const TextStyle(color: Color(0xFF294966), height: 1.45),
             ),
           ],
         ],

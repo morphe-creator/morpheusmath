@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:math';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -34,12 +35,15 @@ EntranceSubjectResult _result(int score, {int? semester}) =>
       completedAt: DateTime(2026, 11, 24, 22),
     );
 
-EntranceSubjectResult _koreanResult(int score, {required LearnerGradeChoice grade}) {
+EntranceSubjectResult _koreanResult(
+  int score, {
+  required LearnerGradeChoice grade,
+}) {
   final verdict = score >= 80
       ? EntranceVerdict.ahead
       : score >= 60
-          ? EntranceVerdict.onLevel
-          : EntranceVerdict.below;
+      ? EntranceVerdict.onLevel
+      : EntranceVerdict.below;
   return EntranceSubjectResult(
     score: score,
     verdict: verdict,
@@ -69,12 +73,20 @@ void main() {
       expect(st.unreadLetters, {EntranceSubject.korean});
 
       final reset = st.resetSubjectForRetake(EntranceSubject.math);
-      expect(reset.statusOf(EntranceSubject.math).kind, EntranceStatusKind.notStarted);
+      expect(
+        reset.statusOf(EntranceSubject.math).kind,
+        EntranceStatusKind.notStarted,
+      );
       expect(reset.statusOf(EntranceSubject.korean).isCompleted, isTrue);
       expect(reset.statusOf(EntranceSubject.korean).result!.score, 85);
       expect(reset.storyEpisode1Unlocked, isTrue);
       expect(reset.resumeIndexOf(EntranceSubject.math), 0);
-      expect(reset.withProgress(EntranceSubject.math, nextIndex: 2).resumeIndexOf(EntranceSubject.math), 2);
+      expect(
+        reset
+            .withProgress(EntranceSubject.math, nextIndex: 2)
+            .resumeIndexOf(EntranceSubject.math),
+        2,
+      );
       expect(st.resetSubjectForRetake(EntranceSubject.english), same(st));
     });
 
@@ -115,13 +127,15 @@ void main() {
       expect(await exam.beginRetake(EntranceSubject.math), isFalse);
 
       final state = container.read(entranceExamControllerProvider);
-      expect(state.statusOf(EntranceSubject.math).kind, EntranceStatusKind.notStarted);
+      expect(
+        state.statusOf(EntranceSubject.math).kind,
+        EntranceStatusKind.notStarted,
+      );
       expect(state.statusOf(EntranceSubject.korean).isCompleted, isTrue);
       expect(state.storyEpisode1Unlocked, isTrue);
-      expect(
-        container.read(entranceExamRetakeControllerProvider),
-        {EntranceSubject.math},
-      );
+      expect(container.read(entranceExamRetakeControllerProvider), {
+        EntranceSubject.math,
+      });
 
       await exam.complete(EntranceSubject.math, _result(95));
       final after = container.read(entranceExamControllerProvider);
@@ -162,6 +176,153 @@ void main() {
     });
   });
 
+  test(
+    'paid restart refuses a second debit and preserves first-completion rewards',
+    () async {
+      SharedPreferences.setMockInitialValues({});
+      final prefs = await SharedPreferences.getInstance();
+      final container = ProviderContainer(
+        overrides: [sharedPreferencesProvider.overrideWithValue(prefs)],
+      );
+      addTearDown(container.dispose);
+      final controller = container.read(
+        entranceExamControllerProvider.notifier,
+      );
+      await controller.saveProgress(EntranceSubject.math, nextIndex: 5);
+      final debit = Completer<bool>();
+      var debits = 0;
+      var refunds = 0;
+      Future<bool> spend() {
+        debits++;
+        return debit.future;
+      }
+
+      Future<void> refund() async {
+        refunds++;
+      }
+
+      final pending = controller.restartDiagnostic(
+        EntranceSubject.math,
+        spend: spend,
+        refund: refund,
+      );
+      expect(
+        await controller.restartDiagnostic(
+          EntranceSubject.math,
+          spend: spend,
+          refund: refund,
+        ),
+        EntranceRestartResult.unavailable,
+      );
+      debit.complete(true);
+      expect(await pending, EntranceRestartResult.started);
+      expect(debits, 1);
+      expect(refunds, 0);
+      expect(
+        container
+            .read(entranceExamControllerProvider)
+            .resumeIndexOf(EntranceSubject.math),
+        0,
+      );
+      expect(container.read(entranceExamRetakeControllerProvider), isEmpty);
+      await controller.complete(EntranceSubject.math, _result(72));
+      expect(
+        container.read(entranceExamControllerProvider).unreadLetters,
+        contains(EntranceSubject.math),
+      );
+    },
+  );
+
+  test(
+    'insufficient payment keeps the assessment and retake credit intact',
+    () async {
+      SharedPreferences.setMockInitialValues({});
+      final prefs = await SharedPreferences.getInstance();
+      final container = ProviderContainer(
+        overrides: [sharedPreferencesProvider.overrideWithValue(prefs)],
+      );
+      addTearDown(container.dispose);
+      final controller = container.read(
+        entranceExamControllerProvider.notifier,
+      );
+      await controller.complete(EntranceSubject.math, _result(72));
+      var refunds = 0;
+      expect(
+        await controller.restartDiagnostic(
+          EntranceSubject.math,
+          spend: () async => false,
+          refund: () async {
+            refunds++;
+          },
+        ),
+        EntranceRestartResult.insufficientStars,
+      );
+      expect(
+        container
+            .read(entranceExamControllerProvider)
+            .statusOf(EntranceSubject.math)
+            .result
+            ?.score,
+        72,
+      );
+      expect(container.read(entranceExamRetakeControllerProvider), isEmpty);
+      expect(refunds, 0);
+    },
+  );
+
+  test('paid start reserves exactly one resumable attempt', () async {
+    SharedPreferences.setMockInitialValues({});
+    final prefs = await SharedPreferences.getInstance();
+    final box = ProviderContainer(
+      overrides: [sharedPreferencesProvider.overrideWithValue(prefs)],
+    );
+    addTearDown(box.dispose);
+    final controller = box.read(entranceExamControllerProvider.notifier);
+    final debit = Completer<bool>();
+    var balance = 5;
+    Future<bool> spend() async {
+      if (!await debit.future || balance < 5) return false;
+      balance -= 5;
+      return true;
+    }
+
+    Future<void> refund() async {
+      balance += 5;
+    }
+
+    Future<EntranceRestartResult> start() => controller.beginPaidDiagnostic(
+      EntranceSubject.math,
+      spend: spend,
+      refund: refund,
+    );
+    final pending = start();
+    expect(await start(), EntranceRestartResult.unavailable);
+    debit.complete(true);
+    expect(await pending, EntranceRestartResult.started);
+    expect(await start(), EntranceRestartResult.unavailable);
+    expect(balance, 0);
+    expect(
+      box
+          .read(entranceExamRepositoryProvider)
+          .load()
+          .statusOf(EntranceSubject.math)
+          .isInProgress,
+      isTrue,
+    );
+    expect(
+      await controller.resetDiagnostic(EntranceSubject.math),
+      EntranceRestartResult.started,
+    );
+    expect(balance, 0);
+    expect(await start(), EntranceRestartResult.insufficientStars);
+    expect(
+      box
+          .read(entranceExamControllerProvider)
+          .statusOf(EntranceSubject.math)
+          .kind,
+      EntranceStatusKind.notStarted,
+    );
+  });
   group('다시 보기 문항 제외', () {
     test('이미 쓴 문항을 빼고, 모자라면 그 문항으로 채운다', () {
       const grade = LearnerGradeChoice.e4;

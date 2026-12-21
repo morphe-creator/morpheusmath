@@ -145,7 +145,7 @@ final ElemTree _h3Integ1 = manuscriptTree(
   id: '고3-적분법-01',
   title: '여러 가지 함수의 적분',
   codes: _codes1,
-  summary: '미분 공식을 거꾸로 읽어요. ∫eˣdx = eˣ + C, ∫{1/x}dx = ln|x| + C, ∫aˣdx = {aˣ/ln a} + C, ∫sin x dx = −cos x + C, ∫cos x dx = sin x + C, ∫sec²x dx = tan x + C예요.',
+  summary: '미분 공식을 거꾸로 읽어요. ∫eˣdx = eˣ + C, ∫{1/x}dx = ln|x| + C (0을 포함하지 않는 구간), ∫aˣdx = {aˣ/ln a} + C (a > 0, a ≠ 1)예요. a = 1이면 ∫1dx = x + C예요. ∫sin x dx = −cos x + C, ∫cos x dx = sin x + C, ∫sec²x dx = tan x + C (cos x ≠ 0인 구간)예요.',
   stages: [
     stage('고3-적분법-01', 'check', _check, '개념 이해', 25, 'H3-IN-01-K', tidyGen(_t1Check)),
     stage('고3-적분법-01', 'compute', _c, 'eˣ · {1/x} · aˣ · 삼각함수의 정적분', 45, 'H3-IN-01-C', tidyGen(_t1Calc)),

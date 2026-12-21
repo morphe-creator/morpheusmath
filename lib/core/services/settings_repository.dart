@@ -167,6 +167,9 @@ final preferredCloudAiProviderProvider =
     );
 
 class SettingsRepository {
+  // Second-language layouts can read this even before a preference is set.
+  bool getLeftHanded() => _prefs.getBool('left_handed') ?? false;
+
   SettingsRepository(this._prefs);
 
   final SharedPreferences _prefs;

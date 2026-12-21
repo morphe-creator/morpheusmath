@@ -4721,6 +4721,8 @@ class _GeometryDiagramPainter extends CustomPainter {
         _drawTrapezoidLabeled(canvas, size);
       case 'diagonals':
         _drawParallelogramWithDiagonals(canvas, size);
+      case 'diagonalComparison':
+        _drawDiagonalComparison(canvas, size);
       case 'condition':
         _drawLabeledQuad(
           canvas,
@@ -4948,6 +4950,40 @@ class _GeometryDiagramPainter extends CustomPainter {
         ..color = color
         ..strokeWidth = 1.8,
     );
+  }
+
+  void _drawDiagonalComparison(Canvas canvas, Size size) {
+    final known = extras.markedSides;
+    if (known.isEmpty) return;
+    final h = double.tryParse(known[0]) ?? 1.0;
+    final b = known.length > 1 ? double.tryParse(known[1]) ?? h : h;
+    final d = known.length > 2 ? double.tryParse(known[2]) ?? h : h;
+    final unit = math.min(size.width * .30 / h, size.height * .31 / math.max(b, d));
+    final o = Offset(size.width * .50, size.height * .47 + (b - d) * unit / 2);
+    final a = o - Offset(h * unit, 0);
+    final c = o + Offset(h * unit, 0);
+    final bPoint = o - Offset(0, b * unit);
+    final dPoint = o + Offset(0, d * unit);
+    _drawPolygon(canvas, [a, bPoint, c, dPoint], Colors.lightGreenAccent);
+    final diag = Paint()..color = Colors.lightBlueAccent..strokeWidth = 2;
+    canvas.drawLine(a, c, diag);
+    canvas.drawLine(bPoint, dPoint, diag);
+    canvas.drawPath(
+      Path()..moveTo(o.dx - 8, o.dy)..lineTo(o.dx - 8, o.dy - 8)..lineTo(o.dx, o.dy - 8),
+      diag..style = PaintingStyle.stroke,
+    );
+    _text(canvas, 'A', a + const Offset(-17, -8), Colors.white);
+    _text(canvas, 'B', bPoint + const Offset(6, -12), Colors.white);
+    _text(canvas, 'C', c + const Offset(6, -8), Colors.white);
+    _text(canvas, 'D', dPoint + const Offset(6, 1), Colors.white);
+    _text(canvas, 'O', o + const Offset(5, 3), Colors.amberAccent);
+    _labelAtMidpoint(canvas, a, o, known[0], const Offset(-9, 5), Colors.amberAccent);
+    _labelAtMidpoint(canvas, o, c, known[0], const Offset(-5, 5), Colors.amberAccent);
+    if (known.length > 2) {
+      _labelAtMidpoint(canvas, bPoint, o, known[1], const Offset(6, -9), Colors.amberAccent);
+      _labelAtMidpoint(canvas, o, dPoint, known[2], const Offset(6, -3), Colors.amberAccent);
+    }
+    _text(canvas, '개략도 · 단위 cm', Offset(size.width * .30, size.height * .89), Colors.white70, fontSize: 11);
   }
 
   void _drawParallelogramWithDiagonals(Canvas canvas, Size size) {

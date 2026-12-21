@@ -21,6 +21,7 @@ import 'sail_controller.dart';
 import 'sail_corp_ui.dart';
 import 'sail_dialogs.dart';
 import 'sail_sound_ui.dart';
+import 'sail_info_button.dart';
 import 'sail_theme.dart';
 
 /// 패널 틀(제목 + 닫기 + 스크롤 본문).
@@ -153,8 +154,21 @@ class _SailMarketPanelState extends State<SailMarketPanel> {
             glow: SailColors.gold.withValues(alpha: 0.6),
             padding: const EdgeInsets.all(8),
             child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-              Text('흥정하기 · 신뢰도 ${e.trustScoreOf(port)}', style: kSailBody.copyWith(fontWeight: FontWeight.w800)),
-              const Text('성공하면 다음 거래 한 번을 깎아 줘요(살 때 할인, 팔 때 웃돈). 무리하면 신뢰도가 떨어져요.', style: kSailDim),
+              Row(children: [
+                Expanded(
+                  child: Text('흥정하기 · 신뢰도 ${e.trustScoreOf(port)}', style: kSailBody.copyWith(fontWeight: FontWeight.w800)),
+                ),
+                const SailInfoButton(
+                  key: ValueKey('sail-info-haggle'),
+                  title: '흥정',
+                  lines: [
+                    '성공하면 다음 거래 한 번을 깎아 줘요(살 때 할인, 팔 때 웃돈).',
+                    '5%는 언제나, 10%는 신뢰도 30 이상, 15%는 신뢰도 60 이상이어야 시도할 수 있어요.',
+                    '신뢰도가 높을수록 성공 확률이 올라가요. 거절당하면 신뢰도 −3, 그 항구는 하루 동안 흥정할 수 없어요.',
+                    '행운의 나침반을 쓰면 다음 흥정 성공률이 +20%p 올라가요(흥정할 때 1개 써요).',
+                  ],
+                ),
+              ]),
               const SizedBox(height: 4),
               Wrap(spacing: 6, runSpacing: 6, children: [
                 for (final tier in const [5, 10, 15])
@@ -570,6 +584,8 @@ class _SailVoyagePanelState extends State<SailVoyagePanel> {
                 Text('${sailFmt(est.prepaid)}두캇',
                     key: const ValueKey('sail-prepaid'),
                     style: kSailTitle.copyWith(color: SailColors.gold)),
+                if (est.freeDeparturesRemaining > 0)
+                  Text('첫 출항 지원 · ${est.freeDeparturesRemaining}회 남음', style: kSailDim),
               ]),
             ),
             SailHoloButton(
@@ -875,7 +891,18 @@ class SailTavernPanel extends StatelessWidget {
       icon: Icons.local_bar_rounded,
       onClose: () => c.openPanel(SailPanel.none),
       children: [
-        const Text('소문 사기 — 상관이 없는 항구의 시세를 알아봐요(그 순간의 시세예요).', style: kSailDim),
+        Row(children: [
+          const Expanded(child: Text('소문 사기 · 다른 항구 시세', style: kSailDim)),
+          SailInfoButton(
+            key: const ValueKey('sail-info-rumor'),
+            title: '소문과 은행',
+            lines: [
+              '상관이 없는 항구의 시세를 알아봐요. 산 순간의 시세라서 시간이 지나면 달라질 수 있어요.',
+              '소문 값은 ${SailEngine.rumorFee}두캇이에요. 비서 동료를 고용하면 정보판단력 1점마다 1두캇씩 깎아 줘요.',
+              '은행에서 ${sailFmt(SailEngine.loanUnit)}두캇을 빌리면 이자 ${SailEngine.loanInterestPct}%를 더해 갚아야 해요. 시즌 성적에서 빚은 빼고 계산해요.',
+            ],
+          ),
+        ]),
         for (final p in kSailPorts.where((p) => !c.state.posts.contains(p.id)))
           ListTile(
             dense: true,
@@ -889,13 +916,13 @@ class SailTavernPanel extends StatelessWidget {
             trailing: SailHoloButton(
               key: ValueKey('sail-rumor-${p.id}'),
               dense: true,
-              label: '${SailEngine.rumorFee}두캇',
+              label: '${e.rumorFeeNow}두캇',
               onPressed: () => _toast(context, c.buyRumor(p.id).message),
             ),
           ),
         const Divider(color: SailColors.holoDim),
         Text('은행 · 빚 ${sailFmt(c.state.debt)}두캇', style: kSailDim),
-        Text('${sailFmt(SailEngine.loanUnit)}두캇을 빌리면 이자 ${SailEngine.loanInterestPct}%를 더해 갚아야 해요. 시즌 성적에서 빚은 빼고 계산해요.', style: kSailBody),
+        Text('${sailFmt(SailEngine.loanUnit)}두캇 대출 · 이자 ${SailEngine.loanInterestPct}%', style: kSailBody),
         const SizedBox(height: 4),
         Wrap(spacing: 6, children: [
           SailHoloButton(key: const ValueKey('sail-borrow'), dense: true, color: SailColors.warn, label: '빌리기', onPressed: () => _toast(context, c.borrow().message)),

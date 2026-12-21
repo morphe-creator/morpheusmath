@@ -212,6 +212,17 @@ class QuizSoundService {
     }
   }
 
+  /// Dialogue arrivals use their own quieter cue, not the correct-answer chime.
+  Future<void> playDialogueCue(String actor) async {
+    final asset = switch (actor) {
+      'horongi' => 'assets/sound/horongi_dialogue.wav',
+      'elia' => 'assets/sound/elia_dialogue.wav',
+      'student' => 'assets/sound/student_dialogue.wav',
+      _ => null,
+    };
+    if (asset != null) await _playSfxAsset(asset);
+  }
+
   Future<void> playCorrect() => _playSfxAsset(_correctAsset);
 
   Future<void> playWrong() => _playSfxAsset(_wrongAsset);

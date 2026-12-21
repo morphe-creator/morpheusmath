@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:morpheusmath/features/informatics/domain/informatics_code_examples.dart';
 import 'package:morpheusmath/features/informatics/domain/informatics_lab_specs.dart';
+import 'package:morpheusmath/features/informatics/presentation/informatics_code_example_card.dart';
 import 'package:morpheusmath/features/informatics/presentation/informatics_lab_pane.dart';
 import 'package:morpheusmath/features/informatics/domain/informatics_recaps.dart';
 import 'package:morpheusmath/features/informatics/presentation/informatics_network_experiment.dart';
@@ -13,6 +15,7 @@ import 'package:morpheusmath/features/math_training/elementary/presentation/page
 const _labPage = 'inf.authoredLab';
 const _networkPage = 'inf.networkExperiment';
 const _recapPage = 'inf.recap';
+const _codePage = 'inf.codeExample';
 
 /// Adds Info-only activities to the app plan without modifying authored TXT.
 class InformaticsConceptLesson extends StatefulWidget {
@@ -63,6 +66,20 @@ class _InformaticsConceptLessonState extends State<InformaticsConceptLesson> {
         key: const ValueKey('informatics-recap-page'),
       );
     });
+    ElemPageRegistry.registerExtra(_codePage, (c) {
+      final examples = informaticsCodeExamplesFor(c.field('unit'));
+      final index = int.tryParse(c.field('index')) ?? -1;
+      if (index < 0 || index >= examples.length) return c.chat();
+      final example = examples[index];
+      return _activityLayout(
+        c,
+        InformaticsCodeExampleCard(
+          key: ValueKey('informatics-code-${example.id}'),
+          example: example,
+        ),
+        key: ValueKey('informatics-code-page-${example.id}'),
+      );
+    });
     _plan = _extend(widget.plan);
   }
 
@@ -73,6 +90,7 @@ class _InformaticsConceptLessonState extends State<InformaticsConceptLesson> {
     final labAfter = lab == null
         ? -1
         : source.steps.indexWhere((s) => s.title.trim() == lab.stepTitle);
+    final codes = informaticsCodeExamplesFor(source.unitId);
     final isNetwork = source.unitId == 'INF-01';
     final marker = source.steps.indexWhere((s) => s.title.trim() == '통신 장치');
     final experimentAfter = marker >= 0 ? marker : source.steps.length - 1;
@@ -85,6 +103,20 @@ class _InformaticsConceptLessonState extends State<InformaticsConceptLesson> {
       steps: [
         for (final (index, step) in source.steps.indexed) ...[
           step,
+          // Runnable code right after the Step that explains it.
+          for (final (k, code) in codes.indexed)
+            if (code.afterStep == step.title.trim())
+              ElemConceptStep(
+                title: '실행 예제 · ${code.title}',
+                type: _codePage,
+                fields: {'unit': source.unitId, 'index': '$k'},
+                beats: const [
+                  ElemStepBeat(
+                    speech:
+                        '코드를 한 줄씩 따라 읽고 실행 결과를 먼저 예상해 보세요. 예상한 뒤 「실행 결과 보기」를 눌러 확인해요.',
+                  ),
+                ],
+              ),
           if (isNetwork && index == experimentAfter)
             const ElemConceptStep(
               title: '연결 실험',

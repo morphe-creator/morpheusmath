@@ -64,8 +64,8 @@ final forceMotionUnit = UnitSpec(
   concept: [
     exampleScreen(
       const [IconSceneSpec([(Icons.directions_car_rounded, '출발하는 자동차\n매초 2 m/s 씩 빨라져요'), (Icons.speed_rounded, '속도계\n0 → 2 → 4 → 6'), (Icons.timer_rounded, '1초마다\n같은 양 변화')], caption: '속도 변화가 일정한 운동')],
-      explain: '**가속도**는 1초 동안 속도가 얼마나 변하는지를 나타내요. 정지한 자동차가 매초 **2 m/s** 씩 빨라지면 가속도는 ${m(r'2\,\text{m/s}^{2}')} 이에요. 이렇게 가속도가 일정한 운동이 **등가속도 직선 운동**이에요.',
-      explainShort: '가속도 = 1초 동안의 속도 변화. 매초 2 m/s → ${m(r'2\,\text{m/s}^{2}')}',
+      explain: '**평균 가속도**는 속도 변화량을 걸린 시간으로 나눈 값이에요. 직선에서 정한 +방향으로 정지한 자동차의 속도가 매초 **2 m/s** 씩 일정하게 증가하면 가속도는 ${m(r'+2\,\text{m/s}^{2}')} 이에요. 이렇게 가속도가 일정한 운동이 **등가속도 직선 운동**이에요.',
+      explainShort: '평균 가속도 = 속도 변화량 ÷ 걸린 시간. 매초 +2 m/s → ${m(r'+2\,\text{m/s}^{2}')}',
       say: '그럼 이 자동차가 출발하고 **3초** 뒤의 속력은 몇 m/s 일까요?',
       reply: '2 m/s 씩 3번 → 6 m/s 예요',
       then: '맞아요! 처음 속도에 **가속도 × 시간**을 더하면 나중 속도예요. 공식으로 정리해 볼게요.',

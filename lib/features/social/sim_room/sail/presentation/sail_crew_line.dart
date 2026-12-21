@@ -27,7 +27,14 @@ class SailCrewLine extends StatelessWidget {
               width: 38,
               height: 56,
               fit: BoxFit.contain,
-              errorBuilder: (_, _, _) => const SizedBox.shrink(),
+              // 등급별 그림이 없으면 역할 기본 그림(accountant.webp·guard.webp 등)으로 대신해요.
+              errorBuilder: (_, _, _) => Image.asset(
+                'assets/images/social_sim/sail/crew/${beat.role}.webp',
+                width: 38,
+                height: 56,
+                fit: BoxFit.contain,
+                errorBuilder: (_, _, _) => const SizedBox.shrink(),
+              ),
             ),
             const SizedBox(width: 7),
           ],

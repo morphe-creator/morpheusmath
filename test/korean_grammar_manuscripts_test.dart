@@ -83,11 +83,13 @@ void main() {
       'KG-HS-R2',
     ];
     var total = 0;
+    final seenIds = <String>{};
     for (final topic in topics) {
       final items = KoreanGrammarPractice.forTopic(topic);
       expect(items, isNotEmpty, reason: topic);
       total += items.length;
       for (final item in items) {
+        expect(seenIds.add(item.id), isTrue, reason: item.id);
         expect(item.question.trim(), isNotEmpty, reason: item.id);
         expect(item.question.trim().endsWith('<보기>'), isFalse, reason: item.id);
         expect(item.choices.length, 5, reason: item.id);
@@ -100,6 +102,7 @@ void main() {
         }
       }
     }
-    expect(total, 656);
+    // 기존 문항 원고에 이미 있던 43개 주제의 전체 문항 수.
+    expect(total, 662);
   });
 }

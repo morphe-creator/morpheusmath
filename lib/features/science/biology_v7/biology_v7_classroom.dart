@@ -62,6 +62,47 @@ List<AssessmentItem> biologyAssessment(
   ];
 }
 
+/// Keep the assessed evidence as selectable text and tables in PDF and Word.
+List<ProblemMaterial>? biologyPrintMaterial(BioJson unit, String itemId) {
+  for (final mode in AssessmentMode.values) {
+    final pool = unit['assessment'][mode.name] as List?;
+    if (pool == null) continue;
+    for (final q in pool.cast<BioJson>()) {
+      if (q['id'] != itemId || q['material'] is! String) continue;
+      final out = <ProblemMaterial>[];
+      final lines = (q['material'] as String)
+          .split('\n')
+          .map((line) => line.trim())
+          .where((line) => line.isNotEmpty)
+          .toList();
+      for (var i = 0; i < lines.length;) {
+        final start = i++;
+        if (lines[start].contains('|')) {
+          while (i < lines.length && lines[i].contains('|')) {
+            i++;
+          }
+          final rows = [
+            for (final line in lines.sublist(start, i))
+              line.split('|').map((cell) => cell.trim()).toList(),
+          ];
+          if (rows.length > 1 &&
+              rows.every((row) => row.length == rows.first.length)) {
+            out.add(MaterialTable(rows));
+            continue;
+          }
+        }
+        out.add(
+          MaterialPassage([
+            for (final line in lines.sublist(start, i)) ('', line),
+          ]),
+        );
+      }
+      return out;
+    }
+  }
+  return null;
+}
+
 List<BioJson> _figuresOf(BioJson unit, int step) => [
   for (final v in biologyVisuals(unit))
     if (v['trigger'] == 'exact_dialogue' && v['step'] == step) v,
@@ -379,6 +420,7 @@ class _BiologyV7ClassroomState extends State<BiologyV7Classroom> {
     course: _course,
     id: id,
     title: unit['title'] as String,
+    printMaterials: (item) => biologyPrintMaterial(unit, item.id),
     summary: [
       for (final beat in plan.steps.last.beats)
         if (!beat.student && beat.speech.trim().isNotEmpty)

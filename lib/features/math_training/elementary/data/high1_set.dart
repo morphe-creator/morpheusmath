@@ -178,7 +178,7 @@ ElemProblem _t1Count(Random r, int i) {
     case 2:
       final m = rnd(r, 3, 9), k = rnd(r, 30, 99);
       final c = k ~/ m;
-      return numQ('A = {x | x는 $k 이하의 $m의 배수}일 때, n(A)의 값은?', c,
+      return numQ('A = {x | x는 $k 이하인 양의 정수이며 $m의 배수}일 때, n(A)의 값은?', c,
           '$m × 1부터 $m × $c = ${m * c}까지예요. $m × ${c + 1} = ${eunNeun(m * (c + 1))} $k보다 커요. n(A) = ${yo(c)}.');
     default:
       final a = rnd(r, 1, 20), b = a + rnd(r, 3, 15);
@@ -196,7 +196,7 @@ ElemProblem _t1Express(Random r, int i) {
       final m = rnd(r, 2, 9), k = rnd(r, 3, 6);
       final top = m * k;
       final list = setText([for (var t = 1; t <= k; t++) m * t]);
-      return h1Choice(r, '다음 집합을 조건제시법으로 바르게 나타낸 것은?\n$list', '{x | x는 $top 이하의 $m의 배수}', [
+      return h1Choice(r, 'x의 범위를 양의 정수로 할 때, 다음 집합을 조건제시법으로 바르게 나타낸 것은?\n$list', '{x | x는 $top 이하의 $m의 배수}', [
         '{x | x는 $top보다 작은 $m의 배수}',
         '{x | x는 $top 이하의 ${m + 1}의 배수}',
         '{x | x는 ${top + m} 이하의 $m의 배수}',
@@ -217,7 +217,7 @@ ElemProblem _t1Express(Random r, int i) {
         '{x | x는 ${ks[4]}보다 작은 $m의 배수}',
         '{x | x는 두 자리 자연수}',
       ]..shuffle(r);
-      return h1Choice(r, '다음 중 무한집합인 것은?', infinite, finite,
+      return h1Choice(r, 'x의 범위를 양의 정수로 할 때, 다음 중 무한집합인 것은?', infinite, finite,
           '$infinite는 원소가 끝없이 이어져요. 나머지는 원소를 모두 셀 수 있는 유한집합이에요. 두 자리 자연수도 10부터 99까지 90개로 끝이 있어요.');
     case 2:
       final k = rnd(r, 10, 30);

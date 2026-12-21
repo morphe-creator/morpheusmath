@@ -273,14 +273,27 @@ class _AssessmentScreenState extends State<AssessmentScreen>
 
   Future<void> _saveWrong(String subject, AssessmentItem item) async {
     try {
-      final parts = _isOx && item.asksWhichPart && (item.isTrue || item.falsePart != null);
+      final parts =
+          _isOx &&
+          item.asksWhichPart &&
+          (item.isTrue || item.falsePart != null);
       final options = _isOx
-          ? ['O · 맞는 문장', if (parts) ...item.partChoices.map((part) => 'X · $part') else 'X · 틀린 문장']
+          ? [
+              'O · 맞는 문장',
+              if (parts)
+                ...item.partChoices.map((part) => 'X · $part')
+              else
+                'X · 틀린 문장',
+            ]
           : item.options;
-      final answer = _isOx ? (item.isTrue ? 0 : (parts ? item.falsePart! + 1 : 1)) : item.correctOption;
+      final answer = _isOx
+          ? (item.isTrue ? 0 : (parts ? item.falsePart! + 1 : 1))
+          : item.correctOption;
       if (answer == null || answer < 0 || answer >= options.length) return;
       final unit = widget.unit;
-      final material = item.material == null ? null : await studyWrongMaterial(_noteMaterialKey);
+      final material = item.material == null
+          ? null
+          : await studyWrongMaterial(_noteMaterialKey);
       final store = await StudyWrongNoteStore.open();
       await store.wrong(subject, {
         'id': item.id,
@@ -296,9 +309,10 @@ class _AssessmentScreenState extends State<AssessmentScreen>
         'material': material,
       });
     } catch (_) {
-      if (mounted) ScaffoldMessenger.maybeOf(context)?.showSnackBar(
-        const SnackBar(content: Text('이 문항의 오답 기록을 저장하지 못했어요.')),
-      );
+      if (mounted)
+        ScaffoldMessenger.maybeOf(context)?.showSnackBar(
+          const SnackBar(content: Text('이 문항의 오답 기록을 저장하지 못했어요.')),
+        );
     }
   }
 
@@ -423,14 +437,14 @@ class _AssessmentScreenState extends State<AssessmentScreen>
             ? MediaQuery(data: scaled, child: _summary())
             : Column(
                 children: [
-                  _progress(),
+                  _progress(showNavigation: !_isOx),
                   Expanded(
                     child: MediaQuery(
                       data: scaled,
                       child: LayoutBuilder(builder: _layout),
                     ),
                   ),
-                  _footer(),
+                  if (_isOx) _footer(),
                 ],
               ),
       ),
@@ -558,7 +572,10 @@ class _AssessmentScreenState extends State<AssessmentScreen>
   Widget _answerPane() => Column(
     crossAxisAlignment: CrossAxisAlignment.stretch,
     children: [
-      Padding(padding: const EdgeInsets.fromLTRB(16, 10, 16, 0), child: _tabs()),
+      Padding(
+        padding: const EdgeInsets.fromLTRB(16, 10, 16, 0),
+        child: _tabs(),
+      ),
       Expanded(
         child: ResponseFeedbackLayer(
           outcome: _outcome,
@@ -677,56 +694,81 @@ class _AssessmentScreenState extends State<AssessmentScreen>
     ),
   );
 
-  Widget _progress() {
+  Widget _progress({required bool showNavigation}) {
     final answered = _answers.where((a) => a != null).length;
+    final unit = Text(
+      widget.unit,
+      maxLines: 1,
+      overflow: TextOverflow.ellipsis,
+      style: const TextStyle(color: _ink, fontWeight: FontWeight.w800),
+    );
+    final counter = Text(
+      '${_index + 1} / ${widget.items.length}',
+      key: const ValueKey('assessment-progress-label'),
+      style: const TextStyle(color: _ink, fontWeight: FontWeight.w900),
+    );
+    final timer = widget.timeLimit == null
+        ? null
+        : Text(
+            '남은 시간 ${_remaining ~/ 60}:${(_remaining % 60).toString().padLeft(2, '0')}',
+            key: const ValueKey('assessment-timer'),
+            style: TextStyle(
+              color: _remaining <= 30 ? PaperTokens.wrongInk : _ink,
+              fontWeight: FontWeight.w800,
+            ),
+          );
     return Padding(
       padding: const EdgeInsets.fromLTRB(16, 8, 16, 6),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Row(
+      child: LayoutBuilder(
+        builder: (context, box) {
+          final largeText = MediaQuery.textScalerOf(context).scale(14) > 22;
+          final compact = box.maxWidth < 520;
+          final split =
+              showNavigation &&
+              box.maxWidth < 460 &&
+              (timer != null || largeText);
+          return Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Expanded(
-                child: Text(
-                  widget.unit,
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
-                  style: const TextStyle(
-                    color: _ink,
-                    fontWeight: FontWeight.w800,
-                  ),
+              if (split)
+                Row(
+                  children: [
+                    Expanded(child: unit),
+                    if (timer != null) ...[const SizedBox(width: 8), timer],
+                  ],
                 ),
+              Row(
+                key: showNavigation
+                    ? const ValueKey('assessment-top-navigation')
+                    : null,
+                children: [
+                  Expanded(child: split ? const SizedBox.shrink() : unit),
+                  if (!split && timer != null) ...[
+                    const SizedBox(width: 8),
+                    timer,
+                    const SizedBox(width: 12),
+                  ],
+                  counter,
+                  if (showNavigation) ...[
+                    SizedBox(width: compact ? 8 : 12),
+                    _navigationButtons(compact: compact),
+                  ],
+                ],
               ),
-              if (widget.timeLimit != null) ...[
-                Text(
-                  '남은 시간 ${_remaining ~/ 60}:${(_remaining % 60).toString().padLeft(2, '0')}',
-                  key: const ValueKey('assessment-timer'),
-                  style: TextStyle(
-                    color: _remaining <= 30 ? PaperTokens.wrongInk : _ink,
-                    fontWeight: FontWeight.w800,
-                  ),
+              const SizedBox(height: 6),
+              ClipRRect(
+                borderRadius: BorderRadius.circular(6),
+                child: LinearProgressIndicator(
+                  value: answered / widget.items.length,
+                  color: _accent,
+                  backgroundColor: PaperTokens.divider,
+                  minHeight: 5,
+                  semanticsLabel: '응답 진행',
                 ),
-                const SizedBox(width: 12),
-              ],
-              Text(
-                '${_index + 1} / ${widget.items.length}',
-                key: const ValueKey('assessment-progress-label'),
-                style: const TextStyle(color: _ink, fontWeight: FontWeight.w900),
               ),
             ],
-          ),
-          const SizedBox(height: 6),
-          ClipRRect(
-            borderRadius: BorderRadius.circular(6),
-            child: LinearProgressIndicator(
-              value: answered / widget.items.length,
-              color: _accent,
-              backgroundColor: PaperTokens.divider,
-              minHeight: 5,
-              semanticsLabel: '응답 진행',
-            ),
-          ),
-        ],
+          );
+        },
       ),
     );
   }
@@ -851,7 +893,23 @@ class _AssessmentScreenState extends State<AssessmentScreen>
     final answer = _answers[_index];
     final showParts = _pickSentence || answer?.part != null;
     return [
-      _eyebrow(_isOx ? '판정 · O/X 고르기' : '보기 · 답안 선택'),
+      if (_isOx)
+        _eyebrow('판정 · O/X 고르기')
+      else
+        Wrap(
+          spacing: 10,
+          runSpacing: 3,
+          crossAxisAlignment: WrapCrossAlignment.center,
+          children: [
+            _eyebrow('보기 · 답안 선택'),
+            if (!_locked)
+              const Text(
+                '같은 보기를 한 번 더 누르면 확정돼요.',
+                key: ValueKey('assessment-status'),
+                style: TextStyle(color: _muted, fontSize: 12, height: 1.25),
+              ),
+          ],
+        ),
       const SizedBox(height: 8),
       if (_isOx) ...[
         Row(
@@ -1155,13 +1213,46 @@ class _AssessmentScreenState extends State<AssessmentScreen>
     );
   }
 
-  Widget _footer() {
+  Widget _navigationButtons({bool compact = false}) {
     final last = _index + 1 == widget.items.length;
+    return Row(
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        OutlinedButton(
+          key: const ValueKey('assessment-prev'),
+          style: compact
+              ? OutlinedButton.styleFrom(
+                  padding: const EdgeInsets.symmetric(horizontal: 10),
+                  minimumSize: const Size(50, 44),
+                )
+              : null,
+          onPressed: _index > 0 ? _previous : null,
+          child: const Text('이전'),
+        ),
+        SizedBox(width: compact ? 4 : 8),
+        FilledButton(
+          key: const ValueKey('assessment-next'),
+          style: FilledButton.styleFrom(
+            foregroundColor: Colors.white,
+            backgroundColor: _accent,
+            disabledForegroundColor: _muted,
+            disabledBackgroundColor: PaperTokens.tableHeader,
+            padding: compact
+                ? const EdgeInsets.symmetric(horizontal: 10)
+                : null,
+            minimumSize: compact ? const Size(62, 44) : const Size(96, 48),
+          ),
+          onPressed: _locked ? _next : null,
+          child: Text(last ? '결과 보기' : '다음'),
+        ),
+      ],
+    );
+  }
+
+  Widget _footer() {
     final status = Text(
       _locked
-          ? (_defer
-                ? '답안 기록 완료 · 정답과 해설은 제출 후에 봐요.'
-                : '해설을 확인하고 다음 문항으로 가요.')
+          ? (_defer ? '답안 기록 완료 · 정답과 해설은 제출 후에 봐요.' : '해설을 확인하고 다음 문항으로 가요.')
           : _pickSentence
           ? '틀린 부분을 고르고 같은 보기를 한 번 더 누르세요.'
           : '같은 보기를 한 번 더 누르면 확정돼요.',
@@ -1183,23 +1274,7 @@ class _AssessmentScreenState extends State<AssessmentScreen>
             }),
             child: const Text('O/X 다시 선택'),
           ),
-        OutlinedButton(
-          key: const ValueKey('assessment-prev'),
-          onPressed: _index > 0 ? _previous : null,
-          child: const Text('이전'),
-        ),
-        FilledButton(
-          key: const ValueKey('assessment-next'),
-          style: FilledButton.styleFrom(
-            foregroundColor: Colors.white,
-            backgroundColor: _accent,
-            disabledForegroundColor: _muted,
-            disabledBackgroundColor: PaperTokens.tableHeader,
-            minimumSize: const Size(96, 48),
-          ),
-          onPressed: _locked ? _next : null,
-          child: Text(last ? '결과 보기' : '다음'),
-        ),
+        _navigationButtons(),
       ],
     );
     return DecoratedBox(
@@ -1482,7 +1557,10 @@ class _AssessmentScreenState extends State<AssessmentScreen>
               ),
               title: Text(
                 '${i + 1}번 · ${results[i].ok ? '맞음' : '오답'}',
-                style: const TextStyle(color: _ink, fontWeight: FontWeight.w800),
+                style: const TextStyle(
+                  color: _ink,
+                  fontWeight: FontWeight.w800,
+                ),
               ),
               childrenPadding: const EdgeInsets.all(12),
               children: [_review(widget.items[i], results[i])],

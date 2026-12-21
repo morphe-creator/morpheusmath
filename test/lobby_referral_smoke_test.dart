@@ -67,6 +67,30 @@ void main() {
     await tester.pumpAndSettle();
     final dialog = tester.widget<AlertDialog>(find.byType(AlertDialog));
     expect(dialog.scrollable, isTrue);
+
+    final dialogContext = tester.element(find.byType(AlertDialog));
+    final style = Theme.of(dialogContext).filledButtonTheme.style!;
+    double ratio(Color a, Color b) {
+      final first = a.computeLuminance();
+      final second = b.computeLuminance();
+      return first > second
+          ? (first + .05) / (second + .05)
+          : (second + .05) / (first + .05);
+    }
+
+    for (final states in [
+      <WidgetState>{},
+      {WidgetState.disabled},
+    ]) {
+      expect(
+        ratio(
+          style.foregroundColor!.resolve(states)!,
+          style.backgroundColor!.resolve(states)!,
+        ),
+        greaterThanOrEqualTo(4.5),
+      );
+    }
+
     final notice = tester.widget<Text>(
       find.text('친구가 내 아이디 코드를 등록하면 여기서 보상을 받을 수 있어요.'),
     );

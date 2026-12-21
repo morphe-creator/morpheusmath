@@ -160,6 +160,22 @@ points: "윤리적 소비는 상품을 고를 때 가격과 품질뿐 아니라 
   ],
   glossary: [
     SocialGlossaryItem(
+      term: '명시적 비용',
+      explanation: '선택 때문에 실제로 지불하는 돈. 와플 부스에서는 재료비 3만 원이 이에 해당해요.',
+    ),
+    SocialGlossaryItem(
+      term: '암묵적 비용',
+      explanation: '실제로 돈을 내진 않지만 포기하는 가치. 와플을 고르면 포스터와 충전 중 더 가치 있는 포스터의 순가치 4만 원만 이에 해당해요.',
+    ),
+    SocialGlossaryItem(
+      term: '공공재',
+      explanation: '여러 사람이 함께 이용할 수 있고, 돈을 내지 않은 사람만 따로 못 쓰게 하기 어려운 재화나 서비스. 장터 방범 조명이 한 예예요.',
+    ),
+    SocialGlossaryItem(
+      term: '정보 비대칭',
+      explanation: '거래하는 두 사람이 가진 정보가 다른 상태. 중고 와플 기계의 고장을 판매자만 아는 경우가 이에 해당해요.',
+    ),
+    SocialGlossaryItem(
       term: '''희소성''',
       explanation:
           '''사람의 욕구에 비해 시간, 돈, 자원 등이 한정되어 있어 모든 욕구를 동시에 충족할 수 없는 상태.''',
@@ -174,7 +190,7 @@ points: "윤리적 소비는 상품을 고를 때 가격과 품질뿐 아니라 
     ),
     SocialGlossaryItem(
       term: '''기회비용''',
-      explanation: '''선택 때문에 포기한 대안 가운데 가장 가치가 큰 대안의 가치.''',
+      explanation: '''어떤 선택으로 포기한 가치. 이 수업에서는 직접 낸 비용(명시적 비용)과 포기한 최선 대안의 순가치(암묵적 비용)를 더해 계산해요.''',
     ),
     SocialGlossaryItem(
       term: '''매몰비용''',

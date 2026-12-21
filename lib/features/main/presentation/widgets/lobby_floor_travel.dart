@@ -56,6 +56,11 @@ void navigateLobbyPlace(BuildContext context, LobbyPlaceId place) {
   }
 }
 
+const double kLobbyFloorTravelTapSize = 48;
+const double kLobbyFloorTravelWidth = 220;
+const double _placeWidth = 52;
+const double _goWidth = 64;
+
 /// 화살표로 목적지를 고르고 '이동'을 누른다.
 class LobbyFloorTravel extends StatefulWidget {
   const LobbyFloorTravel({
@@ -113,24 +118,30 @@ class _LobbyFloorTravelState extends State<LobbyFloorTravel> {
             onTap: () => _step(-1),
             child: const SizedBox(
               key: ValueKey('lobby-travel-prev'),
-              width: 36,
-              height: 36,
+              width: kLobbyFloorTravelTapSize,
+              height: kLobbyFloorTravelTapSize,
               child: Icon(
                 Icons.chevron_left_rounded,
                 color: LobbyChromeStyle.icon,
               ),
             ),
           ),
-          ConstrainedBox(
-            constraints: const BoxConstraints(minWidth: 36),
-            child: Text(
-              selected.labelKo,
-              key: const ValueKey('lobby-travel-label'),
-              textAlign: TextAlign.center,
-              maxLines: 1,
-              style: LobbyChromeStyle.labelStyle.copyWith(
-                fontSize: 13,
-                height: 1.1,
+          SizedBox(
+            width: _placeWidth,
+            height: kLobbyFloorTravelTapSize,
+            child: Center(
+              child: FittedBox(
+                fit: BoxFit.scaleDown,
+                child: Text(
+                  selected.labelKo,
+                  key: const ValueKey('lobby-travel-label'),
+                  textAlign: TextAlign.center,
+                  maxLines: 1,
+                  style: LobbyChromeStyle.labelStyle.copyWith(
+                    fontSize: 16,
+                    height: 1.1,
+                  ),
+                ),
               ),
             ),
           ),
@@ -140,8 +151,8 @@ class _LobbyFloorTravelState extends State<LobbyFloorTravel> {
             onTap: () => _step(1),
             child: const SizedBox(
               key: ValueKey('lobby-travel-next'),
-              width: 36,
-              height: 36,
+              width: kLobbyFloorTravelTapSize,
+              height: kLobbyFloorTravelTapSize,
               child: Icon(
                 Icons.chevron_right_rounded,
                 color: LobbyChromeStyle.icon,
@@ -151,8 +162,18 @@ class _LobbyFloorTravelState extends State<LobbyFloorTravel> {
           const SizedBox(width: 2),
           LobbyChromeButton(
             key: const ValueKey('lobby-travel-go'),
-            label: '이동',
-            padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+            width: _goWidth,
+            height: kLobbyFloorTravelTapSize,
+            child: Center(
+              child: FittedBox(
+                fit: BoxFit.scaleDown,
+                child: Text(
+                  '이동',
+                  style: LobbyChromeStyle.labelStyle.copyWith(fontSize: 16),
+                ),
+              ),
+            ),
+            padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 4),
             selected: true,
             onTap: () => widget.onTravel(selected),
           ),

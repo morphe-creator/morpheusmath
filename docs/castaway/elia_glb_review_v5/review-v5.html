@@ -1,0 +1,20 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><title>엘리아 3D 비교실</title>
+<style>*{box-sizing:border-box}body{margin:0;font:16px system-ui;background:#132033;color:#edf3fa}header{padding:16px 22px;background:#1a2b43;display:flex;align-items:center;gap:10px;flex-wrap:wrap}strong{margin-right:10px}button{background:#334e70;color:white;border:0;border-radius:8px;padding:9px 15px;font:inherit;cursor:pointer}main{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:14px}section{background:#243750;padding:10px;border-radius:12px;overflow:hidden}p{margin:4px 0 10px}canvas,img{display:block;width:100%!important;height:calc(100vh - 153px)!important;object-fit:contain;border-radius:8px}small{margin-left:auto;color:#c3d3e7}</style>
+<header><strong>엘리아 · 형태와 움직임 비교</strong><button data-angle="0">정면</button><button data-angle="45">45도</button><button data-angle="90">옆면</button><button data-angle="180">후면</button><button data-motion="Walk">걷기</button><button data-motion="Run">달리기</button><button data-motion="">정지</button><small id="status">모델 불러오는 중</small></header>
+<main><section><p>기존 엘리아 원화</p><img src="/art.webp"></section><section id="hi"><p>Tripo 원본 · 고해상도</p></section><section id="lo"><p>경량 v5 · 머리와 리본 모션 추가</p></section></main>
+<script type="module">
+import '/runtime.js';
+const {T,L}=window.review3d, status=document.getElementById('status');let angle=0,frames=[],clock=performance.now(),action=null,active='';const dl=new L();const params=new URLSearchParams(location.search);
+function setCamera(o){const w=o.canvas.clientWidth, h=o.canvas.clientHeight;if(!w||!h)return;const a=angle*Math.PI/180+o.front, half=.62; o.camera.left=-half*w/h;o.camera.right=half*w/h;o.camera.top=half;o.camera.bottom=-half;o.camera.updateProjectionMatrix();o.camera.position.set(Math.sin(a)*2.5,.52,Math.cos(a)*2.5);o.camera.lookAt(0,.5,0);o.renderer.setSize(w,h,false);}
+async function setup(id,url,front){
+ const holder=document.getElementById(id), r=new T.WebGLRenderer({antialias:true,powerPreference:'high-performance'});r.setPixelRatio(Math.min(devicePixelRatio,1.1));r.setClearColor(0x243750);holder.append(r.domElement);const scene=new T.Scene();const cam=new T.OrthographicCamera(-1,1,1,-1,.01,20);
+ scene.add(new T.HemisphereLight(0xffffff,0x546c8f,2.4));const sun=new T.DirectionalLight(0xffffff,2);sun.position.set(2,4,3);scene.add(sun);r.toneMapping=T.ACESFilmicToneMapping;r.toneMappingExposure=1.11;
+ const gl=await dl.loadAsync(url); const box=new T.Box3().setFromObject(gl.scene), size=box.getSize(new T.Vector3()), center=box.getCenter(new T.Vector3()); const q=new T.Group();q.add(gl.scene);q.scale.setScalar(1/size.y);q.position.set(-center.x/size.y,-box.min.y/size.y,-center.z/size.y);scene.add(q);
+ const view={renderer:r,camera:cam,canvas:r.domElement,front,scene,mixer:new T.AnimationMixer(gl.scene),clips:gl.animations,root:gl.scene};frames.push(view);setCamera(view);r.render(scene,cam);return view;
+}
+let lo;try{lo=await setup('lo',params.has('old')?'/old.glb':'/new.glb',params.has('fliplo')?Math.PI:0);status.textContent='경량 모델 준비 · 원본 불러오는 중';await setup('hi','/hi.glb',params.has('fliphi')?Math.PI:0);status.textContent='두 모델 로드 완료';}catch(e){status.textContent=String(e);console.error(e);}
+function draw(t){const dt=Math.min(.08,(t-clock)/1000);clock=t;if(active&&lo&&action){lo.mixer.update(dt);lo.renderer.render(lo.scene,lo.camera);}requestAnimationFrame(draw);}requestAnimationFrame(draw);
+document.querySelectorAll('[data-angle]').forEach(b=>b.onclick=()=>{angle=+b.dataset.angle;frames.forEach(o=>{setCamera(o);o.renderer.render(o.scene,o.camera)});});
+document.querySelectorAll('[data-motion]').forEach(b=>b.onclick=()=>{if(!lo)return;lo.mixer.stopAllAction();active=b.dataset.motion;action=active?lo.mixer.clipAction(lo.clips.find(c=>c.name===active)):null;if(action)action.reset().play();else lo.renderer.render(lo.scene,lo.camera);});
+addEventListener('resize',()=>frames.forEach(o=>{setCamera(o);o.renderer.render(o.scene,o.camera)}));
+</script></html>

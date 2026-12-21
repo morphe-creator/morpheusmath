@@ -163,6 +163,10 @@ final socialIntegratedUnit10 = SocialIntegratedUnit(
   ],
   glossary: [
     SocialGlossaryItem(
+      term: '교역 조건',
+      explanation: '한 상품을 다른 상품 몇 개와 바꾸는지를 나타내는 비율. 스티커 4장과 파우치 3개를 바꾸면 스티커 1장당 파우치 0.75개예요.',
+    ),
+    SocialGlossaryItem(
       term: '''국제 분업''',
       explanation:
           '''나라별로 상대적으로 유리한 생산 활동에 더 집중하고, 필요한 재화와 서비스를 서로 교환하는 현상이다.''',

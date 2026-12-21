@@ -84,7 +84,7 @@ final ElemTree _m3Rad1 = manuscriptTree(
         if (n > 200) continue;
         switch (i % 4) {
           case 0:
-            return strQ('${eul('√{$n}')} a√{b} 꼴로 나타내면? (b는 가장 작은 자연수)', rad(k, s),
+            return strQ('${eul('√{$n}')} a√{b} 꼴로 나타내면? (a, b는 자연수이고, 그중 b가 가장 작도록)', rad(k, s),
                 '√{$n} = √{$k^{2} × $s} = $k√{$s}');
           case 1:
             return numQ('$k√{$s} = √{□}일 때, □ 안에 알맞은 수는?', n, '$k√{$s} = √{$k^{2} × $s} = √{$n}');

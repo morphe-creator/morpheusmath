@@ -1,6 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import 'package:morpheusmath/core/constants/star_economy.dart';
+import 'package:morpheusmath/core/constants/star_ledger_category.dart';
+import 'package:morpheusmath/features/math_training/data/gamification_repository.dart';
+
 import 'package:morpheusmath/features/entrance_exam/data/entrance_exam_repository.dart';
 import 'package:morpheusmath/features/entrance_exam/data/entrance_exam_retake_store.dart';
 import 'package:morpheusmath/features/entrance_exam/domain/entrance_exam_models.dart';
@@ -11,7 +15,6 @@ import 'package:morpheusmath/features/entrance_exam/presentation/entrance_math_e
 import 'package:morpheusmath/features/entrance_exam/presentation/entrance_math_result_screen.dart';
 import 'package:morpheusmath/features/entrance_exam/presentation/entrance_subject_exam_screen.dart';
 import 'package:morpheusmath/features/entrance_exam/presentation/entrance_subject_result_screen.dart';
-import 'package:morpheusmath/features/korean/presentation/korean_child_dialog.dart';
 import 'package:morpheusmath/features/math_diagnostic/data/learner_grade_repository.dart';
 import 'package:morpheusmath/features/math_diagnostic/domain/learner_grade_preference.dart';
 import 'package:morpheusmath/features/math_diagnostic/presentation/learner_grade_prompt.dart';
@@ -34,26 +37,15 @@ class EntranceSubjectSelectScreen extends ConsumerStatefulWidget {
 class _EntranceSubjectSelectScreenState
     extends ConsumerState<EntranceSubjectSelectScreen> {
   static const _stampRed = Color(0xFFB23A2E);
+  static const _startBlueCost = 5;
+  bool _actionBusy = false;
 
-  EntranceSubject? _selected;
   LearnerGradeChoice? _grade;
 
   @override
   void initState() {
     super.initState();
     _grade = ref.read(learnerGradeRepositoryProvider).load();
-  }
-
-  EntranceSubject? _effectiveSelection(
-    EntranceBand band,
-    EntranceExamState st,
-  ) {
-    final picked = _selected;
-    if (picked != null && picked.isAvailableFor(band)) return picked;
-    for (final s in EntranceSubject.values) {
-      if (s.isAvailableFor(band) && !st.statusOf(s).isCompleted) return s;
-    }
-    return null;
   }
 
   Future<void> _pickGrade() async {
@@ -71,109 +63,203 @@ class _EntranceSubjectSelectScreenState
     final used = ref.read(entranceExamRetakeControllerProvider);
     final subjects = [
       for (final s in EntranceSubject.values)
-        if (s.isAvailableFor(band) && state.statusOf(s).isCompleted) s,
+        if (s.isAvailableFor(band) &&
+            (state.statusOf(s).isCompleted || state.statusOf(s).isInProgress))
+          s,
     ];
-    if (subjects.isEmpty || !mounted) return;
-    await showDialog<void>(
+    if (_actionBusy || !mounted) return;
+    final selected = await showDialog<EntranceSubject>(
       context: context,
-      builder: (dialogContext) {
-        return AlertDialog(
-          backgroundColor: const Color(0xFFFFFBF2),
-          title: const Text(
-            '진단평가 다시 보기',
-            style: TextStyle(
-              color: SocialStudyChrome.ink,
-              fontWeight: FontWeight.w900,
+      builder: (dialogContext) => _RetakeNotebookDialog(
+        title: '시험 다시 보기',
+        icon: Icons.assignment_outlined,
+        content: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Text(
+              subjects.isEmpty
+                  ? '아직 진단 중이거나 완료한 과목이 없어요.'
+                  : '초기화할 과목을 골라 주세요. 완료한 과목은 한 번만 초기화할 수 있어요.',
             ),
-          ),
-          content: SingleChildScrollView(
-            child: Column(
-              mainAxisSize: MainAxisSize.min,
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                const Text(
-                  '다시 볼 과목을 골라 주세요. 과목마다 한 번만 다시 볼 수 있어요. 지금 있는 결과는 새 결과로 바뀌어요.',
-                  style: TextStyle(
-                    color: SocialStudyChrome.inkSoft,
-                    height: 1.45,
+            const SizedBox(height: 8),
+            if (subjects.isNotEmpty)
+              const _RetakeResultNotice(message: '초기화할 때는 파란별을 쓰지 않아요.'),
+            const SizedBox(height: 12),
+            for (final subject in subjects)
+              Padding(
+                padding: const EdgeInsets.only(bottom: 8),
+                child: Material(
+                  color: used.contains(subject)
+                      ? const Color(0xFFF2EDE3)
+                      : Colors.white,
+                  shape: RoundedRectangleBorder(
+                    borderRadius: BorderRadius.circular(12),
+                    side: const BorderSide(color: Color(0xFFD8D0C1)),
+                  ),
+                  clipBehavior: Clip.antiAlias,
+                  child: ListTile(
+                    enabled: !used.contains(subject),
+                    title: Text(
+                      subject.labelKo,
+                      style: const TextStyle(
+                        color: _RetakeNotebookDialog.ink,
+                        fontWeight: FontWeight.w800,
+                      ),
+                    ),
+                    subtitle: Text(
+                      used.contains(subject)
+                          ? '다시 보기 사용함'
+                          : state.statusOf(subject).isInProgress
+                          ? '진단 중 · 초기화 가능'
+                          : '진단 완료 · 초기화 가능',
+                      style: const TextStyle(
+                        color: _RetakeNotebookDialog.muted,
+                      ),
+                    ),
+                    trailing: Icon(
+                      used.contains(subject)
+                          ? Icons.lock_outline_rounded
+                          : Icons.chevron_right_rounded,
+                      color: _RetakeNotebookDialog.accent,
+                    ),
+                    onTap: used.contains(subject)
+                        ? null
+                        : () => Navigator.of(dialogContext).pop(subject),
                   ),
                 ),
-                const SizedBox(height: 8),
-                for (final s in subjects)
-                  ListTile(
-                    enabled: !used.contains(s),
-                    contentPadding: EdgeInsets.zero,
-                    title: Text(s.labelKo),
-                    subtitle: Text(used.contains(s) ? '다시 보기 사용함' : '다시 보기 가능'),
-                    onTap: used.contains(s)
-                        ? null
-                        : () {
-                            Navigator.of(dialogContext).pop();
-                            _confirmAndStartRetake(s, band);
-                          },
-                  ),
-              ],
-            ),
-          ),
-          actions: [
-            TextButton(
-              onPressed: () => Navigator.of(dialogContext).pop(),
-              child: const Text('닫기'),
-            ),
+              ),
           ],
-        );
-      },
-    );
-  }
-
-  Future<void> _confirmAndStartRetake(
-    EntranceSubject subject,
-    EntranceBand band,
-  ) async {
-    final confirmed = await showDialog<bool>(
-      context: context,
-      builder: (dialogContext) => AlertDialog(
-        backgroundColor: const Color(0xFFFFFBF2),
-        title: const Text(
-          '다시 볼까요?',
-          style: TextStyle(
-            color: SocialStudyChrome.ink,
-            fontWeight: FontWeight.w900,
-          ),
-        ),
-        content: Text(
-          '${subject.labelKo} 진단평가를 다시 볼까요? 지금 있는 결과는 새 결과로 바뀌어요. 이 과목은 한 번만 다시 볼 수 있어요.',
-          style: const TextStyle(
-            color: SocialStudyChrome.inkSoft,
-            height: 1.45,
-          ),
         ),
         actions: [
           TextButton(
-            onPressed: () => Navigator.of(dialogContext).pop(false),
-            child: const Text('취소'),
-          ),
-          FilledButton(
-            onPressed: () => Navigator.of(dialogContext).pop(true),
-            child: const Text('다시 보기'),
+            style: _RetakeNotebookDialog.secondaryButton,
+            onPressed: () => Navigator.of(dialogContext).pop(),
+            child: const Text('닫기'),
           ),
         ],
       ),
     );
-    if (confirmed != true || !mounted) return;
-    final ok = await ref
+    if (selected == null || !mounted) return;
+    await _confirmReset(selected);
+  }
+
+  Future<void> _confirmReset(EntranceSubject subject) async {
+    if (_actionBusy) return;
+    final confirmed = await _confirmAction(
+      title: '${subject.labelKo} 진단평가를 초기화할까요?',
+      icon: Icons.replay_rounded,
+      message: '이 과목의 답안 또는 결과만 지워요. 다른 과목은 그대로예요.',
+      note: '초기화에는 파란별을 쓰지 않아요.',
+      confirmLabel: '초기화',
+    );
+    if (!confirmed || !mounted || _actionBusy) return;
+    setState(() => _actionBusy = true);
+    final result = await ref
         .read(entranceExamControllerProvider.notifier)
-        .beginRetake(subject);
+        .resetDiagnostic(subject);
     if (!mounted) return;
-    if (!ok) {
-      ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text('이 과목은 이미 다시 보기를 썼거나, 지금은 다시 볼 수 없어요.')),
-      );
+    setState(() => _actionBusy = false);
+    _showNotice(switch (result) {
+      EntranceRestartResult.started => '${subject.labelKo} 진단평가를 초기화했어요.',
+      EntranceRestartResult.unavailable => '이 과목은 지금 초기화할 수 없어요.',
+      _ => '초기화하지 못했어요. 다시 시도해 주세요.',
+    });
+  }
+
+  Future<bool> _confirmAction({
+    required String title,
+    required IconData icon,
+    required String message,
+    String? note,
+    required String confirmLabel,
+  }) async {
+    return await showDialog<bool>(
+          context: context,
+          builder: (dialogContext) => _RetakeNotebookDialog(
+            title: title,
+            icon: icon,
+            content: Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Text(message),
+                if (note != null) ...[
+                  const SizedBox(height: 10),
+                  _RetakeResultNotice(message: note),
+                ],
+              ],
+            ),
+            actions: [
+              TextButton(
+                style: _RetakeNotebookDialog.secondaryButton,
+                onPressed: () => Navigator.of(dialogContext).pop(false),
+                child: const Text('취소'),
+              ),
+              FilledButton(
+                style: _RetakeNotebookDialog.primaryButton,
+                onPressed: () => Navigator.of(dialogContext).pop(true),
+                child: Text(confirmLabel),
+              ),
+            ],
+          ),
+        ) ==
+        true;
+  }
+
+  Future<void> _openSubject(EntranceSubject subject, EntranceBand band) async {
+    final spec = entranceSpecFor(subject, band);
+    if (spec == null || _actionBusy || _grade == null) return;
+    final status = ref.read(entranceExamControllerProvider).statusOf(subject);
+    if (status.isInProgress || status.isCompleted) {
+      _start(subject, spec);
       return;
     }
-    final spec = entranceSpecFor(subject, band);
-    if (spec == null) return;
-    _start(subject, spec);
+    final confirmed = await _confirmAction(
+      title: '${subject.labelKo} 진단평가',
+      icon: Icons.assignment_outlined,
+      message: '파란별 5개를 써서 진단평가를 진행할까요?',
+      confirmLabel: '파란별 5개로 시작',
+    );
+    if (!confirmed || !mounted || _actionBusy) return;
+    setState(() => _actionBusy = true);
+    final repo = ref.read(gamificationRepositoryProvider);
+    final result = await ref
+        .read(entranceExamControllerProvider.notifier)
+        .beginPaidDiagnostic(
+          subject,
+          spend: () => repo.spendStars(
+            StarKind.blue,
+            _startBlueCost,
+            labelKo: '${subject.labelKo} 진단평가 시작',
+            contentId: 'entrance_start_${subject.id}',
+          ),
+          refund: () => repo.addStars(
+            StarKind.blue,
+            _startBlueCost,
+            category: StarLedgerCategory.refund,
+            labelKo: '진단평가 시작 실패 환급',
+            contentId: 'entrance_start_${subject.id}',
+          ),
+        );
+    if (!mounted) return;
+    ref.invalidate(gamificationRepositoryProvider);
+    setState(() => _actionBusy = false);
+    if (result == EntranceRestartResult.started) {
+      _start(subject, spec);
+      return;
+    }
+    _showNotice(switch (result) {
+      EntranceRestartResult.insufficientStars => '진단평가에는 파란별 5개가 필요해요.',
+      EntranceRestartResult.unavailable => '이 과목은 지금 시작할 수 없어요.',
+      _ => '시작하지 못했어요. 다시 시도해 주세요.',
+    });
+  }
+
+  void _showNotice(String message) {
+    ScaffoldMessenger.of(context)
+      ..removeCurrentSnackBar()
+      ..showSnackBar(SnackBar(content: Text(message)));
   }
 
   void _start(EntranceSubject subject, EntranceSubjectSpec spec) {
@@ -320,22 +406,12 @@ class _EntranceSubjectSelectScreenState
     if (band == null) {
       return MathDiagnosticPaperScaffold(
         title: '모페스쿨 입학시험',
-        bottom: Row(
-          children: [
-            Expanded(
-              child: OutlinedButton(
-                onPressed: () => Navigator.of(context).maybePop(),
-                child: const Text('나중에'),
-              ),
-            ),
-            const SizedBox(width: 10),
-            Expanded(
-              child: FilledButton(
-                onPressed: _pickGrade,
-                child: const Text('학년 고르기'),
-              ),
-            ),
-          ],
+        bottom: SizedBox(
+          width: double.infinity,
+          child: FilledButton(
+            onPressed: _pickGrade,
+            child: const Text('학년 고르기'),
+          ),
         ),
         body: ListView(
           padding: const EdgeInsets.fromLTRB(20, 12, 20, 16),
@@ -350,53 +426,19 @@ class _EntranceSubjectSelectScreenState
       );
     }
 
-    final selected = _effectiveSelection(band, state);
-    final selectedSpec = selected == null
-        ? null
-        : entranceSpecFor(selected, band);
-    final selectedStatus = selected == null ? null : state.statusOf(selected);
-    final startLabel = selected == null
-        ? '모두 마쳤어요'
-        : selectedStatus!.isCompleted
-        ? '${selected.labelKo} 결과 보기'
-        : selectedStatus.isInProgress
-        ? '${selected.labelKo} 이어 풀기 ▸'
-        : '${selected.labelKo} 시작하기 ▸';
-    final retakeTargets = [
-      for (final s in EntranceSubject.values)
-        if (s.isAvailableFor(band) && state.statusOf(s).isCompleted) s,
-    ];
-
     return MathDiagnosticPaperScaffold(
       title: '모페스쿨 입학시험',
-      bottom: Row(
-        children: [
-          Expanded(
-            child: OutlinedButton(
-              onPressed: () => Navigator.of(context).maybePop(),
-              child: const Text('나중에'),
-            ),
-          ),
-          const SizedBox(width: 10),
-          Expanded(
-            flex: 2,
-            child: FilledButton(
-              onPressed: selected == null || selectedSpec == null
-                  ? null
-                  : () => _start(selected, selectedSpec),
-              child: Text(
-                startLabel,
-                maxLines: 1,
-                overflow: TextOverflow.ellipsis,
-              ),
-            ),
-          ),
-        ],
-      ),
+      actions: [
+        TextButton(
+          key: const ValueKey('entrance-retake-entry'),
+          onPressed: _actionBusy ? null : () => _openRetakePicker(band),
+          child: const Text('시험 다시 보기'),
+        ),
+      ],
       body: ListView(
         padding: const EdgeInsets.fromLTRB(20, 8, 20, 16),
         children: [
-          const _HorongBubble(text: '어느 과목부터 볼래?\n하나 끝내면 그 과목 매일 학습을 열어 줄게.'),
+          const _HorongBubble(text: '어느 과목부터 볼래?\n새 시험을 시작할 때 파란별 5개가 필요해.'),
           const SizedBox(height: 14),
           MathDiagnosticPaperCard(
             child: Column(
@@ -465,10 +507,9 @@ class _EntranceSubjectSelectScreenState
                                 subject: s,
                                 band: band,
                                 status: state.statusOf(s),
-                                selected: s == selected,
                                 subtitle: _subtitle(s, band),
-                                onTap: s.isAvailableFor(band)
-                                    ? () => setState(() => _selected = s)
+                                onTap: s.isAvailableFor(band) && !_actionBusy
+                                    ? () => _openSubject(s, band)
                                     : null,
                               ),
                             ),
@@ -498,13 +539,6 @@ class _EntranceSubjectSelectScreenState
                   ),
                 ],
               ),
-            ),
-          ],
-          if (retakeTargets.isNotEmpty) ...[
-            const SizedBox(height: 12),
-            OutlinedButton(
-              onPressed: () => _openRetakePicker(band),
-              child: const Text('진단평가 다시 보기'),
             ),
           ],
         ],
@@ -558,7 +592,6 @@ class _SubjectCard extends StatelessWidget {
     required this.subject,
     required this.band,
     required this.status,
-    required this.selected,
     required this.subtitle,
     required this.onTap,
   });
@@ -566,7 +599,6 @@ class _SubjectCard extends StatelessWidget {
   final EntranceSubject subject;
   final EntranceBand band;
   final EntranceSubjectStatus status;
-  final bool selected;
   final String subtitle;
   final VoidCallback? onTap;
 
@@ -602,18 +634,9 @@ class _SubjectCard extends StatelessWidget {
           height: 96,
           padding: const EdgeInsets.all(12),
           decoration: BoxDecoration(
-            color: selected
-                ? const Color(0xFFE8EEF8)
-                : soon
-                ? Colors.transparent
-                : SocialStudyChrome.paperCard,
+            color: soon ? Colors.transparent : SocialStudyChrome.paperCard,
             borderRadius: BorderRadius.circular(12),
-            border: Border.all(
-              color: selected
-                  ? KoreanChildDialog.titleColor
-                  : SocialStudyChrome.line,
-              width: selected ? 2 : 1,
-            ),
+            border: Border.all(color: SocialStudyChrome.line),
           ),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
@@ -687,4 +710,99 @@ class _SubjectCard extends StatelessWidget {
       ),
     );
   }
+}
+
+/// 노트형 팝업: 진단평가 과목 선택과 재응시 확인에 공통 적용.
+class _RetakeNotebookDialog extends StatelessWidget {
+  const _RetakeNotebookDialog({
+    required this.title,
+    required this.icon,
+    required this.content,
+    required this.actions,
+  });
+
+  static const paper = Color(0xFFFFFBF2);
+  static const ink = Color(0xFF192D46);
+  static const muted = Color(0xFF46576B);
+  static const accent = Color(0xFF234F76);
+
+  static final secondaryButton = TextButton.styleFrom(
+    foregroundColor: accent,
+    minimumSize: const Size(64, 48),
+  );
+  static final primaryButton = FilledButton.styleFrom(
+    backgroundColor: accent,
+    foregroundColor: Colors.white,
+    minimumSize: const Size(64, 48),
+  );
+
+  final String title;
+  final IconData icon;
+  final Widget content;
+  final List<Widget> actions;
+
+  @override
+  Widget build(BuildContext context) => AlertDialog(
+    key: const ValueKey('entrance-retake-notebook'),
+    constraints: const BoxConstraints(maxWidth: 440),
+    insetPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
+    backgroundColor: paper,
+    surfaceTintColor: Colors.transparent,
+    shape: RoundedRectangleBorder(
+      borderRadius: BorderRadius.circular(20),
+      side: const BorderSide(color: Color(0xFFD5C7AE)),
+    ),
+    scrollable: true,
+    titlePadding: const EdgeInsets.fromLTRB(20, 18, 20, 6),
+    contentPadding: const EdgeInsets.fromLTRB(20, 4, 20, 8),
+    actionsPadding: const EdgeInsets.fromLTRB(16, 0, 16, 8),
+    titleTextStyle: const TextStyle(
+      color: ink,
+      fontSize: 20,
+      fontWeight: FontWeight.w900,
+    ),
+    contentTextStyle: const TextStyle(color: muted, fontSize: 14, height: 1.45),
+    title: Row(
+      children: [
+        DecoratedBox(
+          decoration: BoxDecoration(
+            color: const Color(0xFFE8F0F8),
+            borderRadius: BorderRadius.circular(10),
+          ),
+          child: Padding(
+            padding: const EdgeInsets.all(8),
+            child: Icon(icon, color: accent, size: 20),
+          ),
+        ),
+        const SizedBox(width: 10),
+        Expanded(child: Text(title)),
+      ],
+    ),
+    content: content,
+    actions: actions,
+  );
+}
+
+class _RetakeResultNotice extends StatelessWidget {
+  const _RetakeResultNotice({required this.message});
+
+  final String message;
+
+  @override
+  Widget build(BuildContext context) => DecoratedBox(
+    decoration: BoxDecoration(
+      color: const Color(0xFFF3E8D6),
+      borderRadius: BorderRadius.circular(10),
+    ),
+    child: Padding(
+      padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+      child: Text(
+        message,
+        style: const TextStyle(
+          color: Color(0xFF644222),
+          fontWeight: FontWeight.w700,
+        ),
+      ),
+    ),
+  );
 }

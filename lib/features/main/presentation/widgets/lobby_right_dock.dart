@@ -114,11 +114,12 @@ class _LobbyRightDockState extends State<LobbyRightDock>
     return LayoutBuilder(
       builder: (context, box) {
         final maxH = box.maxHeight.isFinite ? box.maxHeight : 280.0;
-        final btnH = (maxH / 4).clamp(36.0, 56.0);
+        // 버튼 4개 사이 간격 6×3=18을 빼고 나눠, 높이가 제한된 낮은 화면에서도 넘치지 않게 한다.
+        final btnH = ((maxH - 18) / 4).clamp(36.0, 56.0);
         final btnW = btnH.clamp(56.0, 72.0);
         return FittedBox(
           fit: BoxFit.scaleDown,
-          alignment: Alignment.centerRight,
+          alignment: Alignment.bottomRight,
           child: ConstrainedBox(
             constraints: BoxConstraints(maxHeight: maxH),
             child: Column(
@@ -154,6 +155,7 @@ class _LobbyRightDockState extends State<LobbyRightDock>
                   flyout: _RecordFlyout(
                     animation: _recordCtrl,
                     isTeacher: widget.isTeacher,
+                    onStatus: () => _openTab(ProgressFriendsTabs.status),
                     onAchievements: () =>
                         _openTab(ProgressFriendsTabs.achievements),
                     onStudents: () => _openTab(ProgressFriendsTabs.students),
@@ -275,12 +277,14 @@ class _RecordFlyout extends StatelessWidget {
   const _RecordFlyout({
     required this.animation,
     required this.isTeacher,
+    required this.onStatus,
     required this.onAchievements,
     required this.onStudents,
   });
 
   final Animation<double> animation;
   final bool isTeacher;
+  final VoidCallback onStatus;
   final VoidCallback onAchievements;
   final VoidCallback onStudents;
 
@@ -289,6 +293,12 @@ class _RecordFlyout extends StatelessWidget {
     return _FlyoutRow(
       animation: animation,
       children: [
+        _FlyoutChip(
+          chipKey: const ValueKey('lobby-dock-status'),
+          icon: Icons.assessment_rounded,
+          label: '생활기록부',
+          onTap: onStatus,
+        ),
         _FlyoutChip(
           chipKey: const ValueKey('lobby-dock-achievements'),
           icon: Icons.emoji_events_rounded,
@@ -299,7 +309,7 @@ class _RecordFlyout extends StatelessWidget {
           _FlyoutChip(
             chipKey: const ValueKey('lobby-dock-students'),
             icon: Icons.assignment_ind_rounded,
-            label: '학생 기록부',
+            label: '학생관리',
             onTap: onStudents,
           ),
       ],

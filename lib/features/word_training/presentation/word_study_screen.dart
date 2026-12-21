@@ -1,3 +1,5 @@
+import 'package:morpheusmath/templates/response/paper_tokens.dart';
+import 'package:morpheusmath/features/word_training/presentation/widgets/word_notebook.dart';
 import 'dart:async';
 
 import 'package:flutter/material.dart';
@@ -23,7 +25,6 @@ import 'package:morpheusmath/features/word_training/presentation/widgets/word_pr
 import 'package:morpheusmath/features/word_training/presentation/widgets/word_study_font_scale.dart';
 import 'package:morpheusmath/features/word_training/presentation/widgets/prep_adverb_contrast_card.dart';
 import 'package:morpheusmath/l10n/app_localizations.dart';
-import 'package:morpheusmath/features/word_training/presentation/word_library_theme.dart';
 
 enum _StudyStep { learnKorean, recallEnglish }
 
@@ -293,7 +294,7 @@ class _WordStudyScreenState extends ConsumerState<WordStudyScreen> {
     }
 
     if (words == null) {
-      return const WordLibraryBackground(
+      return const WordNotebook(
         child: Scaffold(
           backgroundColor: Colors.transparent,
           body: Center(child: CircularProgressIndicator()),
@@ -311,7 +312,7 @@ class _WordStudyScreenState extends ConsumerState<WordStudyScreen> {
             children: [
               Text(
                 l10n.wordStudyFinishedMessage(words.length),
-                style: const TextStyle(color: Colors.white, fontSize: 20),
+                style: const TextStyle(color: PaperTokens.ink, fontSize: 20),
                 textAlign: TextAlign.center,
               ),
               const SizedBox(height: 24),
@@ -345,11 +346,17 @@ class _WordStudyScreenState extends ConsumerState<WordStudyScreen> {
             Expanded(
               child: LayoutBuilder(
                 builder: (context, constraints) {
-                  final wide = useSideBySideLearningLayout(context, constraints.maxWidth);
-                  final displayFlex =
-                      (55 * metrics.scale).round().clamp(45, 65);
-                  final choicesFlex =
-                      (35 * metrics.scale).round().clamp(28, 40);
+                  final wide =
+                      constraints.maxWidth >= 600 &&
+                      MediaQuery.textScalerOf(context).scale(16) <= 22;
+                  final displayFlex = (55 * metrics.scale).round().clamp(
+                    45,
+                    65,
+                  );
+                  final choicesFlex = (35 * metrics.scale).round().clamp(
+                    28,
+                    40,
+                  );
                   final panel = _StudyPanel(
                     step: _step,
                     word: word,
@@ -377,15 +384,9 @@ class _WordStudyScreenState extends ConsumerState<WordStudyScreen> {
                   if (!wide) {
                     return Column(
                       children: [
-                        Expanded(
-                          flex: displayFlex,
-                          child: panel.displayColumn,
-                        ),
+                        Expanded(flex: displayFlex, child: panel.displayColumn),
                         SizedBox(height: metrics.sp(10)),
-                        Expanded(
-                          flex: choicesFlex,
-                          child: panel.choicesColumn,
-                        ),
+                        Expanded(flex: choicesFlex, child: panel.choicesColumn),
                       ],
                     );
                   }
@@ -393,15 +394,9 @@ class _WordStudyScreenState extends ConsumerState<WordStudyScreen> {
                   return Row(
                     crossAxisAlignment: CrossAxisAlignment.stretch,
                     children: [
-                      Expanded(
-                        flex: displayFlex,
-                        child: panel.displayColumn,
-                      ),
+                      Expanded(flex: displayFlex, child: panel.displayColumn),
                       SizedBox(width: metrics.sp(12)),
-                      Expanded(
-                        flex: choicesFlex,
-                        child: panel.choicesColumn,
-                      ),
+                      Expanded(flex: choicesFlex, child: panel.choicesColumn),
                     ],
                   );
                 },
@@ -428,7 +423,7 @@ class _WordStudyScreenState extends ConsumerState<WordStudyScreen> {
               '${l10n.correctColon} $correctLabel',
               textAlign: TextAlign.center,
               style: TextStyle(
-                color: Colors.lightGreenAccent.withValues(alpha: 0.95),
+                color: PaperTokens.correctInk.withValues(alpha: 0.95),
                 fontSize: metrics.fs(14),
                 fontWeight: FontWeight.w700,
               ),
@@ -462,7 +457,7 @@ class _WordStudyScreenState extends ConsumerState<WordStudyScreen> {
       onPopInvokedWithResult: (didPop, _) {
         if (!didPop) context.go(AppRoutes.wordTraining);
       },
-      child: WordLibraryBackground(
+      child: WordNotebook(
         child: Scaffold(
           backgroundColor: Colors.transparent,
           appBar: AppBar(
@@ -517,6 +512,7 @@ class _StudyPanel {
   final WordGroup? wordGroup;
   final WordAffixIntro? affixIntro;
   final WordAffixIntro? conceptIntro;
+
   /// 첫 단어 학습 단계에서만 접두·접미·개념 도입 배너 표시
   final bool showAffixIntro;
   final String themeId;
@@ -614,7 +610,7 @@ class _StudyPanel {
           Text(
             prompt,
             style: TextStyle(
-              color: Colors.amber,
+              color: WordNotebook.goldInk,
               fontWeight: FontWeight.w600,
               fontSize: metrics.fs(14),
             ),
@@ -649,10 +645,7 @@ class _StudyPanel {
                         textAlign: TextAlign.center,
                         maxLines: 2,
                         overflow: TextOverflow.ellipsis,
-                        style: TextStyle(
-                          fontSize: metrics.fs(14),
-                          height: 1.2,
-                        ),
+                        style: TextStyle(fontSize: metrics.fs(14), height: 1.2),
                       ),
                     ),
                   ),
@@ -724,10 +717,10 @@ class _StudyPanel {
         metrics.sp(8),
       ),
       decoration: BoxDecoration(
-        color: WordLibraryPalette.moon.withValues(alpha: 0.14),
+        color: PaperTokens.socialAccent.withValues(alpha: 0.14),
         borderRadius: BorderRadius.circular(10),
         border: Border.all(
-          color: WordLibraryPalette.moon.withValues(alpha: 0.45),
+          color: PaperTokens.socialAccent.withValues(alpha: 0.45),
         ),
       ),
       child: Column(
@@ -738,7 +731,7 @@ class _StudyPanel {
                 ? '형태소 안내'
                 : '${intro.form}  ·  ${intro.meaningKo}',
             style: TextStyle(
-              color: WordLibraryPalette.moon,
+              color: PaperTokens.socialAccent,
               fontWeight: FontWeight.w800,
               fontSize: metrics.fs(13),
             ),
@@ -748,7 +741,7 @@ class _StudyPanel {
             Text(
               intro.noteKo!,
               style: TextStyle(
-                color: Colors.white.withValues(alpha: 0.88),
+                color: PaperTokens.ink.withValues(alpha: 0.88),
                 fontSize: metrics.fs(11.5),
                 height: 1.35,
               ),
@@ -773,36 +766,33 @@ class _StudyPanel {
 
     final enVisible = partVisible(persistEnglish);
     final koVisible = partVisible(persistKorean);
-    final showPair = (answered || (flashing && flashVisible)) ||
-        (enVisible && koVisible);
+    final showPair =
+        (answered || (flashing && flashVisible)) || (enVisible && koVisible);
 
     final enStyle = TextStyle(
-      color: Colors.white,
+      color: PaperTokens.ink,
       fontSize: metrics.fs(26),
       fontWeight: FontWeight.bold,
       height: 1.25,
     );
     final koStyle = TextStyle(
-      color: WordLibraryPalette.goldLight,
+      color: WordNotebook.goldInk,
       fontSize: metrics.fs(22),
       fontWeight: FontWeight.w800,
       height: 1.25,
     );
     final pairStyle = TextStyle(
-      color: Colors.white,
+      color: PaperTokens.ink,
       fontSize: metrics.fs(24),
       fontWeight: FontWeight.bold,
       height: 1.25,
     );
     final pairKoStyle = pairStyle.copyWith(
-      color: WordLibraryPalette.goldLight,
+      color: WordNotebook.goldInk,
       fontWeight: FontWeight.w800,
     );
 
-    Widget fadeLayer({
-      required bool visible,
-      required Widget child,
-    }) {
+    Widget fadeLayer({required bool visible, required Widget child}) {
       return IgnorePointer(
         ignoring: !visible,
         child: AnimatedOpacity(
@@ -933,7 +923,7 @@ class _StudyPanel {
           antonyms: group.antonyms,
           onSpeak: onSpeakSynAnt,
           titleStyle: TextStyle(
-            color: WordLibraryPalette.moonLight,
+            color: PaperTokens.socialAccent,
             fontWeight: FontWeight.w800,
             fontSize: metrics.fs(12),
           ),
@@ -983,7 +973,7 @@ class _StudyPanel {
       text,
       textAlign: TextAlign.center,
       style: TextStyle(
-        color: WordLibraryPalette.moonLight,
+        color: PaperTokens.socialAccent,
         fontWeight: FontWeight.w800,
         fontSize: metrics.fs(12),
       ),
@@ -1009,14 +999,14 @@ class _StudyPanel {
         vertical: metrics.sp(4),
       ),
       decoration: BoxDecoration(
-        color: Colors.white.withValues(alpha: 0.08),
+        color: PaperTokens.subtleSurface,
         borderRadius: BorderRadius.circular(metrics.sp(8)),
         border: Border.all(color: Colors.white24),
       ),
       child: Text(
         text,
         style: TextStyle(
-          color: WordLibraryPalette.goldLight,
+          color: WordNotebook.goldInk,
           fontSize: metrics.fs(12),
           fontWeight: FontWeight.w600,
         ),
@@ -1032,7 +1022,8 @@ class _StudyPanel {
 
     // 유의·반의어: 자신의 뜻 + (가능하면) 치환된 예문
     final examples = _examplesForWord(word, themeId: themeId);
-    if (examples.isEmpty && (word.exampleEn == null || word.exampleEn!.isEmpty)) {
+    if (examples.isEmpty &&
+        (word.exampleEn == null || word.exampleEn!.isEmpty)) {
       return _wordMeaningOnlyDisplay();
     }
 
@@ -1061,7 +1052,7 @@ class _StudyPanel {
               word.ko,
               textAlign: TextAlign.center,
               style: TextStyle(
-                color: WordLibraryPalette.goldLight,
+                color: WordNotebook.goldInk,
                 fontSize: metrics.fs(20),
                 fontWeight: FontWeight.w800,
               ),
@@ -1102,7 +1093,7 @@ class _StudyPanel {
               word.en,
               textAlign: TextAlign.center,
               style: TextStyle(
-                color: Colors.white,
+                color: PaperTokens.ink,
                 fontSize: metrics.fs(26),
                 fontWeight: FontWeight.bold,
               ),
@@ -1112,7 +1103,7 @@ class _StudyPanel {
               word.ko,
               textAlign: TextAlign.center,
               style: TextStyle(
-                color: WordLibraryPalette.goldLight,
+                color: WordNotebook.goldInk,
                 fontSize: metrics.fs(20),
                 fontWeight: FontWeight.w800,
               ),
@@ -1131,12 +1122,12 @@ class _StudyPanel {
 
   Widget _richGroupAnswerDisplay(WordGroup group) {
     final sectionStyle = TextStyle(
-      color: WordLibraryPalette.rose,
+      color: PaperTokens.wrongInk,
       fontWeight: FontWeight.bold,
       fontSize: metrics.fs(14),
     );
     final itemStyle = TextStyle(
-      color: Colors.white,
+      color: PaperTokens.ink,
       fontSize: metrics.fs(15),
       height: 1.4,
     );
@@ -1152,7 +1143,10 @@ class _StudyPanel {
             SizedBox(height: metrics.sp(6)),
             Align(
               alignment: Alignment.centerLeft,
-              child: WordPriorityStars(priority: word.priority, size: metrics.sp(16)),
+              child: WordPriorityStars(
+                priority: word.priority,
+                size: metrics.sp(16),
+              ),
             ),
             SizedBox(height: metrics.sp(4)),
             Text(
@@ -1166,12 +1160,14 @@ class _StudyPanel {
               SizedBox(height: metrics.sp(6)),
               Text(group.morpheme!.structureKo, style: itemStyle),
             ],
-            if (word.exampleEn != null && word.exampleEn!.trim().isNotEmpty) ...[
+            if (word.exampleEn != null &&
+                word.exampleEn!.trim().isNotEmpty) ...[
               SizedBox(height: metrics.sp(12)),
               Text('예문', style: sectionStyle),
               SizedBox(height: metrics.sp(6)),
               Text(word.exampleEn!, style: itemStyle),
-              if (word.exampleKo != null && word.exampleKo!.trim().isNotEmpty) ...[
+              if (word.exampleKo != null &&
+                  word.exampleKo!.trim().isNotEmpty) ...[
                 SizedBox(height: metrics.sp(4)),
                 Text(word.exampleKo!, style: subStyle),
               ],
@@ -1204,7 +1200,7 @@ class _StudyPanel {
   Widget _card({required Widget child}) {
     return DecoratedBox(
       decoration: BoxDecoration(
-        color: Colors.black.withValues(alpha: 0.35),
+        color: PaperTokens.card,
         borderRadius: BorderRadius.circular(metrics.sp(12)),
         border: Border.all(color: Colors.white24),
       ),
@@ -1246,10 +1242,7 @@ List<_WordExample> _examplesForStudyRecall(WordEntry word, WordGroup? group) {
   return _examplesForWord(word);
 }
 
-List<_WordExample> _examplesForWord(
-  WordEntry word, {
-  String? themeId,
-}) {
+List<_WordExample> _examplesForWord(WordEntry word, {String? themeId}) {
   final customEn = word.exampleEn?.trim();
   if (customEn == null || customEn.isEmpty) {
     return const [];
@@ -1300,9 +1293,9 @@ class _ExampleBubble extends StatelessWidget {
     return Container(
       padding: EdgeInsets.all(metrics.sp(12)),
       decoration: BoxDecoration(
-        color: Colors.white.withValues(alpha: 0.08),
+        color: PaperTokens.subtleSurface,
         borderRadius: BorderRadius.circular(metrics.sp(14)),
-        border: Border.all(color: Colors.white.withValues(alpha: 0.16)),
+        border: Border.all(color: PaperTokens.border),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -1310,7 +1303,7 @@ class _ExampleBubble extends StatelessWidget {
           Text(
             example.label,
             style: TextStyle(
-              color: WordLibraryPalette.moonLight,
+              color: PaperTokens.socialAccent,
               fontSize: metrics.fs(12),
               fontWeight: FontWeight.w800,
             ),
@@ -1319,7 +1312,7 @@ class _ExampleBubble extends StatelessWidget {
           Text(
             _englishText,
             style: TextStyle(
-              color: showFilled ? const Color(0xFF81C784) : Colors.white,
+              color: showFilled ? PaperTokens.correctInk : PaperTokens.ink,
               fontSize: metrics.fs(15),
               fontWeight: FontWeight.w800,
               height: 1.25,

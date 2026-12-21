@@ -1,3 +1,4 @@
+import 'dart:ui' show DisplayFeatureType;
 import 'dart:async';
 import 'dart:math' as math;
 
@@ -9,6 +10,7 @@ import 'package:morpheusmath/core/constants/admin_config.dart';
 import 'package:morpheusmath/core/services/cloud_ai_provider_utils.dart';
 import 'package:morpheusmath/core/services/quiz_sound_service.dart';
 import 'package:morpheusmath/core/services/settings_repository.dart';
+import 'package:morpheusmath/core/services/teacher_entitlement.dart';
 import 'package:morpheusmath/features/intro/data/player_stats_provider.dart';
 import 'package:morpheusmath/features/intro/widgets/player_info_panel.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/hub_tap_object.dart';
@@ -36,6 +38,7 @@ import 'package:morpheusmath/features/main/presentation/widgets/lobby_sim_room_b
 import 'package:morpheusmath/features/social/sim_room/sim_room_screen.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/lobby_floor_travel.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/lobby_hollong_blink.dart';
+import 'package:morpheusmath/features/main/presentation/school_lobby_preview.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/lobby_profile_chip.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/lobby_right_dock.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/lobby_wallet_star_badge.dart';
@@ -51,7 +54,37 @@ import 'package:morpheusmath/features/social/presentation/progress_owner_dialog.
 /// 모든 층의 방 문은 별도 캐릭터 이동 연출 없이 즉시 목적지로 전환한다.
 void navigateLobbyRoom(BuildContext context, String route) => context.go(route);
 
-/// 숨은 별 개수와 보유 별 지갑을 한 행에 붙여 겹침을 막는다.
+/// 로비 오른쪽 HUD(별 표시·숨은 별 배지·오른쪽 버튼·층 이동)의 오른쪽 여백.
+///
+/// 아이폰 가로 화면은 노치·다이내믹 아일랜드가 한쪽에만 있어도 좌우 안전 영역을
+/// 똑같이 크게 잡아서, 오른쪽이 비어 있어도 버튼이 안쪽으로 밀린다.
+/// 오른쪽 안전 영역이 왼쪽보다 크면(컷아웃이 오른쪽) 그대로 지키고,
+/// 가로 화면에서 오른쪽이 왼쪽 이하로 크면 둥근 모서리를 피할 만큼만 남긴다.
+double lobbyHudRightInset(BuildContext context) =>
+    lobbyHudRightInsetFor(MediaQuery.of(context));
+
+double lobbyHudRightInsetFor(MediaQueryData media) {
+  const margin = 8.0;
+  const cornerClearance = 16.0;
+  final pad = media.padding;
+  final size = media.size;
+  final landscape = size.width > size.height;
+  final cutoutOnRight = media.displayFeatures.any(
+    (feature) =>
+        feature.type == DisplayFeatureType.cutout &&
+        feature.bounds.center.dx >= size.width / 2,
+  );
+  if (cutoutOnRight || pad.right > pad.left + 0.5) {
+    return pad.right + margin;
+  }
+  if (landscape && pad.right > cornerClearance) {
+    return cornerClearance + margin;
+  }
+  return pad.right + margin;
+}
+
+/// 보유 별 지갑 바로 아래에 숨은 별 개수를 오른쪽 맞춤으로 둔다.
+/// 예전에는 지갑 왼쪽에 나란히 두어 가로 화면에서 가운데 교실 문패를 가렸다.
 class LobbyStarStatusRow extends StatelessWidget {
   const LobbyStarStatusRow({super.key, required this.remainingHiddenStars});
 
@@ -59,15 +92,16 @@ class LobbyStarStatusRow extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Row(
+    return Column(
       key: const ValueKey('lobby-star-status-row'),
       mainAxisSize: MainAxisSize.min,
+      crossAxisAlignment: CrossAxisAlignment.end,
       children: [
-        if (remainingHiddenStars > 0) ...[
-          LobbyRemainingStarBadge(count: remainingHiddenStars),
-          const SizedBox(width: 6),
-        ],
         const LobbyWalletStarBadge(),
+        if (remainingHiddenStars > 0) ...[
+          const SizedBox(height: 7),
+          LobbyRemainingStarBadge(count: remainingHiddenStars),
+        ],
       ],
     );
   }
@@ -144,10 +178,25 @@ class _MainHubScreenState extends ConsumerState<MainHubScreen> {
 
   void _enterDoor(_LobbyDoor door) => navigateLobbyRoom(context, door.route);
 
+  Future<void> _openSchoolLobbyPreview() async {
+    bool isAllowed() =>
+        mounted && canPreviewSchoolLobby(ref.read(sharedPreferencesProvider));
+    if (!isAllowed()) return;
+    final destination = await Navigator.of(context).push<SchoolLobbyDestination>(
+      MaterialPageRoute(
+        builder: (context) => SchoolLobbyPreview(isAllowed: isAllowed),
+      ),
+    );
+    if (mounted && destination != null && isAllowed()) {
+      navigateLobbyRoom(context, destination.path);
+    }
+  }
+
   @override
   Widget build(BuildContext context) {
     final backgroundMusic = ref.watch(backgroundMusicEnabledProvider);
     final playerStats = ref.watch(playerStatsProvider);
+    ref.watch(googleAccountProvider);
     final isDeveloper = AdminConfig.isAdminFromPrefs(
       ref.watch(sharedPreferencesProvider),
     );
@@ -155,8 +204,10 @@ class _MainHubScreenState extends ConsumerState<MainHubScreen> {
         ref.watch(inboxNotificationCountsProvider).asData?.value ??
         const InboxNotificationCounts();
     final messageBadgeCount = inboxCounts.inbox;
+    // 담당 학생이 있거나, 개발자·선생님 등록 계정이면 로비에 「학생관리」를 보여 준다.
     final isTeacher =
-        ref.watch(isTeacherAccountProvider).asData?.value ?? false;
+        (ref.watch(isTeacherAccountProvider).asData?.value ?? false) ||
+            ref.watch(teacherToolsUnlockedProvider);
     // 로그인 복원이 끝나 계정 정보가 바뀌면 충돌 안내를 다시 확인한다(실행당 한 번만 표시).
     ref.listen(googleAccountProvider, (_, _) {
       WidgetsBinding.instance.addPostFrameCallback(
@@ -400,13 +451,16 @@ class _MainHubScreenState extends ConsumerState<MainHubScreen> {
                   ),
                   Positioned(
                     top: pad.top + 6,
-                    right: pad.right + 8,
+                    right: lobbyHudRightInset(context),
                     child: LobbyStarStatusRow(
                       remainingHiddenStars: _remainingHiddenStars,
                     ),
                   ),
                   Positioned(
-                    right: pad.right + 8,
+                    right: lobbyHudRightInset(context),
+                    // 위쪽은 별 잔액 바 아래 숨은 별 배지(대략 pad.top+68까지)보다 아래에서 시작하게 막아,
+                    // 낮은 가로 화면에서 도크가 배지와 겹치면 도크가 살짝 줄어든다.
+                    top: pad.top + 76,
                     bottom: pad.bottom + 64,
                     child: LobbyRightDock(
                       inboxCount: inboxCounts.inbox,
@@ -424,13 +478,22 @@ class _MainHubScreenState extends ConsumerState<MainHubScreen> {
                     ),
                   ),
                   Positioned(
-                    right: pad.right + 8,
+                    right: lobbyHudRightInset(context),
                     bottom: pad.bottom + 8,
                     child: LobbyFloorTravel(
                       current: LobbyPlaceId.floor1,
                       onTravel: (place) => navigateLobbyPlace(context, place),
                     ),
                   ),
+                  if (isDeveloper)
+                    Positioned(
+                      left: pad.left + 8,
+                      top: pad.top + 70,
+                      child: SchoolLobbyPreviewEntry(
+                        prefs: ref.watch(sharedPreferencesProvider),
+                        onOpen: _openSchoolLobbyPreview,
+                      ),
+                    ),
                 ],
               );
             },

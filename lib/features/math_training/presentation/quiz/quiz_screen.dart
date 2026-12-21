@@ -1686,6 +1686,7 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
     required MathProblem problem,
     required SkillLevelDefinition level,
     bool compact = false,
+    bool visualInTabs = false,
   }) {
     final remainderMode = _usesRemainderInput(problem);
     final parsed = remainderMode ? parseRemainderAnswer(problem.answer) : null;
@@ -1820,7 +1821,7 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         questionBlock,
-        if (problem.popupFigureRef != null) ...[
+        if (!visualInTabs && problem.popupFigureRef != null) ...[
           SizedBox(height: scaledSpacing(context, 8)),
           PopupFigureButton(figureRef: problem.popupFigureRef!),
         ],
@@ -1852,7 +1853,7 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
           ),
 
         ?numberLineHint,
-        if (_showGeometryDiagramOnLeft(problem, level)) ...[
+        if (!visualInTabs && _showGeometryDiagramOnLeft(problem, level)) ...[
           SizedBox(height: quizSpacing(context, compact ? 6 : 8)),
           // 고정 높이 패널 — 왼쪽 문제 영역 overflow 방지
           // 평행선 각: 조금 더 낮게 잡아 문장+도형이 한 화면에 들어가도록
@@ -11918,6 +11919,31 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
         level.tab == MathSkillTab.geometry,
   );
 
+  // Keep answer-by-tap activities on their original interactive canvas.
+  Widget? _leftReferenceVisual(MathProblem problem, SkillLevelDefinition level) {
+    if (level.gradeBand == GradeBand.elementary ||
+        _activeLevelId == 'M-GEO-15' ||
+        isVisualInequalityRegionProblem(problem.practiceTypeId)) return null;
+    if (problem.popupFigureRef case final figure?) {
+      return Padding(
+        padding: const EdgeInsets.all(8),
+        child: Image.asset(PopupFigureButton.assetPathOf(figure), fit: BoxFit.contain),
+      );
+    }
+    if (problem.geometryExtras case final extras?) {
+      if (extras.kind == GeometryDiagramKind.numberLineInternalDivision) {
+        return null;
+      }
+      return GeometryDiagramPanel(extras: extras, expand: true);
+    }
+    final kind = problem.functionExtras?.kind;
+    if (kind == null ||
+        kind == FunctionQuizKind.plotPoint ||
+        kind == FunctionQuizKind.planeRegion) return null;
+    if (_functionGraphPrefersLeft(problem)) return _buildFunctionGrid(problem);
+    return _functionQuizHasGraph(problem) ? _buildGraphTabChild(problem) : null;
+  }
+
   Widget? _buildGraphTabChild(MathProblem problem) {
     if (problem.popupFigureRef != null) {
       return Padding(
@@ -12075,7 +12101,9 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
                         fontSize: scaledFont(context, 10.5),
                       ),
                     ),
-                    if (problem.hint != null && problem.hint!.isNotEmpty) ...[
+                    if (problem.hint != null &&
+                        problem.hint!.isNotEmpty &&
+                        parseHorongHint(problem.hint) == null) ...[
                       const SizedBox(height: 6),
                       Text(
                         '힌트: ${problem.hint}',
@@ -12102,6 +12130,7 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
     MathProblem problem,
     Widget? bottomActions,
     Widget? inkBottomActions,
+    {bool visualInTabs = false}
   ) {
     final remainderMode = _usesRemainderInput(problem);
     final interceptMode = _usesInterceptSequential(problem);
@@ -12112,7 +12141,7 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
     final sumEvenMode = _usesSumEvenSequential(problem) && !_answered;
     final xyPairMode = _usesXYPairSequential(problem) && !_answered;
     final header = _buildChalkboardHeader(problem);
-    final graphChild = _buildGraphTabChild(problem);
+    final graphChild = visualInTabs ? null : _buildGraphTabChild(problem);
     final diagramOnRight =
         problem.popupFigureRef != null ||
         problem.geometryExtras != null ||
@@ -12592,7 +12621,13 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
     );
   }
 
-  Widget _buildLeftQuestion(MathProblem problem, SkillLevelDefinition level) {
+  Widget _buildLeftQuestion(MathProblem problem, SkillLevelDefinition level, {bool visualInTabs = false}) {
+    if (visualInTabs &&
+        problem.functionExtras?.kind != FunctionQuizKind.slopeRank) {
+      return _buildProblemSection(
+        problem: problem, level: level, compact: true, visualInTabs: true,
+      );
+    }
     if (isVisualInequalityRegionProblem(problem.practiceTypeId)) {
       return InequalityRegionChoicePanel(
         question: problem.question,
@@ -12736,6 +12771,13 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
     final leftPaneFlex = highSchoolTabletLayout ? 2 : 1;
     final rightPaneFlex = highSchoolTabletLayout ? 3 : 1;
 
+    final leftReference = _leftReferenceVisual(problem, level);
+    final geometryKind = problem.geometryExtras?.kind;
+    final referenceLabel = problem.isFunctionQuiz ||
+            geometryKind?.name.endsWith('Graph') == true ||
+            geometryKind == GeometryDiagramKind.calcCurve
+        ? '그래프'
+        : (geometryKind == null ? '자료' : '도형');
     final mainContent = Row(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
@@ -12743,11 +12785,15 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
           flex: leftPaneFlex,
           child: QuizLeftPane(
             header: _buildProgressHeader(l10n),
-            question: _buildLeftQuestion(problem, level),
+            question: _buildLeftQuestion(problem, level, visualInTabs: leftReference != null),
+            reference: leftReference,
+            referenceLabel: referenceLabel,
+            questionSession: (_activeLevelId, _index, problem.question),
             showCorrectCircle: _showProblemCorrectCircle(level, problem),
             hintButton: null,
             hintPopup: _showSolutionHintPopup && hintText != null
                 ? SolutionHintPopup(
+                    key: ValueKey('math-solution-$_index'),
                     text: hintText,
                     diagram: gapDiagram,
                     onDismiss: () =>
@@ -12785,6 +12831,7 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
                   problem,
                   bottomActions,
                   inkBottomActions,
+                  visualInTabs: leftReference != null,
                 ),
         ),
       ],
@@ -13148,6 +13195,7 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
     final children = <Widget>[
       if (hintText != null && !_answered)
         SolutionHintButton(
+          horong: parseHorongHint(hintText) != null,
           onPressed: () {
             // 사용자 요청: 힌트 버튼은 연습장 정답확인 옆에.
             // IRR 개념/초반 문제의 teaching hint (problem.hint) 를 우선 표시.

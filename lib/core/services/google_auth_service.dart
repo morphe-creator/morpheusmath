@@ -372,7 +372,20 @@ class GoogleAuthService {
     }
   }
 
+  /// 로그아웃 직전에 호출되는 기기 선점 해제 연결.
+  /// 클라우드 동기화 서비스가 만들어질 때 등록되며, Firebase 로그아웃 전에 실행된다.
+  static Future<void> Function()? beforeSignOutReleaseDevice;
+
   Future<void> signOut() async {
+    // 인증이 살아 있을 때, 이 설치가 선점한 활성 기기 기록을 서버에서 비운다.
+    final releaseDevice = beforeSignOutReleaseDevice;
+    if (releaseDevice != null) {
+      try {
+        await releaseDevice().timeout(const Duration(seconds: 8));
+      } catch (e, st) {
+        debugPrint('GoogleAuthService.signOut releaseDevice: $e\n$st');
+      }
+    }
     // 이용권·진도·별을 계정 몫으로 보관한 뒤 게스트 진도를 되살린다.
     await _releaseEntitlements();
     await _releaseProgressToGuest();

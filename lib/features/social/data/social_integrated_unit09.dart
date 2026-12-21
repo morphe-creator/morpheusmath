@@ -164,6 +164,34 @@ final socialIntegratedUnit09 = SocialIntegratedUnit(
   ],
   glossary: [
     SocialGlossaryItem(
+      term: '예산',
+      explanation: '어디에 얼마를 쓸지 미리 나누는 계획. 만 원을 인쇄비 4천 원, 비상금 2천 원, 나머지 4천 원으로 나누는 식이에요.',
+    ),
+    SocialGlossaryItem(
+      term: '안전성',
+      explanation: '처음 맡기거나 투자한 돈을 잃을 가능성이 얼마나 낮은지 따지는 기준이에요.',
+    ),
+    SocialGlossaryItem(
+      term: '수익성',
+      explanation: '넣어 둔 돈에서 얼마나 이익을 기대할 수 있는지 따지는 기준이에요. 기대수익과 실제 수익은 달라요.',
+    ),
+    SocialGlossaryItem(
+      term: '만기',
+      explanation: '예금이나 대출 등 약속한 기간이 끝나는 날. 그 전에 예금 계약을 끝내는 건 중도 해지예요.',
+    ),
+    SocialGlossaryItem(
+      term: '주식',
+      explanation: '기업의 일부를 소유할 권리. 기업 성과나 시장 변화에 따라 가격이 움직일 수 있어요.',
+    ),
+    SocialGlossaryItem(
+      term: '채권',
+      explanation: '정부나 기업이 돈을 빌리고 약속에 따라 갚기로 한 증서. 발행자가 갚지 못하거나 채권 가격이 떨어지면 손실이 날 수 있어요.',
+    ),
+    SocialGlossaryItem(
+      term: '상환',
+      explanation: '빌린 돈을 약속한 때 갚는 일. 상환 능력은 그때 실제로 갚을 수 있는지를 뜻해요.',
+    ),
+    SocialGlossaryItem(
       term: '''소득''',
       explanation: '''일정 기간 동안 경제 활동이나 이전 등을 통해 들어오는 돈.''',
     ),

@@ -1,3 +1,5 @@
+import 'package:morpheusmath/templates/response/paper_tokens.dart';
+import 'package:morpheusmath/features/word_training/presentation/widgets/word_notebook.dart';
 import 'dart:async';
 
 import 'package:flutter/material.dart';
@@ -583,7 +585,8 @@ class _WordQuizScreenState extends ConsumerState<WordQuizScreen> {
   Future<void> _awardWordSOrbIfEligible(MathGrade grade) async {
     if (grade != MathGrade.s || widget.isWrongPoolMode || !mounted) return;
     final theme = _theme;
-    if (theme == null || _isPracticeTest || isUserOwnedWordTheme(theme.id)) return;
+    if (theme == null || _isPracticeTest || isUserOwnedWordTheme(theme.id))
+      return;
     final tier = theme.gradeBand;
     final prefs = ref.read(sharedPreferencesProvider);
     if (!GradeRewardPolicy.wordTierEligible(prefs, tier)) {
@@ -1139,11 +1142,11 @@ class _WordQuizScreenState extends ConsumerState<WordQuizScreen> {
       onPopInvokedWithResult: (didPop, _) {
         if (!didPop) context.go(AppRoutes.wordTraining);
       },
-      child: WordLibraryBackground(
+      child: WordNotebook(
         child: Scaffold(
           backgroundColor: Colors.transparent,
           appBar: AppBar(
-            leading: _backButton(context),
+            leading: BackButton(onPressed: () => _handleBack(context)),
             title: Text(
               widget.isWrongPoolMode
                   ? l10n.wordWrongPoolProgress(_index + 1, questions.length)
@@ -1161,17 +1164,14 @@ class _WordQuizScreenState extends ConsumerState<WordQuizScreen> {
                     children: [
                       const Icon(
                         Icons.timer_outlined,
-                        color: Colors.white54,
+                        color: PaperTokens.inkMuted,
                         size: 16,
                       ),
                       const SizedBox(width: 4),
                       Text(
                         '${_elapsedDisplay}s',
                         key: const ValueKey('word-quiz-elapsed'),
-                        style: quizSecondaryTextStyle(
-                          context,
-                          baseFontSize: 13,
-                        ),
+                        style: _notebookSecondary(context, baseFontSize: 13),
                       ),
                     ],
                   ),
@@ -1277,7 +1277,7 @@ class _WordQuizScreenState extends ConsumerState<WordQuizScreen> {
     required bool digitalInkSupported,
   }) {
     final metrics = WordStudyMetrics(context, ref);
-    final inkHeight = responsiveScaled(context, phone: 150, tablet: 280);
+    final inkHeight = responsiveScaled(context, phone: 140, tablet: 230);
     final spellingHint = wordSpellingHint(q.correctEn);
     final ink = _clozeInkKey.currentState;
     final isPracticeTest = _isPracticeTest;
@@ -1291,6 +1291,7 @@ class _WordQuizScreenState extends ConsumerState<WordQuizScreen> {
           enabled: !_answered,
           expand: true,
           hideHeaderBar: true,
+          strokeColor: PaperTokens.ink,
           recognitionMode: InkRecognitionMode.letters,
           onRecognized: (text) {
             setState(() {
@@ -1304,22 +1305,13 @@ class _WordQuizScreenState extends ConsumerState<WordQuizScreen> {
         ),
       );
     } else {
-      inkPanel = SizedBox(
-        height: inkHeight,
-        child: Center(
-          child: Text(
-            l10n.wordClozeInkUnavailable,
-            style: quizSecondaryTextStyle(context),
-            textAlign: TextAlign.center,
-          ),
-        ),
-      );
+      inkPanel = _notebookKeyboardInput(_submitMeaningInk);
     }
 
     final meaningText = Text(
       q.promptKo,
       style: TextStyle(
-        color: Colors.white,
+        color: PaperTokens.ink,
         fontSize: metrics.fs(20),
         fontWeight: FontWeight.bold,
         height: 1.25,
@@ -1333,10 +1325,10 @@ class _WordQuizScreenState extends ConsumerState<WordQuizScreen> {
               vertical: metrics.sp(8),
             ),
             decoration: BoxDecoration(
-              color: WordLibraryPalette.moon.withValues(alpha: 0.14),
+              color: PaperTokens.socialAccent.withValues(alpha: 0.14),
               borderRadius: BorderRadius.circular(10),
               border: Border.all(
-                color: WordLibraryPalette.moon.withValues(alpha: 0.4),
+                color: PaperTokens.socialAccent.withValues(alpha: 0.4),
               ),
             ),
             child: Column(
@@ -1345,7 +1337,7 @@ class _WordQuizScreenState extends ConsumerState<WordQuizScreen> {
                 Text(
                   '스펠링 힌트',
                   style: TextStyle(
-                    color: WordLibraryPalette.moon,
+                    color: PaperTokens.socialAccent,
                     fontSize: metrics.fs(11),
                     fontWeight: FontWeight.w700,
                   ),
@@ -1354,7 +1346,7 @@ class _WordQuizScreenState extends ConsumerState<WordQuizScreen> {
                 Text(
                   spellingHint,
                   style: TextStyle(
-                    color: Colors.white,
+                    color: PaperTokens.ink,
                     fontSize: metrics.fs(20),
                     fontWeight: FontWeight.w800,
                     letterSpacing: 1.2,
@@ -1392,140 +1384,174 @@ class _WordQuizScreenState extends ConsumerState<WordQuizScreen> {
             ],
           );
 
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        Expanded(
-          child: SingleChildScrollView(
-            child: Column(
-              children: [
-                promptAndHint,
-                if (isPracticeTest) ...[
-                  SizedBox(height: quizSpacing(context, 8)),
-                  PrepAdverbQuestionHint(
-                    lemma: q.targetLemma ?? q.correctEn,
-                    pos: q.pos,
-                    clozeSentence: q.clozeSentence,
-                    fontSize: metrics.fs(12),
-                  ),
-                ],
-                if (_answered) ...[
-                  SizedBox(height: quizSpacing(context, 12)),
-                  Text(
-                    _lastAnswerCorrect == true ? '정답!' : '오답',
-                    style: TextStyle(
-                      color: _lastAnswerCorrect == true
-                          ? Colors.lightGreenAccent
-                          : Colors.orangeAccent,
-                      fontWeight: FontWeight.w800,
-                      fontSize: metrics.fs(16),
-                    ),
-                  ),
-                  SizedBox(height: quizSpacing(context, 6)),
-                  Row(
-                    mainAxisAlignment: MainAxisAlignment.center,
-                    children: [
-                      Flexible(
-                        child: Text(
-                          '정답: ${q.correctEn}',
-                          style: TextStyle(
-                            color: Colors.white,
-                            fontSize: metrics.fs(20),
-                            fontWeight: FontWeight.w700,
-                          ),
-                        ),
-                      ),
-                      SizedBox(width: quizSpacing(context, 12)),
-                      Flexible(
-                        child: Text(
-                          q.promptKo,
-                          style: TextStyle(
-                            color: Colors.white70,
-                            fontSize: metrics.fs(14),
-                          ),
-                        ),
-                      ),
-                    ],
-                  ),
-                  SizedBox(height: quizSpacing(context, 10)),
-                  PrepAdverbContrastCard(
-                    lemma: q.targetLemma ?? q.correctEn,
-                    pos: q.pos,
-                    clozeSentence: q.clozeSentence,
-                    metrics: metrics,
-                    compact: true,
-                  ),
-                ],
-              ],
-            ),
-          ),
-        ),
-        if (!_answered) ...[
-          if (_inkAnswer.trim().isNotEmpty)
-            Padding(
-              padding: EdgeInsets.only(bottom: quizSpacing(context, 4)),
-              child: Text(
-                '인식: $_inkAnswer',
-                style: quizSecondaryTextStyle(context, baseFontSize: 13),
-                textAlign: TextAlign.center,
+    final sections = <Widget>[
+      Padding(
+        padding: const EdgeInsets.only(top: 10, bottom: 16),
+        child: Column(
+          children: [
+            promptAndHint,
+            if (isPracticeTest) ...[
+              SizedBox(height: quizSpacing(context, 8)),
+              PrepAdverbQuestionHint(
+                lemma: q.targetLemma ?? q.correctEn,
+                pos: q.pos,
+                clozeSentence: q.clozeSentence,
+                fontSize: metrics.fs(12),
               ),
-            ),
-          inkPanel,
-          SizedBox(height: quizSpacing(context, 4)),
-          // 인식 · 지우기 · 정답 확인 (필기 내용 삭제 포함)
-          if (digitalInkSupported)
-            AnswerInkControlBar(
-              recognizing: ink?.recognizing ?? false,
-              hasInk: ink?.hasInk ?? false,
-              enabled: true,
-              onRecognize: () async {
-                await _clozeInkKey.currentState?.recognizeNow();
-                if (mounted) setState(() {});
-              },
-              onClear: () {
-                _clozeInkKey.currentState?.clear();
-                setState(() {
-                  _inkAnswer = '';
-                  _agreementHint = null;
-                });
-              },
-              trailing: AnswerConfirmButton(
-                enabled: _inkAnswer.trim().isNotEmpty,
-                onPressed: _submitMeaningInk,
-                label: l10n.confirm,
-                compact: true,
-              ),
-              packWithTrailing: true,
-            )
-          else
-            Padding(
-              padding: EdgeInsets.only(top: quizSpacing(context, 4)),
-              child: AnswerConfirmButton(
-                enabled: _inkAnswer.trim().isNotEmpty,
-                onPressed: _submitMeaningInk,
-                label: l10n.confirm,
-              ),
-            ),
-        ],
-        if (_answered)
-          Padding(
-            padding: const EdgeInsets.only(top: 10),
-            child: StarBurstButton(
-              onPressed: _next,
-              expandWidth: true,
-              padding: const EdgeInsets.symmetric(vertical: 12),
-              child: Text(
-                _index + 1 >= (_questions?.length ?? 0)
-                    ? l10n.viewResults
-                    : l10n.nextProblem,
-                style: const TextStyle(
+            ],
+            if (_answered) ...[
+              SizedBox(height: quizSpacing(context, 12)),
+              Text(
+                _lastAnswerCorrect == true ? '정답!' : '오답',
+                style: TextStyle(
+                  color: _lastAnswerCorrect == true
+                      ? PaperTokens.correctInk
+                      : PaperTokens.wrongInk,
                   fontWeight: FontWeight.w800,
-                  fontSize: 16,
+                  fontSize: metrics.fs(16),
                 ),
               ),
+              SizedBox(height: quizSpacing(context, 6)),
+              Row(
+                mainAxisAlignment: MainAxisAlignment.center,
+                children: [
+                  Flexible(
+                    child: Text(
+                      '정답: ${q.correctEn}',
+                      style: TextStyle(
+                        color: PaperTokens.ink,
+                        fontSize: metrics.fs(20),
+                        fontWeight: FontWeight.w700,
+                      ),
+                    ),
+                  ),
+                  SizedBox(width: quizSpacing(context, 12)),
+                  Flexible(
+                    child: Text(
+                      q.promptKo,
+                      style: TextStyle(
+                        color: PaperTokens.inkMuted,
+                        fontSize: metrics.fs(14),
+                      ),
+                    ),
+                  ),
+                ],
+              ),
+              SizedBox(height: quizSpacing(context, 10)),
+              PrepAdverbContrastCard(
+                lemma: q.targetLemma ?? q.correctEn,
+                pos: q.pos,
+                clozeSentence: q.clozeSentence,
+                metrics: metrics,
+                compact: true,
+              ),
+            ],
+          ],
+        ),
+      ),
+      if (!_answered) ...[
+        if (digitalInkSupported && _inkAnswer.trim().isNotEmpty)
+          Padding(
+            padding: EdgeInsets.only(bottom: quizSpacing(context, 4)),
+            child: Text(
+              '인식: $_inkAnswer',
+              style: _notebookSecondary(context, baseFontSize: 13),
+              textAlign: TextAlign.center,
+            ),
+          ),
+        inkPanel,
+        SizedBox(height: quizSpacing(context, 4)),
+        // 인식 · 지우기 · 정답 확인 (필기 내용 삭제 포함)
+        if (digitalInkSupported)
+          AnswerInkControlBar(
+            recognizing: ink?.recognizing ?? false,
+            hasInk: ink?.hasInk ?? false,
+            enabled: true,
+            onRecognize: () async {
+              await _clozeInkKey.currentState?.recognizeNow();
+              if (mounted) setState(() {});
+            },
+            onClear: () {
+              _clozeInkKey.currentState?.clear();
+              setState(() {
+                _inkAnswer = '';
+                _agreementHint = null;
+              });
+            },
+            trailing: AnswerConfirmButton(
+              enabled: _inkAnswer.trim().isNotEmpty,
+              onPressed: _submitMeaningInk,
+              label: l10n.confirm,
+              compact: true,
+            ),
+            paper: true,
+          )
+        else
+          Padding(
+            padding: EdgeInsets.only(top: quizSpacing(context, 4)),
+            child: AnswerConfirmButton(
+              enabled: _inkAnswer.trim().isNotEmpty,
+              onPressed: _submitMeaningInk,
+              label: l10n.confirm,
             ),
           ),
       ],
+      if (_answered)
+        Padding(
+          padding: const EdgeInsets.only(top: 10),
+          child: StarBurstButton(
+            onPressed: _next,
+            expandWidth: true,
+            padding: const EdgeInsets.symmetric(vertical: 12),
+            child: Text(
+              _index + 1 >= (_questions?.length ?? 0)
+                  ? l10n.viewResults
+                  : l10n.nextProblem,
+              style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 16),
+            ),
+          ),
+        ),
+    ];
+    return LayoutBuilder(
+      builder: (context, constraints) {
+        final wide =
+            constraints.maxWidth >= 620 &&
+            MediaQuery.textScalerOf(context).scale(16) <= 22;
+        if (_answered) return ListView(children: sections);
+        final prompt = ListView(children: [sections.first]);
+        final inputs = sections.skip(1).toList();
+        final answer = digitalInkSupported
+            ? Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  for (final input in inputs)
+                    if (identical(input, inkPanel))
+                      Flexible(child: input)
+                    else
+                      input,
+                ],
+              )
+            : ListView(children: inputs);
+        if (!wide) {
+          if (!digitalInkSupported) return ListView(children: sections);
+          return Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              Expanded(flex: 2, child: prompt),
+              Flexible(flex: 3, child: answer),
+            ],
+          );
+        }
+        return Row(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            Expanded(child: prompt),
+            const SizedBox(width: 16),
+            Expanded(flex: 2, child: answer),
+          ],
+        );
+      },
     );
   }
 
@@ -1553,15 +1579,15 @@ class _WordQuizScreenState extends ConsumerState<WordQuizScreen> {
         onPressed: onPressed,
         style: TextButton.styleFrom(
           foregroundColor: selected
-              ? WordLibraryPalette.moonLight
+              ? PaperTokens.socialAccent
               : canShowExplanation
-              ? Colors.white70
-              : Colors.white38,
+              ? PaperTokens.inkMuted
+              : PaperTokens.inkMuted,
           backgroundColor: selected
-              ? WordLibraryPalette.moon.withValues(alpha: 0.2)
+              ? PaperTokens.socialAccent.withValues(alpha: 0.2)
               : Colors.transparent,
           side: BorderSide(
-            color: selected ? WordLibraryPalette.moon : Colors.white24,
+            color: selected ? PaperTokens.socialAccent : PaperTokens.border,
           ),
           shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(8)),
           padding: tabPadding,
@@ -1577,8 +1603,10 @@ class _WordQuizScreenState extends ConsumerState<WordQuizScreen> {
 
     return Padding(
       padding: EdgeInsets.only(bottom: scaledSpacing(context, 8)),
-      child: Row(
-        mainAxisAlignment: MainAxisAlignment.end,
+      child: Wrap(
+        alignment: WrapAlignment.end,
+        crossAxisAlignment: WrapCrossAlignment.center,
+        runSpacing: 4,
         children: [
           tab(
             label: '보기',
@@ -1610,10 +1638,10 @@ class _WordQuizScreenState extends ConsumerState<WordQuizScreen> {
       padding: EdgeInsets.all(metrics.sp(12)),
       child: DecoratedBox(
         decoration: BoxDecoration(
-          color: Colors.black.withValues(alpha: 0.28),
+          color: PaperTokens.card,
           borderRadius: BorderRadius.circular(12),
           border: Border.all(
-            color: (isCorrect ? Colors.lightGreenAccent : Colors.orangeAccent)
+            color: (isCorrect ? PaperTokens.correctInk : PaperTokens.wrongInk)
                 .withValues(alpha: 0.45),
           ),
         ),
@@ -1626,8 +1654,8 @@ class _WordQuizScreenState extends ConsumerState<WordQuizScreen> {
                 isCorrect ? '정답' : '정답 · 해설',
                 style: TextStyle(
                   color: isCorrect
-                      ? Colors.lightGreenAccent
-                      : Colors.orangeAccent,
+                      ? PaperTokens.correctInk
+                      : PaperTokens.wrongInk,
                   fontSize: metrics.fs(16),
                   fontWeight: FontWeight.w800,
                 ),
@@ -1636,7 +1664,7 @@ class _WordQuizScreenState extends ConsumerState<WordQuizScreen> {
               Text(
                 q.correctEn,
                 style: TextStyle(
-                  color: Colors.white,
+                  color: PaperTokens.ink,
                   fontSize: metrics.fs(24),
                   fontWeight: FontWeight.w800,
                 ),
@@ -1646,7 +1674,7 @@ class _WordQuizScreenState extends ConsumerState<WordQuizScreen> {
               Text(
                 q.promptKo,
                 style: TextStyle(
-                  color: Colors.white70,
+                  color: PaperTokens.inkMuted,
                   fontSize: metrics.fs(16),
                   height: 1.45,
                 ),
@@ -1658,7 +1686,7 @@ class _WordQuizScreenState extends ConsumerState<WordQuizScreen> {
                 Text(
                   '예문',
                   style: TextStyle(
-                    color: WordLibraryPalette.moonLight,
+                    color: PaperTokens.socialAccent,
                     fontSize: metrics.fs(14),
                     fontWeight: FontWeight.w800,
                   ),
@@ -1668,7 +1696,7 @@ class _WordQuizScreenState extends ConsumerState<WordQuizScreen> {
                   Text(
                     q.exampleEn!.trim(),
                     style: TextStyle(
-                      color: Colors.white,
+                      color: PaperTokens.ink,
                       fontSize: metrics.fs(15),
                       height: 1.4,
                     ),
@@ -1678,7 +1706,7 @@ class _WordQuizScreenState extends ConsumerState<WordQuizScreen> {
                   Text(
                     q.exampleKo!.trim(),
                     style: TextStyle(
-                      color: Colors.white70,
+                      color: PaperTokens.inkMuted,
                       fontSize: metrics.fs(14),
                       height: 1.4,
                     ),
@@ -1708,26 +1736,15 @@ class _WordQuizScreenState extends ConsumerState<WordQuizScreen> {
     required int questionsLength,
     required bool digitalInkSupported,
   }) {
-    final isPhone = deviceLayoutOf(context) == DeviceLayout.phone;
     final metrics = WordStudyMetrics(context, ref);
     final group = _answered ? _groupForQuestion(q) : null;
-    final screenH = MediaQuery.sizeOf(context).height;
-    final inkHeight = (screenH * (isPhone ? 0.26 : 0.28)).clamp(128.0, 220.0);
-    // 답 후 「다음 문제」 전체 폭 바는 필기 바보다 조금 더 높을 수 있음
-    final barHeight = _answered
-        ? (isPhone ? 56.0 : 60.0)
-        : AnswerInkControlBar.barHeight(context, hasTrailing: true);
-    final bottomReserve = barHeight + quizSpacing(context, 6);
-
     return LayoutBuilder(
       builder: (context, constraints) {
-        final bottomBar = _buildClozeBottomBar(
-          context,
-          l10n: l10n,
-          questionsLength: questionsLength,
-          isPhone: isPhone,
-        );
-
+        final wide =
+            constraints.maxWidth >= 620 &&
+            MediaQuery.textScalerOf(context).scale(16) <= 22;
+        final isPhone = !wide;
+        final inkHeight = (constraints.maxHeight * .44).clamp(108.0, 216.0);
         Widget inkPanel;
         if (digitalInkSupported) {
           inkPanel = SizedBox(
@@ -1737,6 +1754,7 @@ class _WordQuizScreenState extends ConsumerState<WordQuizScreen> {
               enabled: !_answered,
               expand: true,
               hideHeaderBar: true,
+              strokeColor: PaperTokens.ink,
               recognitionMode: InkRecognitionMode.letters,
               onRecognized: (text) {
                 setState(() {
@@ -1750,21 +1768,8 @@ class _WordQuizScreenState extends ConsumerState<WordQuizScreen> {
             ),
           );
         } else {
-          inkPanel = SizedBox(
-            height: inkHeight,
-            child: Center(
-              child: Text(
-                l10n.wordClozeInkUnavailable,
-                style: quizSecondaryTextStyle(context),
-                textAlign: TextAlign.center,
-              ),
-            ),
-          );
+          inkPanel = _notebookKeyboardInput(_submitInk);
         }
-
-        // 레이아웃:
-        //  · 왼쪽: 위=문제, 아래=정답 입력(필기)
-        //  · 오른쪽: 정답/오답 후 정리 패널 (있을 때만)
         final showSummary = _answered;
         final isCorrect = _lastAnswerCorrect == true;
 
@@ -1792,83 +1797,116 @@ class _WordQuizScreenState extends ConsumerState<WordQuizScreen> {
           );
         }
 
-        // 왼쪽: 문제(위) + 필기(아래)
-        final leftColumn = Column(
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            Flexible(
-              flex: isPhone ? 4 : 5,
-              child: SingleChildScrollView(
-                child: _buildClozePromptSection(
-                  context,
-                  l10n: l10n,
-                  q: q,
-                  streak: streak,
-                  metrics: metrics,
-                  isPhone: isPhone,
-                ),
-              ),
-            ),
-            SizedBox(height: quizSpacing(context, 6)),
-            inkPanel,
-          ],
+        final prompt = Padding(
+          padding: const EdgeInsets.symmetric(vertical: 10),
+          child: _buildClozePromptSection(
+            context,
+            l10n: l10n,
+            q: q,
+            streak: streak,
+            metrics: metrics,
+            isPhone: isPhone,
+          ),
         );
-
-        final Widget workArea;
-        if (showSummary) {
-          workArea = Row(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
-              Expanded(flex: isPhone ? 5 : 55, child: leftColumn),
-              SizedBox(width: quizPaneGap(context)),
-              Expanded(flex: isPhone ? 5 : 45, child: summaryPanel),
-            ],
-          );
-        } else {
-          // 제출 전: 문제+필기만 전체 폭
-          workArea = leftColumn;
-        }
-
-        return Stack(
-          children: [
-            Padding(
-              padding: EdgeInsets.only(bottom: bottomReserve),
-              child: Column(
+        final answer = <Widget>[
+          if (!_answered && !digitalInkSupported) inkPanel,
+          if (showSummary)
+            SizedBox(
+              height: 220,
+              child: group != null
+                  ? summaryPanel
+                  : SingleChildScrollView(child: summaryPanel),
+            ),
+          if (_agreementHint != null)
+            Text(
+              _agreementHint!,
+              textAlign: TextAlign.center,
+              style: const TextStyle(color: WordNotebook.goldInk),
+            ),
+        ];
+        final bottom = _buildClozeBottomBar(
+          context,
+          l10n: l10n,
+          questionsLength: questionsLength,
+          isPhone: isPhone,
+          digitalInkSupported: digitalInkSupported,
+        );
+        final writing = !_answered && digitalInkSupported;
+        final details = writing
+            ? Column(
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
-                  Expanded(child: workArea),
-                  if (_agreementHint != null) ...[
-                    SizedBox(height: quizSpacing(context, 4)),
-                    Text(
-                      _agreementHint!,
-                      style: quizSecondaryTextStyle(
-                        context,
-                        baseFontSize: 14,
-                        color: Colors.amberAccent,
-                      ),
-                      textAlign: TextAlign.center,
-                    ),
-                  ],
+                  Flexible(child: inkPanel),
+                  if (answer.isNotEmpty)
+                    Flexible(child: ListView(children: answer)),
                 ],
-              ),
+              )
+            : ListView(children: answer);
+        return Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            Expanded(
+              child: wide
+                  ? Row(
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      children: [
+                        Expanded(child: ListView(children: [prompt])),
+                        const SizedBox(width: 16),
+                        Expanded(flex: 2, child: details),
+                      ],
+                    )
+                  : writing
+                  ? Column(
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      children: [
+                        Expanded(flex: 2, child: ListView(children: [prompt])),
+                        Flexible(flex: 3, child: details),
+                      ],
+                    )
+                  : ListView(children: [prompt, ...answer]),
             ),
-            Positioned(
-              left: constraints.maxWidth * (isPhone ? 0.34 : 0.48),
-              right: 0,
-              bottom: 0,
-              child: bottomBar,
-            ),
+            bottom,
           ],
         );
       },
     );
   }
 
+  Widget _notebookKeyboardInput(Future<void> Function() submit) {
+    return TextFormField(
+      key: ValueKey('word-notebook-answer-$_index'),
+      initialValue: _inkAnswer,
+      autocorrect: false,
+      enableSuggestions: false,
+      keyboardType: TextInputType.visiblePassword,
+      textInputAction: TextInputAction.done,
+      decoration: const InputDecoration(
+        labelText: '영어 답안',
+        hintText: '영어로 답을 입력하세요',
+        border: OutlineInputBorder(),
+        filled: true,
+      ),
+      onChanged: (text) => setState(() {
+        _inkAnswer = text;
+        _agreementHint = null;
+      }),
+      onFieldSubmitted: (_) => submit(),
+    );
+  }
+
+  TextStyle _notebookSecondary(
+    BuildContext context, {
+    double baseFontSize = 14,
+    Color color = PaperTokens.inkMuted,
+  }) =>
+      quizSecondaryTextStyle(context, baseFontSize: baseFontSize, color: color);
+
   Widget _buildClozeBottomBar(
     BuildContext context, {
     required AppLocalizations l10n,
     required int questionsLength,
     required bool isPhone,
+    required bool digitalInkSupported,
   }) {
     final ink = _clozeInkKey.currentState;
 
@@ -1891,7 +1929,18 @@ class _WordQuizScreenState extends ConsumerState<WordQuizScreen> {
       );
     }
 
+    if (!digitalInkSupported) {
+      return Padding(
+        padding: const EdgeInsets.only(top: 6),
+        child: AnswerConfirmButton(
+          label: l10n.wordClozeSubmitAnswer,
+          enabled: _inkAnswer.trim().isNotEmpty,
+          onPressed: _submitInk,
+        ),
+      );
+    }
     return AnswerInkControlBar(
+      paper: true,
       recognizing: ink?.recognizing ?? false,
       hasInk: ink?.hasInk ?? false,
       enabled: true,
@@ -1912,7 +1961,6 @@ class _WordQuizScreenState extends ConsumerState<WordQuizScreen> {
         onPressed: _submitInk,
         compact: true,
       ),
-      packWithTrailing: true,
     );
   }
 
@@ -1942,14 +1990,14 @@ class _WordQuizScreenState extends ConsumerState<WordQuizScreen> {
             icon: Icon(
               showTranslation ? Icons.expand_less : Icons.translate_outlined,
               size: 18,
-              color: WordLibraryPalette.moonLight,
+              color: PaperTokens.socialAccent,
             ),
             label: Text(
               showTranslation
                   ? l10n.wordClozeHideTranslation
                   : l10n.wordClozeShowTranslation,
               style: TextStyle(
-                color: WordLibraryPalette.moonLight,
+                color: PaperTokens.socialAccent,
                 fontSize: metrics.fs(12),
                 fontWeight: FontWeight.w600,
               ),
@@ -1963,7 +2011,7 @@ class _WordQuizScreenState extends ConsumerState<WordQuizScreen> {
         if (widget.isWrongPoolMode) ...[
           Text(
             l10n.wordWrongPoolPrompt,
-            style: quizSecondaryTextStyle(context, baseFontSize: 13),
+            style: _notebookSecondary(context, baseFontSize: 13),
             textAlign: TextAlign.center,
           ),
           SizedBox(height: quizSpacing(context, 6)),
@@ -1976,12 +2024,12 @@ class _WordQuizScreenState extends ConsumerState<WordQuizScreen> {
                     streak,
                     WordWrongRepository.streakToRemove,
                   ),
-            style: quizSecondaryTextStyle(
+            style: _notebookSecondary(
               context,
               baseFontSize: 13,
               color: streak >= WordWrongRepository.streakToRemove
-                  ? Colors.lightGreenAccent
-                  : Colors.amber,
+                  ? PaperTokens.correctInk
+                  : WordNotebook.goldInk,
             ),
             textAlign: TextAlign.center,
           ),
@@ -2012,7 +2060,7 @@ class _WordQuizScreenState extends ConsumerState<WordQuizScreen> {
           Text(
             q.exampleKo!,
             style: TextStyle(
-              color: Colors.white70,
+              color: PaperTokens.inkMuted,
               fontSize: metrics.fs(isPhone ? 10.5 : 11),
               height: 1.35,
             ),
@@ -2031,7 +2079,7 @@ class _WordQuizScreenState extends ConsumerState<WordQuizScreen> {
                   Text(
                     l10n.wordAnswerLetterCount(n),
                     style: TextStyle(
-                      color: Colors.amberAccent.withValues(alpha: 0.95),
+                      color: WordNotebook.goldInk.withValues(alpha: 0.95),
                       fontSize: metrics.fs(isPhone ? 14 : 15),
                       fontWeight: FontWeight.w700,
                       letterSpacing: 0.3,
@@ -2043,7 +2091,7 @@ class _WordQuizScreenState extends ConsumerState<WordQuizScreen> {
                   child: Text(
                     q.promptKo,
                     style: TextStyle(
-                      color: WordLibraryPalette.moonLight,
+                      color: PaperTokens.socialAccent,
                       fontSize: metrics.fs(12),
                       height: 1.35,
                     ),
@@ -2078,12 +2126,12 @@ class _WordQuizScreenState extends ConsumerState<WordQuizScreen> {
   }) {
     return DecoratedBox(
       decoration: BoxDecoration(
-        color: Colors.black.withValues(alpha: 0.28),
+        color: PaperTokens.card,
         borderRadius: BorderRadius.circular(10),
         border: Border.all(
           color: isCorrect
-              ? Colors.lightGreenAccent.withValues(alpha: 0.35)
-              : Colors.redAccent.withValues(alpha: 0.35),
+              ? PaperTokens.correctInk.withValues(alpha: 0.35)
+              : PaperTokens.wrongInk.withValues(alpha: 0.35),
         ),
       ),
       child: Padding(
@@ -2095,8 +2143,8 @@ class _WordQuizScreenState extends ConsumerState<WordQuizScreen> {
               isCorrect ? '정답' : '정답 · 정리',
               style: TextStyle(
                 color: isCorrect
-                    ? Colors.lightGreenAccent
-                    : Colors.orangeAccent,
+                    ? PaperTokens.correctInk
+                    : PaperTokens.wrongInk,
                 fontSize: metrics.fs(12),
                 fontWeight: FontWeight.bold,
               ),
@@ -2105,7 +2153,7 @@ class _WordQuizScreenState extends ConsumerState<WordQuizScreen> {
             Text(
               '$wordEn — $wordKo',
               style: TextStyle(
-                color: Colors.white,
+                color: PaperTokens.ink,
                 fontSize: metrics.fs(14),
                 fontWeight: FontWeight.w700,
                 height: 1.35,

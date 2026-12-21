@@ -859,10 +859,13 @@ final d48bPracticeBank = <GrammarPracticeItem>[
     'd48b-w15',
     '그녀는 내가 침착함을 유지하도록 도왔다.',
     ['She', 'helped', 'me', 'stay', 'calm'],
-    'me가 stay calm의 주체입니다. '
-        'help + O + V입니다. '
-        'calm은 stay의 보어입니다.',
-    distractors: ['stayed', 'stays', 'to'],
+    'help 뒤에서는 me가 침착함을 유지하는 사람이에요. '
+        'stay와 to stay를 모두 쓸 수 있고, '
+        'calm은 그 사람의 상태를 나타내요.',
+    distractors: ['stayed', 'stays'],
+    acceptedVariants: [
+      ['She', 'helped', 'me', 'to', 'stay', 'calm'],
+    ],
   ),
   gCompose(
     'd48b-w16',

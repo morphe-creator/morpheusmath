@@ -13,6 +13,7 @@ import '../data/sail_adapters.dart';
 import '../data/sail_notifier.dart';
 import '../data/sail_repository.dart';
 import '../data/sail_sound.dart';
+import '../data/sail_companion_progress.dart';
 import '../domain/sail_corp.dart';
 import '../domain/sail_engine.dart';
 import '../domain/sail_models.dart';
@@ -63,8 +64,13 @@ class SailController extends ChangeNotifier {
         _clock = clock ?? (() => DateTime.now().millisecondsSinceEpoch) {
     final now = _clock();
     final loaded = initial ?? repo.load();
+    // 저장은 있었지만 해석하지 못해 새로 시작한 경우(원본은 백업 키에 보존됨).
+    recoveredCorruptSave = initial == null && repo.lastLoadCorrupt;
     // 새 게임은 지역 분쟁 이벤트를 켜요.
+    final fresh = loaded == null;
     engine = SailEngine(loaded ?? SailEngine.newState(seed: now & 0x7FFFFFFF, nowMs: now, conflicts: true));
+    if (fresh) engine.startOnboarding();
+    refreshStudy();
     unawaited(refreshAssets());
     portId = engine.shipsAt('lisbon').isNotEmpty || engine.state.ships.isEmpty
         ? 'lisbon'
@@ -113,6 +119,38 @@ class SailController extends ChangeNotifier {
 
   /// 개발자 ×60 가속.
   bool devFast = false;
+
+  /// 이전 저장 데이터가 손상되어 백업 후 새 게임으로 시작했으면 true.
+  bool recoveredCorruptSave = false;
+  bool _recoveryNoticeShown = false;
+
+  /// 손상 복구 안내를 아직 보여 주지 않았으면 true를 돌려주고, 이후에는 false.
+  bool takeSaveRecoveryNotice() {
+    if (!recoveredCorruptSave || _recoveryNoticeShown) return false;
+    _recoveryNoticeShown = true;
+    return true;
+  }
+
+  /// 학습 기록에서 동료 S등급 개수를 다시 읽어요.
+  void refreshStudy() {
+    engine.studyS = SailCompanionProgress.sCounts(SailCompanionProgress.read(repo.prefs));
+  }
+
+  bool get onboardingActive => engine.onboardingActive;
+
+  void skipOnboarding() {
+    engine.skipOnboarding();
+    _after();
+  }
+
+  String? hireCompanion(String id) {
+    final r = engine.hireCompanion(id, now());
+    if (!r.ok) return r.message;
+    sound?.play(SailSfx.coin);
+    _after();
+    return null;
+  }
+
 
   final List<SailFx> _fx = [];
   SailSettlement? openSettlement;
@@ -209,6 +247,11 @@ class SailController extends ChangeNotifier {
 
   void openPanel(SailPanel p) {
     panel = panel == p ? SailPanel.none : p;
+    // 첫 항해 안내 ②: 선술집에서 소문·시세를 확인해요.
+    if (panel == SailPanel.tavern && engine.onboardingActive && state.onboardStep == 1) {
+      engine.onboardComplete(1);
+      _persist();
+    }
     notifyListeners();
   }
 

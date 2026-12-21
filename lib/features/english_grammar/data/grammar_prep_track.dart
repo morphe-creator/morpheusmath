@@ -261,16 +261,16 @@ const b12Practice = <GrammarMcProblem>[
   ),
   GrammarMcProblem(
     id: 'b12-2',
-    prompt: '전치사구가 되려면 보통 무엇이 필요한가?',
-    sentence: 'in / on / for …',
+    prompt: '다음 중 전치사구 전체를 고르세요.',
+    sentence: 'The keys are on the desk.',
     options: [
-      '전치사만 있으면 된다',
-      '전치사 + 명사(대명사)가 모이는 경우가 많다',
-      '항상 동사만 붙인다',
-      '과거시제 표지',
+      'the keys',
+      'on the desk',
+      'are on',
+      'the desk',
     ],
     correctIndex: 1,
-    explanation: '전치사+명사 묶음을 전치사구라고 부르는 경우가 많습니다.',
+    explanation: 'on과 그 뒤의 명사구 the desk를 함께 묶은 on the desk가 전치사구입니다.',
   ),
   GrammarMcProblem(
     id: 'b12-3',

@@ -245,10 +245,18 @@ String? verify3(ElemProblem p) {
   if ((m = RegExp(r'^(\d+)의 양의 제곱근을 근호를 사용하여 나타내면\?$').firstMatch(q)) != null) {
     return a == '√{${m![1]}}' ? null : '표기';
   }
-  if ((m = RegExp(r'^(\d+)의 제곱근은\?$').firstMatch(q)) != null) {
+  if ((m = RegExp(r'^(\d+)의 (?:제곱근은|두 제곱근을 모두 나타낸 것은)\?$').firstMatch(q)) != null) {
     final n = int.parse(m![1]!);
     final want = _sq(n) ? '±${_isq(n)}' : '±√{$n}';
-    return a == want ? null : '제곱근 $want';
+    if (a != want) return '제곱근 $want';
+    if (ch == null) return null;
+    return pickBy((c) {
+      final pair = RegExp(r'^±(?:√\{(\d+)\}|(\d+))$').firstMatch(c);
+      if (pair == null) return false;
+      if (pair[1] case final radicand?) return int.parse(radicand) == n;
+      final magnitude = int.parse(pair[2]!);
+      return magnitude * magnitude == n;
+    });
   }
   if ((m = RegExp(r'^제곱하여 (\d+)[이가] 되는 수 중에서 음수는\?$').firstMatch(q)) != null) {
     return pickBy((c) => !c.contains('±') && ev(c) < 0 && near(ev(c) * ev(c), double.parse(m![1]!)));

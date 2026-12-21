@@ -265,13 +265,19 @@ class _ElemBubbleState extends State<ElemBubble> {
             ),
           ),
           const SizedBox(height: 2),
-          elemMathText(
+          elemEmphasisText(
             widget.text,
             style: TextStyle(
               color: student ? EyChrome.studentInk : EyChrome.teacherInk,
               fontSize: ElemText.bubble,
               height: 1.35,
               fontWeight: FontWeight.w700,
+            ),
+            // 「**핵심어**」: 더 굵게 · 진한 색 · 옅은 형광 바탕.
+            emphasisStyle: TextStyle(
+              color: student ? EyChrome.studentName : EyChrome.coreTitle,
+              fontWeight: FontWeight.w900,
+              backgroundColor: (student ? EyChrome.studentName : EyChrome.keyBorder).withValues(alpha: 0.18),
             ),
           ),
         ],

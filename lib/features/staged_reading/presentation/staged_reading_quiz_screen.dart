@@ -200,7 +200,7 @@ class _StagedReadingQuizScreenState
         'prompt': question.prompt,
         'options': question.choices,
         'answer': question.answerIndex,
-        'explanation': question.explanation,
+        'explanation': question.learnerExplanation,
         'sources': [
           {'text': [
             if (question.passageTitle.isNotEmpty) question.passageTitle,
@@ -822,10 +822,10 @@ class _ResultItem extends StatelessWidget {
                 height: 1.4,
               ),
             ),
-          if (item.question.explanation.trim().isNotEmpty) ...[
+          if (item.question.learnerExplanation.trim().isNotEmpty) ...[
             const SizedBox(height: 8),
             Text(
-              item.question.explanation,
+              item.question.learnerExplanation,
               style: const TextStyle(
                 color: SocialStudyChrome.inkSoft,
                 height: 1.45,

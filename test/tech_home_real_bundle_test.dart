@@ -65,9 +65,13 @@ void main() {
     await t.tap(find.byKey(const ValueKey(TechHomeLevel.high)));
     await t.pumpAndSettle();
     await t.scrollUntilVisible(find.byKey(const ValueKey('THH-17')), 220);
+    await t.ensureVisible(find.byKey(const ValueKey('THH-17')));
+    await t.pumpAndSettle();
     await t.tap(find.byKey(const ValueKey('THH-17')));
     await t.pumpAndSettle();
     expect(find.text('호롱이와 개념 학습'), findsOneWidget);
+    await t.ensureVisible(find.text('실전 2 · 새 자료'));
+    await t.pumpAndSettle();
     expect(find.text('실전 2 · 새 자료'), findsOneWidget);
     expect(t.takeException(), isNull);
   });

@@ -70,6 +70,9 @@ class ElemPracticeScreen extends ConsumerStatefulWidget {
     this.nextLevel,
     this.nextLevelLabel,
     this.mockGrade,
+    this.skipTypeGuidance = false,
+    this.problemSet,
+    this.contentGrade,
   });
 
   final ElemTree tree;
@@ -102,6 +105,9 @@ class ElemPracticeScreen extends ConsumerStatefulWidget {
 
   /// Opt-in independent mock: no guidance, live grading feedback or writes.
   final int? mockGrade;
+  final bool skipTypeGuidance;
+  final List<ElemProblem> Function(Random)? problemSet;
+  final int? contentGrade;
 
   @override
   ConsumerState<ElemPracticeScreen> createState() => _ElemPracticeScreenState();
@@ -115,6 +121,7 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
   int _mockRemaining = 0;
   bool _mockTimedOut = false;
   bool get _isMock => widget.mockGrade != null;
+  bool get _deferredFeedback => _isMock || widget.problemSet != null;
   var _index = 0;
   var _input = '';
   var _fracNum = '';
@@ -286,7 +293,7 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
       ];
 
   void _start() {
-    _problems = _stage.buildSet(_random, count: _count);
+    _problems = widget.problemSet?.call(_random) ?? _stage.buildSet(_random, count: _count);
     _index = 0;
     _input = '';
     _clearFrac();
@@ -344,7 +351,7 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
   }
 
   /// 이 트리의 학년(초1~6, 중1=7 …). 분수 답 채점 정책에 쓴다.
-  int? get _treeGrade => widget.mockGrade ?? ElemPrereqMap.unitOfTree(widget.tree.id)?.unit.grade;
+  int? get _treeGrade => widget.mockGrade ?? widget.contentGrade ?? ElemPrereqMap.unitOfTree(widget.tree.id)?.unit.grade;
 
   /// 읽어 주는 문제 글: 중등은 화면처럼 분수 답 끝에 「(기약분수로)」를 붙인다.
   String get _spokenPrompt => elemUpperTreeId(widget.tree.id) ? ElemFractionPolicy.notedPrompt(_problem) : _problem.prompt;
@@ -365,11 +372,11 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
       _answered = true;
       _picked = value;
       _results.add(ok);
-      if (_isMock) _mockAnswers.add(value);
+      if (_deferredFeedback) _mockAnswers.add(value);
       if (unsure) _unsureIdx.add(_results.length - 1);
       _times.add(_watch.elapsedMilliseconds / 1000);
     });
-    if (_isMock) return;
+    if (_deferredFeedback) return;
     if (unsure) {
       // 틀림 효과음 대신 조용히 넘기고, 고른 즉시 오답노트(미션함)에 남긴다.
       unawaited(
@@ -502,9 +509,9 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
         // 「잘 모르겠다」 문항은 고른 순간 이미 남겼으니 빼고, 그 수만 알려 준다(두 번 세지 않기).
         wrongPrompts: [
           for (var i = 0; i < _results.length && i < _problems.length; i++)
-            if (!_results[i] && !_unsureIdx.contains(i)) _problems[i].prompt,
+            if (!_results[i] && (_deferredFeedback || !_unsureIdx.contains(i))) _problems[i].prompt,
         ],
-        loggedLive: _unsureIdx.length,
+        loggedLive: _deferredFeedback ? 0 : _unsureIdx.length,
       ),
     );
   }
@@ -647,7 +654,7 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
     }
     final guide = _problem.twoPass;
     final exampleId = guide?.workedExample?.id;
-    if (!_isMock && guide != null && !_guided.contains(_index) &&
+    if (!_isMock && !widget.skipTypeGuidance && guide != null && !_guided.contains(_index) &&
         (exampleId == null || !_guidedKinds.contains(exampleId))) {
       return ElemPageScaffold(
         title: title,
@@ -689,7 +696,7 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
               kindLabel: _stage.kind == ElemStageKind.compute ? _stage.title : _stage.kind.labelKo,
               answerBox: _problem.isChoice ? null : _answerBox(),
               choiceBox: _problem.isChoice ? _choiceBox() : null,
-              feedback: _answered && !_isMock ? _feedback() : null,
+              feedback: _answered && !_deferredFeedback ? _feedback() : null,
             )
           : Row(
               crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -713,7 +720,7 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
                 ),
               ],
             ),
-      bottom: _answered && (_isMock || !_results.last)
+      bottom: _answered && (_deferredFeedback || !_results.last)
           ? _nextRow()
           : (mid && _problem.isChoice ? null : _answerRow()),
     );
@@ -964,7 +971,7 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
             const SizedBox(height: 12),
             _answerBox(),
           ],
-          if (_answered && !_isMock) ...[
+          if (_answered && !_deferredFeedback) ...[
             const SizedBox(height: 12),
             _feedback(),
           ],
@@ -1271,7 +1278,7 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
 
   Color _choiceFill(String c) {
     if (!_answered) return c == _pending ? EyChrome.keyFill : EyChrome.paperCard;
-    if (_isMock) return c == _picked ? EyChrome.keyFill : EyChrome.paperCard;
+    if (_deferredFeedback) return c == _picked ? EyChrome.keyFill : EyChrome.paperCard;
     if (c == _problem.answer) return EyChrome.choiceCorrect;
     if (c == _picked) return _problem.isUnsure(c) ? _unsureFill : EyChrome.choiceWrong;
     return EyChrome.paperCard;
@@ -1367,7 +1374,28 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
         mainAxisSize: MainAxisSize.min,
         children: [
           if (_rewardText != null) ElemCrystalRewardBadge(text: _rewardText!),
-          ElemCountPicker(
+          if (widget.problemSet != null)
+            OutlinedButton(
+              key: const ValueKey('elem-advanced-review'),
+              onPressed: () => showDialog<void>(context: context, builder: (ctx) => AlertDialog(
+                title: const Text('문항별 정답과 풀이'),
+                content: SizedBox(width: 590, child: ListView(shrinkWrap: true, children: [
+                  for (var i = 0; i < _results.length; i++)
+                    ExpansionTile(
+                      title: Text('${i + 1}번 · ${_results[i] ? '정답' : '오답'}'),
+                      subtitle: elemMathText(_problems[i].prompt),
+                      children: [
+                        elemMathText('내 답: ${_mockAnswers[i]}'),
+                        elemMathText('정답: ${_problems[i].answer}'),
+                        elemMathText(_problems[i].explanation),
+                      ],
+                    ),
+                ])),
+                actions: [TextButton(onPressed: () => Navigator.of(ctx).pop(), child: const Text('닫기'))],
+              )),
+              child: const Text('문항별 정답과 풀이'),
+            ),
+          if (widget.problemSet == null) ElemCountPicker(
             label: '다음 회 문제 수',
             value: _count,
             onChanged: (n) {

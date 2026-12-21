@@ -493,7 +493,7 @@ List<String> _functionPhrases(Random r) => [
       '한 변의 길이가 x인 정사각형의 둘레의 길이 y',
       '시속 ${rnd(r, 3, 9)} km로 x시간 동안 달린 거리 y',
       '자연수 x를 ${euro(rnd(r, 3, 7))} 나눈 나머지 y',
-      '${_pick<int>(r, const [12, 24, 30, 36])}개의 사탕을 x명이 똑같이 나누어 가질 때 한 명이 받는 사탕의 수 y',
+      'x명에게 한 명당 ${_pick<int>(r, const [12, 24, 30, 36])}개씩 줄 때 필요한 전체 사탕의 수 y',
     ];
 
 const List<String> _notFunctionPhrases = [
@@ -535,8 +535,15 @@ final ElemTree _m2Lin1 = manuscriptTree(
         case 0:
           final f = _functionPhrases(r)..shuffle(r);
           final ans = _pick(r, _notFunctionPhrases);
+          final why = switch (ans) {
+            '자연수 x의 약수 y' => 'x = 6의 약수 y는 1, 2, 3, 6으로 여러 개예요.',
+            '자연수 x보다 작은 홀수 y' => 'x = 4보다 작은 자연수 중 홀수인 y는 1과 3이에요.',
+            '절댓값이 x인 수 y' => 'x = 2일 때 절댓값이 2인 y는 −2와 2예요.',
+            '자연수 x의 배수 y' => 'x = 3의 배수 y에는 3도 있고 6도 있어요.',
+            _ => throw StateError('Unknown non-function example: $ans'),
+          };
           return midChoiceQ(r, '다음 중 y가 x의 함수가 아닌 것은?', ans, f.take(4),
-              '$ans${_eul(ans)} 보면 x의 값 하나에 y의 값이 여러 개이거나 없을 때가 있어요. 그래서 함수가 아니에요.');
+              '$why x의 값 하나에 y가 하나로 정해지지 않으므로 함수가 아니에요.');
         case 1:
           if (r.nextInt(3) == 0) {
             final k = _pick<int>(r, const [6, 12, 18, 24]) * (r.nextBool() ? 1 : -1);
@@ -974,7 +981,7 @@ final ElemTree _m2Feq1 = manuscriptTree(
   id: '중2-함수방정식-01',
   title: '일차방정식의 그래프',
   codes: const ['9수02-17'],
-  summary: '일차방정식 ax + by + c = 0의 그래프는 직선이에요. y에 대하여 풀면 일차함수의 그래프와 같아요. x = p, y = q의 그래프는 좌표축에 평행한 직선이에요.',
+  summary: 'ax + by + c = 0에서 a와 b가 동시에 0이 아니면 그래프는 직선이에요. a와 b가 모두 0이 아니면 일차함수, a = 0이면 수평선, b = 0이면 수직선이에요.',
   stages: [
     stage('중2-함수방정식-01', 'compute', _c, '일차방정식과 일차함수의 그래프', 14, 'M2-FEQ-01-C', (r, i) {
       switch (i % 4) {

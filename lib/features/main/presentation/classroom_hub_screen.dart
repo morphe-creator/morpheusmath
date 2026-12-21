@@ -371,13 +371,20 @@ class _ClassroomHubScreenState extends State<ClassroomHubScreen>
           onPressed: () async {
             await Navigator.of(context).push(
               MaterialPageRoute<void>(
-                builder: (_) => const MidLabEntryScreen(),
+                builder: (_) => const MidLabEntryScreen(showSubjectPickerOnEntry: true),
               ),
             );
           },
         ),
       ],
       ClassroomSubject.english => [
+        _BoardAction(
+          label: '영어 독해 훈련소',
+          icon: Icons.library_books_outlined,
+          onPressed: () async {
+            context.push(AppRoutes.elementaryEnglishReading);
+          },
+        ),
         _BoardAction(
           label: '단어학습소',
           icon: Icons.menu_book_outlined,

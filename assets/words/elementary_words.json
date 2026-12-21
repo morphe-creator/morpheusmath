@@ -14,141 +14,141 @@
           "en": "one",
           "ko": "하나",
           "pos": "noun",
-          "example_en": "I like one.",
-          "example_ko": "나는 하나을/를 좋아해요."
+          "example_en": "I have one pencil.",
+          "example_ko": "연필이 한 자루 있어요."
         },
         {
           "en": "two",
           "ko": "둘",
           "pos": "noun",
-          "example_en": "I like two.",
-          "example_ko": "나는 둘을/를 좋아해요."
+          "example_en": "We need two chairs.",
+          "example_ko": "의자가 두 개 필요해요."
         },
         {
           "en": "three",
           "ko": "셋",
           "pos": "noun",
-          "example_en": "I like three.",
-          "example_ko": "나는 셋을/를 좋아해요."
+          "example_en": "I see three birds.",
+          "example_ko": "새가 세 마리 보여요."
         },
         {
           "en": "four",
           "ko": "넷",
           "pos": "noun",
-          "example_en": "I like four.",
-          "example_ko": "나는 넷을/를 좋아해요."
+          "example_en": "A cat has four legs.",
+          "example_ko": "고양이는 다리가 네 개예요."
         },
         {
           "en": "five",
           "ko": "다섯",
           "pos": "noun",
-          "example_en": "I like five.",
-          "example_ko": "나는 다섯을/를 좋아해요."
+          "example_en": "I have five fingers on this hand.",
+          "example_ko": "이 손에는 손가락이 다섯 개 있어요."
         },
         {
           "en": "six",
           "ko": "여섯",
           "pos": "noun",
-          "example_en": "I like six.",
-          "example_ko": "나는 여섯을/를 좋아해요."
+          "example_en": "There are six eggs in the box.",
+          "example_ko": "상자 안에 달걀이 여섯 개 있어요."
         },
         {
           "en": "seven",
           "ko": "일곱",
           "pos": "noun",
-          "example_en": "I like seven.",
-          "example_ko": "나는 일곱을/를 좋아해요."
+          "example_en": "There are seven days in a week.",
+          "example_ko": "일주일은 칠 일이에요."
         },
         {
           "en": "eight",
           "ko": "여덟",
           "pos": "noun",
-          "example_en": "I like eight.",
-          "example_ko": "나는 여덟을/를 좋아해요."
+          "example_en": "I can count to eight.",
+          "example_ko": "나는 여덟까지 셀 수 있어요."
         },
         {
           "en": "nine",
           "ko": "아홉",
           "pos": "noun",
-          "example_en": "I like nine.",
-          "example_ko": "나는 아홉을/를 좋아해요."
+          "example_en": "Draw nine stars.",
+          "example_ko": "별을 아홉 개 그려요."
         },
         {
           "en": "ten",
           "ko": "열",
           "pos": "noun",
-          "example_en": "I like ten.",
-          "example_ko": "나는 열을/를 좋아해요."
+          "example_en": "Let's count to ten.",
+          "example_ko": "열까지 세어 봐요."
         },
         {
           "en": "eleven",
           "ko": "열하나",
           "pos": "noun",
-          "example_en": "I like eleven.",
-          "example_ko": "나는 열하나을/를 좋아해요."
+          "example_en": "We have eleven books.",
+          "example_ko": "책이 열한 권 있어요."
         },
         {
           "en": "twelve",
           "ko": "열둘",
           "pos": "noun",
-          "example_en": "I like twelve.",
-          "example_ko": "나는 열둘을/를 좋아해요."
+          "example_en": "There are twelve months in a year.",
+          "example_ko": "일 년은 열두 달이에요."
         },
         {
           "en": "thirteen",
           "ko": "열셋",
           "pos": "noun",
-          "example_en": "I like thirteen.",
-          "example_ko": "나는 열셋을/를 좋아해요."
+          "example_en": "I am thirteen years old.",
+          "example_ko": "나는 열세 살이에요."
         },
         {
           "en": "fourteen",
           "ko": "열넷",
           "pos": "noun",
-          "example_en": "I like fourteen.",
-          "example_ko": "나는 열넷을/를 좋아해요."
+          "example_en": "There are fourteen apples in the basket.",
+          "example_ko": "바구니 안에 사과가 열네 개 있어요."
         },
         {
           "en": "fifteen",
           "ko": "열다섯",
           "pos": "noun",
-          "example_en": "I like fifteen.",
-          "example_ko": "나는 열다섯을/를 좋아해요."
+          "example_en": "The bus comes in fifteen minutes.",
+          "example_ko": "버스는 십오 분 뒤에 와요."
         },
         {
           "en": "today",
           "ko": "오늘",
           "pos": "noun",
-          "example_en": "Today is sunny.",
-          "example_ko": "오늘은 맑아요."
+          "example_en": "It is sunny today.",
+          "example_ko": "오늘은 날씨가 맑아요."
         },
         {
           "en": "tomorrow",
           "ko": "내일",
           "pos": "noun",
-          "example_en": "See you tomorrow.",
-          "example_ko": "내일 봐요."
+          "example_en": "See you tomorrow!",
+          "example_ko": "내일 봐요!"
         },
         {
           "en": "yesterday",
           "ko": "어제",
           "pos": "noun",
-          "example_en": "I was happy yesterday.",
-          "example_ko": "나는 어제 행복했어요."
+          "example_en": "It rained yesterday.",
+          "example_ko": "어제 비가 왔어요."
         },
         {
           "en": "morning",
           "ko": "아침",
           "pos": "noun",
-          "example_en": "I like morning.",
-          "example_ko": "나는 아침을/를 좋아해요."
+          "example_en": "I eat breakfast in the morning.",
+          "example_ko": "나는 아침에 밥을 먹어요."
         },
         {
           "en": "afternoon",
           "ko": "오후",
           "pos": "noun",
-          "example_en": "I like afternoon.",
-          "example_ko": "나는 오후을/를 좋아해요."
+          "example_en": "We play outside in the afternoon.",
+          "example_ko": "우리는 오후에 밖에서 놀아요."
         }
       ]
     },
@@ -165,141 +165,141 @@
           "en": "sixteen",
           "ko": "열여섯",
           "pos": "noun",
-          "example_en": "I like sixteen.",
-          "example_ko": "나는 열여섯을/를 좋아해요."
+          "example_en": "I have sixteen stickers.",
+          "example_ko": "스티커가 열여섯 개 있어요."
         },
         {
           "en": "seventeen",
           "ko": "열일곱",
           "pos": "noun",
-          "example_en": "I like seventeen.",
-          "example_ko": "나는 열일곱을/를 좋아해요."
+          "example_en": "We can see seventeen ducks.",
+          "example_ko": "오리가 열일곱 마리 보여요."
         },
         {
           "en": "eighteen",
           "ko": "열여덟",
           "pos": "noun",
-          "example_en": "I like eighteen.",
-          "example_ko": "나는 열여덟을/를 좋아해요."
+          "example_en": "There are eighteen students in my class.",
+          "example_ko": "우리 반에는 학생이 열여덟 명 있어요."
         },
         {
           "en": "nineteen",
           "ko": "열아홉",
           "pos": "noun",
-          "example_en": "I like nineteen.",
-          "example_ko": "나는 열아홉을/를 좋아해요."
+          "example_en": "I count nineteen trees.",
+          "example_ko": "나무를 세어 보니 열아홉 그루예요."
         },
         {
           "en": "twenty",
           "ko": "스물",
           "pos": "noun",
-          "example_en": "I have twenty books.",
-          "example_ko": "나는 책이 스무 권 있어요."
+          "example_en": "My sister is twenty years old.",
+          "example_ko": "우리 언니는 스무 살이에요."
         },
         {
           "en": "night",
           "ko": "밤",
           "pos": "noun",
-          "example_en": "I like night.",
-          "example_ko": "나는 밤을/를 좋아해요."
+          "example_en": "I can see stars at night.",
+          "example_ko": "밤에는 별을 볼 수 있어요."
         },
         {
           "en": "time",
           "ko": "시간",
           "pos": "noun",
-          "example_en": "I like time.",
-          "example_ko": "나는 시간을/를 좋아해요."
+          "example_en": "Do we have time to play?",
+          "example_ko": "놀 시간이 있나요?"
         },
         {
           "en": "day",
           "ko": "하루",
           "pos": "noun",
-          "example_en": "I like day.",
-          "example_ko": "나는 하루을/를 좋아해요."
+          "example_en": "I read one book a day.",
+          "example_ko": "나는 하루에 책 한 권을 읽어요."
         },
         {
           "en": "week",
           "ko": "주",
           "pos": "noun",
-          "example_en": "I like week.",
-          "example_ko": "나는 주을/를 좋아해요."
+          "example_en": "I'll see you in a week.",
+          "example_ko": "일주일 뒤에 봐요."
         },
         {
           "en": "month",
           "ko": "달",
           "pos": "noun",
-          "example_en": "I like month.",
-          "example_ko": "나는 달을/를 좋아해요."
+          "example_en": "We go to the library once a month.",
+          "example_ko": "우리는 한 달에 한 번 도서관에 가요."
         },
         {
           "en": "year",
           "ko": "년",
           "pos": "noun",
-          "example_en": "I like year.",
-          "example_ko": "나는 년을/를 좋아해요."
+          "example_en": "We plant a tree every year.",
+          "example_ko": "우리는 해마다 나무를 한 그루 심어요."
         },
         {
           "en": "hour",
           "ko": "시(時間)",
           "pos": "noun",
-          "example_en": "I like hour.",
-          "example_ko": "나는 시(時間)을/를 좋아해요."
+          "example_en": "The movie is one hour long.",
+          "example_ko": "영화는 한 시간 동안 이어져요."
         },
         {
           "en": "minute",
           "ko": "분",
           "pos": "noun",
-          "example_en": "I like minute.",
-          "example_ko": "나는 분을/를 좋아해요."
+          "example_en": "Wait one minute, please.",
+          "example_ko": "일 분만 기다려 주세요."
         },
         {
           "en": "Monday",
           "ko": "월요일",
           "pos": "noun",
-          "example_en": "We have English on Monday.",
-          "example_ko": "우리는 월요일에 영어가 있어요."
+          "example_en": "School starts again on Monday.",
+          "example_ko": "월요일에 다시 학교에 가요."
         },
         {
           "en": "Tuesday",
           "ko": "화요일",
           "pos": "noun",
-          "example_en": "I like tuesday.",
-          "example_ko": "나는 화요일을/를 좋아해요."
+          "example_en": "I have art class on Tuesday.",
+          "example_ko": "화요일에 미술 수업이 있어요."
         },
         {
           "en": "Wednesday",
           "ko": "수요일",
           "pos": "noun",
-          "example_en": "I like wednesday.",
-          "example_ko": "나는 수요일을/를 좋아해요."
+          "example_en": "We play soccer on Wednesday.",
+          "example_ko": "우리는 수요일에 축구를 해요."
         },
         {
           "en": "Thursday",
           "ko": "목요일",
           "pos": "noun",
-          "example_en": "I like thursday.",
-          "example_ko": "나는 목요일을/를 좋아해요."
+          "example_en": "I go to the library on Thursday.",
+          "example_ko": "나는 목요일에 도서관에 가요."
         },
         {
           "en": "Friday",
           "ko": "금요일",
           "pos": "noun",
-          "example_en": "I like friday.",
-          "example_ko": "나는 금요일을/를 좋아해요."
+          "example_en": "Our class has a party on Friday.",
+          "example_ko": "금요일에 우리 반에서 파티를 해요."
         },
         {
           "en": "Saturday",
           "ko": "토요일",
           "pos": "noun",
-          "example_en": "I like saturday.",
-          "example_ko": "나는 토요일을/를 좋아해요."
+          "example_en": "I help Dad on Saturday.",
+          "example_ko": "나는 토요일에 아빠를 도와드려요."
         },
         {
           "en": "Sunday",
           "ko": "일요일",
           "pos": "noun",
-          "example_en": "I like sunday.",
-          "example_ko": "나는 일요일을/를 좋아해요."
+          "example_en": "We visit Grandma on Sunday.",
+          "example_ko": "우리는 일요일에 할머니 댁에 가요."
         }
       ]
     },
@@ -465,141 +465,141 @@
           "en": "mother",
           "ko": "엄마",
           "pos": "noun",
-          "example_en": "I love my mother.",
-          "example_ko": "나는 엄마를 사랑해요."
+          "example_en": "My mother reads to me.",
+          "example_ko": "엄마가 책을 읽어 주세요."
         },
         {
           "en": "father",
           "ko": "아빠",
           "pos": "noun",
-          "example_en": "My father is kind.",
-          "example_ko": "우리 아빠는 친절해요."
+          "example_en": "My father makes lunch.",
+          "example_ko": "아빠가 점심을 준비해 주세요."
         },
         {
           "en": "dad",
           "ko": "아빠(구어)",
           "pos": "noun",
-          "example_en": "My dad is tall.",
-          "example_ko": "우리 아빠는 키가 커요."
+          "example_en": "My dad walks with me to school.",
+          "example_ko": "아빠는 나와 함께 학교까지 걸어가요."
         },
         {
           "en": "mom",
           "ko": "엄마(구어)",
           "pos": "noun",
-          "example_en": "My mom cooks well.",
-          "example_ko": "우리 엄마는 요리를 잘해요."
+          "example_en": "My mom likes music.",
+          "example_ko": "엄마는 음악을 좋아해요."
         },
         {
           "en": "parents",
           "ko": "부모님",
           "pos": "noun",
-          "example_en": "I like parents.",
-          "example_ko": "나는 부모님을/를 좋아해요."
+          "example_en": "My parents wait for me at home.",
+          "example_ko": "부모님은 집에서 나를 기다리세요."
         },
         {
           "en": "brother",
           "ko": "형/남동생",
           "pos": "noun",
-          "example_en": "I like brother.",
-          "example_ko": "나는 형/남동생을/를 좋아해요."
+          "example_en": "I play soccer with my brother.",
+          "example_ko": "나는 남동생과 축구를 해요."
         },
         {
           "en": "sister",
           "ko": "누나/여동생",
           "pos": "noun",
-          "example_en": "I like sister.",
-          "example_ko": "나는 누나/여동생을/를 좋아해요."
+          "example_en": "My sister helps me with my homework.",
+          "example_ko": "언니가 숙제를 도와줘요."
         },
         {
           "en": "son",
           "ko": "아들",
           "pos": "noun",
-          "example_en": "He is their son.",
-          "example_ko": "그는 그들의 아들이에요."
+          "example_en": "Their son is six years old.",
+          "example_ko": "그분들의 아들은 여섯 살이에요."
         },
         {
           "en": "daughter",
           "ko": "딸",
           "pos": "noun",
-          "example_en": "She is their daughter.",
-          "example_ko": "그녀는 그들의 딸이에요."
+          "example_en": "His daughter likes to draw.",
+          "example_ko": "그분의 딸은 그림 그리기를 좋아해요."
         },
         {
           "en": "baby",
           "ko": "아기",
           "pos": "noun",
-          "example_en": "I like baby.",
-          "example_ko": "나는 아기을/를 좋아해요."
+          "example_en": "The baby is sleeping.",
+          "example_ko": "아기가 자고 있어요."
         },
         {
           "en": "child",
           "ko": "아이",
           "pos": "noun",
-          "example_en": "I like child.",
-          "example_ko": "나는 아이을/를 좋아해요."
+          "example_en": "A child is playing in the park.",
+          "example_ko": "아이가 공원에서 놀고 있어요."
         },
         {
           "en": "family",
           "ko": "가족",
           "pos": "noun",
-          "example_en": "I like family.",
-          "example_ko": "나는 가족을/를 좋아해요."
+          "example_en": "My family eats dinner together.",
+          "example_ko": "우리 가족은 저녁을 함께 먹어요."
         },
         {
           "en": "grandmother",
           "ko": "할머니",
           "pos": "noun",
-          "example_en": "I like grandmother.",
-          "example_ko": "나는 할머니을/를 좋아해요."
+          "example_en": "My grandmother tells funny stories.",
+          "example_ko": "할머니는 재미있는 이야기를 해 주세요."
         },
         {
           "en": "grandfather",
           "ko": "할아버지",
           "pos": "noun",
-          "example_en": "I like grandfather.",
-          "example_ko": "나는 할아버지을/를 좋아해요."
+          "example_en": "My grandfather grows flowers.",
+          "example_ko": "할아버지는 꽃을 기르세요."
         },
         {
           "en": "cousin",
           "ko": "사촌",
           "pos": "noun",
-          "example_en": "I like cousin.",
-          "example_ko": "나는 사촌을/를 좋아해요."
+          "example_en": "I play with my cousin.",
+          "example_ko": "나는 사촌과 놀아요."
         },
         {
           "en": "aunt",
           "ko": "이모/고모",
           "pos": "noun",
-          "example_en": "I like aunt.",
-          "example_ko": "나는 이모/고모을/를 좋아해요."
+          "example_en": "My aunt lives near our house.",
+          "example_ko": "이모는 우리 집 근처에 사세요."
         },
         {
           "en": "uncle",
           "ko": "삼촌",
           "pos": "noun",
-          "example_en": "I like uncle.",
-          "example_ko": "나는 삼촌을/를 좋아해요."
+          "example_en": "My uncle has a small dog.",
+          "example_ko": "삼촌은 작은 개를 키우세요."
         },
         {
           "en": "husband",
           "ko": "남편",
           "pos": "noun",
-          "example_en": "I like husband.",
-          "example_ko": "나는 남편을/를 좋아해요."
+          "example_en": "Her husband makes bread.",
+          "example_ko": "그분의 남편은 빵을 만들어요."
         },
         {
           "en": "wife",
           "ko": "아내",
           "pos": "noun",
-          "example_en": "I like wife.",
-          "example_ko": "나는 아내을/를 좋아해요."
+          "example_en": "His wife works at a school.",
+          "example_ko": "그분의 아내는 학교에서 일해요."
         },
         {
           "en": "grandson",
           "ko": "손자",
           "pos": "noun",
-          "example_en": "I like grandson.",
-          "example_ko": "나는 손자을/를 좋아해요."
+          "example_en": "She reads a book to her grandson.",
+          "example_ko": "그분은 손자에게 책을 읽어 주세요."
         }
       ],
       "subtitle_ko": "가족 구성원",
@@ -633,126 +633,126 @@
           "ko": "나의(소유)",
           "pos": "pronoun",
           "example_en": "This is my book.",
-          "example_ko": "이것은 내 책이에요."
+          "example_ko": "이건 내 책이에요."
         },
         {
           "en": "you",
           "ko": "너/당신(주격)",
           "pos": "pronoun",
-          "example_en": "You is here.",
-          "example_ko": "너/당신(주격)이/가 여기 있어요."
+          "example_en": "You are a good friend.",
+          "example_ko": "너는 좋은 친구야."
         },
         {
           "en": "your",
           "ko": "너의(소유)",
           "pos": "pronoun",
           "example_en": "Is this your pen?",
-          "example_ko": "이것은 네 펜이니?"
+          "example_ko": "이거 네 펜이니?"
         },
         {
           "en": "he",
           "ko": "그(주격)",
           "pos": "pronoun",
-          "example_en": "He is here.",
-          "example_ko": "그(주격)이/가 여기 있어요."
+          "example_en": "He is my brother.",
+          "example_ko": "저 사람은 우리 오빠예요."
         },
         {
           "en": "him",
           "ko": "그를(목적격)",
           "pos": "pronoun",
-          "example_en": "Him is here.",
-          "example_ko": "그를(목적격)이/가 여기 있어요."
+          "example_en": "I see him at school.",
+          "example_ko": "나는 학교에서 그를 봐요."
         },
         {
           "en": "his",
           "ko": "그의(소유)",
           "pos": "pronoun",
-          "example_en": "His is here.",
-          "example_ko": "그의(소유)이/가 여기 있어요."
+          "example_en": "This is his hat.",
+          "example_ko": "이건 그 아이의 모자예요."
         },
         {
           "en": "she",
           "ko": "그녀(주격)",
           "pos": "pronoun",
-          "example_en": "She is here.",
-          "example_ko": "그녀(주격)이/가 여기 있어요."
+          "example_en": "She is my teacher.",
+          "example_ko": "그분은 우리 선생님이에요."
         },
         {
           "en": "her",
           "ko": "그녀를/그녀의",
           "pos": "pronoun",
-          "example_en": "Her is here.",
-          "example_ko": "그녀를/그녀의이/가 여기 있어요."
+          "example_en": "I sit next to her.",
+          "example_ko": "나는 그 친구 옆에 앉아요."
         },
         {
           "en": "it",
           "ko": "그것(주격/목적격)",
           "pos": "pronoun",
-          "example_en": "It is here.",
-          "example_ko": "그것(주격/목적격)이/가 여기 있어요."
+          "example_en": "It is on the table.",
+          "example_ko": "그건 탁자 위에 있어요."
         },
         {
           "en": "its",
           "ko": "그것의(소유)",
           "pos": "pronoun",
-          "example_en": "Its is here.",
-          "example_ko": "그것의(소유)이/가 여기 있어요."
+          "example_en": "The cat is washing its face.",
+          "example_ko": "고양이가 자기 얼굴을 씻고 있어요."
         },
         {
           "en": "we",
           "ko": "우리(주격)",
           "pos": "pronoun",
-          "example_en": "We is here.",
-          "example_ko": "우리(주격)이/가 여기 있어요."
+          "example_en": "We are in the same class.",
+          "example_ko": "우리는 같은 반이에요."
         },
         {
           "en": "us",
           "ko": "우리를(목적격)",
           "pos": "pronoun",
-          "example_en": "Us is here.",
-          "example_ko": "우리를(목적격)이/가 여기 있어요."
+          "example_en": "Our teacher helps us.",
+          "example_ko": "선생님이 우리를 도와주세요."
         },
         {
           "en": "our",
           "ko": "우리의(소유)",
           "pos": "pronoun",
-          "example_en": "Our is here.",
-          "example_ko": "우리의(소유)이/가 여기 있어요."
+          "example_en": "This is our classroom.",
+          "example_ko": "이곳은 우리 교실이에요."
         },
         {
           "en": "they",
           "ko": "그들(주격)",
           "pos": "pronoun",
-          "example_en": "They is here.",
-          "example_ko": "그들(주격)이/가 여기 있어요."
+          "example_en": "They are at the park.",
+          "example_ko": "그 아이들은 공원에 있어요."
         },
         {
           "en": "them",
           "ko": "그들을(목적격)",
           "pos": "pronoun",
-          "example_en": "Them is here.",
-          "example_ko": "그들을(목적격)이/가 여기 있어요."
+          "example_en": "I know them.",
+          "example_ko": "나는 그 아이들을 알아요."
         },
         {
           "en": "their",
           "ko": "그들의(소유)",
           "pos": "pronoun",
-          "example_en": "Their is here.",
-          "example_ko": "그들의(소유)이/가 여기 있어요."
+          "example_en": "Their dog is small.",
+          "example_ko": "그 아이들의 개는 작아요."
         },
         {
           "en": "who",
           "ko": "누구(주격)",
           "pos": "pronoun",
-          "example_en": "Who is your teacher?",
-          "example_ko": "당신의 선생님은 누구인가요?"
+          "example_en": "Who is at the door?",
+          "example_ko": "문 앞에 누가 있나요?"
         },
         {
           "en": "whom",
           "ko": "누구를(목적격)",
           "pos": "pronoun",
-          "example_en": "Whom is here.",
-          "example_ko": "누구를(목적격)이/가 여기 있어요."
+          "example_en": "Whom did you invite?",
+          "example_ko": "누구를 초대했어요?"
         }
       ]
     },
@@ -770,140 +770,140 @@
           "ko": "나의 것",
           "pos": "pronoun",
           "example_en": "The red bag is mine.",
-          "example_ko": "빨간 가방은 내 것이에요."
+          "example_ko": "빨간 가방은 내 거예요."
         },
         {
           "en": "yours",
           "ko": "너의 것",
           "pos": "pronoun",
-          "example_en": "The blue hat is yours.",
-          "example_ko": "파란 모자는 네 것이야."
+          "example_en": "Is the blue hat yours?",
+          "example_ko": "파란 모자는 네 거니?"
         },
         {
           "en": "hers",
           "ko": "그녀의 것",
           "pos": "pronoun",
-          "example_en": "Hers is here.",
-          "example_ko": "그녀의 것이/가 여기 있어요."
+          "example_en": "The yellow bike is hers.",
+          "example_ko": "노란 자전거는 그 아이 거예요."
         },
         {
           "en": "ours",
           "ko": "우리의 것",
           "pos": "pronoun",
-          "example_en": "Ours is here.",
-          "example_ko": "우리의 것이/가 여기 있어요."
+          "example_en": "This tent is ours.",
+          "example_ko": "이 텐트는 우리 거예요."
         },
         {
           "en": "theirs",
           "ko": "그들의 것",
           "pos": "pronoun",
-          "example_en": "Theirs is here.",
-          "example_ko": "그들의 것이/가 여기 있어요."
+          "example_en": "The ball is theirs.",
+          "example_ko": "그 공은 그 아이들 거예요."
         },
         {
           "en": "this",
           "ko": "이것",
           "pos": "pronoun",
           "example_en": "This is my dog.",
-          "example_ko": "이것은 우리 개예요."
+          "example_ko": "얘는 우리 개예요."
         },
         {
           "en": "that",
           "ko": "저것",
           "pos": "pronoun",
-          "example_en": "That is a big school.",
-          "example_ko": "저것은 큰 학교예요."
+          "example_en": "That is my school.",
+          "example_ko": "저기가 우리 학교예요."
         },
         {
           "en": "these",
           "ko": "이것들",
           "pos": "pronoun",
           "example_en": "These are my friends.",
-          "example_ko": "이들은 내 친구들이에요."
+          "example_ko": "이 아이들은 내 친구들이에요."
         },
         {
           "en": "those",
           "ko": "저것들",
           "pos": "pronoun",
-          "example_en": "Those are old trees.",
-          "example_ko": "저것들은 오래된 나무들이에요."
+          "example_en": "Those are tall trees.",
+          "example_ko": "저것들은 키가 큰 나무들이에요."
         },
         {
           "en": "myself",
           "ko": "나 자신",
           "pos": "pronoun",
-          "example_en": "Myself is here.",
-          "example_ko": "나 자신이/가 여기 있어요."
+          "example_en": "I can dress myself.",
+          "example_ko": "나는 혼자 옷을 입을 수 있어요."
         },
         {
           "en": "yourself",
           "ko": "너 자신",
           "pos": "pronoun",
-          "example_en": "Yourself is here.",
-          "example_ko": "너 자신이/가 여기 있어요."
+          "example_en": "You can do it yourself.",
+          "example_ko": "너 혼자서도 할 수 있어."
         },
         {
           "en": "himself",
           "ko": "그 자신",
           "pos": "pronoun",
-          "example_en": "Himself is here.",
-          "example_ko": "그 자신이/가 여기 있어요."
+          "example_en": "He made the card himself.",
+          "example_ko": "그 아이가 직접 카드를 만들었어요."
         },
         {
           "en": "herself",
           "ko": "그녀 자신",
           "pos": "pronoun",
-          "example_en": "Herself is here.",
-          "example_ko": "그녀 자신이/가 여기 있어요."
+          "example_en": "She looked at herself in the mirror.",
+          "example_ko": "그 아이는 거울에 비친 자기 모습을 봤어요."
         },
         {
           "en": "itself",
           "ko": "그것 자신",
           "pos": "pronoun",
-          "example_en": "Itself is here.",
-          "example_ko": "그것 자신이/가 여기 있어요."
+          "example_en": "The cat is washing itself.",
+          "example_ko": "고양이가 자기 몸을 씻고 있어요."
         },
         {
           "en": "ourselves",
           "ko": "우리 자신",
           "pos": "pronoun",
-          "example_en": "Ourselves is here.",
-          "example_ko": "우리 자신이/가 여기 있어요."
+          "example_en": "We made dinner ourselves.",
+          "example_ko": "우리가 직접 저녁을 만들었어요."
         },
         {
           "en": "themselves",
           "ko": "그들 자신",
           "pos": "pronoun",
-          "example_en": "Themselves is here.",
-          "example_ko": "그들 자신이/가 여기 있어요."
+          "example_en": "They can look after themselves.",
+          "example_ko": "그 아이들은 스스로를 돌볼 수 있어요."
         },
         {
           "en": "whose",
           "ko": "누구의",
           "pos": "pronoun",
-          "example_en": "Whose is here.",
-          "example_ko": "누구의이/가 여기 있어요."
+          "example_en": "Whose bag is this?",
+          "example_ko": "이 가방은 누구 거예요?"
         },
         {
           "en": "what",
           "ko": "무엇",
           "pos": "pronoun",
           "example_en": "What is this?",
-          "example_ko": "이것은 무엇인가요?"
+          "example_ko": "이건 무엇인가요?"
         },
         {
           "en": "which",
           "ko": "어느 것",
           "pos": "pronoun",
-          "example_en": "Which is here.",
-          "example_ko": "어느 것이/가 여기 있어요."
+          "example_en": "Which do you want, the red one or the blue one?",
+          "example_ko": "빨간 것과 파란 것 중 어느 것을 원해요?"
         },
         {
           "en": "everyone",
           "ko": "모든 사람",
           "pos": "pronoun",
-          "example_en": "Everyone is here.",
-          "example_ko": "모든 사람이/가 여기 있어요."
+          "example_en": "Everyone is ready to go.",
+          "example_ko": "모두 갈 준비가 됐어요."
         }
       ]
     },
@@ -920,141 +920,141 @@
           "en": "doctor",
           "ko": "의사",
           "pos": "noun",
-          "example_en": "I like doctor.",
-          "example_ko": "나는 의사을/를 좋아해요."
+          "example_en": "The doctor checks my ears.",
+          "example_ko": "의사 선생님이 내 귀를 살펴봐 주세요."
         },
         {
           "en": "nurse",
           "ko": "간호사",
           "pos": "noun",
-          "example_en": "I like nurse.",
-          "example_ko": "나는 간호사을/를 좋아해요."
+          "example_en": "The nurse helps the baby.",
+          "example_ko": "간호사가 아기를 도와줘요."
         },
         {
           "en": "name",
           "ko": "이름",
           "pos": "noun",
-          "example_en": "I like name.",
-          "example_ko": "나는 이름을/를 좋아해요."
+          "example_en": "Write your name here.",
+          "example_ko": "여기에 이름을 써요."
         },
         {
           "en": "picture",
           "ko": "그림",
           "pos": "noun",
-          "example_en": "I like picture.",
-          "example_ko": "나는 그림을/를 좋아해요."
+          "example_en": "I draw a picture of my cat.",
+          "example_ko": "나는 우리 고양이 그림을 그려요."
         },
         {
           "en": "photo",
           "ko": "사진",
           "pos": "noun",
-          "example_en": "I like photo.",
-          "example_ko": "나는 사진을/를 좋아해요."
+          "example_en": "Let's take a photo.",
+          "example_ko": "사진을 찍어요."
         },
         {
           "en": "music",
           "ko": "음악",
           "pos": "noun",
-          "example_en": "I like music.",
-          "example_ko": "나는 음악을/를 좋아해요."
+          "example_en": "We listen to music after lunch.",
+          "example_ko": "우리는 점심을 먹고 음악을 들어요."
         },
         {
           "en": "sport",
           "ko": "운동",
           "pos": "noun",
-          "example_en": "I like sport.",
-          "example_ko": "나는 운동을/를 좋아해요."
+          "example_en": "What sport do you play?",
+          "example_ko": "어떤 운동을 해요?"
         },
         {
           "en": "game",
           "ko": "게임",
           "pos": "noun",
-          "example_en": "I like game.",
-          "example_ko": "나는 게임을/를 좋아해요."
+          "example_en": "We play a game after school.",
+          "example_ko": "우리는 학교가 끝나면 게임을 해요."
         },
         {
           "en": "movie",
           "ko": "영화",
           "pos": "noun",
-          "example_en": "I like movie.",
-          "example_ko": "나는 영화을/를 좋아해요."
+          "example_en": "We watch a movie at home.",
+          "example_ko": "우리는 집에서 영화를 봐요."
         },
         {
           "en": "letter",
           "ko": "편지",
           "pos": "noun",
-          "example_en": "I like letter.",
-          "example_ko": "나는 편지을/를 좋아해요."
+          "example_en": "I write a letter to my friend.",
+          "example_ko": "나는 친구에게 편지를 써요."
         },
         {
           "en": "key",
           "ko": "열쇠",
           "pos": "noun",
-          "example_en": "I like key.",
-          "example_ko": "나는 열쇠을/를 좋아해요."
+          "example_en": "I use a key to open the door.",
+          "example_ko": "나는 열쇠로 문을 열어요."
         },
         {
           "en": "money",
           "ko": "돈",
           "pos": "noun",
-          "example_en": "I like money.",
-          "example_ko": "나는 돈을/를 좋아해요."
+          "example_en": "I save money in a box.",
+          "example_ko": "나는 상자에 돈을 모아요."
         },
         {
           "en": "phone",
           "ko": "전화",
           "pos": "noun",
-          "example_en": "I like phone.",
-          "example_ko": "나는 전화을/를 좋아해요."
+          "example_en": "My phone is in my bag.",
+          "example_ko": "내 휴대전화는 가방에 있어요."
         },
         {
           "en": "computer",
           "ko": "컴퓨터",
           "pos": "noun",
-          "example_en": "I like computer.",
-          "example_ko": "나는 컴퓨터을/를 좋아해요."
+          "example_en": "I use a computer at school.",
+          "example_ko": "나는 학교에서 컴퓨터를 사용해요."
         },
         {
           "en": "camera",
           "ko": "카메라",
           "pos": "noun",
-          "example_en": "I like camera.",
-          "example_ko": "나는 카메라을/를 좋아해요."
+          "example_en": "I take photos with my camera.",
+          "example_ko": "나는 카메라로 사진을 찍어요."
         },
         {
           "en": "watch",
           "ko": "시계",
           "pos": "noun",
-          "example_en": "I like watch.",
-          "example_ko": "나는 시계을/를 좋아해요."
+          "example_en": "My watch says it is nine.",
+          "example_ko": "내 시계는 아홉 시를 가리켜요."
         },
         {
           "en": "umbrella",
           "ko": "우산",
           "pos": "noun",
-          "example_en": "I like umbrella.",
-          "example_ko": "나는 우산을/를 좋아해요."
+          "example_en": "Take an umbrella. It's raining.",
+          "example_ko": "비가 와요. 우산을 챙겨요."
         },
         {
           "en": "calendar",
           "ko": "달력",
           "pos": "noun",
-          "example_en": "I like calendar.",
-          "example_ko": "나는 달력을/를 좋아해요."
+          "example_en": "I mark my birthday on the calendar.",
+          "example_ko": "나는 달력에 생일을 표시해요."
         },
         {
           "en": "address",
           "ko": "주소",
           "pos": "noun",
-          "example_en": "I like address.",
-          "example_ko": "나는 주소을/를 좋아해요."
+          "example_en": "I write the address on the box.",
+          "example_ko": "나는 상자에 주소를 써요."
         },
         {
           "en": "map",
           "ko": "지도",
           "pos": "noun",
-          "example_en": "I like map.",
-          "example_ko": "나는 지도을/를 좋아해요."
+          "example_en": "Let's find the park on the map.",
+          "example_ko": "지도에서 공원을 찾아봐요."
         }
       ]
     },
@@ -1071,141 +1071,141 @@
           "en": "house",
           "ko": "집",
           "pos": "noun",
-          "example_en": "I like house.",
-          "example_ko": "나는 집을/를 좋아해요."
+          "example_en": "Our house has a blue door.",
+          "example_ko": "우리 집은 문이 파란색이에요."
         },
         {
           "en": "room",
           "ko": "방",
           "pos": "noun",
-          "example_en": "I like room.",
-          "example_ko": "나는 방을/를 좋아해요."
+          "example_en": "My room has a small window.",
+          "example_ko": "내 방에는 작은 창문이 있어요."
         },
         {
           "en": "door",
           "ko": "문",
           "pos": "noun",
-          "example_en": "I like door.",
-          "example_ko": "나는 문을/를 좋아해요."
+          "example_en": "Please close the door.",
+          "example_ko": "문을 닫아 주세요."
         },
         {
           "en": "window",
           "ko": "창문",
           "pos": "noun",
-          "example_en": "I like window.",
-          "example_ko": "나는 창문을/를 좋아해요."
+          "example_en": "I can see a tree through the window.",
+          "example_ko": "창문 너머로 나무가 보여요."
         },
         {
           "en": "bed",
           "ko": "침대",
           "pos": "noun",
-          "example_en": "I like bed.",
-          "example_ko": "나는 침대을/를 좋아해요."
+          "example_en": "I put my book on the bed.",
+          "example_ko": "나는 책을 침대 위에 놓아요."
         },
         {
           "en": "table",
           "ko": "탁자",
           "pos": "noun",
-          "example_en": "I like table.",
-          "example_ko": "나는 탁자을/를 좋아해요."
+          "example_en": "The cups are on the table.",
+          "example_ko": "컵들이 탁자 위에 있어요."
         },
         {
           "en": "chair",
           "ko": "의자",
           "pos": "noun",
-          "example_en": "I like chair.",
-          "example_ko": "나는 의자을/를 좋아해요."
+          "example_en": "Please sit on this chair.",
+          "example_ko": "이 의자에 앉으세요."
         },
         {
           "en": "box",
           "ko": "상자",
           "pos": "noun",
-          "example_en": "I like box.",
-          "example_ko": "나는 상자을/를 좋아해요."
+          "example_en": "The toy is in the box.",
+          "example_ko": "장난감은 상자 안에 있어요."
         },
         {
           "en": "bag",
           "ko": "가방",
           "pos": "noun",
-          "example_en": "I like bag.",
-          "example_ko": "나는 가방을/를 좋아해요."
+          "example_en": "I put my lunch in my bag.",
+          "example_ko": "나는 점심 도시락을 가방에 넣어요."
         },
         {
           "en": "book",
           "ko": "책",
           "pos": "noun",
-          "example_en": "I like book.",
-          "example_ko": "나는 책을/를 좋아해요."
+          "example_en": "I read a book every night.",
+          "example_ko": "나는 매일 밤 책을 읽어요."
         },
         {
           "en": "pen",
           "ko": "펜",
           "pos": "noun",
-          "example_en": "I like pen.",
-          "example_ko": "나는 펜을/를 좋아해요."
+          "example_en": "I write my name with a pen.",
+          "example_ko": "나는 펜으로 이름을 써요."
         },
         {
           "en": "pencil",
           "ko": "연필",
           "pos": "noun",
-          "example_en": "I like pencil.",
-          "example_ko": "나는 연필을/를 좋아해요."
+          "example_en": "I draw a star with a pencil.",
+          "example_ko": "나는 연필로 별을 그려요."
         },
         {
           "en": "paper",
           "ko": "종이",
           "pos": "noun",
-          "example_en": "I like paper.",
-          "example_ko": "나는 종이을/를 좋아해요."
+          "example_en": "Fold the paper in half.",
+          "example_ko": "종이를 반으로 접어요."
         },
         {
           "en": "cup",
           "ko": "컵",
           "pos": "noun",
-          "example_en": "I like cup.",
-          "example_ko": "나는 컵을/를 좋아해요."
+          "example_en": "There is water in the cup.",
+          "example_ko": "컵에 물이 있어요."
         },
         {
           "en": "bottle",
           "ko": "병",
           "pos": "noun",
-          "example_en": "I like bottle.",
-          "example_ko": "나는 병을/를 좋아해요."
+          "example_en": "This bottle is empty.",
+          "example_ko": "이 병은 비어 있어요."
         },
         {
           "en": "food",
           "ko": "음식",
           "pos": "noun",
-          "example_en": "I like food.",
-          "example_ko": "나는 음식을/를 좋아해요."
+          "example_en": "We share our food.",
+          "example_ko": "우리는 음식을 나누어 먹어요."
         },
         {
           "en": "water",
           "ko": "물",
           "pos": "noun",
-          "example_en": "I like water.",
-          "example_ko": "나는 물을/를 좋아해요."
+          "example_en": "I drink water after I run.",
+          "example_ko": "나는 달리고 나서 물을 마셔요."
         },
         {
           "en": "friend",
           "ko": "친구",
           "pos": "noun",
-          "example_en": "I like friend.",
-          "example_ko": "나는 친구을/를 좋아해요."
+          "example_en": "My friend sits next to me.",
+          "example_ko": "내 친구는 내 옆에 앉아요."
         },
         {
           "en": "toy",
           "ko": "장난감",
           "pos": "noun",
-          "example_en": "I like toy.",
-          "example_ko": "나는 장난감을/를 좋아해요."
+          "example_en": "The dog has a new toy.",
+          "example_ko": "그 개에게 새 장난감이 있어요."
         },
         {
           "en": "ball",
           "ko": "공",
           "pos": "noun",
-          "example_en": "I like ball.",
-          "example_ko": "나는 공을/를 좋아해요."
+          "example_en": "Kick the ball to me.",
+          "example_ko": "나에게 공을 차서 보내 줘."
         }
       ]
     },
@@ -1222,141 +1222,141 @@
           "en": "mother",
           "ko": "엄마",
           "pos": "noun",
-          "example_en": "I love my mother.",
-          "example_ko": "나는 엄마를 사랑해요."
+          "example_en": "My mother reads to me.",
+          "example_ko": "엄마가 책을 읽어 주세요."
         },
         {
           "en": "father",
           "ko": "아빠",
           "pos": "noun",
-          "example_en": "My father is kind.",
-          "example_ko": "우리 아빠는 친절해요."
+          "example_en": "My father makes lunch.",
+          "example_ko": "아빠가 점심을 준비해 주세요."
         },
         {
           "en": "parents",
           "ko": "부모님",
           "pos": "noun",
-          "example_en": "I like parents.",
-          "example_ko": "나는 부모님을/를 좋아해요."
+          "example_en": "My parents wait for me at home.",
+          "example_ko": "부모님은 집에서 나를 기다리세요."
         },
         {
           "en": "brother",
           "ko": "형/남동생",
           "pos": "noun",
-          "example_en": "I like brother.",
-          "example_ko": "나는 형/남동생을/를 좋아해요."
+          "example_en": "I play soccer with my brother.",
+          "example_ko": "나는 남동생과 축구를 해요."
         },
         {
           "en": "sister",
           "ko": "누나/여동생",
           "pos": "noun",
-          "example_en": "I like sister.",
-          "example_ko": "나는 누나/여동생을/를 좋아해요."
+          "example_en": "My sister helps me with my homework.",
+          "example_ko": "언니가 숙제를 도와줘요."
         },
         {
           "en": "baby",
           "ko": "아기",
           "pos": "noun",
-          "example_en": "I like baby.",
-          "example_ko": "나는 아기을/를 좋아해요."
+          "example_en": "The baby is sleeping.",
+          "example_ko": "아기가 자고 있어요."
         },
         {
           "en": "child",
           "ko": "아이",
           "pos": "noun",
-          "example_en": "I like child.",
-          "example_ko": "나는 아이을/를 좋아해요."
+          "example_en": "A child is playing in the park.",
+          "example_ko": "아이가 공원에서 놀고 있어요."
         },
         {
           "en": "family",
           "ko": "가족",
           "pos": "noun",
-          "example_en": "I like family.",
-          "example_ko": "나는 가족을/를 좋아해요."
+          "example_en": "My family eats dinner together.",
+          "example_ko": "우리 가족은 저녁을 함께 먹어요."
         },
         {
           "en": "friend",
           "ko": "친구",
           "pos": "noun",
-          "example_en": "I like friend.",
-          "example_ko": "나는 친구을/를 좋아해요."
+          "example_en": "My friend sits next to me.",
+          "example_ko": "내 친구는 내 옆에 앉아요."
         },
         {
           "en": "boy",
           "ko": "소년",
           "pos": "noun",
-          "example_en": "I like boy.",
-          "example_ko": "나는 소년을/를 좋아해요."
+          "example_en": "The boy is riding a bike.",
+          "example_ko": "그 남자아이는 자전거를 타고 있어요."
         },
         {
           "en": "girl",
           "ko": "소녀",
           "pos": "noun",
-          "example_en": "I like girl.",
-          "example_ko": "나는 소녀을/를 좋아해요."
+          "example_en": "The girl has a red hat.",
+          "example_ko": "그 여자아이는 빨간 모자를 가지고 있어요."
         },
         {
           "en": "man",
           "ko": "남자",
           "pos": "noun",
-          "example_en": "I like man.",
-          "example_ko": "나는 남자을/를 좋아해요."
+          "example_en": "The man is waiting for the bus.",
+          "example_ko": "그 남자는 버스를 기다리고 있어요."
         },
         {
           "en": "woman",
           "ko": "여자",
           "pos": "noun",
-          "example_en": "I like woman.",
-          "example_ko": "나는 여자을/를 좋아해요."
+          "example_en": "The woman is opening the door.",
+          "example_ko": "그 여자는 문을 열고 있어요."
         },
         {
           "en": "people",
           "ko": "사람들",
           "pos": "noun",
-          "example_en": "I like people.",
-          "example_ko": "나는 사람들을/를 좋아해요."
+          "example_en": "Many people are in the park.",
+          "example_ko": "공원에 사람들이 많이 있어요."
         },
         {
           "en": "grandmother",
           "ko": "할머니",
           "pos": "noun",
-          "example_en": "I like grandmother.",
-          "example_ko": "나는 할머니을/를 좋아해요."
+          "example_en": "My grandmother tells funny stories.",
+          "example_ko": "할머니는 재미있는 이야기를 해 주세요."
         },
         {
           "en": "grandfather",
           "ko": "할아버지",
           "pos": "noun",
-          "example_en": "I like grandfather.",
-          "example_ko": "나는 할아버지을/를 좋아해요."
+          "example_en": "My grandfather grows flowers.",
+          "example_ko": "할아버지는 꽃을 기르세요."
         },
         {
           "en": "cousin",
           "ko": "사촌",
           "pos": "noun",
-          "example_en": "I like cousin.",
-          "example_ko": "나는 사촌을/를 좋아해요."
+          "example_en": "I play with my cousin.",
+          "example_ko": "나는 사촌과 놀아요."
         },
         {
           "en": "aunt",
           "ko": "이모/고모",
           "pos": "noun",
-          "example_en": "I like aunt.",
-          "example_ko": "나는 이모/고모을/를 좋아해요."
+          "example_en": "My aunt lives near our house.",
+          "example_ko": "이모는 우리 집 근처에 사세요."
         },
         {
           "en": "uncle",
           "ko": "삼촌",
           "pos": "noun",
-          "example_en": "I like uncle.",
-          "example_ko": "나는 삼촌을/를 좋아해요."
+          "example_en": "My uncle has a small dog.",
+          "example_ko": "삼촌은 작은 개를 키우세요."
         },
         {
           "en": "home",
           "ko": "집",
           "pos": "noun",
-          "example_en": "I like home.",
-          "example_ko": "나는 집을/를 좋아해요."
+          "example_en": "I go home after school.",
+          "example_ko": "나는 학교가 끝나면 집에 가요."
         }
       ]
     },
@@ -1373,141 +1373,141 @@
           "en": "school",
           "ko": "학교",
           "pos": "noun",
-          "example_en": "I go to school.",
-          "example_ko": "나는 학교에 가요."
+          "example_en": "I walk to school.",
+          "example_ko": "나는 학교까지 걸어가요."
         },
         {
           "en": "teacher",
           "ko": "선생님",
           "pos": "noun",
-          "example_en": "I like teacher.",
-          "example_ko": "나는 선생님을/를 좋아해요."
+          "example_en": "Our teacher reads a story to us.",
+          "example_ko": "선생님이 우리에게 이야기를 읽어 주세요."
         },
         {
           "en": "student",
           "ko": "학생",
           "pos": "noun",
-          "example_en": "I like student.",
-          "example_ko": "나는 학생을/를 좋아해요."
+          "example_en": "There is a new student in our class.",
+          "example_ko": "우리 반에 새 학생이 왔어요."
         },
         {
           "en": "class",
           "ko": "수업",
           "pos": "noun",
-          "example_en": "I like class.",
-          "example_ko": "나는 수업을/를 좋아해요."
+          "example_en": "Our math class starts at nine.",
+          "example_ko": "우리 수학 수업은 아홉 시에 시작해요."
         },
         {
           "en": "classroom",
           "ko": "교실",
           "pos": "noun",
-          "example_en": "I like classroom.",
-          "example_ko": "나는 교실을/를 좋아해요."
+          "example_en": "The students are in the classroom.",
+          "example_ko": "학생들은 교실에 있어요."
         },
         {
           "en": "book",
           "ko": "책",
           "pos": "noun",
-          "example_en": "I like book.",
-          "example_ko": "나는 책을/를 좋아해요."
+          "example_en": "I read a book every night.",
+          "example_ko": "나는 매일 밤 책을 읽어요."
         },
         {
           "en": "notebook",
           "ko": "공책",
           "pos": "noun",
-          "example_en": "I like notebook.",
-          "example_ko": "나는 공책을/를 좋아해요."
+          "example_en": "I write my ideas in a notebook.",
+          "example_ko": "나는 공책에 내 생각을 적어요."
         },
         {
           "en": "pen",
           "ko": "펜",
           "pos": "noun",
-          "example_en": "I like pen.",
-          "example_ko": "나는 펜을/를 좋아해요."
+          "example_en": "I write my name with a pen.",
+          "example_ko": "나는 펜으로 이름을 써요."
         },
         {
           "en": "pencil",
           "ko": "연필",
           "pos": "noun",
-          "example_en": "I like pencil.",
-          "example_ko": "나는 연필을/를 좋아해요."
+          "example_en": "I draw a star with a pencil.",
+          "example_ko": "나는 연필로 별을 그려요."
         },
         {
           "en": "desk",
           "ko": "책상",
           "pos": "noun",
-          "example_en": "I like desk.",
-          "example_ko": "나는 책상을/를 좋아해요."
+          "example_en": "I keep my books on my desk.",
+          "example_ko": "나는 책을 책상 위에 두어요."
         },
         {
           "en": "chair",
           "ko": "의자",
           "pos": "noun",
-          "example_en": "I like chair.",
-          "example_ko": "나는 의자을/를 좋아해요."
+          "example_en": "Please sit on this chair.",
+          "example_ko": "이 의자에 앉으세요."
         },
         {
           "en": "bag",
           "ko": "가방",
           "pos": "noun",
-          "example_en": "I like bag.",
-          "example_ko": "나는 가방을/를 좋아해요."
+          "example_en": "I put my lunch in my bag.",
+          "example_ko": "나는 점심 도시락을 가방에 넣어요."
         },
         {
           "en": "homework",
           "ko": "숙제",
           "pos": "noun",
-          "example_en": "I like homework.",
-          "example_ko": "나는 숙제을/를 좋아해요."
+          "example_en": "I do my homework after dinner.",
+          "example_ko": "나는 저녁을 먹고 숙제를 해요."
         },
         {
           "en": "test",
           "ko": "시험",
           "pos": "noun",
-          "example_en": "I like test.",
-          "example_ko": "나는 시험을/를 좋아해요."
+          "example_en": "We have a spelling test today.",
+          "example_ko": "오늘은 철자 시험이 있어요."
         },
         {
           "en": "library",
           "ko": "도서관",
           "pos": "noun",
-          "example_en": "I like library.",
-          "example_ko": "나는 도서관을/를 좋아해요."
+          "example_en": "I borrow books from the library.",
+          "example_ko": "나는 도서관에서 책을 빌려요."
         },
         {
           "en": "question",
           "ko": "질문",
           "pos": "noun",
-          "example_en": "I like question.",
-          "example_ko": "나는 질문을/를 좋아해요."
+          "example_en": "May I ask a question?",
+          "example_ko": "질문해도 될까요?"
         },
         {
           "en": "answer",
           "ko": "답",
           "pos": "noun",
-          "example_en": "I like answer.",
-          "example_ko": "나는 답을/를 좋아해요."
+          "example_en": "Write your answer here.",
+          "example_ko": "여기에 답을 써요."
         },
         {
           "en": "eraser",
           "ko": "지우개",
           "pos": "noun",
-          "example_en": "I like eraser.",
-          "example_ko": "나는 지우개을/를 좋아해요."
+          "example_en": "I use an eraser to fix my mistake.",
+          "example_ko": "나는 지우개로 틀린 부분을 지워요."
         },
         {
           "en": "paper",
           "ko": "종이",
           "pos": "noun",
-          "example_en": "I like paper.",
-          "example_ko": "나는 종이을/를 좋아해요."
+          "example_en": "Fold the paper in half.",
+          "example_ko": "종이를 반으로 접어요."
         },
         {
           "en": "ruler",
           "ko": "자",
           "pos": "noun",
-          "example_en": "I like ruler.",
-          "example_ko": "나는 자을/를 좋아해요."
+          "example_en": "Use a ruler to draw a straight line.",
+          "example_ko": "자로 곧은 선을 그어요."
         }
       ]
     },
@@ -1524,141 +1524,141 @@
           "en": "apple",
           "ko": "사과",
           "pos": "noun",
-          "example_en": "I like apple.",
-          "example_ko": "나는 사과을/를 좋아해요."
+          "example_en": "I eat an apple after school.",
+          "example_ko": "나는 학교가 끝나면 사과를 한 개 먹어요."
         },
         {
           "en": "banana",
           "ko": "바나나",
           "pos": "noun",
-          "example_en": "I like banana.",
-          "example_ko": "나는 바나나을/를 좋아해요."
+          "example_en": "Peel the banana first.",
+          "example_ko": "먼저 바나나 껍질을 벗겨요."
         },
         {
           "en": "bread",
           "ko": "빵",
           "pos": "noun",
-          "example_en": "I like bread.",
-          "example_ko": "나는 빵을/를 좋아해요."
+          "example_en": "We make bread at home.",
+          "example_ko": "우리는 집에서 빵을 만들어요."
         },
         {
           "en": "milk",
           "ko": "우유",
           "pos": "noun",
-          "example_en": "I like milk.",
-          "example_ko": "나는 우유을/를 좋아해요."
+          "example_en": "I drink milk with breakfast.",
+          "example_ko": "나는 아침을 먹을 때 우유를 마셔요."
         },
         {
           "en": "water",
           "ko": "물",
           "pos": "noun",
-          "example_en": "I like water.",
-          "example_ko": "나는 물을/를 좋아해요."
+          "example_en": "Drink some water after you play.",
+          "example_ko": "놀고 나서 물을 좀 마셔요."
         },
         {
           "en": "rice",
           "ko": "밥",
           "pos": "noun",
-          "example_en": "I like rice.",
-          "example_ko": "나는 밥을/를 좋아해요."
+          "example_en": "We eat rice with soup.",
+          "example_ko": "우리는 국과 함께 밥을 먹어요."
         },
         {
           "en": "egg",
           "ko": "달걀",
           "pos": "noun",
-          "example_en": "I like egg.",
-          "example_ko": "나는 달걀을/를 좋아해요."
+          "example_en": "Crack an egg into the bowl.",
+          "example_ko": "그릇에 달걀을 깨 넣어요."
         },
         {
           "en": "meat",
           "ko": "고기",
           "pos": "noun",
-          "example_en": "I like meat.",
-          "example_ko": "나는 고기을/를 좋아해요."
+          "example_en": "My dad cooks meat for dinner.",
+          "example_ko": "아빠가 저녁으로 고기를 요리해요."
         },
         {
           "en": "soup",
           "ko": "수프",
           "pos": "noun",
-          "example_en": "I like soup.",
-          "example_ko": "나는 수프을/를 좋아해요."
+          "example_en": "This soup is hot.",
+          "example_ko": "이 수프는 뜨거워요."
         },
         {
           "en": "juice",
           "ko": "주스",
           "pos": "noun",
-          "example_en": "I like juice.",
-          "example_ko": "나는 주스을/를 좋아해요."
+          "example_en": "I pour some juice into a cup.",
+          "example_ko": "나는 컵에 주스를 좀 따라요."
         },
         {
           "en": "cake",
           "ko": "케이크",
           "pos": "noun",
-          "example_en": "I like cake.",
-          "example_ko": "나는 케이크을/를 좋아해요."
+          "example_en": "We share a birthday cake.",
+          "example_ko": "우리는 생일 케이크를 나눠 먹어요."
         },
         {
           "en": "candy",
           "ko": "사탕",
           "pos": "noun",
-          "example_en": "I like candy.",
-          "example_ko": "나는 사탕을/를 좋아해요."
+          "example_en": "I give my friend a piece of candy.",
+          "example_ko": "나는 친구에게 사탕 한 알을 줘요."
         },
         {
           "en": "fruit",
           "ko": "과일",
           "pos": "noun",
-          "example_en": "I like fruit.",
-          "example_ko": "나는 과일을/를 좋아해요."
+          "example_en": "We eat fruit after lunch.",
+          "example_ko": "우리는 점심을 먹고 과일을 먹어요."
         },
         {
           "en": "vegetable",
           "ko": "채소",
           "pos": "noun",
-          "example_en": "I like vegetable.",
-          "example_ko": "나는 채소을/를 좋아해요."
+          "example_en": "A carrot is a vegetable.",
+          "example_ko": "당근은 채소예요."
         },
         {
           "en": "breakfast",
           "ko": "아침 식사",
           "pos": "noun",
-          "example_en": "I like breakfast.",
-          "example_ko": "나는 아침 식사을/를 좋아해요."
+          "example_en": "I eat breakfast before school.",
+          "example_ko": "나는 학교에 가기 전에 아침을 먹어요."
         },
         {
           "en": "lunch",
           "ko": "점심",
           "pos": "noun",
-          "example_en": "I like lunch.",
-          "example_ko": "나는 점심을/를 좋아해요."
+          "example_en": "What do you want for lunch?",
+          "example_ko": "점심으로 무엇을 먹고 싶어요?"
         },
         {
           "en": "dinner",
           "ko": "저녁",
           "pos": "noun",
-          "example_en": "I like dinner.",
-          "example_ko": "나는 저녁을/를 좋아해요."
+          "example_en": "We have dinner at six.",
+          "example_ko": "우리는 여섯 시에 저녁을 먹어요."
         },
         {
           "en": "food",
           "ko": "음식",
           "pos": "noun",
-          "example_en": "I like food.",
-          "example_ko": "나는 음식을/를 좋아해요."
+          "example_en": "Please don't waste food.",
+          "example_ko": "음식을 낭비하지 말아요."
         },
         {
           "en": "cheese",
           "ko": "치즈",
           "pos": "noun",
-          "example_en": "I like cheese.",
-          "example_ko": "나는 치즈을/를 좋아해요."
+          "example_en": "I put cheese in my sandwich.",
+          "example_ko": "나는 샌드위치에 치즈를 넣어요."
         },
         {
           "en": "chicken",
           "ko": "닭고기",
           "pos": "noun",
-          "example_en": "I like chicken.",
-          "example_ko": "나는 닭고기을/를 좋아해요."
+          "example_en": "We have chicken and rice for dinner.",
+          "example_ko": "우리는 저녁으로 닭고기와 밥을 먹어요."
         }
       ]
     },
@@ -1675,141 +1675,141 @@
           "en": "dog",
           "ko": "개",
           "pos": "noun",
-          "example_en": "I like dog.",
-          "example_ko": "나는 개을/를 좋아해요."
+          "example_en": "The dog runs after the ball.",
+          "example_ko": "개가 공을 쫓아 달려요."
         },
         {
           "en": "cat",
           "ko": "고양이",
           "pos": "noun",
-          "example_en": "I like cat.",
-          "example_ko": "나는 고양이을/를 좋아해요."
+          "example_en": "The cat is under the table.",
+          "example_ko": "고양이는 탁자 아래에 있어요."
         },
         {
           "en": "bird",
           "ko": "새",
           "pos": "noun",
-          "example_en": "I like bird.",
-          "example_ko": "나는 새을/를 좋아해요."
+          "example_en": "A bird is singing in the tree.",
+          "example_ko": "나무에서 새 한 마리가 지저귀어요."
         },
         {
           "en": "fish",
           "ko": "물고기",
           "pos": "noun",
-          "example_en": "I like fish.",
-          "example_ko": "나는 물고기을/를 좋아해요."
+          "example_en": "I can see a fish in the pond.",
+          "example_ko": "연못에서 물고기 한 마리가 보여요."
         },
         {
           "en": "rabbit",
           "ko": "토끼",
           "pos": "noun",
-          "example_en": "I like rabbit.",
-          "example_ko": "나는 토끼을/를 좋아해요."
+          "example_en": "A rabbit has long ears.",
+          "example_ko": "토끼는 귀가 길어요."
         },
         {
           "en": "bear",
           "ko": "곰",
           "pos": "noun",
-          "example_en": "I like bear.",
-          "example_ko": "나는 곰을/를 좋아해요."
+          "example_en": "The bear looks for food.",
+          "example_ko": "곰이 먹이를 찾아요."
         },
         {
           "en": "lion",
           "ko": "사자",
           "pos": "noun",
-          "example_en": "I like lion.",
-          "example_ko": "나는 사자을/를 좋아해요."
+          "example_en": "A lion can roar loudly.",
+          "example_ko": "사자는 큰 소리로 으르렁거릴 수 있어요."
         },
         {
           "en": "elephant",
           "ko": "코끼리",
           "pos": "noun",
-          "example_en": "I like elephant.",
-          "example_ko": "나는 코끼리을/를 좋아해요."
+          "example_en": "An elephant has a long trunk.",
+          "example_ko": "코끼리는 코가 길어요."
         },
         {
           "en": "monkey",
           "ko": "원숭이",
           "pos": "noun",
-          "example_en": "I like monkey.",
-          "example_ko": "나는 원숭이을/를 좋아해요."
+          "example_en": "The monkey climbs a tree.",
+          "example_ko": "원숭이가 나무에 올라가요."
         },
         {
           "en": "horse",
           "ko": "말",
           "pos": "noun",
-          "example_en": "I like horse.",
-          "example_ko": "나는 말을/를 좋아해요."
+          "example_en": "I see a horse on the farm.",
+          "example_ko": "농장에서 말 한 마리가 보여요."
         },
         {
           "en": "cow",
           "ko": "소",
           "pos": "noun",
-          "example_en": "I like cow.",
-          "example_ko": "나는 소을/를 좋아해요."
+          "example_en": "The cow is eating grass.",
+          "example_ko": "소가 풀을 먹고 있어요."
         },
         {
           "en": "pig",
           "ko": "돼지",
           "pos": "noun",
-          "example_en": "I like pig.",
-          "example_ko": "나는 돼지을/를 좋아해요."
+          "example_en": "The pig rolls in the mud.",
+          "example_ko": "돼지가 진흙 속에서 뒹굴어요."
         },
         {
           "en": "duck",
           "ko": "오리",
           "pos": "noun",
-          "example_en": "I like duck.",
-          "example_ko": "나는 오리을/를 좋아해요."
+          "example_en": "The duck swims in the pond.",
+          "example_ko": "오리가 연못에서 헤엄쳐요."
         },
         {
           "en": "tiger",
           "ko": "호랑이",
           "pos": "noun",
-          "example_en": "I like tiger.",
-          "example_ko": "나는 호랑이을/를 좋아해요."
+          "example_en": "The tiger has black stripes.",
+          "example_ko": "호랑이는 검은 줄무늬가 있어요."
         },
         {
           "en": "sheep",
           "ko": "양",
           "pos": "noun",
-          "example_en": "I like sheep.",
-          "example_ko": "나는 양을/를 좋아해요."
+          "example_en": "There are three sheep by the barn.",
+          "example_ko": "헛간 옆에 양이 세 마리 있어요."
         },
         {
           "en": "goat",
           "ko": "염소",
           "pos": "noun",
-          "example_en": "I like goat.",
-          "example_ko": "나는 염소을/를 좋아해요."
+          "example_en": "The goat stands on a rock.",
+          "example_ko": "염소가 바위 위에 서 있어요."
         },
         {
           "en": "mouse",
           "ko": "쥐",
           "pos": "noun",
-          "example_en": "I like mouse.",
-          "example_ko": "나는 쥐을/를 좋아해요."
+          "example_en": "A mouse ran under the chair.",
+          "example_ko": "쥐 한 마리가 의자 밑으로 달려갔어요."
         },
         {
           "en": "snake",
           "ko": "뱀",
           "pos": "noun",
-          "example_en": "I like snake.",
-          "example_ko": "나는 뱀을/를 좋아해요."
+          "example_en": "The snake moves through the grass.",
+          "example_ko": "뱀이 풀 사이로 움직여요."
         },
         {
           "en": "zoo",
           "ko": "동물원",
           "pos": "noun",
-          "example_en": "I like zoo.",
-          "example_ko": "나는 동물원을/를 좋아해요."
+          "example_en": "We saw an elephant at the zoo.",
+          "example_ko": "우리는 동물원에서 코끼리를 봤어요."
         },
         {
           "en": "pet",
           "ko": "애완동물",
           "pos": "noun",
-          "example_en": "I like pet.",
-          "example_ko": "나는 애완동물을/를 좋아해요."
+          "example_en": "Do you have a pet?",
+          "example_ko": "반려동물을 키워요?"
         }
       ]
     },
@@ -1826,141 +1826,141 @@
           "en": "head",
           "ko": "머리",
           "pos": "noun",
-          "example_en": "I like head.",
-          "example_ko": "나는 머리을/를 좋아해요."
+          "example_en": "Put the hat on your head.",
+          "example_ko": "머리에 모자를 써요."
         },
         {
           "en": "hair",
           "ko": "머리카락",
           "pos": "noun",
-          "example_en": "I like hair.",
-          "example_ko": "나는 머리카락을/를 좋아해요."
+          "example_en": "I brush my hair every morning.",
+          "example_ko": "나는 매일 아침 머리를 빗어요."
         },
         {
           "en": "face",
           "ko": "얼굴",
           "pos": "noun",
-          "example_en": "I like face.",
-          "example_ko": "나는 얼굴을/를 좋아해요."
+          "example_en": "I wash my face before bed.",
+          "example_ko": "나는 자기 전에 세수를 해요."
         },
         {
           "en": "eye",
           "ko": "눈",
           "pos": "noun",
-          "example_en": "I like eye.",
-          "example_ko": "나는 눈을/를 좋아해요."
+          "example_en": "Close one eye and look again.",
+          "example_ko": "한쪽 눈을 감고 다시 봐요."
         },
         {
           "en": "ear",
           "ko": "귀",
           "pos": "noun",
-          "example_en": "I like ear.",
-          "example_ko": "나는 귀을/를 좋아해요."
+          "example_en": "Touch your left ear.",
+          "example_ko": "왼쪽 귀를 만져 봐요."
         },
         {
           "en": "nose",
           "ko": "코",
           "pos": "noun",
-          "example_en": "I like nose.",
-          "example_ko": "나는 코을/를 좋아해요."
+          "example_en": "Use your nose to smell the flower.",
+          "example_ko": "꽃향기를 맡아 봐요."
         },
         {
           "en": "mouth",
           "ko": "입",
           "pos": "noun",
-          "example_en": "I like mouth.",
-          "example_ko": "나는 입을/를 좋아해요."
+          "example_en": "Open your mouth, please.",
+          "example_ko": "입을 벌려 주세요."
         },
         {
           "en": "hand",
           "ko": "손",
           "pos": "noun",
-          "example_en": "I like hand.",
-          "example_ko": "나는 손을/를 좋아해요."
+          "example_en": "Hold my hand when we cross the street.",
+          "example_ko": "길을 건널 때 내 손을 잡아요."
         },
         {
           "en": "finger",
           "ko": "손가락",
           "pos": "noun",
-          "example_en": "I like finger.",
-          "example_ko": "나는 손가락을/를 좋아해요."
+          "example_en": "Point to the picture with your finger.",
+          "example_ko": "손가락으로 그림을 가리켜요."
         },
         {
           "en": "arm",
           "ko": "팔",
           "pos": "noun",
-          "example_en": "I like arm.",
-          "example_ko": "나는 팔을/를 좋아해요."
+          "example_en": "Raise your right arm.",
+          "example_ko": "오른팔을 들어요."
         },
         {
           "en": "leg",
           "ko": "다리",
           "pos": "noun",
-          "example_en": "I like leg.",
-          "example_ko": "나는 다리을/를 좋아해요."
+          "example_en": "Stand on one leg.",
+          "example_ko": "다리 하나로 서 봐요."
         },
         {
           "en": "foot",
           "ko": "발",
           "pos": "noun",
-          "example_en": "I like foot.",
-          "example_ko": "나는 발을/를 좋아해요."
+          "example_en": "My left foot hurts.",
+          "example_ko": "왼쪽 발이 아파요."
         },
         {
           "en": "body",
           "ko": "몸",
           "pos": "noun",
-          "example_en": "I like body.",
-          "example_ko": "나는 몸을/를 좋아해요."
+          "example_en": "Exercise helps keep your body strong.",
+          "example_ko": "운동은 몸을 튼튼하게 하는 데 도움이 돼요."
         },
         {
           "en": "heart",
           "ko": "심장",
           "pos": "noun",
-          "example_en": "I like heart.",
-          "example_ko": "나는 심장을/를 좋아해요."
+          "example_en": "My heart beats fast after I run.",
+          "example_ko": "달리고 나면 심장이 빨리 뛰어요."
         },
         {
           "en": "tooth",
           "ko": "이",
           "pos": "noun",
-          "example_en": "I like tooth.",
-          "example_ko": "나는 이을/를 좋아해요."
+          "example_en": "This tooth hurts when I eat.",
+          "example_ko": "음식을 먹을 때 이가 아파요."
         },
         {
           "en": "neck",
           "ko": "목",
           "pos": "noun",
-          "example_en": "I like neck.",
-          "example_ko": "나는 목을/를 좋아해요."
+          "example_en": "I wear a scarf around my neck.",
+          "example_ko": "나는 목에 목도리를 둘러요."
         },
         {
           "en": "shoulder",
           "ko": "어깨",
           "pos": "noun",
-          "example_en": "I like shoulder.",
-          "example_ko": "나는 어깨을/를 좋아해요."
+          "example_en": "My bag hangs from one shoulder.",
+          "example_ko": "내 가방은 한쪽 어깨에 걸쳐 있어요."
         },
         {
           "en": "knee",
           "ko": "무릎",
           "pos": "noun",
-          "example_en": "I like knee.",
-          "example_ko": "나는 무릎을/를 좋아해요."
+          "example_en": "Bend your knee a little.",
+          "example_ko": "무릎을 조금 굽혀요."
         },
         {
           "en": "skin",
           "ko": "피부",
           "pos": "noun",
-          "example_en": "I like skin.",
-          "example_ko": "나는 피부을/를 좋아해요."
+          "example_en": "The sun can burn your skin.",
+          "example_ko": "햇볕을 오래 쬐면 피부가 탈 수 있어요."
         },
         {
           "en": "health",
           "ko": "건강",
           "pos": "noun",
-          "example_en": "I like health.",
-          "example_ko": "나는 건강을/를 좋아해요."
+          "example_en": "Sleep is good for your health.",
+          "example_ko": "잠을 잘 자면 건강에 좋아요."
         }
       ]
     },
@@ -1977,141 +1977,141 @@
           "en": "sun",
           "ko": "태양",
           "pos": "noun",
-          "example_en": "I like sun.",
-          "example_ko": "나는 태양을/를 좋아해요."
+          "example_en": "The sun is bright today.",
+          "example_ko": "오늘은 햇빛이 밝아요."
         },
         {
           "en": "moon",
           "ko": "달",
           "pos": "noun",
-          "example_en": "I like moon.",
-          "example_ko": "나는 달을/를 좋아해요."
+          "example_en": "I can see the moon tonight.",
+          "example_ko": "오늘 밤에는 달이 보여요."
         },
         {
           "en": "star",
           "ko": "별",
           "pos": "noun",
-          "example_en": "I like star.",
-          "example_ko": "나는 별을/를 좋아해요."
+          "example_en": "I see a bright star.",
+          "example_ko": "밝은 별 하나가 보여요."
         },
         {
           "en": "sky",
           "ko": "하늘",
           "pos": "noun",
-          "example_en": "I like sky.",
-          "example_ko": "나는 하늘을/를 좋아해요."
+          "example_en": "The sky is blue.",
+          "example_ko": "하늘이 파래요."
         },
         {
           "en": "cloud",
           "ko": "구름",
           "pos": "noun",
-          "example_en": "I like cloud.",
-          "example_ko": "나는 구름을/를 좋아해요."
+          "example_en": "A dark cloud is above us.",
+          "example_ko": "우리 머리 위에 먹구름이 있어요."
         },
         {
           "en": "rain",
           "ko": "비",
           "pos": "noun",
-          "example_en": "I like rain.",
-          "example_ko": "나는 비을/를 좋아해요."
+          "example_en": "We hear the rain on the roof.",
+          "example_ko": "지붕에 비가 떨어지는 소리가 들려요."
         },
         {
           "en": "snow",
           "ko": "눈",
           "pos": "noun",
-          "example_en": "I like snow.",
-          "example_ko": "나는 눈을/를 좋아해요."
+          "example_en": "The snow is soft and white.",
+          "example_ko": "눈이 부드럽고 하얘요."
         },
         {
           "en": "wind",
           "ko": "바람",
           "pos": "noun",
-          "example_en": "I like wind.",
-          "example_ko": "나는 바람을/를 좋아해요."
+          "example_en": "The wind moves the leaves.",
+          "example_ko": "바람이 나뭇잎을 흔들어요."
         },
         {
           "en": "tree",
           "ko": "나무",
           "pos": "noun",
-          "example_en": "I like tree.",
-          "example_ko": "나는 나무을/를 좋아해요."
+          "example_en": "There is a bird in the tree.",
+          "example_ko": "나무에 새 한 마리가 있어요."
         },
         {
           "en": "flower",
           "ko": "꽃",
           "pos": "noun",
-          "example_en": "I like flower.",
-          "example_ko": "나는 꽃을/를 좋아해요."
+          "example_en": "This flower smells sweet.",
+          "example_ko": "이 꽃은 향기가 좋아요."
         },
         {
           "en": "grass",
           "ko": "풀",
           "pos": "noun",
-          "example_en": "I like grass.",
-          "example_ko": "나는 풀을/를 좋아해요."
+          "example_en": "The grass is wet.",
+          "example_ko": "풀이 젖어 있어요."
         },
         {
           "en": "river",
           "ko": "강",
           "pos": "noun",
-          "example_en": "I like river.",
-          "example_ko": "나는 강을/를 좋아해요."
+          "example_en": "We walk along the river.",
+          "example_ko": "우리는 강을 따라 걸어요."
         },
         {
           "en": "sea",
           "ko": "바다",
           "pos": "noun",
-          "example_en": "I like sea.",
-          "example_ko": "나는 바다을/를 좋아해요."
+          "example_en": "I can hear the sea from here.",
+          "example_ko": "여기서 바다 소리가 들려요."
         },
         {
           "en": "mountain",
           "ko": "산",
           "pos": "noun",
-          "example_en": "I like mountain.",
-          "example_ko": "나는 산을/를 좋아해요."
+          "example_en": "Snow covers the top of the mountain.",
+          "example_ko": "산꼭대기가 눈으로 덮여 있어요."
         },
         {
           "en": "forest",
           "ko": "숲",
           "pos": "noun",
-          "example_en": "I like forest.",
-          "example_ko": "나는 숲을/를 좋아해요."
+          "example_en": "Many birds live in the forest.",
+          "example_ko": "숲에는 새들이 많이 살아요."
         },
         {
           "en": "weather",
           "ko": "날씨",
           "pos": "noun",
-          "example_en": "I like weather.",
-          "example_ko": "나는 날씨을/를 좋아해요."
+          "example_en": "What's the weather like today?",
+          "example_ko": "오늘 날씨는 어때요?"
         },
         {
           "en": "spring",
           "ko": "봄",
           "pos": "noun",
-          "example_en": "I like spring.",
-          "example_ko": "나는 봄을/를 좋아해요."
+          "example_en": "Flowers bloom in spring.",
+          "example_ko": "봄에는 꽃이 피어요."
         },
         {
           "en": "summer",
           "ko": "여름",
           "pos": "noun",
-          "example_en": "I like summer.",
-          "example_ko": "나는 여름을/를 좋아해요."
+          "example_en": "We swim in summer.",
+          "example_ko": "우리는 여름에 수영을 해요."
         },
         {
           "en": "fall",
           "ko": "가을",
           "pos": "noun",
-          "example_en": "I like fall.",
-          "example_ko": "나는 가을을/를 좋아해요."
+          "example_en": "Leaves change color in the fall.",
+          "example_ko": "가을에는 나뭇잎의 색이 변해요."
         },
         {
           "en": "winter",
           "ko": "겨울",
           "pos": "noun",
-          "example_en": "I like winter.",
-          "example_ko": "나는 겨울을/를 좋아해요."
+          "example_en": "Our pond freezes in winter.",
+          "example_ko": "우리 동네 연못은 겨울에 얼어요."
         }
       ]
     },
@@ -2128,141 +2128,141 @@
           "en": "house",
           "ko": "집",
           "pos": "noun",
-          "example_en": "I like house.",
-          "example_ko": "나는 집을/를 좋아해요."
+          "example_en": "Our house has a blue door.",
+          "example_ko": "우리 집은 문이 파란색이에요."
         },
         {
           "en": "room",
           "ko": "방",
           "pos": "noun",
-          "example_en": "I like room.",
-          "example_ko": "나는 방을/를 좋아해요."
+          "example_en": "My room has a small window.",
+          "example_ko": "내 방에는 작은 창문이 있어요."
         },
         {
           "en": "door",
           "ko": "문",
           "pos": "noun",
-          "example_en": "I like door.",
-          "example_ko": "나는 문을/를 좋아해요."
+          "example_en": "Please close the door.",
+          "example_ko": "문을 닫아 주세요."
         },
         {
           "en": "window",
           "ko": "창문",
           "pos": "noun",
-          "example_en": "I like window.",
-          "example_ko": "나는 창문을/를 좋아해요."
+          "example_en": "I can see a tree through the window.",
+          "example_ko": "창문 너머로 나무가 보여요."
         },
         {
           "en": "bed",
           "ko": "침대",
           "pos": "noun",
-          "example_en": "I like bed.",
-          "example_ko": "나는 침대을/를 좋아해요."
+          "example_en": "I put my book on the bed.",
+          "example_ko": "나는 책을 침대 위에 놓아요."
         },
         {
           "en": "table",
           "ko": "탁자",
           "pos": "noun",
-          "example_en": "I like table.",
-          "example_ko": "나는 탁자을/를 좋아해요."
+          "example_en": "The cups are on the table.",
+          "example_ko": "컵들이 탁자 위에 있어요."
         },
         {
           "en": "kitchen",
           "ko": "부엌",
           "pos": "noun",
-          "example_en": "I like kitchen.",
-          "example_ko": "나는 부엌을/를 좋아해요."
+          "example_en": "We make lunch in the kitchen.",
+          "example_ko": "우리는 부엌에서 점심을 만들어요."
         },
         {
           "en": "bathroom",
           "ko": "화장실",
           "pos": "noun",
-          "example_en": "I like bathroom.",
-          "example_ko": "나는 화장실을/를 좋아해요."
+          "example_en": "The bathroom is next to my room.",
+          "example_ko": "화장실은 내 방 옆에 있어요."
         },
         {
           "en": "park",
           "ko": "공원",
           "pos": "noun",
-          "example_en": "I like park.",
-          "example_ko": "나는 공원을/를 좋아해요."
+          "example_en": "We play in the park.",
+          "example_ko": "우리는 공원에서 놀아요."
         },
         {
           "en": "street",
           "ko": "거리",
           "pos": "noun",
-          "example_en": "I like street.",
-          "example_ko": "나는 거리을/를 좋아해요."
+          "example_en": "Look both ways before you cross the street.",
+          "example_ko": "길을 건너기 전에 양쪽을 살펴봐요."
         },
         {
           "en": "city",
           "ko": "도시",
           "pos": "noun",
-          "example_en": "I like city.",
-          "example_ko": "나는 도시을/를 좋아해요."
+          "example_en": "Many people live in this city.",
+          "example_ko": "이 도시에는 사람이 많이 살아요."
         },
         {
           "en": "country",
           "ko": "나라",
           "pos": "noun",
-          "example_en": "I like country.",
-          "example_ko": "나는 나라을/를 좋아해요."
+          "example_en": "Which country do you live in?",
+          "example_ko": "어느 나라에 살아요?"
         },
         {
           "en": "store",
           "ko": "가게",
           "pos": "noun",
-          "example_en": "I like store.",
-          "example_ko": "나는 가게을/를 좋아해요."
+          "example_en": "I buy milk at the store.",
+          "example_ko": "나는 가게에서 우유를 사요."
         },
         {
           "en": "hospital",
           "ko": "병원",
           "pos": "noun",
-          "example_en": "I like hospital.",
-          "example_ko": "나는 병원을/를 좋아해요."
+          "example_en": "My aunt works at a hospital.",
+          "example_ko": "이모는 병원에서 일하세요."
         },
         {
           "en": "station",
           "ko": "역",
           "pos": "noun",
-          "example_en": "I like station.",
-          "example_ko": "나는 역을/를 좋아해요."
+          "example_en": "Let's meet at the train station.",
+          "example_ko": "기차역에서 만나요."
         },
         {
           "en": "box",
           "ko": "상자",
           "pos": "noun",
-          "example_en": "I like box.",
-          "example_ko": "나는 상자을/를 좋아해요."
+          "example_en": "The toy is in the box.",
+          "example_ko": "장난감은 상자 안에 있어요."
         },
         {
           "en": "ball",
           "ko": "공",
           "pos": "noun",
-          "example_en": "I like ball.",
-          "example_ko": "나는 공을/를 좋아해요."
+          "example_en": "Kick the ball to me.",
+          "example_ko": "나에게 공을 차서 보내 줘."
         },
         {
           "en": "phone",
           "ko": "전화",
           "pos": "noun",
-          "example_en": "I like phone.",
-          "example_ko": "나는 전화을/를 좋아해요."
+          "example_en": "My phone is in my bag.",
+          "example_ko": "내 휴대전화는 가방에 있어요."
         },
         {
           "en": "clock",
           "ko": "시계",
           "pos": "noun",
-          "example_en": "I like clock.",
-          "example_ko": "나는 시계을/를 좋아해요."
+          "example_en": "The clock on the wall is slow.",
+          "example_ko": "벽에 걸린 시계가 느려요."
         },
         {
           "en": "money",
           "ko": "돈",
           "pos": "noun",
-          "example_en": "I like money.",
-          "example_ko": "나는 돈을/를 좋아해요."
+          "example_en": "I save money in a box.",
+          "example_ko": "나는 상자에 돈을 모아요."
         }
       ]
     },
@@ -2430,141 +2430,141 @@
           "en": "one",
           "ko": "하나",
           "pos": "noun",
-          "example_en": "I have one.",
-          "example_ko": "나는 하나을/를 가지고 있어요."
+          "example_en": "I have one pencil.",
+          "example_ko": "연필이 한 자루 있어요."
         },
         {
           "en": "two",
           "ko": "둘",
           "pos": "noun",
-          "example_en": "I have two.",
-          "example_ko": "나는 둘을/를 가지고 있어요."
+          "example_en": "We need two chairs.",
+          "example_ko": "의자가 두 개 필요해요."
         },
         {
           "en": "three",
           "ko": "셋",
           "pos": "noun",
-          "example_en": "I have three.",
-          "example_ko": "나는 셋을/를 가지고 있어요."
+          "example_en": "I see three birds.",
+          "example_ko": "새가 세 마리 보여요."
         },
         {
           "en": "four",
           "ko": "넷",
           "pos": "noun",
-          "example_en": "I have four.",
-          "example_ko": "나는 넷을/를 가지고 있어요."
+          "example_en": "A cat has four legs.",
+          "example_ko": "고양이는 다리가 네 개예요."
         },
         {
           "en": "five",
           "ko": "다섯",
           "pos": "noun",
-          "example_en": "I have five.",
-          "example_ko": "나는 다섯을/를 가지고 있어요."
+          "example_en": "I have five fingers on this hand.",
+          "example_ko": "이 손에는 손가락이 다섯 개 있어요."
         },
         {
           "en": "six",
           "ko": "여섯",
           "pos": "noun",
-          "example_en": "I have six.",
-          "example_ko": "나는 여섯을/를 가지고 있어요."
+          "example_en": "There are six eggs in the box.",
+          "example_ko": "상자 안에 달걀이 여섯 개 있어요."
         },
         {
           "en": "seven",
           "ko": "일곱",
           "pos": "noun",
-          "example_en": "I have seven.",
-          "example_ko": "나는 일곱을/를 가지고 있어요."
+          "example_en": "There are seven days in a week.",
+          "example_ko": "일주일은 칠 일이에요."
         },
         {
           "en": "eight",
           "ko": "여덟",
           "pos": "noun",
-          "example_en": "I have eight.",
-          "example_ko": "나는 여덟을/를 가지고 있어요."
+          "example_en": "I can count to eight.",
+          "example_ko": "나는 여덟까지 셀 수 있어요."
         },
         {
           "en": "nine",
           "ko": "아홉",
           "pos": "noun",
-          "example_en": "I have nine.",
-          "example_ko": "나는 아홉을/를 가지고 있어요."
+          "example_en": "Draw nine stars.",
+          "example_ko": "별을 아홉 개 그려요."
         },
         {
           "en": "ten",
           "ko": "열",
           "pos": "noun",
-          "example_en": "I have ten.",
-          "example_ko": "나는 열을/를 가지고 있어요."
+          "example_en": "Let's count to ten.",
+          "example_ko": "열까지 세어 봐요."
         },
         {
           "en": "eleven",
           "ko": "열하나",
           "pos": "noun",
-          "example_en": "I have eleven.",
-          "example_ko": "나는 열하나을/를 가지고 있어요."
+          "example_en": "We have eleven books.",
+          "example_ko": "책이 열한 권 있어요."
         },
         {
           "en": "twelve",
           "ko": "열둘",
           "pos": "noun",
-          "example_en": "I have twelve.",
-          "example_ko": "나는 열둘을/를 가지고 있어요."
+          "example_en": "There are twelve months in a year.",
+          "example_ko": "일 년은 열두 달이에요."
         },
         {
           "en": "thirteen",
           "ko": "열셋",
           "pos": "noun",
-          "example_en": "I have thirteen.",
-          "example_ko": "나는 열셋을/를 가지고 있어요."
+          "example_en": "I am thirteen years old.",
+          "example_ko": "나는 열세 살이에요."
         },
         {
           "en": "fourteen",
           "ko": "열넷",
           "pos": "noun",
-          "example_en": "I have fourteen.",
-          "example_ko": "나는 열넷을/를 가지고 있어요."
+          "example_en": "There are fourteen apples in the basket.",
+          "example_ko": "바구니 안에 사과가 열네 개 있어요."
         },
         {
           "en": "fifteen",
           "ko": "열다섯",
           "pos": "noun",
-          "example_en": "I have fifteen.",
-          "example_ko": "나는 열다섯을/를 가지고 있어요."
+          "example_en": "The bus comes in fifteen minutes.",
+          "example_ko": "버스는 십오 분 뒤에 와요."
         },
         {
           "en": "sixteen",
           "ko": "열여섯",
           "pos": "noun",
-          "example_en": "I have sixteen.",
-          "example_ko": "나는 열여섯을/를 가지고 있어요."
+          "example_en": "I have sixteen stickers.",
+          "example_ko": "스티커가 열여섯 개 있어요."
         },
         {
           "en": "seventeen",
           "ko": "열일곱",
           "pos": "noun",
-          "example_en": "I have seventeen.",
-          "example_ko": "나는 열일곱을/를 가지고 있어요."
+          "example_en": "We can see seventeen ducks.",
+          "example_ko": "오리가 열일곱 마리 보여요."
         },
         {
           "en": "eighteen",
           "ko": "열여덟",
           "pos": "noun",
-          "example_en": "I have eighteen.",
-          "example_ko": "나는 열여덟을/를 가지고 있어요."
+          "example_en": "There are eighteen students in my class.",
+          "example_ko": "우리 반에는 학생이 열여덟 명 있어요."
         },
         {
           "en": "nineteen",
           "ko": "열아홉",
           "pos": "noun",
-          "example_en": "I have nineteen.",
-          "example_ko": "나는 열아홉을/를 가지고 있어요."
+          "example_en": "I count nineteen trees.",
+          "example_ko": "나무를 세어 보니 열아홉 그루예요."
         },
         {
           "en": "twenty",
           "ko": "스물",
           "pos": "noun",
-          "example_en": "I have twenty.",
-          "example_ko": "나는 스물을/를 가지고 있어요."
+          "example_en": "My sister is twenty years old.",
+          "example_ko": "우리 언니는 스무 살이에요."
         }
       ]
     },
@@ -2581,141 +2581,141 @@
           "en": "Monday",
           "ko": "월요일",
           "pos": "noun",
-          "example_en": "We have English on Monday.",
-          "example_ko": "우리는 월요일에 영어가 있어요."
+          "example_en": "School starts again on Monday.",
+          "example_ko": "월요일에 다시 학교에 가요."
         },
         {
           "en": "Tuesday",
           "ko": "화요일",
           "pos": "noun",
-          "example_en": "I like tuesday.",
-          "example_ko": "나는 화요일을/를 좋아해요."
+          "example_en": "I have art class on Tuesday.",
+          "example_ko": "화요일에 미술 수업이 있어요."
         },
         {
           "en": "Wednesday",
           "ko": "수요일",
           "pos": "noun",
-          "example_en": "I like wednesday.",
-          "example_ko": "나는 수요일을/를 좋아해요."
+          "example_en": "We play soccer on Wednesday.",
+          "example_ko": "우리는 수요일에 축구를 해요."
         },
         {
           "en": "Thursday",
           "ko": "목요일",
           "pos": "noun",
-          "example_en": "I like thursday.",
-          "example_ko": "나는 목요일을/를 좋아해요."
+          "example_en": "I go to the library on Thursday.",
+          "example_ko": "나는 목요일에 도서관에 가요."
         },
         {
           "en": "Friday",
           "ko": "금요일",
           "pos": "noun",
-          "example_en": "I like friday.",
-          "example_ko": "나는 금요일을/를 좋아해요."
+          "example_en": "Our class has a party on Friday.",
+          "example_ko": "금요일에 우리 반에서 파티를 해요."
         },
         {
           "en": "Saturday",
           "ko": "토요일",
           "pos": "noun",
-          "example_en": "I like saturday.",
-          "example_ko": "나는 토요일을/를 좋아해요."
+          "example_en": "I help Dad on Saturday.",
+          "example_ko": "나는 토요일에 아빠를 도와드려요."
         },
         {
           "en": "Sunday",
           "ko": "일요일",
           "pos": "noun",
-          "example_en": "I like sunday.",
-          "example_ko": "나는 일요일을/를 좋아해요."
+          "example_en": "We visit Grandma on Sunday.",
+          "example_ko": "우리는 일요일에 할머니 댁에 가요."
         },
         {
           "en": "morning",
           "ko": "아침",
           "pos": "noun",
-          "example_en": "I like morning.",
-          "example_ko": "나는 아침을/를 좋아해요."
+          "example_en": "I eat breakfast in the morning.",
+          "example_ko": "나는 아침에 밥을 먹어요."
         },
         {
           "en": "afternoon",
           "ko": "오후",
           "pos": "noun",
-          "example_en": "I like afternoon.",
-          "example_ko": "나는 오후을/를 좋아해요."
+          "example_en": "We play outside in the afternoon.",
+          "example_ko": "우리는 오후에 밖에서 놀아요."
         },
         {
           "en": "evening",
           "ko": "저녁",
           "pos": "noun",
-          "example_en": "I like evening.",
-          "example_ko": "나는 저녁을/를 좋아해요."
+          "example_en": "I read a book in the evening.",
+          "example_ko": "나는 저녁에 책을 읽어요."
         },
         {
           "en": "night",
           "ko": "밤",
           "pos": "noun",
-          "example_en": "I like night.",
-          "example_ko": "나는 밤을/를 좋아해요."
+          "example_en": "I can see stars at night.",
+          "example_ko": "밤에는 별을 볼 수 있어요."
         },
         {
           "en": "time",
           "ko": "시간",
           "pos": "noun",
-          "example_en": "I like time.",
-          "example_ko": "나는 시간을/를 좋아해요."
+          "example_en": "Do we have time to play?",
+          "example_ko": "놀 시간이 있나요?"
         },
         {
           "en": "day",
           "ko": "하루",
           "pos": "noun",
-          "example_en": "I like day.",
-          "example_ko": "나는 하루을/를 좋아해요."
+          "example_en": "I read one book a day.",
+          "example_ko": "나는 하루에 책 한 권을 읽어요."
         },
         {
           "en": "week",
           "ko": "주",
           "pos": "noun",
-          "example_en": "I like week.",
-          "example_ko": "나는 주을/를 좋아해요."
+          "example_en": "I'll see you in a week.",
+          "example_ko": "일주일 뒤에 봐요."
         },
         {
           "en": "month",
           "ko": "달",
           "pos": "noun",
-          "example_en": "I like month.",
-          "example_ko": "나는 달을/를 좋아해요."
+          "example_en": "We go to the library once a month.",
+          "example_ko": "우리는 한 달에 한 번 도서관에 가요."
         },
         {
           "en": "year",
           "ko": "년",
           "pos": "noun",
-          "example_en": "I like year.",
-          "example_ko": "나는 년을/를 좋아해요."
+          "example_en": "We plant a tree every year.",
+          "example_ko": "우리는 해마다 나무를 한 그루 심어요."
         },
         {
           "en": "hour",
           "ko": "시간(시)",
           "pos": "noun",
-          "example_en": "I like hour.",
-          "example_ko": "나는 시간(시)을/를 좋아해요."
+          "example_en": "The movie is one hour long.",
+          "example_ko": "영화는 한 시간 동안 이어져요."
         },
         {
           "en": "minute",
           "ko": "분",
           "pos": "noun",
-          "example_en": "I like minute.",
-          "example_ko": "나는 분을/를 좋아해요."
+          "example_en": "Wait one minute, please.",
+          "example_ko": "일 분만 기다려 주세요."
         },
         {
           "en": "date",
           "ko": "날짜",
           "pos": "noun",
-          "example_en": "I like date.",
-          "example_ko": "나는 날짜을/를 좋아해요."
+          "example_en": "Write the date at the top.",
+          "example_ko": "맨 위에 날짜를 써요."
         },
         {
           "en": "birthday",
           "ko": "생일",
           "pos": "noun",
-          "example_en": "I like birthday.",
-          "example_ko": "나는 생일을/를 좋아해요."
+          "example_en": "My birthday is in May.",
+          "example_ko": "내 생일은 오월이에요."
         }
       ]
     },
@@ -2732,141 +2732,141 @@
           "en": "car",
           "ko": "자동차",
           "pos": "noun",
-          "example_en": "I like car.",
-          "example_ko": "나는 자동차을/를 좋아해요."
+          "example_en": "The car stops at the red light.",
+          "example_ko": "자동차가 빨간불에 멈춰요."
         },
         {
           "en": "bus",
           "ko": "버스",
           "pos": "noun",
-          "example_en": "I like bus.",
-          "example_ko": "나는 버스을/를 좋아해요."
+          "example_en": "I take the bus to school.",
+          "example_ko": "나는 버스를 타고 학교에 가요."
         },
         {
           "en": "bike",
           "ko": "자전거",
           "pos": "noun",
-          "example_en": "I like bike.",
-          "example_ko": "나는 자전거을/를 좋아해요."
+          "example_en": "I ride my bike in the park.",
+          "example_ko": "나는 공원에서 자전거를 타요."
         },
         {
           "en": "train",
           "ko": "기차",
           "pos": "noun",
-          "example_en": "I like train.",
-          "example_ko": "나는 기차을/를 좋아해요."
+          "example_en": "The train arrives at noon.",
+          "example_ko": "기차는 정오에 도착해요."
         },
         {
           "en": "plane",
           "ko": "비행기",
           "pos": "noun",
-          "example_en": "I like plane.",
-          "example_ko": "나는 비행기을/를 좋아해요."
+          "example_en": "We see a plane in the sky.",
+          "example_ko": "하늘에 비행기 한 대가 보여요."
         },
         {
           "en": "boat",
           "ko": "배",
           "pos": "noun",
-          "example_en": "I like boat.",
-          "example_ko": "나는 배을/를 좋아해요."
+          "example_en": "We cross the river in a small boat.",
+          "example_ko": "우리는 작은 배를 타고 강을 건너요."
         },
         {
           "en": "taxi",
           "ko": "택시",
           "pos": "noun",
-          "example_en": "I like taxi.",
-          "example_ko": "나는 택시을/를 좋아해요."
+          "example_en": "Let's take a taxi to the station.",
+          "example_ko": "택시를 타고 역으로 가요."
         },
         {
           "en": "truck",
           "ko": "트럭",
           "pos": "noun",
-          "example_en": "I like truck.",
-          "example_ko": "나는 트럭을/를 좋아해요."
+          "example_en": "A truck carries the boxes.",
+          "example_ko": "트럭이 상자들을 실어 날라요."
         },
         {
           "en": "subway",
           "ko": "지하철",
           "pos": "noun",
-          "example_en": "I like subway.",
-          "example_ko": "나는 지하철을/를 좋아해요."
+          "example_en": "We take the subway downtown.",
+          "example_ko": "우리는 지하철을 타고 시내에 가요."
         },
         {
           "en": "ship",
           "ko": "배(대형)",
           "pos": "noun",
-          "example_en": "I like ship.",
-          "example_ko": "나는 배(대형)을/를 좋아해요."
+          "example_en": "A big ship is leaving the port.",
+          "example_ko": "큰 배가 항구를 떠나고 있어요."
         },
         {
           "en": "shirt",
           "ko": "셔츠",
           "pos": "noun",
-          "example_en": "I like shirt.",
-          "example_ko": "나는 셔츠을/를 좋아해요."
+          "example_en": "I wear a white shirt to school.",
+          "example_ko": "나는 학교에 갈 때 흰 셔츠를 입어요."
         },
         {
           "en": "pants",
           "ko": "바지",
           "pos": "noun",
-          "example_en": "I like pants.",
-          "example_ko": "나는 바지을/를 좋아해요."
+          "example_en": "These pants are too long for me.",
+          "example_ko": "이 바지는 나한테 너무 길어요."
         },
         {
           "en": "shoes",
           "ko": "신발",
           "pos": "noun",
-          "example_en": "I like shoes.",
-          "example_ko": "나는 신발을/를 좋아해요."
+          "example_en": "Take off your shoes at the door.",
+          "example_ko": "문 앞에서 신발을 벗어요."
         },
         {
           "en": "hat",
           "ko": "모자",
           "pos": "noun",
-          "example_en": "I like hat.",
-          "example_ko": "나는 모자을/를 좋아해요."
+          "example_en": "I put on a hat on sunny days.",
+          "example_ko": "나는 맑은 날에 모자를 써요."
         },
         {
           "en": "coat",
           "ko": "코트",
           "pos": "noun",
-          "example_en": "I like coat.",
-          "example_ko": "나는 코트을/를 좋아해요."
+          "example_en": "Wear your coat. It's cold outside.",
+          "example_ko": "밖이 추워요. 코트를 입어요."
         },
         {
           "en": "dress",
           "ko": "원피스",
           "pos": "noun",
-          "example_en": "I like dress.",
-          "example_ko": "나는 원피스을/를 좋아해요."
+          "example_en": "She is wearing a yellow dress.",
+          "example_ko": "그 아이는 노란 원피스를 입고 있어요."
         },
         {
           "en": "socks",
           "ko": "양말",
           "pos": "noun",
-          "example_en": "I like socks.",
-          "example_ko": "나는 양말을/를 좋아해요."
+          "example_en": "I need a clean pair of socks.",
+          "example_ko": "깨끗한 양말 한 켤레가 필요해요."
         },
         {
           "en": "skirt",
           "ko": "치마",
           "pos": "noun",
-          "example_en": "I like skirt.",
-          "example_ko": "나는 치마을/를 좋아해요."
+          "example_en": "My sister has a blue skirt.",
+          "example_ko": "우리 언니에게는 파란 치마가 있어요."
         },
         {
           "en": "jacket",
           "ko": "재킷",
           "pos": "noun",
-          "example_en": "I like jacket.",
-          "example_ko": "나는 재킷을/를 좋아해요."
+          "example_en": "I left my jacket at school.",
+          "example_ko": "학교에 재킷을 두고 왔어요."
         },
         {
           "en": "uniform",
           "ko": "유니폼",
           "pos": "noun",
-          "example_en": "I like uniform.",
-          "example_ko": "나는 유니폼을/를 좋아해요."
+          "example_en": "We wear a uniform at school.",
+          "example_ko": "우리는 학교에서 교복을 입어요."
         }
       ]
     },

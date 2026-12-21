@@ -44,7 +44,7 @@ ElemAdvancedItem _lv2Hap(Random r) {
 }
 
 ElemAdvancedItem _lv2Const(Random r) {
-  final a = pick(r, const [-1, -2, -3]);
+  final a = -rnd(r, 1, 8);
   final d = 1 - a;
   final t = '{e − 1/$d}';
   final p0 = valChoice(r, '함수 f(x)가 모든 실수 x에 대하여 f(x) = eˣ ${a < 0 ? '−' : '+'} ${a.abs() == 1 ? '' : a.abs()}∫_{0}{1} f(t)dt를 만족시킬 때, ∫_{0}{1} f(x)dx의 값은?', RV(t, (e - 1) / d),
@@ -112,7 +112,7 @@ ElemAdvancedItem _lv3Hap(Random r) {
 }
 
 ElemAdvancedItem _lv3Min(Random r) {
-  final a = rnd(r, 1, 3);
+  final a = rnd(r, 1, 8);
   final t = '${a + 1} − ${kePow(1, a)}';
   final p0 = valChoice(r, '함수 F(x) = ∫_{0}{x} (t − $a)eᵗdt의 최솟값은?', RV(t, a + 1 - exp(a.toDouble())),
       [RV('${kePow(1, a)} − ${a + 1}', exp(a.toDouble()) - a - 1), RV('$a − ${kePow(1, a)}', a - exp(a.toDouble())), rvInt(0), RV('−${kePow(1, a)}', -exp(a.toDouble())), RV('${a + 2} − ${kePow(1, a)}', a + 2 - exp(a.toDouble()))],

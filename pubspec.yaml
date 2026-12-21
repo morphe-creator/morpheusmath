@@ -1,7 +1,7 @@
 name: morpheusmath
 description: "모르페우스 훈련소 - 영어·수학 학습 연산 앱"
 publish_to: 'none'
-version: 0.1.7+41
+version: 1.1.0+44
 environment:
   sdk: ^3.11.5
 
@@ -45,7 +45,10 @@ dependencies:
   permission_handler: ^11.4.0
   share_plus: ^13.1.0
   url_launcher: ^6.3.2
+  # 5층 시뮬레이션 2호 엘리아 표류기 3D(three.js) 로컬 HTML (2026-12-17)
+  webview_flutter: ^4.14.1
   package_info_plus: ^10.2.2
+  speech_to_text: 7.5.0
 
 dev_dependencies:
   fake_cloud_firestore: ^4.3.0
@@ -59,6 +62,11 @@ flutter:
   generate: true
   assets:
     - assets/math_script/
+    # 5층 제2외국어관 (일본어·한자 학습소)
+    - assets/second_language/
+    - assets/second_language/audio/jlpt/
+    # 5층 시뮬레이션 2호 엘리아 표류기 (2026-12-17)
+    - assets/sim/castaway/
     - assets/images/lounge_block_pvp/tiles/
     # 학습지 PDF 전용 글꼴(GothicA1, OFL) — 앱 화면 글꼴은 바꾸지 않음
     - assets/fonts/worksheet/
@@ -99,6 +107,7 @@ flutter:
     - assets/story/castaway/episode_01.txt
     - assets/story/castaway/episode_02_salt.txt
     - assets/images/social_sim/castaway/elia/
+    - assets/images/social_sim/castaway/intro/
     - assets/images/social_sim/castaway/beach-terrain.webp
     - assets/images/social_sim/castaway/elia-v9-portrait.webp
     - assets/images/social_sim/castaway/horong-v9-portrait.webp
@@ -300,6 +309,7 @@ flutter:
     - assets/social/eth/
     - assets/social/sac/
     - assets/social/electives_2022/
+    - assets/english_reading/
     - assets/words/elementary_words.json
     - assets/words/high_recent_mock_2025_2026.json
     - assets/words/high_recent_rich_samples.json
@@ -310,6 +320,7 @@ flutter:
     - assets/words/high3_2026_6.json
     - assets/words/korean_basic_vocabulary_grade1_3.json
     - assets/words/korean_basic_vocabulary_grade4_5.json
+    - assets/words/korean_vocabulary_usage.txt
     - assets/words/middle_able_suffix.json
     - assets/words/middle_age_suffix.json
     - assets/words/middle_al_suffix.json

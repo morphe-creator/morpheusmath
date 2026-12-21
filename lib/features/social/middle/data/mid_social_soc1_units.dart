@@ -1153,7 +1153,7 @@ const midSoc1Unit09 = MidSocialUnit(
       example: '청장년층이 많이 들어오는 도시는 가운데가 볼록한 별형, 청장년층이 빠져나간 농촌은 표주박형이 나타나요.',
       art: MidSocArt(slotId: 'ms1-09-s4', scene: MidSocScene.pyramid, stickers: [MidSocSticker('📈', 0.85, 0.2)]),
       data: MidSocData(kind: MidSocDataKind.table, title: '인구 변천 모형', header: ['단계', '출생률', '사망률', '인구 변화'], rows: [['1단계', '높음', '높음', '천천히 증가'], ['2단계', '높음', '빠르게 낮아짐', '폭발적 증가'], ['3단계', '낮아짐', '낮음', '증가 속도 둔화'], ['4단계', '낮음', '낮음', '정체']]),
-      check: MidSocCheck(ask: '의학 발달로 사망률만 빠르게 낮아지면 인구는 어떻게 될까요?', choices: ['빠르게 줄어든다', '전혀 변하지 않는다', '빠르게 늘어난다'], answer: 2, hint: '태어나는 사람은 그대로인데 돌아가시는 사람이 줄면요?'),
+      check: MidSocCheck(ask: '다른 지역과의 인구 이동이 없고, 출생률은 그대로인 상태에서 사망률이 출생률보다 크게 낮아지면 인구는 어떻게 될까요?', choices: ['빠르게 줄어든다', '전혀 변하지 않는다', '빠르게 늘어난다'], answer: 2, hint: '태어나는 사람이 돌아가시는 사람보다 많아지면, 이동이 없는 곳의 인구는 자연 증가해요.'),
     ),
     MidSocialStep(
       id: 'ms1-09-s5',

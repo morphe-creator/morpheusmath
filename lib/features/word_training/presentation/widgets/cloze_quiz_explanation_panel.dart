@@ -1,3 +1,4 @@
+import 'package:morpheusmath/templates/response/paper_tokens.dart';
 import 'dart:async';
 
 import 'package:flutter/material.dart';
@@ -6,7 +7,6 @@ import 'package:morpheusmath/core/services/word_tts_service.dart';
 import 'package:morpheusmath/features/word_training/domain/word_models.dart';
 import 'package:morpheusmath/features/word_training/presentation/widgets/syn_ant_entry_tile.dart';
 import 'package:morpheusmath/features/word_training/presentation/widgets/word_study_font_scale.dart';
-import 'package:morpheusmath/features/word_training/presentation/word_library_theme.dart';
 import 'package:morpheusmath/features/word_training/presentation/widgets/prep_adverb_contrast_card.dart';
 
 /// 주관식(cloze) 정답 제출 후 — 유의어·반의어·형태 분석 해설
@@ -64,25 +64,25 @@ class _ClozeQuizExplanationPanelState
     final metrics = widget.metrics;
     final group = widget.group;
     final sectionStyle = TextStyle(
-      color: WordLibraryPalette.rose,
+      color: PaperTokens.wrongInk,
       fontWeight: FontWeight.bold,
       fontSize: metrics.fs(12),
     );
     final itemStyle = TextStyle(
-      color: Colors.white,
+      color: PaperTokens.ink,
       fontSize: metrics.fs(13),
       height: 1.35,
     );
-    final subStyle = itemStyle.copyWith(color: Colors.white70);
+    final subStyle = itemStyle.copyWith(color: PaperTokens.inkMuted);
 
     return DecoratedBox(
       decoration: BoxDecoration(
-        color: Colors.black.withValues(alpha: 0.28),
+        color: PaperTokens.card,
         borderRadius: BorderRadius.circular(10),
         border: Border.all(
           color: widget.isCorrect
-              ? Colors.lightGreenAccent.withValues(alpha: 0.35)
-              : Colors.redAccent.withValues(alpha: 0.35),
+              ? PaperTokens.correctInk.withValues(alpha: 0.35)
+              : PaperTokens.wrongInk.withValues(alpha: 0.35),
         ),
       ),
       child: SingleChildScrollView(
@@ -94,8 +94,8 @@ class _ClozeQuizExplanationPanelState
               widget.isCorrect ? '정답' : '정답 · 정리',
               style: sectionStyle.copyWith(
                 color: widget.isCorrect
-                    ? Colors.lightGreenAccent
-                    : Colors.orangeAccent,
+                    ? PaperTokens.correctInk
+                    : PaperTokens.wrongInk,
               ),
             ),
             SizedBox(height: metrics.sp(4)),
@@ -105,8 +105,8 @@ class _ClozeQuizExplanationPanelState
                 fontWeight: FontWeight.w800,
                 fontSize: metrics.fs(15),
                 color: widget.isCorrect
-                    ? Colors.lightGreenAccent
-                    : Colors.white,
+                    ? PaperTokens.correctInk
+                    : PaperTokens.ink,
               ),
             ),
             if (_interpretationKo(group).isNotEmpty ||

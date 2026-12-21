@@ -28,7 +28,6 @@ const List<String> _cmpChoices = [
   '풀이 2만 옳다.',
   '두 풀이 모두 옳다.',
   '두 풀이 모두 옳지 않다.',
-  '두 풀이의 답은 같지만 풀이 2는 성립하지 않는 성질을 썼다.',
 ];
 
 ElemAdvancedItem _trig(ElemProblem p, String trigger) => _item(ElemProblem(

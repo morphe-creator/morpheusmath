@@ -1,6 +1,8 @@
 import 'dart:math';
 
+import 'package:flutter/foundation.dart' show kReleaseMode;
 import 'package:flutter/material.dart';
+import 'package:morpheusmath/core/constants/admin_config.dart';
 import 'package:morpheusmath/features/social/presentation/revised_classroom_result.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
@@ -21,6 +23,7 @@ import 'planet_assessment.dart';
 import 'science_assessment_menu.dart';
 import 'science1_assessment_txt.dart';
 import 'science2_assessment_json.dart';
+import 'science_material_type_screen.dart';
 import 'science1_unit_map.dart';
 import '../../presentation/science_classroom_palette.dart';
 import '../../presentation/science_math_unit_map.dart';
@@ -206,7 +209,9 @@ class _ScienceTxtClassroomState extends State<ScienceTxtClassroom> {
         MaterialPageRoute<void>(
           builder: (_) => AssessmentScreen(
             heading: title,
-            wrongNoteSubject: LearningPassSubjects.highIntegratedScience(grade).id,
+            wrongNoteSubject: LearningPassSubjects.highIntegratedScience(
+              grade,
+            ).id,
             timeLimit: Duration(minutes: 2 * selected.length),
             unit:
                 '선택 단원 ${selection.unitIds.length}개 · 하 ${selection.quota.low} / 중 ${selection.quota.middle} / 상 ${selection.quota.high}',
@@ -365,7 +370,10 @@ class _ScienceTxtClassroomState extends State<ScienceTxtClassroom> {
           showRightScale: MediaQuery.sizeOf(routeContext).width >= 620,
           finishLabel: hasRecap ? '핵심정리 보기' : '단원 목록으로 돌아가기',
           onFinish: () {
-            classroomResult(routeContext, 'science', plan.unitId, 'concept')(1, 1);
+            classroomResult(routeContext, 'science', plan.unitId, 'concept')(
+              1,
+              1,
+            );
             final navigator = Navigator.of(routeContext);
             if (hasRecap) {
               navigator.pushReplacement<void, void>(
@@ -469,10 +477,49 @@ class _ScienceTxtClassroomState extends State<ScienceTxtClassroom> {
           mode: mode,
           items: selected,
           heading: label,
-          onCompleted: classroomResult(context, 'science', plan.unitId, const ['ox', 'evidence', 'practice1', 'practice2'][index]),
+          onCompleted: classroomResult(
+            context,
+            'science',
+            plan.unitId,
+            const ['ox', 'evidence', 'practice1', 'practice2'][index],
+          ),
         ),
       ),
     );
+  }
+
+  bool get _canPreviewMaterialTypes {
+    final prefs = _legacyPrefs;
+    return !kReleaseMode &&
+        prefs != null &&
+        AdminConfig.isAdminFromPrefs(prefs);
+  }
+
+  bool _showsMaterialType(String id) =>
+      scienceMaterialTypeUnits.contains(id) &&
+      (approvedScienceMaterialTypeUnits.contains(id) ||
+          _canPreviewMaterialTypes);
+
+  Future<void> _openMaterialType(ElemLessonPlan plan) async {
+    try {
+      await _readLegacyProgress();
+      if (!mounted || !_showsMaterialType(plan.unitId)) return;
+      final data = await loadMaterialTypeLesson(
+        DefaultAssetBundle.of(context),
+        plan.unitId,
+      );
+      if (!mounted) return;
+      await Navigator.of(context).push<void>(
+        MaterialPageRoute(
+          builder: (_) => ScienceMaterialTypeScreen(lesson: data),
+        ),
+      );
+    } on Exception {
+      if (!mounted) return;
+      ScaffoldMessenger.of(
+        context,
+      ).showSnackBar(const SnackBar(content: Text('자료 유형을 열지 못했어요.')));
+    }
   }
 
   Widget _science2Map(ScienceTxtCatalog catalog, List<ElemLessonPlan> plans) {
@@ -522,6 +569,18 @@ class _ScienceTxtClassroomState extends State<ScienceTxtClassroom> {
             hasAssessment ? count : '준비 중',
             () => _openStudy(plan, () => _openScience2Stage(plan, i, label)),
             available: hasAssessment,
+          ),
+        if (_showsMaterialType(id))
+          ScienceMathMapStage(
+            'science2-map-$id-material-types',
+            scienceMaterialTypeLabel,
+            approvedScienceMaterialTypeUnits.contains(id)
+                ? '자료 읽기 · OX · 분석'
+                : '개발 검수 중',
+            () => approvedScienceMaterialTypeUnits.contains(id)
+                ? _openStudy(plan, () => _openMaterialType(plan))
+                : _openMaterialType(plan),
+            reviewDraft: !approvedScienceMaterialTypeUnits.contains(id),
           ),
         ScienceMathMapStage(
           'science-summary-open-$id',
@@ -651,11 +710,30 @@ class _ScienceTxtClassroomState extends State<ScienceTxtClassroom> {
                           plan,
                           () => _openConcept(context, catalog, plan),
                         ),
-                        openAssessment: (bank, mode) =>
-                            _openAssessmentMode(context, bank, mode, unitId: plans.where((plan) => identical(_readyAssessmentFor(plan.unitId, _banks), bank)).firstOrNull?.unitId ?? ''),
+                        openAssessment: (bank, mode) => _openAssessmentMode(
+                          context,
+                          bank,
+                          mode,
+                          unitId:
+                              plans
+                                  .where(
+                                    (plan) => identical(
+                                      _readyAssessmentFor(plan.unitId, _banks),
+                                      bank,
+                                    ),
+                                  )
+                                  .firstOrNull
+                                  ?.unitId ??
+                              '',
+                        ),
                         openAssessmentForUnit: (plan, bank, mode) => _openStudy(
                           plan,
-                          () => _openAssessmentMode(context, bank, mode, unitId: plan.unitId),
+                          () => _openAssessmentMode(
+                            context,
+                            bank,
+                            mode,
+                            unitId: plan.unitId,
+                          ),
                         ),
                         openSummary: (plan) => _openStudy(
                           plan,

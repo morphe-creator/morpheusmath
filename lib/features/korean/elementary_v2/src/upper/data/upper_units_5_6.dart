@@ -61,7 +61,7 @@ const kUpperFigurativeUnit = UpperKoUnit(
     UpperProblem(
       type: ProblemType.choice,
       stem: '"선생님 말씀은 등대이다."에서 원관념은?',
-      options: ['선생님', '선생님 말씀', '등대', '바다'],
+      options: ['선생님', '선생님 말씀', '바다의 등대', '바다'],
       answer: 1,
       explain: '말하려는 대상(원관념)은 "선생님 말씀", 빗댄 대상(보조 관념)은 "등대"예요.',
       hint: '말하려는 대상이 무엇인지 찾아요.',
@@ -69,16 +69,23 @@ const kUpperFigurativeUnit = UpperKoUnit(
     UpperProblem(
       type: ProblemType.choice,
       stem: '"선생님 말씀은 등대이다."에서 둘의 비슷한 점으로 가장 알맞은 것은?',
-      options: ['둘 다 높다', '길을 잃지 않도록 방향을 알려 준다', '둘 다 바다에 있다', '둘 다 밤에만 있다'],
+      options: ['둘 다 멀리서도 환한 불빛이 눈에 띈다', '길을 잃지 않도록 방향을 알려 준다', '둘 다 바다에 있다', '둘 다 밤에만 있다'],
       answer: 1,
       explain: '등대가 배에게 길을 알려 주듯, 선생님 말씀이 나아갈 방향을 알려 준다는 뜻이에요.',
       hint: '등대가 하는 일을 떠올려요.',
     ),
-    UpperProblem(type: ProblemType.ox, stem: '"동생은 형처럼 키가 크다."는 직유법이다.', options: ['O', 'X'], answer: 1, explain: '형과 동생은 같은 종류(사람)를 실제로 비교한 것이라 빗대어 표현한 비유가 아니에요.', hint: '다른 대상에 빗댄 것인지 살펴봐요.'),
+    UpperProblem(
+      type: ProblemType.ox,
+      stem: '"동생은 형처럼 키가 크다."는 직유법이다.',
+      options: ['O', 'X'],
+      answer: 1,
+      explain: '형과 동생은 같은 종류(사람)를 실제로 비교한 것이라 빗대어 표현한 비유가 아니에요.',
+      hint: '다른 대상에 빗댄 것인지 살펴봐요.',
+    ),
     UpperProblem(
       type: ProblemType.pick,
       stem: '사람이 아닌 것을 사람처럼 표현한 줄을 골라요.',
-      options: ['하얀 눈이 쌓였다', '나뭇가지에 눈꽃이 피었다', '바람이 문을 똑똑 두드린다', '길이 미끄럽다'],
+      options: ['밤새 내린 눈이 마당에 수북이 쌓였다', '나뭇가지에 눈꽃이 피었다', '바람이 문을 똑똑 두드린다', '길이 미끄럽다'],
       answer: 2,
       explain: '바람이 사람처럼 문을 "두드린다"고 표현했어요(의인).',
       hint: '사람이 하는 행동을 하는 사물을 찾아요.',
@@ -152,7 +159,7 @@ const kUpperTextStructureUnit = UpperKoUnit(
     UpperProblem(
       type: ProblemType.choice,
       stem: '"플라스틱 쓰레기가 늘어 바다 생물이 위험하다. 이를 줄이려면 장바구니와 개인 컵을 써야 한다."의 구조는?',
-      options: ['나열', '비교·대조', '문제와 해결', '시간 순서'],
+      options: ['특징을 나열한 글', '비교·대조', '문제와 해결', '시간 순서'],
       answer: 2,
       explain: '문제(플라스틱 쓰레기)를 제시하고 해결 방법(장바구니·개인 컵)을 내놓았어요.',
       hint: '문제와 그 해결 방법이 있는지 봐요.',
@@ -160,7 +167,7 @@ const kUpperTextStructureUnit = UpperKoUnit(
     UpperProblem(
       type: ProblemType.pick,
       stem: '원인과 결과 구조를 알려 주는 신호 말이 들어 있는 문장을 골라요.',
-      options: ['첫째, 물을 아껴 쓴다.', '여름은 덥다. 반면에 겨울은 춥다.', '비가 오지 않았다. 그 결과 저수지가 말라 버렸다.', '또한 전기도 아껴야 한다.'],
+      options: ['첫째, 물을 아껴 쓴다.', '여름에는 낮이 길고 기온이 높다. 반면에 겨울에는 낮이 짧고 기온이 낮다.', '비가 오지 않았다. 그 결과 저수지가 말라 버렸다.', '또한 전기도 아껴야 한다.'],
       answer: 2,
       explain: '"그 결과"는 원인(비가 안 옴)과 결과(저수지가 마름)를 잇는 신호 말이에요.',
       hint: '"그 결과"를 찾아요.',
@@ -186,7 +193,7 @@ const kUpperTextStructureUnit = UpperKoUnit(
       type: ProblemType.choice,
       stem: '다음 글을 가장 잘 요약한 것은?',
       passage: '숲은 우리에게 소중하다. 첫째, 나무는 공기를 맑게 한다. 둘째, 숲은 빗물을 머금어 홍수를 막는다. 셋째, 숲은 많은 동물의 보금자리가 된다.',
-      options: ['나무는 크다.', '숲은 공기를 맑게 하고, 홍수를 막으며, 동물의 보금자리가 되므로 소중하다.', '동물은 숲에 산다.', '비가 많이 온다.'],
+      options: ['숲에는 다양한 동물이 살고, 나무는 빗물을 머금어 홍수를 막는 데 도움을 준다.', '숲은 공기를 맑게 하고, 홍수를 막으며, 동물의 보금자리가 되므로 소중하다.', '동물은 숲에 산다.', '비가 많이 온다.'],
       answer: 1,
       explain: '나열된 세 가지 역할과 주제(숲은 소중하다)를 모두 담았어요.',
       hint: '주제와 핵심 내용을 함께 담은 것을 골라요.',
@@ -231,7 +238,11 @@ const kUpperInferenceUnit = UpperKoUnit(
     ConceptCard(
       kind: ConceptKind.remember,
       title: '꼭 기억해!',
-      lines: [ConceptLine('추론은 근거가 있어야 해. 근거 없이 상상만 하면 엉뚱한 해석이 돼.'), ConceptLine('"왜 그렇게 생각해?"에 대답할 수 있어야겠네요.', horong: false), ConceptLine('바로 그거야. 추론한 뒤 "이 근거로 이렇게 짐작했어."라고 말할 수 있으면 잘한 추론이야.')],
+      lines: [
+        ConceptLine('추론은 근거가 있어야 해. 근거 없이 상상만 하면 엉뚱한 해석이 돼.'),
+        ConceptLine('"왜 그렇게 생각해?"에 대답할 수 있어야겠네요.', horong: false),
+        ConceptLine('바로 그거야. 추론한 뒤 "이 근거로 이렇게 짐작했어."라고 말할 수 있으면 잘한 추론이야.'),
+      ],
       board: ['추론 = 근거 있는 짐작', '근거: 글 속 단서 + 내 배경지식', '"왜 그렇게 생각해?"에 답하기'],
     ),
   ],
@@ -253,11 +264,18 @@ const kUpperInferenceUnit = UpperKoUnit(
       explain: '창밖을 보고 우산을 꺼낸 행동에서 비가 오거나 올 것 같다는 상황을 추론할 수 있어요.',
       hint: '우산을 언제 쓰는지 떠올려요.',
     ),
-    UpperProblem(type: ProblemType.ox, stem: '추론은 글에 근거가 없어도 내가 상상하고 싶은 대로 하면 된다.', options: ['O', 'X'], answer: 1, explain: '추론은 글 속 단서와 배경지식을 근거로 한 짐작이에요.', hint: '추론의 근거를 생각해요.'),
+    UpperProblem(
+      type: ProblemType.ox,
+      stem: '추론은 글에 근거가 없어도 내가 상상하고 싶은 대로 하면 된다.',
+      options: ['O', 'X'],
+      answer: 1,
+      explain: '추론은 글 속 단서와 배경지식을 근거로 한 짐작이에요.',
+      hint: '추론의 근거를 생각해요.',
+    ),
     UpperProblem(
       type: ProblemType.pick,
       stem: '"방이 왜 이렇게 덥지?"라는 말이 "창문을 열어 달라"는 함축된 뜻으로 쓰일 수 있는 상황을 골라요.',
-      options: ['혼자 일기를 쓰는 상황', '창가에 앉은 친구를 보며 부채질하는 상황', '수영장에 있는 상황', '눈 오는 밖에서 걷는 상황'],
+      options: ['혼자 방에 앉아 날씨가 더워진 까닭을 일기에 쓰는 상황', '창가에 앉은 친구를 보며 부채질하는 상황', '수영장에 있는 상황', '눈 오는 밖에서 걷는 상황'],
       answer: 1,
       explain: '창가의 친구를 보며 부채질하는 상황이라는 문맥이 있어야 "창문을 열어 줘"라는 숨은 뜻이 전해져요.',
       hint: '누구에게, 어떤 상황에서 하는 말인지 봐요.',
@@ -353,11 +371,18 @@ const kUpperNativeIdiomUnit = UpperKoUnit(
       explain: '"손이 크다"가 씀씀이가 넉넉하다는 새 뜻으로 쓰였어요.',
       hint: '낱말 뜻을 더해서는 나오지 않는 뜻을 찾아요.',
     ),
-    UpperProblem(type: ProblemType.ox, stem: '"눈코 뜰 새 없다"는 눈과 코가 아파서 뜰 수 없다는 뜻이다.', options: ['O', 'X'], answer: 1, explain: '정신없이 매우 바쁘다는 뜻의 관용 표현이에요.', hint: '관용 표현은 굳어진 새 뜻이 있어요.'),
+    UpperProblem(
+      type: ProblemType.ox,
+      stem: '"눈코 뜰 새 없다"는 눈과 코가 아파서 뜰 수 없다는 뜻이다.',
+      options: ['O', 'X'],
+      answer: 1,
+      explain: '정신없이 매우 바쁘다는 뜻의 관용 표현이에요.',
+      hint: '관용 표현은 굳어진 새 뜻이 있어요.',
+    ),
     UpperProblem(
       type: ProblemType.choice,
       stem: '"시험을 앞두고 ( ) 공부했다." 빈칸에 가장 알맞은 관용 표현은?',
-      options: ['손이 커서', '귀가 얇아서', '눈에 불을 켜고', '발이 넓어서'],
+      options: ['두 손을 모으고', '귀가 얇아서', '눈에 불을 켜고', '발이 넓어서'],
       answer: 2,
       explain: '"눈에 불을 켜다"는 몹시 욕심을 내거나 관심을 기울인다는 뜻이라 열심히 공부하는 상황에 어울려요.',
       hint: '열심히 하는 모습을 나타내는 표현을 골라요.',
@@ -365,7 +390,7 @@ const kUpperNativeIdiomUnit = UpperKoUnit(
     UpperProblem(
       type: ProblemType.choice,
       stem: '고유어를 살려 쓰면 좋은 점으로 알맞은 것은?',
-      options: ['글이 무조건 짧아진다', '우리 생활과 정서를 섬세하게 표현할 수 있다', '외국어 공부가 된다', '맞춤법을 몰라도 된다'],
+      options: ['비슷한 뜻의 말을 언제나 한 가지 낱말로 통일할 수 있다', '우리 생활과 정서를 섬세하게 표현할 수 있다', '외국어 공부가 된다', '맞춤법을 몰라도 된다'],
       answer: 1,
       explain: '고유어에는 우리 생활과 느낌이 담겨 있어 섬세하게 표현할 수 있어요. 가랑비·이슬비·소나기처럼요.',
       hint: '비를 나타내는 여러 고유어를 떠올려요.',
@@ -459,7 +484,14 @@ const kUpperExplainWritingUnit = UpperKoUnit(
       explain: '대상 정하기 → 자료 모으기 → 내용·방법 고르기 → 쓰고 고치기 순서예요.',
       hint: '무엇을 설명할지부터 정해요.',
     ),
-    UpperProblem(type: ProblemType.ox, stem: '설명하는 글에서 어려운 낱말은 읽는 사람의 수준에 맞게 풀어 쓰는 것이 좋다.', options: ['O', 'X'], answer: 0, explain: '설명하는 글은 읽는 사람이 쉽게 이해하는 것이 목적이에요.', hint: '설명하는 글의 목적을 생각해요.'),
+    UpperProblem(
+      type: ProblemType.ox,
+      stem: '설명하는 글에서 어려운 낱말은 읽는 사람의 수준에 맞게 풀어 쓰는 것이 좋다.',
+      options: ['O', 'X'],
+      answer: 0,
+      explain: '설명하는 글은 읽는 사람이 쉽게 이해하는 것이 목적이에요.',
+      hint: '설명하는 글의 목적을 생각해요.',
+    ),
   ],
 );
 
@@ -500,7 +532,11 @@ const kUpperCharacterPlotUnit = UpperKoUnit(
     ConceptCard(
       kind: ConceptKind.remember,
       title: '꼭 기억해!',
-      lines: [ConceptLine('인물의 성격은 직접 설명될 때도 있지만 말과 행동으로 보여 줄 때가 더 많아.'), ConceptLine('극에서는 지문에 "(주먹을 불끈 쥐며)" 같은 게 단서가 되겠네요!', horong: false), ConceptLine('맞아. 인물·사건·배경을 표로 정리하면 이야기 전체가 한눈에 들어와.')],
+      lines: [
+        ConceptLine('인물의 성격은 직접 설명될 때도 있지만 말과 행동으로 보여 줄 때가 더 많아.'),
+        ConceptLine('극에서는 지문에 "(주먹을 불끈 쥐며)" 같은 게 단서가 되겠네요!', horong: false),
+        ConceptLine('맞아. 인물·사건·배경을 표로 정리하면 이야기 전체가 한눈에 들어와.'),
+      ],
       board: ['성격: 말·행동·지문에서 찾기', '사건 흐름: 발단 → 전개 → 절정 → 결말', '인물·사건·배경 표로 정리'],
     ),
   ],
@@ -509,7 +545,7 @@ const kUpperCharacterPlotUnit = UpperKoUnit(
       type: ProblemType.choice,
       stem: '다음 글의 시간적 배경은?',
       passage: '1950년대 어느 겨울, 작은 어촌 마을. 아버지는 거센 바람에도 고기잡이를 나가야 했다.',
-      options: ['작은 어촌 마을', '1950년대 어느 겨울', '아버지', '고기잡이'],
+      options: ['바닷바람이 거센 작은 어촌 마을', '1950년대 어느 겨울', '아버지', '고기잡이'],
       answer: 1,
       explain: '사건이 일어난 때인 "1950년대 어느 겨울"이 시간적 배경이에요.',
       hint: '"언제"에 해당하는 말을 찾아요.',
@@ -518,7 +554,7 @@ const kUpperCharacterPlotUnit = UpperKoUnit(
       type: ProblemType.choice,
       stem: '위 글의 공간적 배경은?',
       passage: '1950년대 어느 겨울, 작은 어촌 마을. 아버지는 거센 바람에도 고기잡이를 나가야 했다.',
-      options: ['1950년대', '겨울', '작은 어촌 마을', '거센 바람'],
+      options: ['1950년대의 어느 겨울날', '고기잡이를 나가야 했던 사정', '작은 어촌 마을', '거센 바람'],
       answer: 2,
       explain: '사건이 일어나는 곳인 "작은 어촌 마을"이 공간적 배경이에요.',
       hint: '"어디서"에 해당하는 말을 찾아요.',
@@ -531,11 +567,18 @@ const kUpperCharacterPlotUnit = UpperKoUnit(
       explain: '괄호 안에서 인물의 행동과 표정을 알려 주는 부분이 지문이에요. "때: 여름 오후"는 해설이에요.',
       hint: '인물의 행동을 안내하는 부분을 찾아요.',
     ),
-    UpperProblem(type: ProblemType.ox, stem: '배경은 사건이 일어나는 장소만을 뜻한다.', options: ['O', 'X'], answer: 1, explain: '배경에는 공간적 배경(어디서)과 시간적 배경(언제)이 모두 들어가요.', hint: '"언제"도 배경일까요?'),
+    UpperProblem(
+      type: ProblemType.ox,
+      stem: '배경은 사건이 일어나는 장소만을 뜻한다.',
+      options: ['O', 'X'],
+      answer: 1,
+      explain: '배경에는 공간적 배경(어디서)과 시간적 배경(언제)이 모두 들어가요.',
+      hint: '"언제"도 배경일까요?',
+    ),
     UpperProblem(
       type: ProblemType.choice,
       stem: '"눈보라가 몰아치는 산속" 배경에서 일어나기에 가장 알맞은 사건은?',
-      options: ['해수욕을 즐긴다', '길을 잃고 오두막을 찾아 헤맨다', '벚꽃 구경을 한다', '모래성을 쌓는다'],
+      options: ['눈길을 걸어 해안으로 내려가 파도 소리를 듣는다', '길을 잃고 오두막을 찾아 헤맨다', '벚꽃 구경을 한다', '모래성을 쌓는다'],
       answer: 1,
       explain: '눈보라 치는 산속이라는 배경이 길을 잃는 사건이 일어나는 조건이 돼요.',
       hint: '배경이 사건에 주는 영향을 생각해요.',
@@ -543,7 +586,7 @@ const kUpperCharacterPlotUnit = UpperKoUnit(
     UpperProblem(
       type: ProblemType.choice,
       stem: '"민재는 친구가 떨어뜨린 지갑을 주워 주인을 찾을 때까지 운동장에서 기다렸다."에서 알 수 있는 민재의 성격은?',
-      options: ['욕심이 많다', '정직하고 책임감이 있다', '게으르다', '겁이 많다'],
+      options: ['물건을 주워도 자기만 챙기려는 욕심이 많다', '정직하고 책임감이 있다', '게으르다', '겁이 많다'],
       answer: 1,
       explain: '지갑을 주인에게 돌려주려고 기다린 행동에서 정직하고 책임감 있는 성격을 알 수 있어요.',
       hint: '행동에서 성격을 찾아요.',
@@ -600,7 +643,7 @@ const kUpperEvaluateClaimUnit = UpperKoUnit(
     UpperProblem(
       type: ProblemType.choice,
       stem: '"교실에 공기 청정기를 설치해야 합니다."를 뒷받침하는 근거로 가장 알맞은 것은?',
-      options: ['저는 공기 청정기 색깔이 좋습니다.', '우리 반 미세 먼지 측정값이 "나쁨" 기준을 일주일에 세 번 넘었습니다.', '친구들이 그러자고 했습니다.', '공기 청정기는 비쌉니다.'],
+      options: ['사물함 앞의 먼지는 주마다 닦아 내지만, 창밖 먼지가 얼마나 많은지는 아직 확인하지 못했습니다.', '우리 반 미세 먼지 측정값이 "나쁨" 기준을 일주일에 세 번 넘었습니다.', '친구들이 그러자고 했습니다.', '공기 청정기는 비쌉니다.'],
       answer: 1,
       explain: '측정값이라는 확인할 수 있는 자료라서 믿을 만한 근거예요.',
       hint: '확인할 수 있는 사실이나 자료를 골라요.',
@@ -641,7 +684,7 @@ const kUpperEvaluateClaimUnit = UpperKoUnit(
     UpperProblem(
       type: ProblemType.choice,
       stem: '"하루에 30분 이상 운동해야 한다."의 근거로 가장 타당한 것은?',
-      options: ['운동복이 예쁘다.', '보건 관련 기관 자료에 따르면 규칙적인 운동이 심장 건강에 도움이 된다.', '내 친구는 운동을 싫어한다.', '운동장은 넓다.'],
+      options: ['한 동영상에서 운동복 입은 사람이 기분이 좋다고 말했다. 영상에는 운동 시간이나 건강에 대한 자료는 없었다.', '보건 관련 기관 자료에 따르면 규칙적인 운동이 심장 건강에 도움이 된다.', '내 친구는 운동을 싫어한다.', '운동장은 넓다.'],
       answer: 1,
       explain: '전문 기관 자료로 운동의 효과를 보여 주어 주장과 관련 있고 믿을 만해요.',
       hint: '전문 자료가 들어 있는 근거를 찾아요.',
@@ -686,7 +729,11 @@ const kUpperCoopDiscussUnit = UpperKoUnit(
     ConceptCard(
       kind: ConceptKind.remember,
       title: '꼭 기억해!',
-      lines: [ConceptLine('조정은 "누가 이겼나"가 아니라 "모두에게 가장 좋은 방안이 무엇인가"를 찾는 거야.'), ConceptLine('소수 의견도 들어 볼 만한 게 있을 수 있죠?', horong: false), ConceptLine('물론! 소수 의견에서 좋은 해결책이 나오기도 해. 끝까지 존중하며 듣자.')],
+      lines: [
+        ConceptLine('조정은 "누가 이겼나"가 아니라 "모두에게 가장 좋은 방안이 무엇인가"를 찾는 거야.'),
+        ConceptLine('소수 의견도 들어 볼 만한 게 있을 수 있죠?', horong: false),
+        ConceptLine('물론! 소수 의견에서 좋은 해결책이 나오기도 해. 끝까지 존중하며 듣자.'),
+      ],
       board: ['목표: 모두에게 가장 좋은 방안', '소수 의견도 존중', '합의한 결과에 함께 책임지기'],
     ),
   ],
@@ -702,12 +749,19 @@ const kUpperCoopDiscussUnit = UpperKoUnit(
     UpperProblem(
       type: ProblemType.choice,
       stem: '의견을 조정한 예로 가장 알맞은 것은?',
-      options: ['과학관을 원하는 친구 의견을 무시한다', '"오전엔 과학관, 오후엔 근처 공원"처럼 두 의견의 장점을 합친다', '아무 데도 가지 않는다', '선생님께 다 맡긴다'],
+      options: ['오전과 오후 모두 공원에서 활동하고 과학관을 원하는 모둠의 의견은 따로 모아 둔다', '"오전엔 과학관, 오후엔 근처 공원"처럼 두 의견의 장점을 합친다', '아무 데도 가지 않는다', '선생님께 다 맡긴다'],
       answer: 1,
       explain: '두 의견의 장점을 살려 새 방안을 만든 것이 조정이에요.',
       hint: '장점을 합친 방안을 찾아요.',
     ),
-    UpperProblem(type: ProblemType.ox, stem: '협력적인 토의에서는 내 의견의 단점도 인정할 수 있어야 한다.', options: ['O', 'X'], answer: 0, explain: '내 의견의 단점을 인정하고 보완해야 더 나은 방안으로 합의할 수 있어요.', hint: '고집하면 어떻게 될까요?'),
+    UpperProblem(
+      type: ProblemType.ox,
+      stem: '협력적인 토의에서는 내 의견의 단점도 인정할 수 있어야 한다.',
+      options: ['O', 'X'],
+      answer: 0,
+      explain: '내 의견의 단점을 인정하고 보완해야 더 나은 방안으로 합의할 수 있어요.',
+      hint: '고집하면 어떻게 될까요?',
+    ),
     UpperProblem(
       type: ProblemType.pick,
       stem: '협력적인 토의 태도가 아닌 말을 골라요.',
@@ -783,8 +837,22 @@ const kUpperSentencePartsUnit = UpperKoUnit(
     ),
   ],
   problems: [
-    UpperProblem(type: ProblemType.choice, stem: '"민지가 편지를 썼다."에서 목적어는?', options: ['민지가', '편지를', '썼다', '없다'], answer: 1, explain: '"무엇을"에 해당하는 "편지를"이 목적어예요.', hint: '"무엇을"에 해당하는 말을 찾아요.'),
-    UpperProblem(type: ProblemType.choice, stem: '"하늘이 매우 맑다."에서 서술어는?', options: ['하늘이', '매우', '맑다', '하늘'], answer: 2, explain: '주어(하늘이)의 상태를 풀이하는 "맑다"가 서술어예요.', hint: '주어가 어떠한지 풀이하는 말이에요.'),
+    UpperProblem(
+      type: ProblemType.choice,
+      stem: '"민지가 편지를 썼다."에서 목적어는?',
+      options: ['민지가', '편지를', '썼다', '없다'],
+      answer: 1,
+      explain: '"무엇을"에 해당하는 "편지를"이 목적어예요.',
+      hint: '"무엇을"에 해당하는 말을 찾아요.',
+    ),
+    UpperProblem(
+      type: ProblemType.choice,
+      stem: '"하늘이 매우 맑다."에서 서술어는?',
+      options: ['하늘이', '매우', '맑다', '하늘'],
+      answer: 2,
+      explain: '주어(하늘이)의 상태를 풀이하는 "맑다"가 서술어예요.',
+      hint: '주어가 어떠한지 풀이하는 말이에요.',
+    ),
     UpperProblem(
       type: ProblemType.pick,
       stem: '호응이 올바른 문장을 골라요.',
@@ -801,7 +869,14 @@ const kUpperSentencePartsUnit = UpperKoUnit(
       explain: '"왜냐하면"은 "~때문이다"와 호응해요.',
       hint: '"왜냐하면"의 짝꿍 말을 떠올려요.',
     ),
-    UpperProblem(type: ProblemType.ox, stem: '"나는 절대로 포기하지 않겠다."는 호응이 올바른 문장이다.', options: ['O', 'X'], answer: 0, explain: '"절대로"가 부정 표현 "않겠다"와 알맞게 호응해요.', hint: '"절대로"의 짝을 확인해요.'),
+    UpperProblem(
+      type: ProblemType.ox,
+      stem: '"나는 절대로 포기하지 않겠다."는 호응이 올바른 문장이다.',
+      options: ['O', 'X'],
+      answer: 0,
+      explain: '"절대로"가 부정 표현 "않겠다"와 알맞게 호응해요.',
+      hint: '"절대로"의 짝을 확인해요.',
+    ),
     UpperProblem(
       type: ProblemType.choice,
       stem: '[심화] "동생이 빨간 사과를 맛있게 먹었다."에서 서술어 "먹었다"를 꾸며 주는 부사어는? (중학교에서 자세히 배워요)',
@@ -851,7 +926,11 @@ const kUpperExperienceEssayUnit = UpperKoUnit(
     ConceptCard(
       kind: ConceptKind.remember,
       title: '꼭 기억해!',
-      lines: [ConceptLine('모든 일을 다 쓰지 말고 가장 인상 깊었던 것을 중심으로 골라 써.'), ConceptLine('제목도 감상이 드러나게 지으면 좋겠어요.', horong: false), ConceptLine('좋아! "박물관 견학"보다 "천 년을 견딘 푸른빛"처럼 지으면 읽고 싶어지지.')],
+      lines: [
+        ConceptLine('모든 일을 다 쓰지 말고 가장 인상 깊었던 것을 중심으로 골라 써.'),
+        ConceptLine('제목도 감상이 드러나게 지으면 좋겠어요.', horong: false),
+        ConceptLine('좋아! "박물관 견학"보다 "천 년을 견딘 푸른빛"처럼 지으면 읽고 싶어지지.'),
+      ],
       board: ['인상 깊은 장면 중심으로', '감상이 드러나는 제목', '끝에 체험으로 달라진 생각 정리'],
     ),
   ],
@@ -859,7 +938,7 @@ const kUpperExperienceEssayUnit = UpperKoUnit(
     UpperProblem(
       type: ProblemType.pick,
       stem: '감상이 드러난 문장을 골라요.',
-      options: ['오전 10시에 박물관에 도착했다.', '전시실에는 고려청자가 있었다.', '은은한 푸른빛을 보니 마음이 차분해지고 옛사람의 솜씨가 놀라웠다.', '점심으로 김밥을 먹었다.'],
+      options: ['오전 열 시에 박물관에 도착해 첫 번째 전시실에서 고려청자와 여러 시대의 그릇을 관람했다.', '전시실에는 고려청자가 있었다.', '은은한 푸른빛을 보니 마음이 차분해지고 옛사람의 솜씨가 놀라웠다.', '점심으로 김밥을 먹었다.'],
       answer: 2,
       explain: '푸른빛을 보고 든 느낌(차분함)과 생각(솜씨가 놀라움)이 드러났어요.',
       hint: '생각이나 느낌이 담긴 문장을 찾아요.',
@@ -874,17 +953,24 @@ const kUpperExperienceEssayUnit = UpperKoUnit(
     ),
     UpperProblem(
       type: ProblemType.choice,
-      stem: '"수목원에 갔다"에 견문을 덧붙인 것은?',
-      options: ['수목원에 가서 행복했다.', '수목원에는 500년 된 은행나무가 있었고, 해설사님께서 나무가 전쟁도 견뎌 냈다고 알려 주셨다.', '다시 가고 싶다.', '너무 좋았다.'],
+      stem: '수목원에 다녀왔어요. 직접 보고 들은 사실을 기록한 문장은?',
+      options: ['은행나무를 보니 오래전 이야기가 떠올라 마음이 따뜻했다.', '안내판에서 은행나무의 나이가 500년이라고 읽었다.', '다음에는 단풍이 가장 고운 날에 온 가족과 함께 오고 싶다.', '나도 저 은행나무처럼 씩씩하게 자라야겠다고 다짐했다.'],
       answer: 1,
-      explain: '보고 들은 사실(은행나무, 해설사님 설명)이 견문이에요.',
-      hint: '보고 들은 것을 찾아요.',
+      explain: '안내판에서 직접 읽은 정보는 견문이에요. 느낌, 바람, 다짐과 구별해요.',
+      hint: '직접 보거나 들은 사실만 골라요.',
     ),
-    UpperProblem(type: ProblemType.ox, stem: '감상문에는 다녀온 곳에서 한 일을 빠짐없이 모두 써야 한다.', options: ['O', 'X'], answer: 1, explain: '인상 깊었던 일을 중심으로 골라 써야 감상이 잘 드러나요.', hint: '모든 일을 다 쓰면 어떻게 될까요?'),
+    UpperProblem(
+      type: ProblemType.ox,
+      stem: '감상문에는 다녀온 곳에서 한 일을 빠짐없이 모두 써야 한다.',
+      options: ['O', 'X'],
+      answer: 1,
+      explain: '인상 깊었던 일을 중심으로 골라 써야 감상이 잘 드러나요.',
+      hint: '모든 일을 다 쓰면 어떻게 될까요?',
+    ),
     UpperProblem(
       type: ProblemType.choice,
       stem: '감상이 잘 드러나는 제목은?',
-      options: ['체험 학습', '현장 학습 다녀온 날', '바다가 들려준 파도의 노래', '토요일'],
+      options: ['토요일에 다녀온 바닷가 체험 학습 기록', '현장 학습 다녀온 날', '바다가 들려준 파도의 노래', '토요일'],
       answer: 2,
       explain: '비유를 써서 체험에서 받은 느낌이 드러나 읽고 싶어지는 제목이에요.',
       hint: '느낌이 담긴 제목을 골라요.',
@@ -938,7 +1024,11 @@ const kUpperInfoSearchUnit = UpperKoUnit(
     ConceptCard(
       kind: ConceptKind.remember,
       title: '꼭 기억해!',
-      lines: [ConceptLine('검색 결과 맨 위가 늘 가장 좋은 자료는 아니야. 광고가 위에 오기도 하거든.'), ConceptLine('출처랑 날짜 확인은 4학년 때 배웠어요!', horong: false), ConceptLine('훌륭해. 그 습관에 검색 기술을 더하면 원하는 자료를 빠르고 정확하게 찾을 수 있어.')],
+      lines: [
+        ConceptLine('검색 결과 맨 위가 늘 가장 좋은 자료는 아니야. 광고가 위에 오기도 하거든.'),
+        ConceptLine('출처랑 날짜 확인은 4학년 때 배웠어요!', horong: false),
+        ConceptLine('훌륭해. 그 습관에 검색 기술을 더하면 원하는 자료를 빠르고 정확하게 찾을 수 있어.'),
+      ],
       board: ['맨 위 결과 = 광고일 수 있음', '출처·날짜 확인 습관 유지', '찾은 자료는 출처와 함께 저장'],
     ),
   ],
@@ -946,7 +1036,7 @@ const kUpperInfoSearchUnit = UpperKoUnit(
     UpperProblem(
       type: ProblemType.choice,
       stem: '우리 지역의 지난주 축제 소식을 찾으려고 할 때 가장 알맞은 방법은?',
-      options: ['이미지 검색만 한다', '뉴스 검색에서 기간을 "지난 1주"로 설정한다', '아무 검색어 없이 첫 화면을 본다', '5년 전 자료를 찾는다'],
+      options: ['지역 축제를 이미지로 검색하고 사진이 올라온 날짜는 확인하지 않는다', '뉴스 검색에서 기간을 "지난 1주"로 설정한다', '아무 검색어 없이 첫 화면을 본다', '5년 전 자료를 찾는다'],
       answer: 1,
       explain: '소식은 뉴스 매체로, 최근 자료는 기간 설정으로 찾으면 목적에 맞아요.',
       hint: '매체 종류와 기간을 함께 생각해요.',
@@ -959,7 +1049,14 @@ const kUpperInfoSearchUnit = UpperKoUnit(
       explain: '위치는 지도 자료로 보여 주는 것이 가장 정확하고 알기 쉬워요.',
       hint: '위치를 나타내기 좋은 매체예요.',
     ),
-    UpperProblem(type: ProblemType.ox, stem: '검색 결과에서 가장 위에 나온 자료가 언제나 가장 믿을 만하다.', options: ['O', 'X'], answer: 1, explain: '맨 위에 광고가 올 수도 있으니 출처와 날짜를 확인해야 해요.', hint: '광고가 어디에 나오는지 생각해요.'),
+    UpperProblem(
+      type: ProblemType.ox,
+      stem: '검색 결과에서 가장 위에 나온 자료가 언제나 가장 믿을 만하다.',
+      options: ['O', 'X'],
+      answer: 1,
+      explain: '맨 위에 광고가 올 수도 있으니 출처와 날짜를 확인해야 해요.',
+      hint: '광고가 어디에 나오는지 생각해요.',
+    ),
     UpperProblem(
       type: ProblemType.order,
       stem: '검색 도구로 자료를 찾는 순서대로 늘어놓아요.',
@@ -1045,7 +1142,7 @@ const kUpperAuthorIntentUnit = UpperKoUnit(
     UpperProblem(
       type: ProblemType.choice,
       stem: '욕심부리던 인물이 모든 것을 잃고 나서 이웃과 나누는 삶을 배우는 이야기의 작가 의도로 알맞은 것은?',
-      options: ['욕심을 부리면 부자가 된다', '나누는 삶의 소중함을 전하고 싶었다', '이웃은 필요 없다', '돈을 모으는 법을 알려 주려 했다'],
+      options: ['열심히 모은 돈을 아무에게도 나누지 않아야 부자가 된다는 뜻이다', '나누는 삶의 소중함을 전하고 싶었다', '이웃은 필요 없다', '돈을 모으는 법을 알려 주려 했다'],
       answer: 1,
       explain: '인물이 욕심 → 나눔으로 변하는 모습에서 나눔의 소중함을 전하려는 의도를 짐작할 수 있어요.',
       hint: '인물이 어떻게 변했는지 봐요.',
@@ -1061,7 +1158,7 @@ const kUpperAuthorIntentUnit = UpperKoUnit(
     UpperProblem(
       type: ProblemType.pick,
       stem: '작가의 창작 계기를 알려 주는 문장을 골라요.',
-      options: ['이 책은 2020년에 나왔다.', '작가는 어린 시절 바닷가 마을에서 자랐다.', '작가는 사라져 가는 바닷가 마을의 모습을 아이들에게 남기고 싶어 이 이야기를 썼다고 밝혔다.', '이 책의 표지는 파란색이다.'],
+      options: ['이 책은 2020년에 나왔다.', '작가는 어린 시절 바닷가 마을에서 자랐다.', '사라지는 바닷가 마을을 기억하게 하려고 이 이야기를 썼다.', '이 책의 표지는 파란색이다.'],
       answer: 2,
       explain: '작가가 이 작품을 쓴 까닭(창작 계기)이 직접 드러나 있어요.',
       hint: '"왜 썼는지"가 드러난 문장을 찾아요.',
@@ -1069,7 +1166,7 @@ const kUpperAuthorIntentUnit = UpperKoUnit(
     UpperProblem(
       type: ProblemType.choice,
       stem: '제목이 「끝나지 않은 숙제」인 이야기에서 주인공이 할아버지께 받은 숙제가 "날마다 한 사람에게 친절하기"였다면, 제목에 담긴 의도로 가장 알맞은 것은?',
-      options: ['숙제는 귀찮다', '친절은 평생 이어 가야 할 일이라는 생각', '숙제는 빨리 끝내야 한다', '할아버지는 엄하다'],
+      options: ['어른이 정한 규칙은 숙제를 제출할 때까지만 지키면 된다는 생각', '친절은 평생 이어 가야 할 일이라는 생각', '숙제는 빨리 끝내야 한다', '할아버지는 엄하다'],
       answer: 1,
       explain: '"끝나지 않은"과 숙제 내용(친절하기)을 연결하면, 친절은 끝없이 이어 가야 한다는 의도를 짐작할 수 있어요.',
       hint: '제목과 숙제 내용을 함께 생각해요.',
@@ -1142,7 +1239,7 @@ const kUpperEvaluateTextUnit = UpperKoUnit(
     UpperProblem(
       type: ProblemType.choice,
       stem: '"학교 앞 도로의 속도를 낮춰야 한다."의 근거로 타당한 것은?',
-      options: ['나는 자동차를 싫어한다.', '지난해 학교 앞에서 일어난 교통사고가 경찰 자료에 따르면 12건이었다.', '도로는 넓다.', '어른들은 바쁘다.'],
+      options: ['지난해 경찰 자료에는 우리 시 전체의 자동차 등록 대수가 늘었다고 나오지만 학교 앞 사고 건수는 나와 있지 않다.', '지난해 학교 앞에서 일어난 교통사고가 경찰 자료에 따르면 12건이었다.', '도로는 넓다.', '어른들은 바쁘다.'],
       answer: 1,
       explain: '믿을 만한 기관의 자료이고 주장과 직접 관련 있어 타당한 근거예요.',
       hint: '주장과 관련 있고 확인할 수 있는 근거를 골라요.',
@@ -1158,7 +1255,7 @@ const kUpperEvaluateTextUnit = UpperKoUnit(
     UpperProblem(
       type: ProblemType.choice,
       stem: '"스마트폰은 반드시 모든 학생에게 해롭다."를 적절하게 고친 것은?',
-      options: ['스마트폰은 무조건 나쁘다.', '스마트폰을 지나치게 사용하면 학생 건강에 해로울 수 있다.', '스마트폰 쓰는 학생은 한심하다.', '스마트폰은 아마 좀 나쁠지도.'],
+      options: ['스마트폰을 쓰는 학생이라면 사용 시간에 상관없이 반드시 건강에 문제가 생긴다.', '스마트폰을 지나치게 사용하면 학생 건강에 해로울 수 있다.', '스마트폰 쓰는 학생은 한심하다.', '스마트폰은 아마 좀 나쁠지도.'],
       answer: 1,
       explain: '단정적인 "반드시 모든"을 빼고 조건(지나치게 사용하면)을 밝혀 정확하고 공정해졌어요.',
       hint: '단정적인 말을 고친 것을 찾아요.',
@@ -1266,7 +1363,7 @@ const kUpperArgumentWritingUnit = UpperKoUnit(
     UpperProblem(
       type: ProblemType.choice,
       stem: '결론에 들어갈 내용으로 가장 알맞은 것은?',
-      options: ['새로운 근거를 길게 덧붙인다', '주장을 다시 강조하고 함께 실천하자고 마무리한다', '주장과 반대되는 말을 한다', '처음 문장을 그대로 베낀다'],
+      options: ['앞에서 말하지 않은 근거를 결론에서 처음 꺼내 길게 설명한다', '주장을 다시 강조하고 함께 실천하자고 마무리한다', '주장과 반대되는 말을 한다', '처음 문장을 그대로 베낀다'],
       answer: 1,
       explain: '결론은 주장을 강조하고 실천을 권하며 마무리하는 부분이에요.',
       hint: '글을 마무리하는 부분이에요.',
@@ -1274,7 +1371,7 @@ const kUpperArgumentWritingUnit = UpperKoUnit(
     UpperProblem(
       type: ProblemType.choice,
       stem: '[심화] 주장하는 글에서 "물론 화분을 관리하기 어렵다는 의견도 있다. 그러나 당번을 정하면 해결할 수 있다."처럼 쓰는 까닭은? (중학교에서 자세히 배워요)',
-      options: ['글을 길게 하려고', '예상되는 반대 의견에 미리 답해 주장을 더 단단하게 하려고', '주장을 바꾸려고', '반대 의견이 맞다고 인정하려고'],
+      options: ['예상되는 반대 의견을 여러 가지 나열하되 본래 주장과 어떤 관계인지 판단하지 않으려고', '예상되는 반대 의견에 미리 답해 주장을 더 단단하게 하려고', '주장을 바꾸려고', '반대 의견이 맞다고 인정하려고'],
       answer: 1,
       explain: '예상 반론을 제시하고 반박하면 설득력이 커져요. 반론 고려하기는 중학교에서 본격적으로 다루는 심화 내용이에요.',
       hint: '반대 의견을 어떻게 다루었는지 봐요.',
@@ -1332,7 +1429,7 @@ const kUpperDebateUnit = UpperKoUnit(
     UpperProblem(
       type: ProblemType.choice,
       stem: '토론의 논제로 가장 알맞은 것은?',
-      options: ['우리 반 친구들의 이름', '초등학교에 교복을 도입해야 한다.', '어제 날씨는 맑았다.', '무지개는 일곱 빛깔이다.'],
+      options: ['우리 반 학생이 초등학교에 입학한 뒤 만난 친구들의 이름은 무엇인가?', '초등학교에 교복을 도입해야 한다.', '어제 날씨는 맑았다.', '무지개는 일곱 빛깔이다.'],
       answer: 1,
       explain: '찬성과 반대로 의견이 나뉠 수 있는 "~해야 한다" 꼴의 주제가 논제로 알맞아요.',
       hint: '찬반으로 나뉠 수 있는 주제를 골라요.',
@@ -1349,7 +1446,7 @@ const kUpperDebateUnit = UpperKoUnit(
     UpperProblem(
       type: ProblemType.pick,
       stem: '토론 규칙을 지킨 반론을 골라요.',
-      options: ['너는 맨날 틀린 말만 해!', '상대편 말은 들을 가치도 없습니다.', '상대편은 교복이 비싸다고 했지만, 교육청 자료를 보면 지원금으로 부담을 줄일 수 있습니다.', '(상대가 말하는 중에) 아니거든요!'],
+      options: ['너는 맨날 틀린 말만 해!', '상대편도 교복 지원금이 있다고 했지만, 저는 그 의견은 더 들어 보거나 자료를 살필 가치가 전혀 없다고 생각합니다.', '상대편은 교복이 비싸다고 했지만, 교육청 자료를 보면 지원금으로 부담을 줄일 수 있습니다.', '(상대가 말하는 중에) 아니거든요!'],
       answer: 2,
       explain: '상대 주장을 정리한 뒤 자료를 근거로 반박해 규칙을 지켰어요.',
       hint: '사람이 아니라 근거를 반박한 말을 찾아요.',
@@ -1365,7 +1462,7 @@ const kUpperDebateUnit = UpperKoUnit(
     UpperProblem(
       type: ProblemType.choice,
       stem: '판정단이 판정할 때 가장 중요한 기준은?',
-      options: ['누가 더 큰 목소리로 말했나', '어느 편의 근거가 더 타당하고 규칙을 잘 지켰나', '누가 더 오래 말했나', '누가 내 친구인가'],
+      options: ['어느 편이 토론 내내 더 큰 목소리로 말하며 자신감 있는 태도를 보였는가', '어느 편의 근거가 더 타당하고 규칙을 잘 지켰나', '누가 더 오래 말했나', '누가 내 친구인가'],
       answer: 1,
       explain: '토론은 근거의 타당성과 규칙 준수를 기준으로 판정해요.',
       hint: '토론에서 중요한 것은 무엇이었나요?',
@@ -1373,7 +1470,7 @@ const kUpperDebateUnit = UpperKoUnit(
     UpperProblem(
       type: ProblemType.choice,
       stem: '반대편 근거에 대한 바른 태도는?',
-      options: ['듣지 않고 내 차례만 기다린다', '잘 듣고 메모해 반론을 준비하며, 배울 점도 찾는다', '비웃는다', '말을 끊고 반박한다'],
+      options: ['내가 준비한 주장이 더 중요하므로 상대편이 말할 때는 듣지 않고 내 발언 순서와 문장만 점검한다', '잘 듣고 메모해 반론을 준비하며, 배울 점도 찾는다', '비웃는다', '말을 끊고 반박한다'],
       answer: 1,
       explain: '상대 근거를 잘 들어야 정확히 반론할 수 있고, 문제를 깊이 이해할 수 있어요.',
       hint: '잘 들어야 반론도 할 수 있어요.',
@@ -1451,7 +1548,14 @@ const kUpperTenseUnit = UpperKoUnit(
       explain: '하늘을 보고 비가 올 것이라고 짐작하는 추측의 뜻이에요.',
       hint: '하늘을 보고 무엇을 하는 중일까요?',
     ),
-    UpperProblem(type: ProblemType.choice, stem: '"내가 어제 ( ) 책은 정말 재미있었다." 빈칸에 알맞은 말은?', options: ['읽는', '읽을', '읽은', '읽겠는'], answer: 2, explain: '어제 읽었으므로 과거를 나타내는 "읽은"이 알맞아요.', hint: '어제 일이에요.'),
+    UpperProblem(
+      type: ProblemType.choice,
+      stem: '"내가 어제 ( ) 책은 정말 재미있었다." 빈칸에 알맞은 말은?',
+      options: ['읽는', '읽을', '읽은', '읽겠는'],
+      answer: 2,
+      explain: '어제 읽었으므로 과거를 나타내는 "읽은"이 알맞아요.',
+      hint: '어제 일이에요.',
+    ),
     UpperProblem(
       type: ProblemType.ox,
       stem: '"나는 이번 대회에서 꼭 우승하겠다."의 "-겠-"은 말하는 사람의 의지를 나타낸다.',
@@ -1529,7 +1633,7 @@ const kUpperNewsTrustUnit = UpperKoUnit(
     UpperProblem(
       type: ProblemType.pick,
       stem: '가장 의심해 봐야 할 뉴스 제목을 골라요.',
-      options: ['기상청, 내일 전국에 비 예보', '시청, 다음 달부터 도서관 운영 시간 연장', '[충격] 이것 하나면 일주일 만에 키 20cm 쑥쑥!', '교육청, 겨울 방학 일정 발표'],
+      options: ['기상청, 내일 전국에 비 예보', '시청, 다음 달부터 도서관 운영 시간 연장', '[충격] 이것 하나면 일주일 만에 키 20cm 쑥쑥!', '교육청, 겨울 방학 일정과 학교별 돌봄 교실 이용 방법 발표'],
       answer: 2,
       explain: '근거 없이 과장되고 자극적인 제목이라 사실인지 꼭 확인해야 해요.',
       hint: '과장되고 자극적인 제목을 찾아요.',
@@ -1554,7 +1658,7 @@ const kUpperNewsTrustUnit = UpperKoUnit(
     UpperProblem(
       type: ProblemType.choice,
       stem: '자신의 매체 이용 양상을 성찰하는 방법으로 가장 알맞은 것은?',
-      options: ['일주일 동안 매체 이용 시간과 내용을 기록해 돌아본다', '영상을 더 많이 본다', '아무 생각 없이 본다', '부모님께 숨긴다'],
+      options: ['일주일 동안 매체 이용 시간과 내용을 기록해 돌아본다', '이용 시간을 미리 정한 뒤 지키지 못해도 실제로 얼마나 봤는지 돌아보지 않는다', '아무 생각 없이 본다', '부모님께 숨긴다'],
       answer: 0,
       explain: '기록하면 내 매체 이용 습관을 객관적으로 돌아보고 계획을 세울 수 있어요.',
       hint: '스스로 돌아보는 방법을 골라요.',
@@ -1562,7 +1666,7 @@ const kUpperNewsTrustUnit = UpperKoUnit(
     UpperProblem(
       type: ProblemType.choice,
       stem: '제목이 "과학자들, 초콜릿이 공부에 최고라고 밝혀"인데 본문에는 "일부 연구에서 적당량의 카카오가 기분에 영향을 줄 수 있다"고만 쓰여 있어요. 알맞은 판단은?',
-      options: ['초콜릿을 많이 먹어야 한다', '제목이 본문보다 과장되었으므로 그대로 믿지 않는다', '본문은 안 읽어도 된다', '과학자는 모두 틀렸다'],
+      options: ['본문에서 적당량이 기분에 줄 수 있는 영향을 말했으므로 많이 먹으면 공부에 좋다고 결론을 내린다', '제목이 본문보다 과장되었으므로 그대로 믿지 않는다', '본문은 안 읽어도 된다', '과학자는 모두 틀렸다'],
       answer: 1,
       explain: '제목이 본문 내용을 부풀렸어요. 제목과 본문을 비교해 판단해야 해요.',
       hint: '제목과 본문이 같은 말을 하나요?',
@@ -1628,12 +1732,19 @@ const kUpperInterviewUnit = UpperKoUnit(
     UpperProblem(
       type: ProblemType.choice,
       stem: '소방관을 면담할 때 가장 좋은 질문은?',
-      options: ['소방관이세요?', '불은 뜨겁나요?', '불을 끌 때 가장 기억에 남는 순간과 그때 어떤 마음이 드셨나요?', '오늘 점심 뭐 드셨어요?'],
+      options: ['소방관으로 근무한 적이 있나요, 아니면 오늘 처음 소방서에 오셨나요?', '불은 뜨겁나요?', '불을 끌 때 가장 기억에 남는 순간과 그때 어떤 마음이 드셨나요?', '오늘 점심 뭐 드셨어요?'],
       answer: 2,
       explain: '면담 목적(직업 알아보기)과 관련 있고, 열린 질문이라 많은 이야기를 들을 수 있어요.',
       hint: '"네/아니요"로 끝나지 않는 질문을 골라요.',
     ),
-    UpperProblem(type: ProblemType.ox, stem: '면담 내용을 녹음할 때는 상대의 허락을 받아야 한다.', options: ['O', 'X'], answer: 0, explain: '녹음과 사진은 상대의 권리와 관련 있으므로 반드시 허락을 받아요.', hint: '상대의 권리를 생각해요.'),
+    UpperProblem(
+      type: ProblemType.ox,
+      stem: '면담 내용을 녹음할 때는 상대의 허락을 받아야 한다.',
+      options: ['O', 'X'],
+      answer: 0,
+      explain: '녹음과 사진은 상대의 권리와 관련 있으므로 반드시 허락을 받아요.',
+      hint: '상대의 권리를 생각해요.',
+    ),
     UpperProblem(
       type: ProblemType.pick,
       stem: '적극적으로 듣는 모습을 골라요.',
@@ -1645,7 +1756,7 @@ const kUpperInterviewUnit = UpperKoUnit(
     UpperProblem(
       type: ProblemType.choice,
       stem: '멀리 사시는 작가님께 시간을 크게 뺏지 않고 질문하려면 가장 알맞은 면담 방법은?',
-      options: ['갑자기 집에 찾아간다', '미리 허락을 받고 전자 우편이나 화상 통화로 면담한다', '아무 때나 계속 전화한다', '면담하지 않는다'],
+      options: ['작가님 일정은 묻지 않고 직접 뵙는 것이 좋다고 생각해 먼 곳의 집으로 찾아간다', '미리 허락을 받고 전자 우편이나 화상 통화로 면담한다', '아무 때나 계속 전화한다', '면담하지 않는다'],
       answer: 1,
       explain: '상대 사정과 거리를 생각해 미리 허락을 받고 알맞은 매체를 고르면 좋아요.',
       hint: '상대의 사정과 매체 특성을 생각해요.',
@@ -1653,7 +1764,7 @@ const kUpperInterviewUnit = UpperKoUnit(
     UpperProblem(
       type: ProblemType.choice,
       stem: '면담 중에 대답을 듣고 더 궁금한 점이 생기면?',
-      options: ['준비한 질문만 하고 넘어간다', '대답과 이어지는 꼬리 질문을 한다', '대답을 무시한다', '면담을 끝낸다'],
+      options: ['준비해 온 순서를 지키기 위해 새로 궁금해진 점은 묻지 않고 다음 질문으로 넘어간다', '대답과 이어지는 꼬리 질문을 한다', '대답을 무시한다', '면담을 끝낸다'],
       answer: 1,
       explain: '대답과 이어지는 질문을 하면 더 깊은 이야기를 들을 수 있어요.',
       hint: '적극적 듣기를 떠올려요.',
@@ -1710,7 +1821,7 @@ const kUpperViewpointsUnit = UpperKoUnit(
     UpperProblem(
       type: ProblemType.choice,
       stem: '"학교 운동장 개방" 문제에 대한 관점으로 알맞게 짝지은 것은?',
-      options: ['주민: 운동할 곳이 생겨 좋다 / 학교: 시설 관리와 안전이 걱정된다', '주민: 운동장이 파랗다 / 학교: 비가 온다', '주민: 점심이 맛있다 / 학교: 숙제가 많다', '주민: 운동장은 없다 / 학교: 운동장은 없다'],
+      options: ['주민: 운동할 곳이 생겨 좋다 / 학교: 시설 관리와 안전이 걱정된다', '주민: 운동할 장소는 늘어난다 / 학교: 누가 이용하든 청소와 안전 관리를 할 필요가 없어진다', '주민: 점심이 맛있다 / 학교: 숙제가 많다', '주민: 운동장은 없다 / 학교: 운동장은 없다'],
       answer: 0,
       explain: '같은 문제를 주민과 학교의 입장에서 다르게 바라본 관점이에요.',
       hint: '각자의 입장에서 문제를 어떻게 볼지 생각해요.',
@@ -1726,7 +1837,7 @@ const kUpperViewpointsUnit = UpperKoUnit(
     UpperProblem(
       type: ProblemType.pick,
       stem: '두 관점을 함께 고려한 해결 방안을 골라요. (문제: 공원에서 반려견 산책)',
-      options: ['반려견은 공원에 절대 못 들어오게 한다.', '반려견은 어디든 목줄 없이 다니게 한다.', '목줄과 배변 봉투를 지키게 하고, 반려견 놀이 구역을 따로 만든다.', '공원을 없앤다.'],
+      options: ['산책하는 사람끼리 마주치지 않도록 반려견은 시간이나 장소에 관계없이 공원 전체에서 출입을 금지한다.', '반려견은 어디든 목줄 없이 다니게 한다.', '목줄을 착용하고 배설물을 치우게 하며, 반려견 놀이 구역을 따로 만든다.', '공원을 없앤다.'],
       answer: 2,
       explain: '반려인과 다른 이용자 모두의 입장을 고려한 해결 방안이에요.',
       hint: '양쪽 모두를 생각한 방안을 찾아요.',
@@ -1751,7 +1862,7 @@ const kUpperViewpointsUnit = UpperKoUnit(
     UpperProblem(
       type: ProblemType.choice,
       stem: '적극적으로 읽는 태도로 가장 알맞은 것은?',
-      options: ['궁금한 문제가 생기면 관련 글을 스스로 찾아 읽는다', '선생님이 읽으라는 것만 읽는다', '제목만 읽는다', '어려운 글은 무조건 피한다'],
+      options: ['궁금한 문제가 생기면 관련 글을 스스로 찾아 읽는다', '수업에서 관련된 내용을 배워 더 궁금해도 선생님이 읽으라고 정한 글만 찾아 읽는다', '제목만 읽는다', '어려운 글은 무조건 피한다'],
       answer: 0,
       explain: '문제 해결이나 궁금증 같은 목적을 가지고 스스로 찾아 읽는 것이 적극적인 읽기예요.',
       hint: '스스로 찾아 읽는 모습을 골라요.',
@@ -1808,7 +1919,7 @@ const kUpperSpeechWritingMediaUnit = UpperKoUnit(
     UpperProblem(
       type: ProblemType.choice,
       stem: '문자 언어의 특성으로 알맞은 것은?',
-      options: ['말하는 즉시 사라진다', '오래 남아 다시 읽을 수 있다', '억양으로 감정을 바로 전한다', '표정을 함께 볼 수 있다'],
+      options: ['약속을 적어 두어도 그 문장은 말하는 즉시 사라진다', '오래 남아 다시 읽을 수 있다', '억양으로 감정을 바로 전한다', '표정을 함께 볼 수 있다'],
       answer: 1,
       explain: '글로 쓴 문자 언어는 기록으로 남아 다시 읽을 수 있어요.',
       hint: '편지를 떠올려요.',
@@ -1816,7 +1927,7 @@ const kUpperSpeechWritingMediaUnit = UpperKoUnit(
     UpperProblem(
       type: ProblemType.choice,
       stem: '정확한 날짜와 장소를 남겨야 하는 모둠 약속을 전할 때 가장 알맞은 방법은?',
-      options: ['지나가며 말로만 한 번 말한다', '날짜와 장소를 글로 써서 단체 대화방에 남긴다', '손짓으로만 알린다', '전하지 않는다'],
+      options: ['복도에서 모둠원에게 날짜와 장소를 한 번 말해 두고, 듣지 못한 모둠원에게는 다시 전하지 않는다', '날짜와 장소를 글로 써서 단체 대화방에 남긴다', '손짓으로만 알린다', '전하지 않는다'],
       answer: 1,
       explain: '정확히 남겨야 하는 정보는 다시 확인할 수 있는 문자 언어가 알맞아요.',
       hint: '나중에 다시 확인할 수 있어야 해요.',
@@ -1840,7 +1951,7 @@ const kUpperSpeechWritingMediaUnit = UpperKoUnit(
     UpperProblem(
       type: ProblemType.choice,
       stem: '공익 광고에서 "쓰레기 더미 사진 + 큰 자막 「바다가 아파요」"를 함께 쓴 효과로 가장 알맞은 것은?',
-      options: ['정보를 숨긴다', '문제의 심각성을 한눈에 보여 주고 핵심 메시지를 강조한다', '재미있는 농담을 한다', '광고 길이를 늘린다'],
+      options: ['쓰레기 사진에 눈길이 쏠리도록 자막에 담긴 환경 문제는 드러나지 않게 가린다', '문제의 심각성을 한눈에 보여 주고 핵심 메시지를 강조한다', '재미있는 농담을 한다', '광고 길이를 늘린다'],
       answer: 1,
       explain: '사진(시각)과 자막(문자)이 함께 문제를 강조해 메시지를 강하게 전해요.',
       hint: '사진과 자막이 각각 하는 일을 생각해요.',
@@ -1893,7 +2004,11 @@ const kUpperDialectUnit = UpperKoUnit(
     ConceptCard(
       kind: ConceptKind.remember,
       title: '꼭 기억해!',
-      lines: [ConceptLine('방언은 틀린 말이 아니야. 우리말을 풍부하게 하는 소중한 자산이야.'), ConceptLine('친구 사투리를 놀리면 안 되겠어요.', horong: false), ConceptLine('그렇지. 대신 공식적인 자리에서는 모두가 알아듣는 표준어를 쓰는 배려가 필요해.')],
+      lines: [
+        ConceptLine('방언은 틀린 말이 아니야. 우리말을 풍부하게 하는 소중한 자산이야.'),
+        ConceptLine('친구 사투리를 놀리면 안 되겠어요.', horong: false),
+        ConceptLine('그렇지. 대신 공식적인 자리에서는 모두가 알아듣는 표준어를 쓰는 배려가 필요해.'),
+      ],
       board: ['방언 ≠ 틀린 말, 우리말의 자산', '방언 쓰는 사람 존중하기', '공식적 상황 → 표준어'],
     ),
   ],
@@ -1901,16 +2016,23 @@ const kUpperDialectUnit = UpperKoUnit(
     UpperProblem(
       type: ProblemType.choice,
       stem: '표준어를 쓰기에 가장 알맞은 상황은?',
-      options: ['할머니 댁에서 사촌과 놀 때', '전국에 방송되는 뉴스를 진행할 때', '고향 친구와 전화할 때', '가족과 저녁을 먹을 때'],
+      options: ['할머니 댁에 모여 사촌과 고향에서 겪었던 추억을 편하게 이야기할 때', '전국에 방송되는 뉴스를 진행할 때', '고향 친구와 전화할 때', '가족과 저녁을 먹을 때'],
       answer: 1,
       explain: '전국의 시청자가 정확하게 알아들어야 하는 공식적인 상황이므로 표준어를 써요.',
       hint: '모두가 알아들어야 하는 상황을 골라요.',
     ),
-    UpperProblem(type: ProblemType.ox, stem: '방언은 표준어가 아니므로 틀린 말이다.', options: ['O', 'X'], answer: 1, explain: '방언은 지역의 문화와 정서를 담은 소중한 우리말이에요. 틀린 말이 아니에요.', hint: '방언의 가치를 생각해요.'),
+    UpperProblem(
+      type: ProblemType.ox,
+      stem: '방언은 표준어가 아니므로 틀린 말이다.',
+      options: ['O', 'X'],
+      answer: 1,
+      explain: '방언은 지역의 문화와 정서를 담은 소중한 우리말이에요. 틀린 말이 아니에요.',
+      hint: '방언의 가치를 생각해요.',
+    ),
     UpperProblem(
       type: ProblemType.choice,
       stem: '방언의 기능으로 가장 알맞은 것은?',
-      options: ['전국 어디서나 뜻을 정확하게 통하게 한다', '지역의 문화와 정서를 담고 같은 지역 사람끼리 친근감을 준다', '교과서를 쓰는 데만 쓴다', '외국어를 배우게 한다'],
+      options: ['같은 지역에서 생겨난 말이므로 전국 어디에서든 별다른 설명 없이 누구에게나 뜻을 정확히 통하게 한다', '지역의 문화와 정서를 담고 같은 지역 사람끼리 친근감을 준다', '교과서를 쓰는 데만 쓴다', '외국어를 배우게 한다'],
       answer: 1,
       explain: '방언은 지역의 삶과 정서를 담고 친근감을 줘요. 정확한 소통은 표준어의 기능이에요.',
       hint: '방언이 담고 있는 것을 생각해요.',
@@ -1926,7 +2048,7 @@ const kUpperDialectUnit = UpperKoUnit(
     UpperProblem(
       type: ProblemType.choice,
       stem: '이야기에서 할머니가 고향 방언으로 말하게 한 효과로 가장 알맞은 것은?',
-      options: ['인물을 생생하고 정감 있게 만든다', '내용을 어렵게 만든다', '이야기를 짧게 한다', '맞춤법을 가르친다'],
+      options: ['인물을 생생하고 정감 있게 만든다', '방언 낱말을 낯설게 느낄 수 있으므로 이야기에서는 언제나 인물이 어떤 사람인지 알기 어렵게 한다', '이야기를 짧게 한다', '맞춤법을 가르친다'],
       answer: 0,
       explain: '방언은 인물의 고향과 성격을 생생하게 보여 주고 정감을 더해요.',
       hint: '방언이 인물에게 주는 느낌을 생각해요.',
@@ -1980,7 +2102,11 @@ const kUpperMultimodalPresentUnit = UpperKoUnit(
     ConceptCard(
       kind: ConceptKind.remember,
       title: '꼭 기억해!',
-      lines: [ConceptLine('화려한 효과보다 핵심 정보가 잘 보이는 것이 먼저야. 한 화면에 한 가지 핵심!'), ConceptLine('영상은 짧게, 글자는 크게, 출처는 꼭!', horong: false), ConceptLine('완벽해. 그게 발표와 매체 자료 만들기의 기본기야.')],
+      lines: [
+        ConceptLine('화려한 효과보다 핵심 정보가 잘 보이는 것이 먼저야. 한 화면에 한 가지 핵심!'),
+        ConceptLine('영상은 짧게, 글자는 크게, 출처는 꼭!', horong: false),
+        ConceptLine('완벽해. 그게 발표와 매체 자료 만들기의 기본기야.'),
+      ],
       board: ['한 화면 한 핵심', '효과는 내용을 돕는 만큼만', '출처 밝히고 예절 있게 공유'],
     ),
   ],
@@ -1988,7 +2114,7 @@ const kUpperMultimodalPresentUnit = UpperKoUnit(
     UpperProblem(
       type: ProblemType.choice,
       stem: '1학년 동생들에게 "손 씻기 방법"을 알리는 자료로 가장 알맞은 것은?',
-      options: ['어려운 낱말이 가득한 긴 글', '큰 그림과 짧은 영상으로 손 씻기 순서를 보여 주는 자료', '세균 수치를 적은 복잡한 표', '글자만 있는 화면 20장'],
+      options: ['과학 시간에 배운 세균의 종류와 분류를 어려운 낱말로 자세히 정리한 긴 설명 글', '큰 그림과 짧은 영상으로 손 씻기 순서를 보여 주는 자료', '세균 수치를 적은 복잡한 표', '글자만 있는 화면 20장'],
       answer: 1,
       explain: '수용자(1학년)에 맞게 쉽고 눈에 잘 띄는 그림과 짧은 영상을 썼어요.',
       hint: '1학년 동생의 눈높이를 생각해요.',
@@ -2005,12 +2131,19 @@ const kUpperMultimodalPresentUnit = UpperKoUnit(
     UpperProblem(
       type: ProblemType.pick,
       stem: '"한 화면 한 핵심" 원칙에 가장 어긋난 화면을 골라요.',
-      options: ['제목 「우리 동네 물길」 + 하천 사진 한 장', '핵심 문장 한 줄 + 그래프 하나', '글자 300자 + 사진 여섯 장 + 움직이는 효과 열 개', '질문 한 줄 「여러분의 생각은?」'],
+      options: ['제목 「우리 동네 물길」과 물길의 변화라는 핵심을 보여 주는 하천 사진 한 장, 사진을 설명하는 짧은 문장 한 줄', '핵심 문장 한 줄 + 그래프 하나', '글자 300자 + 사진 여섯 장 + 움직이는 효과 열 개', '질문 한 줄 「여러분의 생각은?」'],
       answer: 2,
       explain: '정보와 효과가 너무 많아 무엇이 핵심인지 알기 어려워요.',
       hint: '너무 많은 것이 들어간 화면을 찾아요.',
     ),
-    UpperProblem(type: ProblemType.ox, stem: '매체 자료를 공유한 뒤에는 수용자의 반응을 살펴 다음 자료를 고치는 데 활용하면 좋다.', options: ['O', 'X'], answer: 0, explain: '반응을 살피면 무엇이 잘 전해졌고 무엇이 부족했는지 알 수 있어요.', hint: '만들고 끝일까요?'),
+    UpperProblem(
+      type: ProblemType.ox,
+      stem: '매체 자료를 공유한 뒤에는 수용자의 반응을 살펴 다음 자료를 고치는 데 활용하면 좋다.',
+      options: ['O', 'X'],
+      answer: 0,
+      explain: '반응을 살피면 무엇이 잘 전해졌고 무엇이 부족했는지 알 수 있어요.',
+      hint: '만들고 끝일까요?',
+    ),
     UpperProblem(
       type: ProblemType.choice,
       stem: '발표 자료를 학급 누리집에 공유할 때 지켜야 할 것으로 알맞지 않은 것은?',
@@ -2022,7 +2155,7 @@ const kUpperMultimodalPresentUnit = UpperKoUnit(
     UpperProblem(
       type: ProblemType.choice,
       stem: '자료가 너무 많을 때 핵심 정보를 고르는 기준으로 가장 알맞은 것은?',
-      options: ['가장 화려한 자료', '발표 목적과 주제에 꼭 필요한 자료', '가장 긴 자료', '가장 오래된 자료'],
+      options: ['발표 주제에 맞는지보다 청중의 눈길을 끄는 색과 효과가 화려한 자료를 고른다', '발표 목적과 주제에 꼭 필요한 자료', '가장 긴 자료', '가장 오래된 자료'],
       answer: 1,
       explain: '발표 목적과 주제에 꼭 필요한지가 핵심 정보를 고르는 기준이에요.',
       hint: '발표 목적을 떠올려요.',
@@ -2067,7 +2200,11 @@ const kUpperReviseUnit = UpperKoUnit(
     ConceptCard(
       kind: ConceptKind.remember,
       title: '꼭 기억해!',
-      lines: [ConceptLine('완성한 글은 친구와 바꿔 읽어 봐. 다른 사람 눈에는 내가 못 본 것이 잘 보이거든.'), ConceptLine('고친 글을 학급 누리집에 올려서 나눌래요!', horong: false), ConceptLine('좋아. 쓰기는 공유할 때 완성돼. 독자의 반응을 들으며 다음 글을 더 잘 쓸 수 있어.')],
+      lines: [
+        ConceptLine('완성한 글은 친구와 바꿔 읽어 봐. 다른 사람 눈에는 내가 못 본 것이 잘 보이거든.'),
+        ConceptLine('고친 글을 학급 누리집에 올려서 나눌래요!', horong: false),
+        ConceptLine('좋아. 쓰기는 공유할 때 완성돼. 독자의 반응을 들으며 다음 글을 더 잘 쓸 수 있어.'),
+      ],
       board: ['친구와 바꿔 읽기(돌려 읽기)', '독자와 글 나누기', '자주 틀리는 띄어쓰기 점검표 만들기'],
     ),
   ],
@@ -2091,7 +2228,7 @@ const kUpperReviseUnit = UpperKoUnit(
     UpperProblem(
       type: ProblemType.choice,
       stem: '"이 책의 장점은 그림이 아름답고 내용이 감동을 준다."를 바르게 고친 것은?',
-      options: ['이 책의 장점은 그림이 아름답고 내용이 감동을 준다는 것이다.', '이 책의 장점은 그림이 아름다웠다.', '이 책 장점 그림 아름답다.', '이 책의 장점은 감동을 준다.'],
+      options: ['이 책의 장점은 그림이 아름답고 내용이 감동을 준다는 것이다.', '이 책의 장점은 그림이 아름다웠고 마지막 장면을 읽은 학생들은 감동을 느꼈다.', '이 책 장점 그림 아름답다.', '이 책의 장점은 감동을 준다.'],
       answer: 0,
       explain: '주어 "장점은"과 서술어가 호응하도록 "~다는 것이다"로 고쳤어요.',
       hint: '"장점은 ~ 것이다"의 호응을 생각해요.',
@@ -2107,7 +2244,7 @@ const kUpperReviseUnit = UpperKoUnit(
     UpperProblem(
       type: ProblemType.choice,
       stem: '학교 누리집에 올릴 행사 안내 글을 쓸 때 독자와 매체를 고려한 것은?',
-      options: ['제목 없이 긴 글만 올린다', '눈에 띄는 제목, 날짜·장소 등 핵심을 앞에 두고 짧은 문단으로 쓴다', '친구끼리만 아는 줄임말을 쓴다', '날짜를 빼고 쓴다'],
+      options: ['학교 행사에 대해 이야기한 모든 내용을 제목과 문단 구분 없이 시간 순서대로 길게 올린다', '눈에 띄는 제목, 날짜·장소 등 핵심을 앞에 두고 짧은 문단으로 쓴다', '친구끼리만 아는 줄임말을 쓴다', '날짜를 빼고 쓴다'],
       answer: 1,
       explain: '누리집 독자가 빨리 핵심을 알 수 있도록 제목과 핵심 정보를 앞에 두었어요.',
       hint: '누리집을 읽는 사람이 무엇을 먼저 알고 싶을까요?',
@@ -2172,11 +2309,11 @@ const kUpperShareAndCreateUnit = UpperKoUnit(
   problems: [
     UpperProblem(
       type: ProblemType.choice,
-      stem: '감상을 나누는 말로 가장 알맞은 것은?',
-      options: ['이 책 그냥 그래.', '주인공이 친구에게 먼저 사과하는 장면이 인상적이었어. 나도 동생과 다퉜을 때 사과를 미뤘던 게 생각났거든.', '책이 두꺼워.', '빨리 끝나서 좋았어.'],
+      stem: '주인공이 먼저 사과하는 장면을 자기 경험과 연결해 감상을 말한 것은?',
+      options: ['주인공은 사과하기 전에 편지를 썼고 다음 날 친구를 찾아갔어.', '나도 사과를 미룬 적이 있어 먼저 다가간 용기가 마음에 남아.', '내 동생도 이 책을 빌렸는데 나보다 하루 먼저 다 읽었다고 해.', '작가는 두 친구가 만나는 장면에서 대화를 여러 번 사용했어.'],
       answer: 1,
-      explain: '인상적인 부분, 그 까닭, 내 경험이 함께 들어 있어요.',
-      hint: '장면 + 까닭 + 내 경험을 찾아요.',
+      explain: '사과 장면을 자기 경험에 연결해 어떤 느낌이 들었는지 표현했어요. 책을 빌린 경험은 사과 장면과 관계가 없어요.',
+      hint: '사과 장면과 닮은 자기 경험이 무엇인지 찾아요.',
     ),
     UpperProblem(
       type: ProblemType.choice,
@@ -2205,7 +2342,7 @@ const kUpperShareAndCreateUnit = UpperKoUnit(
     UpperProblem(
       type: ProblemType.choice,
       stem: '작품을 읽고 삶을 성찰한 말로 가장 알맞은 것은?',
-      options: ['주인공 이름은 세 글자다.', '이야기 속 인물처럼 나도 어려운 친구에게 먼저 손을 내미는 사람이 되고 싶다.', '책 표지가 예쁘다.', '줄거리가 길다.'],
+      options: ['주인공이 어려운 친구에게 먼저 다가가 이야기를 나눴고 그 다음에 교실로 돌아갔다는 내용이 기억난다.', '이야기 속 인물처럼 나도 어려운 친구에게 먼저 손을 내미는 사람이 되고 싶다.', '책 표지가 예쁘다.', '줄거리가 길다.'],
       answer: 1,
       explain: '작품을 바탕으로 자신의 삶과 태도를 돌아보았어요.',
       hint: '나의 삶과 이어진 말을 찾아요.',

@@ -192,7 +192,7 @@ class SailReportSheet extends StatelessWidget {
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
               Text('순이익 ${r.profit >= 0 ? '+' : ''}${sailFmt(r.profit)}두캇', style: kSailTitle.copyWith(color: r.profit >= 0 ? SailColors.good : SailColors.danger)),
-              Text('총자산 ${sailFmt(r.totalAssets)} = 금화 ${sailFmt(r.gold)} + 배 ${sailFmt(r.shipValue)} + 화물 ${sailFmt(r.goodsValue)} − 빚 ${sailFmt(r.debt)}', style: kSailDim),
+              Text('총자산 ${sailFmt(r.totalAssets)} = 두캇 ${sailFmt(r.gold)} + 배 ${sailFmt(r.shipValue)} + 화물 ${sailFmt(r.goodsValue)} − 빚 ${sailFmt(r.debt)}', style: kSailDim),
               Text('시작 자산 ${sailFmt(r.startAssets)} · 거래 ${r.trades}번 · 항해 ${r.voyages}번 · 계산 미션 ${r.quizRight}/${r.quizTried}', style: kSailDim),
             ]),
           ),

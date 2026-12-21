@@ -88,11 +88,34 @@ InformaticsConcept parseInformaticsConcept(
       lessons.single.plan!.steps.isEmpty) {
     throw const FormatException('정보 개념 파일에는 같은 단원 ID의 대화 트리 한 개가 필요해요.');
   }
+  // A Python choice such as `def hello():` ends with a colon, which the
+  // shared `반응 보기: 대사` line cannot carry in its key. Info-only bridge:
+  // `반응 def hello(): …` is attached to the matching `def hello():` choice.
+  final colonKeys = <String>{};
+  for (final step in lessons.single.plan!.steps) {
+    for (final beat in step.beats) {
+      final prompt = beat.prompt;
+      if (prompt == null || prompt.reactions.isEmpty) continue;
+      for (final key in prompt.reactions.keys.toList()) {
+        final full = '$key:';
+        if (prompt.choices.contains(key) ||
+            !prompt.choices.contains(full) ||
+            prompt.reactions.containsKey(full)) {
+          continue;
+        }
+        prompt.reactions[full] = prompt.reactions.remove(key)!;
+        colonKeys.add(key);
+      }
+    }
+  }
   return InformaticsConcept(
     lessons.single,
     List.unmodifiable(
       result.issues.where(
-        (i) => !i.error && !i.message.contains('INT1-01 · INT2-01 · ETH-01'),
+        (i) =>
+            !i.error &&
+            !i.message.contains('INT1-01 · INT2-01 · ETH-01') &&
+            !colonKeys.any((k) => i.message.startsWith('「반응 $k」')),
       ),
     ),
   );

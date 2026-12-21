@@ -558,7 +558,7 @@ class _LobbyStarClaimState extends ConsumerState<LobbyStarClaim> {
   Widget build(BuildContext context) => const SizedBox.shrink();
 }
 
-/// 1층 로비에서 지갑 별 표시 바로 왼쪽에 놓는 숨은 하늘 별 개수.
+/// 1층 로비에서 지갑 별 표시 바로 아래에 오른쪽 맞춤으로 놓는 숨은 하늘 별 개수.
 class LobbyRemainingStarBadge extends StatelessWidget {
   const LobbyRemainingStarBadge({super.key, required this.count});
 

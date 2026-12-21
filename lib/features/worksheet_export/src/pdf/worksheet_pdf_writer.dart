@@ -174,7 +174,7 @@ class _Flow {
       final fit1 = k == n || e1 - items[n - 1].$2 <= bottom + .01;
       if (!fit0 || !fit1) continue;
       final m = e0 > e1 ? e0 : e1;
-      if (m < bestH - .01) {
+      if (m < bestH - .01 || ((m - bestH).abs() <= .01 && best == i && k > i)) {
         bestH = m;
         best = k;
       }
@@ -383,7 +383,15 @@ class _Layout {
             final r = ProblemGroup.rangeOf(choice, i)!;
             box = _Stack([(_sharedBanner(r.$1, r.$2, r.$3, p, flow.width), 2), (box, 2)]);
           }
-          boxes.add((box, 2));
+          final numberedFigures = p.materials.whereType<MaterialImage>()
+              .where((image) => _numberedOption.hasMatch(image.caption ?? ''))
+              .length;
+          if (showMats && numberedFigures >= 4 &&
+              box.h > _Flow.bottom - _Flow.top) {
+            boxes.addAll(_splitImageProblem(no, p, head));
+          } else {
+            boxes.add((box, 2));
+          }
         }
         flow.placeColumns(boxes);
       }
@@ -924,6 +932,45 @@ class _Layout {
       s.paint(c, x, y + 2.5);
       c.line(x, y + h, x + w, y + h, rule, width: .5);
     });
+  }
+
+  static final _numberedOption = RegExp(r'^[1-9][0-9]*번 보기$');
+
+  // Exception to keeping a question together: oversized sets of diagram
+  // choices must be able to continue in the next column/page at full scale.
+  List<(_Box, double)> _splitImageProblem(
+    int no, WorksheetProblem p, _Box? head,
+  ) {
+    final w = flow.width;
+    final opener = <(_Box, double)>[
+      if (head != null) (head, 1),
+      (_stem(no, p.stem, w), 2.5),
+    ];
+    final out = <(_Box, double)>[];
+    var opened = false;
+    for (final m in p.materials) {
+      if (m is MaterialImage && _numberedOption.hasMatch(m.caption ?? '')) {
+        if (!opened) {
+          out.add((_Stack(opener), 2.5));
+          opened = true;
+        }
+        final labeled = MaterialImage(m.png, m.pxWidth, m.pxHeight,
+            caption: '${no}번 문항 · ${m.caption}');
+        out.add((_material(labeled, w - 4), 3));
+      } else if (!opened) {
+        opener.add((_material(m, w - 4), 2.5));
+      } else {
+        out.add((_material(m, w - 4), 2.5));
+      }
+    }
+    out.add((_Stack([
+      (text('${no}번 문항 · 선택지', w, size: 8, bold: true, color: theme), 2),
+      for (final (i, ch) in p.choices.indexed)
+        (hangText(circled(i + 1), ch, w, size: 9, left: _hang - 2,
+            hang: 14, markColor: theme), .8),
+      (_FnBox(5, (c, x, y) => c.line(x, y + 5, x + w, y + 5, rule, width: .5)), 2),
+    ]), 2));
+    return out;
   }
 
   _Box _essay(int no, WorksheetProblem p) {

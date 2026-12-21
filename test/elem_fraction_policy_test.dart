@@ -147,12 +147,12 @@ void main() {
     expect(find.textContaining('약분해서 기약분수로', findRichText: true), findsOneWidget);
   });
 
-  testWidgets('글자 크기 끝(1.6 · 0.85)에 닿으면 그쪽 단추는 흐리고 눌리지 않는다', (tester) async {
+  testWidgets('글자 크기 끝(1.6 · 0.7)에 닿으면 그쪽 단추는 흐리고 눌리지 않는다', (tester) async {
     await setLandscape(tester);
     final tree = ElemCourses.forGrade(8)!.units.expand((u) => u.allTrees).firstWhere((t) => t.id == '중2-닮음-01');
     InkWell ink(String k) => tester.widget<InkWell>(find.descendant(of: find.byKey(ValueKey(k)), matching: find.byType(InkWell)));
     Color glyph(String k) => tester.widget<Text>(find.descendant(of: find.byKey(ValueKey(k)), matching: find.byType(Text))).style!.color!;
-    for (final (v, off, on) in const [(1.6, 'elem-scale-left-up', 'elem-scale-left-down'), (0.85, 'elem-scale-left-down', 'elem-scale-left-up')]) {
+    for (final (v, off, on) in const [(1.6, 'elem-scale-left-up', 'elem-scale-left-down'), (0.7, 'elem-scale-left-down', 'elem-scale-left-up')]) {
       SharedPreferences.setMockInitialValues({ElemTextScale.leftKey: v});
       final store = await ElemProgressStore.open();
       await tester.pumpWidget(elemTestApp(ElemPracticeScreen(key: UniqueKey(), tree: tree, stageIndex: 0, random: Random(1), store: store, enableSound: false, questionCount: 10)));
@@ -163,7 +163,13 @@ void main() {
       expect(glyph(on).a, 1.0);
       await tester.tap(find.byKey(ValueKey(off)), warnIfMissed: false);
       await tester.pumpAndSettle();
-      expect(ElemTextScale.sanitize((await SharedPreferences.getInstance()).getDouble(ElemTextScale.leftKey)), v);
+      final prefs = await SharedPreferences.getInstance();
+      expect(prefs.getDouble(ElemTextScale.leftKey), v);
+      final enabled = find.byKey(ValueKey(on));
+      expect(enabled.hitTestable(), findsOneWidget);
+      await tester.tap(enabled);
+      await tester.pumpAndSettle();
+      expect(prefs.getDouble(ElemTextScale.leftKey), v == 0.7 ? 0.85 : 1.4);
     }
   });
 }

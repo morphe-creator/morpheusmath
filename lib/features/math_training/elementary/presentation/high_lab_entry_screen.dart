@@ -20,6 +20,7 @@ class HighLabEntryScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return ElemLabGradePicker(
       high: true,
+      showSubjectPickerOnEntry: true,
       enableSound: enableSound,
       store: store,
     );

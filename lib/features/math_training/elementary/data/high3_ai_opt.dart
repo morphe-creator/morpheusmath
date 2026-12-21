@@ -162,7 +162,7 @@ final ElemTree _h3AiOpt1 = manuscriptTree(
   id: '고3-AI최적-01',
   title: '손실함수와 평균제곱오차',
   codes: _codes1,
-  summary: '손실함수는 예측이 틀린 정도예요. 평균제곱오차 MSE = {1/n}∑(yᵢ − ŷᵢ)²이고, 상수 예측이면 평균에서, ŷ = wx이면 w = {∑xᵢyᵢ/∑xᵢ²}에서 가장 작아요.',
+  summary: '손실함수는 예측이 틀린 정도예요. 평균제곱오차 MSE = {1/n}∑(yᵢ − ŷᵢ)²이고, 상수 예측이면 평균에서, ŷ = wx이고 ∑xᵢ² > 0이면 w = {∑xᵢyᵢ/∑xᵢ²}에서 가장 작아요. 모든 xᵢ가 0이면 모든 w에서 손실이 같아요.',
   stages: [
     stage('고3-AI최적-01', 'check', _check, '개념 이해', 25, 'H3-AI-OP-01-K', _t1Check),
     stage('고3-AI최적-01', 'compute', _c, '오차제곱합 · MSE · 가장 좋은 상수 · MAE', 45, 'H3-AI-OP-01-C', _t1Calc),

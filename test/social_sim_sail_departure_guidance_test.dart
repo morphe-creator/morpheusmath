@@ -74,6 +74,8 @@ void main() {
 
       await tap('sail-cargo-sugar-pp');
       await tap('sail-estimate-open');
+      expect(find.textContaining('출발할 때 내는 돈 0두캇'), findsOneWidget);
+      expect(find.textContaining('첫 출항 지원 3회 남음'), findsOneWidget);
       expect(find.byKey(const ValueKey('sail-departure-costs')), findsOneWidget);
       expect(find.byKey(const ValueKey('sail-estimate-quote-sugar')), findsOneWidget);
       expect(find.byKey(const ValueKey('sail-ledger-net')), findsNothing);

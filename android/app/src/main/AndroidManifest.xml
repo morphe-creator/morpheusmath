@@ -84,6 +84,9 @@
             android:resource="@string/homework_notification_channel" />
     </application>
     <queries>
+        <intent>
+            <action android:name="android.speech.RecognitionService" />
+        </intent>
         <package android:name="com.google.android.gms" />
         <package android:name="com.android.vending" />
         <intent>

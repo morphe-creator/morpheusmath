@@ -402,4 +402,35 @@ abstract final class StorageKeys {
 
   /// 기억보관소 화별 읽기 진행(열람·완독) JSON.
   static const memoryArchiveProgressV1 = 'memory_archive_progress_v1';
+
+  /// 학년을 저장한 대한민국 기준 학년도(3월 1일 시작, 예: 2026).
+  static const learnerSchoolGradeYear = 'learner_school_grade_year_v1';
+
+  /// 3월 1일 자동 진급 1회 안내 배너 상태 JSON.
+  static const learnerGradePromotionNotice =
+      'learner_grade_promotion_notice_v1';
+
+  /// 매년 진급 시 보관되는 전년도 통지표 스냅샷 목록 JSON.
+  static const learnerReportCardArchive = 'learner_report_card_archive_v1';
+
+  /// 문항 풀이시간(유휴시간 컷)·일별 집중 학습시간 텔레메트리 JSON.
+  static const studyTelemetryV1 = 'study_telemetry_v1';
+
+  /// 보호자 리포트 4자리 PIN 잠금 해시(salt:sha256).
+  static const guardianPinHashV1 = 'guardian_pin_hash_v1';
+
+  /// 보호자 등록 자녀 프로필 목록 JSON(최대 3명).
+  static const guardianChildrenV1 = 'guardian_children_v1';
+
+  /// 프로필 역할(student / guardian / teacher).
+  static const userProfileRoleV1 = 'user_profile_role_v1';
+
+  /// 프로필 역할·학년 마지막 변경 시각(ISO-8601, 7일 쿨다운 적용).
+  static const userProfileRoleChangedAtV1 = 'user_profile_role_changed_at_v1';
+
+  /// 보호자 리포트 영구 해금 자녀 슬롯 수(기본 1, 최대 3).
+  static const guardianUnlockedSlotsV1 = 'guardian_unlocked_slots_v1';
+
+  /// 보호자가 자녀에게 보낸 숙제 기록 JSON.
+  static const guardianHomeworkV1 = 'guardian_homework_v1';
 }
