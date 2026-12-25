@@ -60,8 +60,8 @@ void main() {
       File('${directory.path}/${ladder.unitId}.json').writeAsStringSync(
         const JsonEncoder.withIndent('  ').convert({'unit': ladder.unitId, 'levels': levels}));
     }
-    expect(coverage.length, 15);
-    expect(typeCount, 158);
+    expect(coverage.length, 16);
+    expect(typeCount, 164);
     File('${directory.path}/COVERAGE.json').writeAsStringSync(
       const JsonEncoder.withIndent('  ').convert({'units': coverage, 'types': typeCount, 'questionSamples': keys.length}));
     File('${directory.path}/ANSWER_KEY.json').writeAsStringSync(

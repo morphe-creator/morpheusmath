@@ -9,6 +9,8 @@ import 'dart:math';
 
 import 'package:morpheusmath/features/math_training/elementary/data/advanced/m2_adv_kit.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/advanced/m2_pyth_guides.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/mid2_geo_kit.dart';
+import 'package:morpheusmath/features/math_training/elementary/domain/elem_course.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_advanced.dart';
 
 List<HapStmt> _uniq(Random r, List<HapStmt Function(bool)> makers) =>
@@ -142,6 +144,33 @@ ElemAdvancedItem _lv3Alt(Random r) {
       trig('AB² = $a² + $b² = ${c * c}라서 AB = ${yo(c)}. 넓이를 두 가지로 쓰면 $a × $b = $c × h라서 h = ${yo(qs(v))}.', '직각삼각형의 넓이 = {1/2} × (두 다리) = {1/2} × (빗변) × (높이)예요.', '같은 직각삼각형의 넓이를 두 가지로 쓰면 같아야 해서, 빗변에 대한 높이를 구할 수 있어요.'));
 }
 
+
+/// M2-PYTH-L3-NESTED-RIGHT-01: shared right angle, not a shared hypotenuse.
+ElemAdvancedItem _lv3NestedRight(Random r) {
+  const cases = [(12, 5, 13, 9, 15), (12, 9, 15, 16, 20),
+    (15, 8, 17, 20, 25), (24, 7, 25, 10, 26), (40, 9, 41, 30, 50)];
+  final (base, inner, slope, outer, answer) = pick(r, cases);
+  final scale = rnd(r, 1, 4);
+  final ab = base * scale, ac = inner * scale, bc = slope * scale;
+  final ad = outer * scale, cd = ad - ac, bd = answer * scale;
+  return m1Item(ElemProblem(
+    prompt: '공원 안내도에서 지점 C는 선분 AD 위에 있고 ∠BAD = 90°예요. AB = $ab m, BC = $bc m, CD = $cd m일 때, 두 지점 B와 D 사이의 직선 거리는 몇 m인가요?',
+    answer: '$bd',
+    explanation: trig(
+      '작은 △ABC에서 AC² = $bc² − $ab² = ${ac * ac}이므로 AC = $ac m예요. AD = AC + CD = $ac + $cd = $ad m예요. 이제 큰 △ABD에서 BD² = $ab² + $ad² = ${bd * bd}이므로 BD = $bd m예요.',
+      '같은 직각을 쓰더라도 빗변은 달라요. 작은 삼각형에서 뺄셈, 이어진 변은 덧셈, 큰 삼각형에서 제곱의 합 순서예요.',
+      '직각이 공통인 두 삼각형이 겹쳐 있어요. 작은 삼각형에서 구한 AC를 CD와 이어야 큰 삼각형의 직각변 AD가 돼요.',
+    ),
+    figure: geoFig(
+      {'A': (0, 0), 'B': (0, ab.toDouble()), 'C': (ac.toDouble(), 0),
+        'D': (ad.toDouble(), 0)},
+      poly: 'ABD',
+      seg: const ['BC'],
+      right: const ['BAD'],
+    ),
+  ));
+}
+
 ElemAdvancedItem _lv3Hap(Random r) {
   final makers = <HapStmt Function(bool)>[
     (t) {
@@ -158,7 +187,7 @@ ElemAdvancedItem _lv3Hap(Random r) {
     (t) {
       final (a, b, c) = _tri(r);
       final shown = t ? c : c + pick<int>(r, const [1, 2, -1]);
-      return (text: '두 변의 길이가 $a cm, $b cm인 직각삼각형의 빗변의 길이는 $shown cm이다.', truth: t, why: '$a² + $b² = ${c * c} = ${m2Raseo('$c²')} 빗변은 $c cm예요');
+      return (text: '직각을 낀 두 변의 길이가 $a cm, $b cm인 직각삼각형의 빗변의 길이는 $shown cm이다.', truth: t, why: '$a² + $b² = ${c * c} = ${m2Raseo('$c²')} 빗변은 $c cm예요');
     },
   ];
   return m1Hap('다음에 대하여', _uniq(r, makers), '입체의 대각선은 피타고라스 정리를 두 번, 수선은 넓이를 두 번 쓰면 돼요.');
@@ -178,7 +207,7 @@ ElemAdvancedItem _lv3Compare(Random r) {
 ElemAdvancedItem m2PythLv3(Random r, int i) => switch (i % 5) {
       0 => _lv3Path(r),
       1 => _lv3Trap(r),
-      2 => _lv3Alt(r),
+      2 => r.nextInt(3) == 0 ? _lv3NestedRight(r) : _lv3Alt(r),
       3 => _lv3Hap(r),
       _ => _lv3Compare(r),
     };
@@ -274,9 +303,9 @@ final ElemAdvancedLadder m2PythLadder = ElemAdvancedLadder(
     ),
     ElemAdvancedStep(
       level: ElemAdvancedLevel.deep,
-      title: '최단 거리 · 등변사다리꼴 · 빗변에 내린 수선',
-      summary: '직육면체의 겉면을 펼쳐 최단 거리를 구하고, 등변사다리꼴의 높이와 빗변에 내린 수선의 길이를 구해요.',
-      typeTitles: const ['겉면을 따라가는 최단 거리', '등변사다리꼴의 넓이', '빗변에 내린 수선', '〈보기〉 입체와 평면', '풀이 1 vs 풀이 2'],
+      title: '최단 거리 · 등변사다리꼴 · 겹친 직각삼각형',
+      summary: '직육면체의 겉면을 펼쳐 최단 거리를 구하고, 등변사다리꼴의 높이와 빗변에 내린 수선의 길이를 구해요. 직각이 겹친 두 삼각형도 안쪽부터 풀어요.',
+      typeTitles: const ['겉면을 따라가는 최단 거리', '등변사다리꼴의 넓이', '빗변의 수선과 겹친 직각삼각형', '〈보기〉 입체와 평면', '풀이 1 vs 풀이 2'],
       seconds: 100,
       gen: m2PythLv3,
       guideSource: m2PythGuideLv3,

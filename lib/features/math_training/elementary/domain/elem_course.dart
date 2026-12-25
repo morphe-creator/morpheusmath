@@ -400,6 +400,7 @@ class ElemStage {
     required this.gen,
     this.questionCount = 10,
     this.passCorrect = 9,
+    this.maxUniqueQuestions,
   });
 
   final String id;
@@ -415,6 +416,9 @@ class ElemStage {
   final int questionCount;
   final int passCorrect;
 
+  /// 고정 문항 은행에 한하여 한 회의 중복 없는 최대 문항 수를 제한한다.
+  final int? maxUniqueQuestions;
+
   /// 한 회에 고를 수 있는 문항 수.
   static const List<int> countOptions = [10, 20, 30];
 
@@ -429,7 +433,9 @@ class ElemStage {
   /// 다 못 채우면, 같은 문항을 2번째 · 3번째로 최소한만 되풀이해 채운다(재시도 상한이 있어 무한 반복 없음).
   /// 그래도 모자라면 모자란 대로 돌려준다.
   List<ElemProblem> buildSet(Random random, {int? count}) {
-    final n = count ?? questionCount;
+    final requested = count ?? questionCount;
+    final capacity = maxUniqueQuestions;
+    final n = capacity != null && requested > capacity ? capacity : requested;
     final out = <ElemProblem>[];
     final dedup = ElemSessionDedup();
     var shift = 0;
@@ -454,6 +460,8 @@ class ElemStage {
       stall = 0;
       out.add(p);
     }
+    // 유한 고정 은행은 정해진 개수보다 적더라도 중복을 보충하지 않는다.
+    if (capacity != null) return out;
     // 2단계: 가짓수 부족. 같은 문항을 많아야 2번, 3번 … 순으로 가장 적게 되풀이한다.
     for (var maxShown = 2; out.length < n && maxShown <= n; maxShown++) {
       final before = out.length;

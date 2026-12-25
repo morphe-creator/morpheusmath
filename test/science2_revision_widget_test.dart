@@ -1,4 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:morpheusmath/features/science/presentation/science_math_unit_map.dart';
+import 'package:morpheusmath/features/science/high_integrated/presentation/science2_assessment_json.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:morpheusmath/features/science/high_integrated/presentation/science_txt_classroom.dart';
 
@@ -36,6 +39,15 @@ void main() {
           ),
         ),
       );
+      final map = t.widget<ScienceMathUnitMap>(find.byType(ScienceMathUnitMap));
+      expect(map.units, hasLength(19));
+      for (final unit in map.units) {
+        final statuses = unit.stages.skip(1).take(4)
+            .map((stage) => stage.status).toList();
+        expect(statuses, ['SCI2-05', 'SCI2-08'].contains(unit.id)
+            ? ['6문항', '4문항', '6문항', '6문항']
+            : ['6문항', '2문항', '5문항', '5문항'], reason: unit.id);
+      }
       expect(find.text('옆으로 밀어 나머지 학습 단계를 보세요.'), findsOneWidget);
       final horizontal = find.byKey(
         const ValueKey('science-txt-list-2-horizontal'),
@@ -74,4 +86,21 @@ void main() {
       expect(t.takeException(), isNull);
     },
   );
+  testWidgets('expanded SCI2 bank menu opens all four evidence questions',
+      (t) async {
+    final bank = await t.runAsync(
+      () => loadScience2Assessment(rootBundle, 'SCI2-05'),
+    );
+    await t.pumpWidget(MaterialApp(home: Science2AssessmentMenu(
+      title: '확장 검수',
+      banks: Future.value(bank!),
+    )));
+    await t.pumpAndSettle();
+    expect(find.text('4문항'), findsOneWidget);
+    expect(find.text('6문항'), findsNWidgets(3));
+    await t.tap(find.text('자료해석'));
+    await t.pumpAndSettle();
+    expect(find.byKey(const ValueKey('assessment-question')), findsOneWidget);
+    expect(t.takeException(), isNull);
+  });
 }

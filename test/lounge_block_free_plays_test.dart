@@ -138,8 +138,13 @@ void main() {
       ),
     );
     await tester.pumpAndSettle();
+    // 시작 설정창이 페이지로 나뉘어, 시작 버튼은 「혼자하기」 페이지에 있다.
+    await tester.tap(find.byKey(const ValueKey('lounge-block-solo-open')));
+    await tester.pumpAndSettle();
+    expect(find.byType(LoungeBlockSoloScreen), findsOneWidget);
     expect(find.text('초기 무료 3회 남음'), findsWidgets);
-    expect(find.text('블록깨기 · 무한 모드 (초기 무료 3회 남음)'), findsOneWidget);
+    expect(find.text('무료 횟수 먼저'), findsWidgets);
+    expect(find.byKey(const ValueKey('lounge-block-start')), findsOneWidget);
     expect(
       find.byKey(const ValueKey('lounge-block-free-plays-pill')),
       findsOneWidget,

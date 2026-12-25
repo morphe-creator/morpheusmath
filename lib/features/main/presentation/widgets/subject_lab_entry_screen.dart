@@ -235,6 +235,7 @@ class _SubjectLabEntryScreenState extends State<SubjectLabEntryScreen> {
                                 '생명과학' => const BiologyV7Classroom(),
                                 '지구과학' => const Earth22Classroom(),
                                 '지구시스템과학' => const Physics22Classroom.earthSystemScience(),
+                                '행성우주과학' => const Physics22Classroom.planetSpace(),
                                 '물리학' => const Physics22Classroom(),
                                   '전자기와 양자' => const Physics22Classroom(electromagnetismPreview: true),
                                   '물질과 에너지' => const Physics22Classroom.matterEnergy(),
@@ -242,6 +243,12 @@ class _SubjectLabEntryScreenState extends State<SubjectLabEntryScreen> {
                                   '세포와 물질대사' => const Physics22Classroom.cellMetabolism(),
                                   '생물의 유전' => const Physics22Classroom.biologicalInheritance(),
                                 '역학과 에너지' => const EyClassroom(),
+                                '과학의 역사와 문화' =>
+                                  const Physics22Classroom.scienceHistoryCulture(),
+                                '기후변화와 환경생태' =>
+                                  const Physics22Classroom.climateEcology(),
+                                '융합과학 탐구' =>
+                                  const Physics22Classroom.fusionScienceInquiry(),
                                 _ => null,
                               };
                         return _ComingSoonCard(
@@ -267,11 +274,24 @@ class _SubjectLabEntryScreenState extends State<SubjectLabEntryScreen> {
                             '생명과학' => '30차시 학습',
                             '지구과학' => '16차시 학습',
                             '지구시스템과학' => '15차시 학습',
+                            '행성우주과학' => '15차시 학습',
+                            '과학의 역사와 문화' => '17차시 학습',
+                            '기후변화와 환경생태' => '15차시 학습',
+                            '융합과학 탐구' => '15차시 학습',
                             socialWorldCitizensGeographyCourse => '13차시 학습',
                             '물리학' => '단원 선택',
                             '전자기와 양자' => '2022 개정 진로 선택',
                               '물질과 에너지' => '14차시 학습',
                             '윤리와 사상' => '2022 개정 진로 선택',
+                            '인문학과 윤리' => '12단원 학습',
+                            socialInternationalRelationsCourse => '12단원 학습',
+                            socialTravelGeographyCourse => '12단원 학습',
+                            socialModernWorldHistoryCourse => '14단원 학습',
+                            socialProblemInquiryCourse => '12단원 학습',
+                            socialFinanceEconomyCourse => '12단원 학습',
+                            socialEthicsInquiryCourse => '13단원 학습',
+                            socialClimateSustainabilityCourse => '12단원 학습',
+                            socialModernSocietyEthicsCourse => '17단원 학습',
                             socialLawPreviewCourse => '1~13차시 미리보기',
                             '정치' => '16차시 학습',
                             '화학 반응의 세계' => '14차시 학습',
@@ -371,7 +391,9 @@ class _SubjectGuide extends StatelessWidget {
                   ),
                   const SizedBox(height: 4),
                   Text(
-                    '새 ${kind.label} 수업을 준비 중이에요. 아래로 내려 더 많은 과목을 볼 수 있어요.',
+                    kind == SubjectLabKind.science
+                        ? '배우고 싶은 ${kind.label} 과목을 골라 보세요. 아래로 내려 더 많은 과목을 볼 수 있어요.'
+                        : '새 ${kind.label} 수업을 준비 중이에요. 아래로 내려 더 많은 과목을 볼 수 있어요.',
                     style: TextStyle(
                       color: EyChrome.teacherInk,
                       fontSize: compact ? 14 : 16,

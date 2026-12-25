@@ -181,6 +181,24 @@ ElemAdvancedItem _lv3Inverse(Random r) {
 
 ElemAdvancedItem _lv3GcdLcm(Random r) {
   final g = rnd(r, 2, 12);
+  // M1-PRIME-L3-GCD-INTERVAL-01: original variant after local workbook gap review.
+  if (r.nextInt(3) == 0) {
+    final p = pick(r, const [2, 3, 5, 7]);
+    final lowK = rnd(r, 2, 8);
+    final highK = lowK + rnd(r, 5, 12);
+    final lo = g * lowK, hi = g * highK, known = g * p;
+    final total = highK - lowK + 1;
+    final excluded = highK ~/ p - (lowK - 1) ~/ p;
+    final count = total - excluded;
+    return m1Num(
+        '$lo 이상 $hi 이하의 자연수 x 중 두 수 $known, x의 최대공약수가 $g인 경우는 몇 개인가?',
+        count,
+        trig(
+            'x는 $g의 배수이므로 x = $g × k로 놓으면 k는 $lowK 이상 $highK 이하예요. $known = $g × $p이므로 k와 $p의 공약수가 1뿐이어야 해요. k 후보 $total개 중 $p의 배수 $excluded개를 빼면 $count개예요.',
+            '최대공약수가 주어졌지만 최소공배수는 없어요. 두 수를 최대공약수로 나눈 뒤 서로소인지 보세요.',
+            'k가 소수 $p의 배수이면 두 수에는 $g뿐 아니라 $g × $p도 공약수예요. 그래서 그런 k는 빼야 해요.',
+            '개수가 헷갈리면 k를 작은 값부터 적고 $p의 배수에 줄을 그어 보세요. 범위 양끝을 모두 포함해요.'));
+  }
   final (p, q) = retry(() => (rnd(r, 1, 9), rnd(r, 2, 11)), ((int, int) t) => t.$1 != t.$2 && gcd(t.$1, t.$2) == 1);
   final a = g * p, b = g * q, l = g * p * q;
   if (r.nextBool()) {

@@ -21,6 +21,18 @@ abstract final class ElemHomework {
   /// 이 화면이 처음 들어가는 앱 버전. 이보다 낮은 앱은 안내만 보여 준다.
   static const minAppVersion = '0.1.4';
 
+  /// 1.1.0(44) 수신기는 설치 버전 대신 당시 앱 상수 0.1.8+43을 읽는다.
+  /// 기존 수신기와 호환되도록 문서 필드에는 그 값을 사용한다.
+  static const highMinAppVersion = '0.1.8+43';
+
+  static bool isHighStage(String stageId) {
+    final treeId = treeIdOf(stageId);
+    return treeId != null && RegExp(r'^고[1-3]-').hasMatch(treeId);
+  }
+
+  static String requiredVersionFor(String stageId) =>
+      isHighStage(stageId) ? highMinAppVersion : minAppVersion;
+
   static const updateMessage = '앱을 업데이트해 주세요';
 
   static bool isElemStage(String stageId) => stageId.startsWith(prefix);
@@ -34,7 +46,10 @@ abstract final class ElemHomework {
   }
 
   /// 트리를 찾을 학년: 기존 레벨이 걸린 초1~중3 + 준비된 고등 학년(고1 …).
-  static List<int> get _lookupGrades => [...ElemLegacyLinks.grades, ...ElemCourses.highGrades];
+  static List<int> get _lookupGrades => [
+    ...ElemLegacyLinks.grades,
+    ...ElemCourses.highGrades,
+  ];
 
   static ElemTree? treeOf(String stageId) {
     final treeId = treeIdOf(stageId);
@@ -91,9 +106,13 @@ abstract final class ElemHomework {
     final need = (requiredVersion ?? minAppVersion).trim();
     if (need.isEmpty) return true;
     final curV = currentVersion ?? AppLaunchConfig.appVersion;
-    final curB = currentBuild ?? AppLaunchConfig.buildNumber;
-    return AppVersion.parse(curV, curB)
-            .compareTo(AppVersion.parse(need, requiredBuild)) >=
+    final curB =
+        currentBuild ??
+        (currentVersion == null ? AppLaunchConfig.buildNumber : 0);
+    return AppVersion.parse(
+          curV,
+          curB,
+        ).compareTo(AppVersion.parse(need, requiredBuild)) >=
         0;
   }
 
@@ -104,12 +123,27 @@ abstract final class ElemHomework {
     int minAppBuild = 0,
   }) {
     if (!meetsMinVersion(
-      requiredVersion: minAppVersion ?? ElemHomework.minAppVersion,
+      requiredVersion: minAppVersion ?? requiredVersionFor(stageId),
       requiredBuild: minAppBuild,
     )) {
       return false;
     }
     return treeOf(stageId) != null;
+  }
+
+  /// 실제 설치 버전으로 검증한 뒤 현재 앱에서 열 수 있는 트리만 반환한다.
+  static ElemTree? playableTree(
+    String stageId, {
+    required String installedVersion,
+    String? assignmentMinVersion,
+  }) {
+    if (!meetsMinVersion(
+      currentVersion: installedVersion,
+      requiredVersion: assignmentMinVersion ?? requiredVersionFor(stageId),
+    ))
+      return null;
+    final tree = treeOf(stageId);
+    return tree == null || tree.stages.isEmpty ? null : tree;
   }
 
   /// 맞힌 비율을 0~100점 점수로 바꾼다.

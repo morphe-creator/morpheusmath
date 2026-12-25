@@ -15,12 +15,43 @@ import 'package:morpheusmath/features/math_diagnostic/domain/learner_grade_prefe
 import 'package:morpheusmath/features/math_diagnostic/presentation/math_diagnostic_paper.dart';
 import 'package:morpheusmath/features/math_training/data/math_problem_generator.dart';
 import 'package:morpheusmath/features/math_training/domain/math_problem.dart';
+import 'package:morpheusmath/features/math_training/elementary/domain/elem_high_subject.dart';
 import 'package:morpheusmath/features/math_training/presentation/quiz/quiz_screen.dart';
 import 'package:morpheusmath/features/social/presentation/social_study_chrome.dart';
 
-/// 수학 입학 진단·승급 시험. 문항은 커리큘럼 트리에서 그때그때 고른다.
-/// 초1~중3 중 새 학습소(`elem_courses`)에 있는 학년(+학기)은 새 학습소 문항으로,
-/// 고등 · 새 학습소에 없는 범위는 기존 math_training 트리로 낸다.
+Future<ElemHighSubject?> pickEntranceHighMathSubject(
+  BuildContext context,
+  LearnerGradeChoice grade,
+) => showDialog<ElemHighSubject>(
+  context: context,
+  builder: (dialog) => AlertDialog(
+    title: const Text('수학 진단 과목 선택'),
+    content: SingleChildScrollView(
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          const Text('공부한 과목 하나를 골라 주세요. 선택만으로는 파란별을 쓰지 않아요.'),
+          for (final subject in entranceHighMathSubjectsFor(grade))
+            ListTile(
+              key: ValueKey('entrance-math-subject-${subject.name}'),
+              title: Text(subject.label),
+              subtitle: Text(subject.description),
+              onTap: () => Navigator.of(dialog).pop(subject),
+            ),
+        ],
+      ),
+    ),
+    actions: [
+      TextButton(
+        onPressed: () => Navigator.of(dialog).pop(),
+        child: const Text('취소'),
+      ),
+    ],
+  ),
+);
+
+/// 수학 입학 진단·승급 시험. 저장된 시험지는 그대로 이어 풀고, 새 시험지는 최신 학습소에서 출제한다.
 class EntranceMathExamScreen extends ConsumerStatefulWidget {
   const EntranceMathExamScreen({
     super.key,
@@ -44,6 +75,7 @@ class _EntranceMathExamScreenState
     extends ConsumerState<EntranceMathExamScreen> {
   final _generator = MathProblemGenerator();
   var _regeneratedOnce = false;
+  ElemHighSubject? _highSubject;
   var _loading = true;
   String? _error;
   var _started = false;
@@ -77,17 +109,22 @@ class _EntranceMathExamScreenState
         for (final raw in progress.sessionItems)
           ?EntranceMathSessionItem.fromJson(raw),
       ];
+      _highSubject = _scopeOf(
+        restored.map((item) => item.levelId),
+        widget.grade,
+      );
       final items = [
         for (final item in restored)
-          if (!item.levelId.startsWith('H-MAT-') &&
-              !item.titleKo.contains('역함수') &&
-              !item.question.contains('역함수') &&
-              !item.explanation.contains('역함수') &&
-              !item.question.contains('고차식은 곱셈공식의 역만으로') &&
-              !(item.question.contains('부등식 y≥x') &&
-                  item.question.contains('영역으로 알맞은 것은')) &&
-              !(item.question.contains('분수를 색칠로 나타내') &&
-                  item.fractionShading == null))
+          if (item.isNewLab ||
+              (!item.levelId.startsWith('H-MAT-') &&
+                  !item.titleKo.contains('역함수') &&
+                  !item.question.contains('역함수') &&
+                  !item.explanation.contains('역함수') &&
+                  !item.question.contains('고차식은 곱셈공식의 역만으로') &&
+                  !(item.question.contains('부등식 y≥x') &&
+                      item.question.contains('영역으로 알맞은 것은')) &&
+                  !(item.question.contains('분수를 색칠로 나타내') &&
+                      item.fractionShading == null)))
             item,
       ];
       // 새 학습소 문항은 단계 · 씨앗으로 그림까지 다시 만든다. 하나라도 못 만들면 새 시험지로 바꾼다.
@@ -109,6 +146,13 @@ class _EntranceMathExamScreenState
     await _startFresh();
   }
 
+  ElemHighSubject? _scopeOf(Iterable<String> ids, LearnerGradeChoice grade) {
+    final allowed = entranceHighMathSubjectsFor(grade);
+    final subjects = ids.map(entranceHighMathSubjectOfLevel).toSet();
+    final subject = subjects.length == 1 ? subjects.single : null;
+    return allowed.contains(subject) ? subject : null;
+  }
+
   Future<void> _startFresh() async {
     final isPromo = widget.isPromotion;
     final step = isPromo
@@ -121,19 +165,57 @@ class _EntranceMathExamScreenState
         : widget.spec.questionCount;
     final seed = DateTime.now().millisecondsSinceEpoch;
     final rng = Random(seed);
-    // 새 학습소에 있는 학년(+학기)이면 새 학습소 문항으로 낸다.
-    if (entranceUsesNewLab(grade: step.grade, semester: step.semester)) {
+    final isHigh = (entranceNewLabGradeOf(step.grade) ?? 0) >= 10;
+    final scopes = entranceHighMathSubjectsFor(step.grade);
+    if (scopes.length > 1 && !scopes.contains(_highSubject)) {
+      final result = ref
+          .read(entranceExamControllerProvider)
+          .statusOf(EntranceSubject.math)
+          .result;
+      _highSubject = _scopeOf(
+        result?.itemScores.map((item) => item.levelId) ?? const [],
+        step.grade,
+      );
+      _highSubject ??= await pickEntranceHighMathSubject(context, step.grade);
+      if (!mounted) return;
+      if (_highSubject == null) {
+        Navigator.of(context).maybePop();
+        return;
+      }
+    }
+    final subject = scopes.length > 1 && scopes.contains(_highSubject)
+        ? _highSubject
+        : null;
+    if (entranceUsesNewLab(
+      grade: step.grade,
+      semester: step.semester,
+      subject: subject,
+    )) {
       final labItems = selectEntranceNewLabItems(
         grade: step.grade,
         semester: step.semester,
         questionCount: count,
         random: rng,
-        applied: isPromo && step.applied,
+        applied:
+            isPromo &&
+            (step.applied || (subject != null && step.grade == widget.grade)),
+        subject: subject,
       );
-      if (labItems.length >= kEntranceMathMinQuestions) {
+      if (labItems.length >=
+          (isHigh
+              ? capEntranceMathQuestionCount(count)
+              : kEntranceMathMinQuestions)) {
         await _saveFreshAndRun(labItems, seed);
         return;
       }
+    }
+    if (isHigh) {
+      setState(() {
+        _started = false;
+        _loading = false;
+        _error = '선택한 범위의 시험지를 만들지 못했어요. 다시 시도해 주세요.';
+      });
+      return;
     }
     final units = selectEntranceMathUnits(
       grade: step.grade,
@@ -200,7 +282,11 @@ class _EntranceMathExamScreenState
       await _finish(items);
       return;
     }
-    final title = widget.isPromotion ? '수학 승급 테스트' : '수학 입학 진단';
+    final scopes = items
+        .map((item) => entranceHighMathScopeLabelOfLevel(item.levelId))
+        .toSet();
+    final label = (scopes.length == 1 ? scopes.single : null) ?? '수학';
+    final title = widget.isPromotion ? '$label 승급 테스트' : '$label 입학 진단';
     final timeLimit = widget.isPromotion
         ? const Duration(minutes: EntrancePromotion.minutes)
         : null;

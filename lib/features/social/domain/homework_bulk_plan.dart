@@ -322,7 +322,7 @@ class BulkHomeworkPlan {
             'deadlineAt': deadlineAt.toIso8601String(),
           };
           if (ElemHomework.isElemStage(st.stageId)) {
-            payload['minAppVersion'] = ElemHomework.minAppVersion;
+            payload['minAppVersion'] = ElemHomework.requiredVersionFor(st.stageId);
           }
           out.add(payload);
         }

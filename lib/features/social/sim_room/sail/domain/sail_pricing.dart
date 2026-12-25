@@ -6,7 +6,9 @@
 /// (원가도 그대로), 차별화 비용(포장비 등)은 내놓은 모든 상자에 들어요.
 ///
 /// 판매율 = 기본 판매율(가격대) + 차별화 보너스 − 연속 시도 감점, 0~1로 자르고
-/// 팔리는 수량 = round(내놓은 수량 × 판매율). 무작위가 없어서 같은 조건이면 결과가 같아요.
+/// 팔리는 수량은 수요 잔량을 누적해 floor(기존 잔량 + 내놓은 수량 × 판매율)로 정해요.
+/// 예전 round 방식은 3상자를 내놓고 1상자 파는 작은 수량 반복이 유리했어요(Patch 1B).
+/// 무작위가 없어서 같은 조건이면 결과가 같아요.
 library;
 
 import 'dart:math' as math;
@@ -127,8 +129,36 @@ SailRateParts sailSaleRate({
   return SailRateParts(base: base, diffBonus: bonus, heatPenalty: heat, rate: rate, brandBonus: brandBonus);
 }
 
-/// 내놓은 수량 중 팔리는 수량.
-int sailSoldQty(int offered, double rate) => (offered * rate).round().clamp(0, offered).toInt();
+/// 내놓은 수량 중 팔리는 수량(잔량 없는 기준). 반올림이 아니라 내림이라
+/// 작은 수량을 반복해 내놓아도 판매율이 부풀지 않아요.
+int sailSoldQty(int offered, double rate) =>
+    (offered * rate.clamp(0.0, 1.0) + 1e-9).floor().clamp(0, offered).toInt();
+
+/// 프리미엄 판매 수요 잔량 계산 결과.
+class SailPremiumDemandResult {
+  const SailPremiumDemandResult({required this.sold, required this.residualAfter});
+
+  /// 이번에 팔리는 상자 수.
+  final int sold;
+
+  /// 다음 판매로 넘어가는 소수 수요 잔량(0 이상 1 미만).
+  final double residualAfter;
+}
+
+/// 항구·품목·가격대별 수요 잔량을 누적해 팔리는 수량을 정해요.
+///
+/// sold = floor(기존 잔량 + 내놓은 수량 × 판매율), 남은 소수는 잔량으로
+/// 남아 다음 판매에 더해져요. 미리보기는 이 계산만 하고 잔량을 바꾸지
+/// 않으며, 실제 판매가 성공했을 때만 [SailPremiumDemandResult.residualAfter]를
+/// 저장해요.
+SailPremiumDemandResult sailPremiumSoldQty(int offered, double rate, double residualBefore) {
+  final residual = residualBefore.isNaN ? 0.0 : residualBefore.clamp(0.0, 0.999999).toDouble();
+  if (offered <= 0) return SailPremiumDemandResult(sold: 0, residualAfter: residual);
+  final raw = residual + offered * rate.clamp(0.0, 1.0);
+  final sold = (raw + 1e-9).floor().clamp(0, offered).toInt();
+  final after = (raw - sold).clamp(0.0, 0.999999).toDouble();
+  return SailPremiumDemandResult(sold: sold, residualAfter: after < 1e-9 ? 0 : after);
+}
 
 /// 신뢰도 변화(거래 보너스 제외한 가격 전략 몫):
 /// 박리다매 팔렸으면 +1, 프리미엄인데 절반 이상 안 팔리면 −1(+15%) / −3(+30%).
@@ -168,6 +198,8 @@ class SailSalePreview {
     required this.heatCount,
     required this.packagingFee,
     required this.trustDelta,
+    this.demandResidualBefore = 0,
+    this.demandResidualAfter = 0,
   });
 
   final bool ok;
@@ -213,6 +245,11 @@ class SailSalePreview {
 
   /// 가격 전략으로 인한 신뢰도 변화(거래 보너스 제외).
   final int trustDelta;
+
+  /// 프리미엄 수요 잔량(판매 전/후). 시장가 이하에서는 0이에요.
+  /// 미리보기는 잔량을 바꾸지 않고, 실제 판매 성공 때만 after를 저장해요.
+  final double demandResidualBefore;
+  final double demandResidualAfter;
 
   /// 단위 마진 = 내 판매가 − 내 총원가(상자당, 차별화 비용 전).
   int get unitMargin => listUnit - unitCost;

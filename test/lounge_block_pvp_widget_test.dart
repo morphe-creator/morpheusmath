@@ -12,6 +12,7 @@ import 'package:morpheusmath/core/services/settings_repository.dart';
 import 'package:morpheusmath/features/horong_orb/data/horong_orb_wallet.dart';
 import 'package:morpheusmath/features/lounge/presentation/lounge_screen.dart';
 import 'package:morpheusmath/features/lounge_block_game/data/lounge_block_ranking.dart';
+import 'package:morpheusmath/features/lounge_block_game/domain/lounge_block_engine.dart';
 import 'package:morpheusmath/features/lounge_block_pvp/data/pvp_entry.dart';
 import 'package:morpheusmath/features/lounge_block_pvp/data/pvp_room_memory.dart';
 import 'package:morpheusmath/features/lounge_block_pvp/domain/pvp_protocol.dart';
@@ -116,6 +117,92 @@ void main() {
     return s;
   }
 
+  testWidgets('대전 스킬 버튼 → 범위 선택 → 재선택 발동 → 상대 보드 반영', (t) async {
+    final s = await practice(
+      t,
+      settings: const PvpMatchSettings(
+        mode: PvpMatchMode.practiceAi,
+        rule: PvpBattleRule.skills,
+      ),
+    );
+    final c = s.controller;
+    final rival = s.ai.controller;
+    await t.runAsync(() async {
+      await c.start();
+      await rival.start();
+      await Future<void>.delayed(const Duration(milliseconds: 20));
+      c.board.hand[0] = LoungeBlockPiece(
+        cells: const [LoungeBlockPos(0, 0)],
+        colors: [1],
+      );
+      await c.place(0, 3, 3);
+      c.board.skillCharge = 180;
+    });
+    addTearDown(rival.dispose);
+    await pumpApp(
+      t,
+      LoungePvpBattleScreen(controller: c, countdown: false, autoResult: false),
+      size: const Size(800, 360),
+    );
+    await t.pump();
+    expect(c.canUseSkill, isTrue);
+    await t.tap(find.byKey(_k('pvp-skill-slot-0')));
+    await t.pump();
+    final board = rectOf(t, 'pvp-my-board');
+    final target = Offset(
+      board.left + board.width * 3.5 / 8,
+      board.top + board.height * 3.5 / 8,
+    );
+    await t.tapAt(target);
+    await t.pump();
+    expect(c.board.skillCharge, 180);
+    await t.tapAt(target);
+    await t.pump();
+    await t.pump();
+    expect(c.board.skillCharge, 80);
+    expect(c.board.cellAt(3, 3), 0);
+    expect(c.skillCastCount, 1);
+    expect(find.byKey(_k('pvp-skill-fx-1')), findsOneWidget);
+    await t.pump(const Duration(milliseconds: 1500));
+    await t.pump();
+    // The practice services subscribed in runAsync; allow their real event queue to drain.
+    await t.runAsync(
+      () async => Future<void>.delayed(const Duration(milliseconds: 30)),
+    );
+    await t.pump();
+    expect(rival.opponent?.board, c.board.boardSnapshot);
+    expect(rival.opponent?.lastSkillKind, 'red');
+    expect(t.takeException(), isNull);
+    await t.pumpWidget(const SizedBox());
+  });
+
+  testWidgets('작은 화면의 스킬전 선택이 새 방 설정으로 저장된다', (t) async {
+    final server = PvpMemoryServer(random: math.Random(4));
+    await pumpApp(
+      t,
+      LoungePvpLobbyScreen(service: InMemoryPvpRoomService(server, 'me')),
+      size: const Size(800, 360),
+      scale: 1.3,
+    );
+    await t.tap(find.byKey(_k('pvp-together-1v1')));
+    await t.pumpAndSettle();
+    await t.tap(find.byKey(_k('pvp-way-create')));
+    await t.pumpAndSettle();
+    expectInside(t, 'pvp-rule-combo', const Size(800, 360));
+    expectInside(t, 'pvp-rule-skills', const Size(800, 360));
+    await t.tap(find.byKey(_k('pvp-rule-skills')));
+    await t.pump();
+    await t.ensureVisible(find.byKey(_k('pvp-room-create')));
+    await t.tap(find.byKey(_k('pvp-room-create')));
+    await t.pump();
+    await t.pump();
+    final room = server.rooms.values.single;
+    expect(room.settings.rule, PvpBattleRule.skills);
+    expect(room.code.startsWith('0'), isTrue);
+    expect(t.takeException(), isNull);
+    await t.pumpWidget(const SizedBox());
+  });
+
   // ---------------- 3해상도 × 글자 2배율 ----------------
   for (final size in _sizes) {
     for (final scale in _scales) {
@@ -130,11 +217,23 @@ void main() {
           size: size,
           scale: scale,
         );
+        for (final k in ['pvp-together-1v1', 'pvp-tournament-open']) {
+          expectInside(t, k, size);
+        }
+        await t.tap(find.byKey(_k('pvp-together-1v1')));
+        await t.pumpAndSettle();
+        for (final k in ['pvp-way-create', 'pvp-way-join', 'pvp-way-invite']) {
+          expectInside(t, k, size);
+        }
+        await t.tap(find.byKey(_k('pvp-way-create')));
+        await t.pumpAndSettle();
         expect(t.takeException(), isNull);
         for (final k in [
           'pvp-lobby-settings',
           'pvp-lobby-room',
           'pvp-mode-ranked',
+          'pvp-rule-combo',
+          'pvp-rule-skills',
           'pvp-time-180',
           'pvp-colors-4',
         ]) {
@@ -151,7 +250,10 @@ void main() {
 
       testWidgets('대전 화면 넘침·겹침 없음 · $tag', (t) async {
         late PvpBattleScene scene;
-        await t.runAsync(() async => scene = await buildPvpBattleScene());
+        await t.runAsync(
+          () async =>
+              scene = await buildPvpBattleScene(rule: PvpBattleRule.skills),
+        );
         await pumpApp(
           t,
           LoungePvpBattleScreen(
@@ -300,6 +402,10 @@ void main() {
       t,
       LoungePvpLobbyScreen(service: InMemoryPvpRoomService(server, 'me')),
     );
+    await t.tap(find.byKey(_k('pvp-together-1v1')));
+    await t.pumpAndSettle();
+    await t.tap(find.byKey(_k('pvp-way-create')));
+    await t.pumpAndSettle();
     await t.tap(find.byKey(_k('pvp-room-create')));
     await t.pump();
     await t.pump();
@@ -313,6 +419,10 @@ void main() {
       t,
       LoungePvpLobbyScreen(service: InMemoryPvpRoomService(server, 'me')),
     );
+    await t.tap(find.byKey(_k('pvp-together-1v1')));
+    await t.pumpAndSettle();
+    await t.tap(find.byKey(_k('pvp-way-create')));
+    await t.pumpAndSettle();
     await t.tap(find.byKey(_k('pvp-mode-ranked')));
     await t.tap(find.byKey(_k('pvp-time-300')));
     await t.tap(find.byKey(_k('pvp-colors-4')));
@@ -335,6 +445,10 @@ void main() {
       LoungePvpLobbyScreen(service: InMemoryPvpRoomService(server, 'me')),
       orbs: 0,
     );
+    await t.tap(find.byKey(_k('pvp-together-1v1')));
+    await t.pumpAndSettle();
+    await t.tap(find.byKey(_k('pvp-way-create')));
+    await t.pumpAndSettle();
     await t.tap(find.byKey(_k('pvp-mode-friendly')));
     await t.pump();
     await t.tap(find.byKey(_k('pvp-room-create')));
@@ -358,7 +472,8 @@ void main() {
     expect(find.byKey(_k('pvp-my-board')), findsOneWidget);
     expect(find.byKey(_k('pvp-countdown')), findsOneWidget);
     expect(find.byKey(_k('pvp-trap-history')), findsOneWidget);
-    expect(find.byKey(_k('pvp-skill-slot-2')), findsOneWidget);
+    expect(find.byKey(_k('pvp-combo-only')), findsOneWidget);
+    expect(find.byKey(_k('pvp-skill-slot-2')), findsNothing);
     await t.pump(const Duration(seconds: 3));
     expect(find.byKey(_k('pvp-countdown')), findsNothing);
     expect(c.read(horongOrbControllerProvider).balance, 0);
@@ -372,6 +487,10 @@ void main() {
       LoungePvpLobbyScreen(service: InMemoryPvpRoomService(server, 'me')),
       orbs: 0,
     );
+    await t.tap(find.byKey(_k('pvp-together-1v1')));
+    await t.pumpAndSettle();
+    await t.tap(find.byKey(_k('pvp-way-create')));
+    await t.pumpAndSettle();
     await t.tap(find.byKey(_k('pvp-mode-ranked')));
     await t.pump();
     await t.tap(find.byKey(_k('pvp-room-create')));
@@ -394,6 +513,10 @@ void main() {
         LoungePvpLobbyScreen(service: InMemoryPvpRoomService(server, 'me')),
         admin: admin,
       );
+      await t.tap(find.byKey(_k('pvp-together-1v1')));
+      await t.pumpAndSettle();
+      await t.tap(find.byKey(_k('pvp-way-create')));
+      await t.pumpAndSettle();
       await t.tap(find.byKey(_k('pvp-mode-ranked')));
       await t.pump();
       await t.tap(find.byKey(_k('pvp-room-create')));
@@ -428,6 +551,10 @@ void main() {
       t,
       LoungePvpLobbyScreen(service: InMemoryPvpRoomService(server, 'me')),
     );
+    await t.tap(find.byKey(_k('pvp-together-1v1')));
+    await t.pumpAndSettle();
+    await t.tap(find.byKey(_k('pvp-way-join')));
+    await t.pumpAndSettle();
     await t.enterText(
       find.byKey(_k('pvp-code-field')),
       ' ${code.toLowerCase()} ',
@@ -440,13 +567,16 @@ void main() {
   });
 
   testWidgets('AI 연습 로비에서 공용 대전 배치가 열리고 함정 기록을 닫을 수 있다', (t) async {
-    await pumpApp(t, const LoungePvpLobbyScreen(), orbs: 0);
-    await t.ensureVisible(find.byKey(_k('pvp-practice-quick')));
-    await t.tap(find.byKey(_k('pvp-practice-quick')));
+    await pumpApp(t, const LoungePvpLobbyScreen(
+      initialSettings: PvpMatchSettings(mode: PvpMatchMode.practiceAi),
+    ), orbs: 0);
+    await t.ensureVisible(find.byKey(_k('pvp-practice-start')));
+    await t.tap(find.byKey(_k('pvp-practice-start')));
     await t.pump();
     await t.pump();
     await t.pump(const Duration(milliseconds: 400));
-    expect(find.byKey(_k('pvp-skill-slot-2')), findsOneWidget);
+    expect(find.byKey(_k('pvp-combo-only')), findsOneWidget);
+    expect(find.byKey(_k('pvp-skill-slot-2')), findsNothing);
     expect(find.byKey(_k('pvp-server-trap-log')), findsNothing);
     await t.pump(const Duration(seconds: 3));
     await t.tap(find.byKey(_k('pvp-trap-history')));
@@ -461,6 +591,27 @@ void main() {
     await t.pumpWidget(const SizedBox());
   });
 
+  testWidgets('호롱이 빠른 시작에서 스킬전 직접 선택', (t) async {
+    await pumpApp(t, const LoungePvpLobbyScreen(
+      initialSettings: PvpMatchSettings(mode: PvpMatchMode.practiceAi),
+    ), orbs: 0);
+    await t.ensureVisible(find.byKey(_k('pvp-rule-skills')));
+    await t.tap(find.byKey(_k('pvp-rule-skills')));
+    await t.pump();
+    await t.ensureVisible(find.byKey(_k('pvp-practice-start')));
+    await t.tap(find.byKey(_k('pvp-practice-start')));
+    await t.pump();
+    await t.pump();
+    await t.pump(const Duration(milliseconds: 400));
+    final battle = t.widget<LoungePvpBattleScreen>(
+      find.byType(LoungePvpBattleScreen),
+    );
+    expect(battle.controller.settings.rule, PvpBattleRule.skills);
+    expect(battle.controller.board.equippedSkills.length, 3);
+    expect(find.byKey(_k('pvp-skill-slot-2')), findsOneWidget);
+    expect(find.byKey(_k('pvp-combo-only')), findsNothing);
+    await t.pumpWidget(const SizedBox());
+  });
   testWidgets('콤보가 끊기면 실제 전송만 짧게 표시하고 기록은 따로 연다', (t) async {
     final s = await practice(t);
     final b = s.controller.board;
@@ -600,7 +751,10 @@ void main() {
     }
     await t.pump(const Duration(milliseconds: 500));
     expect(find.byKey(_k('pvp-server-trap-log')), findsNothing);
-    expect(find.byType(LoungePvpBattleScreen, skipOffstage: false), findsNothing);
+    expect(
+      find.byType(LoungePvpBattleScreen, skipOffstage: false),
+      findsNothing,
+    );
     expect(s.controller.finished, isTrue);
     expect(find.byKey(_k('pvp-result-title')), findsOneWidget);
     expect(find.byKey(_k('pvp-result-reason')), findsOneWidget);
@@ -617,7 +771,7 @@ void main() {
     await t.pump();
     await t.pump(const Duration(milliseconds: 400));
     expect(find.byType(LoungePvpLobbyScreen), findsOneWidget);
-    expect(find.byKey(_k('pvp-lobby-settings')), findsOneWidget);
+    expect(find.byKey(_k('pvp-step-together')), findsOneWidget);
   });
 
   testWidgets('토너먼트(오프라인): AI로 8명 채우기 → 시작 → 다른 경기 모의 진행', (t) async {

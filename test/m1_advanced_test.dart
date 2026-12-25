@@ -44,7 +44,7 @@ void main() {
         expect(ladder.steps.map((s) => s.level.number).toList(), [2, 3, 4]);
         expect(ladder.levels, [1, 2, 3, 4]);
         for (final s in ladder.steps) {
-          expect(s.typeTitles.length, 5);
+          expect(s.typeTitles.length, ladder.unitId == 'm1-integer' && s.level == ElemAdvancedLevel.deep ? 6 : 5);
           expect(s.seconds, greaterThan(0));
           final screens = s.guideScreens;
           expect(screens, isNotEmpty);

@@ -636,14 +636,6 @@ class _ClassroomHubScreenState extends State<ClassroomHubScreen>
                         ),
                       ),
                     ),
-                    if (widget.subject == ClassroomSubject.science)
-                      const Align(
-                        alignment: Alignment.topCenter,
-                        child: Padding(
-                          padding: EdgeInsets.only(top: 8),
-                          child: _ConstructionNotice(),
-                        ),
-                      ),
                     Positioned(
                       top: math.min(8.0, content.height * 0.012),
                       right: math.min(10.0, content.width * 0.012),
@@ -654,52 +646,6 @@ class _ClassroomHubScreenState extends State<ClassroomHubScreen>
               ),
             ),
           ],
-        ),
-      ),
-    );
-  }
-}
-
-class _ConstructionNotice extends StatelessWidget {
-  const _ConstructionNotice();
-
-  @override
-  Widget build(BuildContext context) {
-    return IgnorePointer(
-      child: DecoratedBox(
-        decoration: BoxDecoration(
-          color: const Color(0xE6FFF3C4),
-          borderRadius: BorderRadius.circular(10),
-          border: Border.all(color: const Color(0xFFD89B24), width: 1.2),
-          boxShadow: const [
-            BoxShadow(
-              color: Color(0x55000000),
-              blurRadius: 8,
-              offset: Offset(0, 3),
-            ),
-          ],
-        ),
-        child: const Padding(
-          padding: EdgeInsets.symmetric(horizontal: 14, vertical: 7),
-          child: Row(
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              Icon(
-                Icons.construction_outlined,
-                size: 17,
-                color: Color(0xFF8A5A00),
-              ),
-              SizedBox(width: 6),
-              Text(
-                '공사를 아직 진행하고 있습니다.',
-                style: TextStyle(
-                  color: Color(0xFF5A3A00),
-                  fontSize: 13,
-                  fontWeight: FontWeight.w800,
-                ),
-              ),
-            ],
-          ),
         ),
       ),
     );

@@ -412,7 +412,9 @@ String? horongMissionLocation(String levelId, EntranceArea? area) {
   if (levelId.startsWith('HST1-') || levelId.startsWith('HST2-')) {
     return '${AppRoutes.historyTopic}?levelId=$levelId';
   }
-  if (levelId.startsWith('AV12-')) return AppRoutes.childrenLearning;
+  if (levelId.startsWith('AV12-')) {
+    return '${AppRoutes.koreanVocabulary}?scope=elementary&grade=12';
+  }
   if (levelId.startsWith('MV34-') ||
       levelId.startsWith('KV-') ||
       levelId.contains('korean') ||

@@ -38,10 +38,51 @@ abstract final class HomeworkGradeMatch {
     required SchoolGrade? grade,
     required List<HomeworkTreeNode> subjectRoots,
     List<HomeworkTreeNode>? mathGradeRoots,
+    MathHomeworkMode mathMode = MathHomeworkMode.byGrade,
+    List<HomeworkTreeNode>? mathModeRoots,
   }) {
     if (grade == null) return (roots: subjectRoots, matched: false);
     if (subject == HomeworkSubject.math) {
-      final all = mathGradeRoots ?? MathHomeworkCatalog.byGrade();
+      final all =
+          mathModeRoots ??
+          (mathMode == MathHomeworkMode.byGrade ? mathGradeRoots : null) ??
+          MathHomeworkCatalog.rootsFor(mathMode);
+      if (mathMode == MathHomeworkMode.byConcept) {
+        final gradeGroups = mathGroupTitles(grade);
+        final gradeStageIds = <String>{
+          for (final group in mathGradeRoots ?? MathHomeworkCatalog.byGrade())
+            if (gradeGroups.contains(group.titleKo)) ...group.leafIds,
+        };
+        HomeworkTreeNode? prune(HomeworkTreeNode node) {
+          if (node.isLeaf) return gradeStageIds.contains(node.id) ? node : null;
+          final children = node.children
+              .map(prune)
+              .whereType<HomeworkTreeNode>()
+              .toList();
+          return children.isEmpty
+              ? null
+              : HomeworkTreeNode(
+                  id: node.id,
+                  titleKo: node.titleKo,
+                  detailKo: node.detailKo,
+                  children: children,
+                );
+        }
+
+        final picked = all.map(prune).whereType<HomeworkTreeNode>().toList();
+        return (
+          roots: picked.isEmpty ? all : picked,
+          matched: picked.isNotEmpty,
+        );
+      }
+      if (mathMode == MathHomeworkMode.byCenter) {
+        final id = 'mathl:${grade.index + 1}';
+        final picked = all.where((r) => r.id == id).toList();
+        return (
+          roots: picked.isEmpty ? all : picked,
+          matched: picked.isNotEmpty,
+        );
+      }
       final want = mathGroupTitles(grade);
       final picked = [
         for (final r in all)

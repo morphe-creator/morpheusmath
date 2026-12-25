@@ -1,0 +1,700 @@
+{
+  "files": 36,
+  "question_count": 206,
+  "choice_count": 1030,
+  "answer_distribution": {
+    "1": 40,
+    "4": 44,
+    "5": 32,
+    "2": 44,
+    "3": 46
+  },
+  "sole_longest": 24,
+  "sole_shortest": 17,
+  "first_four_all_distinct": 7,
+  "fifth_forced_remaining": 2,
+  "stage_summary": {
+    "8": {
+      "count": 12,
+      "mean_prose_chars": 1152.6,
+      "range": [
+        1092,
+        1191
+      ],
+      "q": 69
+    },
+    "9": {
+      "count": 12,
+      "mean_prose_chars": 1525.4,
+      "range": [
+        1257,
+        1586
+      ],
+      "q": 68
+    },
+    "10": {
+      "count": 12,
+      "mean_prose_chars": 2073.2,
+      "range": [
+        1956,
+        2191
+      ],
+      "q": 69
+    }
+  },
+  "missing": [],
+  "extra": [],
+  "errors": [],
+  "warnings": [],
+  "rows": [
+    {
+      "id": "ART-S10-01",
+      "file": "arts/ART-S10-01.txt",
+      "title": "예술 10단계 01 | 공공 예술을 평가하는 서로 다른 기준",
+      "stage": 10,
+      "prose_chars_approx": 1956,
+      "old_prose_chars_approx": 241,
+      "prose_lines_approx": 7,
+      "old_prose_lines_approx": 3,
+      "questions": 5,
+      "choices": 25,
+      "keys": "11451",
+      "sole_longest": [],
+      "sole_shortest": [
+        5
+      ],
+      "sha256": "87389273575c05100fb70acdc2cdadba7242195370d7df4522cacb81521549b5"
+    },
+    {
+      "id": "ART-S10-02",
+      "file": "arts/ART-S10-02.txt",
+      "title": "예술 10단계 02 | 오래된 그림의 여러 시간, 어떤 모습을 보존할까",
+      "stage": 10,
+      "prose_chars_approx": 1994,
+      "old_prose_chars_approx": 360,
+      "prose_lines_approx": 7,
+      "old_prose_lines_approx": 4,
+      "questions": 6,
+      "choices": 30,
+      "keys": "144244",
+      "sole_longest": [
+        5
+      ],
+      "sole_shortest": [],
+      "sha256": "75d37a3629062a71d6bc63c55534e1610b238547b6be80b1f7c14bf9cbd74e71"
+    },
+    {
+      "id": "ART-S10-03",
+      "file": "arts/ART-S10-03.txt",
+      "title": "예술 10단계 03 | 시를 무대로 옮길 때 남겨야 하는 것은 무엇일까",
+      "stage": 10,
+      "prose_chars_approx": 2044,
+      "old_prose_chars_approx": 373,
+      "prose_lines_approx": 7,
+      "old_prose_lines_approx": 4,
+      "questions": 6,
+      "choices": 30,
+      "keys": "523512",
+      "sole_longest": [],
+      "sole_shortest": [],
+      "sha256": "7521b6f5eae3b768cf90b802718322713e7e5f2acd5a7285edba18b03ee4947f"
+    },
+    {
+      "id": "ART-S8-01",
+      "file": "arts/ART-S8-01.txt",
+      "title": "예술 8단계 01 | 사진 한 장은 어디까지 사실을 보여 주는가",
+      "stage": 8,
+      "prose_chars_approx": 1140,
+      "old_prose_chars_approx": 177,
+      "prose_lines_approx": 4,
+      "old_prose_lines_approx": 3,
+      "questions": 5,
+      "choices": 25,
+      "keys": "41542",
+      "sole_longest": [
+        4
+      ],
+      "sole_shortest": [],
+      "sha256": "ca532c08a88c7cad006784f0c64def744af48ad46acb042fe9dcfebf5dc75dad"
+    },
+    {
+      "id": "ART-S8-02",
+      "file": "arts/ART-S8-02.txt",
+      "title": "예술 8단계 02 | 같은 그림에서 무엇이 먼저 눈에 띄는가",
+      "stage": 8,
+      "prose_chars_approx": 1092,
+      "old_prose_chars_approx": 187,
+      "prose_lines_approx": 4,
+      "old_prose_lines_approx": 1,
+      "questions": 6,
+      "choices": 30,
+      "keys": "333251",
+      "sole_longest": [
+        3
+      ],
+      "sole_shortest": [],
+      "sha256": "444735625f1f1d3c9069746408e33ca152487f7859c58b0cdfe0fbbe470339cf"
+    },
+    {
+      "id": "ART-S8-03",
+      "file": "arts/ART-S8-03.txt",
+      "title": "예술 8단계 03 | 같은 리듬 조각, 다른 연주의 인상",
+      "stage": 8,
+      "prose_chars_approx": 1105,
+      "old_prose_chars_approx": 141,
+      "prose_lines_approx": 4,
+      "old_prose_lines_approx": 1,
+      "questions": 6,
+      "choices": 30,
+      "keys": "134422",
+      "sole_longest": [],
+      "sole_shortest": [],
+      "sha256": "6f9e8cbef2d95fb4692ad11db9303ec751f2c2ef0c05c7a451d7ea838d296138"
+    },
+    {
+      "id": "ART-S9-01",
+      "file": "arts/ART-S9-01.txt",
+      "title": "예술 9단계 01 | 같은 자료, 다른 영상 주장",
+      "stage": 9,
+      "prose_chars_approx": 1557,
+      "old_prose_chars_approx": 50,
+      "prose_lines_approx": 6,
+      "old_prose_lines_approx": 1,
+      "questions": 5,
+      "choices": 25,
+      "keys": "22112",
+      "sole_longest": [],
+      "sole_shortest": [],
+      "sha256": "b9fc51345514a46f61a2d0facaee481f7bb5280d05b8064f953be0d5f46eaaa6"
+    },
+    {
+      "id": "ART-S9-02",
+      "file": "arts/ART-S9-02.txt",
+      "title": "예술 9단계 02 | 전시실의 길이 작품의 의미를 정하는가",
+      "stage": 9,
+      "prose_chars_approx": 1534,
+      "old_prose_chars_approx": 81,
+      "prose_lines_approx": 6,
+      "old_prose_lines_approx": 1,
+      "questions": 6,
+      "choices": 30,
+      "keys": "253343",
+      "sole_longest": [],
+      "sole_shortest": [],
+      "sha256": "9c958bdbf27c4c834c4ee35a197837110e48efda72ec347bc4de5360f652fa6d"
+    },
+    {
+      "id": "ART-S9-03",
+      "file": "arts/ART-S9-03.txt",
+      "title": "예술 9단계 03 | 무대의 빛이 인물의 마음을 말할 수 있는가",
+      "stage": 9,
+      "prose_chars_approx": 1486,
+      "old_prose_chars_approx": 105,
+      "prose_lines_approx": 6,
+      "old_prose_lines_approx": 1,
+      "questions": 6,
+      "choices": 30,
+      "keys": "311311",
+      "sole_longest": [],
+      "sole_shortest": [],
+      "sha256": "a5b0ee0f626ffa57d200c69b303e171a3af11567408c7abd4bf58ca7e36db0d2"
+    },
+    {
+      "id": "PEO-S10-01",
+      "file": "people/PEO-S10-01.txt",
+      "title": "인물 10단계 01 | 지역 인물의 평가를 다시 쓰는 법",
+      "stage": 10,
+      "prose_chars_approx": 2021,
+      "old_prose_chars_approx": 257,
+      "prose_lines_approx": 7,
+      "old_prose_lines_approx": 3,
+      "questions": 5,
+      "choices": 25,
+      "keys": "42153",
+      "sole_longest": [
+        3
+      ],
+      "sole_shortest": [
+        1,
+        2,
+        4
+      ],
+      "sha256": "2fdce4e8768d57124b1ddedddbb1ef907536f48c84f5511276a483f0c5ec241d"
+    },
+    {
+      "id": "PEO-S10-02",
+      "file": "people/PEO-S10-02.txt",
+      "title": "인물 10단계 02 | 공동 곡물 창고를 둘러싼 공로와 배분",
+      "stage": 10,
+      "prose_chars_approx": 2161,
+      "old_prose_chars_approx": 333,
+      "prose_lines_approx": 7,
+      "old_prose_lines_approx": 3,
+      "questions": 6,
+      "choices": 30,
+      "keys": "254222",
+      "sole_longest": [],
+      "sole_shortest": [
+        6
+      ],
+      "sha256": "6cf5b7553accfe63c5029323dc8a3a888c2dc2ed531aef1ee10f568a49f935d9"
+    },
+    {
+      "id": "PEO-S10-03",
+      "file": "people/PEO-S10-03.txt",
+      "title": "인물 10단계 03 | 사진 기록관의 편집과 인물 평가",
+      "stage": 10,
+      "prose_chars_approx": 2055,
+      "old_prose_chars_approx": 295,
+      "prose_lines_approx": 7,
+      "old_prose_lines_approx": 3,
+      "questions": 6,
+      "choices": 30,
+      "keys": "535513",
+      "sole_longest": [
+        5
+      ],
+      "sole_shortest": [
+        1,
+        6
+      ],
+      "sha256": "3f5bc2e69f419bbc3c33758a514411d6281e08dfbf0e54d4b6b830f37cc4ed55"
+    },
+    {
+      "id": "PEO-S8-01",
+      "file": "people/PEO-S8-01.txt",
+      "title": "인물 8단계 01 | 한 사람의 발명이 마을을 바꾸었나",
+      "stage": 8,
+      "prose_chars_approx": 1156,
+      "old_prose_chars_approx": 257,
+      "prose_lines_approx": 5,
+      "old_prose_lines_approx": 3,
+      "questions": 5,
+      "choices": 25,
+      "keys": "12431",
+      "sole_longest": [
+        4
+      ],
+      "sole_shortest": [
+        1
+      ],
+      "sha256": "e43a8b795e7d26b28c9d8b8097ef7eeec8a076ec2db3d0f16e3fc15c7d26bdc3"
+    },
+    {
+      "id": "PEO-S8-02",
+      "file": "people/PEO-S8-02.txt",
+      "title": "인물 8단계 02 | 공방의 안전 기록을 바꾼 사람",
+      "stage": 8,
+      "prose_chars_approx": 1172,
+      "old_prose_chars_approx": 325,
+      "prose_lines_approx": 5,
+      "old_prose_lines_approx": 3,
+      "questions": 6,
+      "choices": 30,
+      "keys": "543134",
+      "sole_longest": [],
+      "sole_shortest": [],
+      "sha256": "36daa006b6cd78641816830ee8c28e7cb5d21b62c1c43d73057df727f9871138"
+    },
+    {
+      "id": "PEO-S8-03",
+      "file": "people/PEO-S8-03.txt",
+      "title": "인물 8단계 03 | 우편 분류표의 개정과 오류 기록",
+      "stage": 8,
+      "prose_chars_approx": 1147,
+      "old_prose_chars_approx": 316,
+      "prose_lines_approx": 5,
+      "old_prose_lines_approx": 3,
+      "questions": 6,
+      "choices": 30,
+      "keys": "143445",
+      "sole_longest": [],
+      "sole_shortest": [
+        1
+      ],
+      "sha256": "6572a20131bf78d8fffcf9370b4e9cd30db1f87df8b94717874aaf315cf9bd81"
+    },
+    {
+      "id": "PEO-S9-01",
+      "file": "people/PEO-S9-01.txt",
+      "title": "인물 9단계 01 | 독립적인 기록인가, 되풀이된 기록인가",
+      "stage": 9,
+      "prose_chars_approx": 1551,
+      "old_prose_chars_approx": 349,
+      "prose_lines_approx": 6,
+      "old_prose_lines_approx": 5,
+      "questions": 5,
+      "choices": 25,
+      "keys": "24343",
+      "sole_longest": [],
+      "sole_shortest": [],
+      "sha256": "ba8e28076edde519ed806e43cc29cbc789c552124db1b1dd4a19aaf910c24c16"
+    },
+    {
+      "id": "PEO-S9-02",
+      "file": "people/PEO-S9-02.txt",
+      "title": "인물 9단계 02 | 순회 공연의 흔적과 인물의 명성",
+      "stage": 9,
+      "prose_chars_approx": 1257,
+      "old_prose_chars_approx": 429,
+      "prose_lines_approx": 4,
+      "old_prose_lines_approx": 11,
+      "questions": 6,
+      "choices": 30,
+      "keys": "342332",
+      "sole_longest": [
+        1,
+        5
+      ],
+      "sole_shortest": [
+        6
+      ],
+      "sha256": "8e9899c26ca57c154dd3d9b09440e26fd18b9c8bcd4794b9bb63aa17ea654566"
+    },
+    {
+      "id": "PEO-S9-03",
+      "file": "people/PEO-S9-03.txt",
+      "title": "인물 9단계 03 | 시장 저울 개선을 둘러싼 두 평가",
+      "stage": 9,
+      "prose_chars_approx": 1586,
+      "old_prose_chars_approx": 262,
+      "prose_lines_approx": 6,
+      "old_prose_lines_approx": 3,
+      "questions": 6,
+      "choices": 30,
+      "keys": "444551",
+      "sole_longest": [
+        3
+      ],
+      "sole_shortest": [],
+      "sha256": "ed577acfb6455139cd28f6e289f0c93fdb3d6b90b9e5ccd8d0f6ad4c44c16e48"
+    },
+    {
+      "id": "SCI-S10-01",
+      "file": "science/SCI-S10-01.txt",
+      "title": "모페스쿨 | 국어 비문학 · 과학 | 소리와 정보 기술 | 10단계",
+      "stage": 10,
+      "prose_chars_approx": 2003,
+      "old_prose_chars_approx": 606,
+      "prose_lines_approx": 7,
+      "old_prose_lines_approx": 3,
+      "questions": 5,
+      "choices": 25,
+      "keys": "53134",
+      "sole_longest": [
+        2
+      ],
+      "sole_shortest": [],
+      "sha256": "e13660935a1982e808c694c83611acfc336dd5d7c15684dbfd8d42dbf2fc854a"
+    },
+    {
+      "id": "SCI-S10-02",
+      "file": "science/SCI-S10-02.txt",
+      "title": "모페스쿨 | 국어 비문학 · 과학 | 고등 확장 | SCI-S10-02",
+      "stage": 10,
+      "prose_chars_approx": 2162,
+      "old_prose_chars_approx": 419,
+      "prose_lines_approx": 8,
+      "old_prose_lines_approx": 2,
+      "questions": 6,
+      "choices": 30,
+      "keys": "522523",
+      "sole_longest": [],
+      "sole_shortest": [],
+      "sha256": "764c8191cc2917e6a8c1db070234043459d4448542b20e4b78f2eb8eca560449"
+    },
+    {
+      "id": "SCI-S10-03",
+      "file": "science/SCI-S10-03.txt",
+      "title": "모페스쿨 | 국어 비문학 · 과학 | 고등 확장 | SCI-S10-03",
+      "stage": 10,
+      "prose_chars_approx": 2010,
+      "old_prose_chars_approx": 331,
+      "prose_lines_approx": 7,
+      "old_prose_lines_approx": 2,
+      "questions": 6,
+      "choices": 30,
+      "keys": "434124",
+      "sole_longest": [
+        3,
+        6
+      ],
+      "sole_shortest": [],
+      "sha256": "65599021069ac68375fca7c3ea472f07dcca405ab0c4120e0d36b24fdac2324c"
+    },
+    {
+      "id": "SCI-S8-01",
+      "file": "science/SCI-S8-01.txt",
+      "title": "모페스쿨 | 국어 비문학 · 과학 | 소리와 정보 기술 | 8단계",
+      "stage": 8,
+      "prose_chars_approx": 1158,
+      "old_prose_chars_approx": 272,
+      "prose_lines_approx": 5,
+      "old_prose_lines_approx": 2,
+      "questions": 5,
+      "choices": 25,
+      "keys": "22433",
+      "sole_longest": [
+        4
+      ],
+      "sole_shortest": [
+        5
+      ],
+      "sha256": "36b3b0efb918e1ce9b112fcf3b3d8a09420985e96ee9516951801659b4aaa5f8"
+    },
+    {
+      "id": "SCI-S8-02",
+      "file": "science/SCI-S8-02.txt",
+      "title": "모페스쿨 | 국어 비문학 · 과학 | 고등 확장 | SCI-S8-02",
+      "stage": 8,
+      "prose_chars_approx": 1179,
+      "old_prose_chars_approx": 436,
+      "prose_lines_approx": 5,
+      "old_prose_lines_approx": 3,
+      "questions": 6,
+      "choices": 30,
+      "keys": "354355",
+      "sole_longest": [
+        1
+      ],
+      "sole_shortest": [],
+      "sha256": "ad8479bc695246082d25feba24582abd5c39cf8186c4a546aa15c4a6a0cb947f"
+    },
+    {
+      "id": "SCI-S8-03",
+      "file": "science/SCI-S8-03.txt",
+      "title": "모페스쿨 | 국어 비문학 · 과학 | 고등 확장 | SCI-S8-03",
+      "stage": 8,
+      "prose_chars_approx": 1191,
+      "old_prose_chars_approx": 444,
+      "prose_lines_approx": 5,
+      "old_prose_lines_approx": 4,
+      "questions": 6,
+      "choices": 30,
+      "keys": "543141",
+      "sole_longest": [
+        6
+      ],
+      "sole_shortest": [],
+      "sha256": "25f83c85e1dbe2e735164a98d15ea366d6d815ecb471491ec29ea31a70f1e104"
+    },
+    {
+      "id": "SCI-S9-01",
+      "file": "science/SCI-S9-01.txt",
+      "title": "모페스쿨 | 국어 비문학 · 과학 | 소리와 정보 기술 | 9단계",
+      "stage": 9,
+      "prose_chars_approx": 1554,
+      "old_prose_chars_approx": 530,
+      "prose_lines_approx": 6,
+      "old_prose_lines_approx": 4,
+      "questions": 5,
+      "choices": 25,
+      "keys": "13141",
+      "sole_longest": [],
+      "sole_shortest": [
+        3
+      ],
+      "sha256": "901dfbba48cd7e85a416578754ee5f98e3b87e0b4284b4310d02628d95663c49"
+    },
+    {
+      "id": "SCI-S9-02",
+      "file": "science/SCI-S9-02.txt",
+      "title": "모페스쿨 | 국어 비문학 · 과학 | 고등 확장 | SCI-S9-02",
+      "stage": 9,
+      "prose_chars_approx": 1570,
+      "old_prose_chars_approx": 339,
+      "prose_lines_approx": 6,
+      "old_prose_lines_approx": 2,
+      "questions": 6,
+      "choices": 30,
+      "keys": "231225",
+      "sole_longest": [],
+      "sole_shortest": [],
+      "sha256": "7dd63b2cd7cd2c96af1691d358cc7cf5048956086d206e86e751a51491cde98a"
+    },
+    {
+      "id": "SCI-S9-03",
+      "file": "science/SCI-S9-03.txt",
+      "title": "모페스쿨 | 국어 비문학 · 과학 | 고등 확장 | SCI-S9-03",
+      "stage": 9,
+      "prose_chars_approx": 1500,
+      "old_prose_chars_approx": 465,
+      "prose_lines_approx": 6,
+      "old_prose_lines_approx": 4,
+      "questions": 6,
+      "choices": 30,
+      "keys": "425444",
+      "sole_longest": [
+        1,
+        4
+      ],
+      "sole_shortest": [
+        6
+      ],
+      "sha256": "9a037b283540c0b32d046f5108e783063185a778df09ceb8e3d2ee5a617325e5"
+    },
+    {
+      "id": "SOC-S10-01",
+      "file": "social_science/SOC-S10-01.txt",
+      "title": "모페스쿨 | 국어 비문학 | 고등 | SOC-S10-01",
+      "stage": 10,
+      "prose_chars_approx": 2191,
+      "old_prose_chars_approx": 470,
+      "prose_lines_approx": 8,
+      "old_prose_lines_approx": 2,
+      "questions": 6,
+      "choices": 30,
+      "keys": "412335",
+      "sole_longest": [],
+      "sole_shortest": [
+        6
+      ],
+      "sha256": "8457516614694d6a153403ce13652e73a3d752999d937ac22bfa1a244c3fdb3e"
+    },
+    {
+      "id": "SOC-S10-02",
+      "file": "social_science/SOC-S10-02.txt",
+      "title": "모페스쿨 | 국어 비문학 | 고등 | SOC-S10-02",
+      "stage": 10,
+      "prose_chars_approx": 2114,
+      "old_prose_chars_approx": 471,
+      "prose_lines_approx": 8,
+      "old_prose_lines_approx": 2,
+      "questions": 6,
+      "choices": 30,
+      "keys": "353324",
+      "sole_longest": [
+        4,
+        5
+      ],
+      "sole_shortest": [],
+      "sha256": "46a11dc384c0bb62a1714227a001a4d7f6f60d5f7e76a0008a5da3c03d2177c1"
+    },
+    {
+      "id": "SOC-S10-03",
+      "file": "social_science/SOC-S10-03.txt",
+      "title": "모페스쿨 | 국어 비문학 | 고등 | SOC-S10-03",
+      "stage": 10,
+      "prose_chars_approx": 2168,
+      "old_prose_chars_approx": 523,
+      "prose_lines_approx": 8,
+      "old_prose_lines_approx": 2,
+      "questions": 6,
+      "choices": 30,
+      "keys": "542513",
+      "sole_longest": [
+        6
+      ],
+      "sole_shortest": [],
+      "sha256": "e7d97462775bb44fc375a049e5296427dd42e885818458410e17bf949beb4ab8"
+    },
+    {
+      "id": "SOC-S8-01",
+      "file": "social_science/SOC-S8-01.txt",
+      "title": "모페스쿨 | 국어 비문학 | 고등 | SOC-S8-01",
+      "stage": 8,
+      "prose_chars_approx": 1177,
+      "old_prose_chars_approx": 370,
+      "prose_lines_approx": 4,
+      "old_prose_lines_approx": 2,
+      "questions": 6,
+      "choices": 30,
+      "keys": "122413",
+      "sole_longest": [
+        5
+      ],
+      "sole_shortest": [],
+      "sha256": "4a9adeb5f85c860f8e4e16b1394b52550bbe6f3f8820ebd613e808eec778c6ac"
+    },
+    {
+      "id": "SOC-S8-02",
+      "file": "social_science/SOC-S8-02.txt",
+      "title": "모페스쿨 | 국어 비문학 | 고등 | SOC-S8-02",
+      "stage": 8,
+      "prose_chars_approx": 1160,
+      "old_prose_chars_approx": 601,
+      "prose_lines_approx": 4,
+      "old_prose_lines_approx": 3,
+      "questions": 6,
+      "choices": 30,
+      "keys": "122425",
+      "sole_longest": [],
+      "sole_shortest": [
+        5,
+        6
+      ],
+      "sha256": "8fb96c06ee453477f020517f474ec5dac543b741c4bf72132d27ab834de0e34a"
+    },
+    {
+      "id": "SOC-S8-03",
+      "file": "social_science/SOC-S8-03.txt",
+      "title": "모페스쿨 | 국어 비문학 | 고등 | SOC-S8-03",
+      "stage": 8,
+      "prose_chars_approx": 1154,
+      "old_prose_chars_approx": 555,
+      "prose_lines_approx": 4,
+      "old_prose_lines_approx": 3,
+      "questions": 6,
+      "choices": 30,
+      "keys": "341211",
+      "sole_longest": [],
+      "sole_shortest": [],
+      "sha256": "756fa500e80e7ae71c598ad9600b86372829f18efa673f96a5a016a85bbd4cf7"
+    },
+    {
+      "id": "SOC-S9-01",
+      "file": "social_science/SOC-S9-01.txt",
+      "title": "모페스쿨 | 국어 비문학 | 고등 | SOC-S9-01",
+      "stage": 9,
+      "prose_chars_approx": 1567,
+      "old_prose_chars_approx": 363,
+      "prose_lines_approx": 6,
+      "old_prose_lines_approx": 2,
+      "questions": 5,
+      "choices": 25,
+      "keys": "22135",
+      "sole_longest": [
+        1,
+        3
+      ],
+      "sole_shortest": [],
+      "sha256": "1b7892ddeb076a37f748893714df4a2996a23a57ad40f79822490ee68e5a12ae"
+    },
+    {
+      "id": "SOC-S9-02",
+      "file": "social_science/SOC-S9-02.txt",
+      "title": "모페스쿨 | 국어 비문학 | 고등 | SOC-S9-02",
+      "stage": 9,
+      "prose_chars_approx": 1566,
+      "old_prose_chars_approx": 534,
+      "prose_lines_approx": 6,
+      "old_prose_lines_approx": 3,
+      "questions": 6,
+      "choices": 30,
+      "keys": "335123",
+      "sole_longest": [
+        5
+      ],
+      "sole_shortest": [],
+      "sha256": "4e1ee1cd8b571c3f98be3c3da0cdf2a301a0d6259251dfcd4c11b1fb4ce84c7d"
+    },
+    {
+      "id": "SOC-S9-03",
+      "file": "social_science/SOC-S9-03.txt",
+      "title": "모페스쿨 | 국어 비문학 | 고등 | SOC-S9-03",
+      "stage": 9,
+      "prose_chars_approx": 1577,
+      "old_prose_chars_approx": 664,
+      "prose_lines_approx": 6,
+      "old_prose_lines_approx": 3,
+      "questions": 6,
+      "choices": 30,
+      "keys": "231452",
+      "sole_longest": [],
+      "sole_shortest": [
+        6
+      ],
+      "sha256": "6d9dc43792a2153a2ff23d7433bf275bff6a905bc97c73d5c428f216f3c2b365"
+    }
+  ]
+}

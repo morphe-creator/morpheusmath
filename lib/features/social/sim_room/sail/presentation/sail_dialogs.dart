@@ -227,11 +227,23 @@ class _SailSellDialogState extends State<SailSellDialog> {
           for (final t in SailPriceTier.values)
             ChoiceChip(
               key: ValueKey('sail-tier-${t.name}'),
-              label: Text(t.label),
+              label: Text(t.isPremium &&
+                      !c.engine.variableUnlocked(SailVariable.premiumSale)
+                  ? '${t.label} · Lv3'
+                  : t.label),
               selected: tier == t,
-              onSelected: (_) => setState(() => tier = t),
+              onSelected: t.isPremium &&
+                      !c.engine.variableUnlocked(SailVariable.premiumSale)
+                  ? null
+                  : (_) => setState(() => tier = t),
             ),
         ]),
+        if (!c.engine.variableUnlocked(SailVariable.premiumSale))
+          Padding(
+            padding: const EdgeInsets.only(top: 4),
+            child: Text(c.engine.lockedMessage(SailVariable.premiumSale),
+                style: kSailDim.copyWith(color: SailColors.warn)),
+          ),
         Padding(padding: const EdgeInsets.only(top: 4), child: Text(_tierHelp(tier), style: kSailDim)),
         _section('② 차별화 전략'),
         if (!tier.isPremium)
@@ -484,16 +496,33 @@ class SailRouteDetailDialog extends StatelessWidget {
           _kv('순조로울 때', '${o.baseDays.toStringAsFixed(1)}일 (현실 ${sailDuration(o.realMinutes * 60000)})'),
           _kv('보급품 계획', '${o.plannedDays}일'),
         ])),
+        if (o.windNote.isNotEmpty) ...[
+          _section('바람 방향·몬순'),
+          _box(Column(children: [
+            _kv('바람 판정', o.windLabel),
+            Text(o.windNote, style: kSailBody.copyWith(fontSize: 12.5)),
+            _kv('아미나 예보 신뢰도', '${(o.forecastReliability * 100).round()}%'),
+          ])),
+        ],
         _section('위험 확률'),
         _box(Column(children: [
-          _kv('$raidWord 습격', '${(o.raidChance * 100).round()}%', color: o.raidChance >= 0.15 ? SailColors.danger : SailColors.warn),
-          _kv('호위병이 막아 낼 확률', '${(o.defendChance * 100).round()}%', color: SailColors.good),
-          _kv('못 막았을 때 화물 손실률', '${(o.lossRate * 100).round()}%', color: SailColors.warn),
+          _kv('$raidWord 조우 확률', '${(o.raidChance * 100).round()}%', color: o.raidChance >= 0.15 ? SailColors.danger : SailColors.warn),
+          _kv('호위병·선체 방어', '${(o.defendChance * 100).round()}%', color: SailColors.good),
+          _kv('전투 패배 시 화물 손실 상한', '${(o.lossRate * 100).round()}%', color: SailColors.warn),
+          const Text('탐지하면 도주·전투·양도·협상을 골라요. 선원은 모두 안전해요.', style: kSailDim),
           if (r.stormExposure > 1) _kv('폭풍 노출', '×${r.stormExposure}', color: SailColors.danger),
+          if (o.governmentNote.isNotEmpty) ...[
+            _kv('정부 순찰 강도', '×${o.patrolStrength.toStringAsFixed(2)}'),
+            _kv('해적 출몰 배율', '×${o.pirateActivityMul.toStringAsFixed(2)}',
+                color: o.pirateActivityMul > 1
+                    ? SailColors.danger
+                    : SailColors.good),
+            Text(o.governmentNote, style: kSailBody.copyWith(fontSize: 12.5)),
+          ],
           if (o.customsChance > 0) _kv('관세 검문', '${(o.customsChance * 100).round()}%', color: SailColors.warn),
-          if (r.tollPerCrate > 0) _kv('통행세', '상자당 ${r.tollPerCrate}두캇', color: SailColors.warn),
+          if (r.tollPerCrate > 0 && o.customsChance > 0) _kv('통행세', '상자당 ${r.tollPerCrate}두캇', color: SailColors.warn),
         ])),
-        _section('3일 날씨 예보 (정확도 ${(o.accuracy * 100).round()}%)'),
+        _section(o.weatherOn ? '3일 날씨 예보 (정확도 ${(o.accuracy * 100).round()}%)' : '날씨 위험은 항해 Lv 2부터 열려요'),
         _box(Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
           for (final g in regions)
             Padding(
@@ -555,6 +584,8 @@ class SailEstimateDialog extends StatelessWidget {
     required this.quiz,
     required this.quizPick,
     required this.reveal,
+    this.trustReward = false,
+    this.advisorAssisted = false,
     required this.autoSell,
     required this.plannedCrates,
     required this.prices,
@@ -565,19 +596,42 @@ class SailEstimateDialog extends StatelessWidget {
   final List<SailQuizChoice> quiz;
   final int? quizPick;
   final bool reveal;
+  final bool trustReward;
+  final bool advisorAssisted;
   final bool autoSell;
+
+  bool get solved => reveal || quizPick != null || advisorAssisted;
   final int plannedCrates;
   final List<SailDeparturePrice> prices;
   final ValueChanged<int> onPick;
   final VoidCallback onSkip;
+
+  String _feedback() {
+    final l = est.ledger;
+    final formula = '총수입 ${sailFmt(l.totalRevenue)} − 총비용 ${sailFmt(l.totalCost)} = ${sailSigned(l.net)}두캇이에요.';
+    if (advisorAssisted || quizPick == null) {
+      return '호롱이: $formula 풀이를 확인했으니 이 정산서는 보상 없이 진행해요.';
+    }
+    final selected = quiz[quizPick!];
+    if (selected.correct) {
+      final reward = trustReward
+          ? '시세와 계획이 그대로라면 출항할 때 신뢰도 보너스를 받아요.'
+          : '신뢰도가 해금되기 전에는 연습 기록만 남아요.';
+      return '호롱이: 정답이에요! $formula $reward';
+    }
+    return '호롱이: 아쉬워요. ${selected.why} $formula 이번에는 보상 없이 출항해요.';
+  }
 
   String _quoteCaption(SailDeparturePrice price) {
     final amount = price.unitPrice;
     if (amount == null) return '시세 미확인';
     final source = switch (price.source) {
       SailDeparturePriceSource.current => '상관의 현재 시세',
-      SailDeparturePriceSource.rumor =>
-        (price.ageDays ?? 0) < 1 ? '구매한 소문 · 하루 미만' : '구매한 소문 · ${price.ageDays!.floor()}일 전',
+      SailDeparturePriceSource.rumor => price.ageDays == null
+          ? '구매한 소문 · 신선도는 Lv2부터'
+          : price.ageDays! < 1
+              ? '구매한 소문 · 하루 미만'
+              : '구매한 소문 · ${price.ageDays!.floor()}일 전',
       SailDeparturePriceSource.unknown => '시세 미확인',
     };
     return '상자당 ${sailFmt(amount)}두캇 ($source)';
@@ -614,10 +668,22 @@ class SailEstimateDialog extends StatelessWidget {
               style: kSailDim,
             ),
           ),
+        if (est.windNote.isNotEmpty) Text('바람: ${est.windNote}', style: kSailDim),
+        if (est.governmentNote.isNotEmpty)
+          Text('정부 세율·순찰: ${est.governmentNote}',
+              style: kSailDim.copyWith(color: SailColors.warn)),
+        if (est.tutorialMinutes != null)
+          Text('첫 왕복 튜토리얼: 현실 약 ${est.tutorialMinutes}분으로 압축돼요. 이후 항해는 비동기 시간이에요.',
+              style: kSailDim.copyWith(color: SailColors.gold)),
+        if (est.netLow != null && (!est.revenueKnown || solved))
+          Text('예상 순이익 범위 ${sailSigned(est.netLow!)}~${sailSigned(est.netHigh!)}두캇 (정보 품질 반영)',
+              style: kSailDim),
+        for (final contrib in est.contributions)
+          Text(contrib.displayText, style: kSailDim),
         if (est.revenueKnown)
           const Text('예상액은 상자당 참고 시세 × 수량이에요. 화물 손실·지연·가격 변동이 생기면 실제 정산액은 달라져요.', style: kSailDim),
         const SizedBox(height: 6),
-        sailLedgerBox(est.ledger, showTotal: est.revenueKnown && (reveal || quizPick != null)),
+        sailLedgerBox(est.ledger, showTotal: est.revenueKnown && solved),
         if (!est.revenueKnown && autoSell && plannedCrates > 0)
           const Padding(
             padding: EdgeInsets.only(top: 6),
@@ -625,20 +691,27 @@ class SailEstimateDialog extends StatelessWidget {
           ),
         if (est.revenueKnown) ...[
           const SizedBox(height: 8),
-          const Text('🧮 계산 미션: 예상 순이익(수입 − 비용)은 얼마일까요? 맞히면 신뢰도 보너스!', style: kSailBody),
+          Text(
+            advisorAssisted
+                ? '호롱이: 회계사의 도움을 받은 정산서예요. 계산 미션 보상은 없어요.'
+                : trustReward
+                    ? '호롱이의 계산 미션: 예상 순이익(수입 − 비용)은 얼마일까요? 맞히면 출항 시 신뢰도 보너스!'
+                    : '호롱이의 계산 미션: 예상 순이익(수입 − 비용)은 얼마일까요? 지금은 계산 연습이에요. 신뢰도 해금 후 보너스가 생겨요.',
+            style: kSailBody,
+          ),
           const SizedBox(height: 4),
           Wrap(spacing: 6, runSpacing: 6, children: [
             for (var i = 0; i < quiz.length; i++)
               SailHoloButton(
                 key: ValueKey('sail-quiz-$i'),
                 dense: true,
-                color: quizPick == null
+                color: !solved
                     ? SailColors.holo
                     : (quiz[i].correct ? SailColors.good : (quizPick == i ? SailColors.danger : SailColors.textDim)),
-                label: '${sailFmt(quiz[i].value)}두캇',
-                onPressed: quizPick == null ? () => onPick(i) : null,
+                label: '${solved && quiz[i].correct ? '정답 · ' : ''}${sailFmt(quiz[i].value)}두캇',
+                onPressed: !solved ? () => onPick(i) : null,
               ),
-            if (quizPick == null && !reveal)
+            if (!solved)
               SailHoloButton(
                 key: const ValueKey('sail-quiz-skip'),
                 dense: true,
@@ -647,13 +720,24 @@ class SailEstimateDialog extends StatelessWidget {
                 onPressed: onSkip,
               ),
           ]),
-          if (quizPick != null)
+          if (solved)
             Padding(
               padding: const EdgeInsets.only(top: 4),
-              child: Text(
-                quiz[quizPick!].correct ? '정답이에요! ${quiz[quizPick!].why} 출항하면 보너스를 받아요.' : '아쉬워요. ${quiz[quizPick!].why}',
-                style: kSailBody.copyWith(color: quiz[quizPick!].correct ? SailColors.good : SailColors.warn),
-              ),
+              child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                const SailHorong(size: 40),
+                const SizedBox(width: 6),
+                Expanded(
+                  child: Text(
+                    _feedback(),
+                    key: const ValueKey('sail-quiz-feedback'),
+                    style: kSailBody.copyWith(
+                      color: quizPick != null && quiz[quizPick!].correct
+                          ? SailColors.good
+                          : SailColors.warn,
+                    ),
+                  ),
+                ),
+              ]),
             ),
         ],
       ],

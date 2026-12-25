@@ -15,7 +15,10 @@ import 'package:morpheusmath/features/social/sim_room/sail/domain/sail_world.dar
 const int t0 = 1767225600000; // 2026-01-01 00:00 UTC 근처 고정 시각
 const int day = kSailMsPerGameDay;
 
-SailEngine fresh({int seed = 42}) => SailEngine(SailEngine.newState(seed: seed, nowMs: t0));
+// Patch 2: 기존 전체 변수 시스템 테스트는 경험자(Lv4) 기준으로 봐요.
+// Lv1~2 중립화는 Patch 2 테스트가 따로 검증해요.
+SailEngine fresh({int seed = 42}) =>
+    SailEngine(SailEngine.newState(seed: seed, nowMs: t0, unlockedLevel: 4));
 
 // ── 독립 재계산(엔진 코드를 쓰지 않고 규칙만으로) ──
 double refRole(SailGoodRole r) => switch (r) {
@@ -612,28 +615,21 @@ void main() {
             revenue += refTradeTotal(e.state.seed, dest, g.key, arriveDay, p0, g.value, buying: false);
           }
         }
-        // P1 푹 쉰 선원 보너스(독립 계산): 시즌 시작 뒤 처음 떠나는 배라 시즌 시작부터 쉰 시간으로 정해요.
-        final restPct = (((start - e.state.seasonStartMs) / (60 * 60 * 1000) - kSailRestFreeHours) * kSailRestPctPerHour)
-            .floor()
-            .clamp(0, kSailRestMaxPct)
-            .toInt();
-        if (restPct > 0 && v.crates > 0) {
-          var kept = 0;
-          for (final g in rem.entries) {
-            kept += ((v.cargoCost[g.key] ?? 0) * g.value / (v.cargo[g.key] ?? g.value)).round();
-          }
-          final bonus = (kept * restPct / 100).round();
-          revenue += bonus;
-        }
+        // Patch 1B: 오래 쉬어도 현금 보너스 수입은 없어요.
         final costs = refCosts(e, v);
         final goldPre = e.state.gold;
         if (v.arriveMs > e.state.seasonEndMs) continue;
+        // Patch 4B 조우 항해는 전투 손실·현상금이 섞이므로 독립
+        // 재계산 대상에서 빼고 Patch 4B 테스트가 따로 검증해요.
+        if (v.encounter != null) continue;
         e.sync(v.arriveMs);
         final s = v.settlement!;
         final cargoCost = v.autoSell ? v.cargoCost.values.fold(0, (a, b) => a + b) : 0;
         final okCost = s.ledger.totalCost == costs;
         final okRev = s.ledger.totalRevenue == revenue;
-        final okGold = e.state.gold == goldPre + revenue - (costs - cargoCost - v.prepaid);
+        // 정산 뒤 금화가 음수면 부족분은 긴급 대출로 전환돼 금화는 0이에요.
+        final rawGold = goldPre + revenue - (costs - cargoCost - v.prepaid);
+        final okGold = e.state.gold == (rawGold < 0 ? 0 : rawGold);
         final okNet = s.net == revenue - costs;
         if (!(okCost && okRev && okGold && okNet)) mismatches++;
         // 잃은 화물 + 판 화물(또는 창고) = 실은 화물

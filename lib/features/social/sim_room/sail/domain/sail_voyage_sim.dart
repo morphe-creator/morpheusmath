@@ -122,6 +122,7 @@ List<SailLedgerLine> sailCostLines({
   int customs = 0,
   int bonus = 0,
   double taxMul = 1.0,
+  bool tollOn = true,
 }) {
   final crates = cargo.values.fold(0, (a, b) => a + b);
   final persons = sailSupplyPersons(t, crew);
@@ -157,10 +158,13 @@ List<SailLedgerLine> sailCostLines({
     if (t.caravan)
       SailLedgerLine('caravan', '카라반 운임', kSailCaravanBaseFee + crates * kSailCaravanPerCrateDay * billedDays,
           '$kSailCaravanBaseFee + $crates상자 × $kSailCaravanPerCrateDay두캇 × $billedDays일'),
-    if (route.tollPerCrate > 0 && crates > 0)
+    if (tollOn && route.tollPerCrate > 0 && crates > 0)
       SailLedgerLine('toll', '국경 통행세', route.tollPerCrate * crates, '${route.tollPerCrate}두캇 × $crates상자'),
-    SailLedgerLine('tax', '${sailPort(dest).name} 입항세${taxMul == 1.0 ? '' : ' (브랜드 ×$taxMul)'}',
-        taxMul == 1.0 ? sailPortTax(dest, t) : (sailPortTax(dest, t) * taxMul).round()),
+    SailLedgerLine(
+        'tax',
+        '${sailPort(dest).name} 입항세${taxMul == 1.0 ? '' : ' (세율 ×${taxMul.toStringAsFixed(2)})'}',
+        taxMul == 1.0 ? sailPortTax(dest, t) : (sailPortTax(dest, t) * taxMul).round(),
+        taxMul == 1.0 ? '' : '브랜드·정부 세율 사건 반영'),
     if (emergency > 0) SailLedgerLine('emergency', '비상 보급품(2배 값)', emergency),
     if (customs > 0) SailLedgerLine('customs', '관세 검문 추가 세금', customs),
     if (bonus > 0) SailLedgerLine('bonus', '호위병 포상금', bonus),
@@ -168,23 +172,36 @@ List<SailLedgerLine> sailCostLines({
   return lines;
 }
 
-/// 습격 확률(호위병·선체 방어로 줄어요).
-double sailRaidChance(SailRoute route, SailCrew crew, SailTransport t, SailNews? news) {
+/// 습격 확률(호위병·선체 방어로 줄어요). [raidScale]은 레벨별 약한 해적
+/// 배율이에요(Lv1 0, Lv2 0.35, Lv3 0.7, Lv4 1).
+double sailRaidChance(SailRoute route, SailCrew crew, SailTransport t, SailNews? news,
+    {double raidScale = 1.0}) {
   final mitig = math.max(0.3, 1 - 0.1 * crew.guards - 0.08 * t.defense);
-  return (route.raidRisk * (news?.raidFactor(route) ?? 1.0) * mitig).clamp(0.0, 0.95);
+  return (route.raidRisk * raidScale * (news?.raidFactor(route) ?? 1.0) * mitig)
+      .clamp(0.0, 0.95)
+      .toDouble();
 }
 
-/// 습격을 막아 낼 확률.
-double sailDefendChance(SailCrew crew, SailTransport t) =>
-    math.min(0.9, 0.1 + 0.12 * crew.guards + 0.1 * t.defense);
+/// 습격을 막아 낼 확률. [bonus]는 라시드 기여·선원 피로도 보정이에요.
+double sailDefendChance(SailCrew crew, SailTransport t, {double bonus = 0}) =>
+    (0.1 + 0.12 * crew.guards + 0.1 * t.defense + bonus).clamp(0.0, 0.9).toDouble();
 
-/// 막지 못했을 때 빼앗기는 화물 비율.
-double sailRaidLossRate(SailCrew crew, SailTransport t) =>
-    math.max(0.1, 0.4 - 0.03 * crew.guards - 0.03 * t.defense);
+/// 막지 못했을 때 빼앗기는 화물 비율. [cap]은 레벨별 손실 상한이에요.
+double sailRaidLossRate(SailCrew crew, SailTransport t, {double cap = 1.0}) =>
+    math.min(cap, math.max(0.1, 0.4 - 0.03 * crew.guards - 0.03 * t.defense));
 
-/// 관세 검문 확률.
-double sailCustomsChance(SailRoute route, SailNews? news) =>
-    (route.customsRisk * (news?.type == SailNewsType.war ? 1.5 : 1.0)).clamp(0.0, 0.95);
+/// 관세 검문 확률. 정부 세금 변수가 잠긴 레벨에서는 중립(0)이에요.
+/// [patrolMul]은 정부 순찰·민란 배율이에요(Patch 4A: 순찰이 강하면
+/// 검문이 늘고, 민란으로 통제가 무너지면 줄어요).
+double sailCustomsChance(SailRoute route, SailNews? news,
+        {bool customsOn = true, double patrolMul = 1.0}) =>
+    customsOn
+        ? (route.customsRisk *
+                (news?.type == SailNewsType.war ? 1.5 : 1.0) *
+                patrolMul)
+            .clamp(0.0, 0.95)
+            .toDouble()
+        : 0.0;
 
 /// 폭풍 하루 화물 손상 비율(항해사 1명당 30%씩 줄어요).
 double sailStormDamageRate(int navigators) => 0.06 * (1 - 0.3 * navigators.clamp(0, kSailMaxNavigators));
@@ -203,6 +220,8 @@ class SailScript {
     required this.emergency,
     required this.customs,
     required this.bonus,
+    this.encounterAtProgress,
+    this.encounterDayOffset,
   });
 
   final double baseDays;
@@ -217,6 +236,10 @@ class SailScript {
   final int emergency;
   final int customs;
   final int bonus;
+
+  /// Patch 4B 조우 탐지 지점(진행률·출발 뒤 게임일). 조우가 없으면 null.
+  final double? encounterAtProgress;
+  final double? encounterDayOffset;
 
   int get billedDays => math.max(1, actualDays.ceil());
 }
@@ -256,13 +279,27 @@ SailScript sailSimulateVoyage({
   double damageMul = 1.0,
   /// 선원 동료(적재 관리)의 폭풍 화물 피해 배율.
   double stormDamageMul = 1.0,
+  /// Patch 2 레벨 중립화: 날씨·뉴스·습격·검문을 끄거나 약하게 해요.
+  bool weatherOn = true,
+  bool newsOn = true,
+  double raidScale = 1.0,
+  double raidLossCap = 1.0,
+  bool customsOn = true,
+  double defendBonus = 0.0,
+  /// Patch 4A 정부 순찰·민란: 해적·산적 출몰 배율과 관세 검문 배율.
+  /// Patch 4B 조우 전투도 같은 배율로 조우를 판정해요.
+  double raidMul = 1.0,
+  double customsMul = 1.0,
+  /// Patch 4B: 습격을 즉시 손실로 확정하지 않고 해적 조우 탐지
+  /// 사건으로 멈춰요. 선택·전투 결과는 엔진이 도착 정산 전에 반영해요.
+  bool encounterMode = false,
 }) {
   final vk = sailHash(voyageId);
   final base = daysMul == 1.0 ? sailBaseDays(route, t, crew) : math.max(0.5, sailBaseDays(route, t, crew) * daysMul);
   final shieldNote = damageMul < 1 ? ' (항해 보호막이 피해를 절반으로 줄였어요)' : '';
   final planned = sailPlannedDays(base);
   final regions = route.regionsFrom(from);
-  final news = sailNewsAt(seed, launchDay);
+  final news = newsOn ? sailNewsAt(seed, launchDay) : null;
   final remaining = Map<String, int>.from(cargo);
   final lost = <String, int>{};
   final events = <SailVoyageEvent>[];
@@ -290,11 +327,18 @@ SailScript sailSimulateVoyage({
   add(SailVoyageEventType.depart, 0, '${t.label}이(가) ${sailPort(from).name}을(를) 떠났어요.');
 
   // 습격·검문 판정(출발 순간 정해져요).
-  final raidP = raidAdd == 0 ? sailRaidChance(route, crew, t, news) : (sailRaidChance(route, crew, t, news) + raidAdd).clamp(0.0, 0.95);
-  final raidHappens = sailRand(seed, [vk, 401]) < raidP;
+  final raidBase = sailRaidChance(route, crew, t, news, raidScale: raidScale);
+  final raidP = raidScale == 0
+      ? 0.0
+      : (raidBase * raidMul + raidAdd).clamp(0.0, 0.95).toDouble();
+  final raidHappens = raidP > 0 && sailRand(seed, [vk, 401]) < raidP;
   final raidAt = 0.2 + 0.6 * sailRand(seed, [vk, 402]);
-  final defended = sailRand(seed, [vk, 403]) < sailDefendChance(crew, t);
-  final customsHappens = route.customsRisk > 0 && sailRand(seed, [vk, 404]) < sailCustomsChance(route, news);
+  final defended = sailRand(seed, [vk, 403]) < sailDefendChance(crew, t, bonus: defendBonus);
+  final customsHappens = customsOn &&
+      route.customsRisk > 0 &&
+      sailRand(seed, [vk, 404]) <
+          sailCustomsChance(route, news,
+              customsOn: customsOn, patrolMul: customsMul);
   const customsAt = 0.5;
 
   var day = 0.0;
@@ -304,11 +348,13 @@ SailScript sailSimulateVoyage({
   var sawTail = false, sawHead = false, sawFog = false, sawRain = false;
   var raidDone = !raidHappens, customsDone = !customsHappens;
   var customs = 0, bonus = 0;
+  double? encounterDay;
   while (left > 1e-9 && i < 400) {
     final regionIdx = math.min(regions.length - 1, (progress * regions.length).floor());
     final region = regions[regionIdx];
     final absDay = (launchDay + day).floor();
-    final w = sailWeatherAt(seed, region, absDay, stormExposure: route.stormExposure);
+    final w = sailWeatherAt(seed, region, absDay,
+        stormExposure: route.stormExposure, weatherRiskOn: weatherOn, newsOn: newsOn);
     dayWeather.add(w);
     dayRegion.add(region);
     final eff = sailEffectiveSpeed(w, crew.navigators);
@@ -367,9 +413,12 @@ SailScript sailSimulateVoyage({
     if (!customsDone && before < customsAt && after >= customsAt) {
       customsDone = true;
       pending.add((customsAt, (d) {
-        customs = math.max(10, (cargoCostTotal * 0.08).round());
+        // 기본 8%에 정부 세율·순찰 배율을 곱해요(3~16%로 제한).
+        final rate = (0.08 * customsMul).clamp(0.03, 0.16).toDouble();
+        customs = math.max(10, (cargoCostTotal * rate).round());
         add(SailVoyageEventType.customsCheck, d,
-            '관세 검문에 걸려 화물 값의 8%인 $customs두캇을 더 냈어요.', amount: customs);
+            '관세 검문에 걸려 화물 값의 ${(rate * 100).round()}%인 $customs두캇을 더 냈어요.',
+            amount: customs);
       }));
     }
     if (!raidDone && before < raidAt && after >= raidAt) {
@@ -377,14 +426,19 @@ SailScript sailSimulateVoyage({
       pending.add((raidAt, (d) {
         final who = route.kind == SailRouteKind.sea ? '해적' : '산적';
         final type = route.kind == SailRouteKind.sea ? SailVoyageEventType.pirateAttack : SailVoyageEventType.banditAttack;
-        if (defended && crew.guards > 0) {
+        if (encounterMode) {
+          // Patch 4B: 탐지 사건만 남기고 화물 손실은 조우 결과로 정해요.
+          encounterDay = d;
+          add(type, d,
+              '$who선을 탐지했어요. 도주·전투·양도·협상 중 하나를 골라요. 선원은 모두 안전해요.');
+        } else if (defended && crew.guards > 0) {
           bonus = 5 * crew.guards;
           add(SailVoyageEventType.guardsRepelled, d,
               '$who이 습격했지만 호위병 ${crew.guards}명이 막아 냈어요! 포상금 $bonus두캇을 줬어요.',
               amount: bonus);
         } else {
           final crates = remaining.values.fold(0, (a, b) => a + b);
-          final n = crates == 0 ? 0 : math.max(1, (crates * sailRaidLossRate(crew, t) * damageMul).floor());
+          final n = crates == 0 ? 0 : math.max(1, (crates * sailRaidLossRate(crew, t, cap: raidLossCap) * damageMul).floor());
           final taken = _takeCrates(remaining, n);
           taken.forEach((k, v) => lost[k] = (lost[k] ?? 0) + v);
           stall = 0.5;
@@ -444,6 +498,8 @@ SailScript sailSimulateVoyage({
     emergency: emergency,
     customs: customs,
     bonus: bonus,
+    encounterAtProgress: encounterDay == null ? null : raidAt,
+    encounterDayOffset: encounterDay,
   );
 }
 

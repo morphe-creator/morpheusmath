@@ -1,6 +1,7 @@
 import 'dart:io' show Platform;
 
 import 'package:flutter/foundation.dart';
+import 'package:google_mobile_ads/google_mobile_ads.dart';
 
 /// AdMob 앱·유닛 ID.
 ///
@@ -20,6 +21,16 @@ abstract final class AdConfig {
   ///
   /// AdMob 계정 미승인 때만 true로 되돌리세요.
   static const useTestAds = false;
+
+  /// 전연령(아동 포함) 대응: 모든 사용자를 아동 기준으로 처리한다.
+  /// [MobileAds] 초기화 전에 적용한다.
+  static const ageRestrictedTreatment = AgeRestrictedTreatment.child;
+
+  /// 광고 콘텐츠 등급 상한: 전체이용가(G).
+  static final String maxAdContentRating = MaxAdContentRating.g;
+
+  /// 모든 광고 요청은 개인 맞춤이 아닌 광고로 보낸다.
+  static const adRequest = AdRequest(nonPersonalizedAds: true);
 
   /// AdMob 테스트 기기 ID 목록 (로그/콘솔에서 확인).
   ///

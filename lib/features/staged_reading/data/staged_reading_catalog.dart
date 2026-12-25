@@ -15,6 +15,11 @@ import 'generated/staged_reading_philosophy_stage4.g.dart';
 import 'generated/staged_reading_philosophy_stage5.g.dart';
 import 'generated/staged_reading_philosophy_stage6.g.dart';
 import 'generated/staged_reading_philosophy_stage7.g.dart';
+import 'generated/staged_reading_nonfiction_arts.g.dart';
+import 'generated/staged_reading_nonfiction_people.g.dart';
+import 'generated/staged_reading_nonfiction_science.g.dart';
+import 'generated/staged_reading_nonfiction_social_science.g.dart';
+import 'generated/staged_reading_nonfiction_technology.g.dart';
 
 /// 단계별 훈련 전체 목록. 분야·단계로 걸러 쓴다.
 class StagedReadingCatalog {
@@ -40,6 +45,11 @@ class StagedReadingCatalog {
     kScienceReadingMoon,
     kScienceReadingMoonModel,
     kScienceReadingJupiterNotes,
+    ...kStagedReadingNonfictionScienceUnits,
+    ...kStagedReadingNonfictionPeopleUnits,
+    ...kStagedReadingNonfictionArtsUnits,
+    ...kStagedReadingNonfictionSocialScienceUnits,
+    ...kStagedReadingNonfictionTechnologyUnits,
   ];
 
   static List<StagedReadingUnit> unitsFor({

@@ -6,6 +6,7 @@
 library;
 
 import 'dart:async';
+import 'dart:convert';
 
 import 'package:flutter/foundation.dart';
 
@@ -114,6 +115,39 @@ class SailController extends ChangeNotifier {
   /// 출항 계획 패널을 열 때 미리 고른 목적지.
   String? plannedDest;
 
+  // One attempt per actual question until departure. It lives in the save,
+  // not the widget/controller, so closing the app cannot reset an attempt.
+  Map<String, int?> get _estimateAttempts => state.estimateQuizAttempts;
+
+  String _estimateKey(SailEstimate estimate) => jsonEncode([
+        [for (final l in estimate.ledger.costs) [l.key, l.amount]],
+        [for (final l in estimate.ledger.revenues) [l.key, l.amount]],
+      ]);
+
+  bool estimateAnswered(SailEstimate estimate) =>
+      _estimateAttempts.containsKey(_estimateKey(estimate));
+
+  SailQuizChoice? estimateAnswer(SailEstimate estimate) {
+    final value = _estimateAttempts[_estimateKey(estimate)];
+    if (value == null) return null;
+    for (final choice in engine.quizChoices(estimate)) {
+      if (choice.value == value) return choice;
+    }
+    return null;
+  }
+
+  Future<void> recordEstimateAnswer(
+      SailEstimate estimate, SailQuizChoice? choice) async {
+    if (_disposed || state.ended || now() >= state.seasonEndMs ||
+        !estimate.revenueKnown || estimateAnswered(estimate)) return;
+    if (choice != null &&
+        !engine.quizChoices(estimate).any((c) =>
+            c.value == choice.value && c.correct == choice.correct)) return;
+    _estimateAttempts[_estimateKey(estimate)] = choice?.value;
+    // Store before displaying the solution.
+    await repo.save(state);
+  }
+
   /// 시즌 리포트를 띄울지.
   bool showReport = false;
 
@@ -200,6 +234,10 @@ class SailController extends ChangeNotifier {
         settlement: s,
       ));
       openSettlement ??= s;
+      changed = true;
+    }
+    for (final m in res.levelMessages) {
+      _fx.add(SailFx(kind: SailFxKind.info, text: m, severity: 1));
       changed = true;
     }
     final pc = engine.pendingConflict(now());
@@ -336,7 +374,8 @@ class SailController extends ChangeNotifier {
   bool _departurePending = false;
 
   /// 계획을 검증하고 아이템을 사용합니다. 출항하지 못하면 이번에 꺼낸 것만 돌려줘요.
-  Future<SailLaunchResult> launchWithItems(SailPlan plan, {int? quizAnswer}) async {
+  Future<SailLaunchResult> launchWithItems(SailPlan plan,
+      {int? quizAnswer, bool useEstimateQuiz = false}) async {
     if (_departurePending) return const SailLaunchResult(error: '출항 처리 중이에요.');
     final errs = engine.validate(plan, nowMs: now());
     if (errs.isNotEmpty) return SailLaunchResult(error: errs.first);
@@ -359,7 +398,8 @@ class SailController extends ChangeNotifier {
       }
       final result = abortReason != null
           ? SailLaunchResult(error: abortReason)
-          : launch(plan.copyWith(items: used), quizAnswer: quizAnswer);
+          : launch(plan.copyWith(items: used),
+              quizAnswer: quizAnswer, useEstimateQuiz: useEstimateQuiz);
       if (!result.ok) await items.restoreDepartureItems(used);
       await refreshAssets();
       return result;
@@ -370,10 +410,30 @@ class SailController extends ChangeNotifier {
 
   /// 흥정(행운의 나침반을 쓰면 성공률 +20%p).
   Future<SailHaggleState> haggleWith(int tier, {bool compass = false}) async {
-    var bonus = 0.0;
-    if (compass && await items.consume(SailItemKind.compass, reason: 'sail_haggle')) bonus = kSailCompassBonus;
+    bool expired() => _disposed || state.ended || now() >= state.seasonEndMs;
+    SailHaggleState ended() => SailHaggleState(
+          portId: portId,
+          tier: tier,
+          status: SailHaggleStatus.locked,
+          untilDay: engine.dayAt(now()),
+          chance: 0,
+          message: '시즌이 끝났거나 흥정이 취소됐어요.',
+        );
+    if (expired()) return ended();
+    if (!engine.variableUnlocked(SailVariable.haggle)) return haggle(tier);
+    final used = compass &&
+        await items.consume(SailItemKind.compass, reason: 'sail_haggle');
+    if (expired()) {
+      if (used) await items.restoreDepartureItems({SailItemKind.compass});
+      if (compass) await refreshAssets();
+      return ended();
+    }
+    final result = haggle(tier, bonus: used ? kSailCompassBonus : 0);
+    if (result.status == SailHaggleStatus.locked && used) {
+      await items.restoreDepartureItems({SailItemKind.compass});
+    }
     if (compass) await refreshAssets();
-    return haggle(tier, bonus: bonus);
+    return result;
   }
 
   // ── 지역 분쟁 결정 ──
@@ -476,10 +536,13 @@ class SailController extends ChangeNotifier {
 
   void _tradeFx(SailTradeResult r) {
     final rival = r.rivalsHurt.isEmpty ? '' : ' · ${r.rivalsHurt.join('·')} 신뢰도 -1';
+    final contrib = r.contributions.isEmpty
+        ? ''
+        : ' · ${r.contributions.map((c) => c.displayText).join(' · ')}';
     pushFx(SailFx(
       kind: SailFxKind.trade,
       text: '${r.message} ${sailFmt(r.total)}두캇${r.discountPct > 0 ? ' (흥정 ${r.discountPct}%)' : ''} · '
-          '${sailPort(portId).name} 신뢰도 +${r.trustGain}$rival',
+          '${sailPort(portId).name} 신뢰도 +${r.trustGain}$rival$contrib',
       severity: r.rivalsHurt.isEmpty ? 1 : 2,
     ));
   }
@@ -497,9 +560,24 @@ class SailController extends ChangeNotifier {
     return h;
   }
 
-  SailLaunchResult launch(SailPlan plan, {int? quizAnswer}) {
-    final r = engine.launch(plan, now(), quizAnswer: quizAnswer);
+  SailLaunchResult launch(SailPlan plan,
+      {int? quizAnswer, bool useEstimateQuiz = false}) {
+    final at = now();
+    int? quizNetAtQuestion;
+    if (useEstimateQuiz) {
+      final estimate = engine.estimate(plan, at);
+      // Match the actual ledger, not the index in a freshly shuffled list.
+      // Changed quotes or assisted estimates do not count as an attempt.
+      quizAnswer = estimate.revenueKnown &&
+              !engine.advisorActive(SailAdvisor.accountant, at)
+          ? estimateAnswer(estimate)?.value
+          : null;
+      if (quizAnswer != null) quizNetAtQuestion = estimate.ledger.net;
+    }
+    final r = engine.launch(plan, at,
+        quizAnswer: quizAnswer, quizNetAtQuestion: quizNetAtQuestion);
     if (r.ok) {
+      _estimateAttempts.clear();
       sound?.play(SailSfx.depart);
       plannedDest = null;
       panel = SailPanel.none;
@@ -540,6 +618,15 @@ class SailController extends ChangeNotifier {
     return r;
   }
 
+  SailTradeResult restAtLodging() {
+    final r = engine.restAtLodging(now());
+    if (r.ok) {
+      pushFx(SailFx(kind: SailFxKind.info, text: r.message, severity: 1));
+    }
+    _after();
+    return r;
+  }
+
   SailTradeResult repay() {
     final r = engine.repay(now());
     _after();
@@ -554,6 +641,7 @@ class SailController extends ChangeNotifier {
   void startNextSeason() {
     if (_advisorPurchasePending) return;
     engine.startNextSeason(now());
+    _estimateAttempts.clear();
     _reportSubmitted = false;
     showReport = false;
     portId = 'lisbon';
@@ -561,6 +649,69 @@ class SailController extends ChangeNotifier {
     panel = SailPanel.none;
     _fx.clear();
     _after();
+  }
+
+  // ── Patch 4B 해적 조우 전투 ──
+
+  /// 지금 보여 줄 조우 항해(탐지 시각이 지났고 미해결).
+  SailVoyage? get pendingEncounter => engine.pendingEncounterVoyage(now());
+
+  void setAutoBattleMode(SailAutoBattleMode mode) {
+    engine.setAutoBattleMode(mode);
+    _after();
+  }
+
+  void setBattleParty(List<String> ids) {
+    engine.setBattleParty(ids);
+    _after();
+  }
+
+  void _encounterAfter(SailTradeResult r) {
+    if (r.ok) {
+      pushFx(SailFx(kind: SailFxKind.info, text: r.message, severity: 2));
+    }
+    _after();
+    // 결과가 정해졌으면 도착 정산까지 이어서 동기화해요.
+    tick(save: true);
+  }
+
+  void chooseEncounter(SailEncounterChoice choice) {
+    final v = pendingEncounter;
+    if (v == null) return;
+    _encounterAfter(engine.chooseEncounter(v.id, choice, now()));
+  }
+
+  void battleSkill(String skillId, {String? targetId}) {
+    final v = pendingEncounter;
+    if (v == null) return;
+    _encounterAfter(engine.battleSkill(v.id, skillId, now(), targetId: targetId));
+  }
+
+  void battleFlee() {
+    final v = pendingEncounter;
+    if (v == null) return;
+    _encounterAfter(engine.battleFlee(v.id, now()));
+  }
+
+  void battleSurrender() {
+    final v = pendingEncounter;
+    if (v == null) return;
+    _encounterAfter(engine.battleSurrender(v.id, now()));
+  }
+
+  void battleSignal() {
+    final v = pendingEncounter;
+    if (v == null) return;
+    _encounterAfter(engine.battleSignal(v.id, now()));
+  }
+
+  void runAutoBattle() {
+    final v = pendingEncounter;
+    if (v == null) return;
+    _encounterAfter(engine.runAutoBattle(v.id, now(),
+        mode: state.autoBattleMode == SailAutoBattleMode.manual
+            ? SailAutoBattleMode.balanced
+            : state.autoBattleMode));
   }
 
   // ── 개발자 ──

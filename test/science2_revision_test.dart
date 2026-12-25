@@ -1,5 +1,6 @@
 import 'dart:convert';
 import 'dart:io';
+import 'dart:math';
 import 'dart:ui' as ui;
 
 import 'package:flutter/services.dart';
@@ -85,6 +86,76 @@ void main() {
       throwsFormatException,
     );
   });
+  test('rejects extra segments between unit and question ID suffix', () {
+    for (final bogus in ['$unit-extra-OX-01', '$unit-extra-D01',
+      '$unit-extra-P1-01', '$unit-extra-P2-01']) {
+      final invalid = bank();
+      final pool = bogus.endsWith('OX-01')
+          ? invalid['ox'] as List
+          : invalid['questions'] as List;
+      final suffix = bogus.substring(bogus.indexOf('-extra') + 6);
+      final entry = pool.firstWhere((q) => (q['id'] as String).endsWith(suffix)) as Map;
+      entry['id'] = bogus;
+      expect(() => parseScience2Assessment(jsonEncode(invalid), unit),
+          throwsFormatException, reason: bogus);
+    }
+  });
+  test('SCI2 option shuffle remaps answer and feedback, retaining original item', () async {
+    final positions = <int>{};
+    for (final id in ['SCI2-05', 'SCI2-08']) {
+      final parsed = await loadScience2Assessment(rootBundle, id);
+      expect(shuffledScience2Options(parsed.ox.first, Random(0)), same(parsed.ox.first));
+      for (final item in [...parsed.evidence, ...parsed.first, ...parsed.second]) {
+        for (var seed = 0; seed < 20; seed++) {
+          final display = shuffledScience2Options(item, Random(seed));
+          expect(display.id, item.id);
+          expect(display.canonicalSource, same(item));
+          expect(display.options.toSet(), item.options.toSet());
+          expect(display.options[display.correctOption!], item.options[item.correctOption!]);
+          for (var i = 0; i < display.options.length; i++) {
+            final canonical = item.options.indexOf(display.options[i]);
+            expect(display.optionFeedback[i], item.optionFeedback[canonical]);
+          }
+          positions.add(display.correctOption!);
+        }
+      }
+    }
+    expect(positions, hasLength(5));
+  });
+  test('expanded approved banks reject truncated or duplicate items', () async {
+    for (final id in ['SCI2-05', 'SCI2-08']) {
+      final raw = await rootBundle.loadString(
+        '$science2FinalDirectory${id}_assessment.json',
+      );
+      final data = jsonDecode(raw) as Map;
+      final original = parseScience2Assessment(raw, id);
+      expect(original.evidence, hasLength(4));
+      expect(original.first, hasLength(6));
+      expect(original.second, hasLength(6));
+      expect(original.evidence.last.material, isNotNull);
+      final questions = data['questions'] as List;
+      final saved = questions.removeLast();
+      expect(() => parseScience2Assessment(jsonEncode(data), id),
+          throwsFormatException);
+      questions.add(saved);
+      questions.add(questions.last);
+      expect(() => parseScience2Assessment(jsonEncode(data), id),
+          throwsFormatException);
+      questions.removeLast();
+      final last = questions.last as Map;
+      final oldKey = last['answer_index'];
+      last['answer_index'] = 6;
+      expect(() => parseScience2Assessment(jsonEncode(data), id),
+          throwsFormatException);
+      last['answer_index'] = oldKey;
+      final ox = data['ox'] as List;
+      final firstOx = ox.first as Map;
+      firstOx['answer'] = firstOx['answer'] == 'O' ? 'X' : 'O';
+      expect(() => parseScience2Assessment(jsonEncode(data), id),
+          throwsFormatException);
+    }
+  });
+
   final hasPackage = File(
     '${science2FinalDirectory}SCI2-19_assessment.json',
   ).existsSync();
@@ -113,7 +184,18 @@ void main() {
           reason: p.unitId,
         );
         final assets = await loadScience2Assessment(rootBundle, p.unitId);
-        expect(assets.second, hasLength(5), reason: p.unitId);
+        expect(
+          [
+            assets.ox.length,
+            assets.evidence.length,
+            assets.first.length,
+            assets.second.length,
+          ],
+          ['SCI2-05', 'SCI2-08'].contains(p.unitId)
+              ? [6, 4, 6, 6]
+              : [6, 2, 5, 5],
+          reason: p.unitId,
+        );
         final imageData = await rootBundle.load(
           finalScienceInfographicPath(p.unitId),
         );

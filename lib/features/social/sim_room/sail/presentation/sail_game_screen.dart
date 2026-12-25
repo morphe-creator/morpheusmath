@@ -26,6 +26,7 @@ import 'sail_corp_ui.dart';
 import 'sail_info_button.dart';
 import 'sail_onboarding.dart';
 import 'sail_overlays.dart';
+import 'sail_pirate_battle_ui.dart';
 import 'sail_panels.dart';
 import 'sail_practice_ranking_dialog.dart';
 import 'sail_sound_ui.dart';
@@ -203,7 +204,9 @@ class _Game extends StatelessWidget {
     final now = c.now();
     final e = c.engine;
     final region = sailPortRegion(c.portId);
-    final weather = sailWeatherAt(c.state.seed, region, e.dayAt(now).floor());
+    final weather = sailWeatherAt(c.state.seed, region, e.dayAt(now).floor(),
+        weatherRiskOn: e.variableUnlocked(SailVariable.weatherRisk),
+        newsOn: e.variableUnlocked(SailVariable.news));
     return LayoutBuilder(builder: (context, box) {
       final w = box.maxWidth;
       final h = box.maxHeight;
@@ -244,6 +247,13 @@ class _Game extends StatelessWidget {
                     icon: Icons.inventory_2_outlined, dense: true, tapSound: true,
                     onPressed: () => SailTownDialog.open(context, c, warehouse: true)),
                 ]),
+              ),
+            if (c.view == SailView.port && c.panel == SailPanel.none && !c.onboardingActive && h >= 420)
+              Positioned(
+                left: 12,
+                top: hudH + 150,
+                width: math.min(330.0, w * 0.40),
+                child: _OpportunityCard(c: c),
               ),
             // 위쪽 HUD
             Positioned(left: 8, right: 8, top: 6, height: hudH, child: _Hud(c: c)),
@@ -289,7 +299,9 @@ class _Game extends StatelessWidget {
               right: rightBlock ?? w * 0.18,
               child: Center(child: SailFxBanner(c: c)),
             ),
-            if (c.openSettlement != null && !c.showReport) SailSettlementSheet(c: c, s: c.openSettlement!),
+            if (c.pendingEncounter != null && !c.showReport)
+              SailPirateBattleSheet(c: c, voyage: c.pendingEncounter!),
+            if (c.openSettlement != null && c.pendingEncounter == null && !c.showReport) SailSettlementSheet(c: c, s: c.openSettlement!),
             if (c.conflictPrompt != null && c.openSettlement == null && !c.showReport)
               SailConflictSheet(c: c, conflict: c.conflictPrompt!),
             if (c.showReport) SailReportSheet(c: c),
@@ -309,7 +321,9 @@ class _Hud extends StatelessWidget {
     final now = c.now();
     final e = c.engine;
     final cal = e.calendarAt(now);
-    final weather = sailWeatherAt(c.state.seed, sailPortRegion(c.portId), e.dayAt(now).floor());
+    final weather = sailWeatherAt(c.state.seed, sailPortRegion(c.portId), e.dayAt(now).floor(),
+        weatherRiskOn: e.variableUnlocked(SailVariable.weatherRisk),
+        newsOn: e.variableUnlocked(SailVariable.news));
     Widget item(IconData i, String t, {Color color = SailColors.text, Key? key}) => Padding(
           padding: const EdgeInsets.symmetric(horizontal: 6),
           child: Row(mainAxisSize: MainAxisSize.min, children: [
@@ -336,10 +350,15 @@ class _Hud extends StatelessWidget {
               if (c.state.debt > 0) item(Icons.account_balance_rounded, '빚 ${sailFmt(c.state.debt)}', color: SailColors.danger),
               item(sailSeasonIcon(cal.season), cal.label, key: const ValueKey('sail-hud-calendar')),
               item(Icons.hourglass_bottom_rounded, '시즌 끝까지 ${sailDuration(e.seasonRemainingMs(now))}', color: SailColors.textDim),
-              item(Icons.star_rounded, '평판 ${e.reputation}', color: SailColors.holo),
-              item(Icons.workspace_premium_rounded, '브랜드 ${c.state.brand} · ${e.brandGrade.label}',
-                  color: sailBrandColor(c.state.brand), key: const ValueKey('sail-hud-brand')),
-              item(sailWeatherIcon(weather), weather.label, color: sailWeatherColor(weather)),
+              item(Icons.sailing_rounded, '항해 Lv ${e.level}', color: SailColors.holo,
+                  key: const ValueKey('sail-hud-level')),
+              if (e.variableUnlocked(SailVariable.trust))
+                item(Icons.star_rounded, '평판 ${e.reputation}', color: SailColors.holo),
+              if (e.variableUnlocked(SailVariable.brand))
+                item(Icons.workspace_premium_rounded, '브랜드 ${c.state.brand} · ${e.brandGrade.label}',
+                    color: sailBrandColor(c.state.brand), key: const ValueKey('sail-hud-brand')),
+              if (e.variableUnlocked(SailVariable.weatherRisk))
+                item(sailWeatherIcon(weather), weather.label, color: sailWeatherColor(weather)),
               if (c.devFast) item(Icons.fast_forward_rounded, '×60', color: SailColors.danger),
             ]),
           ),
@@ -352,7 +371,7 @@ class _Hud extends StatelessWidget {
             '등급 컷(7일 시즌): ${[for (final g in kSailGradeCut) '${g.$1} ${sailFmt(g.$2)}'].join(' · ')}두캇',
             '평판은 상관을 연 항구들의 신뢰도 평균이에요. 신뢰도가 높을수록 흥정 성공 확률이 올라가요.',
             '브랜드는 지역 분쟁 때 고른 기업 결정으로 바뀌어요. 자세한 효과는 「정보」 패널의 브랜드 카드 ⓘ에서 볼 수 있어요.',
-            '푹 쉰 선원 보너스: 배가 항구에서 $kSailRestFreeHours시간 넘게 쉬었다 떠나면 1시간마다 $kSailRestPctPerHour%씩(최대 $kSailRestMaxPct%) 도착 때 남은 화물 원가만큼 보너스를 받아요.',
+            '휴식과 피로도: 오래 쉬었다고 현금 보너스를 받지는 않아요. 피로도가 쌓이면 동료의 유효 능력치가 낮아지고, 쉬면 정상 성능으로 돌아와요.',
           ],
         ),
         if (e.pendingConflict(now) != null)
@@ -402,6 +421,65 @@ class _Hud extends StatelessWidget {
           icon: const Icon(Icons.emoji_events_rounded, color: SailColors.gold),
         ),
       ]),
+    );
+  }
+}
+
+/// 메인 화면 기회 카드(단순화): 오늘의 기회·핵심 위험·동료 기여·바로 출항.
+class _OpportunityCard extends StatelessWidget {
+  const _OpportunityCard({required this.c});
+  final SailController c;
+
+  @override
+  Widget build(BuildContext context) {
+    final card = c.engine.opportunityCard(c.portId, c.now());
+    return SailGlass(
+      key: const ValueKey('sail-opportunity'),
+      padding: const EdgeInsets.all(10),
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Text(card.headline,
+              style: kSailBody.copyWith(fontWeight: FontWeight.w900),
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis),
+          const SizedBox(height: 2),
+          Text(
+            card.netLow == null
+                ? '${card.cargoLabel} · ${card.infoLabel}'
+                : '예상 순이익 ${sailSigned(card.netLow!)}~${sailSigned(card.netHigh!)}두캇'
+                    '${card.perDay == null ? '' : ' · 하루 ${sailSigned(card.perDay!)}두캇'} · ${card.riskLabel}',
+            style: kSailDim,
+            maxLines: 2,
+            overflow: TextOverflow.ellipsis,
+          ),
+          Text('${card.cargoLabel} · ${card.infoLabel}',
+              style: kSailDim, maxLines: 1, overflow: TextOverflow.ellipsis),
+          for (final chip in card.companionChips)
+            Text(chip, style: kSailDim, maxLines: 1, overflow: TextOverflow.ellipsis),
+          if (card.warning.isNotEmpty)
+            Text(card.warning,
+                style: kSailDim.copyWith(color: SailColors.warn),
+                maxLines: 2,
+                overflow: TextOverflow.ellipsis),
+          const SizedBox(height: 6),
+          SailHoloButton(
+            key: const ValueKey('sail-opportunity-go'),
+            dense: true,
+            tapSound: true,
+            icon: Icons.sailing_rounded,
+            label: card.dest.isEmpty ? '출항 준비' : '바로 출항 준비',
+            onPressed: () {
+              if (card.dest.isNotEmpty) {
+                c.planTo(card.dest);
+              } else {
+                c.openPanel(SailPanel.voyage);
+              }
+            },
+          ),
+        ],
+      ),
     );
   }
 }

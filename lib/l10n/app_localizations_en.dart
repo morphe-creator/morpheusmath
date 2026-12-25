@@ -1808,7 +1808,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get shopAdmobNotice =>
-      'Ad rewards use AdMob rewarded ads. (Currently using Google test ad IDs.)';
+      'Ad rewards use AdMob rewarded ads. Non-personalized ads are shown to all users.';
 
   @override
   String get shopAdSimulatedNotice =>

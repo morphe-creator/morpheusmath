@@ -25,6 +25,7 @@ class GuardianRecentHomeworkPanel extends ConsumerStatefulWidget {
     required this.onOpenSequentialSheet,
     required this.onHomeworkSent,
     this.teacherMode = false,
+    this.previewOnly = false,
   });
 
   final GuardianChildReport report;
@@ -36,6 +37,9 @@ class GuardianRecentHomeworkPanel extends ConsumerStatefulWidget {
 
   /// 선생님 학생관리에서 연 리포트: 안내 문구를 '학생' 기준으로 바꾼다.
   final bool teacherMode;
+
+  /// 개발자 보호자 체험: 숙제 전송을 저장·발송하지 않고 안내만 보여 준다.
+  final bool previewOnly;
 
   @override
   ConsumerState<GuardianRecentHomeworkPanel> createState() =>
@@ -552,6 +556,30 @@ class _GuardianRecentHomeworkPanelState
   String _keyOf(GuardianRecommendInput i) => '${i.subjectId}|${i.unitId}';
 
   Future<void> _sendSelected(List<GuardianRecommendResult> recs) async {
+    if (widget.previewOnly) {
+      // 저장·발송 없이, 실제 보호자 화면과 같은 완료 안내만 보여 준다.
+      final chosen = [
+        for (final r in recs)
+          if (_selected.contains(_keyOf(r.input))) r.input,
+      ];
+      if (chosen.isEmpty) return;
+      final sendable = chosen
+          .where((c) => _choiceOf(c.subjectId)?.homeworkSubject != null)
+          .length;
+      final skipped = chosen.length - sendable;
+      setState(() {
+        if (sendable == 0) {
+          _sendMessage = '영어·정보 단원은 숙제 전송이 아직 준비 중이에요.';
+          return;
+        }
+        _selected.clear();
+        _sendMessage = [
+          '$sendable개 보충 숙제를 보냈어요.',
+          if (skipped > 0) '전송 준비 중인 과목 $skipped개는 제외했어요.',
+        ].join(' ');
+      });
+      return;
+    }
     final chosen = [
       for (final r in recs)
         if (_selected.contains(_keyOf(r.input))) r.input,

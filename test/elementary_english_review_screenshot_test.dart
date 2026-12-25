@@ -185,7 +185,7 @@ void main() {
       await tap('english-reading-episode-E6-03');
       await tap('english-reading-start-script');
       await tap('english-reading-tab-questions');
-      await tap('english-reading-answer-2');
+      await tap('english-reading-answer-1');
       await tap('english-reading-open-transfer');
       expect(
         find.textContaining('Monday notice: The chess club'),

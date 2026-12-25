@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:morpheusmath/core/constants/admin_config.dart';
+import 'package:morpheusmath/core/constants/storage_keys.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:morpheusmath/features/korean/data/korean_hangul_concept_levels.dart';
 import 'package:morpheusmath/features/korean/presentation/korean_hangul_learning_screen.dart';
@@ -423,31 +425,29 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
-  testWidgets('800x360 별관 로비에는 1·2학년 한글 길, 3·4학년 국어 길, 수학 놀이가 있다', (tester) async {
+  testWidgets('800x360 별관 로비는 개발자에게 오늘의 놀이·한글 길·숫자 길을 바로 보여 준다', (tester) async {
+    SharedPreferences.setMockInitialValues({StorageKeys.googleUserEmail: AdminConfig.googleEmail});
     await _show(tester, landscape, const ChildrenLearningAnnexScreen());
-    _expectOnScreen(
-      tester,
-      find.byKey(const Key('annex-card-hangul-12')),
-      landscape,
-    );
-    expect(find.byKey(const Key('annex-card-korean-34')), findsOneWidget);
-    expect(find.byKey(const Key('annex-card-math')), findsOneWidget);
-    expect(find.text('3·4학년 국어 길'), findsOneWidget);
-    expect(find.text('수학 놀이'), findsOneWidget);
-    expect(find.textContaining('개념'), findsNothing);
+    await tester.pumpAndSettle();
+    expect(find.text('공사중이에요'), findsNothing);
+    expect(tester.takeException(), isNull);
+    _expectOnScreen(tester, find.byKey(const Key('annex-card-today')), landscape);
+    _expectOnScreen(tester, find.byKey(const Key('annex-card-hangul-path')), landscape);
+    _expectOnScreen(tester, find.byKey(const Key('annex-card-number-path')), landscape);
+    expect(find.text('한글 길'), findsOneWidget);
+    expect(find.text('숫자 길'), findsOneWidget);
+    expect(find.text('이야기 낱말 놀이'), findsNothing);
     expect(find.byTooltip('설정'), findsOneWidget);
     expect(tester.takeException(), isNull);
   });
 
-  testWidgets('360x640 별관 진행 막대는 실제 한글 단계 수(전체 56단계)를 보여 준다', (tester) async {
-    await _show(tester, phone, const ChildrenLearningAnnexScreen());
-    _expectOnScreen(
-      tester,
-      find.byKey(const Key('annex-hangul-progress')),
-      phone,
-    );
-    expect(find.textContaining('전체 56단계'), findsOneWidget);
-    expect(find.text('수학 놀이'), findsOneWidget);
+  testWidgets('800x360 별관 허브에는 옛 56단계 막대가 없고 작은 놀이 묶음이 있다', (tester) async {
+    SharedPreferences.setMockInitialValues({StorageKeys.googleUserEmail: AdminConfig.googleEmail});
+    await _show(tester, landscape, const ChildrenLearningAnnexScreen());
+    await tester.pumpAndSettle();
+    expect(find.byKey(const Key('annex-hangul-progress')), findsNothing);
+    expect(find.byKey(const Key('annex-small-play-dock')), findsOneWidget);
+    expect(find.byKey(const Key('annex-btn-grade12-vocab')), findsOneWidget);
     expect(tester.takeException(), isNull);
   });
 }

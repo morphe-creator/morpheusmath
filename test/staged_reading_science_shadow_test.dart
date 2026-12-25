@@ -23,6 +23,7 @@ void main() {
         'SR-science-S1-01',
         id,
         'SR-science-S1-03',
+        'SR-science-S1-04',
       ]);
       expect(StagedReadingCatalog.previousOf(unit)?.id, 'SR-science-S1-01');
       expect(unit.questions.map((q) => q.answerIndex), [1, 3, 0, 2, 0]);

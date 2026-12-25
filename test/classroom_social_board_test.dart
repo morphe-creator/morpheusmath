@@ -44,11 +44,14 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
-  testWidgets('과학실 공사 안내는 그대로 있다', (tester) async {
+  testWidgets('과학실 칠판에는 오래된 공사 안내가 남아 있지 않다', (tester) async {
     await pumpRoom(tester, const ClassroomHubScreen.science());
 
-    expect(find.text('공사를 아직 진행하고 있습니다.'), findsOneWidget);
-    expect(find.text('과학학습소'), findsOneWidget);
+    expect(find.text('공사를 아직 진행하고 있습니다.'), findsNothing);
+    expect(find.byIcon(Icons.construction_outlined), findsNothing);
+    expect(find.text('초등 과학학습소'), findsOneWidget);
+    expect(find.text('중고등 과학학습소'), findsOneWidget);
+    expect(find.text('과학실험소'), findsOneWidget);
   });
 
   testWidgets('자동학습추천은 기능이 있는 교실의 팻말 바로 아래에 놓인다', (tester) async {

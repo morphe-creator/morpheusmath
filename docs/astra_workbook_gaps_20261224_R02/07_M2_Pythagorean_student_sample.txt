@@ -1,0 +1,39 @@
+M2-PYTH-L3-NESTED-RIGHT-01-S01
+공원 안내도에서 지점 C는 선분 AD 위에 있고 ∠BAD = 90°예요. AB = 12 m, BC = 13 m, CD = 4 m일 때, 두 지점 B와 D 사이의 직선 거리는 몇 m인가요?
+[도형: A(0,0), B(0,AB), C와 D는 AD 위, BC 연결. 앱에 실제 도형 있음.]
+
+M2-PYTH-L3-NESTED-RIGHT-01-S02
+공원 안내도에서 지점 C는 선분 AD 위에 있고 ∠BAD = 90°예요. AB = 24 m, BC = 26 m, CD = 8 m일 때, 두 지점 B와 D 사이의 직선 거리는 몇 m인가요?
+[도형: A(0,0), B(0,AB), C와 D는 AD 위, BC 연결. 앱에 실제 도형 있음.]
+
+M2-PYTH-L3-NESTED-RIGHT-01-S03
+공원 안내도에서 지점 C는 선분 AD 위에 있고 ∠BAD = 90°예요. AB = 12 m, BC = 15 m, CD = 7 m일 때, 두 지점 B와 D 사이의 직선 거리는 몇 m인가요?
+[도형: A(0,0), B(0,AB), C와 D는 AD 위, BC 연결. 앱에 실제 도형 있음.]
+
+M2-PYTH-L3-NESTED-RIGHT-01-S04
+공원 안내도에서 지점 C는 선분 AD 위에 있고 ∠BAD = 90°예요. AB = 24 m, BC = 30 m, CD = 14 m일 때, 두 지점 B와 D 사이의 직선 거리는 몇 m인가요?
+[도형: A(0,0), B(0,AB), C와 D는 AD 위, BC 연결. 앱에 실제 도형 있음.]
+
+M2-PYTH-L3-NESTED-RIGHT-01-S05
+공원 안내도에서 지점 C는 선분 AD 위에 있고 ∠BAD = 90°예요. AB = 15 m, BC = 17 m, CD = 12 m일 때, 두 지점 B와 D 사이의 직선 거리는 몇 m인가요?
+[도형: A(0,0), B(0,AB), C와 D는 AD 위, BC 연결. 앱에 실제 도형 있음.]
+
+M2-PYTH-L3-NESTED-RIGHT-01-S06
+공원 안내도에서 지점 C는 선분 AD 위에 있고 ∠BAD = 90°예요. AB = 30 m, BC = 34 m, CD = 24 m일 때, 두 지점 B와 D 사이의 직선 거리는 몇 m인가요?
+[도형: A(0,0), B(0,AB), C와 D는 AD 위, BC 연결. 앱에 실제 도형 있음.]
+
+M2-PYTH-L3-NESTED-RIGHT-01-S07
+공원 안내도에서 지점 C는 선분 AD 위에 있고 ∠BAD = 90°예요. AB = 24 m, BC = 25 m, CD = 3 m일 때, 두 지점 B와 D 사이의 직선 거리는 몇 m인가요?
+[도형: A(0,0), B(0,AB), C와 D는 AD 위, BC 연결. 앱에 실제 도형 있음.]
+
+M2-PYTH-L3-NESTED-RIGHT-01-S08
+공원 안내도에서 지점 C는 선분 AD 위에 있고 ∠BAD = 90°예요. AB = 48 m, BC = 50 m, CD = 6 m일 때, 두 지점 B와 D 사이의 직선 거리는 몇 m인가요?
+[도형: A(0,0), B(0,AB), C와 D는 AD 위, BC 연결. 앱에 실제 도형 있음.]
+
+M2-PYTH-L3-NESTED-RIGHT-01-S09
+공원 안내도에서 지점 C는 선분 AD 위에 있고 ∠BAD = 90°예요. AB = 40 m, BC = 41 m, CD = 21 m일 때, 두 지점 B와 D 사이의 직선 거리는 몇 m인가요?
+[도형: A(0,0), B(0,AB), C와 D는 AD 위, BC 연결. 앱에 실제 도형 있음.]
+
+M2-PYTH-L3-NESTED-RIGHT-01-S10
+공원 안내도에서 지점 C는 선분 AD 위에 있고 ∠BAD = 90°예요. AB = 80 m, BC = 82 m, CD = 42 m일 때, 두 지점 B와 D 사이의 직선 거리는 몇 m인가요?
+[도형: A(0,0), B(0,AB), C와 D는 AD 위, BC 연결. 앱에 실제 도형 있음.]

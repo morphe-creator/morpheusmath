@@ -50,7 +50,8 @@ Future<(SailController, _Clock)> _make({bool dev = true}) async {
     notifier: SailInAppNotifier(),
     isDeveloper: dev,
     clock: () => clock.now,
-    initial: SailEngine.newState(seed: 20261203, nowMs: kT0),
+    // 화면 흐름 테스트는 흥정·프리미엄·대출을 쓰는 경험자(Lv4) 기준이에요.
+    initial: SailEngine.newState(seed: 20261203, nowMs: kT0, unlockedLevel: 4),
     autoTick: false,
   );
   return (c, clock);
@@ -400,8 +401,8 @@ void main() {
     await _tap(t, firstRouteDetailKey());
     expect(find.byKey(const ValueKey('sail-route-detail')), findsOneWidget);
     expect(find.textContaining('3일 날씨 예보'), findsOneWidget);
-    expect(find.textContaining('습격'), findsOneWidget);
-    expect(find.textContaining('손실률'), findsOneWidget);
+    expect(find.textContaining('조우 확률'), findsOneWidget);
+    expect(find.textContaining('전투 패배 시 화물 손실 상한'), findsOneWidget);
     expect(find.textContaining('비용 내역'), findsOneWidget);
     expect(t.takeException(), isNull);
     // 닫기
@@ -616,7 +617,8 @@ void main() {
         c.selectOnMap(null);
         c.setView(SailView.port);
 
-        // 정산서·리포트
+        // 정산서·리포트 (조우가 탐지됐으면 자동전투로 해결해요)
+        c.runAutoBattle();
         c.devArriveNext();
         c.tick();
         await _settle(t);

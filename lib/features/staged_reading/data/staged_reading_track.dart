@@ -5,7 +5,8 @@ import 'package:morpheusmath/features/staged_reading/data/staged_reading_grade.d
 /// 초등·중등 독해 훈련소 입구. 진도 키는 분야·단원 id를 그대로 쓴다.
 enum StagedReadingTrack {
   elementary,
-  middle;
+  middle,
+  high;
 
   String get id => name;
 
@@ -13,11 +14,13 @@ enum StagedReadingTrack {
   String get labelKo => switch (this) {
         StagedReadingTrack.elementary => '초등독해 훈련소',
         StagedReadingTrack.middle => '중등독해 훈련소',
+        StagedReadingTrack.high => '고등 비문학 훈련소',
       };
 
   Set<int> get stages => switch (this) {
         StagedReadingTrack.elementary => const {1, 2, 3, 4, 5},
         StagedReadingTrack.middle => const {6, 7},
+        StagedReadingTrack.high => const {8, 9, 10},
       };
 
   bool containsStage(int stage) => stages.contains(stage);
@@ -25,6 +28,7 @@ enum StagedReadingTrack {
   String get fieldSubtitle => switch (this) {
         StagedReadingTrack.elementary => '1단계부터 5단계까지 계단을 따라 읽어요.',
         StagedReadingTrack.middle => '6단계와 7단계 계단을 따라 읽어요.',
+        StagedReadingTrack.high => '8단계부터 10단계까지 실전 장문을 읽어요.',
       };
 
   static StagedReadingTrack? tryParse(String? raw) {
@@ -36,8 +40,11 @@ enum StagedReadingTrack {
     return null;
   }
 
-  static StagedReadingTrack ofStage(int stage) =>
-      stage >= 6 ? StagedReadingTrack.middle : StagedReadingTrack.elementary;
+  static StagedReadingTrack ofStage(int stage) {
+    if (stage >= 8) return StagedReadingTrack.high;
+    if (stage >= 6) return StagedReadingTrack.middle;
+    return StagedReadingTrack.elementary;
+  }
 
   /// 학년에 맞춘 입구. 중1~중3은 중등, 그 밖은 초등.
   static StagedReadingTrack ofGrade(LearnerGradeChoice? grade) {

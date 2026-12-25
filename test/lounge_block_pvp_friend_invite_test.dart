@@ -44,13 +44,21 @@ class _World {
   late final PvpFriendInviteService friendInvites;
 
   Future<PvpRoomState> hostRoom([PvpMatchMode mode = PvpMatchMode.friendly]) =>
-      hostRooms.createRoom(settings: PvpMatchSettings(mode: mode), displayName: '방장');
+      hostRooms.createRoom(
+        settings: PvpMatchSettings(mode: mode),
+        displayName: '방장',
+      );
 
-  Future<PvpFriendInvite> invite(PvpRoomState room) =>
-      hostInvites.sendInvite(roomCode: room.code, fromName: '방장', friend: _friend);
+  Future<PvpFriendInvite> invite(PvpRoomState room) => hostInvites.sendInvite(
+    roomCode: room.code,
+    fromName: '방장',
+    friend: _friend,
+  );
 
-  PvpFriendInvite? stored(String id) =>
-      PvpFriendInvite.fromMap(id, store.docs[PvpFriendInviteService.invitePath(id)]);
+  PvpFriendInvite? stored(String id) => PvpFriendInvite.fromMap(
+    id,
+    store.docs[PvpFriendInviteService.invitePath(id)],
+  );
 }
 
 void main() {
@@ -66,7 +74,13 @@ void main() {
       expect(w.stored(inv.id)!.mode, PvpMatchMode.friendly);
       expect(
         () => w.invite(room),
-        throwsA(isA<StateError>().having((e) => e.message, 'message', contains('이미 초대'))),
+        throwsA(
+          isA<StateError>().having(
+            (e) => e.message,
+            'message',
+            contains('이미 초대'),
+          ),
+        ),
       );
     });
 
@@ -79,7 +93,9 @@ void main() {
       expect(inv.isActionable(w.now), isFalse);
       await expectLater(
         w.friendInvites.accept(inv, rooms: w.friendRooms, displayName: '은비'),
-        throwsA(isA<StateError>().having((e) => e.message, 'message', contains('시간'))),
+        throwsA(
+          isA<StateError>().having((e) => e.message, 'message', contains('시간')),
+        ),
       );
       final again = await w.invite(room);
       expect(again.isActionable(w.now), isTrue);
@@ -94,7 +110,13 @@ void main() {
           fromName: '은비',
           friend: const PvpInviteFriend(uid: 'other', name: '다른 친구'),
         ),
-        throwsA(isA<StateError>().having((e) => e.message, 'message', contains('방장만'))),
+        throwsA(
+          isA<StateError>().having(
+            (e) => e.message,
+            'message',
+            contains('방장만'),
+          ),
+        ),
       );
       await w.friendRooms.joinByCode(room.code, displayName: '은비');
       await expectLater(
@@ -119,7 +141,11 @@ void main() {
       final w = _World();
       final room = await w.hostRoom();
       final inv = await w.invite(room);
-      final joined = await w.friendInvites.accept(inv, rooms: w.friendRooms, displayName: '은비');
+      final joined = await w.friendInvites.accept(
+        inv,
+        rooms: w.friendRooms,
+        displayName: '은비',
+      );
       expect(joined.code, room.code);
       expect(joined.guest?.uid, 'friend');
       expect(w.stored(inv.id)!.status, PvpInviteStatus.accepted);
@@ -128,6 +154,25 @@ void main() {
         w.friendInvites.accept(inv, rooms: w.friendRooms, displayName: '은비'),
         throwsA(isA<StateError>()),
       );
+    });
+
+    test('스킬전 친구 초대를 수락해도 같은 스킬전 규칙이 유지된다', () async {
+      final w = _World();
+      final room = await w.hostRooms.createRoom(
+        settings: const PvpMatchSettings(rule: PvpBattleRule.skills),
+        displayName: '방장',
+      );
+      final inv = await w.invite(room);
+      expect(inv.settings.rule, PvpBattleRule.skills);
+      final joined = await w.friendInvites.accept(
+        inv,
+        rooms: w.friendRooms,
+        displayName: '은비',
+      );
+      expect(joined.settings.rule, PvpBattleRule.skills);
+      expect(joined.code, room.code);
+      expect(joined.ruleCompatible, isTrue);
+      expect(w.stored(inv.id)?.status, PvpInviteStatus.accepted);
     });
 
     test('거절하면 declined, 방이 이미 찼으면 수락이 cancelled로 끝난다', () async {
@@ -139,7 +184,11 @@ void main() {
 
       final room2 = await w.hostRoom();
       final inv2 = await w.invite(room2);
-      final stranger = FirestorePvpRoomService(w.store, 'stranger', nowMs: () => w.now);
+      final stranger = FirestorePvpRoomService(
+        w.store,
+        'stranger',
+        nowMs: () => w.now,
+      );
       await stranger.joinByCode(room2.code, displayName: '코드로 온 친구');
       await expectLater(
         w.friendInvites.accept(inv2, rooms: w.friendRooms, displayName: '은비'),
@@ -236,14 +285,21 @@ void main() {
       for (var i = 0; i < 6; i++) {
         await t.pump(const Duration(milliseconds: 100));
         // 메모리 저장소 트랜잭션(방 참가)이 끝나도록 실제 비동기를 잠깐 돌린다.
-        await t.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 20)));
+        await t.runAsync(
+          () => Future<void>.delayed(const Duration(milliseconds: 20)),
+        );
       }
       expect(find.byType(LoungePvpLobbyScreen), findsOneWidget);
       expect(find.byKey(_k('pvp-room-code')), findsOneWidget);
       expect(find.text(room.code), findsOneWidget);
       expect(find.textContaining('모페학생'), findsWidgets);
-      expect(w.stored(PvpFriendInvite.docId(room.code, 'friend'))!.status, PvpInviteStatus.accepted);
-      final joined = PvpRoomState.fromMap(w.store.docs[FirestorePvpRoomService.roomPath(room.code)])!;
+      expect(
+        w.stored(PvpFriendInvite.docId(room.code, 'friend'))!.status,
+        PvpInviteStatus.accepted,
+      );
+      final joined = PvpRoomState.fromMap(
+        w.store.docs[FirestorePvpRoomService.roomPath(room.code)],
+      )!;
       expect(joined.guest?.uid, 'friend');
       await t.pumpWidget(const SizedBox());
     });
@@ -272,7 +328,9 @@ void main() {
       await t.pump();
       await t.pump();
       expect(find.byKey(_k('lounge-orb-short-dialog')), findsOneWidget);
-      final r = PvpRoomState.fromMap(w.store.docs[FirestorePvpRoomService.roomPath(room.code)])!;
+      final r = PvpRoomState.fromMap(
+        w.store.docs[FirestorePvpRoomService.roomPath(room.code)],
+      )!;
       expect(r.guest, isNull);
       expect(find.byType(LoungePvpLobbyScreen), findsNothing);
     });
@@ -285,7 +343,9 @@ void main() {
     Future<void> settle(WidgetTester t) async {
       for (var i = 0; i < 5; i++) {
         await t.pump(const Duration(milliseconds: 100));
-        await t.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 20)));
+        await t.runAsync(
+          () => Future<void>.delayed(const Duration(milliseconds: 20)),
+        );
       }
     }
 
@@ -384,6 +444,10 @@ void main() {
     }
 
     Future<void> createRoom(WidgetTester t) async {
+      await t.tap(find.byKey(_k('pvp-together-1v1')));
+      await t.pumpAndSettle();
+      await t.tap(find.byKey(_k('pvp-way-create')));
+      await t.pumpAndSettle();
       await t.ensureVisible(find.byKey(_k('pvp-room-create')));
       await t.tap(find.byKey(_k('pvp-room-create')));
       await t.pump();
@@ -397,7 +461,10 @@ void main() {
         LoungePvpLobbyScreen(
           service: w.hostRooms,
           inviteService: w.hostInvites,
-          friendsLoader: () async => const [_friend, PvpInviteFriend(uid: 'teacher', name: '선생님', label: '선생님')],
+          friendsLoader: () async => const [
+            _friend,
+            PvpInviteFriend(uid: 'teacher', name: '선생님', label: '선생님'),
+          ],
         ),
       );
       expect(find.byKey(_k('pvp-room-invite-friend')), findsNothing);
@@ -414,10 +481,17 @@ void main() {
       await settle(t);
       expect(find.text('은비님에게 초대를 보냈어요!'), findsOneWidget);
       final code = w.store.docs.keys
-          .firstWhere((k) => k.startsWith('${FirestorePvpRoomService.collection}/') && k.split('/').length == 2)
+          .firstWhere(
+            (k) =>
+                k.startsWith('${FirestorePvpRoomService.collection}/') &&
+                k.split('/').length == 2,
+          )
           .split('/')
           .last;
-      expect(w.stored(PvpFriendInvite.docId(code, 'friend'))!.status, PvpInviteStatus.pending);
+      expect(
+        w.stored(PvpFriendInvite.docId(code, 'friend'))!.status,
+        PvpInviteStatus.pending,
+      );
 
       // 다시 열면 이미 초대한 친구는 「초대함」으로 잠긴다.
       await t.ensureVisible(find.byKey(_k('pvp-room-invite-friend')));
@@ -427,7 +501,11 @@ void main() {
         (t.widget(find.byKey(_k('pvp-invite-badge-friend'))) as Text).data,
         '초대함',
       );
-      expect((t.widget(find.byKey(_k('pvp-invite-friend-friend'))) as ListTile).enabled, isFalse);
+      expect(
+        (t.widget(find.byKey(_k('pvp-invite-friend-friend'))) as ListTile)
+            .enabled,
+        isFalse,
+      );
       await t.pumpWidget(const SizedBox());
     });
 
@@ -435,7 +513,11 @@ void main() {
       final w = _World();
       await pumpApp(
         t,
-        LoungePvpLobbyScreen(service: w.hostRooms, inviteService: w.hostInvites, friendsLoader: () async => const []),
+        LoungePvpLobbyScreen(
+          service: w.hostRooms,
+          inviteService: w.hostInvites,
+          friendsLoader: () async => const [],
+        ),
       );
       await createRoom(t);
       await t.ensureVisible(find.byKey(_k('pvp-room-invite-friend')));

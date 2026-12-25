@@ -14,6 +14,8 @@ const int hour = 60 * 60 * 1000;
 
 void botAct(SailEngine e, int now, {required bool smart}) {
   e.sync(now);
+  // Patch 4B: 탐지된 조우는 자동전투(균형)로 해결해요.
+  e.resolvePendingEncountersAuto(now);
   if (e.state.ended) return;
   if (e.state.debt > 0 && e.state.gold > e.state.debt + 2000) e.repay(now);
   if (e.state.gold < 400 && e.activeVoyages.isEmpty) e.borrow(now);
@@ -80,7 +82,9 @@ void botAct(SailEngine e, int now, {required bool smart}) {
 
 ({int profit, String grade, int ships, int voyages, List<int> curve}) play(int seed, List<int> sessionHours,
     {bool smart = true}) {
-  final e = SailEngine(SailEngine.newState(seed: seed, nowMs: t0));
+  // 밸런스 봇은 대출·복수 선박을 쓰는 경험자(Lv4) 기준이에요.
+  // Lv1~2 중립화와 바람·피로도 반영 뒤 등급 컷은 재시뮬레이션이 필요해요.
+  final e = SailEngine(SailEngine.newState(seed: seed, nowMs: t0, unlockedLevel: 4));
   final curve = <int>[];
   for (var d = 0; d < 7; d++) {
     for (final h in sessionHours) {

@@ -1738,7 +1738,8 @@ class AppLocalizationsJa extends AppLocalizations {
   String get shopBetaPaymentNotice => 'スター購入はストア課金です。無料テストは下の別セクションを使ってください。';
 
   @override
-  String get shopAdmobNotice => '広告視聴報酬はAdMobリワード広告です。（現在はテスト広告ID）';
+  String get shopAdmobNotice =>
+      '広告視聴報酬はAdMobリワード広告です。すべてのユーザーにパーソナライズされていない広告が表示されます。';
 
   @override
   String get shopAdSimulatedNotice =>

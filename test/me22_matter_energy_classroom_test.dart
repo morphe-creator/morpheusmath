@@ -4,12 +4,14 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:morpheusmath/core/constants/storage_keys.dart';
+import 'package:morpheusmath/core/services/settings_repository.dart';
 import 'package:morpheusmath/core/learning_pass/learning_pass.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/subject_lab_entry_screen.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_step_concept_view.dart';
 import 'package:morpheusmath/features/science/physics1_preview/physics22_classroom.dart';
 import 'package:morpheusmath/templates/practice_txt/practice_txt.dart';
 import 'package:morpheusmath/templates/response/assessment_screen.dart';
+import 'career_preview_asset_fixture.dart';
 
 Finder keyed(String id) => find.byKey(ValueKey(id));
 
@@ -32,13 +34,16 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   setUp(() async {
     SharedPreferences.setMockInitialValues({
-      StorageKeys.directContentUnlocksV1: [LearningPassIds.full('science_live.me22')],
+      StorageKeys.directContentUnlocksV1: [
+        LearningPassIds.full('science_live.me22'),
+      ],
     });
     await SharedPreferences.getInstance();
   });
   test(
     'every matter and energy pilot lesson loads concept and assessment data',
     () async {
+      useCareerSourceAssetsIfRequested();
       final assets = (await AssetManifest.loadFromAssetBundle(
         rootBundle,
       )).listAssets().toSet();
@@ -60,9 +65,9 @@ void main() {
           ],
           [
             10,
-            n == 11 ? 3 : 2,
-            n == 9 ? 3 : 2,
-            [6, 9, 11].contains(n) ? 3 : 2,
+            [3, 13].contains(n) ? 4 : (n == 11 ? 3 : 2),
+            [3, 9, 13].contains(n) ? 3 : 2,
+            [3, 6, 9, 11, 13].contains(n) ? 3 : 2,
           ],
         );
         final ox = lesson.items(PracticeStage.ox, round: 7);
@@ -76,10 +81,16 @@ void main() {
   testWidgets(
     'science hub opens fourteenth chapter concept and thirteenth chapter evidence',
     (t) async {
+      useCareerSourceAssetsIfRequested();
       await t.binding.setSurfaceSize(const Size(1280, 780));
       addTearDown(() => t.binding.setSurfaceSize(null));
       await t.pumpWidget(
-        const ProviderScope(
+        ProviderScope(
+          overrides: [
+            sharedPreferencesProvider.overrideWithValue(
+              await SharedPreferences.getInstance(),
+            ),
+          ],
           child: MaterialApp(
             home: SubjectLabEntryScreen(kind: SubjectLabKind.science),
           ),
@@ -116,7 +127,7 @@ void main() {
       if (thirteenth.evaluate().isEmpty)
         await t.scrollUntilVisible(thirteenth, -200, scrollable: mapScroll);
       await enter(t, thirteenth, exam);
-      expect(t.widget<AssessmentScreen>(exam).items, hasLength(2));
+      expect(t.widget<AssessmentScreen>(exam).items, hasLength(4));
       final picture = find.byWidgetPredicate(
         (w) =>
             w is Image &&

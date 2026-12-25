@@ -1,9 +1,11 @@
 import 'dart:async';
 
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:morpheusmath/core/constants/app_launch_config.dart';
+import 'package:morpheusmath/core/layout/app_safe_viewport.dart';
 import 'package:morpheusmath/core/router/app_router.dart';
 import 'package:morpheusmath/core/services/quiz_sound_service.dart';
 import 'package:morpheusmath/core/services/settings_repository.dart';
@@ -39,7 +41,9 @@ class _MorpheusAppState extends ConsumerState<MorpheusApp>
       try {
         final enabled = ref.read(backgroundMusicEnabledProvider);
         final sound = ref.read(quizSoundServiceProvider);
-        await sound.setBackgroundVolume(ref.read(backgroundMusicVolumeProvider));
+        await sound.setBackgroundVolume(
+          ref.read(backgroundMusicVolumeProvider),
+        );
         await sound.setSfxEnabled(ref.read(soundEffectsEnabledProvider));
         await sound.setSfxVolume(ref.read(soundEffectsVolumeProvider));
         if (enabled) {
@@ -80,6 +84,7 @@ class _MorpheusAppState extends ConsumerState<MorpheusApp>
   Widget build(BuildContext context) {
     final router = ref.watch(routerProvider);
     final localeCode = ref.watch(localeCodeProvider);
+    final viewportObserver = ref.watch(viewportNavigationObserverProvider);
 
     return MaterialApp.router(
       title: AppLaunchConfig.storeDisplayNameEn,
@@ -106,13 +111,53 @@ class _MorpheusAppState extends ConsumerState<MorpheusApp>
         GlobalCupertinoLocalizations.delegate,
       ],
       routerConfig: router,
-      builder: (context, child) => UpdateNoticeGate(
-        // 4층 블록게임 친구 대전 초대: 앱 어디에 있든 받는다.
-        child: PvpInvitePromptListener(
-          navigatorKey: rootNavigatorKey,
-          child: child ?? const SizedBox.shrink(),
-        ),
-      ),
+      builder: (context, child) {
+        final content = UpdateNoticeGate(
+          // 4층 블록게임 친구 대전 초대: 앱 어디에 있든 받는다.
+          child: PvpInvitePromptListener(
+            navigatorKey: rootNavigatorKey,
+            child: child ?? const SizedBox.shrink(),
+          ),
+        );
+        // The native window is edge-to-edge on Android. Keep navigation,
+        // dialogs, lessons and web-game controls inside the true safe viewport.
+        if (!kIsWeb && defaultTargetPlatform == TargetPlatform.android) {
+          return ListenableBuilder(
+            listenable: Listenable.merge([
+              router.routerDelegate,
+              viewportObserver.topPageSettings,
+            ]),
+            child: content,
+            builder: (context, child) {
+              final path = router.routerDelegate.currentConfiguration.uri.path;
+              final settings = viewportObserver.topPageSettings.value;
+              final asset = !canUseRouterBackdrop(settings)
+                  ? null
+                  : switch (path) {
+                      AppRoutes.main =>
+                        'assets/image/intro/lobby_hallway_v3.webp',
+                      AppRoutes.lobbyFloor2 =>
+                        'assets/image/intro/lobby_floor2_v3.webp',
+                      AppRoutes.lobbyFloor3 =>
+                        'assets/image/intro/lobby_floor3_v3.webp',
+                      AppRoutes.lobbyFloor4 =>
+                        'assets/image/intro/lobby_floor4_v2.webp',
+                      AppRoutes.lobbyFloor5 =>
+                        'assets/image/intro/lobby_floor5_v1.webp',
+                      _ => null,
+                    };
+              return AppSafeViewport(
+                backdrop: asset == null ? null : AssetImage(asset),
+                backgroundColor: settings is ViewportRouteSettings
+                    ? settings.backgroundColor
+                    : const Color(0xFF0F1A33),
+                child: child!,
+              );
+            },
+          );
+        }
+        return content;
+      },
       debugShowCheckedModeBanner: false,
     );
   }

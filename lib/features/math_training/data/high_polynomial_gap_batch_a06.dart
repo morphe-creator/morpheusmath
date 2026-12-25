@@ -17,7 +17,7 @@ const mathGapA06Items = <MathGapItem>[
       answer: '36',
       hint: 'x(x + 4)와 (x − 2)(x + 6)을 짝지어 봐.',
       explanation:
-          'T = x² + 4x로 놓으면 주어진 식은 T(T − 12) + k = T² − 12T + 0 + k야.\nT의 계수가 −12이므로 제곱하는 괄호는 T − 6. 상수항을 맞추면 0 + k = 36이어서 k = 36야.',
+          'T = x² + 4x로 놓으면 주어진 식은 T(T − 12) + k = T² − 12T + 0 + k야.\nT의 계수가 −12이므로 제곱하는 괄호는 T − 6. 상수항을 맞추면 0 + k = 36이어서 k = 36이야.',
       horizontalLayout: true,
     ),
   ),
@@ -32,7 +32,7 @@ const mathGapA06Items = <MathGapItem>[
       answer: '100',
       hint: '두 쌍의 x의 계수가 모두 4가 되도록 괄호를 짝지어.',
       explanation:
-          'T = x² + 4x로 놓으면 주어진 식은 (T − 32)(T − 12) + k = T² − 44T + 384 + k야.\nT의 계수가 −44이므로 제곱하는 괄호는 T − 22. 상수항을 맞추면 384 + k = 484이어서 k = 100야.',
+          'T = x² + 4x로 놓으면 주어진 식은 (T − 32)(T − 12) + k = T² − 44T + 384 + k야.\nT의 계수가 −44이므로 제곱하는 괄호는 T − 22. 상수항을 맞추면 384 + k = 484이어서 k = 100이야.',
       horizontalLayout: true,
     ),
   ),
@@ -47,7 +47,7 @@ const mathGapA06Items = <MathGapItem>[
       answer: '400',
       hint: '네 괄호를 두 개씩 묶어 같은 이차식이 반복되게 해 봐.',
       explanation:
-          'T = x² − 2x로 놓으면 주어진 식은 (T − 48)(T − 8) + k = T² − 56T + 384 + k야.\nT의 계수가 −56이므로 제곱하는 괄호는 T − 28. 상수항을 맞추면 384 + k = 784이어서 k = 400야.',
+          'T = x² − 2x로 놓으면 주어진 식은 (T − 48)(T − 8) + k = T² − 56T + 384 + k야.\nT의 계수가 −56이므로 제곱하는 괄호는 T − 28. 상수항을 맞추면 384 + k = 784이어서 k = 400이야.',
       horizontalLayout: true,
     ),
   ),

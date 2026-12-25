@@ -27,7 +27,9 @@ void useCareerSourceAssetsIfRequested() {
       if (key.contains('/BG22-') ||
           key.contains('/sac/') ||
           (dir == 'assets/social/electives_2022' &&
-              (key.endsWith('.txt') || key.endsWith('.webp'))) ||
+              (key.endsWith('.txt') ||
+                  key.endsWith('.webp') ||
+                  key.endsWith('.png'))) ||
           key.contains('/POL-') ||
           key.contains('/KGT-') ||
           key.contains('/CM22-') ||

@@ -12,6 +12,7 @@ import 'package:morpheusmath/features/social/domain/homework_models.dart';
 import 'package:morpheusmath/features/social/domain/homework_send_cost.dart';
 import 'package:morpheusmath/features/social/domain/social_models.dart';
 import 'package:morpheusmath/features/social/presentation/homework_stage_tree_picker.dart';
+import 'package:morpheusmath/features/social/presentation/high_homework_version_notice.dart';
 import 'package:morpheusmath/features/social/presentation/math_homework_catalog.dart';
 
 const _kLabelBlack = Color(0xFF111111);
@@ -344,6 +345,12 @@ class _AssignHomeworkSheetState extends ConsumerState<AssignHomeworkSheet> {
     for (final id in _selectedStageIds) {
       stages.add((stageId: id, titleKo: _leafTitles[id] ?? id));
     }
+
+    final compatible = await confirmHighHomeworkRecipientVersion(
+      context,
+      stageIds: stages.map((stage) => stage.stageId),
+    );
+    if (!compatible || !mounted) return;
 
     final studentCount = _selectedStudentUids.length;
     final teacherPaid = _teacherPaid();

@@ -39,6 +39,7 @@ import 'package:morpheusmath/features/social/sim_room/sim_room_screen.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/lobby_floor_travel.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/lobby_hollong_blink.dart';
 import 'package:morpheusmath/features/main/presentation/school_lobby_preview.dart';
+import 'package:morpheusmath/features/guardian_report/presentation/developer_guardian_preview.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/lobby_profile_chip.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/lobby_right_dock.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/lobby_wallet_star_badge.dart';
@@ -493,6 +494,12 @@ class _MainHubScreenState extends ConsumerState<MainHubScreen> {
                         prefs: ref.watch(sharedPreferencesProvider),
                         onOpen: _openSchoolLobbyPreview,
                       ),
+                    ),
+                  if (isDeveloper)
+                    Positioned(
+                      left: pad.left + 8,
+                      top: pad.top + 126,
+                      child: const DeveloperGuardianPreviewEntry(),
                     ),
                 ],
               );

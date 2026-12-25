@@ -8,6 +8,7 @@ import 'package:morpheusmath/features/math_training/data/skill_levels.dart';
 import 'package:morpheusmath/features/math_training/domain/grade_band.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/elem_courses.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/elem_homework.dart';
+import 'package:morpheusmath/features/math_training/elementary/domain/elem_advanced.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_course.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/elem_legacy_links.dart';
 import 'package:morpheusmath/features/social/presentation/homework_stage_tree_picker.dart';
@@ -148,7 +149,8 @@ void main() {
 
       final center = MathHomeworkCatalog.byCenter();
       expect(center.map((r) => r.titleKo).first, '초등 1학년 수학');
-      expect(center.map((r) => r.titleKo).last, '중3 수학');
+      expect(center.map((r) => r.titleKo).toList().sublist(9),
+          ['고1 수학', '고2 수학', '고3 수학']);
       final all = <String>{};
       var treeCount = 0;
       for (final r in center) {
@@ -171,6 +173,22 @@ void main() {
         center.length,
       );
       expect(MathHomeworkMode.byCenter.labelKo, '학습소별');
+    });
+
+    test('고등은 과목별 실제 단원 순서이고 기존 학습소 진입 ID를 사용한다', () {
+      final high = MathHomeworkCatalog.byCenter().skip(9).toList();
+      expect(high[0].children.map((r) => r.titleKo), ['공통수학1', '공통수학2']);
+      expect(high[1].children.map((r) => r.titleKo), ['대수', '미적분Ⅰ']);
+      final h3 = high.last;
+      expect(h3.children.map((r) => r.titleKo), ['미적분Ⅱ', '확률과 통계', '기하와 벡터']);
+      final prob = h3.children.firstWhere((r) => r.titleKo == '확률과 통계');
+      expect(prob.children.map((r) => r.id), ['mathl:12:h3-comb', 'mathl:12:h3-prob', 'mathl:12:h3-stat']);
+      for (final r in high) {
+        for (final id in r.leafIds) {
+          expect(ElemHomework.isHighStage(id), isTrue, reason: id);
+          expect(ElemHomework.treeOf(id)?.stages, isNotEmpty, reason: id);
+        }
+      }
     });
 
     test('연결되지 않은 새 트리 60개가 학습소별에 들어 있다', () {
@@ -255,13 +273,20 @@ void main() {
       }
     });
 
-    test('새 학습소 미연결 트리가 대결 나무 앞에 있다', () {
-      expect(roots.first.titleKo, '초등 학습소');
-      expect(roots[1].titleKo, '중등 수학학습소');
+    test('최신 고등과 기존 초·중등 학습소가 대결 나무에 있다', () {
+      expect(roots.first.titleKo, '고등 수학학습소');
+      final labels = roots.map((root) => root.titleKo).toList();
+      expect(labels, containsAllInOrder(['초등 학습소', '중등 수학학습소']));
       final labIds = {
         for (final r in DuelStageTrees.elemLabMathTree()) ...r.leafIds,
       };
-      expect(labIds, hasLength(60));
+      final previousLabIds = {
+        for (final row in ElemHomework.unlinkedTrees())
+          ElemHomework.stageIdOf(row.tree.id),
+      };
+      expect(previousLabIds, hasLength(60));
+      expect(labIds, containsAll(previousLabIds));
+      expect(labIds.any(ElemHomework.isHighStage), isTrue);
       for (final id in labIds) {
         expect(ElemHomework.isElemStage(id), isTrue, reason: id);
         expect(leaves.map((l) => l.id), contains(id));
@@ -282,12 +307,24 @@ void main() {
       expect(elemBasic, isNotEmpty);
       expect(elemAdv, isNotEmpty);
       expect(elemBasic.intersection(elemAdv), isEmpty);
-      expect(elemBasic.length + elemAdv.length, 60);
+      final previousLabIds = {
+        for (final row in ElemHomework.unlinkedTrees())
+          ElemHomework.stageIdOf(row.tree.id),
+      };
+      expect(previousLabIds, hasLength(60));
+      expect({...elemBasic, ...elemAdv}, containsAll(previousLabIds));
       for (final id in elemBasic) {
         expect(ElemHomework.treeOf(id)!.cycle, ElemCycle.foundation, reason: id);
       }
       for (final id in elemAdv) {
-        expect(ElemHomework.treeOf(id)!.cycle, ElemCycle.applied, reason: id);
+        final treeId = ElemHomework.treeIdOf(id)!;
+        final advancedStage = ElemAdvanced.parseStageId(treeId);
+        if (advancedStage == null) {
+          expect(ElemHomework.treeOf(id)!.cycle, ElemCycle.applied, reason: id);
+        } else {
+          expect(ElemHomework.locate(advancedStage.$1), isNotNull, reason: id);
+          expect(advancedStage.$2, greaterThan(0), reason: id);
+        }
       }
     });
 

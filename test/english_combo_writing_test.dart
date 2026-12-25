@@ -33,8 +33,14 @@ Map<String, int> _counts(Iterable<String> words) {
 
 void main() {
   group('실전영작훈련 은행', () {
-    test('A띠 첫 두 조합, 조합마다 8문항 이상, id 고유', () {
-      expect(comboWritingLevels.map((l) => l.id), ['E-CW-A-01', 'E-CW-A-02']);
+    test('A띠 다섯 조합, 조합마다 8문항 이상, id 고유', () {
+      expect(comboWritingLevels.map((l) => l.id), [
+        'E-CW-A-01',
+        'E-CW-A-02',
+        'E-CW-A-03',
+        'E-CW-A-04',
+        'E-CW-A-05',
+      ]);
       final ids = <String>{};
       for (final level in comboWritingLevels) {
         expect(level.band, ComboWritingBand.combo2);
@@ -421,6 +427,59 @@ void main() {
       );
       expect(ComboWritingAppeal.parse('{"verdict":"maybe"}'), isNull);
       expect(ComboWritingAppeal.parse('no json'), isNull);
+    });
+  });
+
+  group('실전영작훈련 3~5단계', () {
+    test('단계 번호와 문법 조합이 설계 순서와 같다', () {
+      expect(comboWritingLevels.map((l) => l.number), [1, 2, 3, 4, 5]);
+      final byId = {for (final l in comboWritingLevels) l.id: l};
+      expect(byId['E-CW-A-03']!.grammarIds, ['perf', 'adv']);
+      expect(byId['E-CW-A-04']!.grammarIds, ['pass', 'tense']);
+      expect(byId['E-CW-A-05']!.grammarIds, ['perf', 'pass']);
+      expect(byId['E-CW-A-03']!.prereqLevelIds, ['E-GR-B-11B-P']);
+      expect(byId['E-CW-A-04']!.prereqLevelIds, ['E-GR-B-13-P', 'E-GR-B-11-P']);
+      expect(byId['E-CW-A-05']!.prereqLevelIds, ['E-GR-B-11B-P', 'E-GR-B-13-P']);
+    });
+
+    test('새 문법 코드는 한글 이름으로 보인다', () {
+      expect(ComboGrammar.byId('perf').nameKo, '현재완료');
+      expect(ComboGrammar.byId('adv').nameKo, '시간 부사');
+      expect(ComboGrammar.byId('pass').nameKo, '수동태');
+      for (final level in comboWritingLevels) {
+        for (final item in level.items) {
+          for (final c in item.chunks) {
+            expect(c.grammar.nameKo, isNot(c.grammarId), reason: item.id);
+          }
+        }
+      }
+    });
+
+    test('3단계는 무료가 아니고, 현재완료 연습 별이 있어야 열린다', () async {
+      SharedPreferences.setMockInitialValues({});
+      final prefs = await SharedPreferences.getInstance();
+      final mastery = LessonMasteryStore(prefs);
+      final scores = GrammarScoreRepository(prefs);
+      final store = ComboWritingStore(prefs);
+      final level = comboWritingLevels.firstWhere((l) => l.id == 'E-CW-A-03');
+      final locked = comboEntryPlan(
+        level: level,
+        store: store,
+        mastery: mastery,
+        scores: scores,
+      );
+      expect(locked.cost, greaterThan(0));
+      if (!scores.unlockAll && !mastery.teacherToolsActive) {
+        expect(locked.unlocked, isFalse);
+      }
+    });
+
+    test('현재완료 수동 문항은 단순 과거 수동을 정답으로 받지 않는다', () {
+      final item = _item('E-CW-A-05-01');
+      expect(item.acceptsText('This letter has already been sent.'), isTrue);
+      expect(item.acceptsText('This letter was already sent.'), isFalse);
+      final attempt = item.grade(comboTokenize('This letter was already sent.'));
+      expect(attempt.sentenceCorrect, isFalse);
     });
   });
 }

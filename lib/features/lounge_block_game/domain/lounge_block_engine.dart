@@ -31,14 +31,15 @@ abstract final class LoungeBlockCell {
   static const int crackedSteel = 11;
 
   static bool isColor(int v) => v >= 1 && v <= LoungeBlockRules.colorCount;
-  static bool isObstacle(int v) => v == stone || v == steel || v == crackedSteel;
+  static bool isObstacle(int v) =>
+      v == stone || v == steel || v == crackedSteel;
 
   /// 남은 내구도(색 블록 1, 빈칸 0).
   static int durability(int v) => switch (v) {
-        empty => 0,
-        steel => 2,
-        _ => 1,
-      };
+    empty => 0,
+    steel => 2,
+    _ => 1,
+  };
 }
 
 abstract final class LoungeBlockRules {
@@ -77,6 +78,10 @@ abstract final class LoungeBlockRules {
   /// 등불 블록 기본 확률(칸마다).
   static const double baseLanternChance = 0.04;
 
+  /// Per-cell lantern chance for upgrade levels 0-5 (maximum 15%).
+  static double lanternChanceForLevel(int level) =>
+      const [baseLanternChance, 0.06, 0.08, 0.10, 0.12, 0.15][level.clamp(0, 5)];
+
   /// 웨이브를 묶는 단위. 5웨이브마다 한 단계씩 어려워진다.
   static const int waveStep = 5;
 
@@ -85,13 +90,13 @@ abstract final class LoungeBlockRules {
 
   /// 한 번에 생기는 장애물 개수(5웨이브마다 +1, 최대 5개).
   /// 1~5웨이브 1개 · 6~10웨이브 2개 · 11~15웨이브 3개 · 16~20웨이브 4개 · 21웨이브~ 5개.
-  static int stonesForWave(int wave) =>
-      math.min(5, 1 + (wave - 1) ~/ waveStep);
+  static int stonesForWave(int wave) => math.min(5, 1 + (wave - 1) ~/ waveStep);
 
   /// 웨이브에서 장애물이 강철로 나올 확률(1~5웨이브는 바위만, 6웨이브부터 25%에서
   /// 웨이브마다 +5%p, 18웨이브에서 상한 85%).
-  static double steelChanceForWave(int wave) =>
-      wave <= waveStep ? 0 : math.min(0.85, 0.25 + (wave - waveStep - 1) * 0.05);
+  static double steelChanceForWave(int wave) => wave <= waveStep
+      ? 0
+      : math.min(0.85, 0.25 + (wave - waveStep - 1) * 0.05);
 
   /// 웨이브가 오를수록 짧아지는 장애물 간격. [base]는 강화가 반영된 기본 간격.
   /// 5웨이브마다 1턴씩 줄지만 [minStoneInterval](3턴)보다 짧아지지 않는다.
@@ -134,9 +139,9 @@ class LoungeBlockPiece {
     required List<LoungeBlockPos> cells,
     required this.colors,
     List<bool>? lanterns,
-  })  : assert(cells.length == colors.length),
-        cells = _normalize(cells),
-        lanterns = lanterns ?? List<bool>.filled(cells.length, false);
+  }) : assert(cells.length == colors.length),
+       cells = _normalize(cells),
+       lanterns = lanterns ?? List<bool>.filled(cells.length, false);
 
   final List<LoungeBlockPos> cells;
   final List<int> colors;
@@ -174,13 +179,33 @@ class LoungeBlockPiece {
   /// 모양 틀(ColorBurst 생존 모드의 조각 모양을 참고). 십자(+) 5칸은 손패에 나오지 않는다.
   static const List<List<LoungeBlockPos>> shapes = [
     // 정사각 4칸
-    [LoungeBlockPos(0, 0), LoungeBlockPos(1, 0), LoungeBlockPos(0, 1), LoungeBlockPos(1, 1)],
+    [
+      LoungeBlockPos(0, 0),
+      LoungeBlockPos(1, 0),
+      LoungeBlockPos(0, 1),
+      LoungeBlockPos(1, 1),
+    ],
     // L 4칸
-    [LoungeBlockPos(0, 0), LoungeBlockPos(0, 1), LoungeBlockPos(0, 2), LoungeBlockPos(1, 2)],
+    [
+      LoungeBlockPos(0, 0),
+      LoungeBlockPos(0, 1),
+      LoungeBlockPos(0, 2),
+      LoungeBlockPos(1, 2),
+    ],
     // T 4칸
-    [LoungeBlockPos(0, 0), LoungeBlockPos(1, 0), LoungeBlockPos(2, 0), LoungeBlockPos(1, 1)],
+    [
+      LoungeBlockPos(0, 0),
+      LoungeBlockPos(1, 0),
+      LoungeBlockPos(2, 0),
+      LoungeBlockPos(1, 1),
+    ],
     // Z 4칸
-    [LoungeBlockPos(0, 0), LoungeBlockPos(1, 0), LoungeBlockPos(1, 1), LoungeBlockPos(2, 1)],
+    [
+      LoungeBlockPos(0, 0),
+      LoungeBlockPos(1, 0),
+      LoungeBlockPos(1, 1),
+      LoungeBlockPos(2, 1),
+    ],
     // ㄱ 3칸
     [LoungeBlockPos(0, 0), LoungeBlockPos(0, 1), LoungeBlockPos(1, 1)],
     // 막대 2칸
@@ -329,7 +354,8 @@ class LoungeSkillResult {
   final int gained;
   final bool gameOver;
 
-  bool get brokeSteel => destroyedCodes.contains(LoungeBlockCell.steel) ||
+  bool get brokeSteel =>
+      destroyedCodes.contains(LoungeBlockCell.steel) ||
       destroyedCodes.contains(LoungeBlockCell.crackedSteel) ||
       chain.any((s) => s.brokeSteel);
 }
@@ -421,13 +447,19 @@ class LoungeBlockEngine {
     int? turnsUntilStones,
   }) : _random = random ?? math.Random(1) {
     this.turns = turns;
-    _board = [for (final r in board) [...r]];
+    _board = [
+      for (final r in board) [...r],
+    ];
     _lantern = lanterns == null
         ? _emptyGrid(false)
-        : [for (final r in lanterns) [...r]];
+        : [
+            for (final r in lanterns) [...r],
+          ];
     shufflesLeft = boosts.shuffles;
     hintsLeft = boosts.hints;
-    _nextSpawnTurn = turnsUntilStones == null ? stoneInterval : turns + math.max(1, turnsUntilStones);
+    _nextSpawnTurn = turnsUntilStones == null
+        ? stoneInterval
+        : turns + math.max(1, turnsUntilStones);
     this.hand = [...hand];
   }
 
@@ -449,7 +481,8 @@ class LoungeBlockEngine {
   late int shufflesLeft;
   late int hintsLeft;
   bool _finished = false;
-  bool get gameOver => _finished || speed?.phase == LoungeBlockSpeedPhase.finished;
+  bool get gameOver =>
+      _finished || speed?.phase == LoungeBlockSpeedPhase.finished;
 
   /// 통합 스킬 게이지(0..[LoungeSkillRules.stageSize]×3).
   double skillCharge = 0;
@@ -458,15 +491,20 @@ class LoungeBlockEngine {
 
   int cellAt(int x, int y) => _board[y][x];
   bool lanternAt(int x, int y) => _lantern[y][x];
-  List<List<int>> get boardSnapshot => [for (final r in _board) [...r]];
-  List<List<bool>> get lanternSnapshot => [for (final r in _lantern) [...r]];
+  List<List<int>> get boardSnapshot => [
+    for (final r in _board) [...r],
+  ];
+  List<List<bool>> get lanternSnapshot => [
+    for (final r in _lantern) [...r],
+  ];
 
   /// 강화가 반영된 기본 장애물 간격.
   int get stoneInterval =>
       LoungeBlockRules.baseStoneInterval + boosts.stoneIntervalBonus;
 
   /// 지금 웨이브의 장애물 간격(판이 길어질수록 짧아진다).
-  int get currentInterval => LoungeBlockRules.intervalForWave(wave, stoneInterval);
+  int get currentInterval =>
+      LoungeBlockRules.intervalForWave(wave, stoneInterval);
 
   /// 다음 장애물까지 남은 턴(1이면 이번에 놓으면 장애물이 생긴다).
   int get turnsUntilStones => math.max(1, _nextSpawnTurn - turns);
@@ -480,13 +518,16 @@ class LoungeBlockEngine {
       LoungeSkillRules.stageSize * LoungeSkillRules.maxStage;
 
   /// 쓸 수 있는 단계(0~3).
-  int get skillStage =>
-      math.min(LoungeSkillRules.maxStage, skillCharge ~/ LoungeSkillRules.stageSize);
+  int get skillStage => math.min(
+    LoungeSkillRules.maxStage,
+    skillCharge ~/ LoungeSkillRules.stageSize,
+  );
 
   /// 다음 단계까지 채운 비율(3단계면 1).
   double get skillStageProgress {
     if (skillStage >= LoungeSkillRules.maxStage) return 1;
-    return (skillCharge % LoungeSkillRules.stageSize) / LoungeSkillRules.stageSize;
+    return (skillCharge % LoungeSkillRules.stageSize) /
+        LoungeSkillRules.stageSize;
   }
 
   /// 게이지 전체 비율(0..1).
@@ -511,16 +552,22 @@ class LoungeBlockEngine {
       }
     }
     final shape = LoungeBlockPiece.shapes[idx];
-    final nColors = colorCount ?? speed?.phase.colors ?? LoungeBlockRules.spawnColorCount(score);
+    final nColors =
+        colorCount ??
+        speed?.phase.colors ??
+        LoungeBlockRules.spawnColorCount(score);
     final colors = [
-      for (var i = 0; i < shape.length; i++)
-        1 + _random.nextInt(nColors),
+      for (var i = 0; i < shape.length; i++) 1 + _random.nextInt(nColors),
     ];
     final lanterns = [
       for (var i = 0; i < shape.length; i++)
         _random.nextDouble() < boosts.lanternChance,
     ];
-    var piece = LoungeBlockPiece(cells: shape, colors: colors, lanterns: lanterns);
+    var piece = LoungeBlockPiece(
+      cells: shape,
+      colors: colors,
+      lanterns: lanterns,
+    );
     final turnsToRotate = _random.nextInt(4);
     for (var i = 0; i < turnsToRotate; i++) {
       piece = piece.rotated();
@@ -578,11 +625,15 @@ class LoungeBlockEngine {
   /// 손패 [index]를 (ax, ay)에 놓는다. 놓을 수 없으면 null.
   LoungeBlockMoveResult? place(int index, int ax, int ay) {
     final phase = speed?.phase;
-    if (_finished || phase == LoungeBlockSpeedPhase.finished ||
-        index < 0 || index >= hand.length) return null;
+    if (_finished ||
+        phase == LoungeBlockSpeedPhase.finished ||
+        index < 0 ||
+        index >= hand.length)
+      return null;
     final piece = hand[index];
     if (!canPlace(piece, ax, ay)) return null;
-    final turnColorCount = phase?.colors ?? LoungeBlockRules.spawnColorCount(score);
+    final turnColorCount =
+        phase?.colors ?? LoungeBlockRules.spawnColorCount(score);
     final multiplier = phase?.multiplier ?? 1;
     for (var i = 0; i < piece.cells.length; i++) {
       final c = piece.cells[i];
@@ -596,7 +647,8 @@ class LoungeBlockEngine {
     if (steps.isEmpty) combo = 0;
     // 점수로 색이 열리기 전, 이번 배치의 색 가짓수를 기준으로 한다.
     // 새 웨이브의 장애물을 만들기 전에 이번 배치의 삭제 결과를 판정한다.
-    final cleanBonus = steps.isNotEmpty &&
+    final cleanBonus =
+        steps.isNotEmpty &&
             _board.every((row) => row.every((v) => v == LoungeBlockCell.empty))
         ? turnColorCount * 1000 * multiplier
         : 0;
@@ -639,7 +691,10 @@ class LoungeBlockEngine {
     );
   }
 
-  (List<LoungeBlockPos>, List<int>) _spawnObstacles(int count, double steelChance) {
+  (List<LoungeBlockPos>, List<int>) _spawnObstacles(
+    int count,
+    double steelChance,
+  ) {
     final empties = <LoungeBlockPos>[
       for (var y = 0; y < n; y++)
         for (var x = 0; x < n; x++)
@@ -753,12 +808,15 @@ class LoungeBlockEngine {
       combo += 1;
       maxCombo = math.max(maxCombo, combo);
       final main = matched.length;
-      final rate = 1 +
+      final rate =
+          1 +
           LoungeBlockRules.sameTurnRate(main) +
           LoungeBlockRules.comboRate(combo, boost: boosts.comboBoost);
-      final points = ((main * LoungeBlockRules.pointsPerBlock * rate).round() +
-          extra.length * LoungeBlockRules.pointsPerBonusBlock +
-          cracked.length * LoungeBlockRules.pointsPerCrack) * multiplier;
+      final points =
+          ((main * LoungeBlockRules.pointsPerBlock * rate).round() +
+              extra.length * LoungeBlockRules.pointsPerBonusBlock +
+              cracked.length * LoungeBlockRules.pointsPerCrack) *
+          multiplier;
       score += points;
 
       final cleared = [...matched, ...extra];
@@ -788,7 +846,9 @@ class LoungeBlockEngine {
 
   /// 노랑·변환 스킬이 쓸 색. 고른 칸이 색이면 그 색, 아니면 보드에 가장 많은 색.
   int _skillColorFor(LoungeBlockPos? t) {
-    if (t != null && _in(t.x, t.y) && LoungeBlockCell.isColor(_board[t.y][t.x])) {
+    if (t != null &&
+        _in(t.x, t.y) &&
+        LoungeBlockCell.isColor(_board[t.y][t.x])) {
       return _board[t.y][t.x];
     }
     final counts = List<int>.filled(LoungeBlockRules.colorCount + 1, 0);
@@ -804,16 +864,21 @@ class LoungeBlockEngine {
     return best;
   }
 
-  List<LoungeBlockPos> _nearestOf(LoungeBlockPos from, bool Function(int v) test, int limit) {
-    final list = <LoungeBlockPos>[
-      for (var y = 0; y < n; y++)
-        for (var x = 0; x < n; x++)
-          if (test(_board[y][x])) LoungeBlockPos(x, y),
-    ]..sort((a, b) {
-        final da = (a.x - from.x).abs() + (a.y - from.y).abs();
-        final db = (b.x - from.x).abs() + (b.y - from.y).abs();
-        return da != db ? da - db : (a.y != b.y ? a.y - b.y : a.x - b.x);
-      });
+  List<LoungeBlockPos> _nearestOf(
+    LoungeBlockPos from,
+    bool Function(int v) test,
+    int limit,
+  ) {
+    final list =
+        <LoungeBlockPos>[
+          for (var y = 0; y < n; y++)
+            for (var x = 0; x < n; x++)
+              if (test(_board[y][x])) LoungeBlockPos(x, y),
+        ]..sort((a, b) {
+          final da = (a.x - from.x).abs() + (a.y - from.y).abs();
+          final db = (b.x - from.x).abs() + (b.y - from.y).abs();
+          return da != db ? da - db : (a.y != b.y ? a.y - b.y : a.x - b.x);
+        });
     return list.take(limit).toList();
   }
 
@@ -832,7 +897,11 @@ class LoungeBlockEngine {
       case LoungeSkillKind.yellow:
         final color = _skillColorFor(target);
         return [
-          ..._nearestOf(target, (v) => v == color, LoungeSkillRules.yellowStrikes(level, stage)),
+          ..._nearestOf(
+            target,
+            (v) => v == color,
+            LoungeSkillRules.yellowStrikes(level, stage),
+          ),
           ..._nearestOf(
             target,
             LoungeBlockCell.isObstacle,
@@ -840,7 +909,13 @@ class LoungeBlockEngine {
           ),
         ];
       default:
-        return loungeSkillGeometry(kind, target: target, level: level, stage: stage, dir: dir);
+        return loungeSkillGeometry(
+          kind,
+          target: target,
+          level: level,
+          stage: stage,
+          dir: dir,
+        );
     }
   }
 
@@ -853,17 +928,25 @@ class LoungeBlockEngine {
     int level = 1,
     LoungeBlockPos? target,
     LoungeSkillDir? dir,
+    // PvP resolves converted groups with its own combo/attack rules.
+    bool resolveConversions = true,
   }) {
     final phase = speed?.phase;
-    if (_finished || phase == LoungeBlockSpeedPhase.finished || !boosts.skillsEnabled) return null;
+    if (_finished ||
+        phase == LoungeBlockSpeedPhase.finished ||
+        !boosts.skillsEnabled)
+      return null;
     final multiplier = phase?.multiplier ?? 1;
     final stage = skillStage;
     if (stage < 1) return null;
     final lv = level.clamp(1, LoungeSkillRules.maxLevel);
     final needsTarget = kind.targeting != LoungeSkillTargeting.instant;
-    if (needsTarget && (target == null || !_in(target.x, target.y))) return null;
+    if (needsTarget && (target == null || !_in(target.x, target.y)))
+      return null;
     final tgt = target ?? const LoungeBlockPos(0, 0);
-    final d = kind == LoungeSkillKind.blackHole ? (dir ?? LoungeSkillDir.up) : null;
+    final d = kind == LoungeSkillKind.blackHole
+        ? (dir ?? LoungeSkillDir.up)
+        : null;
 
     skillCharge -= stage * LoungeSkillRules.stageSize;
     if (skillCharge < 0) skillCharge = 0;
@@ -896,7 +979,13 @@ class LoungeBlockEngine {
       case LoungeSkillKind.red:
       case LoungeSkillKind.blue:
       case LoungeSkillKind.blackHole:
-        area = loungeSkillGeometry(kind, target: tgt, level: lv, stage: stage, dir: d);
+        area = loungeSkillGeometry(
+          kind,
+          target: tgt,
+          level: lv,
+          stage: stage,
+          dir: d,
+        );
         for (final p in area) {
           hit(p, dmg);
         }
@@ -910,7 +999,8 @@ class LoungeBlockEngine {
         area = loungeSkillGeometry(kind, target: tgt, level: lv, stage: stage);
         for (final p in area) {
           final v = _board[p.y][p.x];
-          final canTurn = LoungeBlockCell.isColor(v) ||
+          final canTurn =
+              LoungeBlockCell.isColor(v) ||
               (lv >= 5 && v == LoungeBlockCell.stone);
           if (canTurn && v != convertColor) {
             _board[p.y][p.x] = convertColor;
@@ -1000,7 +1090,9 @@ class LoungeBlockEngine {
     score += skillPoints + bonusPoints;
 
     // 색이 바뀌면 이어서 깨질 수 있다(콤보는 오르지만 게이지는 채우지 않는다).
-    final chain = converted.isEmpty ? const <LoungeBlockClearStep>[] : _resolveChain(multiplier: multiplier);
+    final chain = converted.isEmpty || !resolveConversions
+        ? const <LoungeBlockClearStep>[]
+        : _resolveChain(multiplier: multiplier);
     final chainPoints = chain.fold(0, (a, s) => a + s.points);
 
     _checkGameOver();

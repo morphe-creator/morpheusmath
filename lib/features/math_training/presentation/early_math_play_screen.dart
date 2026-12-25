@@ -37,7 +37,9 @@ class EarlyMathPlayScreen extends StatelessWidget {
             style: TextStyle(fontWeight: FontWeight.w900),
           ),
           leading: IconButton(
-            tooltip: '수학 교실로 돌아가기',
+            tooltip: backRoute == AppRoutes.childrenLearning
+                ? '별관 학습소로 돌아가기'
+                : '수학 교실로 돌아가기',
             onPressed: () => context.go(backRoute ?? AppRoutes.classroomMath),
             icon: const Icon(Icons.arrow_back_rounded),
           ),

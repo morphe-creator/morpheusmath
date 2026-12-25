@@ -76,6 +76,7 @@ class PracticeStatement {
     this.thinker,
     this.errorPhrase,
     this.correction,
+    this.pairId,
   });
 
   final String id;
@@ -91,6 +92,9 @@ class PracticeStatement {
   /// X 진술에서 틀린 구절(진술 안에 한 번만 나옴)과 바른 표현.
   final String? errorPhrase;
   final String? correction;
+
+  /// 같은 내용을 긍정·부정으로 뒤집은 짝 진술 ID(같은 〈보기〉나 같은 OX 회차에 함께 넣지 않음).
+  final String? pairId;
 }
 
 class PracticeQuestion {
@@ -139,10 +143,93 @@ class PracticeBank {
   Iterable<PracticeStatement> statementPool(PracticeStage stage, {String? sourceId}) =>
       statements.values.where((s) => s.stage == stage && (sourceId == null || s.sourceId == sourceId));
 
+  /// 짝 진술이 공유하는 대표 그룹 ID를 돌려준다.
+  String pairGroupOf(String statementId) {
+    final visited = <String>{};
+    var best = statementId;
+    final queue = <String>[statementId];
+    while (queue.isNotEmpty) {
+      final cur = queue.removeLast();
+      if (!visited.add(cur)) continue;
+      if (cur.compareTo(best) < 0) best = cur;
+      final st = statements[cur];
+      if (st?.pairId != null && statements.containsKey(st!.pairId)) {
+        queue.add(st.pairId!);
+      }
+      for (final other in statements.values) {
+        if (other.pairId == cur && !visited.contains(other.id)) {
+          queue.add(other.id);
+        }
+      }
+    }
+    return best;
+  }
+
   /// 은행에서 [count]개를 뽑는다(O · X 반씩, 회차 [round] 마다 다른 묶음). 문항은 순환 선택하고 OX 표시 순서는 회차별로 섞어요.
   List<PracticeStatement> draw(PracticeStage stage, int count, {int round = 0, String? sourceId}) {
-    final yes = statementPool(stage, sourceId: sourceId).where((s) => s.truth).toList();
-    final no = statementPool(stage, sourceId: sourceId).where((s) => !s.truth).toList();
+    final allPool = statementPool(stage, sourceId: sourceId).toList();
+    if (allPool.any((s) => s.pairId != null)) {
+      final grouped = <String, List<PracticeStatement>>{};
+      for (final s in allPool) {
+        grouped.putIfAbsent(pairGroupOf(s.id), () => []).add(s);
+      }
+      var seed = 0;
+      for (final c in '$unitId/${stage.name}/$round/$count/${sourceId ?? ''}'.codeUnits) {
+        seed = (seed * 131 + c) & 0x7fffffff;
+      }
+      final random = Random(seed);
+      final groupKeys = grouped.keys.toList()..sort();
+      groupKeys.shuffle(random);
+      final takeCount = count < groupKeys.length ? count : groupKeys.length;
+      final chosenKeys = groupKeys.take(takeCount).toList();
+      final targetYes = round.isEven ? takeCount ~/ 2 : takeCount - (takeCount ~/ 2);
+      var yesLeft = targetYes;
+      var noLeft = takeCount - targetYes;
+      final picked = <PracticeStatement>[];
+      final flexible = <List<PracticeStatement>>[];
+      for (final key in chosenKeys) {
+        final members = grouped[key]!;
+        final oMember = members.where((s) => s.truth).firstOrNull;
+        final xMember = members.where((s) => !s.truth).firstOrNull;
+        if (oMember != null && xMember != null) {
+          flexible.add([oMember, xMember]);
+        } else {
+          final only = members.first;
+          picked.add(only);
+          if (only.truth) {
+            yesLeft--;
+          } else {
+            noLeft--;
+          }
+        }
+      }
+      for (final pair in flexible) {
+        if (yesLeft > 0 && (noLeft <= 0 || random.nextBool())) {
+          picked.add(pair[0]);
+          yesLeft--;
+        } else if (noLeft > 0) {
+          picked.add(pair[1]);
+          noLeft--;
+        } else {
+          picked.add(pair[0]);
+        }
+      }
+      if (picked.length >= 4 && picked.any((s) => s.truth) && picked.any((s) => !s.truth)) {
+        for (var attempt = 0; attempt < 24; attempt++) {
+          picked.shuffle(random);
+          var run = 1;
+          var longest = 1;
+          for (var i = 1; i < picked.length; i++) {
+            run = picked[i].truth == picked[i - 1].truth ? run + 1 : 1;
+            if (run > longest) longest = run;
+          }
+          if (longest > 1 && longest <= 3) return picked;
+        }
+      }
+      return picked;
+    }
+    final yes = allPool.where((s) => s.truth).toList();
+    final no = allPool.where((s) => !s.truth).toList();
     var nNo = count ~/ 2 < no.length ? count ~/ 2 : no.length;
     final nYes = count - nNo < yes.length ? count - nNo : yes.length;
     if (nYes + nNo < count) nNo = count - nYes < no.length ? count - nYes : no.length;
@@ -225,7 +312,7 @@ final _webp = RegExp(r'^assets/(?:[A-Za-z0-9_-]+/)*[A-Za-z0-9_-]+\.webp$', caseS
 const bogiLabels = ['ㄱ', 'ㄴ', 'ㄷ', 'ㄹ', 'ㅁ'];
 
 const _sourceTags = {'제목', '본문', '행', '이미지', '그래프', '화자', '대화', '벤', '영역'};
-const _statementTags = {'진술', '정답', '해설', '자료', '단계', '사상가', '오류구절', '교정'};
+const _statementTags = {'진술', '정답', '해설', '자료', '단계', '사상가', '오류구절', '교정', '짝'};
 const _questionTags = {'단계', '자료', '질문', '보기', '정답', '오류구절', '교정', '해설', ...bogiLabels};
 const _repeat = {'본문', '행', '보기', '대화', '영역'};
 
@@ -397,7 +484,21 @@ PracticeBank parsePracticeTxt(
       thinker: b.optional('사상가'),
       errorPhrase: error,
       correction: correction,
+      pairId: b.optional('짝'),
     );
+  }
+  final pairGroup = <String, String>{};
+  for (final s in statements.values) {
+    final pid = s.pairId;
+    if (pid == null) continue;
+    if (pid == s.id || !statements.containsKey(pid)) {
+      _invalid(0, '@진술 ${s.id}: 존재하는 다른 짝 진술 ID가 필요해요: $pid');
+    }
+    final rootA = pairGroup[s.id] ?? s.id;
+    final rootB = pairGroup[pid] ?? pid;
+    final merged = rootA.compareTo(rootB) <= 0 ? rootA : rootB;
+    pairGroup[s.id] = merged;
+    pairGroup[pid] = merged;
   }
 
   // ── 문항 ──
@@ -477,6 +578,12 @@ PracticeBank parsePracticeTxt(
         if (st.sourceId != null && st.sourceId != sourceId) _invalid(b.line, '@문항 ${b.id}: 〈보기〉 ${bogi[k].$1} 진술의 자료가 문항 자료와 달라요.');
       }
       if (bogi.map((e) => e.$2).toSet().length != bogi.length) _invalid(b.line, '@문항 ${b.id}: 〈보기〉 진술이 겹쳐요.');
+      final bogiPairGroups = <String>{};
+      for (final (_, sid) in bogi) {
+        if (!bogiPairGroups.add(pairGroup[sid] ?? sid)) {
+          _invalid(b.line, '@문항 ${b.id}: 〈보기〉에 짝 진술이 함께 들어갈 수 없어요.');
+        }
+      }
       final used = {for (final e in bogi) e.$1};
       final combos = [for (final o in options) parseBogiCombo(o)];
       if (combos.any((c) => c == null || !used.containsAll(c))) _invalid(b.line, '@문항 ${b.id}: 〈보기〉 문항의 보기는 「ㄱ, ㄴ」 같은 조합이어야 해요.');

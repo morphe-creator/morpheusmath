@@ -12,6 +12,7 @@
 library;
 
 import 'package:flutter/material.dart';
+import 'package:morpheusmath/core/layout/app_safe_viewport.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import 'package:morpheusmath/features/horong_orb/data/horong_orb_wallet.dart';
@@ -19,12 +20,19 @@ import 'package:morpheusmath/features/horong_orb/data/starlight_crystal_wallet.d
 import 'package:morpheusmath/features/horong_orb/data/starlight_shard_wallet.dart';
 import 'package:morpheusmath/features/lounge_block_game/data/lounge_block_upgrades.dart';
 import 'package:morpheusmath/features/lounge_block_game/domain/lounge_block_skills.dart';
+import 'package:morpheusmath/features/lounge_block_game/presentation/lounge_block_bgm_scope.dart';
 import 'package:morpheusmath/features/lounge_block_game/presentation/lounge_block_effects.dart';
 
 /// 「능력치 강화」 페이지를 연다. [initialTab] 0 = 능력치 강화, 1 = 스킬.
-Future<void> openLoungeTileUpgradeScreen(BuildContext context, {int initialTab = 0}) {
+Future<void> openLoungeTileUpgradeScreen(
+  BuildContext context, {
+  int initialTab = 0,
+}) {
   return Navigator.of(context).push(
-    MaterialPageRoute<void>(builder: (_) => LoungeTileUpgradeScreen(initialTab: initialTab)),
+    MaterialPageRoute<void>(
+      settings: const ViewportRouteSettings(backgroundColor: LoungeNeon.bg),
+      builder: (_) => LoungeTileUpgradeScreen(initialTab: initialTab),
+    ),
   );
 }
 
@@ -48,76 +56,87 @@ class LoungeTileUpgradeScreen extends ConsumerStatefulWidget {
   final int initialTab;
 
   @override
-  ConsumerState<LoungeTileUpgradeScreen> createState() => _LoungeTileUpgradeScreenState();
+  ConsumerState<LoungeTileUpgradeScreen> createState() =>
+      _LoungeTileUpgradeScreenState();
 }
 
-class _LoungeTileUpgradeScreenState extends ConsumerState<LoungeTileUpgradeScreen> {
+class _LoungeTileUpgradeScreenState
+    extends ConsumerState<LoungeTileUpgradeScreen> {
   late int _tab = widget.initialTab.clamp(0, 1);
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      key: const ValueKey('lounge-tile-upgrade-screen'),
-      backgroundColor: LoungeNeon.bg,
-      body: DecoratedBox(
-        decoration: const BoxDecoration(
-          gradient: RadialGradient(
-            center: Alignment(-0.7, -0.9),
-            radius: 1.6,
-            colors: [LoungeNeon.bg2, LoungeNeon.bg],
+    return LoungeBlockBgmScope(
+      child: Scaffold(
+        key: const ValueKey('lounge-tile-upgrade-screen'),
+        backgroundColor: LoungeNeon.bg,
+        body: DecoratedBox(
+          decoration: const BoxDecoration(
+            gradient: RadialGradient(
+              center: Alignment(-0.7, -0.9),
+              radius: 1.6,
+              colors: [LoungeNeon.bg2, LoungeNeon.bg],
+            ),
           ),
-        ),
-        child: SafeArea(
-          child: Padding(
-            padding: const EdgeInsets.fromLTRB(14, 8, 14, 10),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                _header(context),
-                const SizedBox(height: 8),
-                Row(
-                  children: [
-                    _NeonTab(
-                      keyName: 'lounge-tile-tab-upgrades',
-                      icon: Icons.grid_view_rounded,
-                      label: '능력치 강화',
-                      selected: _tab == 0,
-                      color: LoungeNeon.cyan,
-                      onTap: () => setState(() => _tab = 0),
-                    ),
-                    const SizedBox(width: 8),
-                    _NeonTab(
-                      keyName: 'lounge-tile-tab-skills',
-                      icon: Icons.auto_awesome_rounded,
-                      label: '스킬 해금·강화·장착',
-                      selected: _tab == 1,
-                      color: LoungeNeon.violet,
-                      onTap: () => setState(() => _tab = 1),
-                    ),
-                    const SizedBox(width: 12),
-                    Expanded(
-                      child: Text(
-                        _tab == 0
-                            ? '기본 문제에서 높은 등급을 받을수록 별빛 파편이 더 잘 나와요.'
-                            : '스킬은 최대 3개까지 장착해서 들고 가요. 게이지는 직접 깬 블록으로만 차요.',
-                        maxLines: 1,
-                        overflow: TextOverflow.ellipsis,
-                        textAlign: TextAlign.right,
-                        style: const TextStyle(color: LoungeNeon.soft, fontSize: 12),
+          child: SafeArea(
+            child: Padding(
+              padding: const EdgeInsets.fromLTRB(14, 8, 14, 10),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  _header(context),
+                  const SizedBox(height: 8),
+                  Row(
+                    children: [
+                      _NeonTab(
+                        keyName: 'lounge-tile-tab-upgrades',
+                        icon: Icons.grid_view_rounded,
+                        label: '능력치 강화',
+                        selected: _tab == 0,
+                        color: LoungeNeon.cyan,
+                        onTap: () => setState(() => _tab = 0),
                       ),
-                    ),
-                  ],
-                ),
-                const SizedBox(height: 10),
-                Expanded(
-                  child: AnimatedSwitcher(
-                    duration: const Duration(milliseconds: 220),
-                    child: _tab == 0
-                        ? const _UpgradeTab(key: ValueKey('lounge-tile-upgrade-tab'))
-                        : const _SkillTab(key: ValueKey('lounge-tile-skill-tab')),
+                      const SizedBox(width: 8),
+                      _NeonTab(
+                        keyName: 'lounge-tile-tab-skills',
+                        icon: Icons.auto_awesome_rounded,
+                        label: '스킬 해금·강화·장착',
+                        selected: _tab == 1,
+                        color: LoungeNeon.violet,
+                        onTap: () => setState(() => _tab = 1),
+                      ),
+                      const SizedBox(width: 12),
+                      Expanded(
+                        child: Text(
+                          _tab == 0
+                              ? '기본 문제에서 높은 등급을 받을수록 별빛 파편이 더 잘 나와요.'
+                              : '스킬은 최대 3개까지 장착해서 들고 가요. 게이지는 직접 깬 블록으로만 차요.',
+                          maxLines: 1,
+                          overflow: TextOverflow.ellipsis,
+                          textAlign: TextAlign.right,
+                          style: const TextStyle(
+                            color: LoungeNeon.soft,
+                            fontSize: 12,
+                          ),
+                        ),
+                      ),
+                    ],
                   ),
-                ),
-              ],
+                  const SizedBox(height: 10),
+                  Expanded(
+                    child: AnimatedSwitcher(
+                      duration: const Duration(milliseconds: 220),
+                      child: _tab == 0
+                          ? const _UpgradeTab(
+                              key: ValueKey('lounge-tile-upgrade-tab'),
+                            )
+                          : const _SkillTab(
+                              key: ValueKey('lounge-tile-skill-tab'),
+                            ),
+                    ),
+                  ),
+                ],
+              ),
             ),
           ),
         ),
@@ -189,8 +208,13 @@ class _NeonShardBadge extends ConsumerWidget {
         decoration: BoxDecoration(
           color: LoungeNeon.cardDeep,
           borderRadius: BorderRadius.circular(999),
-          border: Border.all(color: LoungeNeon.cyan.withValues(alpha: 0.8), width: 1.4),
-          boxShadow: const [BoxShadow(color: Color(0x557CE7FF), blurRadius: 12)],
+          border: Border.all(
+            color: LoungeNeon.cyan.withValues(alpha: 0.8),
+            width: 1.4,
+          ),
+          boxShadow: const [
+            BoxShadow(color: Color(0x557CE7FF), blurRadius: 12),
+          ],
         ),
         child: Row(
           mainAxisSize: MainAxisSize.min,
@@ -200,7 +224,11 @@ class _NeonShardBadge extends ConsumerWidget {
             Text(
               '별빛 파편 $balance',
               key: const ValueKey('lounge-tile-shard-balance'),
-              style: const TextStyle(color: LoungeNeon.ink, fontWeight: FontWeight.w900, fontSize: 14),
+              style: const TextStyle(
+                color: LoungeNeon.ink,
+                fontWeight: FontWeight.w900,
+                fontSize: 14,
+              ),
             ),
             if (adminFree) ...[
               const SizedBox(width: 8),
@@ -214,7 +242,11 @@ class _NeonShardBadge extends ConsumerWidget {
                 ),
                 child: const Text(
                   '개발자 무료',
-                  style: TextStyle(color: LoungeNeon.gold, fontWeight: FontWeight.w900, fontSize: 11.5),
+                  style: TextStyle(
+                    color: LoungeNeon.gold,
+                    fontWeight: FontWeight.w900,
+                    fontSize: 11.5,
+                  ),
                 ),
               ),
             ],
@@ -251,7 +283,13 @@ Future<void> showLoungeShardShortDialog(BuildContext context) {
         children: [
           Icon(Icons.auto_awesome_rounded, color: LoungeNeon.cyan),
           SizedBox(width: 8),
-          Text('별빛 파편이 부족해요', style: TextStyle(color: LoungeNeon.ink, fontWeight: FontWeight.w900)),
+          Text(
+            '별빛 파편이 부족해요',
+            style: TextStyle(
+              color: LoungeNeon.ink,
+              fontWeight: FontWeight.w900,
+            ),
+          ),
         ],
       ),
       content: Text(
@@ -279,26 +317,36 @@ class _NeonTotalBadge extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final levels = ref.watch(loungeBlockUpgradeControllerProvider);
     final total = LoungeBlockUpgrade.values.fold(0, (a, u) => a + levels.of(u));
-    const maxTotal =
-        LoungeBlockUpgradeRules.maxLevel * 6; // 능력치 6종 × 최고 5단계
+    const maxTotal = LoungeBlockUpgradeRules.maxLevel * 6; // 능력치 6종 × 최고 5단계
     return Container(
       key: const ValueKey('lounge-tile-total-badge'),
       padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
       decoration: BoxDecoration(
         color: LoungeNeon.cardDeep,
         borderRadius: BorderRadius.circular(999),
-        border: Border.all(color: LoungeNeon.gold.withValues(alpha: 0.85), width: 1.4),
+        border: Border.all(
+          color: LoungeNeon.gold.withValues(alpha: 0.85),
+          width: 1.4,
+        ),
         boxShadow: const [BoxShadow(color: Color(0x55FFD25A), blurRadius: 12)],
       ),
       child: Row(
         mainAxisSize: MainAxisSize.min,
         children: [
-          const Icon(Icons.trending_up_rounded, size: 16, color: LoungeNeon.gold),
+          const Icon(
+            Icons.trending_up_rounded,
+            size: 16,
+            color: LoungeNeon.gold,
+          ),
           const SizedBox(width: 6),
           Text(
             '강화 합계 Lv.$total / $maxTotal',
             key: const ValueKey('lounge-tile-total-text'),
-            style: const TextStyle(color: LoungeNeon.ink, fontWeight: FontWeight.w900, fontSize: 14),
+            style: const TextStyle(
+              color: LoungeNeon.ink,
+              fontWeight: FontWeight.w900,
+              fontSize: 14,
+            ),
           ),
         ],
       ),
@@ -321,8 +369,13 @@ class _NeonCrystalBadge extends ConsumerWidget {
         decoration: BoxDecoration(
           color: LoungeNeon.cardDeep,
           borderRadius: BorderRadius.circular(999),
-          border: Border.all(color: LoungeNeon.violet.withValues(alpha: 0.9), width: 1.4),
-          boxShadow: const [BoxShadow(color: Color(0x55B18CFF), blurRadius: 12)],
+          border: Border.all(
+            color: LoungeNeon.violet.withValues(alpha: 0.9),
+            width: 1.4,
+          ),
+          boxShadow: const [
+            BoxShadow(color: Color(0x55B18CFF), blurRadius: 12),
+          ],
         ),
         child: Row(
           mainAxisSize: MainAxisSize.min,
@@ -332,7 +385,11 @@ class _NeonCrystalBadge extends ConsumerWidget {
             Text(
               '별빛 결정 $balance',
               key: const ValueKey('lounge-tile-crystal-balance'),
-              style: const TextStyle(color: LoungeNeon.ink, fontWeight: FontWeight.w900, fontSize: 14),
+              style: const TextStyle(
+                color: LoungeNeon.ink,
+                fontWeight: FontWeight.w900,
+                fontSize: 14,
+              ),
             ),
           ],
         ),
@@ -368,7 +425,11 @@ Widget _crystalNeedLine({
     padding: const EdgeInsets.only(bottom: 4),
     child: Row(
       children: [
-        Icon(Icons.diamond_rounded, size: 13, color: short ? const Color(0xFFFF9EB5) : const Color(0xFFD7C4FF)),
+        Icon(
+          Icons.diamond_rounded,
+          size: 13,
+          color: short ? const Color(0xFFFF9EB5) : const Color(0xFFD7C4FF),
+        ),
         const SizedBox(width: 4),
         Expanded(
           child: Text(
@@ -402,7 +463,13 @@ Future<void> showLoungeCrystalShortDialog(BuildContext context) {
         children: [
           Icon(Icons.diamond_rounded, color: Color(0xFFD7C4FF)),
           SizedBox(width: 8),
-          Text('별빛 결정이 부족해요', style: TextStyle(color: LoungeNeon.ink, fontWeight: FontWeight.w900)),
+          Text(
+            '별빛 결정이 부족해요',
+            style: TextStyle(
+              color: LoungeNeon.ink,
+              fontWeight: FontWeight.w900,
+            ),
+          ),
         ],
       ),
       content: const Text(
@@ -449,8 +516,18 @@ class _NeonTab extends StatelessWidget {
         decoration: BoxDecoration(
           color: selected ? color.withValues(alpha: 0.2) : LoungeNeon.cardDeep,
           borderRadius: BorderRadius.circular(12),
-          border: Border.all(color: selected ? color : LoungeNeon.line, width: selected ? 1.8 : 1),
-          boxShadow: selected ? [BoxShadow(color: color.withValues(alpha: 0.45), blurRadius: 12)] : null,
+          border: Border.all(
+            color: selected ? color : LoungeNeon.line,
+            width: selected ? 1.8 : 1,
+          ),
+          boxShadow: selected
+              ? [
+                  BoxShadow(
+                    color: color.withValues(alpha: 0.45),
+                    blurRadius: 12,
+                  ),
+                ]
+              : null,
         ),
         child: Row(
           mainAxisSize: MainAxisSize.min,
@@ -493,7 +570,14 @@ class _SegmentBar extends StatelessWidget {
               decoration: BoxDecoration(
                 color: i < level ? color : Colors.white.withValues(alpha: 0.08),
                 borderRadius: BorderRadius.circular(4),
-                boxShadow: i < level ? [BoxShadow(color: color.withValues(alpha: 0.6), blurRadius: 6)] : null,
+                boxShadow: i < level
+                    ? [
+                        BoxShadow(
+                          color: color.withValues(alpha: 0.6),
+                          blurRadius: 6,
+                        ),
+                      ]
+                    : null,
               ),
             ),
           ),
@@ -504,7 +588,11 @@ class _SegmentBar extends StatelessWidget {
 }
 
 class _LevelBadge extends StatelessWidget {
-  const _LevelBadge({required this.keyName, required this.text, required this.color});
+  const _LevelBadge({
+    required this.keyName,
+    required this.text,
+    required this.color,
+  });
 
   final String keyName;
   final String text;
@@ -522,13 +610,18 @@ class _LevelBadge extends StatelessWidget {
       child: Text(
         text,
         key: ValueKey(keyName),
-        style: TextStyle(color: color, fontWeight: FontWeight.w900, fontSize: 12),
+        style: TextStyle(
+          color: color,
+          fontWeight: FontWeight.w900,
+          fontSize: 12,
+        ),
       ),
     );
   }
 }
 
-BoxDecoration _neonCard(Color accent, {bool lit = false, bool dim = false}) => BoxDecoration(
+BoxDecoration _neonCard(Color accent, {bool lit = false, bool dim = false}) =>
+    BoxDecoration(
       gradient: LinearGradient(
         begin: Alignment.topLeft,
         end: Alignment.bottomRight,
@@ -538,8 +631,16 @@ BoxDecoration _neonCard(Color accent, {bool lit = false, bool dim = false}) => B
         ],
       ),
       borderRadius: BorderRadius.circular(14),
-      border: Border.all(color: accent.withValues(alpha: dim ? 0.25 : (lit ? 1 : 0.55)), width: lit ? 1.8 : 1.2),
-      boxShadow: [BoxShadow(color: accent.withValues(alpha: dim ? 0.05 : (lit ? 0.4 : 0.18)), blurRadius: lit ? 16 : 10)],
+      border: Border.all(
+        color: accent.withValues(alpha: dim ? 0.25 : (lit ? 1 : 0.55)),
+        width: lit ? 1.8 : 1.2,
+      ),
+      boxShadow: [
+        BoxShadow(
+          color: accent.withValues(alpha: dim ? 0.05 : (lit ? 0.4 : 0.18)),
+          blurRadius: lit ? 16 : 10,
+        ),
+      ],
     );
 
 Widget _orbButton({
@@ -583,63 +684,215 @@ Widget _orbButton({
 
 extension _UpgradeLook on LoungeBlockUpgrade {
   IconData get icon => switch (this) {
-        LoungeBlockUpgrade.comboBoost => Icons.local_fire_department_rounded,
-        LoungeBlockUpgrade.comboGauge => Icons.whatshot_rounded,
-        LoungeBlockUpgrade.lantern => Icons.emoji_objects_rounded,
-        LoungeBlockUpgrade.stoneDelay => Icons.shield_rounded,
-        LoungeBlockUpgrade.helper => Icons.style_rounded,
-        LoungeBlockUpgrade.gaugeCharge => Icons.bolt_rounded,
-      };
+    LoungeBlockUpgrade.comboBoost => Icons.local_fire_department_rounded,
+    LoungeBlockUpgrade.comboGauge => Icons.whatshot_rounded,
+    LoungeBlockUpgrade.lantern => Icons.emoji_objects_rounded,
+    LoungeBlockUpgrade.stoneDelay => Icons.shield_rounded,
+    LoungeBlockUpgrade.helper => Icons.style_rounded,
+    LoungeBlockUpgrade.gaugeCharge => Icons.bolt_rounded,
+  };
 
   Color get color => switch (this) {
-        LoungeBlockUpgrade.comboBoost => const Color(0xFFFF7A59),
-        LoungeBlockUpgrade.comboGauge => const Color(0xFFFFC44D),
-        LoungeBlockUpgrade.lantern => LoungeNeon.gold,
-        LoungeBlockUpgrade.stoneDelay => const Color(0xFF9FB8CC),
-        LoungeBlockUpgrade.helper => const Color(0xFF6EF0B4),
-        LoungeBlockUpgrade.gaugeCharge => LoungeNeon.cyan,
-      };
+    LoungeBlockUpgrade.comboBoost => const Color(0xFFFF7A59),
+    LoungeBlockUpgrade.comboGauge => const Color(0xFFFFC44D),
+    LoungeBlockUpgrade.lantern => LoungeNeon.gold,
+    LoungeBlockUpgrade.stoneDelay => const Color(0xFF9FB8CC),
+    LoungeBlockUpgrade.helper => const Color(0xFF6EF0B4),
+    LoungeBlockUpgrade.gaugeCharge => LoungeNeon.cyan,
+  };
 }
 
-class _UpgradeTab extends ConsumerWidget {
+/// 「능력치 강화」 탭(개편): 왼쪽에는 강화 6종을 한 줄씩 목록으로(아이콘 · 이름 · 단계 게이지 · Lv),
+/// 오른쪽에는 고른 강화 하나의 자세한 내용(설명 · 현재 → 다음 · 비용 · 강화 버튼)만 크게 보여 준다.
+/// 강화 수치·비용 계산은 그대로 [_UpgradeCard]가 맡는다.
+class _UpgradeTab extends ConsumerStatefulWidget {
   const _UpgradeTab({super.key});
 
   @override
-  Widget build(BuildContext context, WidgetRef ref) {
+  ConsumerState<_UpgradeTab> createState() => _UpgradeTabState();
+}
+
+class _UpgradeTabState extends ConsumerState<_UpgradeTab> {
+  LoungeBlockUpgrade _selected = LoungeBlockUpgrade.values.first;
+
+  @override
+  Widget build(BuildContext context) {
     final levels = ref.watch(loungeBlockUpgradeControllerProvider);
-    final scale = MediaQuery.textScalerOf(context).scale(14) / 14;
-    return LayoutBuilder(
-      builder: (context, c) {
-        const gap = 12.0;
-        // 2열 × 3행. 화면이 넉넉하면 세 줄이 딱 맞게 늘어나고, 낮은 화면·큰 글자에서는
-        // 카드가 줄어들지 않고 아래로 스크롤해서 본다.
-        final minExtent = 216 + (scale - 1) * 150;
-        final fit = (c.maxHeight - gap * 2) / 3;
-        final extent = fit > minExtent ? fit : minExtent;
-        return GridView.builder(
-          key: const ValueKey('lounge-upgrade-grid'),
-          gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
-            crossAxisCount: 2,
-            mainAxisSpacing: gap,
-            crossAxisSpacing: gap,
-            mainAxisExtent: extent,
+    return Row(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        Expanded(
+          flex: 5,
+          child: ListView.separated(
+            key: const ValueKey('lounge-upgrade-grid'),
+            itemCount: LoungeBlockUpgrade.values.length,
+            separatorBuilder: (_, _) => const SizedBox(height: 8),
+            itemBuilder: (context, i) {
+              final u = LoungeBlockUpgrade.values[i];
+              return _UpgradeListTile(
+                upgrade: u,
+                level: levels.of(u),
+                selected: u == _selected,
+                onTap: () => setState(() => _selected = u),
+              );
+            },
           ),
-          itemCount: LoungeBlockUpgrade.values.length,
-          itemBuilder: (context, i) {
-            final u = LoungeBlockUpgrade.values[i];
-            return _UpgradeCard(upgrade: u, level: levels.of(u));
-          },
-        );
-      },
+        ),
+        const SizedBox(width: 12),
+        Expanded(
+          flex: 6,
+          child: _UpgradeCard(
+            key: ValueKey('lounge-upgrade-detail-${_selected.id}'),
+            upgrade: _selected,
+            level: levels.of(_selected),
+            detail: true,
+          ),
+        ),
+      ],
+    );
+  }
+}
+
+/// 왼쪽 목록의 강화 한 줄.
+class _UpgradeListTile extends StatelessWidget {
+  const _UpgradeListTile({
+    required this.upgrade,
+    required this.level,
+    required this.selected,
+    required this.onTap,
+  });
+
+  final LoungeBlockUpgrade upgrade;
+  final int level;
+  final bool selected;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    const maxLv = LoungeBlockUpgradeRules.maxLevel;
+    final max = level >= maxLv;
+    final color = upgrade.color;
+    return Semantics(
+      button: true,
+      selected: selected,
+      label: '${upgrade.title} Lv.$level / $maxLv',
+      child: Material(
+        color: Colors.transparent,
+        child: InkWell(
+          key: ValueKey('lounge-upgrade-card-${upgrade.id}'),
+          onTap: onTap,
+          borderRadius: BorderRadius.circular(14),
+          child: Container(
+            padding: const EdgeInsets.fromLTRB(10, 8, 10, 8),
+            decoration: BoxDecoration(
+              color: selected
+                  ? color.withValues(alpha: 0.16)
+                  : LoungeNeon.card,
+              borderRadius: BorderRadius.circular(14),
+              border: Border.all(
+                color: selected ? color : LoungeNeon.line,
+                width: selected ? 2 : 1,
+              ),
+            ),
+            child: Row(
+              children: [
+                Container(
+                  width: 36,
+                  height: 36,
+                  decoration: BoxDecoration(
+                    shape: BoxShape.circle,
+                    gradient: RadialGradient(
+                      colors: [
+                        color.withValues(alpha: 0.9),
+                        color.withValues(alpha: 0.15),
+                      ],
+                    ),
+                  ),
+                  child: Icon(upgrade.icon, color: Colors.white, size: 20),
+                ),
+                const SizedBox(width: 10),
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      Row(
+                        children: [
+                          Expanded(
+                            child: Text(
+                              upgrade.title,
+                              maxLines: 1,
+                              overflow: TextOverflow.ellipsis,
+                              style: const TextStyle(
+                                color: LoungeNeon.ink,
+                                fontWeight: FontWeight.w900,
+                                fontSize: 14.5,
+                              ),
+                            ),
+                          ),
+                          if (max)
+                            Container(
+                              key: ValueKey('lounge-upgrade-max-${upgrade.id}'),
+                              margin: const EdgeInsets.only(left: 6),
+                              padding: const EdgeInsets.symmetric(
+                                horizontal: 7,
+                                vertical: 1,
+                              ),
+                              decoration: BoxDecoration(
+                                gradient: const LinearGradient(
+                                  colors: [Color(0xFFFFE08A), Color(0xFFFFB63D)],
+                                ),
+                                borderRadius: BorderRadius.circular(6),
+                              ),
+                              child: const Text(
+                                'MAX',
+                                style: TextStyle(
+                                  color: Color(0xFF3A2400),
+                                  fontWeight: FontWeight.w900,
+                                  fontSize: 10.5,
+                                  letterSpacing: 1,
+                                ),
+                              ),
+                            ),
+                        ],
+                      ),
+                      const SizedBox(height: 5),
+                      _SegmentBar(level: level, max: maxLv, color: color),
+                    ],
+                  ),
+                ),
+                const SizedBox(width: 10),
+                _LevelBadge(
+                  keyName: 'lounge-upgrade-level-${upgrade.id}',
+                  text: 'Lv.$level / $maxLv',
+                  color: color,
+                ),
+                Icon(
+                  Icons.chevron_right_rounded,
+                  color: selected ? color : LoungeNeon.soft,
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
     );
   }
 }
 
 class _UpgradeCard extends ConsumerWidget {
-  const _UpgradeCard({required this.upgrade, required this.level});
+  const _UpgradeCard({
+    super.key,
+    required this.upgrade,
+    required this.level,
+    this.detail = false,
+  });
 
   final LoungeBlockUpgrade upgrade;
   final int level;
+
+  /// 오른쪽 상세 패널로 쓸 때 true: 목록 줄에 이미 있는 단계·MAX 표시는 빼고 크게 보여 준다.
+  final bool detail;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -650,8 +903,8 @@ class _UpgradeCard extends ConsumerWidget {
     final crystals = ref.watch(starlightCrystalControllerProvider).balance;
     final adminFree = ref.watch(horongOrbAdminBypassProvider);
     final color = upgrade.color;
-    return Container(
-      key: ValueKey('lounge-upgrade-card-${upgrade.id}'),
+    final card = Container(
+      key: detail ? null : ValueKey('lounge-upgrade-card-${upgrade.id}'),
       decoration: _neonCard(color, lit: max),
       padding: const EdgeInsets.fromLTRB(12, 10, 12, 10),
       child: Column(
@@ -661,14 +914,28 @@ class _UpgradeCard extends ConsumerWidget {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Container(
-                width: 40,
-                height: 40,
+                width: detail ? 56 : 40,
+                height: detail ? 56 : 40,
                 decoration: BoxDecoration(
                   shape: BoxShape.circle,
-                  gradient: RadialGradient(colors: [color.withValues(alpha: 0.9), color.withValues(alpha: 0.15)]),
-                  boxShadow: [BoxShadow(color: color.withValues(alpha: 0.6), blurRadius: 12)],
+                  gradient: RadialGradient(
+                    colors: [
+                      color.withValues(alpha: 0.9),
+                      color.withValues(alpha: 0.15),
+                    ],
+                  ),
+                  boxShadow: [
+                    BoxShadow(
+                      color: color.withValues(alpha: 0.6),
+                      blurRadius: 12,
+                    ),
+                  ],
                 ),
-                child: Icon(upgrade.icon, color: Colors.white, size: 22),
+                child: Icon(
+                  upgrade.icon,
+                  color: Colors.white,
+                  size: detail ? 30 : 22,
+                ),
               ),
               const SizedBox(width: 10),
               Expanded(
@@ -679,19 +946,28 @@ class _UpgradeCard extends ConsumerWidget {
                       upgrade.title,
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
-                      style: const TextStyle(color: LoungeNeon.ink, fontWeight: FontWeight.w900, fontSize: 15),
+                      style: TextStyle(
+                        color: LoungeNeon.ink,
+                        fontWeight: FontWeight.w900,
+                        fontSize: detail ? 21 : 15,
+                      ),
                     ),
                     const SizedBox(height: 2),
                     Text(
                       upgrade.description,
-                      maxLines: 2,
+                      maxLines: detail ? 3 : 2,
                       overflow: TextOverflow.ellipsis,
-                      style: const TextStyle(color: LoungeNeon.soft, fontSize: 11, height: 1.3),
+                      style: const TextStyle(
+                        color: LoungeNeon.soft,
+                        fontSize: 11,
+                        height: 1.3,
+                      ),
                     ),
                   ],
                 ),
               ),
-              const SizedBox(width: 6),
+              if (!detail) const SizedBox(width: 6),
+              if (!detail)
               Column(
                 crossAxisAlignment: CrossAxisAlignment.end,
                 children: [
@@ -704,11 +980,18 @@ class _UpgradeCard extends ConsumerWidget {
                     const SizedBox(height: 3),
                     Container(
                       key: ValueKey('lounge-upgrade-max-${upgrade.id}'),
-                      padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 1),
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 8,
+                        vertical: 1,
+                      ),
                       decoration: BoxDecoration(
-                        gradient: const LinearGradient(colors: [Color(0xFFFFE08A), Color(0xFFFFB63D)]),
+                        gradient: const LinearGradient(
+                          colors: [Color(0xFFFFE08A), Color(0xFFFFB63D)],
+                        ),
                         borderRadius: BorderRadius.circular(6),
-                        boxShadow: const [BoxShadow(color: Color(0x88FFD25A), blurRadius: 8)],
+                        boxShadow: const [
+                          BoxShadow(color: Color(0x88FFD25A), blurRadius: 8),
+                        ],
                       ),
                       child: const Text(
                         'MAX',
@@ -725,15 +1008,52 @@ class _UpgradeCard extends ConsumerWidget {
               ),
             ],
           ),
-          const SizedBox(height: 8),
-          _SegmentBar(level: level, max: maxLv, color: color),
-          const SizedBox(height: 8),
+          SizedBox(height: detail ? 14 : 8),
+          if (detail)
+            Row(
+              children: [
+                Text(
+                  '단계',
+                  style: TextStyle(
+                    color: LoungeNeon.soft,
+                    fontSize: 12,
+                    fontWeight: FontWeight.w800,
+                  ),
+                ),
+                const SizedBox(width: 10),
+                Expanded(
+                  child: _SegmentBar(level: level, max: maxLv, color: color),
+                ),
+                const SizedBox(width: 10),
+                Text(
+                  'Lv.$level / $maxLv',
+                  style: TextStyle(
+                    color: color,
+                    fontSize: 13,
+                    fontWeight: FontWeight.w900,
+                  ),
+                ),
+              ],
+            )
+          else
+            _SegmentBar(level: level, max: maxLv, color: color),
+          SizedBox(height: detail ? 14 : 8),
           Row(
             children: [
-              Expanded(child: _ValueBox(label: '현재', value: upgrade.effectLabel(level), color: LoungeNeon.soft)),
+              Expanded(
+                child: _ValueBox(
+                  label: '현재',
+                  value: upgrade.effectLabel(level),
+                  color: LoungeNeon.soft,
+                ),
+              ),
               Padding(
                 padding: const EdgeInsets.symmetric(horizontal: 6),
-                child: Icon(Icons.arrow_forward_rounded, color: max ? LoungeNeon.soft : color, size: 20),
+                child: Icon(
+                  Icons.arrow_forward_rounded,
+                  color: max ? LoungeNeon.soft : color,
+                  size: 20,
+                ),
               ),
               Expanded(
                 child: _ValueBox(
@@ -746,7 +1066,10 @@ class _UpgradeCard extends ConsumerWidget {
               ),
             ],
           ),
-          const Spacer(),
+          if (detail)
+            const SizedBox(height: 12)
+          else
+            const Spacer(),
           if (crystalCost > 0)
             _crystalNeedLine(
               keyName: 'lounge-upgrade-crystal-${upgrade.id}',
@@ -759,23 +1082,38 @@ class _UpgradeCard extends ConsumerWidget {
             label: max
                 ? '최고'
                 : (adminFree
-                    ? '개발자 무료'
-                    : (crystalCost > 0 ? '별빛 파편 $cost개 + 별빛 결정 $crystalCost개' : '별빛 파편 $cost개')),
+                      ? '개발자 무료'
+                      : (crystalCost > 0
+                            ? '별빛 파편 $cost개 + 별빛 결정 $crystalCost개'
+                            : '별빛 파편 $cost개')),
             color: color,
             leading: max || adminFree ? null : const _ShardGem(size: 12),
             onPressed: max
                 ? null
                 : () async {
-                    final out = await ref.read(loungeBlockUpgradeControllerProvider.notifier).upgrade(upgrade);
+                    final out = await ref
+                        .read(loungeBlockUpgradeControllerProvider.notifier)
+                        .upgrade(upgrade);
                     if (!context.mounted) return;
                     if (out == LoungeBlockUpgradeOutcome.notEnoughShards) {
                       await showLoungeShardShortDialog(context);
-                    } else if (out == LoungeBlockUpgradeOutcome.notEnoughCrystals) {
+                    } else if (out ==
+                        LoungeBlockUpgradeOutcome.notEnoughCrystals) {
                       await showLoungeCrystalShortDialog(context);
                     }
                   },
           ),
         ],
+      ),
+    );
+    if (!detail) return card;
+    // 낮은 화면·큰 글자에서는 상세 내용이 잘리지 않도록 스크롤로 넘긴다.
+    return LayoutBuilder(
+      builder: (context, c) => SingleChildScrollView(
+        child: ConstrainedBox(
+          constraints: BoxConstraints(minHeight: c.maxHeight),
+          child: IntrinsicHeight(child: card),
+        ),
       ),
     );
   }
@@ -801,14 +1139,21 @@ class _ValueBox extends StatelessWidget {
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 5),
       decoration: BoxDecoration(
-        color: highlight ? color.withValues(alpha: 0.12) : Colors.black.withValues(alpha: 0.25),
+        color: highlight
+            ? color.withValues(alpha: 0.12)
+            : Colors.black.withValues(alpha: 0.25),
         borderRadius: BorderRadius.circular(8),
-        border: Border.all(color: highlight ? color.withValues(alpha: 0.7) : LoungeNeon.line),
+        border: Border.all(
+          color: highlight ? color.withValues(alpha: 0.7) : LoungeNeon.line,
+        ),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(label, style: const TextStyle(color: LoungeNeon.soft, fontSize: 10.5)),
+          Text(
+            label,
+            style: const TextStyle(color: LoungeNeon.soft, fontSize: 10.5),
+          ),
           FittedBox(
             fit: BoxFit.scaleDown,
             alignment: Alignment.centerLeft,
@@ -833,12 +1178,15 @@ class _ValueBox extends StatelessWidget {
 // ---------------------------------------------------------------------------
 
 String _targetingLabel(LoungeSkillTargeting t) => switch (t) {
-      LoungeSkillTargeting.cell => '칸 지정',
-      LoungeSkillTargeting.instant => '즉시 발동',
-      LoungeSkillTargeting.cellAndDirection => '칸 + 방향',
-    };
+  LoungeSkillTargeting.cell => '칸 지정',
+  LoungeSkillTargeting.instant => '즉시 발동',
+  LoungeSkillTargeting.cellAndDirection => '칸 + 방향',
+};
 
-Future<void> _handleSkillOutcome(BuildContext context, LoungeSkillOutcome out) async {
+Future<void> _handleSkillOutcome(
+  BuildContext context,
+  LoungeSkillOutcome out,
+) async {
   if (!context.mounted) return;
   switch (out) {
     case LoungeSkillOutcome.notEnoughShards:
@@ -880,7 +1228,10 @@ class _SkillTab extends ConsumerWidget {
                 mainAxisExtent: 290,
               ),
               delegate: SliverChildBuilderDelegate(
-                (context, i) => _SkillCard(kind: LoungeSkillKind.values[i], loadout: loadout),
+                (context, i) => _SkillCard(
+                  kind: LoungeSkillKind.values[i],
+                  loadout: loadout,
+                ),
                 childCount: LoungeSkillKind.values.length,
               ),
             ),
@@ -908,9 +1259,23 @@ class _EquipSlots extends ConsumerWidget {
             mainAxisSize: MainAxisSize.min,
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text('장착 스킬', style: TextStyle(color: LoungeNeon.ink, fontWeight: FontWeight.w900, fontSize: 15)),
+              Text(
+                '장착 스킬',
+                style: TextStyle(
+                  color: LoungeNeon.ink,
+                  fontWeight: FontWeight.w900,
+                  fontSize: 15,
+                ),
+              ),
               SizedBox(height: 2),
-              Text('게임 오른쪽 패널에\n3개까지 들고 가요', style: TextStyle(color: LoungeNeon.soft, fontSize: 11, height: 1.3)),
+              Text(
+                '게임 오른쪽 패널에\n3개까지 들고 가요',
+                style: TextStyle(
+                  color: LoungeNeon.soft,
+                  fontSize: 11,
+                  height: 1.3,
+                ),
+              ),
             ],
           ),
           const SizedBox(width: 14),
@@ -935,7 +1300,13 @@ class _EquipSlots extends ConsumerWidget {
           border: Border.all(color: LoungeNeon.line),
         ),
         child: const Center(
-          child: Text('빈 슬롯', style: TextStyle(color: LoungeNeon.soft, fontWeight: FontWeight.w800)),
+          child: Text(
+            '빈 슬롯',
+            style: TextStyle(
+              color: LoungeNeon.soft,
+              fontWeight: FontWeight.w800,
+            ),
+          ),
         ),
       );
     }
@@ -945,7 +1316,9 @@ class _EquipSlots extends ConsumerWidget {
       key: ValueKey('lounge-skill-slot-$i'),
       borderRadius: BorderRadius.circular(12),
       onTap: () async {
-        final out = await ref.read(loungeSkillControllerProvider.notifier).toggleEquip(k);
+        final out = await ref
+            .read(loungeSkillControllerProvider.notifier)
+            .toggleEquip(k);
         if (context.mounted) await _handleSkillOutcome(context, out);
       },
       child: Container(
@@ -955,7 +1328,9 @@ class _EquipSlots extends ConsumerWidget {
           color: color.withValues(alpha: 0.14),
           borderRadius: BorderRadius.circular(12),
           border: Border.all(color: color, width: 1.6),
-          boxShadow: [BoxShadow(color: color.withValues(alpha: 0.4), blurRadius: 10)],
+          boxShadow: [
+            BoxShadow(color: color.withValues(alpha: 0.4), blurRadius: 10),
+          ],
         ),
         child: Row(
           children: [
@@ -970,13 +1345,21 @@ class _EquipSlots extends ConsumerWidget {
                     k.title,
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
-                    style: const TextStyle(color: LoungeNeon.ink, fontWeight: FontWeight.w900, fontSize: 13.5),
+                    style: const TextStyle(
+                      color: LoungeNeon.ink,
+                      fontWeight: FontWeight.w900,
+                      fontSize: 13.5,
+                    ),
                   ),
                   Text(
                     'Lv.${loadout.levelOf(k)} · 눌러서 해제',
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
-                    style: TextStyle(color: color, fontSize: 11, fontWeight: FontWeight.w700),
+                    style: TextStyle(
+                      color: color,
+                      fontSize: 11,
+                      fontWeight: FontWeight.w700,
+                    ),
                   ),
                 ],
               ),
@@ -989,7 +1372,11 @@ class _EquipSlots extends ConsumerWidget {
 }
 
 class _SkillOrb extends StatelessWidget {
-  const _SkillOrb({required this.kind, required this.size, required this.locked});
+  const _SkillOrb({
+    required this.kind,
+    required this.size,
+    required this.locked,
+  });
 
   final LoungeSkillKind kind;
   final double size;
@@ -1011,14 +1398,18 @@ class _SkillOrb extends StatelessWidget {
           ],
           stops: const [0, 0.45, 1],
         ),
-        boxShadow: locked ? null : [BoxShadow(color: color.withValues(alpha: 0.7), blurRadius: 12)],
+        boxShadow: locked
+            ? null
+            : [BoxShadow(color: color.withValues(alpha: 0.7), blurRadius: 12)],
       ),
       child: Icon(
         locked ? Icons.lock_rounded : LoungeSkillVisuals.iconOf(kind),
         size: size * 0.55,
         color: locked
             ? Colors.white70
-            : (kind == LoungeSkillKind.whiteHole ? const Color(0xFF3A4A7A) : Colors.white),
+            : (kind == LoungeSkillKind.whiteHole
+                  ? const Color(0xFF3A4A7A)
+                  : Colors.white),
       ),
     );
   }
@@ -1038,7 +1429,9 @@ class _SkillCard extends ConsumerWidget {
     final unlocked = loadout.isUnlocked(kind);
     final level = loadout.levelOf(kind);
     final max = level >= maxLv;
-    final crystalCost = (!unlocked || max) ? 0 : LoungeSkillRules.levelUpCrystalCost(level);
+    final crystalCost = (!unlocked || max)
+        ? 0
+        : LoungeSkillRules.levelUpCrystalCost(level);
     final crystals = ref.watch(starlightCrystalControllerProvider).balance;
     final equipped = loadout.isEquipped(kind);
     final ctl = ref.read(loungeSkillControllerProvider.notifier);
@@ -1058,7 +1451,10 @@ class _SkillCard extends ConsumerWidget {
                 decoration: BoxDecoration(
                   shape: BoxShape.circle,
                   gradient: RadialGradient(
-                    colors: [color.withValues(alpha: unlocked ? 0.35 : 0.1), color.withValues(alpha: 0)],
+                    colors: [
+                      color.withValues(alpha: unlocked ? 0.35 : 0.1),
+                      color.withValues(alpha: 0),
+                    ],
                   ),
                 ),
               ),
@@ -1081,13 +1477,23 @@ class _SkillCard extends ConsumerWidget {
                             kind.title,
                             maxLines: 1,
                             overflow: TextOverflow.ellipsis,
-                            style: const TextStyle(color: LoungeNeon.ink, fontWeight: FontWeight.w900, fontSize: 15),
+                            style: const TextStyle(
+                              color: LoungeNeon.ink,
+                              fontWeight: FontWeight.w900,
+                              fontSize: 15,
+                            ),
                           ),
                           Text(
                             '${kind.colorName} · ${_targetingLabel(kind.targeting)}',
                             maxLines: 1,
                             overflow: TextOverflow.ellipsis,
-                            style: TextStyle(color: color.withValues(alpha: unlocked ? 1 : 0.6), fontSize: 11, fontWeight: FontWeight.w700),
+                            style: TextStyle(
+                              color: color.withValues(
+                                alpha: unlocked ? 1 : 0.6,
+                              ),
+                              fontSize: 11,
+                              fontWeight: FontWeight.w700,
+                            ),
                           ),
                         ],
                       ),
@@ -1104,7 +1510,11 @@ class _SkillCard extends ConsumerWidget {
                   kind.description,
                   maxLines: 2,
                   overflow: TextOverflow.ellipsis,
-                  style: const TextStyle(color: LoungeNeon.soft, fontSize: 11, height: 1.3),
+                  style: const TextStyle(
+                    color: LoungeNeon.soft,
+                    fontSize: 11,
+                    height: 1.3,
+                  ),
                 ),
                 const SizedBox(height: 6),
                 _SegmentBar(level: level, max: maxLv, color: color),
@@ -1121,15 +1531,25 @@ class _SkillCard extends ConsumerWidget {
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
                         Text(
-                          unlocked ? '지금 Lv.$level (1/2/3단계)' : '해금하면 Lv.1 (1/2/3단계)',
-                          style: const TextStyle(color: LoungeNeon.soft, fontSize: 10),
+                          unlocked
+                              ? '지금 Lv.$level (1/2/3단계)'
+                              : '해금하면 Lv.1 (1/2/3단계)',
+                          style: const TextStyle(
+                            color: LoungeNeon.soft,
+                            fontSize: 10,
+                          ),
                         ),
                         Text(
                           kind.levelSummary(unlocked ? level : 1),
                           key: ValueKey('lounge-skill-effect-${kind.id}'),
                           maxLines: 2,
                           overflow: TextOverflow.ellipsis,
-                          style: const TextStyle(color: LoungeNeon.ink, fontSize: 11, fontWeight: FontWeight.w700, height: 1.25),
+                          style: const TextStyle(
+                            color: LoungeNeon.ink,
+                            fontSize: 11,
+                            fontWeight: FontWeight.w700,
+                            height: 1.25,
+                          ),
                         ),
                         if (unlocked && !max) ...[
                           const SizedBox(height: 2),
@@ -1138,7 +1558,12 @@ class _SkillCard extends ConsumerWidget {
                               '다음 Lv.${level + 1}: ${kind.levelSummary(level + 1)}',
                               maxLines: 2,
                               overflow: TextOverflow.ellipsis,
-                              style: TextStyle(color: color, fontSize: 10.5, fontWeight: FontWeight.w700, height: 1.25),
+                              style: TextStyle(
+                                color: color,
+                                fontSize: 10.5,
+                                fontWeight: FontWeight.w700,
+                                height: 1.25,
+                              ),
                             ),
                           ),
                         ],
@@ -1164,7 +1589,8 @@ class _SkillCard extends ConsumerWidget {
                     leading: adminFree ? null : const _ShardGem(size: 12),
                     onPressed: () async {
                       final out = await ctl.unlock(kind);
-                      if (context.mounted) await _handleSkillOutcome(context, out);
+                      if (context.mounted)
+                        await _handleSkillOutcome(context, out);
                     },
                   )
                 else
@@ -1176,17 +1602,20 @@ class _SkillCard extends ConsumerWidget {
                           label: max
                               ? '최고 레벨'
                               : (adminFree
-                                  ? '강화 · 개발자 무료'
-                                  : (crystalCost > 0
-                                      ? '강화 · 별빛 파편 ${LoungeSkillRules.levelUpCost(level)}개 + 결정 $crystalCost개'
-                                      : '강화 · 별빛 파편 ${LoungeSkillRules.levelUpCost(level)}개')),
+                                    ? '강화 · 개발자 무료'
+                                    : (crystalCost > 0
+                                          ? '강화 · 별빛 파편 ${LoungeSkillRules.levelUpCost(level)}개 + 결정 $crystalCost개'
+                                          : '강화 · 별빛 파편 ${LoungeSkillRules.levelUpCost(level)}개')),
                           color: color,
-                          leading: max || adminFree ? null : const _ShardGem(size: 12),
+                          leading: max || adminFree
+                              ? null
+                              : const _ShardGem(size: 12),
                           onPressed: max
                               ? null
                               : () async {
                                   final out = await ctl.levelUp(kind);
-                                  if (context.mounted) await _handleSkillOutcome(context, out);
+                                  if (context.mounted)
+                                    await _handleSkillOutcome(context, out);
                                 },
                         ),
                       ),
@@ -1197,15 +1626,27 @@ class _SkillCard extends ConsumerWidget {
                           key: ValueKey('lounge-skill-equip-${kind.id}'),
                           onPressed: () async {
                             final out = await ctl.toggleEquip(kind);
-                            if (context.mounted) await _handleSkillOutcome(context, out);
+                            if (context.mounted)
+                              await _handleSkillOutcome(context, out);
                           },
                           style: OutlinedButton.styleFrom(
-                            foregroundColor: equipped ? LoungeNeon.bg : LoungeNeon.ink,
-                            backgroundColor: equipped ? LoungeNeon.ink : Colors.transparent,
-                            side: BorderSide(color: equipped ? LoungeNeon.ink : color),
+                            foregroundColor: equipped
+                                ? LoungeNeon.bg
+                                : LoungeNeon.ink,
+                            backgroundColor: equipped
+                                ? LoungeNeon.ink
+                                : Colors.transparent,
+                            side: BorderSide(
+                              color: equipped ? LoungeNeon.ink : color,
+                            ),
                             padding: const EdgeInsets.symmetric(horizontal: 10),
-                            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
-                            textStyle: const TextStyle(fontWeight: FontWeight.w900, fontSize: 13),
+                            shape: RoundedRectangleBorder(
+                              borderRadius: BorderRadius.circular(10),
+                            ),
+                            textStyle: const TextStyle(
+                              fontWeight: FontWeight.w900,
+                              fontSize: 13,
+                            ),
                           ),
                           child: Text(equipped ? '해제' : '장착'),
                         ),
@@ -1223,13 +1664,17 @@ class _SkillCard extends ConsumerWidget {
                 padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 1),
                 decoration: BoxDecoration(
                   color: color,
-                  borderRadius: const BorderRadius.vertical(bottom: Radius.circular(6)),
+                  borderRadius: const BorderRadius.vertical(
+                    bottom: Radius.circular(6),
+                  ),
                 ),
                 child: Text(
                   '장착 중',
                   key: ValueKey('lounge-skill-equipped-${kind.id}'),
                   style: TextStyle(
-                    color: kind == LoungeSkillKind.whiteHole ? LoungeNeon.bg : Colors.black,
+                    color: kind == LoungeSkillKind.whiteHole
+                        ? LoungeNeon.bg
+                        : Colors.black,
                     fontSize: 9.5,
                     fontWeight: FontWeight.w900,
                   ),

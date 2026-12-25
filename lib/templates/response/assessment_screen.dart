@@ -53,6 +53,7 @@ class AssessmentItem {
     this.statementContext,
     this.phraseChoices = const [],
     this.falsePhrase,
+    this.canonicalSource,
   });
 
   final String id, prompt, explanation;
@@ -74,6 +75,9 @@ class AssessmentItem {
 
   /// [phraseChoices] 중 틀린 부분의 위치(0부터). 맞는 문장이면 null.
   final int? falsePhrase;
+
+  /// Original authoring order when a caller permutes options for presentation.
+  final AssessmentItem? canonicalSource;
 
   bool get isTrue => falseClause == null;
 
@@ -263,7 +267,7 @@ class _AssessmentScreenState extends State<AssessmentScreen>
     _answers[_index] = (ok: ok, label: label, choice: choice, part: part);
     _attempt++;
     if (!ok && widget.wrongNoteSubject != null) {
-      unawaited(_saveWrong(widget.wrongNoteSubject!, _item));
+      unawaited(_saveWrong(widget.wrongNoteSubject!, _item.canonicalSource ?? _item));
     }
     if (!_defer) {
       _revealFor = _index;

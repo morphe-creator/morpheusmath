@@ -407,7 +407,9 @@ class _SailPortCardState extends State<SailPortCard> {
     final hasPost = c.state.posts.contains(portId);
     final quotes = e.quotes(portId, now);
     final hints = [for (final q in quotes) if (q.seasonHint.isNotEmpty) q];
-    final weather = sailWeatherAt(c.state.seed, sailPortRegion(portId), e.dayAt(now).floor());
+    final weather = sailWeatherAt(c.state.seed, sailPortRegion(portId), e.dayAt(now).floor(),
+        weatherRiskOn: e.variableUnlocked(SailVariable.weatherRisk),
+        newsOn: e.variableUnlocked(SailVariable.news));
     final news = e.newsAt(now);
     final neighbors = sailNeighbors(c.portId);
     final canPlanHere = c.engine.shipsAt(c.portId).isNotEmpty;
@@ -519,8 +521,10 @@ class _SailPortCardState extends State<SailPortCard> {
                 Text(p.intro, style: kSailBody),
                 const SizedBox(height: 6),
                 Wrap(spacing: 6, runSpacing: 4, children: [
-                  SailChip('${season.label} · 오늘 날씨 ${weather.label}', icon: sailSeasonIcon(season), color: sailWeatherColor(weather)),
-                  SailChip('신뢰도 ${e.trustScoreOf(portId)}', icon: Icons.handshake_rounded, color: SailColors.gold),
+                  if (e.variableUnlocked(SailVariable.season))
+                    SailChip('${season.label} · 오늘 날씨 ${weather.label}', icon: sailSeasonIcon(season), color: sailWeatherColor(weather)),
+                  if (e.variableUnlocked(SailVariable.trust))
+                    SailChip('신뢰도 ${e.trustScoreOf(portId)}', icon: Icons.handshake_rounded, color: SailColors.gold),
                   SailChip(hasPost ? '상관 있음(실시간 시세)' : '상관 없음', icon: Icons.storefront_rounded,
                       color: hasPost ? SailColors.good : SailColors.textDim),
                 ]),
@@ -579,6 +583,8 @@ class _SailPortCardState extends State<SailPortCard> {
                   const Text('시세를 몰라요. 선술집에서 소문을 사거나 직접 가 봐요.', style: kSailDim),
                 if (!hasPost && quotes.first.infoAgeDays != null)
                   Text('${quotes.first.infoAgeDays!.floor()}일 전 소문이에요.', style: kSailDim),
+                if (quotes.first.infoNote.isNotEmpty)
+                  Text(quotes.first.infoNote, style: kSailDim),
                 if (_rumorResult?.ok == true)
                   SailCrewLine(
                     compact: true,

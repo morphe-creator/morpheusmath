@@ -210,7 +210,7 @@ void main() {
   );
 
   test(
-    'reviewed assets keep six stable IDs and valid transfer routes',
+    'reviewed assets keep stable IDs and valid transfer routes',
     () async {
       final source = await rootBundle.loadString(
         'assets/english_reading/elementary_reviewed_preview.json',
@@ -222,7 +222,8 @@ void main() {
             (o) => ElementaryEnglishLesson.fromJson(o as Map<String, dynamic>),
           )
           .toList();
-      expect(lessons.map((e) => e.id), [
+      expect(lessons, hasLength(12));
+      expect(lessons.take(6).map((e) => e.id), [
         'E1-02',
         'E2-06',
         'E3-05',
@@ -230,8 +231,8 @@ void main() {
         'E5-05',
         'E6-03',
       ]);
-      expect(lessons.map((e) => e.answer), [0, 1, 2, 0, 1, 2]);
-      expect(lessons.map((e) => e.transfer!.steps.length), [1, 1, 3, 2, 4, 2]);
+      expect(lessons.take(6).map((e) => e.answer), [2, 0, 1, 2, 0, 1]);
+      expect(lessons.take(6).map((e) => e.transfer!.steps.length), [1, 1, 3, 2, 4, 2]);
       expect(lessons[1].transfer!.steps.single.clarify.keys.toSet(), {0, 2});
       expect(lessons[2].transfer!.map[1][1], '┼');
       expect(lessons[2].transfer!.map[1][0], '①');
@@ -275,7 +276,7 @@ void main() {
       await waitForReading();
       await tapVisible(t, 'english-travel-skip');
       final ids = ['E1-02', 'E2-06', 'E3-05', 'E4-05', 'E5-05', 'E6-03'];
-      final key = [0, 1, 2, 0, 1, 2];
+      final key = [2, 0, 1, 2, 0, 1];
       final answers = [
         [1],
         [1],
@@ -565,6 +566,98 @@ void main() {
       expect(effects, 1);
     },
   );
+  test('reviewed catalog adds a third episode per grade with balanced answers', () async {
+    final source = await rootBundle.loadString(
+      'assets/english_reading/elementary_reviewed_preview.json',
+    );
+    final objects =
+        (jsonDecode(source) as Map<String, dynamic>)['lessons'] as List;
+    final lessons = objects
+        .map(
+          (o) => ElementaryEnglishLesson.fromJson(o as Map<String, dynamic>),
+        )
+        .toList();
+    final added = lessons.skip(6).toList();
+    expect(added.map((e) => e.id), [
+      'E1-03',
+      'E2-02',
+      'E3-02',
+      'E4-02',
+      'E5-02',
+      'E6-02',
+    ]);
+    expect(lessons.every((e) => e.transfer != null), isTrue);
+    final counts = <int, int>{0: 0, 1: 0, 2: 0};
+    for (final lesson in lessons) {
+      counts[lesson.answer] = (counts[lesson.answer] ?? 0) + 1;
+      final lengths = [for (final c in lesson.choices) c.length];
+      final correctLength = lengths[lesson.answer];
+      final uniquelyLongest =
+          correctLength == lengths.reduce((a, b) => a > b ? a : b) &&
+          lengths.where((n) => n == correctLength).length == 1;
+      expect(uniquelyLongest, isFalse, reason: lesson.id);
+    }
+    expect(counts.values, everyElement(4));
+  });
+
+  testWidgets('release reading list shows three episodes for each grade', (
+    t,
+  ) async {
+    await t.binding.setSurfaceSize(const Size(390, 844));
+    addTearDown(() => t.binding.setSurfaceSize(null));
+    SharedPreferences.setMockInitialValues({});
+    await t.runAsync(() async {
+      await t.pumpWidget(
+        ProviderScope(
+          overrides: [
+            wordTtsServiceProvider.overrideWithValue(_FixtureTts(<String>[])),
+            quizSoundServiceProvider.overrideWithValue(_FixtureSounds()),
+          ],
+          child: const MaterialApp(home: ElementaryEnglishReadingScreen()),
+        ),
+      );
+      for (
+        var n = 0;
+        n < 100 && k('english-reading-grade-1').evaluate().isEmpty;
+        n++
+      ) {
+        await Future<void>.delayed(const Duration(milliseconds: 12));
+        await t.pump();
+      }
+    });
+    await t.pump(const Duration(milliseconds: 600));
+    expect(find.text('학년별 체험 1편 · 원하는 단계부터 시작할 수 있어요.'), findsNothing);
+    await tapVisible(t, 'english-travel-skip');
+    const third = {
+      1: 'E1-03',
+      2: 'E2-02',
+      3: 'E3-02',
+      4: 'E4-02',
+      5: 'E5-02',
+      6: 'E6-02',
+    };
+    const second = {
+      1: 'E1-02',
+      2: 'E2-06',
+      3: 'E3-05',
+      4: 'E4-05',
+      5: 'E5-05',
+      6: 'E6-03',
+    };
+    for (var grade = 1; grade <= 6; grade++) {
+      await tapVisible(t, 'english-reading-grade-$grade');
+      expect(k('english-reading-episode-E$grade-01'), findsOneWidget);
+      expect(k('english-reading-episode-${second[grade]}'), findsOneWidget);
+      expect(k('english-reading-episode-${third[grade]}'), findsOneWidget);
+      expect(find.textContaining('개발 미리보기'), findsNothing);
+      await tapVisible(t, 'english-reading-episode-${third[grade]}');
+      expect(k('english-reading-preview-scene'), findsOneWidget);
+      await t.pageBack();
+      await t.pump(const Duration(milliseconds: 600));
+      await tapVisible(t, 'english-reading-back-to-grades');
+    }
+    expect(t.takeException(), isNull);
+  });
 }
 
 class _FixtureTts implements WordTtsService {
@@ -613,4 +706,5 @@ class _FixtureRecognition implements WordSpeechInput {
     _result = null;
     cancellations++;
   }
+
 }

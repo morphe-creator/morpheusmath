@@ -241,6 +241,15 @@ class _SailTownDialogState extends State<SailTownDialog> {
           icon: Icons.handshake_outlined,
         ),
       ],
+      if (companion.id == 'secretary')
+        _line('바이올렛 정보 품질: C 소문 할인 · B 신선도·가격 범위 · A 뉴스·분쟁 선행 확인. 국어·영어 읽기·정보 해석으로 자라요.'),
+      if (hired && c.engine.variableUnlocked(SailVariable.fatigue))
+        _line(
+          (c.state.companionFatigue[companion.id] ?? 0) > 0
+              ? '피로도 ${c.state.companionFatigue[companion.id]!.round()} · 유효 능력치 ${c.engine.companionEffectiveStat(companion.id).toStringAsFixed(1)}. 정박·숙소 휴식으로 정상 성능까지 회복해요.'
+              : '피로도 0 · 정상 컨디션이에요.',
+          color: SailColors.textDim,
+        ),
       _line('고용하지 않아도 매매·출항은 그대로 할 수 있어요. 공부하면 동료 능력치가 올라가요.', color: SailColors.textDim),
     ];
   }
@@ -267,6 +276,41 @@ class _SailTownDialogState extends State<SailTownDialog> {
     tapSound: true,
   );
 
+  /// 마을 상인·행인 말풍선(Patch 4A). 마을을 오가는 짧은 반응이라
+  /// 이 목록에만 띄우고, 확대 초상화 대화(숙소 동료 이야기)나
+  /// 상점 초상화와는 함께 보여 주지 않아요.
+  List<Widget> _townSignals() {
+    final signals = c.engine.townSignals(_port, c.now());
+    if (signals.isEmpty) return const [];
+    final brief = c.engine.governmentBrief(_port, c.now());
+    return [
+      const SizedBox(height: 6),
+      for (final sig in signals)
+        Padding(
+          padding: const EdgeInsets.only(bottom: 6),
+          child: Align(
+            alignment: Alignment.centerLeft,
+            child: Container(
+              key: ValueKey('sail-town-signal-${sig.speaker}'),
+              padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 7),
+              decoration: BoxDecoration(
+                color: const Color(0x2243E0FF),
+                borderRadius: BorderRadius.circular(12),
+                border: Border.all(color: SailColors.holoDim),
+              ),
+              child: Text(
+                '${sig.speaker}: “${sig.text}”'
+                ' · 신뢰도 ${(sig.reliability * 100).round()}%',
+                style: kSailBody.copyWith(fontSize: 12.5),
+              ),
+            ),
+          ),
+        ),
+      if (brief.isNotEmpty)
+        _line(brief, color: SailColors.gold),
+    ];
+  }
+
   List<Widget> _town() => [
     SailCrewLine(
       beat: sailCrewBeat(
@@ -277,6 +321,7 @@ class _SailTownDialogState extends State<SailTownDialog> {
       ),
     ),
     _line('상점마다 물건과 단골 신뢰도가 달라요.'),
+    ..._townSignals(),
     const SizedBox(height: 10),
     for (final shop in sailLisbonShops)
       _button(
@@ -812,6 +857,8 @@ class _TownPriceDialogState extends State<_TownPriceDialog> {
             Text('현재 매입가: ${quote.buy ?? '미확인'}두캇 / 상자', style: kSailBody),
             if (quote.seasonHint.isNotEmpty)
               Text(quote.seasonHint, style: kSailDim),
+            if (quote.infoNote.isNotEmpty)
+              Text(quote.infoNote, style: kSailDim),
             if (affected) Text(news.headline, style: kSailBody),
             if (quote.parts case final p?)
               Text(
@@ -877,7 +924,7 @@ class _TownPriceDialogState extends State<_TownPriceDialog> {
               Text(
                 other.sell == null
                     ? '${sailPort(dest).name} 시세 미확인 · 세계지도에서 소문을 살 수 있어요.'
-                    : '${sailPort(dest).name} 판매가 ${other.sell}두캇 / 상자 · ${other.known ? '현재 시세' : '${other.infoAgeDays?.floor() ?? 0}일 전 소문'}',
+                    : '${sailPort(dest).name} 판매가 ${other.sell}두캇 / 상자 · ${other.known ? '현재 시세' : (other.infoAgeDays == null ? '소문 시세 · 신선도는 Lv2부터' : '${other.infoAgeDays!.floor()}일 전 소문')}',
                 style: kSailBody,
               ),
             if (other?.sell != null && quote.buy != null)

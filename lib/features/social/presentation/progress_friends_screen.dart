@@ -58,6 +58,7 @@ import 'package:morpheusmath/features/social/presentation/school_record_page.dar
 import 'package:morpheusmath/features/guardian_report/presentation/guardian_report_screen.dart';
 import 'package:morpheusmath/core/services/homework_play_session.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/elem_homework.dart';
+import 'package:morpheusmath/core/services/installed_app_version.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_practice_screen.dart';
 import 'package:morpheusmath/features/social/presentation/progress_owner_dialog.dart';
 
@@ -1101,36 +1102,15 @@ class _ProgressFriendsScreenState extends ConsumerState<ProgressFriendsScreen>
       }
       return;
     }
-    final hwQ = '&homework=1&assignmentId=${Uri.encodeComponent(a.id)}';
-    HomeworkPlaySession.begin(
-      assignmentId: a.id,
-      stageId: a.stageId,
-      subjectWire: a.subject.wire,
-    );
-    switch (a.subject) {
-      case HomeworkSubject.math:
-        if (ElemHomework.isElemStage(a.stageId)) {
-          if (!ElemHomework.isAvailable(
+    if (a.subject == HomeworkSubject.math && ElemHomework.isElemStage(a.stageId)) {
+          final installedVersion = await readInstalledVersionLabel();
+          if (!mounted) return;
+          final tree = ElemHomework.playableTree(
             a.stageId,
-            minAppVersion: a.minAppVersion,
-          )) {
-            if (!mounted) return;
-            await showDialog<void>(
-              context: context,
-              builder: (ctx) => AlertDialog(
-                content: const Text(ElemHomework.updateMessage),
-                actions: [
-                  TextButton(
-                    onPressed: () => Navigator.pop(ctx),
-                    child: const Text('확인'),
-                  ),
-                ],
-              ),
-            );
-            return;
-          }
-          final tree = ElemHomework.treeOf(a.stageId);
-          if (tree == null || tree.stages.isEmpty) {
+            installedVersion: installedVersion,
+            assignmentMinVersion: a.minAppVersion,
+          );
+          if (tree == null) {
             if (!mounted) return;
             await showDialog<void>(
               context: context,
@@ -1153,7 +1133,15 @@ class _ProgressFriendsScreenState extends ConsumerState<ProgressFriendsScreen>
             ),
           );
           return;
-        }
+    }
+    final hwQ = '&homework=1&assignmentId=${Uri.encodeComponent(a.id)}';
+    HomeworkPlaySession.begin(
+      assignmentId: a.id,
+      stageId: a.stageId,
+      subjectWire: a.subject.wire,
+    );
+    switch (a.subject) {
+      case HomeworkSubject.math:
         context.push(
           '${AppRoutes.mathQuiz}?levelId=${Uri.encodeComponent(a.stageId)}$hwQ',
         );

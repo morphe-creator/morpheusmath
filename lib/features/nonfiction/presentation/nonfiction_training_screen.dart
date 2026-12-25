@@ -221,6 +221,16 @@ class _NonfictionTrainingScreenState
                       );
                       final actions = <Widget>[
                         TextButton(
+                          key: const ValueKey('nonfiction-high-fields'),
+                          onPressed: () =>
+                              context.push(AppRoutes.nonfictionTraining),
+                          style: TextButton.styleFrom(
+                            foregroundColor: Colors.white,
+                            visualDensity: VisualDensity.compact,
+                          ),
+                          child: const Text('분야별 장문'),
+                        ),
+                        TextButton(
                           key: const ValueKey('nonfiction-wrong-note'),
                           onPressed: () =>
                               context.push(AppRoutes.nonfictionWrongNote),

@@ -211,7 +211,7 @@ void main() {
     expect(find.text('えきで あいます。'), findsNothing);
     await tester.tap(find.text('청해 듣기'));
     await tester.pumpAndSettle();
-    await tester.tap(find.text('느리게'));
+    await tester.tap(find.byKey(const ValueKey('second-lang-play-slow')));
     await tester.pumpAndSettle();
     expect(tts.calls, ['normal:えきで あいます。', 'slow:えきで あいます。']);
   });

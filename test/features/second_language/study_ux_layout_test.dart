@@ -252,7 +252,9 @@ void main() {
     expect(find.textContaining('총 1획 완료'), findsOneWidget);
     expect(active, [true, false]);
 
-    await tester.drag(find.byType(SingleChildScrollView), const Offset(0, -200));
+    // 안내 줄이 글씨판 위로 올라가 화면 가운데가 글씨판 안이 되었으므로, 글씨판 아래 바깥에서 끈다.
+    final padBottom = tester.getRect(find.byKey(const ValueKey('second-lang-tracing-pad'))).bottom;
+    await tester.dragFrom(Offset(400, padBottom + 60), const Offset(0, -200));
     await tester.pumpAndSettle();
     expect(controller.offset, greaterThan(0));
   });

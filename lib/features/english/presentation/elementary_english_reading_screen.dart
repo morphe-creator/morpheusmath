@@ -1,7 +1,6 @@
 import 'dart:async';
 import 'dart:convert';
 
-import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -202,7 +201,7 @@ class ElementaryEnglishLesson {
 class ElementaryEnglishReadingScreen extends StatefulWidget {
   const ElementaryEnglishReadingScreen({
     super.key,
-    this.enableReviewedPreview = kDebugMode,
+    this.enableReviewedPreview = true,
   });
 
   final bool enableReviewedPreview;
@@ -277,7 +276,7 @@ class _ElementaryEnglishReadingScreenState
             ? '첫 체험'
             : _isDone(lesson)
             ? '새 장면 완료'
-            : '새 장면 연습 · 개발 미리보기',
+            : '새 장면 연습',
       ),
       trailing: const Icon(Icons.chevron_right),
       onTap: () => _openLesson(lesson),
@@ -426,7 +425,7 @@ class _ElementaryEnglishReadingScreenState
                     ] else ...[
                       Text(
                         previews
-                            ? '학년마다 첫 체험과 새 장면 연습을 열 수 있어요.'
+                            ? '학년마다 첫 체험과 새 장면 연습을 골라 할 수 있어요.'
                             : '학년별 체험 1편 · 원하는 단계부터 시작할 수 있어요.',
                       ),
                       if (last != null)

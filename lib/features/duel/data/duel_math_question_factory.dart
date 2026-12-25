@@ -1,5 +1,7 @@
 import 'dart:math';
 
+import 'package:flutter/foundation.dart';
+
 import 'package:morpheusmath/features/duel/data/duel_function_codec.dart';
 import 'package:morpheusmath/features/duel/data/duel_geometry_codec.dart';
 import 'package:morpheusmath/features/duel/data/duel_math_distractors.dart';
@@ -9,7 +11,10 @@ import 'package:morpheusmath/features/math_training/data/skill_levels.dart';
 import 'package:morpheusmath/features/math_training/domain/function_problem.dart';
 import 'package:morpheusmath/features/math_training/domain/grade_band.dart';
 import 'package:morpheusmath/features/math_training/domain/math_problem.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/elem_advanced_registry.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/elem_advanced_study_catalog.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/elem_homework.dart';
+import 'package:morpheusmath/features/math_training/elementary/domain/elem_advanced.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_course.dart';
 
 /// 수학 연산 레벨 문제를 대결용 객관식으로 바꾼다.
@@ -477,14 +482,49 @@ class DuelMathQuestionFactory {
       correctIndex: answer - 1,
     );
   }
+
   static List<DuelQuestion> _buildElem(
     String stageId, {
     int generateCount = 24,
     Random? rng,
   }) {
-    final tree = ElemHomework.treeOf(stageId);
-    if (tree == null || tree.stages.isEmpty) return const [];
+    final treeId = ElemHomework.treeIdOf(stageId);
+    if (treeId == null) return const [];
     final random = rng ?? Random();
+    final advanced = ElemAdvanced.parseStageId(treeId);
+    if (advanced != null) {
+      final (anchor, level) = advanced;
+      final ladder = ElemAdvancedRegistry.forTree(anchor);
+      final location = ElemHomework.locate(anchor);
+      if (location == null || ladder == null) return const [];
+      for (final step in ladder.steps) {
+        if (step.level.number != level) continue;
+        final plans = ElemAdvancedStudyCatalog.plans(ladder.unitId, step);
+        final auditedSlots = plans
+            ?.map((plan) => plan.slots)
+            .where((slots) => slots.isNotEmpty)
+            .toList();
+        final indexedSlots =
+            auditedSlots ??
+            [
+              for (var i = 0; i < 10; i++) [i],
+            ];
+        return buildModern(stageId, generateCount, random, [
+          for (final slots in indexedSlots)
+            (round) => step.gen(random, slots[round % slots.length]).problem,
+        ]);
+      }
+      return const [];
+    }
+    final location = ElemHomework.locate(treeId);
+    final tree = location?.tree;
+    if (location != null && location.grade >= 10 && tree != null) {
+      return buildModern(stageId, generateCount, random, [
+        for (final stage in tree.stages)
+          (round) => stage.gen(random, round % 10),
+      ]);
+    }
+    if (tree == null || tree.stages.isEmpty) return const [];
     final usable = <ElemProblem>[];
     final seen = <String>{};
     for (final stage in tree.stages) {
@@ -498,9 +538,8 @@ class DuelMathQuestionFactory {
       if (usable.length >= generateCount) break;
     }
     if (usable.isEmpty) return const [];
-    final answerPool = {
-      for (final p in usable) p.answer.trim(),
-    }..removeWhere((a) => a.isEmpty);
+    final answerPool = {for (final p in usable) p.answer.trim()}
+      ..removeWhere((a) => a.isEmpty);
     final out = <DuelQuestion>[];
     for (var i = 0; i < usable.length; i++) {
       final p = usable[i];
@@ -517,6 +556,114 @@ class DuelMathQuestionFactory {
           correctIndex: built.correctIndex,
         ),
       );
+    }
+    return out;
+  }
+
+  /// Quick preflight of the same renderer-safe pool used for a new room.
+  /// The creation screen still checks the actual selection before starting.
+  static bool canOfferModernStage(String stageId, {required int minimum}) {
+    try {
+      return [57, 461].every(
+        (seed) =>
+            build(stageId, generateCount: minimum, rng: Random(seed)).length >=
+            minimum,
+      );
+    } catch (_) {
+      // One generator or malformed catalog row cannot break the stage picker.
+      return false;
+    }
+  }
+
+  static final _modernFigureReference = RegExp(
+    r'(그림|그래프|도형|도표|표)(을|를) (보고|보면|참고)|아래 그림|위 그림|오른쪽 그림|왼쪽 그림|터치|클릭',
+  );
+  static final _modernMissingData = RegExp(
+    r'(다음|아래|위|오른쪽|왼쪽)\s*(그림|그래프|도표|표)([을를은는와과]|\s)',
+  );
+  static final _modernTextAnswer = RegExp(r'증명하|서술하|설명하시오|설명하여라');
+  static final _modernSpace = RegExp(r'\s+');
+
+  static String _choiceKey(String s) {
+    final text = s.replaceAll(_modernSpace, '').replaceAll('−', '-').trim();
+    final value = _modernNumber(text);
+    return value == null ? text : 'n:${value == 0 ? 0.0 : value}';
+  }
+
+  static double? _modernNumber(String answer) {
+    try {
+      return DuelMathDistractors.tryParseNumber(answer);
+    } on FormatException {
+      return null;
+    }
+  }
+
+  @visibleForTesting
+  static List<DuelQuestion> buildModern(
+    String stageId,
+    int count,
+    Random random,
+    List<ElemProblem Function(int)> sources,
+  ) {
+    final seen = <String>{};
+    final out = <DuelQuestion>[];
+    for (var round = 0; round < 48 && out.length < count; round++) {
+      for (final source in sources) {
+        if (out.length >= count) break;
+        final ElemProblem problem;
+        try {
+          problem = source(round);
+        } catch (_) {
+          continue;
+        }
+        final prompt = problem.prompt.trim();
+        final correct = problem.answer.trim();
+        if (prompt.isEmpty ||
+            correct.isEmpty ||
+            problem.ox ||
+            problem.twoPass != null ||
+            problem.figure != null ||
+            problem.choiceFigures != null ||
+            _modernFigureReference.hasMatch(prompt) ||
+            _modernMissingData.hasMatch(prompt) ||
+            _modernTextAnswer.hasMatch(prompt)) {
+          continue;
+        }
+        final List<String> alternatives;
+        final authored = problem.choices;
+        if (authored != null) {
+          alternatives = authored.map((choice) => choice.trim()).toList();
+          if (alternatives.length < 4 ||
+              alternatives.length > 5 ||
+              alternatives.where((choice) => choice == correct).length != 1) {
+            continue;
+          }
+        } else {
+          // Only closed, numeric responses may be converted to multiple choice.
+          // Never fabricate options for a proof, a graph, or a mathematical expression.
+          if (_modernNumber(correct) == null) continue;
+          final wrong = DuelMathDistractors.pick(correct, rng: random);
+          if (wrong == null) continue;
+          alternatives = [correct, ...wrong];
+        }
+        if (alternatives.any((choice) => choice.isEmpty) ||
+            alternatives.map(_choiceKey).toSet().length !=
+                alternatives.length) {
+          continue;
+        }
+        final key = prompt.replaceAll(_modernSpace, '');
+        if (!seen.add(key)) continue;
+        alternatives.shuffle(random);
+        out.add(
+          DuelQuestion(
+            id: '$stageId-modern-${out.length}-${prompt.hashCode.toUnsigned(20)}',
+            prompt: prompt,
+            sentence: '',
+            options: alternatives,
+            correctIndex: alternatives.indexOf(correct),
+          ),
+        );
+      }
     }
     return out;
   }
@@ -577,5 +724,4 @@ class DuelMathQuestionFactory {
     final options = [correct, ...wrong.take(3)]..shuffle(rng);
     return (options: options, correctIndex: options.indexOf(correct));
   }
-
 }

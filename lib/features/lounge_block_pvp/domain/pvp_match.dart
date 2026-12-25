@@ -10,6 +10,8 @@ import 'dart:async';
 import 'dart:math' as math;
 
 import 'package:flutter/foundation.dart';
+import 'package:morpheusmath/features/lounge_block_game/domain/lounge_block_engine.dart';
+import 'package:morpheusmath/features/lounge_block_game/domain/lounge_block_skills.dart';
 
 import 'package:morpheusmath/features/lounge_block_pvp/domain/pvp_ai_levels.dart';
 import 'package:morpheusmath/features/lounge_block_pvp/domain/pvp_board.dart';
@@ -96,6 +98,13 @@ class PvpMatchController extends ChangeNotifier {
 
   /// 마지막 배치 결과(연출).
   PvpMoveResult? lastMove;
+  LoungeSkillResult? lastSkill;
+  int skillCastCount = 0;
+  Duration? opponentSkillAt;
+  bool get skillsCompatible =>
+      settings.rule == PvpBattleRule.skills && opponent?.skillProtocol == 1;
+  bool get canUseSkill =>
+      started && !finished && skillsCompatible && board.canUseSkill;
 
   final List<PvpTrapPacket> sentPackets = [];
   final List<PvpTrapPacket> receivedPackets = [];
@@ -122,6 +131,8 @@ class PvpMatchController extends ChangeNotifier {
   Future<void> start() async {
     if (started) return;
     started = true;
+    // 구버전 상대와의 대전에서는 한쪽만 스킬을 쓰지 않도록 한다.
+    board.skillsEnabled = false;
     _subs.add(service.watchIncomingTraps(roomCode).listen(_onTraps));
     _subs.add(service.watchOpponentSnapshot(roomCode).listen(_onOpponent));
     await _push();
@@ -129,19 +140,33 @@ class PvpMatchController extends ChangeNotifier {
   }
 
   void _onTraps(PvpTrapPacket p) {
-    if (finished || p.toUid != service.myUid) return;
-    final added = board.receive(PvpIncomingTrap(packetId: p.id, tiles: p.tiles, combo: p.combo));
+    if (finished ||
+        p.toUid != service.myUid ||
+        p.fromUid != opponentUid ||
+        p.roomCode != roomCode)
+      return;
+    final added = board.receive(
+      PvpIncomingTrap(packetId: p.id, tiles: p.tiles, combo: p.combo),
+    );
     if (!added) return;
     receivedPackets.add(p);
-    lastIncoming = PvpAttackEvent(count: p.count, combo: p.combo, at: elapsed, incoming: true);
+    lastIncoming = PvpAttackEvent(
+      count: p.count,
+      combo: p.combo,
+      at: elapsed,
+      incoming: true,
+    );
     unawaited(_push());
     _notify();
   }
 
   void _onOpponent(PvpBoardSnapshot s) {
     if (s.uid != opponentUid) return;
-    if (opponent != null && s.rev < opponent!.rev) return;
+    if (opponent != null && s.rev <= opponent!.rev) return;
+    if (s.skillCastCount > (opponent?.skillCastCount ?? 0))
+      opponentSkillAt = elapsed;
     opponent = s;
+    board.skillsEnabled = skillsCompatible;
     if (!s.alive && !finished) {
       unawaited(_finish(PvpEndReason.ko));
     }
@@ -161,6 +186,11 @@ class PvpMatchController extends ChangeNotifier {
     trapsReceived: board.trapsReceived,
     alive: !board.ko,
     rev: ++_rev,
+    skillProtocol: 1,
+    skillStage: board.skillStage,
+    skillCastCount: skillCastCount,
+    lastSkillKind: lastSkill?.kind.id ?? '',
+    lastSkillStage: lastSkill?.stage ?? 0,
   );
 
   Future<void> _push() => service.pushSnapshot(roomCode, snapshot());
@@ -196,15 +226,43 @@ class PvpMatchController extends ChangeNotifier {
         sentAtMs: elapsed.inMilliseconds,
       );
       sentPackets.add(packet);
-      lastSent = PvpAttackEvent(count: r.outgoing.length, combo: r.endedCombo, offset: r.offset, at: elapsed);
+      lastSent = PvpAttackEvent(
+        count: r.outgoing.length,
+        combo: r.endedCombo,
+        offset: r.offset,
+        at: elapsed,
+      );
       await service.sendTraps(packet);
     } else if (r.offset > 0) {
-      lastSent = PvpAttackEvent(count: 0, combo: r.endedCombo, offset: r.offset, at: elapsed);
+      lastSent = PvpAttackEvent(
+        count: 0,
+        combo: r.endedCombo,
+        offset: r.offset,
+        at: elapsed,
+      );
     }
     await _push();
     if (board.ko) await _finish(PvpEndReason.ko);
     _notify();
     return r;
+  }
+
+  /// 자신의 보드에만 발동한다. 상대에게는 보드/점수와 발동 요약을 동기화한다.
+  Future<LoungeSkillResult?> castSkill(
+    int index, {
+    LoungeBlockPos? target,
+    LoungeSkillDir? dir,
+  }) async {
+    if (!canUseSkill) return null;
+    final result = board.castSkill(index, target: target, dir: dir);
+    if (result == null) return null;
+    lastSkill = result;
+    skillCastCount++;
+    _notify();
+    await _push();
+    if (board.ko) await _finish(PvpEndReason.ko);
+    _notify();
+    return result;
   }
 
   void rotate(int index) {
@@ -244,7 +302,12 @@ class PvpMatchController extends ChangeNotifier {
     if (finished) return;
     finished = true;
     endReason = reason;
-    outcome = pvpJudge(myScore: board.score, oppScore: opponentScore, myKo: board.ko, oppKo: opponentKo);
+    outcome = pvpJudge(
+      myScore: board.score,
+      oppScore: opponentScore,
+      myKo: board.ko,
+      oppKo: opponentKo,
+    );
     _notify();
     try {
       await service.submitResult(roomCode, myResult());
@@ -286,8 +349,12 @@ class PvpMatchController extends ChangeNotifier {
 ///
 /// [horongLevel]이 있으면 그 단계(Lv.1~10)의 평가·실수·수 읽기를 쓰고, 없으면 기존 [skill] 동작 그대로다.
 class PvpAiOpponent {
-  PvpAiOpponent({required this.controller, math.Random? random, this.skill = 0.8, this.horongLevel})
-    : _random = random ?? math.Random();
+  PvpAiOpponent({
+    required this.controller,
+    math.Random? random,
+    this.skill = 0.8,
+    this.horongLevel,
+  }) : _random = random ?? math.Random();
 
   final PvpMatchController controller;
   final math.Random _random;
@@ -303,6 +370,13 @@ class PvpAiOpponent {
   /// 한 수 둔다. 둘 곳이 없으면 손패를 바꾸고, 그래도 없으면 KO.
   Future<bool> step() async {
     if (controller.finished || board.ko) return false;
+    if (controller.canUseSkill &&
+        (board.emptyCells < 22 || !board.hasAnyMove)) {
+      final target = pvpSkillTarget(board);
+      if (target != null &&
+          await controller.castSkill(0, target: target) != null)
+        return true;
+    }
     final move = chooseMove();
     if (move == null) {
       await controller.shuffle();
@@ -323,8 +397,33 @@ class PvpAiOpponent {
   }
 }
 
+/// 표준 스킬(별빛 폭발)로 가장 많은 점유칸을 제거할 수 있는 위치.
+LoungeBlockPos? pvpSkillTarget(LoungePvpBoard board) {
+  if (!board.canUseSkill || board.equippedSkills.isEmpty) return null;
+  LoungeBlockPos? best;
+  var count = 0;
+  for (var y = 0; y < LoungePvpBoard.n; y++) {
+    for (var x = 0; x < LoungePvpBoard.n; x++) {
+      final target = LoungeBlockPos(x, y);
+      final occupied = board
+          .previewSkill(0, target)
+          .where((p) => board.cellAt(p.x, p.y) != 0)
+          .length;
+      if (occupied > count) {
+        count = occupied;
+        best = target;
+      }
+    }
+  }
+  return best;
+}
+
 /// AI가 둘 자리: (손패, 회전 수, x, y). 깨지는 칸 → 같은 색 이웃 → 아래쪽 순으로 고른다.
-(int, int, int, int)? pvpAiChooseMove(LoungePvpBoard board, math.Random random, {double skill = 0.8}) {
+(int, int, int, int)? pvpAiChooseMove(
+  LoungePvpBoard board,
+  math.Random random, {
+  double skill = 0.8,
+}) {
   (int, int, int, int)? best;
   var bestScore = double.negativeInfinity;
   for (var h = 0; h < board.hand.length; h++) {
@@ -334,7 +433,11 @@ class PvpAiOpponent {
         for (var x = 0; x < LoungePvpBoard.n; x++) {
           if (!board.canPlace(piece, x, y)) continue;
           final (cleared, adj) = board.evaluate(piece, x, y);
-          final s = cleared * 10 * skill + adj * 1.5 + y * 0.2 + random.nextDouble() * (2 - skill);
+          final s =
+              cleared * 10 * skill +
+              adj * 1.5 +
+              y * 0.2 +
+              random.nextDouble() * (2 - skill);
           if (s > bestScore) {
             bestScore = s;
             best = (h, r, x, y);
@@ -373,9 +476,14 @@ PvpQuickSimResult pvpQuickSim({
     stats: PvpPlayerStats.friendlyStandard,
     random: math.Random(seed),
   );
+  a.skillsEnabled = b.skillsEnabled = settings.rule == PvpBattleRule.skills;
   var seq = 0;
   void play(LoungePvpBoard me, LoungePvpBoard other, String tag) {
     if (me.ko) return;
+    if (me.canUseSkill && (me.emptyCells < 22 || !me.hasAnyMove)) {
+      final target = pvpSkillTarget(me);
+      if (target != null && me.castSkill(0, target: target) != null) return;
+    }
     final m = pvpAiChooseMove(me, rnd, skill: 0.6 + rnd.nextDouble() * 0.4);
     if (m == null) {
       me.shuffleHand();
@@ -386,7 +494,13 @@ PvpQuickSimResult pvpQuickSim({
     }
     final r = me.place(m.$1, m.$3, m.$4);
     if (r != null && r.outgoing.isNotEmpty) {
-      other.receive(PvpIncomingTrap(packetId: '$tag-${++seq}', tiles: r.outgoing, combo: r.endedCombo));
+      other.receive(
+        PvpIncomingTrap(
+          packetId: '$tag-${++seq}',
+          tiles: r.outgoing,
+          combo: r.endedCombo,
+        ),
+      );
     }
   }
 

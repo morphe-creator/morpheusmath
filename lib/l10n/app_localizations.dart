@@ -3171,7 +3171,7 @@ abstract class AppLocalizations {
   /// No description provided for @shopAdmobNotice.
   ///
   /// In en, this message translates to:
-  /// **'Ad rewards use AdMob rewarded ads. (Currently using Google test ad IDs.)'**
+  /// **'Ad rewards use AdMob rewarded ads. Non-personalized ads are shown to all users.'**
   String get shopAdmobNotice;
 
   /// No description provided for @shopAdSimulatedNotice.

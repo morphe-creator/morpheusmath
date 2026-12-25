@@ -77,7 +77,10 @@ class _DuelCreateScreenState extends ConsumerState<DuelCreateScreen> {
     _loadTree();
   }
 
+  int _treeLoadRequest = 0;
+
   Future<void> _loadTree() async {
+    final request = ++_treeLoadRequest;
     setState(() {
       _loading = true;
       _stageIds = {};
@@ -89,14 +92,14 @@ class _DuelCreateScreenState extends ConsumerState<DuelCreateScreen> {
         _subject,
         mathScope: _mathScope,
       );
-      if (!mounted) return;
+      if (!mounted || request != _treeLoadRequest) return;
       setState(() {
         _roots = roots;
         _titles = HomeworkCurriculumTrees.leafTitles(roots);
         _loading = false;
       });
     } catch (_) {
-      if (mounted) {
+      if (mounted && request == _treeLoadRequest) {
         setState(() {
           _loading = false;
           _error = '단원을 불러오지 못했습니다.';

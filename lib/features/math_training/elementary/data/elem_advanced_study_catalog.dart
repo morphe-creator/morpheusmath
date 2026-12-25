@@ -11,6 +11,12 @@ abstract final class ElemAdvancedStudyCatalog {
     final level = step.level.number;
     final pages = step.guideScreens;
     switch (unitId) {
+      case 'm1-integer':
+        if (level != 3) return null;
+        return _map(step, pages, [
+          [0], [1], [2], [3], [4],
+          if (step.typeTitles.length == 6) [5],
+        ]);
       case 'h3-prob':
         switch (level) {
           case 2:

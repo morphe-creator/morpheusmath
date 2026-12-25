@@ -107,7 +107,22 @@ Future<void> main() async {
       DeviceOrientation.landscapeLeft,
       DeviceOrientation.landscapeRight,
     ]);
-    await SystemChrome.setEnabledSystemUIMode(SystemUiMode.immersiveSticky);
+    // Android 15+ enforces edge-to-edge. Keep the safe viewport and use the
+    // native WindowInsetsController for immersive mode, since Android 16 bars.
+    if (!kIsWeb && Platform.isAndroid) {
+      await SystemChrome.setEnabledSystemUIMode(SystemUiMode.edgeToEdge);
+      SystemChrome.setSystemUIOverlayStyle(
+        SystemUiOverlayStyle.light.copyWith(
+          statusBarColor: Colors.transparent,
+          systemNavigationBarColor: Colors.transparent,
+        ),
+      );
+      await const MethodChannel('mophe/system_ui')
+          .invokeMethod<void>('enterImmersive')
+          .timeout(const Duration(seconds: 3));
+    } else {
+      await SystemChrome.setEnabledSystemUIMode(SystemUiMode.immersiveSticky);
+    }
   } catch (e, st) {
     debugPrint('main.SystemChrome: $e\n$st');
   }

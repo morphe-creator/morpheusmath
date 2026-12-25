@@ -47,7 +47,7 @@ final RegExp _subjectHeader = RegExp(r'^@(교과|과목)\s*[:：]?\s*(.*)$');
 ConceptSubject classifyConceptSubject(String name) {
   final s = name.replaceAll(' ', '');
   if (s.isEmpty) return ConceptSubject.unknown;
-  const science = ['과학', '물리', '화학', '생명', '지구', '전자기와양자', '물질과에너지', '세포와물질대사', '생물의유전'];
+  const science = ['과학', '물리', '화학', '생명', '지구', '전자기와양자', '물질과에너지', '세포와물질대사', '생물의유전', '기후변화와환경생태'];
   const social = ['사회', '한국사', '역사', '세계사', '윤리', '지리', '정치', '경제', '법과', '도시의미래탐구'];
   const math = ['수학', '미적분', '기하', '확률', '통계', '대수'];
   if (science.any(s.contains)) return ConceptSubject.science;

@@ -291,7 +291,7 @@ class AssignmentRepository {
       'assignedAt': DateTime.now().toIso8601String(),
     };
     if (ElemHomework.isElemStage(stageId)) {
-      payload['minAppVersion'] = ElemHomework.minAppVersion;
+      payload['minAppVersion'] = ElemHomework.requiredVersionFor(stageId);
     }
     payload['deadlineAt'] = effectiveDeadline.toIso8601String();
     await db.collection('assignments').add(payload);

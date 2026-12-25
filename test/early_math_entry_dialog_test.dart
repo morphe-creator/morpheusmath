@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:morpheusmath/core/constants/admin_config.dart';
+import 'package:morpheusmath/core/constants/storage_keys.dart';
 import 'package:morpheusmath/core/services/word_tts_service.dart';
 import 'package:morpheusmath/features/math_training/presentation/early_math_counting_screen.dart';
 import 'package:morpheusmath/features/math_training/presentation/early_math_number_play_screen.dart';
@@ -40,10 +42,29 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
-  testWidgets('별관 어린이 학습소에 수학 놀이 카드가 공개된다', (tester) async {
+  testWidgets('별관 학습소 개발자 계정은 즉시 숫자 길 카드가 보인다', (tester) async {
+    SharedPreferences.setMockInitialValues({StorageKeys.googleUserEmail: AdminConfig.googleEmail});
     await open(tester, const ChildrenLearningAnnexScreen());
-    expect(find.text('수학 놀이'), findsOneWidget);
-    expect(find.text('수 세기·비교·모양·뛰어세기·시계 놀이를 해 봐요.'), findsOneWidget);
+    await tester.pumpAndSettle();
+    expect(find.text('공사중이에요'), findsNothing);
+    expect(find.byKey(const Key('annex-card-number-path')), findsOneWidget);
+    expect(find.text('숫자 길'), findsOneWidget);
+  });
+
+  testWidgets('별관 비로그인 및 일반 계정은 길게 눌러도 진입할 수 없다', (tester) async {
+    for (final email in <String?>[null, 'student@example.test']) {
+      await tester.pumpWidget(const SizedBox.shrink());
+      SharedPreferences.setMockInitialValues({
+        if (email != null) StorageKeys.googleUserEmail: email,
+      });
+      await open(tester, const ChildrenLearningAnnexScreen());
+      await tester.pumpAndSettle();
+      expect(find.text('공사중이에요'), findsOneWidget);
+      await tester.longPress(find.byKey(const Key('annex-construction-icon')), warnIfMissed: false);
+      await tester.pumpAndSettle();
+      expect(find.byKey(const Key('annex-card-number-path')), findsNothing);
+      expect(find.text('공사중이에요'), findsOneWidget);
+    }
   });
 
   testWidgets('모양과 위치 놀이 입장 창이 보인다', (tester) async {

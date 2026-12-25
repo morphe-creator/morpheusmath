@@ -36,7 +36,7 @@ enum LoungeBlockUpgrade {
   /// 콤보 효과 강화: 2콤보 이상일 때 스킬 게이지 충전(+20%/단계).
   comboGauge,
 
-  /// 호롱 등불 확률(+3%p/단계).
+  /// 호롱 등불 확률(강화 최대 15%).
   lantern,
 
   /// 장애물 저항: 바위·강철이 늦게 생긴다(간격 +1턴/단계).
@@ -84,7 +84,7 @@ extension LoungeBlockUpgradeInfo on LoungeBlockUpgrade {
         LoungeBlockUpgrade.comboBoost => '콤보 ×${(1 + 0.25 * level).toStringAsFixed(2)}',
         LoungeBlockUpgrade.comboGauge => '콤보 충전 ×${(1 + 0.20 * level).toStringAsFixed(2)}',
         LoungeBlockUpgrade.lantern =>
-          '등불 ${((LoungeBlockRules.baseLanternChance + 0.03 * level) * 100).round()}%',
+          '등불 ${(LoungeBlockRules.lanternChanceForLevel(level) * 100).round()}%',
         LoungeBlockUpgrade.helper => '바꾸기·힌트 각 ${1 + level}회',
         LoungeBlockUpgrade.gaugeCharge => '충전 ×${(1 + 0.15 * level).toStringAsFixed(2)}',
       };
@@ -118,7 +118,7 @@ class LoungeBlockUpgradeLevels {
         stoneIntervalBonus: of(LoungeBlockUpgrade.stoneDelay),
         comboBoost: 1 + 0.25 * of(LoungeBlockUpgrade.comboBoost),
         lanternChance:
-            LoungeBlockRules.baseLanternChance + 0.03 * of(LoungeBlockUpgrade.lantern),
+            LoungeBlockRules.lanternChanceForLevel(of(LoungeBlockUpgrade.lantern)),
         shuffles: 1 + of(LoungeBlockUpgrade.helper),
         hints: 1 + of(LoungeBlockUpgrade.helper),
         skillChargeRate: 1 + 0.15 * of(LoungeBlockUpgrade.gaugeCharge),

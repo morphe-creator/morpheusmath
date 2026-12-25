@@ -44,10 +44,12 @@ class CloudPvpDocStore implements PvpDocStore {
   Future<void> set(String path, PvpDoc data) => db.doc(path).set(data);
 
   @override
-  Future<T> transaction<T>(Future<T> Function(PvpDocTx tx) body) => db.runTransaction((tx) => body(_CloudTx(db, tx)));
+  Future<T> transaction<T>(Future<T> Function(PvpDocTx tx) body) =>
+      db.runTransaction((tx) => body(_CloudTx(db, tx)));
 
   @override
-  Stream<PvpDoc?> watchDoc(String path) => db.doc(path).snapshots().map((s) => s.data());
+  Stream<PvpDoc?> watchDoc(String path) =>
+      db.doc(path).snapshots().map((s) => s.data());
 
   @override
   Stream<List<PvpDocChange>> watchChanges(
@@ -61,7 +63,8 @@ class CloudPvpDocStore implements PvpDocStore {
     return q.snapshots().map(
       (snap) => [
         for (final c in snap.docChanges)
-          if (c.type == DocumentChangeType.added || (!addedOnly && c.type == DocumentChangeType.modified))
+          if (c.type == DocumentChangeType.added ||
+              (!addedOnly && c.type == DocumentChangeType.modified))
             if (c.doc.data() != null) (c.doc.id, c.doc.data()!),
       ],
     );
@@ -86,13 +89,15 @@ class MemoryPvpDocStore implements PvpDocStore {
   final _changes = StreamController<(String, PvpDoc)>.broadcast();
   Future<void> _lock = Future.value();
 
-  static String _parent(String path) => path.substring(0, path.lastIndexOf('/'));
+  static String _parent(String path) =>
+      path.substring(0, path.lastIndexOf('/'));
   static String _id(String path) => path.substring(path.lastIndexOf('/') + 1);
 
   PvpDoc _copy(PvpDoc d) => Map<String, Object?>.of(d);
 
   @override
-  Future<PvpDoc?> get(String path) async => docs[path] == null ? null : _copy(docs[path]!);
+  Future<PvpDoc?> get(String path) async =>
+      docs[path] == null ? null : _copy(docs[path]!);
 
   void _write(String path, PvpDoc data) {
     docs[path] = _copy(data);
@@ -117,10 +122,13 @@ class MemoryPvpDocStore implements PvpDocStore {
   }
 
   @override
-  Stream<PvpDoc?> watchDoc(String path) async* {
-    yield docs[path] == null ? null : _copy(docs[path]!);
-    yield* _changes.stream.where((e) => e.$1 == path).map((e) => e.$2);
-  }
+  Stream<PvpDoc?> watchDoc(String path) => Stream.multi((out) {
+    final sub = _changes.stream
+        .where((e) => e.$1 == path)
+        .listen((e) => out.add(e.$2), onError: out.addError, onDone: out.close);
+    out.onCancel = sub.cancel;
+    out.add(docs[path] == null ? null : _copy(docs[path]!));
+  });
 
   @override
   Stream<List<PvpDocChange>> watchChanges(
@@ -128,24 +136,30 @@ class MemoryPvpDocStore implements PvpDocStore {
     String? whereField,
     Object? isEqualTo,
     bool addedOnly = false,
-  }) async* {
+  }) => Stream.multi((out) {
     bool match(String path, PvpDoc d) =>
-        _parent(path) == collectionPath && (whereField == null || d[whereField] == isEqualTo);
+        _parent(path) == collectionPath &&
+        (whereField == null || d[whereField] == isEqualTo);
     final seen = <String>{};
+    // Subscribe before sending the first snapshot; async* yield/yield* leaves a gap.
+    final sub = _changes.stream
+        .where((e) => match(e.$1, e.$2))
+        .listen(
+          (e) {
+            final added = seen.add(e.$1);
+            if (added || !addedOnly) out.add([(_id(e.$1), e.$2)]);
+          },
+          onError: out.addError,
+          onDone: out.close,
+        );
+    out.onCancel = sub.cancel;
     final initial = [
       for (final e in docs.entries)
         if (match(e.key, e.value)) (_id(e.key), _copy(e.value)),
     ];
     seen.addAll(initial.map((c) => '$collectionPath/${c.$1}'));
-    yield initial;
-    yield* _changes.stream
-        .where((e) => match(e.$1, e.$2))
-        .where((e) {
-          final added = seen.add(e.$1);
-          return added || !addedOnly;
-        })
-        .map((e) => [(_id(e.$1), e.$2)]);
-  }
+    out.add(initial);
+  });
 }
 
 class _MemTx implements PvpDocTx {
@@ -155,8 +169,10 @@ class _MemTx implements PvpDocTx {
 
   @override
   Future<PvpDoc?> get(String path) async =>
-      writes[path] ?? (store.docs[path] == null ? null : store._copy(store.docs[path]!));
+      writes[path] ??
+      (store.docs[path] == null ? null : store._copy(store.docs[path]!));
 
   @override
-  void set(String path, PvpDoc data) => writes[path] = Map<String, Object?>.of(data);
+  void set(String path, PvpDoc data) =>
+      writes[path] = Map<String, Object?>.of(data);
 }

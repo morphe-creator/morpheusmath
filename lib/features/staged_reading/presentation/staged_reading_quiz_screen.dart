@@ -369,7 +369,7 @@ class _StagedReadingQuizScreenState
               label: SizedBox(
                 width: double.infinity,
                 child: Text(
-                  '${['①', '②', '③', '④'][i]}  ${item.choices[i]}',
+                  '${i < 5 ? const ['①', '②', '③', '④', '⑤'][i] : '${i + 1}.'}  ${item.choices[i]}',
                   style: const TextStyle(
                     color: SocialStudyChrome.ink,
                     height: 1.4,
@@ -786,7 +786,7 @@ class _ResultItem extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final correct = picked != null && picked == item.answerIndex;
-    final marks = const ['①', '②', '③', '④'];
+    final marks = const ['①', '②', '③', '④', '⑤'];
     return StagedReadingCard(
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,

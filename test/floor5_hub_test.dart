@@ -11,7 +11,9 @@ import 'package:morpheusmath/features/floor5/presentation/floor5_hub_screen.dart
 import 'package:morpheusmath/features/informatics/presentation/informatics_classroom_screen.dart';
 import 'package:morpheusmath/features/main/presentation/floor2_hub_screen.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/lobby_floor_travel.dart';
+import 'package:morpheusmath/features/main/presentation/widgets/school_nameplate.dart';
 import 'package:morpheusmath/features/second_language/presentation/second_language_hub_screen.dart';
+import 'package:morpheusmath/features/tech_home/tech_home_classroom.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 const _travelLabel = ValueKey('lobby-travel-label');
@@ -53,7 +55,7 @@ void main() {
     ]);
   });
 
-  testWidgets('일반 학생 계정: 5층 왼쪽은 공사 중, 오른쪽 제2외국어관은 열려 진입·복귀 가능', (tester) async {
+  testWidgets('일반 학생 계정: 5층 왼쪽 기술·가정과 오른쪽 제2외국어관이 열려 진입·복귀 가능', (tester) async {
     tester.view.physicalSize = const Size(800, 360);
     tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.reset);
@@ -116,13 +118,31 @@ void main() {
     await press(_go);
     expect(find.byType(Floor5HubScreen), findsOneWidget);
     expect(find.text('5층 정보·기술'), findsOneWidget);
-    // 왼쪽(기술·가정)은 여전히 공사 중, 오른쪽 제2외국어관은 일반 학생에게도 열린다.
-    expect(find.text('공사 중'), findsOneWidget);
-    expect(find.byKey(const ValueKey('floor5-construction-left')), findsOneWidget);
+    // 왼쪽 기술·가정(2026-12-25)과 오른쪽 제2외국어관 모두 일반 학생에게 열린다.
+    expect(find.text('공사 중'), findsNothing);
+    expect(find.byKey(const ValueKey('floor5-construction-left')), findsNothing);
     expect(find.byKey(const ValueKey('floor5-construction-right')), findsNothing);
     expect(find.byKey(_secondLang), findsOneWidget);
-    expect(find.byKey(_techHome), findsNothing);
+    expect(find.byKey(_techHome), findsOneWidget);
+    expect(find.text('기술·가정'), findsOneWidget);
+    expect(find.text('고등 정보교실'), findsOneWidget);
     expect(find.text('제2외국어관'), findsOneWidget);
+    // 세 문 명판은 정보교실과 같은 글자 스타일(크기 22 · w900 · 크림색)이고, 따로 판을 그리지 않는다.
+    for (final label in ['기술·가정', '고등 정보교실', '제2외국어관']) {
+      final style = tester.widget<Text>(find.text(label)).style!;
+      expect(style.fontSize, 22, reason: label);
+      expect(style.fontWeight, FontWeight.w900, reason: label);
+      expect(style.color, const Color(0xFFFFF3C4), reason: label);
+    }
+    expect(find.byType(SchoolNameplate), findsOneWidget); // 왼쪽 위 「5층 정보·기술」만
+
+    await tester.tap(find.byKey(_techHome), warnIfMissed: false);
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 400));
+    expect(find.byType(TechHomeClassroom), findsOneWidget);
+    Navigator.of(tester.element(find.byType(TechHomeClassroom))).pop();
+    await tester.pumpAndSettle();
+    expect(find.byType(Floor5HubScreen), findsOneWidget);
 
     await tester.tap(find.byKey(_secondLang), warnIfMissed: false);
     await tester.pump();

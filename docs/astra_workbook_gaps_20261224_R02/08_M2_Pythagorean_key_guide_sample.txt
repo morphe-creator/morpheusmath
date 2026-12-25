@@ -1,0 +1,31 @@
+M2-PYTH-L3-NESTED-RIGHT-01-S01 정답: 15
+작은 △ABC에서 AC² = 13² − 12² = 25이므로 AC = 5m예요. AD = AC + CD = 5 + 4 = 9m예요. 이제 큰 △ABD에서 BD² = 12² + 9² = 225이므로 BD = 15m예요.
+
+M2-PYTH-L3-NESTED-RIGHT-01-S02 정답: 30
+작은 △ABC에서 AC² = 26² − 24² = 100이므로 AC = 10m예요. AD = AC + CD = 10 + 8 = 18m예요. 이제 큰 △ABD에서 BD² = 24² + 18² = 900이므로 BD = 30m예요.
+
+M2-PYTH-L3-NESTED-RIGHT-01-S03 정답: 20
+작은 △ABC에서 AC² = 15² − 12² = 81이므로 AC = 9m예요. AD = AC + CD = 9 + 7 = 16m예요. 이제 큰 △ABD에서 BD² = 12² + 16² = 400이므로 BD = 20m예요.
+
+M2-PYTH-L3-NESTED-RIGHT-01-S04 정답: 40
+작은 △ABC에서 AC² = 30² − 24² = 324이므로 AC = 18m예요. AD = AC + CD = 18 + 14 = 32m예요. 이제 큰 △ABD에서 BD² = 24² + 32² = 1600이므로 BD = 40m예요.
+
+M2-PYTH-L3-NESTED-RIGHT-01-S05 정답: 25
+작은 △ABC에서 AC² = 17² − 15² = 64이므로 AC = 8m예요. AD = AC + CD = 8 + 12 = 20m예요. 이제 큰 △ABD에서 BD² = 15² + 20² = 625이므로 BD = 25m예요.
+
+M2-PYTH-L3-NESTED-RIGHT-01-S06 정답: 50
+작은 △ABC에서 AC² = 34² − 30² = 256이므로 AC = 16m예요. AD = AC + CD = 16 + 24 = 40m예요. 이제 큰 △ABD에서 BD² = 30² + 40² = 2500이므로 BD = 50m예요.
+
+M2-PYTH-L3-NESTED-RIGHT-01-S07 정답: 26
+작은 △ABC에서 AC² = 25² − 24² = 49이므로 AC = 7m예요. AD = AC + CD = 7 + 3 = 10m예요. 이제 큰 △ABD에서 BD² = 24² + 10² = 676이므로 BD = 26m예요.
+
+M2-PYTH-L3-NESTED-RIGHT-01-S08 정답: 52
+작은 △ABC에서 AC² = 50² − 48² = 196이므로 AC = 14m예요. AD = AC + CD = 14 + 6 = 20m예요. 이제 큰 △ABD에서 BD² = 48² + 20² = 2704이므로 BD = 52m예요.
+
+M2-PYTH-L3-NESTED-RIGHT-01-S09 정답: 50
+작은 △ABC에서 AC² = 41² − 40² = 81이므로 AC = 9m예요. AD = AC + CD = 9 + 21 = 30m예요. 이제 큰 △ABD에서 BD² = 40² + 30² = 2500이므로 BD = 50m예요.
+
+M2-PYTH-L3-NESTED-RIGHT-01-S10 정답: 100
+작은 △ABC에서 AC² = 82² − 80² = 324이므로 AC = 18m예요. AD = AC + CD = 18 + 42 = 60m예요. 이제 큰 △ABD에서 BD² = 80² + 60² = 10000이므로 BD = 100m예요.
+
+호롱이 실제 안내: AB=12, BC=15, CD=7. AC²=225−144=81, AC=9, AD=16, BD²=400, BD=20. 공통 빗변 유형과 달리 직각 및 AB를 공유하되 빗변이 다르므로 작은 삼각형부터 풀어야 해요.

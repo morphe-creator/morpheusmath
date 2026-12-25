@@ -1,0 +1,289 @@
+{
+  "files": 24,
+  "question_count": 144,
+  "choice_count": 720,
+  "theme_counts": {
+    "ART": 36,
+    "PEO": 36,
+    "SCI": 36,
+    "SOC": 36
+  },
+  "answer_distribution": {
+    "5": 26,
+    "2": 31,
+    "3": 28,
+    "1": 30,
+    "4": 29
+  },
+  "sole_longest": 12,
+  "last_sole_longest": 1,
+  "missing": [],
+  "extra": [],
+  "errors": [],
+  "rows": [
+    {
+      "id": "ART-S10-02",
+      "file": "arts/ART-S10-02_오래된_그림의_여러_시간__어떤_모습을_보존할까_원고.txt",
+      "title": "예술 10단계 02 | 오래된 그림의 여러 시간, 어떤 모습을 보존할까",
+      "questions": 6,
+      "choices": 30,
+      "keys": "523141",
+      "sole_longest": [],
+      "sha256": "c92c2acd8e4f0701bf3990f80b5c344e1163b6148b07a08bf01265c9fc33ee60"
+    },
+    {
+      "id": "ART-S10-03",
+      "file": "arts/ART-S10-03_시를_무대로_옮길_때_남겨야_하는_것은_무엇일까_원고.txt",
+      "title": "예술 10단계 03 | 시를 무대로 옮길 때 남겨야 하는 것은 무엇일까",
+      "questions": 6,
+      "choices": 30,
+      "keys": "142531",
+      "sole_longest": [
+        3
+      ],
+      "sha256": "db9281949be783e10323e3ffd3ff947a8ec6078ae83446b34b6ea576bafd4f92"
+    },
+    {
+      "id": "ART-S8-02",
+      "file": "arts/ART-S8-02_같은_그림에서_무엇이_먼저_눈에_띄는가_원고.txt",
+      "title": "예술 8단계 02 | 같은 그림에서 무엇이 먼저 눈에 띄는가",
+      "questions": 6,
+      "choices": 30,
+      "keys": "214351",
+      "sole_longest": [
+        4
+      ],
+      "sha256": "9f7760afbf8dc9f5f755d04329235e90929c450e3bf3b50686210f529ec04623"
+    },
+    {
+      "id": "ART-S8-03",
+      "file": "arts/ART-S8-03_같은_리듬_조각__다른_연주의_인상_원고.txt",
+      "title": "예술 8단계 03 | 같은 리듬 조각, 다른 연주의 인상",
+      "questions": 6,
+      "choices": 30,
+      "keys": "341253",
+      "sole_longest": [
+        4
+      ],
+      "sha256": "cb7db15389006a4ea43923f22f30a11375a84ac89fd7e58b0c6624fd33986b14"
+    },
+    {
+      "id": "ART-S9-02",
+      "file": "arts/ART-S9-02_전시실의_길이_작품의_의미를_정하는가_원고.txt",
+      "title": "예술 9단계 02 | 전시실의 길이 작품의 의미를 정하는가",
+      "questions": 6,
+      "choices": 30,
+      "keys": "213425",
+      "sole_longest": [
+        1
+      ],
+      "sha256": "5f8b968c4a23924a10bc48712c316b4de6668e264a1aa571af15988f4075f365"
+    },
+    {
+      "id": "ART-S9-03",
+      "file": "arts/ART-S9-03_무대의_빛이_인물의_마음을_말할_수_있는가_원고.txt",
+      "title": "예술 9단계 03 | 무대의 빛이 인물의 마음을 말할 수 있는가",
+      "questions": 6,
+      "choices": 30,
+      "keys": "413524",
+      "sole_longest": [],
+      "sha256": "2f817ee595151824ff13b5618961e301584f196f028c41df60aac28e6bb03064"
+    },
+    {
+      "id": "PEO-S10-02",
+      "file": "people/PEO-S10-02_공동_곡물_창고를_둘러싼_공로와_배분_원고.txt",
+      "title": "인물 10단계 02 | 공동 곡물 창고를 둘러싼 공로와 배분",
+      "questions": 6,
+      "choices": 30,
+      "keys": "243514",
+      "sole_longest": [],
+      "sha256": "08c312a4026405de0f055cb9da288ee203c7d2f42150e014ca93abef30be3994"
+    },
+    {
+      "id": "PEO-S10-03",
+      "file": "people/PEO-S10-03_사진_기록관의_편집과_인물_평가_원고.txt",
+      "title": "인물 10단계 03 | 사진 기록관의 편집과 인물 평가",
+      "questions": 6,
+      "choices": 30,
+      "keys": "415235",
+      "sole_longest": [],
+      "sha256": "6a8054ffa8055cea2c139300bf91e67aafc800f7bcfc6ea4b985c0972e94cd9a"
+    },
+    {
+      "id": "PEO-S8-02",
+      "file": "people/PEO-S8-02_공방의_안전_기록을_바꾼_사람_원고.txt",
+      "title": "인물 8단계 02 | 공방의 안전 기록을 바꾼 사람",
+      "questions": 6,
+      "choices": 30,
+      "keys": "425143",
+      "sole_longest": [
+        4
+      ],
+      "sha256": "1219c3d6eb1fd8c31014ace22f4af0de498e3fca248098d8fad74a15a4efbfb3"
+    },
+    {
+      "id": "PEO-S8-03",
+      "file": "people/PEO-S8-03_우편_분류표의_개정과_오류_기록_원고.txt",
+      "title": "인물 8단계 03 | 우편 분류표의 개정과 오류 기록",
+      "questions": 6,
+      "choices": 30,
+      "keys": "132534",
+      "sole_longest": [],
+      "sha256": "fab07938ef29e37c6f02b9eb40b66ff6f9fb5fffcab3668a6118c1c2d53ee01a"
+    },
+    {
+      "id": "PEO-S9-02",
+      "file": "people/PEO-S9-02_순회_공연의_흔적과_인물의_명성_원고.txt",
+      "title": "인물 9단계 02 | 순회 공연의 흔적과 인물의 명성",
+      "questions": 6,
+      "choices": 30,
+      "keys": "524312",
+      "sole_longest": [
+        1
+      ],
+      "sha256": "b43413f7d5fcfce198942f62d90f51c174015b0b86f61f2a8a5949f00c9222c9"
+    },
+    {
+      "id": "PEO-S9-03",
+      "file": "people/PEO-S9-03_시장_저울_개선을_둘러싼_두_평가_원고.txt",
+      "title": "인물 9단계 03 | 시장 저울 개선을 둘러싼 두 평가",
+      "questions": 6,
+      "choices": 30,
+      "keys": "351421",
+      "sole_longest": [
+        1
+      ],
+      "sha256": "5c6e2b10c44c9a6983355fda28caddcc995ecf2721e4e11eab1ca9d23d9c4ca3"
+    },
+    {
+      "id": "SCI-S10-02",
+      "file": "science/SCI-S10-02.txt",
+      "title": "모페스쿨 | 국어 비문학 · 과학 | 고등 확장 | SCI-S10-02",
+      "questions": 6,
+      "choices": 30,
+      "keys": "341251",
+      "sole_longest": [],
+      "sha256": "c935cbdc5a6ef2e8d1d01429b2acb0a82d213374329b0e9e7b19265f7250e8f9"
+    },
+    {
+      "id": "SCI-S10-03",
+      "file": "science/SCI-S10-03.txt",
+      "title": "모페스쿨 | 국어 비문학 · 과학 | 고등 확장 | SCI-S10-03",
+      "questions": 6,
+      "choices": 30,
+      "keys": "431524",
+      "sole_longest": [],
+      "sha256": "cf140a1d6634b30d8e5a0c4cab4c8b8b214407f05fb6327accbad82a7373b3d9"
+    },
+    {
+      "id": "SCI-S8-02",
+      "file": "science/SCI-S8-02.txt",
+      "title": "모페스쿨 | 국어 비문학 · 과학 | 고등 확장 | SCI-S8-02",
+      "questions": 6,
+      "choices": 30,
+      "keys": "241352",
+      "sole_longest": [],
+      "sha256": "9e21971975abf3e9fe684a4dcf897a21f571d2b6d558b430e44a74e9ca69e62a"
+    },
+    {
+      "id": "SCI-S8-03",
+      "file": "science/SCI-S8-03.txt",
+      "title": "모페스쿨 | 국어 비문학 · 과학 | 고등 확장 | SCI-S8-03",
+      "questions": 6,
+      "choices": 30,
+      "keys": "315243",
+      "sole_longest": [
+        6
+      ],
+      "sha256": "fbbe50e19b86a9f34a444e82ad50818cfb2e8886ade94ef10a81c24cd64c727b"
+    },
+    {
+      "id": "SCI-S9-02",
+      "file": "science/SCI-S9-02.txt",
+      "title": "모페스쿨 | 국어 비문학 · 과학 | 고등 확장 | SCI-S9-02",
+      "questions": 6,
+      "choices": 30,
+      "keys": "214352",
+      "sole_longest": [],
+      "sha256": "25cb2868ae7c43cd019403a01593632f703dd2d2c811003eb8cfa00ec4f8395e"
+    },
+    {
+      "id": "SCI-S9-03",
+      "file": "science/SCI-S9-03.txt",
+      "title": "모페스쿨 | 국어 비문학 · 과학 | 고등 확장 | SCI-S9-03",
+      "questions": 6,
+      "choices": 30,
+      "keys": "421352",
+      "sole_longest": [
+        3
+      ],
+      "sha256": "73a853c2218db0a44e71a09a53721b967bd993fd10d9c8780b680985280d5d84"
+    },
+    {
+      "id": "SOC-S10-02",
+      "file": "social_science/SOC-S10-02.txt",
+      "title": "모페스쿨 | 국어 비문학 | 고등 | SOC-S10-02",
+      "questions": 6,
+      "choices": 30,
+      "keys": "153241",
+      "sole_longest": [
+        5
+      ],
+      "sha256": "aad4103420b4232771ba7f56a85e21940f130230f1585289a55d2af0f8b60b75"
+    },
+    {
+      "id": "SOC-S10-03",
+      "file": "social_science/SOC-S10-03.txt",
+      "title": "모페스쿨 | 국어 비문학 | 고등 | SOC-S10-03",
+      "questions": 6,
+      "choices": 30,
+      "keys": "245312",
+      "sole_longest": [
+        4
+      ],
+      "sha256": "27ec1b458cab62c88459bb6e0ed27e7c803f9d670a1e9d235f5d0ca70aac6a92"
+    },
+    {
+      "id": "SOC-S8-02",
+      "file": "social_science/SOC-S8-02.txt",
+      "title": "모페스쿨 | 국어 비문학 | 고등 | SOC-S8-02",
+      "questions": 6,
+      "choices": 30,
+      "keys": "241532",
+      "sole_longest": [],
+      "sha256": "ac9ad32478ab785fbc3a803ce22fc45431d9221272f6e98d3eaf13f941fcf7a7"
+    },
+    {
+      "id": "SOC-S8-03",
+      "file": "social_science/SOC-S8-03.txt",
+      "title": "모페스쿨 | 국어 비문학 | 고등 | SOC-S8-03",
+      "questions": 6,
+      "choices": 30,
+      "keys": "425134",
+      "sole_longest": [],
+      "sha256": "4b7c3194a4e3d00bed6ac6e8d0f42b9c81c5b42d97042169e271c4cc0ce61053"
+    },
+    {
+      "id": "SOC-S9-02",
+      "file": "social_science/SOC-S9-02.txt",
+      "title": "모페스쿨 | 국어 비문학 | 고등 | SOC-S9-02",
+      "questions": 6,
+      "choices": 30,
+      "keys": "314253",
+      "sole_longest": [
+        5
+      ],
+      "sha256": "0906a0c17b692ac66033e48671af0972e22e7b5c701bd4846c3693c900e0ec4f"
+    },
+    {
+      "id": "SOC-S9-03",
+      "file": "social_science/SOC-S9-03.txt",
+      "title": "모페스쿨 | 국어 비문학 | 고등 | SOC-S9-03",
+      "questions": 6,
+      "choices": 30,
+      "keys": "532415",
+      "sole_longest": [],
+      "sha256": "1c9bcbcca9853e69b69b693f94e5478d42543d3144e3803aba0cbd82e5cd02db"
+    }
+  ]
+}

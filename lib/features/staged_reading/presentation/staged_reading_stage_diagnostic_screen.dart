@@ -359,7 +359,7 @@ class _StagedReadingStageDiagnosticScreenState
                       label: SizedBox(
                         width: double.infinity,
                         child: Text(
-                          '${['①', '②', '③', '④'][i]}  ${item.choices[i]}',
+                          '${i < 5 ? const ['①', '②', '③', '④', '⑤'][i] : '${i + 1}.'}  ${item.choices[i]}',
                           style: const TextStyle(
                             color: SocialStudyChrome.ink,
                             height: 1.4,

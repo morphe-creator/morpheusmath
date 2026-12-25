@@ -30,17 +30,22 @@ class EntranceMathResultScreen extends ConsumerWidget {
     final weak = result.weakItemScores;
     final name = weak.isEmpty
         ? null
-        : (weak.first.titleKo.isNotEmpty ? weak.first.titleKo : weak.first.laneTitle);
+        : (weak.first.titleKo.isNotEmpty
+              ? weak.first.titleKo
+              : weak.first.laneTitle);
     return switch (result.verdict) {
-      EntranceVerdict.ahead => name == null
-          ? '잘했어! 네 학년 문제를 거의 다 맞혔어. 다음 단계도 도전해 볼 수 있어.'
-          : '잘했어! 조금만 더 보면 좋을 곳은 $name 쪽이야.',
-      EntranceVerdict.onLevel => name == null
-          ? '네 학년 수준이야. 매일 학습에서 차근차근 이어서 보자.'
-          : '네 학년 수준이야. 오늘은 $name부터 함께 보완하자.',
-      EntranceVerdict.below => name == null
-          ? '한 학년 아래 개념부터 같이 채워 보자. 천천히 가면 돼.'
-          : '한 학년 아래 개념부터 같이 보자. 오늘은 $name부터 시작하자.',
+      EntranceVerdict.ahead =>
+        name == null
+            ? '잘했어! 네 학년 문제를 거의 다 맞혔어. 다음 단계도 도전해 볼 수 있어.'
+            : '잘했어! 조금만 더 보면 좋을 곳은 $name 쪽이야.',
+      EntranceVerdict.onLevel =>
+        name == null
+            ? '네 학년 수준이야. 매일 학습에서 차근차근 이어서 보자.'
+            : '네 학년 수준이야. 오늘은 $name부터 함께 보완하자.',
+      EntranceVerdict.below =>
+        name == null
+            ? '한 학년 아래 개념부터 같이 채워 보자. 천천히 가면 돼.'
+            : '한 학년 아래 개념부터 같이 보자. 오늘은 $name부터 시작하자.',
     };
   }
 
@@ -55,7 +60,11 @@ class EntranceMathResultScreen extends ConsumerWidget {
         (isEntranceNewLabLevelId(levelId) ? '새 학습소 단원' : levelId);
   }
 
-  Future<void> _openUnit(BuildContext context, WidgetRef ref, String levelId) async {
+  Future<void> _openUnit(
+    BuildContext context,
+    WidgetRef ref,
+    String levelId,
+  ) async {
     if (isEntranceNewLabLevelId(levelId)) {
       if (parseEntranceNewLabLevelId(levelId) == null) {
         ScaffoldMessenger.of(context).showSnackBar(
@@ -89,6 +98,10 @@ class EntranceMathResultScreen extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final weak = result.weakItemScores;
     final promo = promotionScore;
+    final scopes = result.itemScores
+        .map((item) => entranceHighMathScopeLabelOfLevel(item.levelId))
+        .toSet();
+    final scope = scopes.length == 1 ? scopes.single : null;
     return MathDiagnosticPaperScaffold(
       title: '수학 성적통지표',
       bottom: Row(
@@ -128,7 +141,7 @@ class EntranceMathResultScreen extends ConsumerWidget {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  '${grade.labelKo} · 수학',
+                  '${grade.labelKo} · ${scope ?? '수학'}',
                   style: const TextStyle(
                     color: SocialStudyChrome.inkSoft,
                     fontWeight: FontWeight.w700,

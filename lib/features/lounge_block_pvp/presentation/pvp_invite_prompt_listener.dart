@@ -9,6 +9,8 @@ import 'dart:async';
 
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/material.dart';
+import 'package:morpheusmath/features/lounge_block_pvp/presentation/pvp_widgets.dart';
+import 'package:morpheusmath/core/layout/app_safe_viewport.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import 'package:morpheusmath/core/services/settings_repository.dart';
@@ -21,6 +23,7 @@ import 'package:morpheusmath/features/lounge_block_pvp/data/pvp_friend_invite.da
 import 'package:morpheusmath/features/lounge_block_pvp/data/pvp_room_firestore.dart';
 import 'package:morpheusmath/features/lounge_block_pvp/domain/pvp_protocol.dart';
 import 'package:morpheusmath/features/lounge_block_pvp/domain/pvp_rules.dart';
+import 'package:morpheusmath/features/lounge_block_pvp/presentation/pvp_cute_motion.dart';
 import 'package:morpheusmath/features/lounge_block_pvp/presentation/pvp_lobby_screen.dart';
 import 'package:morpheusmath/features/profile/data/profile_repository.dart';
 
@@ -45,10 +48,12 @@ class PvpInvitePromptListener extends ConsumerStatefulWidget {
   final PvpRoomService? roomService;
 
   @override
-  ConsumerState<PvpInvitePromptListener> createState() => _PvpInvitePromptListenerState();
+  ConsumerState<PvpInvitePromptListener> createState() =>
+      _PvpInvitePromptListenerState();
 }
 
-class _PvpInvitePromptListenerState extends ConsumerState<PvpInvitePromptListener> {
+class _PvpInvitePromptListenerState
+    extends ConsumerState<PvpInvitePromptListener> {
   StreamSubscription<List<PvpFriendInvite>>? _sub;
   PvpFriendInviteService? _bound;
   final _shown = <String>{};
@@ -139,7 +144,8 @@ class _PvpInvitePromptListenerState extends ConsumerState<PvpInvitePromptListene
     final decision = await showDialog<bool>(
       context: ctx,
       barrierDismissible: false,
-      builder: (dialogContext) => _PvpInviteDialog(invite: invite, adminFree: adminFree),
+      builder: (dialogContext) =>
+          _PvpInviteDialog(invite: invite, adminFree: adminFree),
     );
     if (mounted && decision != null) {
       await _respond(service, invite, accept: decision);
@@ -151,13 +157,20 @@ class _PvpInvitePromptListenerState extends ConsumerState<PvpInvitePromptListene
   void _toast(String message) {
     final ctx = _hostContext;
     if (ctx == null) return;
-    ScaffoldMessenger.maybeOf(ctx)?.showSnackBar(SnackBar(content: Text(message)));
+    ScaffoldMessenger.maybeOf(
+      ctx,
+    )?.showSnackBar(SnackBar(content: Text(message)));
   }
 
   PvpRoomService _rooms(PvpFriendInviteService service) =>
-      widget.roomService ?? FirestorePvpRoomService.cloud(FirebaseFirestore.instance, service.myUid);
+      widget.roomService ??
+      FirestorePvpRoomService.cloud(FirebaseFirestore.instance, service.myUid);
 
-  Future<void> _respond(PvpFriendInviteService service, PvpFriendInvite invite, {required bool accept}) async {
+  Future<void> _respond(
+    PvpFriendInviteService service,
+    PvpFriendInvite invite, {
+    required bool accept,
+  }) async {
     try {
       if (!accept) {
         await service.decline(invite);
@@ -166,7 +179,9 @@ class _PvpInvitePromptListenerState extends ConsumerState<PvpInvitePromptListene
       // 일반전 초대: 입장료(구슬)는 기존처럼 「준비 완료」 때 낸다. 여기서는 모자라면 미리 알려 주고 들어가지 않는다.
       final adminFree = ref.read(horongOrbAdminBypassProvider);
       final cost = pvpEntryCost(invite.mode);
-      if (!adminFree && cost > 0 && ref.read(horongOrbControllerProvider).balance < cost) {
+      if (!adminFree &&
+          cost > 0 &&
+          ref.read(horongOrbControllerProvider).balance < cost) {
         final ctx = _hostContext;
         if (ctx != null && ctx.mounted) await showLoungeOrbShortDialog(ctx);
         return;
@@ -177,14 +192,26 @@ class _PvpInvitePromptListenerState extends ConsumerState<PvpInvitePromptListene
         ref.read(profileRepositoryProvider),
         signedInUid: service.myUid,
       ).name;
-      final stats = PvpPlayerStats.resolve(invite.mode, ref.read(loungeBlockUpgradeControllerProvider));
-      final room = await service.accept(invite, rooms: rooms, displayName: name, statsLabel: stats.label);
+      final stats = PvpPlayerStats.resolve(
+        invite.mode,
+        ref.read(loungeBlockUpgradeControllerProvider),
+      );
+      final room = await service.accept(
+        invite,
+        rooms: rooms,
+        displayName: name,
+        statsLabel: stats.label,
+      );
       if (!mounted) return;
-      final nav = widget.navigatorKey?.currentState ?? Navigator.maybeOf(context);
+      final nav =
+          widget.navigatorKey?.currentState ?? Navigator.maybeOf(context);
       if (nav == null) return;
       unawaited(
         nav.push(
-          MaterialPageRoute<void>(
+          pvpCuteRoute<void>(
+            settings: const ViewportRouteSettings(
+              backgroundColor: PvpPalette.bg,
+            ),
             builder: (_) => LoungePvpLobbyScreen(
               service: rooms,
               initialSettings: room.settings,
@@ -228,14 +255,17 @@ class _PvpInviteDialog extends StatelessWidget {
           ),
           const SizedBox(height: 8),
           Text(
-            '${s.mode.label} · ${s.timeLimit.label} · ${s.colors.label} · 입장 ${pvpEntryLabel(s.mode, adminFree: adminFree)}',
+            ' ${s.mode.label} · ${s.rule.label} · ${s.timeLimit.label} · ${s.colors.label} · 입장 ${pvpEntryLabel(s.mode, adminFree: adminFree)}',
             key: const ValueKey('pvp-invite-dialog-settings'),
             style: const TextStyle(height: 1.4),
           ),
           if (s.mode == PvpMatchMode.ranked && !adminFree)
             const Padding(
               padding: EdgeInsets.only(top: 4),
-              child: Text('구슬은 대기방에서 「준비 완료」를 누를 때 내요.', style: TextStyle(fontSize: 12, height: 1.4)),
+              child: Text(
+                '구슬은 대기방에서 「준비 완료」를 누를 때 내요.',
+                style: TextStyle(fontSize: 12, height: 1.4),
+              ),
             ),
         ],
       ),

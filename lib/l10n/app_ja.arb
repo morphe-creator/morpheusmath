@@ -1189,7 +1189,7 @@
   },
   "shopFutureUseHint": "所持スターは英語長文分析などのプレミアム機能に使用されます。",
   "shopBetaPaymentNotice": "スター購入はストア課金です。無料テストは下の別セクションを使ってください。",
-  "shopAdmobNotice": "広告視聴報酬はAdMobリワード広告です。（現在はテスト広告ID）",
+  "shopAdmobNotice": "広告視聴報酬はAdMobリワード広告です。すべてのユーザーにパーソナライズされていない広告が表示されます。",
   "shopAdSimulatedNotice": "この端末ではAdMobが使えないため、開発用シミュレーションでスターを付与します。",
   "shopAdLoading": "広告を読み込み中…",
   "shopAdLoadFailed": "広告を読み込めませんでした。ネットワークを確認して再試行してください。",

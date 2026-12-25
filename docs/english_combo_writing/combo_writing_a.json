@@ -1,8 +1,29 @@
 {
   "grammars": {
-    "tense": {"nameKo": "시제", "familyKo": "시제(현재·과거·미래·진행)"},
-    "modal": {"nameKo": "조동사", "familyKo": "조동사"},
-    "inf": {"nameKo": "to부정사", "familyKo": "to부정사"}
+    "tense": {
+      "nameKo": "시제",
+      "familyKo": "시제(현재·과거·미래·진행)"
+    },
+    "modal": {
+      "nameKo": "조동사",
+      "familyKo": "조동사"
+    },
+    "inf": {
+      "nameKo": "to부정사",
+      "familyKo": "to부정사"
+    },
+    "perf": {
+      "nameKo": "현재완료",
+      "familyKo": "현재완료"
+    },
+    "adv": {
+      "nameKo": "시간 부사",
+      "familyKo": "시간 부사(already·yet·ever·never·just)"
+    },
+    "pass": {
+      "nameKo": "수동태",
+      "familyKo": "수동태"
+    }
   },
   "levels": [
     {
@@ -12,8 +33,14 @@
       "titleKo": "시제 + 조동사",
       "subtitleKo": "일어난 일 위에 마음·판단 얹기",
       "goalKo": "앞 절은 시제로 언제의 일인지 세우고, 뒤 절은 조동사로 판단·의무·가능을 얹는다.",
-      "grammarIds": ["tense", "modal"],
-      "prereqLevelIds": ["E-GR-B-11-P", "E-GR-B-15-P"],
+      "grammarIds": [
+        "tense",
+        "modal"
+      ],
+      "prereqLevelIds": [
+        "E-GR-B-11-P",
+        "E-GR-B-15-P"
+      ],
       "items": [
         {
           "id": "E-CW-A-01-01",
@@ -21,10 +48,37 @@
           "correct": "He stayed up all night, so he must be tired.",
           "accepted": [],
           "chunks": [
-            {"id": "c1", "textKo": "밤을 새웠다", "grammar": "tense", "hintKo": "이미 끝난 지난밤의 일 → 과거형", "targets": [["stayed"]], "failKo": "밤을 새운 것은 끝난 일이라 stayed(과거)로 써야 한다."},
-            {"id": "c2", "textKo": "분명 피곤할 것이다", "grammar": "modal", "hintKo": "‘분명 ~일 것이다’라는 강한 추측 → must + 원형 be", "targets": [["must", "be"]], "failKo": "‘분명 ~일 것이다’는 확신에 가까운 추측이라 must be다. 조동사 뒤에는 is가 아니라 원형 be가 온다."}
+            {
+              "id": "c1",
+              "textKo": "밤을 새웠다",
+              "grammar": "tense",
+              "hintKo": "이미 끝난 지난밤의 일 → 과거형",
+              "targets": [
+                [
+                  "stayed"
+                ]
+              ],
+              "failKo": "밤을 새운 것은 끝난 일이라 stayed(과거)로 써야 한다."
+            },
+            {
+              "id": "c2",
+              "textKo": "분명 피곤할 것이다",
+              "grammar": "modal",
+              "hintKo": "‘분명 ~일 것이다’라는 강한 추측 → must + 원형 be",
+              "targets": [
+                [
+                  "must",
+                  "be"
+                ]
+              ],
+              "failKo": "‘분명 ~일 것이다’는 확신에 가까운 추측이라 must be다. 조동사 뒤에는 is가 아니라 원형 be가 온다."
+            }
           ],
-          "traps": ["stays", "is", "will"],
+          "traps": [
+            "stays",
+            "is",
+            "will"
+          ],
           "explanation": "앞부분은 이미 지나간 밤의 일이라 과거형 stayed up을 쓴다. 뒷부분은 그 일을 보고 내리는 판단이다. ‘분명 ~일 것이다’는 must be로 말한다. will be는 단순한 예상이라 ‘분명’의 확신이 약해진다."
         },
         {
@@ -37,10 +91,42 @@
             "You must take an umbrella because it is raining outside."
           ],
           "chunks": [
-            {"id": "c1", "textKo": "비가 오고 있다", "grammar": "tense", "hintKo": "지금 눈앞에서 벌어지는 일 → 현재진행 be + -ing", "targets": [["is", "raining"]], "failKo": "지금 내리는 비는 현재진행 is raining이다. rains는 ‘평소에 비가 온다’로 읽힌다."},
-            {"id": "c2", "textKo": "가져가야 한다", "grammar": "modal", "hintKo": "해야 할 일 → should(또는 must) + 원형", "targets": [["should", "take"], ["must", "take"]], "failKo": "해야 할 일은 should나 must 뒤에 원형 take를 둔다. takes나 to take는 조동사 뒤에 올 수 없다."}
+            {
+              "id": "c1",
+              "textKo": "비가 오고 있다",
+              "grammar": "tense",
+              "hintKo": "지금 눈앞에서 벌어지는 일 → 현재진행 be + -ing",
+              "targets": [
+                [
+                  "is",
+                  "raining"
+                ]
+              ],
+              "failKo": "지금 내리는 비는 현재진행 is raining이다. rains는 ‘평소에 비가 온다’로 읽힌다."
+            },
+            {
+              "id": "c2",
+              "textKo": "가져가야 한다",
+              "grammar": "modal",
+              "hintKo": "해야 할 일 → should(또는 must) + 원형",
+              "targets": [
+                [
+                  "should",
+                  "take"
+                ],
+                [
+                  "must",
+                  "take"
+                ]
+              ],
+              "failKo": "해야 할 일은 should나 must 뒤에 원형 take를 둔다. takes나 to take는 조동사 뒤에 올 수 없다."
+            }
           ],
-          "traps": ["rains", "takes", "rained"],
+          "traps": [
+            "rains",
+            "takes",
+            "rained"
+          ],
           "explanation": "먼저 지금의 장면을 세운다. 비가 ‘지금’ 오고 있으니 is raining이다. 그다음 그 장면 때문에 해야 할 일을 조동사로 얹는다. should take 또는 must take 모두 뜻이 통한다. because로 순서를 바꿔 이어도 된다."
         },
         {
@@ -52,10 +138,52 @@
             "We are going to go on a picnic tomorrow, so we have to get up early."
           ],
           "chunks": [
-            {"id": "c1", "textKo": "소풍을 갈 예정이다", "grammar": "tense", "hintKo": "이미 정해 둔 계획 → be going to + 원형", "targets": [["are", "going", "to", "go"]], "failKo": "미리 정해 둔 계획은 are going to go로 쓴다. are go처럼 be동사와 원형을 바로 붙이면 안 된다."},
-            {"id": "c2", "textKo": "일어나야 한다", "grammar": "modal", "hintKo": "꼭 해야 할 일 → must(또는 should, have to) + 원형", "targets": [["must", "get", "up"], ["should", "get", "up"], ["have", "to", "get", "up"]], "failKo": "해야 할 일은 must get up처럼 조동사 뒤에 원형을 둔다. gets up은 조동사 뒤에 올 수 없다."}
+            {
+              "id": "c1",
+              "textKo": "소풍을 갈 예정이다",
+              "grammar": "tense",
+              "hintKo": "이미 정해 둔 계획 → be going to + 원형",
+              "targets": [
+                [
+                  "are",
+                  "going",
+                  "to",
+                  "go"
+                ]
+              ],
+              "failKo": "미리 정해 둔 계획은 are going to go로 쓴다. are go처럼 be동사와 원형을 바로 붙이면 안 된다."
+            },
+            {
+              "id": "c2",
+              "textKo": "일어나야 한다",
+              "grammar": "modal",
+              "hintKo": "꼭 해야 할 일 → must(또는 should, have to) + 원형",
+              "targets": [
+                [
+                  "must",
+                  "get",
+                  "up"
+                ],
+                [
+                  "should",
+                  "get",
+                  "up"
+                ],
+                [
+                  "have",
+                  "to",
+                  "get",
+                  "up"
+                ]
+              ],
+              "failKo": "해야 할 일은 must get up처럼 조동사 뒤에 원형을 둔다. gets up은 조동사 뒤에 올 수 없다."
+            }
           ],
-          "traps": ["goes", "gets", "will"],
+          "traps": [
+            "goes",
+            "gets",
+            "will"
+          ],
           "explanation": "내일 소풍은 이미 세워 둔 계획이라 be going to로 미래를 말한다. 주어가 we라서 are going to go다. 그 계획 때문에 해야 할 일은 must get up early다. should나 have to로 말해도 뜻이 통한다."
         },
         {
@@ -66,10 +194,44 @@
             "She is doing her homework now, so you should not disturb her."
           ],
           "chunks": [
-            {"id": "c1", "textKo": "숙제를 하고 있다", "grammar": "tense", "hintKo": "지금 하는 중인 일 → 현재진행 is + -ing", "targets": [["is", "doing"]], "failKo": "지금 하는 중이니 is doing이다. does는 ‘늘 한다’는 습관으로 읽힌다."},
-            {"id": "c2", "textKo": "방해하면 안 된다", "grammar": "modal", "hintKo": "하지 말아야 할 일 → must not(또는 should not) + 원형", "targets": [["must", "not", "disturb"], ["should", "not", "disturb"]], "failKo": "금지는 조동사 쪽에 not을 붙여 must not disturb로 쓴다. don't는 조동사와 함께 쓰지 않는다."}
+            {
+              "id": "c1",
+              "textKo": "숙제를 하고 있다",
+              "grammar": "tense",
+              "hintKo": "지금 하는 중인 일 → 현재진행 is + -ing",
+              "targets": [
+                [
+                  "is",
+                  "doing"
+                ]
+              ],
+              "failKo": "지금 하는 중이니 is doing이다. does는 ‘늘 한다’는 습관으로 읽힌다."
+            },
+            {
+              "id": "c2",
+              "textKo": "방해하면 안 된다",
+              "grammar": "modal",
+              "hintKo": "하지 말아야 할 일 → must not(또는 should not) + 원형",
+              "targets": [
+                [
+                  "must",
+                  "not",
+                  "disturb"
+                ],
+                [
+                  "should",
+                  "not",
+                  "disturb"
+                ]
+              ],
+              "failKo": "금지는 조동사 쪽에 not을 붙여 must not disturb로 쓴다. don't는 조동사와 함께 쓰지 않는다."
+            }
           ],
-          "traps": ["does", "disturbs", "don't"],
+          "traps": [
+            "does",
+            "disturbs",
+            "don't"
+          ],
           "explanation": "그녀가 지금 하고 있는 일은 현재진행 is doing으로 세운다. 그 장면 때문에 하지 말아야 할 일은 must not disturb다. 부정어 not은 조동사 바로 뒤에 붙고, 그 뒤에는 원형이 온다."
         },
         {
@@ -78,10 +240,37 @@
           "correct": "I finished this book last week, so I can lend it to you.",
           "accepted": [],
           "chunks": [
-            {"id": "c1", "textKo": "다 읽었다", "grammar": "tense", "hintKo": "지난주에 끝난 일 → 과거형", "targets": [["finished"]], "failKo": "지난주에 끝낸 일이라 finished(과거)다. last week가 과거의 때를 알려 준다."},
-            {"id": "c2", "textKo": "빌려줄 수 있다", "grammar": "modal", "hintKo": "할 수 있는 일 → can + 원형", "targets": [["can", "lend"]], "failKo": "‘~할 수 있다’는 can lend다. will lend는 ‘빌려줄게’라는 약속으로 뜻이 바뀐다."}
+            {
+              "id": "c1",
+              "textKo": "다 읽었다",
+              "grammar": "tense",
+              "hintKo": "지난주에 끝난 일 → 과거형",
+              "targets": [
+                [
+                  "finished"
+                ]
+              ],
+              "failKo": "지난주에 끝낸 일이라 finished(과거)다. last week가 과거의 때를 알려 준다."
+            },
+            {
+              "id": "c2",
+              "textKo": "빌려줄 수 있다",
+              "grammar": "modal",
+              "hintKo": "할 수 있는 일 → can + 원형",
+              "targets": [
+                [
+                  "can",
+                  "lend"
+                ]
+              ],
+              "failKo": "‘~할 수 있다’는 can lend다. will lend는 ‘빌려줄게’라는 약속으로 뜻이 바뀐다."
+            }
           ],
-          "traps": ["finish", "lends", "will"],
+          "traps": [
+            "finish",
+            "lends",
+            "will"
+          ],
           "explanation": "책을 다 읽은 것은 지난주에 끝난 일이니 finished다. 그 결과로 지금 할 수 있는 일을 can으로 얹는다. can 뒤에는 원형 lend가 오고, 빌려주는 물건 it을 바로 뒤에 둔다."
         },
         {
@@ -92,10 +281,42 @@
             "It will snow tomorrow, so the bus might be late."
           ],
           "chunks": [
-            {"id": "c1", "textKo": "눈이 올 것이다", "grammar": "tense", "hintKo": "아직 오지 않은 내일의 일 → will + 원형", "targets": [["will", "snow"]], "failKo": "내일의 일은 will snow다. snows나 snowed로는 미래를 말할 수 없다."},
-            {"id": "c2", "textKo": "늦을지도 모른다", "grammar": "modal", "hintKo": "확실하지 않은 짐작 → may(might) + 원형 be", "targets": [["may", "be"], ["might", "be"]], "failKo": "‘~일지도 모른다’는 may be다. is late는 이미 확실한 사실처럼 들린다."}
+            {
+              "id": "c1",
+              "textKo": "눈이 올 것이다",
+              "grammar": "tense",
+              "hintKo": "아직 오지 않은 내일의 일 → will + 원형",
+              "targets": [
+                [
+                  "will",
+                  "snow"
+                ]
+              ],
+              "failKo": "내일의 일은 will snow다. snows나 snowed로는 미래를 말할 수 없다."
+            },
+            {
+              "id": "c2",
+              "textKo": "늦을지도 모른다",
+              "grammar": "modal",
+              "hintKo": "확실하지 않은 짐작 → may(might) + 원형 be",
+              "targets": [
+                [
+                  "may",
+                  "be"
+                ],
+                [
+                  "might",
+                  "be"
+                ]
+              ],
+              "failKo": "‘~일지도 모른다’는 may be다. is late는 이미 확실한 사실처럼 들린다."
+            }
           ],
-          "traps": ["snows", "snowed", "is"],
+          "traps": [
+            "snows",
+            "snowed",
+            "is"
+          ],
           "explanation": "내일의 날씨는 아직 오지 않은 일이라 will snow로 쓴다. 그 때문에 생길 수 있는 일은 확실하지 않으니 may be late로 말한다. might를 써도 같은 짐작이다."
         },
         {
@@ -107,10 +328,46 @@
             "Our team made many mistakes in the last game, so we have to practice every day now."
           ],
           "chunks": [
-            {"id": "c1", "textKo": "실수를 많이 했다", "grammar": "tense", "hintKo": "지난 경기에서 끝난 일 → 과거형(불규칙)", "targets": [["made"]], "failKo": "make의 과거는 made다. maked라는 형태는 없다."},
-            {"id": "c2", "textKo": "연습해야 한다", "grammar": "modal", "hintKo": "앞으로 해야 할 일 → must(또는 should, have to) + 원형", "targets": [["must", "practice"], ["should", "practice"], ["have", "to", "practice"]], "failKo": "해야 할 일은 must practice처럼 조동사 뒤에 원형을 둔다. practices는 조동사 뒤에 올 수 없다."}
+            {
+              "id": "c1",
+              "textKo": "실수를 많이 했다",
+              "grammar": "tense",
+              "hintKo": "지난 경기에서 끝난 일 → 과거형(불규칙)",
+              "targets": [
+                [
+                  "made"
+                ]
+              ],
+              "failKo": "make의 과거는 made다. maked라는 형태는 없다."
+            },
+            {
+              "id": "c2",
+              "textKo": "연습해야 한다",
+              "grammar": "modal",
+              "hintKo": "앞으로 해야 할 일 → must(또는 should, have to) + 원형",
+              "targets": [
+                [
+                  "must",
+                  "practice"
+                ],
+                [
+                  "should",
+                  "practice"
+                ],
+                [
+                  "have",
+                  "to",
+                  "practice"
+                ]
+              ],
+              "failKo": "해야 할 일은 must practice처럼 조동사 뒤에 원형을 둔다. practices는 조동사 뒤에 올 수 없다."
+            }
           ],
-          "traps": ["makes", "maked", "practices"],
+          "traps": [
+            "makes",
+            "maked",
+            "practices"
+          ],
           "explanation": "지난 경기의 실수는 이미 끝난 일이라 made다. make는 불규칙 동사라 maked가 아니다. 그 결과로 이제 해야 할 일은 must practice로 말한다. should, have to도 뜻이 통한다."
         },
         {
@@ -119,10 +376,38 @@
           "correct": "Mom is cooking now, so we can eat soon.",
           "accepted": [],
           "chunks": [
-            {"id": "c1", "textKo": "요리하고 계시다", "grammar": "tense", "hintKo": "지금 하는 중인 일 → 현재진행 is + -ing", "targets": [["is", "cooking"]], "failKo": "지금 요리하는 중이니 is cooking이다. cooks는 ‘평소에 요리한다’로 읽힌다."},
-            {"id": "c2", "textKo": "먹을 수 있다", "grammar": "modal", "hintKo": "가능한 일 → can + 원형", "targets": [["can", "eat"]], "failKo": "‘~할 수 있다’는 can eat이다. can 뒤에는 eats가 아니라 원형 eat이 온다."}
+            {
+              "id": "c1",
+              "textKo": "요리하고 계시다",
+              "grammar": "tense",
+              "hintKo": "지금 하는 중인 일 → 현재진행 is + -ing",
+              "targets": [
+                [
+                  "is",
+                  "cooking"
+                ]
+              ],
+              "failKo": "지금 요리하는 중이니 is cooking이다. cooks는 ‘평소에 요리한다’로 읽힌다."
+            },
+            {
+              "id": "c2",
+              "textKo": "먹을 수 있다",
+              "grammar": "modal",
+              "hintKo": "가능한 일 → can + 원형",
+              "targets": [
+                [
+                  "can",
+                  "eat"
+                ]
+              ],
+              "failKo": "‘~할 수 있다’는 can eat이다. can 뒤에는 eats가 아니라 원형 eat이 온다."
+            }
           ],
-          "traps": ["cooks", "eats", "will"],
+          "traps": [
+            "cooks",
+            "eats",
+            "will"
+          ],
           "explanation": "엄마가 지금 하고 있는 일은 현재진행 is cooking으로 세운다. 그 덕분에 곧 가능해지는 일은 can eat으로 얹는다. will eat이라고 하면 ‘먹을 것이다’라는 예정이 되어 ‘먹을 수 있다’의 뜻이 약해진다."
         },
         {
@@ -133,10 +418,41 @@
             "I lost my wallet yesterday, so I cannot take the bus today."
           ],
           "chunks": [
-            {"id": "c1", "textKo": "지갑을 잃어버렸다", "grammar": "tense", "hintKo": "어제 끝난 일 → 과거형(불규칙)", "targets": [["lost"]], "failKo": "lose의 과거는 lost다. yesterday가 과거의 때를 알려 준다."},
-            {"id": "c2", "textKo": "탈 수 없다", "grammar": "modal", "hintKo": "할 수 없는 일 → can't(cannot) + 원형", "targets": [["can't", "take"], ["cannot", "take"]], "failKo": "‘~할 수 없다’는 can't take다. don't는 조동사 can과 함께 쓰지 않는다."}
+            {
+              "id": "c1",
+              "textKo": "지갑을 잃어버렸다",
+              "grammar": "tense",
+              "hintKo": "어제 끝난 일 → 과거형(불규칙)",
+              "targets": [
+                [
+                  "lost"
+                ]
+              ],
+              "failKo": "lose의 과거는 lost다. yesterday가 과거의 때를 알려 준다."
+            },
+            {
+              "id": "c2",
+              "textKo": "탈 수 없다",
+              "grammar": "modal",
+              "hintKo": "할 수 없는 일 → can't(cannot) + 원형",
+              "targets": [
+                [
+                  "can't",
+                  "take"
+                ],
+                [
+                  "cannot",
+                  "take"
+                ]
+              ],
+              "failKo": "‘~할 수 없다’는 can't take다. don't는 조동사 can과 함께 쓰지 않는다."
+            }
           ],
-          "traps": ["lose", "don't", "takes"],
+          "traps": [
+            "lose",
+            "don't",
+            "takes"
+          ],
           "explanation": "지갑을 잃어버린 것은 어제 끝난 일이라 lost다. 그 때문에 오늘 할 수 없는 일은 can't take로 말한다. 부정은 조동사에 붙여 can't 또는 cannot으로 쓰고, 그 뒤에는 원형 take가 온다."
         },
         {
@@ -148,10 +464,47 @@
             "The guests will arrive in thirty minutes, so you have to clean your room now."
           ],
           "chunks": [
-            {"id": "c1", "textKo": "도착할 것이다", "grammar": "tense", "hintKo": "곧 올 미래의 일 → will + 원형", "targets": [["will", "arrive"]], "failKo": "30분 뒤의 일은 will arrive다. arrives나 arrived로는 앞으로의 일을 말할 수 없다."},
-            {"id": "c2", "textKo": "치워야 한다", "grammar": "modal", "hintKo": "해야 할 일 → should(또는 must, have to) + 원형", "targets": [["should", "clean"], ["must", "clean"], ["have", "to", "clean"]], "failKo": "해야 할 일은 should clean처럼 조동사 뒤에 원형을 둔다. cleans는 조동사 뒤에 올 수 없다."}
+            {
+              "id": "c1",
+              "textKo": "도착할 것이다",
+              "grammar": "tense",
+              "hintKo": "곧 올 미래의 일 → will + 원형",
+              "targets": [
+                [
+                  "will",
+                  "arrive"
+                ]
+              ],
+              "failKo": "30분 뒤의 일은 will arrive다. arrives나 arrived로는 앞으로의 일을 말할 수 없다."
+            },
+            {
+              "id": "c2",
+              "textKo": "치워야 한다",
+              "grammar": "modal",
+              "hintKo": "해야 할 일 → should(또는 must, have to) + 원형",
+              "targets": [
+                [
+                  "should",
+                  "clean"
+                ],
+                [
+                  "must",
+                  "clean"
+                ],
+                [
+                  "have",
+                  "to",
+                  "clean"
+                ]
+              ],
+              "failKo": "해야 할 일은 should clean처럼 조동사 뒤에 원형을 둔다. cleans는 조동사 뒤에 올 수 없다."
+            }
           ],
-          "traps": ["arrives", "arrived", "cleans"],
+          "traps": [
+            "arrives",
+            "arrived",
+            "cleans"
+          ],
           "explanation": "손님이 오는 것은 30분 뒤의 일이라 will arrive로 쓴다. in thirty minutes는 ‘30분 뒤에’라는 뜻이다. 그 일을 앞두고 지금 해야 할 일은 should clean으로 얹는다. must, have to도 뜻이 통한다."
         }
       ]
@@ -163,8 +516,14 @@
       "titleKo": "조동사 + to부정사",
       "subtitleKo": "해야·할 수 있다 + 무엇을 하려고",
       "goalKo": "조동사로 해야 할 일·할 수 있는 일을 세우고, to부정사로 그 일을 하는 목적을 뒤에 붙인다.",
-      "grammarIds": ["modal", "inf"],
-      "prereqLevelIds": ["E-GR-B-15-P", "E-GR-B-21-P"],
+      "grammarIds": [
+        "modal",
+        "inf"
+      ],
+      "prereqLevelIds": [
+        "E-GR-B-15-P",
+        "E-GR-B-21-P"
+      ],
       "items": [
         {
           "id": "E-CW-A-02-01",
@@ -175,10 +534,47 @@
             "You have to leave now to arrive on time."
           ],
           "chunks": [
-            {"id": "c1", "textKo": "출발해야 한다", "grammar": "modal", "hintKo": "해야 할 일 → should(또는 must, have to) + 원형", "targets": [["should", "leave"], ["must", "leave"], ["have", "to", "leave"]], "failKo": "해야 할 일은 should leave처럼 조동사 뒤에 원형을 둔다. leaves는 조동사 뒤에 올 수 없다."},
-            {"id": "c2", "textKo": "제시간에 도착하려면", "grammar": "inf", "hintKo": "무엇을 하려고 → 목적의 to + 원형", "targets": [["to", "arrive"]], "failKo": "‘~하려고, ~하려면’이라는 목적은 to arrive로 붙인다. for arriving은 목적의 뜻으로 쓰지 않는다."}
+            {
+              "id": "c1",
+              "textKo": "출발해야 한다",
+              "grammar": "modal",
+              "hintKo": "해야 할 일 → should(또는 must, have to) + 원형",
+              "targets": [
+                [
+                  "should",
+                  "leave"
+                ],
+                [
+                  "must",
+                  "leave"
+                ],
+                [
+                  "have",
+                  "to",
+                  "leave"
+                ]
+              ],
+              "failKo": "해야 할 일은 should leave처럼 조동사 뒤에 원형을 둔다. leaves는 조동사 뒤에 올 수 없다."
+            },
+            {
+              "id": "c2",
+              "textKo": "제시간에 도착하려면",
+              "grammar": "inf",
+              "hintKo": "무엇을 하려고 → 목적의 to + 원형",
+              "targets": [
+                [
+                  "to",
+                  "arrive"
+                ]
+              ],
+              "failKo": "‘~하려고, ~하려면’이라는 목적은 to arrive로 붙인다. for arriving은 목적의 뜻으로 쓰지 않는다."
+            }
           ],
-          "traps": ["leaves", "for", "arriving"],
+          "traps": [
+            "leaves",
+            "for",
+            "arriving"
+          ],
           "explanation": "먼저 해야 할 일을 세운다. ‘출발해야 한다’는 should leave다. 그다음 왜 출발하는지, 그 목적을 to arrive on time으로 뒤에 붙인다. for arriving으로 쓰면 목적의 뜻이 서지 않는다."
         },
         {
@@ -187,10 +583,38 @@
           "correct": "You should read English books every day to improve your English.",
           "accepted": [],
           "chunks": [
-            {"id": "c1", "textKo": "읽는 게 좋다", "grammar": "modal", "hintKo": "권하는 말 → should + 원형", "targets": [["should", "read"]], "failKo": "‘~하는 게 좋다’는 권하는 말이라 should read다. must는 꼭 해야 하는 강한 의무라 뜻이 세진다."},
-            {"id": "c2", "textKo": "영어 실력을 늘리려면", "grammar": "inf", "hintKo": "무엇을 하려고 → 목적의 to + 원형", "targets": [["to", "improve"]], "failKo": "목적은 to improve로 붙인다. improving만 두면 목적의 뜻이 서지 않는다."}
+            {
+              "id": "c1",
+              "textKo": "읽는 게 좋다",
+              "grammar": "modal",
+              "hintKo": "권하는 말 → should + 원형",
+              "targets": [
+                [
+                  "should",
+                  "read"
+                ]
+              ],
+              "failKo": "‘~하는 게 좋다’는 권하는 말이라 should read다. must는 꼭 해야 하는 강한 의무라 뜻이 세진다."
+            },
+            {
+              "id": "c2",
+              "textKo": "영어 실력을 늘리려면",
+              "grammar": "inf",
+              "hintKo": "무엇을 하려고 → 목적의 to + 원형",
+              "targets": [
+                [
+                  "to",
+                  "improve"
+                ]
+              ],
+              "failKo": "목적은 to improve로 붙인다. improving만 두면 목적의 뜻이 서지 않는다."
+            }
           ],
-          "traps": ["reads", "improving", "must"],
+          "traps": [
+            "reads",
+            "improving",
+            "must"
+          ],
           "explanation": "‘읽는 게 좋다’는 강제가 아니라 권하는 말이라 should read다. 매일 읽는 목적은 to improve your English로 뒤에 붙인다. must read라고 하면 ‘꼭 읽어야 한다’가 되어 한글 뜻보다 세진다."
         },
         {
@@ -202,10 +626,47 @@
             "We have to go early to buy the tickets."
           ],
           "chunks": [
-            {"id": "c1", "textKo": "일찍 가야 한다", "grammar": "modal", "hintKo": "해야 할 일 → must(또는 should, have to) + 원형", "targets": [["must", "go"], ["should", "go"], ["have", "to", "go"]], "failKo": "해야 할 일은 must go처럼 조동사 뒤에 원형을 둔다. goes는 조동사 뒤에 올 수 없다."},
-            {"id": "c2", "textKo": "표를 사려면", "grammar": "inf", "hintKo": "무엇을 하려고 → 목적의 to + 원형", "targets": [["to", "buy"]], "failKo": "표를 사는 것은 일찍 가는 목적이라 to buy로 붙인다. for buying은 목적의 뜻으로 쓰지 않는다."}
+            {
+              "id": "c1",
+              "textKo": "일찍 가야 한다",
+              "grammar": "modal",
+              "hintKo": "해야 할 일 → must(또는 should, have to) + 원형",
+              "targets": [
+                [
+                  "must",
+                  "go"
+                ],
+                [
+                  "should",
+                  "go"
+                ],
+                [
+                  "have",
+                  "to",
+                  "go"
+                ]
+              ],
+              "failKo": "해야 할 일은 must go처럼 조동사 뒤에 원형을 둔다. goes는 조동사 뒤에 올 수 없다."
+            },
+            {
+              "id": "c2",
+              "textKo": "표를 사려면",
+              "grammar": "inf",
+              "hintKo": "무엇을 하려고 → 목적의 to + 원형",
+              "targets": [
+                [
+                  "to",
+                  "buy"
+                ]
+              ],
+              "failKo": "표를 사는 것은 일찍 가는 목적이라 to buy로 붙인다. for buying은 목적의 뜻으로 쓰지 않는다."
+            }
           ],
-          "traps": ["goes", "buying", "for"],
+          "traps": [
+            "goes",
+            "buying",
+            "for"
+          ],
           "explanation": "먼저 해야 할 일, must go early를 세운다. 일찍 가는 이유는 표를 사기 위해서이니 to buy the tickets를 뒤에 붙인다. 영어는 할 일을 먼저 말하고 목적을 뒤에 다는 순서가 자연스럽다."
         },
         {
@@ -216,10 +677,42 @@
             "You can take the subway to get to the museum."
           ],
           "chunks": [
-            {"id": "c1", "textKo": "지하철을 타면 된다", "grammar": "modal", "hintKo": "그렇게 할 수 있다(방법·가능) → can + 원형", "targets": [["can", "take"]], "failKo": "‘~하면 된다’는 그렇게 할 수 있다는 뜻이라 can take다. can 뒤에는 원형 take가 온다."},
-            {"id": "c2", "textKo": "박물관에 가려면", "grammar": "inf", "hintKo": "무엇을 하려고 → 목적의 to + 원형", "targets": [["to", "go"], ["to", "get"]], "failKo": "박물관에 가는 것이 지하철을 타는 목적이라 to go로 붙인다. going만 두면 목적이 서지 않는다."}
+            {
+              "id": "c1",
+              "textKo": "지하철을 타면 된다",
+              "grammar": "modal",
+              "hintKo": "그렇게 할 수 있다(방법·가능) → can + 원형",
+              "targets": [
+                [
+                  "can",
+                  "take"
+                ]
+              ],
+              "failKo": "‘~하면 된다’는 그렇게 할 수 있다는 뜻이라 can take다. can 뒤에는 원형 take가 온다."
+            },
+            {
+              "id": "c2",
+              "textKo": "박물관에 가려면",
+              "grammar": "inf",
+              "hintKo": "무엇을 하려고 → 목적의 to + 원형",
+              "targets": [
+                [
+                  "to",
+                  "go"
+                ],
+                [
+                  "to",
+                  "get"
+                ]
+              ],
+              "failKo": "박물관에 가는 것이 지하철을 타는 목적이라 to go로 붙인다. going만 두면 목적이 서지 않는다."
+            }
           ],
-          "traps": ["takes", "going", "for"],
+          "traps": [
+            "takes",
+            "going",
+            "for"
+          ],
           "explanation": "할 수 있는 방법을 먼저 세운다. ‘타면 된다’는 can take다. 그 방법을 쓰는 목적이 박물관에 가는 것이니 to go to the museum을 뒤에 붙인다. to가 두 번 나오는데, 앞의 to는 목적의 to부정사, 뒤의 to는 ‘~로’라는 전치사다."
         },
         {
@@ -230,10 +723,42 @@
             "You can use this bathroom to wash your hands."
           ],
           "chunks": [
-            {"id": "c1", "textKo": "써도 된다", "grammar": "modal", "hintKo": "허락 → may(또는 can) + 원형", "targets": [["may", "use"], ["can", "use"]], "failKo": "‘~해도 된다’는 허락이라 may use(또는 can use)다. uses는 조동사 뒤에 올 수 없다."},
-            {"id": "c2", "textKo": "손을 씻으려면", "grammar": "inf", "hintKo": "무엇을 하려고 → 목적의 to + 원형", "targets": [["to", "wash"]], "failKo": "손을 씻는 것이 화장실을 쓰는 목적이라 to wash로 붙인다."}
+            {
+              "id": "c1",
+              "textKo": "써도 된다",
+              "grammar": "modal",
+              "hintKo": "허락 → may(또는 can) + 원형",
+              "targets": [
+                [
+                  "may",
+                  "use"
+                ],
+                [
+                  "can",
+                  "use"
+                ]
+              ],
+              "failKo": "‘~해도 된다’는 허락이라 may use(또는 can use)다. uses는 조동사 뒤에 올 수 없다."
+            },
+            {
+              "id": "c2",
+              "textKo": "손을 씻으려면",
+              "grammar": "inf",
+              "hintKo": "무엇을 하려고 → 목적의 to + 원형",
+              "targets": [
+                [
+                  "to",
+                  "wash"
+                ]
+              ],
+              "failKo": "손을 씻는 것이 화장실을 쓰는 목적이라 to wash로 붙인다."
+            }
           ],
-          "traps": ["uses", "washing", "for"],
+          "traps": [
+            "uses",
+            "washing",
+            "for"
+          ],
           "explanation": "‘써도 된다’는 허락이다. may use로 말하고, 조금 편하게는 can use라고도 한다. 화장실을 쓰는 목적은 손을 씻는 것이니 to wash your hands를 뒤에 붙인다."
         },
         {
@@ -242,10 +767,39 @@
           "correct": "I will stay up late tonight to finish my homework.",
           "accepted": [],
           "chunks": [
-            {"id": "c1", "textKo": "깨어 있을 것이다", "grammar": "modal", "hintKo": "앞으로의 뜻·의지 → will + 원형", "targets": [["will", "stay", "up"]], "failKo": "앞으로 그렇게 하겠다는 뜻은 will stay up이다. will 뒤에는 stays가 아니라 원형 stay가 온다."},
-            {"id": "c2", "textKo": "숙제를 끝내기 위해", "grammar": "inf", "hintKo": "무엇을 하려고 → 목적의 to + 원형", "targets": [["to", "finish"]], "failKo": "숙제를 끝내는 것이 늦게까지 깨어 있는 목적이라 to finish로 붙인다. for finishing은 목적의 뜻으로 쓰지 않는다."}
+            {
+              "id": "c1",
+              "textKo": "깨어 있을 것이다",
+              "grammar": "modal",
+              "hintKo": "앞으로의 뜻·의지 → will + 원형",
+              "targets": [
+                [
+                  "will",
+                  "stay",
+                  "up"
+                ]
+              ],
+              "failKo": "앞으로 그렇게 하겠다는 뜻은 will stay up이다. will 뒤에는 stays가 아니라 원형 stay가 온다."
+            },
+            {
+              "id": "c2",
+              "textKo": "숙제를 끝내기 위해",
+              "grammar": "inf",
+              "hintKo": "무엇을 하려고 → 목적의 to + 원형",
+              "targets": [
+                [
+                  "to",
+                  "finish"
+                ]
+              ],
+              "failKo": "숙제를 끝내는 것이 늦게까지 깨어 있는 목적이라 to finish로 붙인다. for finishing은 목적의 뜻으로 쓰지 않는다."
+            }
           ],
-          "traps": ["stays", "finishing", "for"],
+          "traps": [
+            "stays",
+            "finishing",
+            "for"
+          ],
           "explanation": "먼저 내가 하려는 일, will stay up late를 세운다. stay up은 ‘자지 않고 깨어 있다’는 구동사다. 그렇게 하는 목적은 숙제를 끝내기 위해서이니 to finish my homework를 뒤에 붙인다."
         },
         {
@@ -257,10 +811,47 @@
             "You should use this key to open the door."
           ],
           "chunks": [
-            {"id": "c1", "textKo": "이 열쇠를 써야 한다", "grammar": "modal", "hintKo": "해야 할 일 → must(또는 have to, should) + 원형", "targets": [["must", "use"], ["have", "to", "use"], ["should", "use"]], "failKo": "해야 할 일은 must use처럼 조동사 뒤에 원형을 둔다. uses는 조동사 뒤에 올 수 없다."},
-            {"id": "c2", "textKo": "그 문을 열려면", "grammar": "inf", "hintKo": "무엇을 하려고 → 목적의 to + 원형", "targets": [["to", "open"]], "failKo": "문을 여는 것이 열쇠를 쓰는 목적이라 to open으로 붙인다. opening만 두면 목적이 서지 않는다."}
+            {
+              "id": "c1",
+              "textKo": "이 열쇠를 써야 한다",
+              "grammar": "modal",
+              "hintKo": "해야 할 일 → must(또는 have to, should) + 원형",
+              "targets": [
+                [
+                  "must",
+                  "use"
+                ],
+                [
+                  "have",
+                  "to",
+                  "use"
+                ],
+                [
+                  "should",
+                  "use"
+                ]
+              ],
+              "failKo": "해야 할 일은 must use처럼 조동사 뒤에 원형을 둔다. uses는 조동사 뒤에 올 수 없다."
+            },
+            {
+              "id": "c2",
+              "textKo": "그 문을 열려면",
+              "grammar": "inf",
+              "hintKo": "무엇을 하려고 → 목적의 to + 원형",
+              "targets": [
+                [
+                  "to",
+                  "open"
+                ]
+              ],
+              "failKo": "문을 여는 것이 열쇠를 쓰는 목적이라 to open으로 붙인다. opening만 두면 목적이 서지 않는다."
+            }
           ],
-          "traps": ["uses", "opening", "for"],
+          "traps": [
+            "uses",
+            "opening",
+            "for"
+          ],
           "explanation": "해야 할 일 must use this key를 먼저 세운다. 그 열쇠를 쓰는 목적은 문을 여는 것이니 to open the door를 뒤에 붙인다. have to나 should로 말해도 뜻이 통한다."
         },
         {
@@ -269,10 +860,38 @@
           "correct": "We can climb the hill to see the sea.",
           "accepted": [],
           "chunks": [
-            {"id": "c1", "textKo": "올라갈 수 있다", "grammar": "modal", "hintKo": "할 수 있는 일 → can + 원형", "targets": [["can", "climb"]], "failKo": "‘~할 수 있다’는 can climb이다. can 뒤에는 climbs가 아니라 원형 climb이 온다."},
-            {"id": "c2", "textKo": "바다를 보려고", "grammar": "inf", "hintKo": "무엇을 하려고 → 목적의 to + 원형", "targets": [["to", "see"]], "failKo": "바다를 보는 것이 언덕에 오르는 목적이라 to see로 붙인다. seeing만 두면 목적이 서지 않는다."}
+            {
+              "id": "c1",
+              "textKo": "올라갈 수 있다",
+              "grammar": "modal",
+              "hintKo": "할 수 있는 일 → can + 원형",
+              "targets": [
+                [
+                  "can",
+                  "climb"
+                ]
+              ],
+              "failKo": "‘~할 수 있다’는 can climb이다. can 뒤에는 climbs가 아니라 원형 climb이 온다."
+            },
+            {
+              "id": "c2",
+              "textKo": "바다를 보려고",
+              "grammar": "inf",
+              "hintKo": "무엇을 하려고 → 목적의 to + 원형",
+              "targets": [
+                [
+                  "to",
+                  "see"
+                ]
+              ],
+              "failKo": "바다를 보는 것이 언덕에 오르는 목적이라 to see로 붙인다. seeing만 두면 목적이 서지 않는다."
+            }
           ],
-          "traps": ["climbs", "seeing", "for"],
+          "traps": [
+            "climbs",
+            "seeing",
+            "for"
+          ],
           "explanation": "할 수 있는 일 can climb the hill을 먼저 세운다. 언덕에 오르는 목적은 바다를 보는 것이니 to see the sea를 뒤에 붙인다. 한글은 ‘보려고’가 앞에 오지만, 영어는 할 일 다음에 목적을 단다."
         },
         {
@@ -283,11 +902,1429 @@
             "I will go to Busan to visit my grandmother this weekend."
           ],
           "chunks": [
-            {"id": "c1", "textKo": "부산에 갈 것이다", "grammar": "modal", "hintKo": "앞으로의 뜻·계획 → will + 원형", "targets": [["will", "go"]], "failKo": "앞으로의 일은 will go다. will 뒤에는 goes가 아니라 원형 go가 온다."},
-            {"id": "c2", "textKo": "할머니를 뵈러", "grammar": "inf", "hintKo": "무엇을 하려고 → 목적의 to + 원형", "targets": [["to", "visit"]], "failKo": "할머니를 뵙는 것이 부산에 가는 목적이라 to visit으로 붙인다. visiting만 두면 목적이 서지 않는다."}
+            {
+              "id": "c1",
+              "textKo": "부산에 갈 것이다",
+              "grammar": "modal",
+              "hintKo": "앞으로의 뜻·계획 → will + 원형",
+              "targets": [
+                [
+                  "will",
+                  "go"
+                ]
+              ],
+              "failKo": "앞으로의 일은 will go다. will 뒤에는 goes가 아니라 원형 go가 온다."
+            },
+            {
+              "id": "c2",
+              "textKo": "할머니를 뵈러",
+              "grammar": "inf",
+              "hintKo": "무엇을 하려고 → 목적의 to + 원형",
+              "targets": [
+                [
+                  "to",
+                  "visit"
+                ]
+              ],
+              "failKo": "할머니를 뵙는 것이 부산에 가는 목적이라 to visit으로 붙인다. visiting만 두면 목적이 서지 않는다."
+            }
           ],
-          "traps": ["goes", "visiting", "for"],
+          "traps": [
+            "goes",
+            "visiting",
+            "for"
+          ],
           "explanation": "먼저 내가 할 일 will go to Busan을 세운다. 부산에 가는 목적은 할머니를 뵙기 위해서이니 to visit my grandmother를 붙인다. this weekend는 문장 중간이나 끝 어느 쪽에 두어도 된다."
+        }
+      ]
+    },
+    {
+      "id": "E-CW-A-03",
+      "number": 3,
+      "band": "combo2",
+      "titleKo": "현재완료 + 시간 부사",
+      "subtitleKo": "이미·아직·~해 본 적으로 완료의 때 고정하기",
+      "goalKo": "현재완료로 과거와 지금이 이어진 일을 세우고, already·yet·ever 같은 시간 부사로 그 때를 분명히 한다.",
+      "grammarIds": [
+        "perf",
+        "adv"
+      ],
+      "prereqLevelIds": [
+        "E-GR-B-11B-P"
+      ],
+      "items": [
+        {
+          "id": "E-CW-A-03-01",
+          "promptKo": "나는 이미 숙제를 끝냈다.",
+          "correct": "I have already finished my homework.",
+          "chunks": [
+            {
+              "id": "c1",
+              "textKo": "끝냈다",
+              "grammar": "perf",
+              "hintKo": "이미 끝나 지금과 이어지는 일 → have + 과거분사 finished",
+              "targets": [
+                [
+                  "have",
+                  "already",
+                  "finished"
+                ]
+              ],
+              "failKo": "이미 끝낸 일이 지금과 이어지니 have finished다. finished만 쓰면 ‘그때 끝냈다’로 읽힌다.",
+              "_old": [
+                [
+                  "have",
+                  "finished"
+                ]
+              ]
+            },
+            {
+              "id": "c2",
+              "textKo": "이미",
+              "grammar": "adv",
+              "hintKo": "‘이미’ → already, have와 과거분사 사이에 둔다",
+              "targets": [
+                [
+                  "already"
+                ]
+              ],
+              "failKo": "‘이미’는 already로 쓰고, have already finished처럼 have와 과거분사 사이에 둔다."
+            }
+          ],
+          "traps": [
+            "finish",
+            "yet",
+            "has"
+          ],
+          "explanation": "숙제를 끝낸 일은 이미 지나갔지만, 끝낸 상태가 지금까지 이어진다. 그래서 have finished로 쓴다. ‘이미’라는 때는 already가 맡고, have와 finished 사이에 들어간다. yet은 ‘아직’이라 뜻이 맞지 않는다."
+        },
+        {
+          "id": "E-CW-A-03-02",
+          "promptKo": "그녀는 벌써 점심을 먹었다.",
+          "correct": "She has already eaten lunch.",
+          "chunks": [
+            {
+              "id": "c1",
+              "textKo": "먹었다",
+              "grammar": "perf",
+              "hintKo": "벌써 끝나 지금과 이어지는 일 → has + 과거분사 eaten",
+              "targets": [
+                [
+                  "has",
+                  "already",
+                  "eaten"
+                ]
+              ],
+              "failKo": "주어가 she라서 has를 쓰고, 과거분사 eaten을 둔다. ate는 과거형이라 완료의 뜻이 약하다.",
+              "_old": [
+                [
+                  "has",
+                  "eaten"
+                ]
+              ]
+            },
+            {
+              "id": "c2",
+              "textKo": "벌써",
+              "grammar": "adv",
+              "hintKo": "‘벌써’ → already, has와 과거분사 사이에 둔다",
+              "targets": [
+                [
+                  "already"
+                ]
+              ],
+              "failKo": "‘벌써’는 already로 쓰고, has already eaten처럼 has와 과거분사 사이에 둔다."
+            }
+          ],
+          "traps": [
+            "have",
+            "ate",
+            "yet"
+          ],
+          "explanation": "그녀가 점심을 먹은 일은 벌써 끝났고, 그 결과가 지금까지 이어진다. 주어가 she이므로 has eaten이다. ‘벌써’는 already로 has와 eaten 사이에 둔다."
+        },
+        {
+          "id": "E-CW-A-03-03",
+          "promptKo": "너는 벌써 그 책을 읽었다.",
+          "correct": "You have already read the book.",
+          "chunks": [
+            {
+              "id": "c1",
+              "textKo": "읽었다",
+              "grammar": "perf",
+              "hintKo": "벌써 끝나 지금과 이어지는 일 → have + 과거분사 read",
+              "targets": [
+                [
+                  "have",
+                  "already",
+                  "read"
+                ]
+              ],
+              "failKo": "벌써 읽은 일이 지금과 이어지니 have read다. read만 쓰면 ‘그때 읽었다’로 읽힌다.",
+              "_old": [
+                [
+                  "have",
+                  "you",
+                  "read"
+                ]
+              ]
+            },
+            {
+              "id": "c2",
+              "textKo": "벌써",
+              "grammar": "adv",
+              "hintKo": "‘벌써’ → already, have와 과거분사 사이에 둔다",
+              "targets": [
+                [
+                  "already"
+                ]
+              ],
+              "failKo": "‘벌써’는 already로 쓰고, Have you already read처럼 주어 뒤, 과거분사 앞에 둔다."
+            }
+          ],
+          "traps": [
+            "has",
+            "yet",
+            "reads"
+          ],
+          "explanation": "그 책을 읽은 일은 벌써 끝났고, 읽은 상태가 지금까지 이어진다. 그래서 You have already read the book.으로 쓴다. ‘벌써’는 already로 have와 read 사이에 둔다."
+        },
+        {
+          "id": "E-CW-A-03-04",
+          "promptKo": "우리는 아직 점심을 먹지 않았다.",
+          "correct": "We have not eaten lunch yet.",
+          "accepted": [
+            "We haven't eaten lunch yet."
+          ],
+          "chunks": [
+            {
+              "id": "c1",
+              "textKo": "먹지 않았다",
+              "grammar": "perf",
+              "hintKo": "지금까지 하지 않은 일 → have not + 과거분사 eaten",
+              "targets": [
+                [
+                  "have",
+                  "not",
+                  "eaten"
+                ],
+                [
+                  "haven't",
+                  "eaten"
+                ]
+              ],
+              "failKo": "지금까지 먹지 않은 일은 have not eaten이다. not은 have 바로 뒤에 오고, 그 뒤에 과거분사 eaten을 둔다.",
+              "_old": [
+                [
+                  "have",
+                  "not",
+                  "eaten"
+                ],
+                [
+                  "haven't",
+                  "eaten"
+                ]
+              ]
+            },
+            {
+              "id": "c2",
+              "textKo": "아직",
+              "grammar": "adv",
+              "hintKo": "부정문 끝의 ‘아직’ → yet",
+              "targets": [
+                [
+                  "yet"
+                ]
+              ],
+              "failKo": "부정문에서 ‘아직’은 문장 끝의 yet으로 쓴다. already는 ‘이미’라서 뜻이 맞지 않는다."
+            }
+          ],
+          "traps": [
+            "already",
+            "ate",
+            "has"
+          ],
+          "explanation": "점심을 먹지 않은 상태가 지금까지 이어지므로 have not eaten이다. 부정문 끝의 ‘아직’은 yet으로 쓴다. already는 ‘이미’라는 뜻이라 이 문장에는 맞지 않는다."
+        },
+        {
+          "id": "E-CW-A-03-05",
+          "promptKo": "그는 아직 집에 오지 않았다.",
+          "correct": "He has not come home yet.",
+          "accepted": [
+            "He hasn't come home yet."
+          ],
+          "chunks": [
+            {
+              "id": "c1",
+              "textKo": "오지 않았다",
+              "grammar": "perf",
+              "hintKo": "지금까지 오지 않은 상태 → has not + 과거분사 come",
+              "targets": [
+                [
+                  "has",
+                  "not",
+                  "come"
+                ],
+                [
+                  "hasn't",
+                  "come"
+                ]
+              ],
+              "failKo": "주어가 he이므로 has not come이다. came은 과거형이라 ‘아직 오지 않은 지금’이 드러나지 않는다.",
+              "_old": [
+                [
+                  "has",
+                  "not",
+                  "come"
+                ],
+                [
+                  "hasn't",
+                  "come"
+                ]
+              ]
+            },
+            {
+              "id": "c2",
+              "textKo": "아직",
+              "grammar": "adv",
+              "hintKo": "부정문 끝의 ‘아직’ → yet",
+              "targets": [
+                [
+                  "yet"
+                ]
+              ],
+              "failKo": "부정문에서 ‘아직’은 문장 끝의 yet으로 쓴다."
+            }
+          ],
+          "traps": [
+            "have",
+            "came",
+            "already"
+          ],
+          "explanation": "그가 집에 오지 않은 상태가 지금까지 이어진다. 주어가 he라서 has not come이고, ‘아직’은 문장 끝의 yet이다. 집에 온다는 뜻은 come home으로 쓴다."
+        },
+        {
+          "id": "E-CW-A-03-06",
+          "promptKo": "너는 그 영화를 본 적이 있다.",
+          "correct": "You have seen the movie before.",
+          "accepted": [
+            "You have seen the film before."
+          ],
+          "chunks": [
+            {
+              "id": "c1",
+              "textKo": "본 적이 있다",
+              "grammar": "perf",
+              "hintKo": "지금까지의 경험 → have + 과거분사 seen",
+              "targets": [
+                [
+                  "have",
+                  "seen"
+                ]
+              ],
+              "failKo": "지금까지의 경험은 have seen이다. saw는 과거형이라 경험의 뜻이 약하다.",
+              "_old": [
+                [
+                  "have",
+                  "you",
+                  "seen"
+                ]
+              ]
+            },
+            {
+              "id": "c2",
+              "textKo": "전에",
+              "grammar": "adv",
+              "hintKo": "‘전에 ~한 적이’ → before, 문장 끝에 둔다",
+              "targets": [
+                [
+                  "before"
+                ]
+              ],
+              "failKo": "‘전에 ~한 적이 있다’는 문장 끝의 before로 경험을 분명히 한다."
+            }
+          ],
+          "traps": [
+            "has",
+            "saw",
+            "never"
+          ],
+          "explanation": "그 영화를 본 경험은 지금까지의 일이라 have seen으로 쓴다. ‘전에’라는 경험의 때는 before로 문장 끝에 둔다. saw만 쓰면 과거의 한 번으로 읽힌다."
+        },
+        {
+          "id": "E-CW-A-03-07",
+          "promptKo": "나는 제주도에 가 본 적이 없다.",
+          "correct": "I have never been to Jeju Island.",
+          "chunks": [
+            {
+              "id": "c1",
+              "textKo": "가 본 적이 없다",
+              "grammar": "perf",
+              "hintKo": "지금까지의 경험이 없음 → have + 과거분사 been",
+              "targets": [
+                [
+                  "have",
+                  "never",
+                  "been"
+                ]
+              ],
+              "failKo": "‘가 본 적이 있다/없다’는 경험이므로 have been to로 쓴다. have gone to는 ‘가 버렸다’라서 경험이 아니다.",
+              "_old": [
+                [
+                  "have",
+                  "been"
+                ]
+              ]
+            },
+            {
+              "id": "c2",
+              "textKo": "가 본 적이 없다",
+              "grammar": "adv",
+              "hintKo": "‘한 번도 ~한 적이 없다’ → never, have와 과거분사 사이에 둔다",
+              "targets": [
+                [
+                  "never"
+                ]
+              ],
+              "failKo": "‘한 번도 ~한 적이 없다’는 never로 쓰고, have never been처럼 have와 과거분사 사이에 둔다."
+            }
+          ],
+          "traps": [
+            "has",
+            "went",
+            "gone"
+          ],
+          "explanation": "제주도에 가 본 경험이 지금까지 없다는 말이다. 경험은 have been to로 쓰고, ‘한 번도 없다’는 never로 have와 been 사이에 둔다. went는 과거형이라 경험의 뜻이 사라진다."
+        },
+        {
+          "id": "E-CW-A-03-08",
+          "promptKo": "그들은 방금 도착했다.",
+          "correct": "They have just arrived.",
+          "chunks": [
+            {
+              "id": "c1",
+              "textKo": "도착했다",
+              "grammar": "perf",
+              "hintKo": "조금 전에 끝나 지금과 이어지는 일 → have + 과거분사 arrived",
+              "targets": [
+                [
+                  "have",
+                  "just",
+                  "arrived"
+                ]
+              ],
+              "failKo": "방금 끝난 일이 지금과 이어지니 have arrived다. arrived만 쓰면 과거의 한때로 읽힌다.",
+              "_old": [
+                [
+                  "have",
+                  "arrived"
+                ]
+              ]
+            },
+            {
+              "id": "c2",
+              "textKo": "방금",
+              "grammar": "adv",
+              "hintKo": "‘방금’ → just, have와 과거분사 사이에 둔다",
+              "targets": [
+                [
+                  "just"
+                ]
+              ],
+              "failKo": "‘방금’은 just로 쓰고, have just arrived처럼 have와 과거분사 사이에 둔다."
+            }
+          ],
+          "traps": [
+            "has",
+            "arrive",
+            "yet"
+          ],
+          "explanation": "그들이 도착한 일은 조금 전에 끝났고 그 결과가 지금 남아 있다. 그래서 have arrived이고, ‘방금’은 just로 have와 arrived 사이에 둔다."
+        },
+        {
+          "id": "E-CW-A-03-09",
+          "promptKo": "민수는 이미 그 일을 끝냈다.",
+          "correct": "Minsu has already finished the work.",
+          "chunks": [
+            {
+              "id": "c1",
+              "textKo": "끝냈다",
+              "grammar": "perf",
+              "hintKo": "이미 끝나 지금과 이어지는 일 → has + 과거분사 finished",
+              "targets": [
+                [
+                  "has",
+                  "already",
+                  "finished"
+                ]
+              ],
+              "failKo": "주어가 한 사람 Minsu이므로 has finished다. have finished는 주어와 수가 맞지 않는다.",
+              "_old": [
+                [
+                  "has",
+                  "finished"
+                ]
+              ]
+            },
+            {
+              "id": "c2",
+              "textKo": "이미",
+              "grammar": "adv",
+              "hintKo": "‘이미’ → already, has와 과거분사 사이에 둔다",
+              "targets": [
+                [
+                  "already"
+                ]
+              ],
+              "failKo": "‘이미’는 already로 쓰고, has already finished처럼 has와 과거분사 사이에 둔다."
+            }
+          ],
+          "traps": [
+            "have",
+            "finish",
+            "yet"
+          ],
+          "explanation": "민수가 그 일을 끝낸 상태가 지금까지 이어진다. 주어가 한 사람이라 has finished이고, ‘이미’는 already로 has와 finished 사이에 둔다."
+        }
+      ]
+    },
+    {
+      "id": "E-CW-A-04",
+      "number": 4,
+      "band": "combo2",
+      "titleKo": "수동태 + 시제",
+      "subtitleKo": "받는 쪽을 주어로 세우고 때로 모양 바꾸기",
+      "goalKo": "동작을 받는 쪽을 주어로 세우고, 그 일이 언제인지에 따라 be동사의 시제를 맞춘다.",
+      "grammarIds": [
+        "pass",
+        "tense"
+      ],
+      "prereqLevelIds": [
+        "E-GR-B-13-P",
+        "E-GR-B-11-P"
+      ],
+      "items": [
+        {
+          "id": "E-CW-A-04-01",
+          "promptKo": "이 다리는 작년에 지어졌다.",
+          "correct": "This bridge was built last year.",
+          "chunks": [
+            {
+              "id": "c1",
+              "textKo": "지어졌다",
+              "grammar": "pass",
+              "hintKo": "다리가 지어지는 쪽 → be + 과거분사 built",
+              "targets": [
+                [
+                  "was",
+                  "built"
+                ],
+                [
+                  "is",
+                  "built"
+                ],
+                [
+                  "will",
+                  "be",
+                  "built"
+                ]
+              ],
+              "failKo": "다리는 짓는 쪽이 아니라 지어지는 쪽이라 be 뒤에 과거분사 built를 둔다. build나 builds는 능동이라 뜻이 맞지 않는다."
+            },
+            {
+              "id": "c2",
+              "textKo": "작년에",
+              "grammar": "tense",
+              "hintKo": "작년의 일 → be동사를 과거형 was로",
+              "targets": [
+                [
+                  "was"
+                ]
+              ],
+              "failKo": "last year는 과거의 때라서 be동사를 과거형 was로 쓴다. 주어가 하나이므로 were가 아니라 was다."
+            }
+          ],
+          "traps": [
+            "build",
+            "were",
+            "is"
+          ],
+          "explanation": "다리는 누군가에게 지어지는 쪽이라 수동태로 쓴다. 지어진 때는 작년이므로 be동사를 과거형으로 두고, 주어가 하나라서 was built가 된다."
+        },
+        {
+          "id": "E-CW-A-04-02",
+          "promptKo": "이 방들은 매일 청소된다.",
+          "correct": "These rooms are cleaned every day.",
+          "chunks": [
+            {
+              "id": "c1",
+              "textKo": "청소된다",
+              "grammar": "pass",
+              "hintKo": "방이 청소되는 쪽 → be + 과거분사 cleaned",
+              "targets": [
+                [
+                  "are",
+                  "cleaned"
+                ],
+                [
+                  "were",
+                  "cleaned"
+                ]
+              ],
+              "failKo": "방은 청소되는 쪽이라 be 뒤에 과거분사 cleaned를 둔다. clean은 능동이라 ‘방이 청소한다’처럼 읽힌다."
+            },
+            {
+              "id": "c2",
+              "textKo": "매일",
+              "grammar": "tense",
+              "hintKo": "매일 되풀이되는 일 → 현재형, 주어가 여럿이라 are",
+              "targets": [
+                [
+                  "are"
+                ]
+              ],
+              "failKo": "every day는 늘 되풀이되는 일이라 현재형이고, 주어 These rooms가 여럿이라 are를 쓴다."
+            }
+          ],
+          "traps": [
+            "is",
+            "clean",
+            "was"
+          ],
+          "explanation": "방들은 청소되는 쪽이라 수동태 cleaned를 쓴다. 매일 하는 일이라 현재형이고, 주어가 여럿이므로 are cleaned가 된다."
+        },
+        {
+          "id": "E-CW-A-04-03",
+          "promptKo": "그 편지는 내일 보내질 것이다.",
+          "correct": "The letter will be sent tomorrow.",
+          "chunks": [
+            {
+              "id": "c1",
+              "textKo": "보내질 것이다",
+              "grammar": "pass",
+              "hintKo": "편지가 보내지는 쪽 → be + 과거분사 sent",
+              "targets": [
+                [
+                  "be",
+                  "sent"
+                ]
+              ],
+              "failKo": "편지는 보내지는 쪽이라 be 뒤에 과거분사 sent를 둔다. be send처럼 원형을 두면 수동태가 되지 않는다."
+            },
+            {
+              "id": "c2",
+              "textKo": "내일",
+              "grammar": "tense",
+              "hintKo": "내일의 일 → will + be + 과거분사",
+              "targets": [
+                [
+                  "will"
+                ]
+              ],
+              "failKo": "tomorrow는 미래의 때라서 will을 앞에 둔다. will 뒤에는 be가 원형으로 온다."
+            }
+          ],
+          "traps": [
+            "send",
+            "is",
+            "was"
+          ],
+          "explanation": "편지는 보내지는 쪽이라 수동태다. 내일 일어날 일이므로 will을 쓰고, will 뒤에는 원형 be와 과거분사 sent를 이어 be sent로 만든다."
+        },
+        {
+          "id": "E-CW-A-04-04",
+          "promptKo": "영어는 오늘날 많은 나라에서 사용된다.",
+          "correct": "English is spoken in many countries.",
+          "chunks": [
+            {
+              "id": "c1",
+              "textKo": "사용된다",
+              "grammar": "pass",
+              "hintKo": "영어가 쓰이는 쪽 → be + 과거분사 spoken",
+              "targets": [
+                [
+                  "is",
+                  "spoken"
+                ],
+                [
+                  "was",
+                  "spoken"
+                ]
+              ],
+              "failKo": "영어는 사람들이 쓰는 쪽이라 be 뒤에 과거분사 spoken을 둔다. speak는 능동이다."
+            },
+            {
+              "id": "c2",
+              "textKo": "오늘날",
+              "grammar": "tense",
+              "hintKo": "오늘날의 사실 → 현재형 is",
+              "targets": [
+                [
+                  "is"
+                ]
+              ],
+              "failKo": "여러 나라에서 늘 쓰이는 사실이라 현재형이고, 주어 English가 하나라서 is를 쓴다."
+            }
+          ],
+          "traps": [
+            "are",
+            "speak",
+            "spoke"
+          ],
+          "explanation": "영어는 사람들이 사용하는 대상이라 수동태로 쓴다. 늘 그러한 사실이므로 현재형이고, 주어가 하나라서 is spoken이 된다. 언어를 ‘쓴다’는 말은 speak로 나타낸다."
+        },
+        {
+          "id": "E-CW-A-04-05",
+          "promptKo": "그 창문들은 어제 깨졌다.",
+          "correct": "The windows were broken yesterday.",
+          "chunks": [
+            {
+              "id": "c1",
+              "textKo": "깨졌다",
+              "grammar": "pass",
+              "hintKo": "창문이 깨진 쪽 → be + 과거분사 broken",
+              "targets": [
+                [
+                  "were",
+                  "broken"
+                ],
+                [
+                  "are",
+                  "broken"
+                ],
+                [
+                  "was",
+                  "broken"
+                ]
+              ],
+              "failKo": "창문은 깨진 쪽이라 be 뒤에 과거분사 broken을 둔다. broke는 과거형이라 수동태가 되지 않는다."
+            },
+            {
+              "id": "c2",
+              "textKo": "어제",
+              "grammar": "tense",
+              "hintKo": "어제의 일 → 과거형, 주어가 여럿이라 were",
+              "targets": [
+                [
+                  "were"
+                ]
+              ],
+              "failKo": "yesterday는 과거의 때이고, 주어 The windows가 여럿이라 were를 쓴다."
+            }
+          ],
+          "traps": [
+            "was",
+            "broke",
+            "break"
+          ],
+          "explanation": "창문들은 깨진 쪽이라 수동태 broken을 쓴다. 어제의 일이라 과거형이고, 주어가 여럿이므로 were broken이 된다."
+        },
+        {
+          "id": "E-CW-A-04-06",
+          "promptKo": "이 노래는 요즘 많은 사람들에 의해 불린다.",
+          "correct": "This song is sung by many people.",
+          "chunks": [
+            {
+              "id": "c1",
+              "textKo": "불린다",
+              "grammar": "pass",
+              "hintKo": "노래가 불리는 쪽 → be + 과거분사 sung",
+              "targets": [
+                [
+                  "is",
+                  "sung"
+                ],
+                [
+                  "was",
+                  "sung"
+                ]
+              ],
+              "failKo": "노래는 불리는 쪽이라 be 뒤에 과거분사 sung을 둔다. sang은 과거형이다."
+            },
+            {
+              "id": "c2",
+              "textKo": "요즘",
+              "grammar": "tense",
+              "hintKo": "요즘의 일 → 현재형 is",
+              "targets": [
+                [
+                  "is"
+                ]
+              ],
+              "failKo": "늘 많은 사람이 부르는 노래라 현재형이고, 주어가 하나라서 is를 쓴다."
+            }
+          ],
+          "traps": [
+            "are",
+            "sing",
+            "sang"
+          ],
+          "explanation": "노래는 사람들이 부르는 대상이라 수동태다. 늘 그러한 일이라 현재형 is sung이고, 부르는 사람들은 by many people로 뒤에 붙인다."
+        },
+        {
+          "id": "E-CW-A-04-07",
+          "promptKo": "그 케이크는 내일 만들어질 것이다.",
+          "correct": "The cake will be made tomorrow.",
+          "chunks": [
+            {
+              "id": "c1",
+              "textKo": "만들어질 것이다",
+              "grammar": "pass",
+              "hintKo": "케이크가 만들어지는 쪽 → be + 과거분사 made",
+              "targets": [
+                [
+                  "be",
+                  "made"
+                ]
+              ],
+              "failKo": "케이크는 만들어지는 쪽이라 be 뒤에 과거분사 made를 둔다."
+            },
+            {
+              "id": "c2",
+              "textKo": "내일",
+              "grammar": "tense",
+              "hintKo": "내일의 일 → will + be + 과거분사",
+              "targets": [
+                [
+                  "will"
+                ]
+              ],
+              "failKo": "tomorrow는 미래의 때라서 will be made로 쓴다."
+            }
+          ],
+          "traps": [
+            "make",
+            "is",
+            "was"
+          ],
+          "explanation": "케이크는 만들어지는 쪽이라 수동태 made를 쓴다. 내일의 일이므로 will을 앞에 두고, will 뒤에 원형 be와 made를 잇는다."
+        },
+        {
+          "id": "E-CW-A-04-08",
+          "promptKo": "그 그림은 지난주에 팔렸다.",
+          "correct": "The painting was sold last week.",
+          "chunks": [
+            {
+              "id": "c1",
+              "textKo": "팔렸다",
+              "grammar": "pass",
+              "hintKo": "그림이 팔린 쪽 → be + 과거분사 sold",
+              "targets": [
+                [
+                  "was",
+                  "sold"
+                ],
+                [
+                  "is",
+                  "sold"
+                ]
+              ],
+              "failKo": "그림은 팔린 쪽이라 be 뒤에 과거분사 sold를 둔다. sell은 능동이다."
+            },
+            {
+              "id": "c2",
+              "textKo": "지난주에",
+              "grammar": "tense",
+              "hintKo": "지난주의 일 → 과거형 was",
+              "targets": [
+                [
+                  "was"
+                ]
+              ],
+              "failKo": "last week는 과거의 때이고, 주어가 하나라서 was를 쓴다."
+            }
+          ],
+          "traps": [
+            "sell",
+            "were",
+            "is"
+          ],
+          "explanation": "그림은 누군가에게 팔린 쪽이라 수동태 sold를 쓴다. 지난주의 일이라 과거형이고, 주어가 하나라서 was sold가 된다."
+        },
+        {
+          "id": "E-CW-A-04-09",
+          "promptKo": "이 책들은 요즘 많은 학생들에 의해 읽힌다.",
+          "correct": "These books are read by many students.",
+          "chunks": [
+            {
+              "id": "c1",
+              "textKo": "읽힌다",
+              "grammar": "pass",
+              "hintKo": "책이 읽히는 쪽 → be + 과거분사 read",
+              "targets": [
+                [
+                  "are",
+                  "read"
+                ],
+                [
+                  "were",
+                  "read"
+                ],
+                [
+                  "is",
+                  "read"
+                ]
+              ],
+              "failKo": "책은 읽히는 쪽이라 be 뒤에 과거분사 read를 둔다."
+            },
+            {
+              "id": "c2",
+              "textKo": "요즘",
+              "grammar": "tense",
+              "hintKo": "요즘의 일 → 현재형, 주어가 여럿이라 are",
+              "targets": [
+                [
+                  "are"
+                ]
+              ],
+              "failKo": "늘 그러한 일이라 현재형이고, 주어 These books가 여럿이라 are를 쓴다."
+            }
+          ],
+          "traps": [
+            "is",
+            "reads",
+            "was"
+          ],
+          "explanation": "책들은 학생들이 읽는 대상이라 수동태다. 늘 그러한 일이라 현재형이고, 주어가 여럿이므로 are read가 된다. 읽는 사람들은 by many students로 붙인다."
+        }
+      ]
+    },
+    {
+      "id": "E-CW-A-05",
+      "number": 5,
+      "band": "combo2",
+      "titleKo": "현재완료 + 수동태",
+      "subtitleKo": "지금까지 이어진 결과를 받는 쪽에서 말하기",
+      "goalKo": "동작을 받는 쪽을 주어로 세우고, 그 결과가 지금까지 이어짐을 have/has been + 과거분사로 나타낸다.",
+      "grammarIds": [
+        "perf",
+        "pass"
+      ],
+      "prereqLevelIds": [
+        "E-GR-B-11B-P",
+        "E-GR-B-13-P"
+      ],
+      "items": [
+        {
+          "id": "E-CW-A-05-01",
+          "promptKo": "이 편지는 이미 보내졌다.",
+          "correct": "This letter has already been sent.",
+          "accepted": [
+            "The letter has already been sent."
+          ],
+          "chunks": [
+            {
+              "id": "c1",
+              "textKo": "보내졌다(이미)",
+              "grammar": "perf",
+              "hintKo": "이미 끝나 결과가 지금 남음 → has been",
+              "targets": [
+                [
+                  "has",
+                  "already",
+                  "been"
+                ],
+                [
+                  "have",
+                  "already",
+                  "been"
+                ]
+              ],
+              "failKo": "결과가 지금까지 이어지는 수동은 has been처럼 have/has 뒤에 been을 둔다. was sent는 과거의 한때로 읽힌다.",
+              "_old": [
+                [
+                  "has",
+                  "been"
+                ],
+                [
+                  "have",
+                  "been"
+                ]
+              ]
+            },
+            {
+              "id": "c2",
+              "textKo": "보내졌다",
+              "grammar": "pass",
+              "hintKo": "편지가 보내진 쪽 → been + 과거분사 sent",
+              "targets": [
+                [
+                  "been",
+                  "sent"
+                ]
+              ],
+              "failKo": "편지는 보내진 쪽이라 been 뒤에 과거분사 sent를 둔다. been send는 수동태가 되지 않는다."
+            }
+          ],
+          "traps": [
+            "was",
+            "send",
+            "have"
+          ],
+          "explanation": "편지는 보내진 쪽이고, 보내진 결과가 지금까지 남아 있다. 그래서 has been sent로 쓴다. 주어가 하나라서 has이고, already는 has와 been 사이에 둔다."
+        },
+        {
+          "id": "E-CW-A-05-02",
+          "promptKo": "그 문은 아직 열리지 않았다.",
+          "correct": "The door has not been opened yet.",
+          "accepted": [
+            "The door hasn't been opened yet."
+          ],
+          "chunks": [
+            {
+              "id": "c1",
+              "textKo": "열리지 않았다(아직)",
+              "grammar": "perf",
+              "hintKo": "지금까지 열리지 않은 상태 → has not been",
+              "targets": [
+                [
+                  "has",
+                  "not",
+                  "been"
+                ],
+                [
+                  "hasn't",
+                  "been"
+                ]
+              ],
+              "failKo": "지금까지 열리지 않은 상태는 has not been으로 쓴다. was not opened는 과거의 한때를 말한다.",
+              "_old": [
+                [
+                  "has",
+                  "not",
+                  "been"
+                ],
+                [
+                  "hasn't",
+                  "been"
+                ]
+              ]
+            },
+            {
+              "id": "c2",
+              "textKo": "열리지 않았다",
+              "grammar": "pass",
+              "hintKo": "문이 열리는 쪽 → been + 과거분사 opened",
+              "targets": [
+                [
+                  "been",
+                  "opened"
+                ]
+              ],
+              "failKo": "문은 열리는 쪽이라 been 뒤에 과거분사 opened를 둔다."
+            }
+          ],
+          "traps": [
+            "was",
+            "open",
+            "have"
+          ],
+          "explanation": "문이 아직 열리지 않은 상태가 지금까지 이어진다. 문은 열리는 쪽이라 수동이고, 결과가 지금까지 이어지므로 has not been opened다. ‘아직’은 끝의 yet이다."
+        },
+        {
+          "id": "E-CW-A-05-03",
+          "promptKo": "그 다리들은 최근에 고쳐졌다.",
+          "correct": "The bridges have recently been repaired.",
+          "accepted": [
+            "The bridges have recently been fixed."
+          ],
+          "chunks": [
+            {
+              "id": "c1",
+              "textKo": "고쳐졌다(최근에)",
+              "grammar": "perf",
+              "hintKo": "최근에 끝나 결과가 지금 남음 → have been",
+              "targets": [
+                [
+                  "have",
+                  "recently",
+                  "been"
+                ],
+                [
+                  "has",
+                  "recently",
+                  "been"
+                ]
+              ],
+              "failKo": "최근에 고친 결과가 지금 남아 있으니 have been이다. 주어가 여럿이라 has가 아니라 have를 쓴다.",
+              "_old": [
+                [
+                  "have",
+                  "been"
+                ],
+                [
+                  "has",
+                  "been"
+                ]
+              ]
+            },
+            {
+              "id": "c2",
+              "textKo": "고쳐졌다",
+              "grammar": "pass",
+              "hintKo": "다리가 고쳐진 쪽 → been + 과거분사 repaired",
+              "targets": [
+                [
+                  "been",
+                  "repaired"
+                ],
+                [
+                  "been",
+                  "fixed"
+                ]
+              ],
+              "failKo": "다리는 고쳐진 쪽이라 been 뒤에 과거분사 repaired를 둔다."
+            }
+          ],
+          "traps": [
+            "has",
+            "were",
+            "repair"
+          ],
+          "explanation": "다리들은 고쳐진 쪽이고, 고친 결과가 지금도 남아 있다. 주어가 여럿이라 have been repaired이고, recently는 have와 been 사이에 둔다."
+        },
+        {
+          "id": "E-CW-A-05-04",
+          "promptKo": "이 방들은 이미 청소되었다.",
+          "correct": "These rooms have already been cleaned.",
+          "chunks": [
+            {
+              "id": "c1",
+              "textKo": "청소되었다(이미)",
+              "grammar": "perf",
+              "hintKo": "이미 끝나 결과가 지금 남음 → have been",
+              "targets": [
+                [
+                  "have",
+                  "already",
+                  "been"
+                ],
+                [
+                  "has",
+                  "already",
+                  "been"
+                ]
+              ],
+              "failKo": "청소된 결과가 지금 남아 있으니 have been이다. 주어가 여럿이라 have를 쓴다.",
+              "_old": [
+                [
+                  "have",
+                  "been"
+                ],
+                [
+                  "has",
+                  "been"
+                ]
+              ]
+            },
+            {
+              "id": "c2",
+              "textKo": "청소되었다",
+              "grammar": "pass",
+              "hintKo": "방이 청소된 쪽 → been + 과거분사 cleaned",
+              "targets": [
+                [
+                  "been",
+                  "cleaned"
+                ]
+              ],
+              "failKo": "방은 청소된 쪽이라 been 뒤에 과거분사 cleaned를 둔다."
+            }
+          ],
+          "traps": [
+            "has",
+            "were",
+            "clean"
+          ],
+          "explanation": "방들은 청소된 쪽이고, 깨끗해진 결과가 지금 남아 있다. 주어가 여럿이라 have already been cleaned로 쓴다."
+        },
+        {
+          "id": "E-CW-A-05-05",
+          "promptKo": "그 책은 아직 반납되지 않았다.",
+          "correct": "The book has not been returned yet.",
+          "accepted": [
+            "The book hasn't been returned yet."
+          ],
+          "chunks": [
+            {
+              "id": "c1",
+              "textKo": "반납되지 않았다(아직)",
+              "grammar": "perf",
+              "hintKo": "지금까지 반납되지 않은 상태 → has not been",
+              "targets": [
+                [
+                  "has",
+                  "not",
+                  "been"
+                ],
+                [
+                  "hasn't",
+                  "been"
+                ]
+              ],
+              "failKo": "지금까지 반납되지 않은 상태는 has not been이다. 주어가 하나라서 have가 아니라 has를 쓴다.",
+              "_old": [
+                [
+                  "has",
+                  "not",
+                  "been"
+                ],
+                [
+                  "hasn't",
+                  "been"
+                ]
+              ]
+            },
+            {
+              "id": "c2",
+              "textKo": "반납되지 않았다",
+              "grammar": "pass",
+              "hintKo": "책이 반납되는 쪽 → been + 과거분사 returned",
+              "targets": [
+                [
+                  "been",
+                  "returned"
+                ]
+              ],
+              "failKo": "책은 반납되는 쪽이라 been 뒤에 과거분사 returned를 둔다."
+            }
+          ],
+          "traps": [
+            "have",
+            "was",
+            "return"
+          ],
+          "explanation": "책이 아직 반납되지 않은 상태가 지금까지 이어진다. 책은 반납되는 쪽이라 수동이고, has not been returned yet으로 쓴다."
+        },
+        {
+          "id": "E-CW-A-05-06",
+          "promptKo": "그 그림은 방금 팔렸다.",
+          "correct": "The painting has just been sold.",
+          "chunks": [
+            {
+              "id": "c1",
+              "textKo": "팔렸다(방금)",
+              "grammar": "perf",
+              "hintKo": "방금 끝나 결과가 지금 남음 → has been",
+              "targets": [
+                [
+                  "has",
+                  "just",
+                  "been"
+                ],
+                [
+                  "have",
+                  "just",
+                  "been"
+                ]
+              ],
+              "failKo": "방금 팔린 결과가 지금 남아 있으니 has been이다. was sold는 과거의 한때로 읽힌다.",
+              "_old": [
+                [
+                  "has",
+                  "been"
+                ],
+                [
+                  "have",
+                  "been"
+                ]
+              ]
+            },
+            {
+              "id": "c2",
+              "textKo": "팔렸다",
+              "grammar": "pass",
+              "hintKo": "그림이 팔린 쪽 → been + 과거분사 sold",
+              "targets": [
+                [
+                  "been",
+                  "sold"
+                ]
+              ],
+              "failKo": "그림은 팔린 쪽이라 been 뒤에 과거분사 sold를 둔다."
+            }
+          ],
+          "traps": [
+            "was",
+            "have",
+            "sell"
+          ],
+          "explanation": "그림은 팔린 쪽이고, 팔린 결과가 지금 남아 있다. 그래서 has just been sold로 쓴다. just는 has와 been 사이에 둔다."
+        },
+        {
+          "id": "E-CW-A-05-07",
+          "promptKo": "이 컴퓨터들은 이미 고쳐졌다.",
+          "correct": "These computers have already been fixed.",
+          "accepted": [
+            "These computers have already been repaired."
+          ],
+          "chunks": [
+            {
+              "id": "c1",
+              "textKo": "고쳐졌다(이미)",
+              "grammar": "perf",
+              "hintKo": "이미 끝나 결과가 지금 남음 → have been",
+              "targets": [
+                [
+                  "have",
+                  "already",
+                  "been"
+                ],
+                [
+                  "has",
+                  "already",
+                  "been"
+                ]
+              ],
+              "failKo": "고친 결과가 지금 남아 있으니 have been이다. 주어가 여럿이라 have를 쓴다.",
+              "_old": [
+                [
+                  "have",
+                  "been"
+                ],
+                [
+                  "has",
+                  "been"
+                ]
+              ]
+            },
+            {
+              "id": "c2",
+              "textKo": "고쳐졌다",
+              "grammar": "pass",
+              "hintKo": "컴퓨터가 고쳐진 쪽 → been + 과거분사 fixed",
+              "targets": [
+                [
+                  "been",
+                  "fixed"
+                ],
+                [
+                  "been",
+                  "repaired"
+                ]
+              ],
+              "failKo": "컴퓨터는 고쳐진 쪽이라 been 뒤에 과거분사 fixed를 둔다."
+            }
+          ],
+          "traps": [
+            "has",
+            "were",
+            "fix"
+          ],
+          "explanation": "컴퓨터들은 고쳐진 쪽이고, 고쳐진 결과가 지금 남아 있다. 주어가 여럿이라 have already been fixed로 쓴다."
+        },
+        {
+          "id": "E-CW-A-05-08",
+          "promptKo": "그 창문은 아직 닫히지 않았다.",
+          "correct": "The window has not been closed yet.",
+          "accepted": [
+            "The window hasn't been closed yet."
+          ],
+          "chunks": [
+            {
+              "id": "c1",
+              "textKo": "닫히지 않았다(아직)",
+              "grammar": "perf",
+              "hintKo": "지금까지 닫히지 않은 상태 → has not been",
+              "targets": [
+                [
+                  "has",
+                  "not",
+                  "been"
+                ],
+                [
+                  "hasn't",
+                  "been"
+                ]
+              ],
+              "failKo": "지금까지 닫히지 않은 상태는 has not been이다.",
+              "_old": [
+                [
+                  "has",
+                  "not",
+                  "been"
+                ],
+                [
+                  "hasn't",
+                  "been"
+                ]
+              ]
+            },
+            {
+              "id": "c2",
+              "textKo": "닫히지 않았다",
+              "grammar": "pass",
+              "hintKo": "창문이 닫히는 쪽 → been + 과거분사 closed",
+              "targets": [
+                [
+                  "been",
+                  "closed"
+                ]
+              ],
+              "failKo": "창문은 닫히는 쪽이라 been 뒤에 과거분사 closed를 둔다."
+            }
+          ],
+          "traps": [
+            "was",
+            "have",
+            "close"
+          ],
+          "explanation": "창문이 아직 닫히지 않은 상태가 지금까지 이어진다. 창문은 닫히는 쪽이라 수동이고, has not been closed yet으로 쓴다."
+        },
+        {
+          "id": "E-CW-A-05-09",
+          "promptKo": "그 편지들은 벌써 배달되었다.",
+          "correct": "The letters have already been delivered.",
+          "chunks": [
+            {
+              "id": "c1",
+              "textKo": "배달되었다(벌써)",
+              "grammar": "perf",
+              "hintKo": "벌써 끝나 결과가 지금 남음 → have been",
+              "targets": [
+                [
+                  "have",
+                  "already",
+                  "been"
+                ],
+                [
+                  "has",
+                  "already",
+                  "been"
+                ]
+              ],
+              "failKo": "배달된 결과가 지금 남아 있으니 have been이다. 주어가 여럿이라 have를 쓴다.",
+              "_old": [
+                [
+                  "have",
+                  "been"
+                ],
+                [
+                  "has",
+                  "been"
+                ]
+              ]
+            },
+            {
+              "id": "c2",
+              "textKo": "배달되었다",
+              "grammar": "pass",
+              "hintKo": "편지가 배달된 쪽 → been + 과거분사 delivered",
+              "targets": [
+                [
+                  "been",
+                  "delivered"
+                ]
+              ],
+              "failKo": "편지는 배달된 쪽이라 been 뒤에 과거분사 delivered를 둔다."
+            }
+          ],
+          "traps": [
+            "has",
+            "were",
+            "deliver"
+          ],
+          "explanation": "편지들은 배달된 쪽이고, 배달된 결과가 지금 남아 있다. 주어가 여럿이라 have already been delivered로 쓴다."
         }
       ]
     }

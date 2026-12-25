@@ -19,6 +19,10 @@ class StagedReadingField {
     id: 'social_science',
     labelKo: '사회과학',
   );
+  static const technology = StagedReadingField(
+    id: 'technology',
+    labelKo: '기술',
+  );
 
   static const List<StagedReadingField> all = [
     philosophy,
@@ -26,6 +30,7 @@ class StagedReadingField {
     people,
     arts,
     socialScience,
+    technology,
   ];
 
   static StagedReadingField? byId(String id) {

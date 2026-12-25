@@ -10,6 +10,7 @@ library;
 import 'dart:math';
 
 import 'package:morpheusmath/features/math_training/elementary/data/elem_two_pass_guides.g.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/high1_polynomial_multivar_gap.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/elem_upper_kit.dart'
     show manuscriptTree, stage;
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_course.dart';
@@ -306,6 +307,7 @@ final unitH1Polynomial = ElemUnit(
         stage(_t5, 'compute3', _compute, '복이차식', 60, 'H1-POLY-05-C', _bank(_fac3, 'FAC-3')),
         stage(_t5, 'compute4', _compute, '인수정리로 고차식', 70, 'H1-POLY-05-D', _bank(_fac4, 'FAC-4')),
         stage(_t5, 'compute5', _compute, '세 문자의 세제곱 공식', 50, 'H1-POLY-05-E', _bank(_fac5, 'FAC-5')),
+        if (high1MultivarStage() case final stage?) stage,
       ],
     ),
   ],

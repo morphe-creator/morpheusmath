@@ -29,16 +29,23 @@ class AdMobService {
     try {
       // 비공개테스트: 실유닛을 쓰더라도 테스트 기기로 등록해
       // 무효 클릭·계정 제한을 피한다.
-      if (AdConfig.testDeviceIds.isNotEmpty) {
-        await MobileAds.instance.updateRequestConfiguration(
-          RequestConfiguration(
-            testDeviceIds: AdConfig.testDeviceIds,
-          ),
-        );
-        debugPrint(
-          'AdMob: testDeviceIds=${AdConfig.testDeviceIds.length} registered',
-        );
-      } else if (!AdConfig.preferTestAds) {
+      //
+      // 전연령(아동 포함) 대응: 모든 사용자를 아동 기준으로 처리한다.
+      // 테스트 기기 목록이 비어 있어도 아동 기준·G 등급 설정은 항상 넣는다.
+      // (지원 중단된 tagForChildDirectedTreatment / tagForUnderAgeOfConsent 는 쓰지 않음)
+      await MobileAds.instance.updateRequestConfiguration(
+        RequestConfiguration(
+          testDeviceIds: AdConfig.testDeviceIds,
+          ageRestrictedTreatment: AdConfig.ageRestrictedTreatment,
+          maxAdContentRating: AdConfig.maxAdContentRating,
+        ),
+      );
+      debugPrint(
+        'AdMob: child-safe request config applied '
+        '(ageRestrictedTreatment=child, maxAdContentRating=G) · '
+        'testDeviceIds=${AdConfig.testDeviceIds.length} registered',
+      );
+      if (AdConfig.testDeviceIds.isEmpty && !AdConfig.preferTestAds) {
         debugPrint(
           'AdMob WARNING: 실유닛 빌드인데 testDeviceIds 가 비어 있습니다. '
           'Logcat에서 setTestDeviceIds("…") 값을 AdConfig.testDeviceIds 에 넣으세요.',
@@ -65,7 +72,7 @@ class AdMobService {
       final completer = Completer<void>();
       await RewardedAd.load(
         adUnitId: AdConfig.rewardedUnitId,
-        request: const AdRequest(),
+        request: AdConfig.adRequest,
         rewardedAdLoadCallback: RewardedAdLoadCallback(
           onAdLoaded: (ad) {
             _rewardedAd = ad;

@@ -1735,7 +1735,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get shopBetaPaymentNotice => '星星套餐使用商店应用内购买。免费测试请使用下方独立区块。';
 
   @override
-  String get shopAdmobNotice => '观看广告奖励由 AdMob 激励广告提供。（当前使用测试广告 ID）';
+  String get shopAdmobNotice => '观看广告奖励由 AdMob 激励广告提供。所有用户看到的都是非个性化广告。';
 
   @override
   String get shopAdSimulatedNotice => '此设备无法使用 AdMob，将通过开发模拟发放星星。';

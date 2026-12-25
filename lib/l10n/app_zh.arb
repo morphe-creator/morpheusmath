@@ -1176,7 +1176,7 @@
   },
   "shopFutureUseHint": "星星将用于英语语篇分析等高级功能。",
   "shopBetaPaymentNotice": "星星套餐使用商店应用内购买。免费测试请使用下方独立区块。",
-  "shopAdmobNotice": "观看广告奖励由 AdMob 激励广告提供。（当前使用测试广告 ID）",
+  "shopAdmobNotice": "观看广告奖励由 AdMob 激励广告提供。所有用户看到的都是非个性化广告。",
   "shopAdSimulatedNotice": "此设备无法使用 AdMob，将通过开发模拟发放星星。",
   "shopAdLoading": "正在加载广告…",
   "shopAdLoadFailed": "无法加载广告，请检查网络后重试。",

@@ -6,6 +6,7 @@ import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:morpheusmath/core/constants/storage_keys.dart';
+import 'package:morpheusmath/core/services/settings_repository.dart';
 import 'package:morpheusmath/core/learning_pass/learning_pass.dart';
 import 'package:morpheusmath/features/science/physics1_preview/physics22_classroom.dart';
 import 'package:morpheusmath/templates/practice_txt/practice_txt.dart';
@@ -18,7 +19,9 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   setUp(() async {
     SharedPreferences.setMockInitialValues({
-      StorageKeys.directContentUnlocksV1: [LearningPassIds.full('science_live.bg22')],
+      StorageKeys.directContentUnlocksV1: [
+        LearningPassIds.full('science_live.bg22'),
+      ],
     });
     await SharedPreferences.getInstance();
   });
@@ -44,10 +47,15 @@ void main() {
           expect(prompt.choices, contains(prompt.answer));
           expect(prompt.reactions.keys.toSet(), prompt.choices.toSet());
         }
-        expect([
-          for (final stage in PracticeStage.values)
-            unit.items(stage, round: 0).length,
-        ], n <= 4 ? [10, 3, 3, 3] : [10, 2, 2, 2]);
+        expect(
+          [
+            for (final stage in PracticeStage.values)
+              unit.items(stage, round: 0).length,
+          ],
+          [2, 3].contains(n)
+              ? [10, 5, 4, 4]
+              : (n <= 4 ? [10, 3, 3, 3] : [10, 2, 2, 2]),
+        );
         final ox = unit.items(PracticeStage.ox, round: 0);
         expect(ox.where((item) => item.isTrue), hasLength(5));
         if (n <= 4) {
@@ -74,7 +82,12 @@ void main() {
     await t.binding.setSurfaceSize(const Size(1280, 820));
     addTearDown(() => t.binding.setSurfaceSize(null));
     await t.pumpWidget(
-      const ProviderScope(
+      ProviderScope(
+        overrides: [
+          sharedPreferencesProvider.overrideWithValue(
+            await SharedPreferences.getInstance(),
+          ),
+        ],
         child: MaterialApp(
           home: SubjectLabEntryScreen(kind: SubjectLabKind.science),
         ),

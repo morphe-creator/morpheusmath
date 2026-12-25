@@ -30,7 +30,7 @@ Future<(SailController, _Clock)> _make({bool conflicts = true, int orbs = 10}) a
     notifier: SailInAppNotifier(),
     isDeveloper: true,
     clock: () => clock.now,
-    initial: SailEngine.newState(seed: kSeed, nowMs: kT0, conflicts: conflicts),
+    initial: SailEngine.newState(seed: kSeed, nowMs: kT0, conflicts: conflicts, unlockedLevel: 4),
     autoTick: false,
     wallet: SailLocalWallet(starter: orbs),
     items: SailLocalItems(),

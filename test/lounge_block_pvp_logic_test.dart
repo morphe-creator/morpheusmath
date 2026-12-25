@@ -100,6 +100,95 @@ void main() {
       expect(PvpRules.trapTiles(5), [_st, _st, LoungeBlockCell.steel, _st, _st]);
     });
 
+    test('clear-size trap thresholds and attack cap', () {
+      expect(
+        [for (var n = 4; n <= 12; n++) PvpRules.crackedTrapsForClear(n)],
+        [0, 0, 1, 1, 2, 2, 3, 3, 4],
+      );
+      expect(PvpRules.attackWithClearBonus(13, 4), 14);
+    });
+
+    test('large clears add only cracked steel, accumulate, then reset', () {
+      final g = emptyBoard();
+      for (final x in [0, 1, 2, 4, 5]) {
+        g[7][x] = 1;
+      }
+      for (final x in [0, 1, 2, 4, 5, 6]) {
+        g[3][x] = 2;
+      }
+      g[2][3] = 2;
+      final b = LoungePvpBoard.fromState(
+        colorCount: 3,
+        board: g,
+        hand: [one(1), one(2), one(3)],
+      );
+      final first = b.place(0, 3, 7)!;
+      expect(first.steps.single.cleared.length, 6);
+      expect(b.chainAttack, 1);
+      expect(first.outgoing, isEmpty);
+      b.hand[0] = one(2);
+      final second = b.place(0, 3, 3)!;
+      expect(second.steps.single.cleared.length, 8);
+      expect(b.chainAttack, 4); // 2-combo base 1, bonus 1+2.
+      final end = breakCombo(b);
+      expect(end.outgoing, [_st, ...List.filled(3, LoungeBlockCell.crackedSteel)]);
+      expect(end.attack, 4);
+      expect(b.chainAttack, 0);
+      expect(b.trapsSent, 4);
+      expect(breakCombo(b, x: 5).outgoing, isEmpty);
+    });
+
+    test('bonus-only attack cancels one incoming trap and sends the rest', () {
+      final g = emptyBoard();
+      for (final x in [0, 1, 2, 4, 5, 6]) {
+        g[7][x] = 1;
+      }
+      g[6][3] = 1;
+      final b = LoungePvpBoard.fromState(
+        colorCount: 3,
+        board: g,
+        hand: [one(1), one(2), one(3)],
+      );
+      b.receive(PvpIncomingTrap(packetId: 'incoming', tiles: [_st]));
+      final clear = b.place(0, 3, 7)!;
+      expect(clear.steps.single.cleared.length, 8);
+      expect(b.combo, 1);
+      expect(b.chainAttack, 2);
+      final end = breakCombo(b);
+      expect(end.attack, 2);
+      expect(end.offset, 1);
+      expect(end.outgoing, [LoungeBlockCell.crackedSteel]);
+      expect(end.dropped, isEmpty);
+      final receiver = LoungePvpBoard.fromState(
+        colorCount: 3,
+        board: emptyBoard(),
+        hand: [one(1), one(2), one(3)],
+      );
+      receiver.receive(PvpIncomingTrap(packetId: 'bonus', tiles: end.outgoing));
+      final drop = receiver.place(0, 0, 0)!;
+      expect(drop.droppedCodes, [LoungeBlockCell.crackedSteel]);
+      final p = drop.dropped.single;
+      expect(receiver.cellAt(p.x, p.y), LoungeBlockCell.crackedSteel);
+      expect(LoungeBlockCell.durability(receiver.cellAt(p.x, p.y)), 1);
+    });
+
+    test('two five-cell clears do not produce any size bonus', () {
+      final g = emptyBoard();
+      for (final x in [0, 1, 3, 4]) {
+        g[7][x] = 1;
+        g[6][x] = 2;
+      }
+      final b = LoungePvpBoard.fromState(
+        colorCount: 3,
+        board: g,
+        hand: [one(1), one(2), one(3)],
+      );
+      b.place(0, 2, 7);
+      b.hand[0] = one(2);
+      b.place(0, 2, 6);
+      expect(breakCombo(b).outgoing, [_st]);
+    });
+
     test('콤보가 이어지는 동안은 게이지만 쌓이고, 끊기는 순간에만 함정이 나간다', () {
       final b = comboBoard();
       b.hand[0] = one(1);
@@ -228,7 +317,7 @@ void main() {
       final s = PvpPlayerStats.resolve(PvpMatchMode.ranked, mine);
       expect(s.attackRate, closeTo(1.30, 1e-9));
       expect(s.scoreComboBoost, closeTo(2.25, 1e-9));
-      expect(s.lanternChance, closeTo(0.07, 1e-9));
+      expect(s.lanternChance, closeTo(0.06, 1e-9));
       expect(s.shuffles, 3);
       expect(s.dropCap, 4);
       expect(s.attackFor(4), 5); // 4 × 1.3 = 5.2 → 5
@@ -243,9 +332,29 @@ void main() {
         expect(x.toMap(), a.toMap());
       }
       expect(a.label, '표준 스펙');
+      expect(a.lanternChance, closeTo(0.06, 1e-9));
       expect(a.attackRate, closeTo(1.12, 1e-9));
       expect(a.shuffles, 3);
       expect(a.dropCap, 5);
+    });
+
+    test('lantern progression is shared and capped at 15%', () {
+      const expected = [0.04, 0.06, 0.08, 0.10, 0.12, 0.15];
+      for (var level = 0; level <= 5; level++) {
+        final upgrades = LoungeBlockUpgradeLevels({
+          LoungeBlockUpgrade.lantern: level,
+        });
+        final chance = expected[level];
+        expect(upgrades.toBoosts().lanternChance, closeTo(chance, 1e-9));
+        expect(PvpPlayerStats.resolve(PvpMatchMode.ranked, upgrades).lanternChance,
+            closeTo(chance, 1e-9));
+        expect(PvpPlayerStats.resolve(PvpMatchMode.friendly, upgrades).lanternChance,
+            closeTo(0.06, 1e-9));
+        expect(PvpPlayerStats.resolve(PvpMatchMode.practiceAi, upgrades).lanternChance,
+            closeTo(0.06, 1e-9));
+        expect(LoungeBlockUpgrade.lantern.effectLabel(level),
+            '등불 ${(chance * 100).round()}%');
+      }
     });
 
     test('일반전 강화 차이는 같은 콤보의 공격량 차이로 이어진다', () {

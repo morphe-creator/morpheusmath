@@ -105,6 +105,8 @@ class EntranceExamController extends Notifier<EntranceExamState> {
     EntranceSubject subject, {
     required Future<bool> Function() spend,
     required Future<void> Function() refund,
+    int? seed,
+    List<Map<String, Object?>> sessionItems = const [],
   }) async {
     final status = state.statusOf(subject);
     if (_restarting ||
@@ -125,7 +127,13 @@ class EntranceExamController extends Notifier<EntranceExamState> {
         await refund();
         return EntranceRestartResult.unavailable;
       }
-      final next = state.withProgress(subject, nextIndex: 0);
+      final next = state.withProgress(
+        subject,
+        nextIndex: 0,
+        seed: seed,
+        sessionItems: sessionItems,
+        answers: List<String?>.filled(sessionItems.length, null),
+      );
       await repository.save(next);
       state = next;
       return EntranceRestartResult.started;
@@ -154,6 +162,8 @@ class EntranceExamController extends Notifier<EntranceExamState> {
     EntranceSubject subject, {
     required Future<bool> Function() spend,
     required Future<void> Function() refund,
+    int? seed,
+    List<Map<String, Object?>> sessionItems = const [],
   }) async {
     final previousStatus = state.statusOf(subject);
     if (_restarting ||

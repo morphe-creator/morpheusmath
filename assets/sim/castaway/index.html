@@ -282,6 +282,8 @@ body.note-open #story-panel{visibility:hidden}
  #forest-jump span{display:block;font-size:21px;margin-bottom:1px}#forest-jump small{font-size:9px;color:#efe1ad}
  #forest-jump:active{background:#76674a}#forest-jump:disabled{opacity:.53} body.touch #forest-jump small{display:none}
  .story-lock #forest-jump,body.note-open #forest-jump{display:none!important}
+/* 확대 초상화 대화(story-lock) 중에는 월드 캐릭터 말풍선·표식을 함께 보여 주지 않는다. */
+.story-lock #story-call,.story-lock #story-world-mark,.story-lock #route-sign,.story-lock #ruin-mark,.story-lock .ecology-mark,.story-lock .boar-mark,body.note-open #story-call,body.note-open #story-world-mark{display:none!important}
  #forest-ledge-mark{position:absolute;z-index:5;transform:translate(-50%,-109%);color:#fff6d6;background:#283e34f2;border:1px solid #d7c487;border-radius:9px;padding:5px 9px;font-size:11px;line-height:1.14;text-align:center;font-weight:820;white-space:nowrap;pointer-events:none}
  #forest-ledge-mark:after{content:'';position:absolute;left:calc(50% - 4px);bottom:-4px;width:7px;height:7px;border-right:1px solid #d7c487;border-bottom:1px solid #d7c487;background:#283e34;transform:rotate(45deg)}
  #forest-ledge-mark[data-up=true]{border-color:#bcdfb2;color:#e5ffe1}

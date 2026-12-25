@@ -18,7 +18,7 @@ void main() {
 
   test('자석 편은 그림자 뒤이고 이야기 3개·설명 2개로 구성', () {
     expect(StagedReadingCatalog.previousOf(unit)?.id, 'SR-science-S1-02');
-    expect(StagedReadingCatalog.stagesFor('science'), [1, 2, 3, 4]);
+    expect(StagedReadingCatalog.stagesFor('science'), [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]);
     expect(unit.questions.map((q) => q.answerIndex), [1, 2, 0, 3, 0]);
     expect(unit.questions.map((q) => q.passageRef), [
       'story',

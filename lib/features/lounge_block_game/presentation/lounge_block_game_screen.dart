@@ -15,7 +15,6 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-import 'package:morpheusmath/core/services/quiz_sound_service.dart';
 import 'package:morpheusmath/core/services/settings_repository.dart';
 import 'package:morpheusmath/features/horong_orb/data/horong_orb_wallet.dart';
 import 'package:morpheusmath/features/lounge_block_game/data/lounge_block_free_plays.dart';
@@ -23,6 +22,7 @@ import 'package:morpheusmath/features/lounge_block_game/data/lounge_block_rankin
 import 'package:morpheusmath/features/lounge_block_game/domain/lounge_block_drag.dart';
 import 'package:morpheusmath/features/lounge_block_game/domain/lounge_block_engine.dart';
 import 'package:morpheusmath/features/lounge_block_game/domain/lounge_block_skills.dart';
+import 'package:morpheusmath/features/lounge_block_game/presentation/lounge_block_bgm_scope.dart';
 import 'package:morpheusmath/features/lounge_block_game/presentation/lounge_block_effects.dart';
 import 'package:morpheusmath/features/lounge_block_game/presentation/lounge_block_sound.dart';
 import 'package:morpheusmath/features/lounge_block_game/presentation/lounge_block_widgets.dart';
@@ -273,9 +273,6 @@ class _LoungeBlockGameScreenState extends ConsumerState<LoungeBlockGameScreen>
       _bestAtStart = ref.read(loungeBlockRankingRepositoryProvider).myBestScore;
     }
     if (_engine.gameOver) _onGameOver();
-    Future.microtask(() {
-      if (mounted) _syncLoungeBgm();
-    });
   }
 
   @override
@@ -283,37 +280,7 @@ class _LoungeBlockGameScreenState extends ConsumerState<LoungeBlockGameScreen>
     _speedTimer?.cancel();
     _staticBonus?.cancel();
     _celebration.dispose();
-    _restoreAppBgm();
     super.dispose();
-  }
-
-  /// 게임 전용 배경음을 설정(켜기/끄기·볼륨)에 맞춰 루프한다.
-  void _syncLoungeBgm() {
-    try {
-      final sound = ref.read(quizSoundServiceProvider);
-      unawaited(
-        sound.setBackgroundVolume(ref.read(backgroundMusicVolumeProvider)),
-      );
-      if (ref.read(backgroundMusicEnabledProvider)) {
-        unawaited(sound.startBackground(asset: LoungeBlockBgm.asset));
-      } else {
-        unawaited(sound.stopBackground());
-      }
-    } catch (e) {
-      debugPrint('LoungeBlockGameScreen._syncLoungeBgm skipped: $e');
-    }
-  }
-
-  /// 화면을 떠나면 앱 기본 배경음으로 되돌린다.
-  void _restoreAppBgm() {
-    try {
-      final sound = ref.read(quizSoundServiceProvider);
-      if (ref.read(backgroundMusicEnabledProvider)) {
-        unawaited(sound.startBackground());
-      } else {
-        unawaited(sound.stopBackground());
-      }
-    } catch (_) {}
   }
 
   LoungeBlockPlayer get _player => loungeBlockPlayerFrom(
@@ -923,68 +890,64 @@ class _LoungeBlockGameScreenState extends ConsumerState<LoungeBlockGameScreen>
 
   @override
   Widget build(BuildContext context) {
-    ref.listen<bool>(backgroundMusicEnabledProvider, (prev, next) {
-      _syncLoungeBgm();
-    });
-    ref.listen<double>(backgroundMusicVolumeProvider, (prev, next) {
-      unawaited(ref.read(quizSoundServiceProvider).setBackgroundVolume(next));
-    });
     final best = math.max(_bestAtStart, _engine.score);
     final pb = _playback;
-    return PopScope(
-      canPop: _engine.gameOver,
-      onPopInvokedWithResult: (didPop, _) {
-        if (!didPop) unawaited(_quit());
-      },
-      child: Scaffold(
-        backgroundColor: LoungeBlockPalette.bg,
-        body: SafeArea(
-          child: Stack(
-            key: _stackKey,
-            children: [
-              Padding(
-                padding: const EdgeInsets.all(10),
-                child: LayoutBuilder(
-                  builder: (context, c) {
-                    final boardSide = math.min(c.maxHeight, c.maxWidth * 0.55);
-                    return Row(
-                      key: const ValueKey('lounge-game-landscape'),
-                      crossAxisAlignment: CrossAxisAlignment.center,
-                      children: [
-                        LoungeShake(
-                          token: _shakeToken,
-                          intensity: _shakeIntensity,
-                          delay: _shakeDelay,
-                          child: SizedBox.square(
-                            dimension: boardSide,
-                            child: _buildBoard(boardSide),
+    return LoungeBlockBgmScope(
+      child: PopScope(
+        canPop: _engine.gameOver,
+        onPopInvokedWithResult: (didPop, _) {
+          if (!didPop) unawaited(_quit());
+        },
+        child: Scaffold(
+          backgroundColor: LoungeBlockPalette.bg,
+          body: SafeArea(
+            child: Stack(
+              key: _stackKey,
+              children: [
+                Padding(
+                  padding: const EdgeInsets.all(10),
+                  child: LayoutBuilder(
+                    builder: (context, c) {
+                      final boardSide = math.min(c.maxHeight, c.maxWidth * 0.55);
+                      return Row(
+                        key: const ValueKey('lounge-game-landscape'),
+                        crossAxisAlignment: CrossAxisAlignment.center,
+                        children: [
+                          LoungeShake(
+                            token: _shakeToken,
+                            intensity: _shakeIntensity,
+                            delay: _shakeDelay,
+                            child: SizedBox.square(
+                              dimension: boardSide,
+                              child: _buildBoard(boardSide),
+                            ),
                           ),
-                        ),
-                        const SizedBox(width: 12),
-                        Expanded(
-                          child: _buildPanel(
-                            boardSide / LoungeBlockRules.boardSize,
+                          const SizedBox(width: 12),
+                          Expanded(
+                            child: _buildPanel(
+                              boardSide / LoungeBlockRules.boardSize,
+                            ),
                           ),
-                        ),
-                      ],
-                    );
-                  },
-                ),
-              ),
-              if (pb != null)
-                Positioned.fill(
-                  child: LoungeSkillEffectLayer(
-                    key: ValueKey('skill-fx-${pb.id}'),
-                    playback: pb,
-                    onImpact: _applySkillImpact,
-                    onFinished: _finishSkill,
+                        ],
+                      );
+                    },
                   ),
                 ),
-              if (_engine.gameOver && (_speedTimedOut || pb == null))
-                Positioned.fill(child: _buildResult(best)),
-              if (_bestAnnounceToken > 0) _bestScoreBurst(),
-              if (_bonus > 0) _cleanCelebration(),
-            ],
+                if (pb != null)
+                  Positioned.fill(
+                    child: LoungeSkillEffectLayer(
+                      key: ValueKey('skill-fx-${pb.id}'),
+                      playback: pb,
+                      onImpact: _applySkillImpact,
+                      onFinished: _finishSkill,
+                    ),
+                  ),
+                if (_engine.gameOver && (_speedTimedOut || pb == null))
+                  Positioned.fill(child: _buildResult(best)),
+                if (_bestAnnounceToken > 0) _bestScoreBurst(),
+                if (_bonus > 0) _cleanCelebration(),
+              ],
+            ),
           ),
         ),
       ),

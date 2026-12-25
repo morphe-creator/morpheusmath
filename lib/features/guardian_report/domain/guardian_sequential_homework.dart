@@ -1,4 +1,6 @@
 import 'package:morpheusmath/features/math_diagnostic/domain/learner_grade_preference.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/elem_homework.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/elem_legacy_links.dart';
 import 'package:morpheusmath/features/social/domain/homework_bulk_plan.dart';
 import 'package:morpheusmath/features/social/domain/homework_models.dart';
 import 'package:morpheusmath/features/social/presentation/homework_grade_match.dart';
@@ -81,17 +83,26 @@ abstract final class GuardianSequentialHomeworkPlanner {
   static Future<List<GuardianRecommendedUnit>> orderedUnits({
     required GuardianHomeworkSubjectChoice subject,
     required LearnerGradeChoice grade,
+    MathHomeworkMode mathMode = MathHomeworkMode.byCenter,
   }) async {
     final hw = subject.homeworkSubject;
     if (hw == null) return const [];
     final List<HomeworkTreeNode> roots;
     if (hw == HomeworkSubject.math) {
+      final schoolGrade = schoolGradeOf(grade);
       final match = HomeworkGradeMatch.rootsFor(
         subject: hw,
-        grade: schoolGradeOf(grade),
-        subjectRoots: MathHomeworkCatalog.byGrade(),
+        grade: schoolGrade,
+        subjectRoots: MathHomeworkCatalog.rootsFor(mathMode),
+        mathMode: mathMode,
       );
-      roots = match.roots;
+      roots = mathMode == MathHomeworkMode.byCenter && !match.matched
+          ? HomeworkGradeMatch.rootsFor(
+              subject: hw,
+              grade: schoolGrade,
+              subjectRoots: MathHomeworkCatalog.byGrade(),
+            ).roots
+          : match.roots;
     } else {
       final all = await HomeworkCurriculumTrees.forSubject(hw);
       roots = HomeworkGradeMatch.rootsFor(
@@ -174,17 +185,30 @@ abstract final class GuardianSequentialHomeworkPlanner {
         messageKo: '이 학년 ${subject.labelKo} 단원 목록이 아직 준비되지 않았어요.',
       );
     }
+    List<String> linkedLegacyStages(String id) {
+      if (subject != GuardianHomeworkSubjectChoice.math || !ElemHomework.isElemStage(id)) return const [];
+      final tree = ElemHomework.treeOf(id);
+      return tree == null ? const [] : ElemLegacyLinks.levelIdsOf(tree);
+    }
+    bool isDone(String id) {
+      if (completedStageIds.contains(id)) return true;
+      final linked = linkedLegacyStages(id);
+      return linked.isNotEmpty && linked.every(completedStageIds.contains);
+    }
+    bool isOpen(String id) => openHomeworkStageIds.contains(id) ||
+        linkedLegacyStages(id).any(openHomeworkStageIds.contains);
+
     final picked = <GuardianRecommendedUnit>[];
     for (final unit in ordered) {
       if (picked.length >= count) break;
       final remaining = [
         for (final s in unit.stages)
-          if (!completedStageIds.contains(s.stageId)) s,
+          if (!isDone(s.stageId)) s,
       ];
       if (remaining.isEmpty) continue;
       final notYetAssigned = [
         for (final s in remaining)
-          if (!openHomeworkStageIds.contains(s.stageId)) s,
+          if (!isOpen(s.stageId)) s,
       ];
       if (notYetAssigned.isEmpty) continue;
       picked.add(GuardianRecommendedUnit(

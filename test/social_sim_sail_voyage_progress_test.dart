@@ -18,7 +18,8 @@ void main() {
     final e = makeEngine();
     expect(e.state.gold, greaterThan(SailVoyageProgress.level2Target));
     expect(e.state.voyageProgress.level, 1);
-    expect(e.borrow(t0).ok, isTrue);
+    // Patch 2: 대출은 Lv3부터 열려요. 빌린 돈으로 레벨을 열 수 없어요.
+    expect(e.borrow(t0).ok, isFalse);
     e.devAddGold(2500);
     expect(e.state.voyageProgress.net, 0);
 
@@ -34,7 +35,9 @@ void main() {
   test('threshold latch survives later losses, round-trip and season change', () {
     final e = makeEngine();
     const target = SailVoyageProgress.level2Target;
-    e.state.voyageProgress = e.state.voyageProgress.record(target - 1);
+    // 누적 거래 순이익 래치는 Patch 2 이전 기록에서만 유지돼요.
+    e.state.voyageProgress =
+        const SailVoyageProgress(rulesVersion: 1).record(target - 1);
     expect(e.state.voyageProgress.level, 1);
     e.state.voyageProgress = e.state.voyageProgress.record(1);
     expect(e.state.voyageProgress.level, 2);

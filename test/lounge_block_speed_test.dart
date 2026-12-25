@@ -156,6 +156,8 @@ void main() {
       final prefs = await setup(tester);
       await tester.pumpWidget(app(prefs, const LoungeScreen()));
       await tester.pumpAndSettle();
+      await tester.tap(find.byKey(const ValueKey('lounge-block-solo-open')));
+      await tester.pumpAndSettle();
       expect(find.byKey(const ValueKey('lounge-block-start')), findsOneWidget);
       final speedButton = find.byKey(const ValueKey('lounge-block-speed-open'));
       await tester.ensureVisible(speedButton);

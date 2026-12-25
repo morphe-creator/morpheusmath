@@ -20,6 +20,17 @@ import 'package:morpheusmath/features/lounge_block_game/domain/lounge_block_skil
 /// 블록깨기 전용 배경음(게임 화면에서만 루프).
 abstract final class LoungeBlockBgm {
   static const asset = 'assets/audio/lounge_block/bgm.mp3';
+
+  /// 타일게임 배경음은 효과음·플레이를 가리지 않게 설정의 배경음 크기보다 은은하게 튼다.
+  /// 설정값의 [volumeScale]배, 최대 [volumeCap](앱 배경음 기본 크기 0.35).
+  static const volumeScale = 0.8;
+  static const volumeCap = 0.35;
+
+  /// 설정 배경음 크기([setting], 기본 0.35)에 맞춘 실제 재생 크기. 기본 설정이면 0.28.
+  static double playbackVolume(double setting) {
+    final v = setting * volumeScale;
+    return (v < volumeCap ? v : volumeCap).clamp(0.0, 1.0);
+  }
 }
 
 /// 블록깨기에서 나는 소리 종류.

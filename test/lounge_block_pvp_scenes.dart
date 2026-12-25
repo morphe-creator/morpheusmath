@@ -11,10 +11,14 @@ import 'package:morpheusmath/features/lounge_block_pvp/domain/pvp_match.dart';
 import 'package:morpheusmath/features/lounge_block_pvp/domain/pvp_protocol.dart';
 import 'package:morpheusmath/features/lounge_block_pvp/domain/pvp_rules.dart';
 
-LoungeBlockPiece pvpOne(int color) => LoungeBlockPiece(cells: const [LoungeBlockPos(0, 0)], colors: [color]);
+LoungeBlockPiece pvpOne(int color) =>
+    LoungeBlockPiece(cells: const [LoungeBlockPos(0, 0)], colors: [color]);
 
 LoungeBlockPiece _piece(List<(int, int)> cells, List<int> colors) =>
-    LoungeBlockPiece(cells: [for (final c in cells) LoungeBlockPos(c.$1, c.$2)], colors: colors);
+    LoungeBlockPiece(
+      cells: [for (final c in cells) LoungeBlockPos(c.$1, c.$2)],
+      colors: colors,
+    );
 
 /// 같은 색이 이웃하지 않는 무늬(덩어리가 생기지 않는다).
 int _deco(int x, int y) => ((x + 2 * y) % 4) + 1;
@@ -28,8 +32,13 @@ class PvpBattleScene {
 
 /// 대전 중간 장면: 내가 3콤보로 함정 2개를 보냈고, 상대가 4콤보 맞콤보(상쇄 2 + 역전송 2)와
 /// 5콤보(함정 6개)를 보내 내 예고 바에 8개가 쌓인 상태에서, 내가 다시 2콤보를 잇는 중.
-Future<PvpBattleScene> buildPvpBattleScene({String myName = '모페학생', String rivalName = '하린'}) async {
-  const settings = PvpMatchSettings(
+Future<PvpBattleScene> buildPvpBattleScene({
+  String myName = '모페학생',
+  String rivalName = '하린',
+  PvpBattleRule rule = PvpBattleRule.combo,
+}) async {
+  final settings = PvpMatchSettings(
+    rule: rule,
     mode: PvpMatchMode.friendly,
     timeLimit: PvpTimeLimit.min3,
     colors: PvpColorCount.four,
@@ -37,8 +46,12 @@ Future<PvpBattleScene> buildPvpBattleScene({String myName = '모페학생', Stri
   final server = PvpMemoryServer(random: math.Random(20261203), nowMs: () => 0);
   final sa = InMemoryPvpRoomService(server, 'me');
   final sb = InMemoryPvpRoomService(server, 'rival');
-  final room = await sa.createRoom(settings: settings, displayName: myName, statsLabel: '표준 스펙');
-  await sb.joinByCode(room.code, displayName: rivalName);
+  final room = await sa.createRoom(
+    settings: settings,
+    displayName: myName,
+    statsLabel: '표준 스펙',
+  );
+  await sb.joinByCode(room.code, displayName: rivalName, expectedRule: rule);
   await sa.setReady(room.code, true);
   await sb.setReady(room.code, true);
 
@@ -170,8 +183,15 @@ Future<PvpBattleScene> buildPvpBattleScene({String myName = '모페학생', Stri
   return PvpBattleScene(me, rival, server);
 }
 
-PvpMatchSummary buildPvpResultSummary() => const PvpMatchSummary(
-  settings: PvpMatchSettings(mode: PvpMatchMode.ranked, timeLimit: PvpTimeLimit.min3, colors: PvpColorCount.four),
+PvpMatchSummary buildPvpResultSummary({
+  PvpBattleRule rule = PvpBattleRule.combo,
+}) => PvpMatchSummary(
+  settings: PvpMatchSettings(
+    rule: rule,
+    mode: PvpMatchMode.ranked,
+    timeLimit: PvpTimeLimit.min3,
+    colors: PvpColorCount.four,
+  ),
   outcome: PvpOutcome.win,
   reason: PvpEndReason.timeUp,
   me: PvpPlayerResult(
@@ -198,9 +218,14 @@ PvpMatchSummary buildPvpResultSummary() => const PvpMatchSummary(
 );
 
 /// 다 끝난 친구 8인 토너먼트(나 = 'me').
-Future<(InMemoryPvpTournamentService, PvpTournamentLobby)> buildPvpTournamentScene({bool finished = true}) async {
+Future<(InMemoryPvpTournamentService, PvpTournamentLobby)>
+buildPvpTournamentScene({bool finished = true}) async {
   final hub = PvpTournamentMemoryHub();
-  final me = InMemoryPvpTournamentService('me', random: math.Random(3), hub: hub);
+  final me = InMemoryPvpTournamentService(
+    'me',
+    random: math.Random(3),
+    hub: hub,
+  );
   var t = await me.create(
     name: '모페학생',
     settings: const PvpMatchSettings(colors: PvpColorCount.four),
@@ -213,7 +238,13 @@ Future<(InMemoryPvpTournamentService, PvpTournamentLobby)> buildPvpTournamentSce
   final rounds = finished ? 3 : 2;
   for (var r = 1; r <= rounds; r++) {
     for (final m in t.bracket!.matchesOf(r)) {
-      final sim = pvpQuickSim(aId: m.a, bId: m.b, settings: t.settings, seed: 1203 + m.slot.index, maxMoves: 30);
+      final sim = pvpQuickSim(
+        aId: m.a,
+        bId: m.b,
+        settings: t.settings,
+        seed: 1203 + m.slot.index,
+        maxMoves: 30,
+      );
       final meIn = m.involves('me');
       var sa = sim.a.score, sb = sim.b.score;
       if (meIn) {

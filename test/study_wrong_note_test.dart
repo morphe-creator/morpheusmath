@@ -107,6 +107,39 @@ void main() {
     },
   );
 
+  testWidgets('shuffled assessment stores canonical option order and key', (t) async {
+    const original = AssessmentItem(
+      id: 'SCI2-05-D03', prompt: '옳은 설명은?', explanation: '정답은 나예요.',
+      options: ['가', '나'], correctOption: 1,
+      optionFeedback: ['오답 이유', '정답 이유'],
+    );
+    await t.pumpWidget(MaterialApp(
+      home: AssessmentScreen(
+        unit: '통합과학2', mode: AssessmentMode.practice1,
+        wrongNoteSubject: 'science2-shuffle-test',
+        items: [
+          AssessmentItem(
+            id: 'SCI2-05-D03', prompt: '옳은 설명은?', explanation: '정답은 나예요.',
+            options: ['나', '가'], correctOption: 0,
+            optionFeedback: ['정답 이유', '오답 이유'], canonicalSource: original,
+          ),
+        ],
+      ),
+    ));
+    final choice = find.byKey(const ValueKey('assessment-choice-1'));
+    await t.ensureVisible(choice);
+    await t.tap(choice);
+    await t.pumpAndSettle();
+    await t.tap(choice);
+    await t.pumpAndSettle();
+    final prefs = await SharedPreferences.getInstance();
+    final stored = StudyWrongNoteStore(prefs, 'local-guest').pending('science2-shuffle-test');
+    expect(stored.single['id'], 'SCI2-05-D03');
+    expect(stored.single['options'], ['가', '나']);
+    expect(stored.single['answer'], 1);
+    expect(t.takeException(), isNull);
+  });
+
   testWidgets('mock submit captures answered errors but not blank responses', (
     t,
   ) async {

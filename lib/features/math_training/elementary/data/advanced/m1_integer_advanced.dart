@@ -9,6 +9,7 @@ import 'dart:math';
 
 import 'package:morpheusmath/features/math_training/elementary/data/advanced/m1_adv_kit.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/advanced/m1_integer_guides.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/advanced/m1_integer_abs_intersection_gap.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_advanced.dart';
 
 /// 0이 아닌 기약분수(정수 아님).
@@ -264,12 +265,13 @@ ElemAdvancedItem _lv3Compare(Random r) {
           '「잘못 계산 → 어떤 수 → 바른 계산」 두 단계를 꼭 나눠요.', '「어떤 수」를 구하지 않고 바로 고치면 잘못한 계산의 영향이 남아서 답이 틀려요.'));
 }
 
-ElemAdvancedItem m1IntegerLv3(Random r, int i) => switch (i % 5) {
+ElemAdvancedItem m1IntegerLv3(Random r, int i) => switch (i % (m1AbsIntersectionActive ? 6 : 5)) {
       0 => _lv3Wrong(r),
       1 => _lv3Signs(r),
       2 => _lv3Series(r),
       3 => _lv3Hap(r),
-      _ => _lv3Compare(r),
+      4 => _lv3Compare(r),
+      _ => m1IntegerAbsIntersection(r),
     };
 
 // ───────────────────────── Lv 4 ─────────────────────────
@@ -423,12 +425,12 @@ final ElemAdvancedLadder m1IntegerLadder = ElemAdvancedLadder(
     ),
     ElemAdvancedStep(
       level: ElemAdvancedLevel.deep,
-      title: '잘못 계산한 값 · 부호 조건 · 번갈아 나오는 합',
-      summary: '잘못 계산한 값에서 바른 값을 찾고, 곱 · 합 · 차의 부호로 수를 정하고, 부호가 번갈아 나오는 합을 묶어서 구해요.',
-      typeTitles: const ['잘못 계산한 값', '부호 조건', '번갈아 나오는 합', '〈보기〉 부호 판단', '풀이 1 vs 풀이 2'],
+      title: '잘못 계산한 값 · 부호 조건 · 번갈아 나오는 합 · 절댓값 범위',
+      summary: '잘못 계산한 값에서 바른 값을 찾고, 곱 · 합 · 차의 부호로 수를 정하고, 부호가 번갈아 나오는 합을 묶어서 구하고, 두 범위 조건을 동시에 만족하는 정수를 세어요.',
+      typeTitles: ['잘못 계산한 값', '부호 조건', '번갈아 나오는 합', '〈보기〉 부호 판단', '풀이 1 vs 풀이 2', if (m1AbsIntersectionActive) '절댓값 범위와 수 범위의 공통 정수'],
       seconds: 95,
       gen: m1IntegerLv3,
-      guideSource: m1IntegerGuideLv3,
+      guideSource: m1IntegerGuideLv3 + (m1AbsIntersectionActive ? m1AbsIntersectionGuide : ''),
     ),
     ElemAdvancedStep(
       level: ElemAdvancedLevel.top,

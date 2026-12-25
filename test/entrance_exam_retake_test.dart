@@ -60,7 +60,59 @@ EntranceSubjectResult _koreanResult(
   );
 }
 
+class _FailingEntranceExamRepository extends EntranceExamRepository {
+  _FailingEntranceExamRepository(super.prefs);
+
+  @override
+  Future<void> save(EntranceExamState state) async {
+    throw StateError('injected storage failure');
+  }
+}
+
 void main() {
+  test('유료 시험지 저장 실패 시 별을 환급하고 진행 상태를 만들지 않는다', () async {
+    SharedPreferences.setMockInitialValues({});
+    final prefs = await SharedPreferences.getInstance();
+    final container = ProviderContainer(
+      overrides: [
+        sharedPreferencesProvider.overrideWithValue(prefs),
+        entranceExamRepositoryProvider.overrideWithValue(
+          _FailingEntranceExamRepository(prefs),
+        ),
+      ],
+    );
+    addTearDown(container.dispose);
+    var balance = 5;
+    var refunds = 0;
+    final result = await container
+        .read(entranceExamControllerProvider.notifier)
+        .beginPaidDiagnostic(
+          EntranceSubject.math,
+          seed: 413,
+          sessionItems: const [
+            {'levelId': 'elab:12:h3-prob'},
+          ],
+          spend: () async {
+            balance -= 5;
+            return true;
+          },
+          refund: () async {
+            refunds++;
+            balance += 5;
+          },
+        );
+    expect(result, EntranceRestartResult.failed);
+    expect(balance, 5);
+    expect(refunds, 1);
+    expect(
+      container
+          .read(entranceExamControllerProvider)
+          .statusOf(EntranceSubject.math)
+          .kind,
+      EntranceStatusKind.notStarted,
+    );
+  });
+
   TestWidgetsFlutterBinding.ensureInitialized();
 
   group('진단평가 다시 보기', () {

@@ -218,7 +218,7 @@ class _ComboWritingMapScreenState extends ConsumerState<ComboWritingMapScreen> {
                         const SizedBox(height: 10),
                       ],
                       const Text(
-                        '다음 조합(현재완료, 수동태, 관계사 …)은 차례로 열려요.',
+                        '다음 조합(관계사, 동명사, 비교 …)은 차례로 이어져요.',
                         style: TextStyle(
                           color: SocialStudyChrome.inkSoft,
                           fontSize: 13,

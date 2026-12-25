@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import 'package:morpheusmath/core/layout/app_safe_viewport.dart';
 import 'package:morpheusmath/core/services/settings_repository.dart';
 import 'package:morpheusmath/features/horong_orb/data/horong_orb_wallet.dart';
 import 'package:morpheusmath/features/horong_orb/data/starlight_shard_wallet.dart';
@@ -11,78 +12,192 @@ import 'package:morpheusmath/features/lounge_block_game/domain/lounge_block_skil
 import 'package:morpheusmath/features/lounge_block_game/presentation/lounge_block_effects.dart';
 import 'package:morpheusmath/features/lounge_block_game/presentation/lounge_block_widgets.dart';
 import 'package:morpheusmath/features/lounge_block_game/presentation/lounge_tile_upgrade_screen.dart';
+import 'package:morpheusmath/features/lounge_block_pvp/domain/pvp_rules.dart';
+import 'package:morpheusmath/features/lounge_block_pvp/presentation/pvp_cute_motion.dart';
 import 'package:morpheusmath/features/lounge_block_pvp/presentation/pvp_lobby_screen.dart';
 import 'package:morpheusmath/features/profile/data/profile_repository.dart';
 
-/// 4층 블록게임 허브(예전 이름 「휴게실」). **호롱의 구슬 = 플레이 입장용**으로 블록깨기(무한 모드)를
-/// 한 판씩 즐기고, **별빛 파편 = 능력치 강화 재료**(각 과목 기본 문제를 풀면 랜덤 획득 · 높은 등급일수록 잘 나옴)로
-/// 「능력치 강화」 페이지에서 강화하며 랭킹보드에 도전한다.
-/// 왼쪽: 내 기록·구슬·별빛 파편·장착 스킬·하는 방법(보드 미리보기)·강화 현황 + 시작/강화 버튼. 오른쪽: 무한 모드 랭킹.
-class LoungeScreen extends ConsumerWidget {
-  const LoungeScreen({super.key});
+/// 4층 블록게임 허브(예전 이름 「휴게실」). 시작 설정창을 페이지로 나눈 첫 페이지.
+///
+/// - 첫 페이지 「어떻게 놀까요?」: 큰 카드 「혼자하기」 · 「같이하기」 · 「능력치 강화」.
+///   오른쪽 위 작은 버튼 「게임 정보」 · 「랭킹」 · 「기록·재화 안내」로 예전 허브의 기록·재화·랭킹판·하는 방법을
+///   팝업으로 그대로 볼 수 있다(앱바에는 별빛 파편 · 호롱의 구슬 잔액).
+/// - 「혼자하기」([LoungeBlockSoloScreen]): 블록깨기 · 무한 모드 / 스피드 모드 · 3분 / 호롱이와 대결(Lv.1~10),
+///   아래 「내 정보」와 「능력치 강화」 바로가기.
+/// - 「같이하기」: 대전 로비([LoungePvpLobbyScreen])의 같이하기 페이지.
+///
+/// **호롱의 구슬 = 플레이 입장용**, **별빛 파편 = 능력치 강화 재료**. 게임 규칙·입장 비용은 바꾸지 않았다.
 
-  @override
-  Widget build(BuildContext context, WidgetRef ref) {
-    final balance = ref.watch(horongOrbControllerProvider).balance;
-    final shards = ref.watch(starlightShardControllerProvider).balance;
-    final levels = ref.watch(loungeBlockUpgradeControllerProvider);
-    final skills = ref.watch(loungeSkillControllerProvider);
-    final rankingRepo = ref.watch(loungeBlockRankingRepositoryProvider);
-    final revision = ref.watch(loungeBlockRankingRevisionProvider);
-    final player = loungeBlockPlayerFrom(
-      ref.watch(sharedPreferencesProvider),
-      ref.watch(profileRepositoryProvider),
-      signedInUid: ref.watch(loungeBlockSignedInUidProvider),
-    );
-    return Scaffold(
-      backgroundColor: LoungeBlockPalette.bg,
-      appBar: AppBar(
-        backgroundColor: LoungeBlockPalette.bar,
-        foregroundColor: LoungeBlockPalette.ink,
-        title: const Text('블록게임'),
-        actions: const [
-          Padding(
-            padding: EdgeInsets.only(right: 8),
-            child: Center(child: _ShardChip()),
-          ),
-          Padding(
-            padding: EdgeInsets.only(right: 12),
-            child: Center(child: LoungeOrbChip()),
-          ),
-        ],
+const _kTogether = Color(0xFF5FD0A8);
+
+/// 「혼자하기」 페이지를 연다.
+Future<void> openLoungeBlockSoloScreen(BuildContext context) =>
+    Navigator.of(context).push(
+      pvpCuteRoute<void>(
+        settings: const ViewportRouteSettings(
+          backgroundColor: LoungeBlockPalette.bg,
+        ),
+        builder: (_) => const LoungeBlockSoloScreen(),
       ),
-      body: SafeArea(
+    );
+
+/// 「호롱이와 대결」 단계 페이지를 연다.
+Future<void> openLoungePvpHorong(BuildContext context) =>
+    Navigator.of(context).push(
+      pvpCuteRoute<void>(
+        settings: const ViewportRouteSettings(
+          backgroundColor: LoungeBlockPalette.bg,
+        ),
+        builder: (_) => const LoungePvpLobbyScreen(
+          initialSettings: PvpMatchSettings(mode: PvpMatchMode.practiceAi),
+        ),
+      ),
+    );
+
+Widget _appBarChipButton({
+  required Key key,
+  required IconData icon,
+  required String label,
+  required VoidCallback onPressed,
+  bool compact = false,
+}) => Padding(
+  padding: const EdgeInsets.only(right: 6),
+  child: Center(
+    child: compact
+        ? IconButton(
+            key: key,
+            tooltip: label,
+            onPressed: onPressed,
+            visualDensity: VisualDensity.compact,
+            icon: Icon(icon, size: 20, color: LoungeBlockPalette.ink),
+          )
+        : OutlinedButton.icon(
+            key: key,
+            onPressed: onPressed,
+            icon: Icon(icon, size: 17),
+            label: Text(label),
+            style: OutlinedButton.styleFrom(
+              foregroundColor: LoungeBlockPalette.ink,
+              side: const BorderSide(color: LoungeBlockPalette.line),
+              visualDensity: VisualDensity.compact,
+              padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
+              textStyle: const TextStyle(
+                fontWeight: FontWeight.w800,
+                fontSize: 13,
+              ),
+            ),
+          ),
+  ),
+);
+
+/// 게임 규칙·장애물·스킬 게이지·강화 효과·장착 스킬 상세를 팝업으로 보여 준다.
+Future<void> showLoungeBlockGameInfo(
+  BuildContext context, {
+  required LoungeBlockUpgradeLevels levels,
+  required LoungeSkillLoadout skills,
+}) {
+  return showDialog<void>(
+    context: context,
+    animationStyle: const AnimationStyle(
+      duration: Duration(milliseconds: 280),
+      reverseDuration: Duration(milliseconds: 180),
+      curve: Curves.easeOutBack,
+    ),
+    builder: (ctx) => Dialog(
+      key: const ValueKey('lounge-hub-info-dialog'),
+      backgroundColor: LoungeBlockPalette.panel,
+      insetPadding: const EdgeInsets.symmetric(horizontal: 24, vertical: 20),
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(16),
+        side: const BorderSide(color: LoungeBlockPalette.line),
+      ),
+      child: ConstrainedBox(
+        constraints: const BoxConstraints(maxWidth: 640),
         child: Padding(
-          padding: const EdgeInsets.fromLTRB(16, 12, 16, 12),
-          child: Row(
+          padding: const EdgeInsets.fromLTRB(18, 14, 10, 10),
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              Expanded(
-                flex: 11,
-                child: _GameCard(
-                  player: player,
-                  best: rankingRepo.myBestScore,
-                  balance: balance,
-                  shards: shards,
-                  levels: levels,
-                  skills: skills,
-                ),
-              ),
-              const SizedBox(width: 12),
-              Expanded(
-                flex: 9,
-                child: DecoratedBox(
-                  decoration: BoxDecoration(
-                    color: LoungeBlockPalette.panel,
-                    borderRadius: BorderRadius.circular(16),
-                    border: Border.all(color: LoungeBlockPalette.line),
+              Row(
+                children: [
+                  const Icon(
+                    Icons.info_outline_rounded,
+                    color: LoungeBlockPalette.accent,
                   ),
-                  child: Padding(
-                    padding: const EdgeInsets.fromLTRB(12, 10, 12, 8),
-                    child: LoungeBlockRankingBoard(
-                      key: ValueKey('lounge-hub-ranking-$revision'),
-                      limit: 20,
+                  const SizedBox(width: 8),
+                  const Expanded(
+                    child: Text(
+                      '블록깨기 게임 정보',
+                      style: TextStyle(
+                        color: LoungeBlockPalette.ink,
+                        fontSize: 18,
+                        fontWeight: FontWeight.w900,
+                      ),
                     ),
+                  ),
+                  IconButton(
+                    key: const ValueKey('lounge-hub-info-close'),
+                    onPressed: () => Navigator.of(ctx).pop(),
+                    icon: const Icon(
+                      Icons.close_rounded,
+                      color: LoungeBlockPalette.soft,
+                    ),
+                  ),
+                ],
+              ),
+              Flexible(
+                child: SingleChildScrollView(
+                  padding: const EdgeInsets.only(right: 8, bottom: 4),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      const _InfoSection(
+                        icon: Icons.grid_view_rounded,
+                        title: '게임 방법',
+                        lines: [
+                          '같은 색 블록을 4칸 이상 이어 붙이면 깨져요.',
+                          '색은 처음 3가지로 시작하고, 10,000점부터 4가지, 30,000점부터 5가지가 나와요.',
+                          '놓을 때마다 연달아 깨면 콤보 점수가 쑥쑥 올라가요.',
+                          '놓을 곳이 없고 바꾸기도 다 쓰면 한 판이 끝나요.',
+                        ],
+                      ),
+                      const _InfoSection(
+                        icon: Icons.landscape_rounded,
+                        title: '장애물',
+                        lines: [
+                          '바위: 옆에서 한 번 깨지면 부서져요.',
+                          '강철: 첫 번째에 금이 가고, 두 번째에 부서져요.',
+                          '판이 길어질수록 장애물이 더 자주, 더 많이 나오고 강철 비율도 높아져요.',
+                        ],
+                      ),
+                      const _InfoSection(
+                        icon: Icons.bolt_rounded,
+                        title: '스킬 게이지',
+                        lines: [
+                          '직접 놓아서 깬 블록만 게이지를 채워요(스킬로 깬 칸은 제외).',
+                          '게이지는 1~3단계까지 모이고, 스킬을 쓰면 모은 단계를 모두 써서 더 크게 터져요.',
+                        ],
+                      ),
+                      _InfoSection(
+                        icon: Icons.auto_awesome_rounded,
+                        title: '강화 효과',
+                        lines: [
+                          for (final u in LoungeBlockUpgrade.values)
+                            '${u.title} Lv.${levels.of(u)} · ${u.effectLabel(levels.of(u))}',
+                        ],
+                      ),
+                      _InfoSection(
+                        icon: Icons.stars_rounded,
+                        title: '장착 스킬',
+                        lines: skills.equippedSkills.isEmpty
+                            ? const ['아직 장착한 스킬이 없어요. 강화 페이지의 스킬 탭에서 골라요.']
+                            : [
+                                for (final s in skills.equippedSkills)
+                                  '${s.kind.title} Lv.${s.level} · ${s.kind.levelSummary(s.level)}',
+                              ],
+                      ),
+                    ],
                   ),
                 ),
               ),
@@ -90,65 +205,107 @@ class LoungeScreen extends ConsumerWidget {
           ),
         ),
       ),
-    );
-  }
+    ),
+  );
 }
 
-class _GameCard extends ConsumerWidget {
-  const _GameCard({
-    required this.player,
-    required this.best,
-    required this.balance,
-    required this.shards,
-    required this.levels,
-    required this.skills,
-  });
+/// 예전 허브 왼쪽 카드의 기록·재화·장착 스킬·재화 안내·하는 방법·강화 현황을 한 팝업으로 모아 보여 준다.
+Future<void> showLoungeBlockHubSummary(BuildContext context) {
+  return showDialog<void>(
+    context: context,
+    animationStyle: const AnimationStyle(
+      duration: Duration(milliseconds: 280),
+      reverseDuration: Duration(milliseconds: 180),
+      curve: Curves.easeOutBack,
+    ),
+    builder: (ctx) => const Dialog(
+      key: ValueKey('lounge-hub-summary-dialog'),
+      backgroundColor: LoungeBlockPalette.panel,
+      insetPadding: EdgeInsets.symmetric(horizontal: 24, vertical: 16),
+      child: _HubSummaryBody(),
+    ),
+  );
+}
 
-  final LoungeBlockPlayer player;
-  final int best;
-  final int balance;
-  final int shards;
-  final LoungeBlockUpgradeLevels levels;
-  final LoungeSkillLoadout skills;
+class _HubSummaryBody extends ConsumerWidget {
+  const _HubSummaryBody();
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
+    final balance = ref.watch(horongOrbControllerProvider).balance;
+    final shards = ref.watch(starlightShardControllerProvider).balance;
+    final levels = ref.watch(loungeBlockUpgradeControllerProvider);
+    final skills = ref.watch(loungeSkillControllerProvider);
+    final best = ref.watch(loungeBlockRankingRepositoryProvider).myBestScore;
     final adminFree = ref.watch(horongOrbAdminBypassProvider);
-    final freeRemaining = ref.watch(loungeBlockFreePlaysRemainingProvider);
-    final enough =
-        adminFree || freeRemaining > 0 || balance >= HorongOrbCosts.loungePlay;
+    final player = loungeBlockPlayerFrom(
+      ref.watch(sharedPreferencesProvider),
+      ref.watch(profileRepositoryProvider),
+      signedInUid: ref.watch(loungeBlockSignedInUidProvider),
+    );
     final upgradeTotal = LoungeBlockUpgrade.values.fold(
       0,
       (a, u) => a + levels.of(u),
     );
-    return DecoratedBox(
-      key: const ValueKey('lounge-block-card'),
-      decoration: BoxDecoration(
-        gradient: const LinearGradient(
-          begin: Alignment.topLeft,
-          end: Alignment.bottomRight,
-          colors: [Color(0xFF4A3220), Color(0xFF2E2116)],
-        ),
-        borderRadius: BorderRadius.circular(16),
-        border: Border.all(
-          color: LoungeBlockPalette.accent.withValues(alpha: 0.6),
-          width: 1.5,
-        ),
-      ),
+    return ConstrainedBox(
+      constraints: const BoxConstraints(maxWidth: 760),
       child: Padding(
-        padding: const EdgeInsets.fromLTRB(14, 12, 14, 12),
-        // 시작·강화 버튼은 항상 카드 아래에 고정해 스크롤 없이 보이게 하고,
-        // 위쪽 요약만 아주 작은 화면에서 스크롤로 넘친 부분을 받는다.
+        padding: const EdgeInsets.fromLTRB(16, 10, 8, 12),
         child: Column(
+          mainAxisSize: MainAxisSize.min,
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            Expanded(
+            Row(
+              children: [
+                LoungeBlockProfileAvatar.player(
+                  player,
+                  key: const ValueKey('lounge-hub-profile-photo'),
+                  height: 44,
+                ),
+                const SizedBox(width: 10),
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      const Text(
+                        '기록·재화 안내',
+                        style: TextStyle(
+                          color: LoungeBlockPalette.ink,
+                          fontSize: 18,
+                          fontWeight: FontWeight.w900,
+                        ),
+                      ),
+                      Text(
+                        '${player.name}의 최고 점수 ${formatLoungeScore(best)}점',
+                        key: const ValueKey('lounge-hub-best'),
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: const TextStyle(
+                          color: LoungeBlockPalette.accent,
+                          fontWeight: FontWeight.w800,
+                          fontSize: 13,
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+                IconButton(
+                  key: const ValueKey('lounge-hub-summary-close'),
+                  onPressed: () => Navigator.of(context).pop(),
+                  icon: const Icon(
+                    Icons.close_rounded,
+                    color: LoungeBlockPalette.soft,
+                  ),
+                ),
+              ],
+            ),
+            const SizedBox(height: 8),
+            Flexible(
               child: SingleChildScrollView(
+                padding: const EdgeInsets.only(right: 8),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
-                    _header(context),
-                    const SizedBox(height: 10),
                     Row(
                       children: [
                         Expanded(
@@ -189,7 +346,7 @@ class _GameCard extends ConsumerWidget {
                       ],
                     ),
                     const SizedBox(height: 8),
-                    _skillRow(),
+                    _SkillRow(skills: skills),
                     const SizedBox(height: 8),
                     const _OrbGuidePanel(key: ValueKey('lounge-hub-orb-guide')),
                     const SizedBox(height: 8),
@@ -203,98 +360,21 @@ class _GameCard extends ConsumerWidget {
                 ),
               ),
             ),
-            const SizedBox(height: 10),
-            _buttons(
-              context,
-              ref,
-              adminFree: adminFree,
-              freeRemaining: freeRemaining,
-              enough: enough,
-            ),
-            if (!enough)
-              const Padding(
-                padding: EdgeInsets.only(top: 6),
-                child: Text(
-                  '구슬은 오늘의 미션(매일학습하기 3회 완료 2개 · 오답복습하기 1개)과 영어단어 S등급(내 학년 기준, 첫 달성 1개)으로 받아요. 입장에만 써요.',
-                  maxLines: 3,
-                  overflow: TextOverflow.ellipsis,
-                  style: TextStyle(
-                    color: LoungeBlockPalette.soft,
-                    fontSize: 12,
-                  ),
-                ),
-              ),
           ],
         ),
       ),
     );
   }
+}
 
-  /// 프로필 + 제목·최고 점수 + 오른쪽 「게임 정보」 버튼.
-  Widget _header(BuildContext context) {
-    return Row(
-      children: [
-        LoungeBlockProfileAvatar.player(
-          player,
-          key: const ValueKey('lounge-hub-profile-photo'),
-          height: 56,
-        ),
-        const SizedBox(width: 10),
-        Expanded(
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              const Text(
-                '블록깨기 · 무한 모드',
-                maxLines: 1,
-                overflow: TextOverflow.ellipsis,
-                style: TextStyle(
-                  color: LoungeBlockPalette.ink,
-                  fontSize: 18,
-                  fontWeight: FontWeight.w900,
-                ),
-              ),
-              const SizedBox(height: 2),
-              Text(
-                '${player.name}의 최고 점수 ${formatLoungeScore(best)}점',
-                key: const ValueKey('lounge-hub-best'),
-                maxLines: 1,
-                overflow: TextOverflow.ellipsis,
-                style: const TextStyle(
-                  color: LoungeBlockPalette.accent,
-                  fontWeight: FontWeight.w800,
-                  fontSize: 13,
-                ),
-              ),
-            ],
-          ),
-        ),
-        const SizedBox(width: 8),
-        OutlinedButton.icon(
-          key: const ValueKey('lounge-hub-info'),
-          onPressed: () => _showGameInfo(context),
-          icon: const Icon(Icons.info_outline_rounded, size: 18),
-          label: const Text('게임 정보'),
-          style: OutlinedButton.styleFrom(
-            foregroundColor: LoungeBlockPalette.ink,
-            side: const BorderSide(color: LoungeBlockPalette.line),
-            backgroundColor: LoungeBlockPalette.panelSoft.withValues(
-              alpha: 0.5,
-            ),
-            visualDensity: VisualDensity.compact,
-            padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 8),
-            textStyle: const TextStyle(
-              fontWeight: FontWeight.w800,
-              fontSize: 13,
-            ),
-          ),
-        ),
-      ],
-    );
-  }
+/// 장착 스킬을 한 줄로(넘치면 옆으로 밀어 본다).
+class _SkillRow extends StatelessWidget {
+  const _SkillRow({required this.skills});
 
-  /// 장착 스킬을 한 줄로(넘치면 옆으로 밀어 본다).
-  Widget _skillRow() {
+  final LoungeSkillLoadout skills;
+
+  @override
+  Widget build(BuildContext context) {
     return SingleChildScrollView(
       scrollDirection: Axis.horizontal,
       child: Row(
@@ -341,214 +421,647 @@ class _GameCard extends ConsumerWidget {
       ),
     );
   }
+}
 
-  Widget _buttons(
-    BuildContext context,
-    WidgetRef ref, {
-    required bool adminFree,
-    required int freeRemaining,
-    required bool enough,
-  }) {
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        if (!adminFree && freeRemaining > 0) ...[
-          Align(
-            alignment: Alignment.centerLeft,
-            child: LoungeBlockFreePlaysPill(remaining: freeRemaining),
+/// 블록게임 첫 페이지: 「어떻게 놀까요?」 혼자하기 · 같이하기 · 능력치 강화.
+class LoungeScreen extends ConsumerWidget {
+  const LoungeScreen({super.key});
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final levels = ref.watch(loungeBlockUpgradeControllerProvider);
+    final skills = ref.watch(loungeSkillControllerProvider);
+    // 좁은 화면·큰 글자에서는 작은 버튼을 아이콘만으로 줄여 앱바가 넘치지 않게 한다.
+    final compactBar =
+        MediaQuery.sizeOf(context).width < 1000 ||
+        MediaQuery.textScalerOf(context).scale(13) > 14.5;
+    return Scaffold(
+      backgroundColor: LoungeBlockPalette.bg,
+      appBar: AppBar(
+        backgroundColor: LoungeBlockPalette.bar,
+        foregroundColor: LoungeBlockPalette.ink,
+        title: const Text('블록게임'),
+        actions: [
+          _appBarChipButton(
+            key: const ValueKey('lounge-hub-info'),
+            icon: Icons.info_outline_rounded,
+            label: '게임 정보',
+            compact: compactBar,
+            onPressed: () => showLoungeBlockGameInfo(
+              context,
+              levels: levels,
+              skills: skills,
+            ),
           ),
-          const SizedBox(height: 8),
+          _appBarChipButton(
+            key: const ValueKey('lounge-hub-ranking-open'),
+            icon: Icons.leaderboard_rounded,
+            label: '랭킹',
+            compact: compactBar,
+            onPressed: () => showLoungeBlockRankingDialog(context),
+          ),
+          _appBarChipButton(
+            key: const ValueKey('lounge-hub-summary-open'),
+            icon: Icons.receipt_long_rounded,
+            label: '기록·재화 안내',
+            compact: compactBar,
+            onPressed: () => showLoungeBlockHubSummary(context),
+          ),
+          const Padding(
+            padding: EdgeInsets.only(right: 8),
+            child: Center(child: _ShardChip()),
+          ),
+          const Padding(
+            padding: EdgeInsets.only(right: 12),
+            child: Center(child: LoungeOrbChip()),
+          ),
         ],
-        Row(
-          children: [
-            Expanded(
-              child: FilledButton.icon(
-                key: const ValueKey('lounge-block-start'),
-                onPressed: () => startLoungeBlockRun(context, ref),
-                icon: const Icon(Icons.play_arrow_rounded),
-                label: FittedBox(
-                  fit: BoxFit.scaleDown,
-                  child: Text(
-                    loungeBlockStartButtonLabel(
-                      adminFree: adminFree,
-                      freeRemaining: freeRemaining,
-                    ),
-                  ),
-                ),
-                style: FilledButton.styleFrom(
-                  backgroundColor: enough
-                      ? LoungeBlockPalette.accent
-                      : const Color(0xFF8A7A5E),
-                  foregroundColor: LoungeBlockPalette.bg,
-                  padding: const EdgeInsets.symmetric(vertical: 14),
-                  textStyle: const TextStyle(
+      ),
+      body: SafeArea(
+        child: Padding(
+          key: const ValueKey('lounge-block-card'),
+          padding: const EdgeInsets.fromLTRB(16, 10, 16, 14),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              const PvpPopIn(
+                slideFrom: Offset(0, -0.3),
+                child: Text(
+                  '어떻게 놀까요?',
+                  textAlign: TextAlign.center,
+                  style: TextStyle(
+                    color: LoungeBlockPalette.ink,
+                    fontSize: 22,
                     fontWeight: FontWeight.w900,
-                    fontSize: 15,
                   ),
                 ),
               ),
+              const SizedBox(height: 10),
+              Expanded(
+                child: Row(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    Expanded(
+                      child: PvpPopIn(
+                        delay: const Duration(milliseconds: 0),
+                        child: _MenuCard(
+                          key: const ValueKey('lounge-block-solo-open'),
+                          icon: Icons.grid_view_rounded,
+                          color: LoungeBlockPalette.accent,
+                          title: '혼자하기',
+                          lines: const [
+                            '블록깨기 · 무한 모드',
+                            '스피드 모드 · 3분',
+                            '호롱이와 대결 Lv.1~10',
+                          ],
+                          onTap: () => openLoungeBlockSoloScreen(context),
+                        ),
+                      ),
+                    ),
+                    const SizedBox(width: 14),
+                    Expanded(
+                      child: PvpPopIn(
+                        delay: const Duration(milliseconds: 70),
+                        child: _MenuCard(
+                          key: const ValueKey('lounge-block-pvp-open'),
+                          icon: Icons.people_alt_rounded,
+                          color: _kTogether,
+                          title: '같이하기',
+                          lines: const ['친구와 1:1 대전', '친구 8인 토너먼트'],
+                          onTap: () => openLoungePvpLobby(context),
+                        ),
+                      ),
+                    ),
+                    const SizedBox(width: 14),
+                    Expanded(
+                      child: PvpPopIn(
+                        delay: const Duration(milliseconds: 140),
+                        child: _MenuCard(
+                          key: const ValueKey('lounge-block-upgrade-open'),
+                          icon: Icons.auto_awesome_rounded,
+                          color: const Color(0xFFE8C9A0),
+                          title: '능력치 강화',
+                          lines: const ['능력치 6종 · 스킬 장착', '별빛 파편으로 강화'],
+                          onTap: () => openLoungeTileUpgradeScreen(context),
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// 첫 페이지의 큰 선택 카드.
+class _MenuCard extends StatelessWidget {
+  const _MenuCard({
+    super.key,
+    required this.icon,
+    required this.color,
+    required this.title,
+    required this.lines,
+    required this.onTap,
+  });
+
+  final IconData icon;
+  final Color color;
+  final String title;
+  final List<String> lines;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    return PvpPressBounce(
+      pressedScale: 0.95,
+      child: Semantics(
+        button: true,
+        label: title,
+        child: Material(
+          color: Colors.transparent,
+          child: InkWell(
+            onTap: onTap,
+            borderRadius: BorderRadius.circular(18),
+            child: Ink(
+              decoration: BoxDecoration(
+                gradient: const LinearGradient(
+                  begin: Alignment.topLeft,
+                  end: Alignment.bottomRight,
+                  colors: [Color(0xFF4A3220), Color(0xFF2E2116)],
+                ),
+                borderRadius: BorderRadius.circular(18),
+                border: Border.all(
+                  color: color.withValues(alpha: 0.75),
+                  width: 1.8,
+                ),
+              ),
+              child: Padding(
+                padding: const EdgeInsets.fromLTRB(12, 12, 12, 12),
+                child: Column(
+                  children: [
+                    Expanded(
+                      child: Center(
+                        child: FittedBox(
+                          fit: BoxFit.scaleDown,
+                          child: Column(
+                            mainAxisSize: MainAxisSize.min,
+                            children: [
+                              Container(
+                                width: 72,
+                                height: 72,
+                                decoration: BoxDecoration(
+                                  shape: BoxShape.circle,
+                                  color: Colors.black.withValues(alpha: 0.25),
+                                  border: Border.all(color: color, width: 2),
+                                ),
+                                child: Icon(icon, size: 38, color: color),
+                              ),
+                              const SizedBox(height: 12),
+                              Text(
+                                title,
+                                style: TextStyle(
+                                  color: color,
+                                  fontSize: 26,
+                                  fontWeight: FontWeight.w900,
+                                ),
+                              ),
+                              const SizedBox(height: 8),
+                              for (final l in lines)
+                                Padding(
+                                  padding: const EdgeInsets.only(top: 2),
+                                  child: Text(
+                                    l,
+                                    style: const TextStyle(
+                                      color: LoungeBlockPalette.soft,
+                                      fontSize: 13.5,
+                                    ),
+                                  ),
+                                ),
+                            ],
+                          ),
+                        ),
+                      ),
+                    ),
+                    Text(
+                      '눌러서 들어가기 ›',
+                      style: TextStyle(
+                        color: color,
+                        fontSize: 13,
+                        fontWeight: FontWeight.w800,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
             ),
-            const SizedBox(width: 8),
-            OutlinedButton.icon(
-              key: const ValueKey('lounge-block-upgrade-open'),
-              onPressed: () => openLoungeTileUpgradeScreen(context),
-              icon: const Icon(Icons.auto_awesome_rounded),
-              label: const Text('능력치 강화'),
-              style: OutlinedButton.styleFrom(
-                foregroundColor: LoungeBlockPalette.ink,
-                side: const BorderSide(color: LoungeBlockPalette.accent),
-                padding: const EdgeInsets.symmetric(
-                  vertical: 14,
-                  horizontal: 12,
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// 「혼자하기」 페이지: 무한 모드 · 스피드 모드 · 호롱이와 대결 + 아래 내 정보·강화 바로가기.
+class LoungeBlockSoloScreen extends ConsumerWidget {
+  const LoungeBlockSoloScreen({super.key});
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final balance = ref.watch(horongOrbControllerProvider).balance;
+    final levels = ref.watch(loungeBlockUpgradeControllerProvider);
+    final skills = ref.watch(loungeSkillControllerProvider);
+    final best = ref.watch(loungeBlockRankingRepositoryProvider).myBestScore;
+    final adminFree = ref.watch(horongOrbAdminBypassProvider);
+    final freeRemaining = ref.watch(loungeBlockFreePlaysRemainingProvider);
+    final enough =
+        adminFree || freeRemaining > 0 || balance >= HorongOrbCosts.loungePlay;
+    final upgradeTotal = LoungeBlockUpgrade.values.fold(
+      0,
+      (a, u) => a + levels.of(u),
+    );
+    final costText = adminFree
+        ? '개발자 무료'
+        : (freeRemaining > 0 ? '무료 횟수 먼저' : '구슬 1개');
+    return Scaffold(
+      backgroundColor: LoungeBlockPalette.bg,
+      appBar: AppBar(
+        backgroundColor: LoungeBlockPalette.bar,
+        foregroundColor: LoungeBlockPalette.ink,
+        title: Row(
+          children: [
+            const Text('혼자하기'),
+            const SizedBox(width: 10),
+            Flexible(
+              child: Text(
+                '블록게임 › 혼자하기',
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+                style: TextStyle(
+                  color: LoungeBlockPalette.soft.withValues(alpha: 0.9),
+                  fontSize: 13,
                 ),
               ),
             ),
           ],
         ),
-        const SizedBox(height: 8),
-        OutlinedButton.icon(
-          key: const ValueKey('lounge-block-speed-open'),
-          onPressed: () => startLoungeBlockRun(context, ref, speedMode: true),
-          icon: const Icon(Icons.timer_rounded),
-          label: const FittedBox(
-            fit: BoxFit.scaleDown,
-            child: Text('스피드 모드 · 3분 · 마지막 30초 점수 ×2'),
+        actions: [
+          Center(
+            child: Text(
+              '최고 ${formatLoungeScore(best)}점',
+              style: const TextStyle(
+                color: LoungeBlockPalette.soft,
+                fontWeight: FontWeight.w700,
+                fontSize: 13,
+              ),
+            ),
           ),
-          style: OutlinedButton.styleFrom(
-            foregroundColor: LoungeBlockPalette.ink,
-            side: const BorderSide(color: LoungeBlockPalette.accent),
-            padding: const EdgeInsets.symmetric(vertical: 10, horizontal: 12),
-            textStyle: const TextStyle(fontWeight: FontWeight.w900, fontSize: 14),
+          const SizedBox(width: 10),
+          const Padding(
+            padding: EdgeInsets.only(right: 12),
+            child: Center(child: LoungeOrbChip()),
           ),
-        ),
-        const SizedBox(height: 8),
-        // 블록게임 대전모드(1:1 · AI 연습 · 친구 8인 토너먼트).
-        OutlinedButton.icon(
-          key: const ValueKey('lounge-block-pvp-open'),
-          onPressed: () => openLoungePvpLobby(context),
-          icon: const Icon(Icons.sports_esports_rounded),
-          label: const FittedBox(
-            fit: BoxFit.scaleDown,
-            child: Text('대전모드 · 1:1 대결 · 친구 토너먼트'),
-          ),
-          style: OutlinedButton.styleFrom(
-            foregroundColor: LoungeBlockPalette.ink,
-            backgroundColor: const Color(0x33F2B84B),
-            side: const BorderSide(color: LoungeBlockPalette.accent),
-            padding: const EdgeInsets.symmetric(vertical: 10, horizontal: 12),
-            textStyle: const TextStyle(fontWeight: FontWeight.w900, fontSize: 14),
-          ),
-        ),
-      ],
-    );
-  }
-
-  /// 게임 규칙·장애물·스킬 게이지·강화 효과·장착 스킬 상세를 팝업으로 보여 준다.
-  Future<void> _showGameInfo(BuildContext context) {
-    return showDialog<void>(
-      context: context,
-      builder: (ctx) => Dialog(
-        key: const ValueKey('lounge-hub-info-dialog'),
-        backgroundColor: LoungeBlockPalette.panel,
-        insetPadding: const EdgeInsets.symmetric(horizontal: 24, vertical: 20),
-        shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(16),
-          side: const BorderSide(color: LoungeBlockPalette.line),
-        ),
-        child: ConstrainedBox(
-          constraints: const BoxConstraints(maxWidth: 640),
-          child: Padding(
-            padding: const EdgeInsets.fromLTRB(18, 14, 10, 10),
-            child: Column(
-              mainAxisSize: MainAxisSize.min,
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                Row(
+        ],
+      ),
+      body: SafeArea(
+        child: Padding(
+          padding: const EdgeInsets.fromLTRB(16, 12, 16, 12),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              if (!adminFree && freeRemaining > 0) ...[
+                Align(
+                  alignment: Alignment.centerLeft,
+                  child: LoungeBlockFreePlaysPill(remaining: freeRemaining),
+                ),
+                const SizedBox(height: 8),
+              ],
+              Expanded(
+                child: Row(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
-                    const Icon(
-                      Icons.info_outline_rounded,
-                      color: LoungeBlockPalette.accent,
-                    ),
-                    const SizedBox(width: 8),
-                    const Expanded(
-                      child: Text(
-                        '블록깨기 게임 정보',
-                        style: TextStyle(
-                          color: LoungeBlockPalette.ink,
-                          fontSize: 18,
-                          fontWeight: FontWeight.w900,
+                    Expanded(
+                      child: _SoloModeCard(
+                        previewKey: const ValueKey(
+                          'lounge-solo-preview-endless',
                         ),
+                        preview: const SizedBox(
+                          width: 104,
+                          height: 104,
+                          child: CustomPaint(painter: _MiniBoardPainter()),
+                        ),
+                        color: LoungeBlockPalette.accent,
+                        title: '블록깨기 · 무한 모드',
+                        lines: ['내 강화·스킬 반영', costText],
+                        buttonKey: const ValueKey('lounge-block-start'),
+                        buttonLabel: '시작',
+                        filled: true,
+                        enabledLook: enough,
+                        onPressed: () => startLoungeBlockRun(context, ref),
                       ),
                     ),
-                    IconButton(
-                      key: const ValueKey('lounge-hub-info-close'),
-                      onPressed: () => Navigator.of(ctx).pop(),
-                      icon: const Icon(
-                        Icons.close_rounded,
-                        color: LoungeBlockPalette.soft,
+                    const SizedBox(width: 14),
+                    Expanded(
+                      child: _SoloModeCard(
+                        previewKey: const ValueKey('lounge-solo-preview-speed'),
+                        preview: const _SpeedPreview(),
+                        color: LoungeBlockPalette.ink,
+                        title: '스피드 모드 · 3분',
+                        lines: ['마지막 30초 점수 ×2', costText],
+                        buttonKey: const ValueKey('lounge-block-speed-open'),
+                        buttonLabel: '시작',
+                        filled: false,
+                        enabledLook: enough,
+                        onPressed: () =>
+                            startLoungeBlockRun(context, ref, speedMode: true),
+                      ),
+                    ),
+                    const SizedBox(width: 14),
+                    Expanded(
+                      child: _SoloModeCard(
+                        previewKey: const ValueKey(
+                          'lounge-solo-preview-horong',
+                        ),
+                        preview: const _HorongPreview(),
+                        color: _kTogether,
+                        title: '호롱이와 대결',
+                        lines: const ['Lv.1~10 단계 도전', '무료 · 표준 스펙'],
+                        buttonKey: const ValueKey('lounge-solo-horong-open'),
+                        buttonLabel: '단계 고르기 ›',
+                        filled: false,
+                        enabledLook: true,
+                        onPressed: () => openLoungePvpHorong(context),
                       ),
                     ),
                   ],
                 ),
-                Flexible(
-                  child: SingleChildScrollView(
-                    padding: const EdgeInsets.only(right: 8, bottom: 4),
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        const _InfoSection(
-                          icon: Icons.grid_view_rounded,
-                          title: '게임 방법',
-                          lines: [
-                            '같은 색 블록을 4칸 이상 이어 붙이면 깨져요.',
-                            '색은 처음 3가지로 시작하고, 10,000점부터 4가지, 30,000점부터 5가지가 나와요.',
-                            '놓을 때마다 연달아 깨면 콤보 점수가 쑥쑥 올라가요.',
-                            '놓을 곳이 없고 바꾸기도 다 쓰면 한 판이 끝나요.',
-                          ],
-                        ),
-                        const _InfoSection(
-                          icon: Icons.landscape_rounded,
-                          title: '장애물',
-                          lines: [
-                            '바위: 옆에서 한 번 깨지면 부서져요.',
-                            '강철: 첫 번째에 금이 가고, 두 번째에 부서져요.',
-                            '판이 길어질수록 장애물이 더 자주, 더 많이 나오고 강철 비율도 높아져요.',
-                          ],
-                        ),
-                        const _InfoSection(
-                          icon: Icons.bolt_rounded,
-                          title: '스킬 게이지',
-                          lines: [
-                            '직접 놓아서 깬 블록만 게이지를 채워요(스킬로 깬 칸은 제외).',
-                            '게이지는 1~3단계까지 모이고, 스킬을 쓰면 모은 단계를 모두 써서 더 크게 터져요.',
-                          ],
-                        ),
-                        _InfoSection(
-                          icon: Icons.auto_awesome_rounded,
-                          title: '강화 효과',
-                          lines: [
-                            for (final u in LoungeBlockUpgrade.values)
-                              '${u.title} Lv.${levels.of(u)} · ${u.effectLabel(levels.of(u))}',
-                          ],
-                        ),
-                        _InfoSection(
-                          icon: Icons.stars_rounded,
-                          title: '장착 스킬',
-                          lines: skills.equippedSkills.isEmpty
-                              ? const ['아직 장착한 스킬이 없어요. 강화 페이지의 스킬 탭에서 골라요.']
-                              : [
-                                  for (final s in skills.equippedSkills)
-                                    '${s.kind.title} Lv.${s.level} · ${s.kind.levelSummary(s.level)}',
-                                ],
-                        ),
-                      ],
+              ),
+              if (!enough)
+                const Padding(
+                  padding: EdgeInsets.only(top: 6),
+                  child: Text(
+                    '구슬은 오늘의 미션(매일학습하기 3회 완료 2개 · 오답복습하기 1개)과 영어단어 S등급(내 학년 기준, 첫 달성 1개)으로 받아요. 입장에만 써요.',
+                    maxLines: 2,
+                    overflow: TextOverflow.ellipsis,
+                    style: TextStyle(
+                      color: LoungeBlockPalette.soft,
+                      fontSize: 12,
                     ),
                   ),
                 ),
-              ],
-            ),
+              const SizedBox(height: 10),
+              Container(
+                key: const ValueKey('lounge-solo-myinfo'),
+                padding: const EdgeInsets.fromLTRB(14, 8, 8, 8),
+                decoration: _kPanelDecoration,
+                child: Row(
+                  children: [
+                    const Text(
+                      '내 정보',
+                      style: TextStyle(
+                        color: LoungeBlockPalette.accent,
+                        fontWeight: FontWeight.w900,
+                        fontSize: 14,
+                      ),
+                    ),
+                    const SizedBox(width: 12),
+                    Expanded(
+                      child: Text(
+                        '강화 합계 Lv.$upgradeTotal · 장착 스킬 ${skills.equippedSkills.length}개 · 최고 ${formatLoungeScore(best)}점',
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: const TextStyle(
+                          color: LoungeBlockPalette.soft,
+                          fontSize: 13,
+                        ),
+                      ),
+                    ),
+                    TextButton(
+                      key: const ValueKey('lounge-solo-summary-open'),
+                      onPressed: () => showLoungeBlockHubSummary(context),
+                      child: const Text(
+                        '기록 보기 ›',
+                        style: TextStyle(
+                          color: LoungeBlockPalette.ink,
+                          fontWeight: FontWeight.w800,
+                        ),
+                      ),
+                    ),
+                    const SizedBox(width: 6),
+                    OutlinedButton.icon(
+                      key: const ValueKey('lounge-solo-upgrade-open'),
+                      onPressed: () => openLoungeTileUpgradeScreen(context),
+                      icon: const Icon(Icons.auto_awesome_rounded, size: 18),
+                      label: const Text('능력치 강화'),
+                      style: OutlinedButton.styleFrom(
+                        foregroundColor: LoungeBlockPalette.ink,
+                        side: const BorderSide(
+                          color: LoungeBlockPalette.accent,
+                        ),
+                        padding: const EdgeInsets.symmetric(
+                          vertical: 12,
+                          horizontal: 14,
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ],
           ),
         ),
+      ),
+    );
+  }
+}
+
+class _SoloModeCard extends StatelessWidget {
+  const _SoloModeCard({
+    required this.previewKey,
+    required this.preview,
+    required this.color,
+    required this.title,
+    required this.lines,
+    required this.buttonKey,
+    required this.buttonLabel,
+    required this.filled,
+    required this.enabledLook,
+    required this.onPressed,
+  });
+
+  final Key previewKey;
+  final Widget preview;
+  final Color color;
+  final String title;
+  final List<String> lines;
+  final Key buttonKey;
+  final String buttonLabel;
+  final bool filled;
+  final bool enabledLook;
+  final VoidCallback onPressed;
+
+  @override
+  Widget build(BuildContext context) {
+    final buttonStyle = filled
+        ? FilledButton.styleFrom(
+            backgroundColor: enabledLook
+                ? LoungeBlockPalette.accent
+                : const Color(0xFF8A7A5E),
+            foregroundColor: LoungeBlockPalette.bg,
+            padding: const EdgeInsets.symmetric(vertical: 9),
+            textStyle: const TextStyle(
+              fontWeight: FontWeight.w900,
+              fontSize: 15,
+            ),
+          )
+        : OutlinedButton.styleFrom(
+            foregroundColor: LoungeBlockPalette.ink,
+            side: BorderSide(color: color.withValues(alpha: 0.8)),
+            padding: const EdgeInsets.symmetric(vertical: 9),
+            textStyle: const TextStyle(
+              fontWeight: FontWeight.w900,
+              fontSize: 15,
+            ),
+          );
+    return Container(
+      padding: const EdgeInsets.fromLTRB(10, 8, 10, 8),
+      decoration: BoxDecoration(
+        color: LoungeBlockPalette.panel,
+        borderRadius: BorderRadius.circular(16),
+        border: Border.all(
+          color: filled
+              ? LoungeBlockPalette.accent.withValues(alpha: 0.8)
+              : LoungeBlockPalette.line,
+          width: filled ? 1.8 : 1.2,
+        ),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Expanded(
+            child: Center(
+              child: AspectRatio(
+                aspectRatio: 16 / 9,
+                child: Container(
+                  key: previewKey,
+                  decoration: BoxDecoration(
+                    color: const Color(0xFF1A130D),
+                    borderRadius: BorderRadius.circular(10),
+                    border: Border.all(color: LoungeBlockPalette.line),
+                  ),
+                  padding: const EdgeInsets.all(6),
+                  child: FittedBox(fit: BoxFit.contain, child: preview),
+                ),
+              ),
+            ),
+          ),
+          const SizedBox(height: 6),
+          FittedBox(
+            fit: BoxFit.scaleDown,
+            child: Text(
+              title,
+              style: TextStyle(
+                color: color,
+                fontSize: 19,
+                fontWeight: FontWeight.w900,
+              ),
+            ),
+          ),
+          for (final l in lines)
+            Text(
+              l,
+              textAlign: TextAlign.center,
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              style: const TextStyle(
+                color: LoungeBlockPalette.soft,
+                fontSize: 12.5,
+              ),
+            ),
+          const SizedBox(height: 6),
+          if (filled)
+            FilledButton(
+              key: buttonKey,
+              onPressed: onPressed,
+              style: buttonStyle,
+              child: Text(buttonLabel),
+            )
+          else
+            OutlinedButton(
+              key: buttonKey,
+              onPressed: onPressed,
+              style: buttonStyle,
+              child: Text(buttonLabel),
+            ),
+        ],
+      ),
+    );
+  }
+}
+
+class _SpeedPreview extends StatelessWidget {
+  const _SpeedPreview();
+
+  @override
+  Widget build(BuildContext context) {
+    return const SizedBox(
+      width: 160,
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          Icon(Icons.timer_rounded, size: 40, color: LoungeBlockPalette.accent),
+          SizedBox(height: 4),
+          Text(
+            '3:00',
+            style: TextStyle(
+              color: LoungeBlockPalette.ink,
+              fontSize: 22,
+              fontWeight: FontWeight.w900,
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class _HorongPreview extends StatelessWidget {
+  const _HorongPreview();
+
+  @override
+  Widget build(BuildContext context) {
+    return SizedBox(
+      width: 160,
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          Container(
+            width: 46,
+            height: 46,
+            alignment: Alignment.center,
+            decoration: BoxDecoration(
+              shape: BoxShape.circle,
+              border: Border.all(color: _kTogether, width: 2),
+            ),
+            child: const Icon(
+              Icons.smart_toy_rounded,
+              color: _kTogether,
+              size: 28,
+            ),
+          ),
+          const SizedBox(height: 4),
+          const Text(
+            'Lv.1 ~ Lv.10',
+            style: TextStyle(
+              color: LoungeBlockPalette.ink,
+              fontSize: 14,
+              fontWeight: FontWeight.w800,
+            ),
+          ),
+        ],
       ),
     );
   }
@@ -1075,14 +1588,20 @@ class _ShardChip extends ConsumerWidget {
         decoration: BoxDecoration(
           color: Colors.black.withValues(alpha: 0.35),
           borderRadius: BorderRadius.circular(999),
-          border: Border.all(color: const Color(0xFF7CE7FF).withValues(alpha: 0.7)),
+          border: Border.all(
+            color: const Color(0xFF7CE7FF).withValues(alpha: 0.7),
+          ),
         ),
         child: Padding(
           padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 5),
           child: Row(
             mainAxisSize: MainAxisSize.min,
             children: [
-              const Icon(Icons.auto_awesome_rounded, size: 15, color: Color(0xFF7CE7FF)),
+              const Icon(
+                Icons.auto_awesome_rounded,
+                size: 15,
+                color: Color(0xFF7CE7FF),
+              ),
               const SizedBox(width: 6),
               Text(
                 '별빛 파편 $balance',

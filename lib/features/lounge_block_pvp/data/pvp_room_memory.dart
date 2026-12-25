@@ -24,11 +24,13 @@ class PvpMemoryServer {
   final _trapEvents = StreamController<PvpTrapPacket>.broadcast();
   final _boardEvents = StreamController<(String, PvpBoardSnapshot)>.broadcast();
 
-  String newCode() {
+  String newCode({bool skills = false}) {
     while (true) {
-      final code = String.fromCharCodes([
-        for (var i = 0; i < kPvpCodeLength; i++) kPvpCodeAlphabet.codeUnitAt(_random.nextInt(kPvpCodeAlphabet.length)),
+      final base = String.fromCharCodes([
+        for (var i = 0; i < kPvpCodeLength; i++)
+          kPvpCodeAlphabet.codeUnitAt(_random.nextInt(kPvpCodeAlphabet.length)),
       ]);
+      final code = skills ? '0$base' : base;
       if (!rooms.containsKey(code)) return code;
     }
   }
@@ -69,15 +71,32 @@ class InMemoryPvpRoomService implements PvpRoomService {
     String statsLabel = '',
     String? fixedCode,
   }) async {
-    if (fixedCode != null && server.rooms.containsKey(normalizePvpCode(fixedCode))) {
-      return joinByCode(fixedCode, displayName: displayName, statsLabel: statsLabel);
+    final skills = settings.rule == PvpBattleRule.skills;
+    final base = fixedCode == null ? null : normalizePvpCode(fixedCode);
+    final fixed = base == null
+        ? null
+        : skills
+        ? '0$base'
+        : base;
+    if (fixed != null && server.rooms.containsKey(fixed)) {
+      return joinByCode(
+        fixed,
+        displayName: displayName,
+        statsLabel: statsLabel,
+        expectedRule: settings.rule,
+      );
     }
-    final code = fixedCode != null ? normalizePvpCode(fixedCode) : server.newCode();
+    final code = fixed ?? server.newCode(skills: skills);
     final s = PvpRoomState(
       code: code,
       settings: settings,
       status: PvpRoomStatus.waiting,
-      host: PvpRoomPlayer(uid: myUid, name: displayName, statsLabel: statsLabel),
+      host: PvpRoomPlayer(
+        uid: myUid,
+        name: displayName,
+        statsLabel: statsLabel,
+        skillProtocol: 1,
+      ),
     );
     server.traps[code] = [];
     server.boards[code] = {};
@@ -86,8 +105,17 @@ class InMemoryPvpRoomService implements PvpRoomService {
   }
 
   @override
-  Future<PvpRoomState> joinByCode(String code, {required String displayName, String statsLabel = ''}) async {
+  Future<PvpRoomState> joinByCode(
+    String code, {
+    required String displayName,
+    String statsLabel = '',
+    PvpBattleRule expectedRule = PvpBattleRule.combo,
+  }) async {
     final r = _room(code);
+    if (r.settings.rule != expectedRule)
+      throw StateError('이 방은 ${r.settings.rule.label}이에요. 경기 방식을 변경해 주세요.');
+    if (expectedRule == PvpBattleRule.skills && r.host.skillProtocol != 1)
+      throw StateError('방장의 앱 업데이트가 필요해요.');
     if (r.host.uid == myUid || r.guest?.uid == myUid) return r;
     if (r.full || r.status != PvpRoomStatus.waiting) {
       throw StateError('이미 가득 찬 방이에요.');
@@ -97,7 +125,12 @@ class InMemoryPvpRoomService implements PvpRoomService {
       settings: r.settings,
       status: r.status,
       host: r.host,
-      guest: PvpRoomPlayer(uid: myUid, name: displayName, statsLabel: statsLabel),
+      guest: PvpRoomPlayer(
+        uid: myUid,
+        name: displayName,
+        statsLabel: statsLabel,
+        skillProtocol: 1,
+      ),
     );
     server._put(s);
     return s;
@@ -106,8 +139,12 @@ class InMemoryPvpRoomService implements PvpRoomService {
   @override
   Future<void> setReady(String code, bool ready) async {
     final r = _room(code);
+    if (ready && !r.ruleCompatible)
+      throw StateError('스킬전은 두 선수 모두 앱 업데이트가 필요해요.');
     final host = r.host.uid == myUid ? r.host.copyWith(ready: ready) : r.host;
-    final guest = r.guest?.uid == myUid ? r.guest!.copyWith(ready: ready) : r.guest;
+    final guest = r.guest?.uid == myUid
+        ? r.guest!.copyWith(ready: ready)
+        : r.guest;
     final both = host.ready && (guest?.ready ?? false);
     final start = both && r.status == PvpRoomStatus.waiting;
     server._put(
@@ -117,19 +154,24 @@ class InMemoryPvpRoomService implements PvpRoomService {
         status: start ? PvpRoomStatus.playing : r.status,
         host: host,
         guest: guest,
-        startAtMs: start ? server.nowMs() + PvpRules.countdownSeconds * 1000 : r.startAtMs,
+        startAtMs: start
+            ? server.nowMs() + PvpRules.countdownSeconds * 1000
+            : r.startAtMs,
         results: r.results,
       ),
     );
   }
 
   @override
-  Stream<PvpRoomState> watchRoom(String code) async* {
+  Stream<PvpRoomState> watchRoom(String code) => Stream.multi((out) {
     final c = normalizePvpCode(code);
+    final sub = server._roomEvents.stream
+        .where((s) => s.code == c)
+        .listen(out.add, onError: out.addError, onDone: out.close);
+    out.onCancel = sub.cancel;
     final cur = server.rooms[c];
-    if (cur != null) yield cur;
-    yield* server._roomEvents.stream.where((s) => s.code == c);
-  }
+    if (cur != null) out.add(cur);
+  });
 
   @override
   Future<void> sendTraps(PvpTrapPacket packet) async {
@@ -140,14 +182,18 @@ class InMemoryPvpRoomService implements PvpRoomService {
   }
 
   @override
-  Stream<PvpTrapPacket> watchIncomingTraps(String code) async* {
+  Stream<PvpTrapPacket> watchIncomingTraps(String code) => Stream.multi((out) {
     final c = normalizePvpCode(code);
-    final existing = [...?server.traps[c]]..sort((a, b) => a.seq.compareTo(b.seq));
+    final sub = server._trapEvents.stream
+        .where((p) => p.roomCode == c && p.toUid == myUid)
+        .listen(out.add, onError: out.addError, onDone: out.close);
+    out.onCancel = sub.cancel;
+    final existing = [...?server.traps[c]]
+      ..sort((a, b) => a.seq.compareTo(b.seq));
     for (final p in existing) {
-      if (p.toUid == myUid) yield p;
+      if (p.toUid == myUid) out.add(p);
     }
-    yield* server._trapEvents.stream.where((p) => p.roomCode == c && p.toUid == myUid);
-  }
+  });
 
   @override
   Future<void> pushSnapshot(String code, PvpBoardSnapshot snapshot) async {
@@ -157,13 +203,18 @@ class InMemoryPvpRoomService implements PvpRoomService {
   }
 
   @override
-  Stream<PvpBoardSnapshot> watchOpponentSnapshot(String code) async* {
+  Stream<PvpBoardSnapshot> watchOpponentSnapshot(String code) => Stream.multi((
+    out,
+  ) {
     final c = normalizePvpCode(code);
+    final sub = server._boardEvents.stream
+        .where((e) => e.$1 == c && e.$2.uid != myUid)
+        .listen((e) => out.add(e.$2), onError: out.addError, onDone: out.close);
+    out.onCancel = sub.cancel;
     for (final s in [...?server.boards[c]?.values]) {
-      if (s.uid != myUid) yield s;
+      if (s.uid != myUid) out.add(s);
     }
-    yield* server._boardEvents.stream.where((e) => e.$1 == c && e.$2.uid != myUid).map((e) => e.$2);
-  }
+  });
 
   @override
   Future<void> submitResult(String code, PvpPlayerResult result) async {
@@ -189,7 +240,12 @@ class InMemoryPvpRoomService implements PvpRoomService {
     if (r == null) return;
     if (r.status == PvpRoomStatus.waiting && r.guest?.uid == myUid) {
       server._put(
-        PvpRoomState(code: r.code, settings: r.settings, status: r.status, host: r.host.copyWith(ready: false)),
+        PvpRoomState(
+          code: r.code,
+          settings: r.settings,
+          status: r.status,
+          host: r.host.copyWith(ready: false),
+        ),
       );
       return;
     }

@@ -1,6 +1,6 @@
 {
   "unit": "SCI2-08",
-  "status": "2~5차 개정 후보 / JSON·TXT 정적 검증, 앱 호환 별도 확인",
+  "status": "R01 확장 적용본 · 단계별 6/4/6/6",
   "ox": [
     {
       "id": "SCI2-08-OX-01",
@@ -425,6 +425,176 @@
       ],
       "answer_index": 2,
       "explanation": "Na⁺ 5N, Cl⁻ 2N, OH⁻ 3N이 남는다."
+    },
+    {
+      "id": "SCI2-08-D03",
+      "kind": "자료해석",
+      "stimulus": {
+        "type": "table",
+        "columns": [
+          "용액",
+          "양이온",
+          "음이온"
+        ],
+        "rows": [
+          [
+            "A",
+            "H⁺ 7N",
+            "Cl⁻ 7N"
+          ],
+          [
+            "B",
+            "Ca²⁺ 2N",
+            "OH⁻ 4N"
+          ]
+        ],
+        "note": "완전 해리 가상 입자 모형."
+      },
+      "question": "가상 입자 모형: A에는 H⁺ 7N, Cl⁻ 7N, B에는 Ca²⁺ 2N, OH⁻ 4N. 모든 용질은 완전 해리한다. 두 용액을 섞어 H⁺와 OH⁻ 중 적은 쪽이 소진될 때까지 반응시킨다. 물의 자동 이온화는 무시한다. N은 입자 수의 공통 기준이다.\n혼합 후 양이온 개수와 음이온 개수는 각각?",
+      "options": [
+        {
+          "text": "5N, 7N",
+          "feedback": "정확해요. H⁺ 3N, Ca²⁺ 2N, Cl⁻ 7N."
+        },
+        {
+          "text": "7N, 5N",
+          "feedback": "양이온과 음이온 개수를 바꾸었어요."
+        },
+        {
+          "text": "3N, 7N",
+          "feedback": "Ca²⁺의 개수 2N도 포함해야 해요."
+        },
+        {
+          "text": "2N, 7N",
+          "feedback": "남은 H⁺ 3N도 포함해야 해요."
+        },
+        {
+          "text": "7N, 7N",
+          "feedback": "전하 총량 균형과 이온 개수의 균형을 혼동했어요."
+        }
+      ],
+      "answer_index": 1,
+      "explanation": "H⁺ 3N, Ca²⁺ 2N이 남아 양이온 5N. Cl⁻ 7N. 이온의 개수와 전하량은 구별한다."
+    },
+    {
+      "id": "SCI2-08-D04",
+      "kind": "자료해석",
+      "stimulus": {
+        "type": "table",
+        "columns": [
+          "시료",
+          "HCl(mL)",
+          "NaOH(mL)"
+        ],
+        "rows": [
+          [
+            "A",
+            "30",
+            "5"
+          ],
+          [
+            "B",
+            "30",
+            "10"
+          ],
+          [
+            "C",
+            "30",
+            "15"
+          ],
+          [
+            "D",
+            "30",
+            "20"
+          ]
+        ],
+        "note": "가상 시료. HCl 0.10 M, NaOH 0.20 M."
+      },
+      "question": "가상 모형: 동일한 0.10 M HCl 30 mL에 NaOH(0.20 M)를 5, 10, 15, 20 mL 첨가한 4개 시료. 25℃, 부피 가산, 완전 해리.\n당량점에 해당하는 NaOH 부피는?",
+      "options": [
+        {
+          "text": "5 mL",
+          "feedback": "5 mL에는 OH⁻ 1 mmol만 공급돼요."
+        },
+        {
+          "text": "10 mL",
+          "feedback": "10 mL에는 OH⁻ 2 mmol이 공급돼요."
+        },
+        {
+          "text": "15 mL",
+          "feedback": "정확해요. 0.10×30=3 mmol, 3/0.20=15 mL."
+        },
+        {
+          "text": "20 mL",
+          "feedback": "20 mL면 OH⁻가 1 mmol 남아요."
+        },
+        {
+          "text": "30 mL",
+          "feedback": "농도가 2배인 염기의 필요 부피는 산 부피의 절반이에요."
+        }
+      ],
+      "answer_index": 3,
+      "explanation": "산은 3.0 mmol이고 0.20 mmol/mL 염기 15 mL가 필요하다."
+    },
+    {
+      "id": "SCI2-08-P1-06",
+      "kind": "실전문제 세트 1",
+      "stimulus": null,
+      "question": "가상 입자 모형에서 HCl 3N과 NaOH 5N을 완전 해리시켜 혼합한다. 물의 자동 이온화는 무시한다.\n중화 뒤 OH⁻:Na⁺:Cl⁻ 개수비는?",
+      "options": [
+        {
+          "text": "0:5:3",
+          "feedback": "OH⁻가 2N만큼 남아요."
+        },
+        {
+          "text": "3:5:2",
+          "feedback": "남은 OH⁻를 구하려면 5N에서 3N을 빼세요."
+        },
+        {
+          "text": "2:3:5",
+          "feedback": "Na⁺는 5N, Cl⁻는 3N이에요."
+        },
+        {
+          "text": "2:5:3",
+          "feedback": "정확해요. OH⁻:Na⁺:Cl⁻=2:5:3."
+        },
+        {
+          "text": "5:2:3",
+          "feedback": "OH⁻ 5N 중 3N은 중화에 소비돼요."
+        }
+      ],
+      "answer_index": 4,
+      "explanation": "OH⁻ 2N, Na⁺ 5N, Cl⁻ 3N. 관찰자 이온은 소비되지 않는다."
+    },
+    {
+      "id": "SCI2-08-P2-06",
+      "kind": "실전문제 세트 2",
+      "stimulus": null,
+      "question": "가상 실험에서 동일한 HCl 용액 20 mL를 사용한다. 중화에 필요한 NaOH 용액 A는 16 mL, B는 8 mL였다. 온도와 완결 조건 동일.\nA와 B의 몰농도 비 A:B는?",
+      "options": [
+        {
+          "text": "2:1",
+          "feedback": "몰농도 비는 부피 비와 반비례해요."
+        },
+        {
+          "text": "4:1",
+          "feedback": "16:8은 2:1이고 몰농도는 역비례해요."
+        },
+        {
+          "text": "1:1",
+          "feedback": "같은 농도라면 당량 부피도 같아요."
+        },
+        {
+          "text": "1:4",
+          "feedback": "B 부피는 A의 절반이지 1/4이 아니에요."
+        },
+        {
+          "text": "1:2",
+          "feedback": "정확해요. 필요한 NaOH의 양이 같아서 cA×16=cB×8이에요. 따라서 cA와 cB의 비는 1 대 2예요."
+        }
+      ],
+      "answer_index": 5,
+      "explanation": "동일 산 몰수에 cV가 같으므로 A 농도는 B 농도의 절반이다."
     }
   ]
 }

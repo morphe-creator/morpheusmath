@@ -22,22 +22,42 @@ enum PvpRoomStatus {
   /// 끝남(결과 두 개가 모였거나 한쪽이 나감).
   finished;
 
-  static PvpRoomStatus fromName(Object? v) =>
-      values.firstWhere((s) => s.name == v, orElse: () => PvpRoomStatus.waiting);
+  static PvpRoomStatus fromName(Object? v) => values.firstWhere(
+    (s) => s.name == v,
+    orElse: () => PvpRoomStatus.waiting,
+  );
 }
 
 class PvpRoomPlayer {
-  const PvpRoomPlayer({required this.uid, required this.name, this.ready = false, this.statsLabel = ''});
+  const PvpRoomPlayer({
+    required this.uid,
+    required this.name,
+    this.ready = false,
+    this.statsLabel = '',
+    this.skillProtocol = 0,
+  });
 
   final String uid;
   final String name;
   final bool ready;
   final String statsLabel;
+  final int skillProtocol;
 
-  PvpRoomPlayer copyWith({bool? ready}) =>
-      PvpRoomPlayer(uid: uid, name: name, ready: ready ?? this.ready, statsLabel: statsLabel);
+  PvpRoomPlayer copyWith({bool? ready}) => PvpRoomPlayer(
+    uid: uid,
+    name: name,
+    ready: ready ?? this.ready,
+    statsLabel: statsLabel,
+    skillProtocol: skillProtocol,
+  );
 
-  Map<String, Object?> toMap() => {'uid': uid, 'name': name, 'ready': ready, 'statsLabel': statsLabel};
+  Map<String, Object?> toMap() => {
+    'uid': uid,
+    'name': name,
+    'ready': ready,
+    'statsLabel': statsLabel,
+    if (skillProtocol > 0) 'skillProtocol': skillProtocol,
+  };
 
   static PvpRoomPlayer? fromMap(Object? raw) {
     if (raw is! Map || raw['uid'] is! String) return null;
@@ -46,6 +66,7 @@ class PvpRoomPlayer {
       name: (raw['name'] as String?) ?? '',
       ready: raw['ready'] == true,
       statsLabel: (raw['statsLabel'] as String?) ?? '',
+      skillProtocol: (raw['skillProtocol'] as num?)?.toInt() ?? 0,
     );
   }
 }
@@ -117,10 +138,15 @@ class PvpRoomState {
 
   bool get full => guest != null;
   bool get bothReady => host.ready && (guest?.ready ?? false);
+  bool get ruleCompatible =>
+      settings.rule == PvpBattleRule.combo ||
+      (host.skillProtocol == 1 && guest?.skillProtocol == 1);
 
-  PvpRoomPlayer? player(String uid) => host.uid == uid ? host : (guest?.uid == uid ? guest : null);
+  PvpRoomPlayer? player(String uid) =>
+      host.uid == uid ? host : (guest?.uid == uid ? guest : null);
 
-  PvpRoomPlayer? opponentOf(String uid) => host.uid == uid ? guest : (guest?.uid == uid ? host : null);
+  PvpRoomPlayer? opponentOf(String uid) =>
+      host.uid == uid ? guest : (guest?.uid == uid ? host : null);
 
   Map<String, Object?> toMap() => {
     'code': code,
@@ -137,9 +163,14 @@ class PvpRoomState {
     final host = PvpRoomPlayer.fromMap(raw['host']);
     if (host == null) return null;
     final rs = raw['results'];
+    final code = (raw['code'] as String?) ?? '';
+    final settings = PvpMatchSettings.fromMap(raw['settings']);
     return PvpRoomState(
-      code: (raw['code'] as String?) ?? '',
-      settings: PvpMatchSettings.fromMap(raw['settings']),
+      code: code,
+      // 구버전 클라이언트가 문서를 다시 써도 스킬 방을 콤보 방으로 바꾸지 않는다.
+      settings: code.startsWith('0')
+          ? settings.copyWith(rule: PvpBattleRule.skills)
+          : settings,
       status: PvpRoomStatus.fromName(raw['status']),
       host: host,
       guest: PvpRoomPlayer.fromMap(raw['guest']),
@@ -147,7 +178,8 @@ class PvpRoomState {
       results: {
         if (rs is Map)
           for (final e in rs.entries)
-            if (PvpPlayerResult.fromMap(e.value) != null) e.key.toString(): PvpPlayerResult.fromMap(e.value)!,
+            if (PvpPlayerResult.fromMap(e.value) != null)
+              e.key.toString(): PvpPlayerResult.fromMap(e.value)!,
       },
     );
   }
@@ -208,7 +240,9 @@ class PvpTrapPacket {
       fromUid: (raw['fromUid'] as String?) ?? '',
       toUid: (raw['toUid'] as String?) ?? '',
       seq: (raw['seq'] as num?)?.toInt() ?? 0,
-      tiles: tiles is List ? [for (final t in tiles) (t as num).toInt()] : const [],
+      tiles: tiles is List
+          ? [for (final t in tiles) (t as num).toInt()]
+          : const [],
       combo: (raw['combo'] as num?)?.toInt() ?? 0,
       offset: (raw['offset'] as num?)?.toInt() ?? 0,
       sentAtMs: (raw['sentAtMs'] as num?)?.toInt() ?? 0,
@@ -231,6 +265,11 @@ class PvpBoardSnapshot {
     this.trapsReceived = 0,
     this.alive = true,
     this.rev = 0,
+    this.skillProtocol = 0,
+    this.skillStage = 0,
+    this.skillCastCount = 0,
+    this.lastSkillKind = '',
+    this.lastSkillStage = 0,
   });
 
   final String uid;
@@ -247,6 +286,13 @@ class PvpBoardSnapshot {
   final int trapsReceived;
   final bool alive;
   final int rev;
+
+  /// 0=구버전(스킬 미지원). 같은 버전의 두 선수끼리만 발동을 허용한다.
+  final int skillProtocol;
+  final int skillStage;
+  final int skillCastCount;
+  final String lastSkillKind;
+  final int lastSkillStage;
 
   static const int n = PvpRules.boardSize;
 
@@ -280,6 +326,11 @@ class PvpBoardSnapshot {
     'trapsReceived': trapsReceived,
     'alive': alive,
     'rev': rev,
+    'skillProtocol': skillProtocol,
+    'skillStage': skillStage,
+    'skillCastCount': skillCastCount,
+    'lastSkillKind': lastSkillKind,
+    'lastSkillStage': lastSkillStage,
   };
 
   static PvpBoardSnapshot? fromMap(Object? raw) {
@@ -292,13 +343,20 @@ class PvpBoardSnapshot {
       score: i('score'),
       combo: i('combo'),
       pendingTraps: i('pendingTraps'),
-      pendingPreview: pv is List ? [for (final t in pv) (t as num).toInt()] : const [],
+      pendingPreview: pv is List
+          ? [for (final t in pv) (t as num).toInt()]
+          : const [],
       maxCombo: i('maxCombo'),
       trapsSent: i('trapsSent'),
       trapsOffset: i('trapsOffset'),
       trapsReceived: i('trapsReceived'),
       alive: raw['alive'] != false,
       rev: i('rev'),
+      skillProtocol: i('skillProtocol'),
+      skillStage: i('skillStage'),
+      skillCastCount: i('skillCastCount'),
+      lastSkillKind: (raw['lastSkillKind'] as String?) ?? '',
+      lastSkillStage: i('lastSkillStage'),
     );
   }
 }
@@ -320,7 +378,12 @@ abstract class PvpRoomService {
   });
 
   /// 초대 코드로 들어간다. 없거나 가득 찼으면 [StateError].
-  Future<PvpRoomState> joinByCode(String code, {required String displayName, String statsLabel = ''});
+  Future<PvpRoomState> joinByCode(
+    String code, {
+    required String displayName,
+    String statsLabel = '',
+    PvpBattleRule expectedRule = PvpBattleRule.combo,
+  });
 
   /// 준비 완료. 둘 다 준비되면 서버가 `playing` + 3초 뒤 시작 시각을 기록한다.
   Future<void> setReady(String code, bool ready);
@@ -348,4 +411,5 @@ abstract class PvpRoomService {
 const String kPvpCodeAlphabet = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
 const int kPvpCodeLength = 6;
 
-String normalizePvpCode(String raw) => raw.trim().toUpperCase().replaceAll(RegExp('[^A-Z0-9]'), '');
+String normalizePvpCode(String raw) =>
+    raw.trim().toUpperCase().replaceAll(RegExp('[^A-Z0-9]'), '');

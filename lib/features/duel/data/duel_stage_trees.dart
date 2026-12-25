@@ -1,4 +1,7 @@
+import 'package:flutter/foundation.dart';
+import 'package:morpheusmath/features/duel/data/duel_math_question_factory.dart';
 import 'package:morpheusmath/features/duel/data/duel_question_factory.dart';
+import 'package:morpheusmath/features/duel/data/duel_repository.dart';
 import 'revised_duel_electives.dart';
 import 'package:morpheusmath/features/duel/data/duel_word_question_factory.dart';
 import 'package:morpheusmath/features/english_grammar/data/grammar_basic_unit1.dart';
@@ -8,9 +11,13 @@ import 'package:morpheusmath/features/history/data/history_forest.dart';
 import 'package:morpheusmath/features/korean_grammar/data/korean_grammar_forest.dart';
 import 'package:morpheusmath/features/math_training/data/high_function_levels.dart';
 import 'package:morpheusmath/features/math_training/data/skill_levels.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/elem_advanced_registry.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/elem_advanced_study_catalog.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/elem_courses.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/elem_homework.dart';
+import 'package:morpheusmath/features/math_training/elementary/domain/elem_advanced.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_course.dart';
+import 'package:morpheusmath/features/math_training/elementary/domain/elem_high_subject.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/elem_legacy_links.dart';
 import 'package:morpheusmath/features/math_training/domain/grade_band.dart';
 import 'package:morpheusmath/features/math_training/domain/grading_calculator.dart';
@@ -50,7 +57,7 @@ class DuelStageTrees {
     DuelMathScope mathScope = DuelMathScope.basic,
   }) async {
     return switch (subject) {
-      HomeworkSubject.math => mathTree(scope: mathScope),
+      HomeworkSubject.math => _mathPickerTree(mathScope),
       HomeworkSubject.grammar => grammarTree(),
       HomeworkSubject.word => wordTree(),
       HomeworkSubject.korean => koreanTree(),
@@ -63,6 +70,32 @@ class DuelStageTrees {
       HomeworkSubject.nonfiction => const <HomeworkTreeNode>[],
     };
   }
+
+  static Future<Map<DuelMathScope, List<HomeworkTreeNode>>>? _mathTreeLoad;
+
+  static Future<List<HomeworkTreeNode>> _mathPickerTree(
+    DuelMathScope scope,
+  ) async {
+    // Sample all new stage pools off the UI isolate, caching across scope taps.
+    final pending = _mathTreeLoad ??= compute(
+      _buildMathPickerTrees,
+      null,
+      debugLabel: 'duel-math-stage-preflight',
+    );
+    try {
+      return (await pending)[scope]!;
+    } catch (_) {
+      if (identical(_mathTreeLoad, pending)) _mathTreeLoad = null;
+      rethrow;
+    }
+  }
+
+  static Map<DuelMathScope, List<HomeworkTreeNode>> _buildMathPickerTrees(
+    Object? _,
+  ) => {
+    for (final scope in DuelMathScope.values)
+      scope: List.unmodifiable(mathTree(scope: scope)),
+  };
 
   /// 지금 생성기로는 대결 문항이 하나도 나오지 않는 레벨(동물 세기·터치 활동 등).
   /// 고르면 빈 대결이 되므로 대결 트리에서만 숨긴다. 레벨·숙제·진도는 그대로다.
@@ -165,6 +198,8 @@ class DuelStageTrees {
       (title: '중등 수학학습소', grades: [7, 8, 9]),
     ];
     return [
+      ..._highLabMathTree(scope),
+      ..._auditedLowerAdvancedTree(scope),
       for (final band in bands)
         if (band.grades.any(grades.containsKey))
           HomeworkTreeNode(
@@ -188,6 +223,135 @@ class DuelStageTrees {
             ],
           ),
     ];
+  }
+
+  static final _modernAvailability = <String, bool>{};
+
+  static bool _hasModernDuel(String stageId) => _modernAvailability.putIfAbsent(
+    stageId,
+    () => DuelMathQuestionFactory.canOfferModernStage(
+      stageId,
+      minimum: DuelRepository.minQuestionCount,
+    ),
+  );
+
+  static List<HomeworkTreeNode> _highLabMathTree(DuelMathScope scope) {
+    final groups = <HomeworkTreeNode>[];
+    for (final grade in ElemCourses.highGrades) {
+      final units = ElemCourses.forGrade(grade)!.units;
+      final projected = ElemHighSubject.values.where((s) => s.grade == grade);
+      final projectedIds = {for (final s in projected) ...s.unitIds};
+      void addGroup(String key, String title, Iterable<ElemUnit> group) {
+        final children = [
+          for (final unit in group)
+            ?_modernUnitNode(unit, scope, auditedOnly: false),
+        ];
+        if (children.isEmpty) return;
+        groups.add(
+          HomeworkTreeNode(
+            id: 'duel-elem-high:$key',
+            titleKo: title,
+            children: children,
+          ),
+        );
+      }
+
+      addGroup(
+        'grade-$grade',
+        '고${grade - 9} · 공통/기타 단원',
+        units.where(
+          (unit) =>
+              !projectedIds.contains(unit.id) && !unit.id.startsWith('h3-ai'),
+        ),
+      );
+      for (final subject in projected) {
+        addGroup(
+          subject.name,
+          subject.label,
+          units.where((unit) => subject.unitIds.contains(unit.id)),
+        );
+      }
+    }
+    if (groups.isEmpty) return const [];
+    return [
+      HomeworkTreeNode(
+        id: 'duel-elem:high',
+        titleKo: '고등 수학학습소',
+        children: groups,
+      ),
+    ];
+  }
+
+  static List<HomeworkTreeNode> _auditedLowerAdvancedTree(DuelMathScope scope) {
+    if (scope == DuelMathScope.basic) return const [];
+    final grades = <HomeworkTreeNode>[];
+    for (final grade in ElemLegacyLinks.grades) {
+      final course = ElemCourses.forGrade(grade);
+      if (course == null) continue;
+      final units = [
+        for (final unit in course.units)
+          ?_modernUnitNode(unit, scope, auditedOnly: true),
+      ];
+      if (units.isEmpty) continue;
+      grades.add(
+        HomeworkTreeNode(
+          id: 'duel-elem-advanced-grade:$grade',
+          titleKo: elemCourseTitle(grade),
+          children: units,
+        ),
+      );
+    }
+    if (grades.isEmpty) return const [];
+    return [
+      HomeworkTreeNode(
+        id: 'duel-elem:advanced-audited',
+        titleKo: '초·중등 유형별 응용·심화',
+        children: grades,
+      ),
+    ];
+  }
+
+  static HomeworkTreeNode? _modernUnitNode(
+    ElemUnit unit,
+    DuelMathScope scope, {
+    required bool auditedOnly,
+  }) {
+    final leaves = <HomeworkTreeNode>[];
+    void add(String treeId, String title) {
+      final stageId = ElemHomework.stageIdOf(treeId);
+      if (!_hasModernDuel(stageId)) return;
+      leaves.add(HomeworkTreeNode(id: stageId, titleKo: title));
+    }
+
+    if (!auditedOnly) {
+      for (final tree in unit.allTrees) {
+        final advanced = tree.cycle == ElemCycle.applied;
+        if (scope == DuelMathScope.basic && advanced) continue;
+        if (scope == DuelMathScope.advanced && !advanced) continue;
+        add(tree.id, plainMathTitle(tree.title));
+      }
+    }
+    if (scope != DuelMathScope.basic) {
+      final ladder = ElemAdvancedRegistry.forUnit(unit.id);
+      if (ladder != null) {
+        for (final step in ladder.steps) {
+          if (auditedOnly &&
+              ElemAdvancedStudyCatalog.plans(ladder.unitId, step) == null) {
+            continue;
+          }
+          add(
+            ElemAdvanced.stageId(ladder.treeId, step.level.number),
+            '유형별 ${step.level.labelForGrade(unit.grade)}',
+          );
+        }
+      }
+    }
+    if (leaves.isEmpty) return null;
+    return HomeworkTreeNode(
+      id: 'duel-elem-modern-unit:${unit.id}',
+      titleKo: plainMathTitle(unit.title),
+      children: leaves,
+    );
   }
 
   static List<HomeworkTreeNode> _mathLeaves(List<SkillLevelDefinition> levels) {
@@ -320,14 +484,16 @@ class DuelStageTrees {
     ..._reviewedElectiveZones(HomeworkSubject.science),
   ];
 
-  static List<HomeworkTreeNode> _reviewedElectiveZones(HomeworkSubject subject) => [
+  static List<HomeworkTreeNode> _reviewedElectiveZones(
+    HomeworkSubject subject,
+  ) => [
     for (final course in RevisedDuelElectives.coursesFor(subject).entries)
       HomeworkTreeNode(
         id: 'duel-elective:${subject.name}:${course.key}',
         titleKo: course.key,
         detailKo: '개정 선택 과목',
         children: [
-          for (final (id,title) in course.value)
+          for (final (id, title) in course.value)
             HomeworkTreeNode(id: id, titleKo: title),
         ],
       ),

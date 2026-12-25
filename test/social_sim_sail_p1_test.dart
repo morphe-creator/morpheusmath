@@ -1,4 +1,4 @@
-// P1 개선 검증: 첫 항해 안내(온보딩) · ⓘ 정보 팝업 · 7일 시즌 밸런스(푹 쉰 선원 보너스·등급 컷) · 동료 C등급 고용 + 학습 S 보너스.
+// P1 개선 검증: 첫 항해 안내(온보딩) · ⓘ 정보 팝업 · 7일 시즌 밸런스(등급 컷) · 동료 C등급 고용 + 학습 S 보너스.
 import 'dart:convert';
 
 import 'package:flutter/material.dart';
@@ -23,7 +23,8 @@ import 'package:shared_preferences/shared_preferences.dart';
 const int kT0 = 1798761600000;
 const int kHour = 60 * 60 * 1000;
 
-SailEngine _engine() => SailEngine(SailEngine.newState(seed: 4242, nowMs: kT0));
+SailEngine _engine() => SailEngine(
+    SailEngine.newState(seed: 4242, nowMs: kT0, unlockedLevel: 4));
 
 SailEngine _roundTrip(SailEngine e) =>
     SailEngine(SailState.fromJson(jsonDecode(jsonEncode(e.state.toJson())) as Map<String, dynamic>));
@@ -197,23 +198,16 @@ void main() {
       expect(sailGradeOf(2999), 'C');
     });
 
-    test('푹 쉰 선원 보너스: 오래 쉬었다 떠난 배는 도착 때 남은 화물 원가 × % 보너스를 받아요', () {
+    test('푹 쉰 선원 현금 보너스 폐지: 오래 쉬었다 떠나도 보너스 수입이 없어요', () {
       final e = _engine();
       final good = _lisbonGood();
       final launchAt = kT0 + 24 * kHour; // 하루 내내 쉬었어요.
-      expect(e.restPctFor('s1', launchAt), kSailRestMaxPct);
-      expect(e.restPctFor('s1', kT0 + kSailRestFreeHours * kHour), 0, reason: '처음 몇 시간은 보너스 없음');
       e.buy('lisbon', good, 5, launchAt);
       final r = e.launch(_plan(e, {good: 5}), launchAt);
-      expect(e.state.restBonus[r.voyage!.id], kSailRestMaxPct);
-      expect(_roundTrip(e).state.restBonus[r.voyage!.id], kSailRestMaxPct);
+      expect(e.state.restBonus, isEmpty, reason: '새 항해에는 rb를 만들지 않아요');
+      expect(_roundTrip(e).state.restBonus, isEmpty);
       final res = e.sync(r.voyage!.arriveMs + 1);
-      final line = res.settled.single.ledger.revenues.where((l) => l.key == 'rest').toList();
-      expect(line, hasLength(1));
-      expect(line.single.amount, greaterThan(0));
-      expect(e.state.restBonus, isEmpty);
-      // 같은 배가 도착하자마자 다시 떠나면 보너스가 없어요.
-      expect(e.restPctFor('s1', r.voyage!.arriveMs + kHour), 0);
+      expect(res.settled.single.ledger.revenues.where((l) => l.key == 'rest'), isEmpty);
     });
   });
 

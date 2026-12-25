@@ -1,3 +1,4 @@
+import 'dart:math' show Random;
 import 'dart:convert';
 
 import 'package:flutter/material.dart';
@@ -34,6 +35,15 @@ const socialPoliticsPreviewCourse = '정치';
 const socialKoreanGeographyPreviewCourse = '한국지리 탐구';
 const socialUrbanFuturePreviewCourse = '도시의 미래 탐구';
 const socialWorldCitizensGeographyCourse = '세계시민과 지리';
+const socialHumanitiesEthicsCourse = '인문학과 윤리';
+const socialInternationalRelationsCourse = '국제 관계의 이해';
+const socialTravelGeographyCourse = '여행지리';
+const socialModernWorldHistoryCourse = '역사로 탐구하는 현대 세계';
+const socialProblemInquiryCourse = '사회문제 탐구';
+const socialFinanceEconomyCourse = '금융과 경제생활';
+const socialEthicsInquiryCourse = '윤리문제 탐구';
+const socialClimateSustainabilityCourse = '기후변화와 지속가능한 세계';
+const socialModernSocietyEthicsCourse = '현대사회와 윤리';
 
 const _socialElectiveReviewCourses = {
   socialEthicsCourse: ('THT', 17),
@@ -42,6 +52,15 @@ const _socialElectiveReviewCourses = {
   socialKoreanGeographyPreviewCourse: ('KGT', 15),
   socialUrbanFuturePreviewCourse: ('UFT', 12),
   socialWorldCitizensGeographyCourse: ('WCG', 13),
+  socialHumanitiesEthicsCourse: ('HUE', 12),
+  socialInternationalRelationsCourse: ('INTL', 12),
+  socialTravelGeographyCourse: ('TRG', 12),
+  socialModernWorldHistoryCourse: ('HMW', 14),
+  socialProblemInquiryCourse: ('SPI', 12),
+  socialFinanceEconomyCourse: ('FEL', 12),
+  socialEthicsInquiryCourse: ('EIN', 13),
+  socialClimateSustainabilityCourse: ('CCS', 12),
+  socialModernSocietyEthicsCourse: ('MSE', 17),
 };
 
 bool isSocialElectiveAvailable(String course) =>
@@ -91,20 +110,40 @@ class SocialElectiveUnit {
           );
   }
 
+  static int _stableSeed(String key) {
+    var seed = 0;
+    for (final c in key.codeUnits) {
+      seed = (seed * 131 + c) & 0x7fffffff;
+    }
+    return seed;
+  }
+
+  static final _optionNumberRef = RegExp(
+    r'(?<!규칙\s)(?<!원칙\s)(?<!조건\s)(?<!단계\s)(?:정답은\s*[①②③④⑤]|(?:^|[\s.])(?:[①②③④⑤](?:[·,]\s*[①②③④⑤])*(?:[은는이가]|예요|이에요|\s)|[1-5]번))',
+  );
+
   List<AssessmentItem> items(PracticeStage stage, {int round = 0}) {
     final questions = bank.pool(stage).toList();
-    // In a practical round, referenced statements are parts of the
-    // combination questions, not separate O/X prompts. Showing them as
-    // questions would reveal their answers before the combination quiz.
-    final referenced = {
-      for (final question in questions)
-        for (final (_, id) in question.bogi) id,
-    };
-    final statements = stage == PracticeStage.ox
-        ? bank.draw(stage, 10, round: round)
-        : stage == PracticeStage.evidence
-        ? bank.statementPool(stage)
-        : bank.statementPool(stage).where((s) => !referenced.contains(s.id));
+    if (questions.length > 1) {
+      questions.shuffle(Random(_stableSeed('${bank.unitId}/${stage.name}/q/$round')));
+    }
+    // 실전1·실전2는 객관식 문항만 낸다. 조합에 쓰이지 않은 진술을
+    // 따로 내면 OX가 실전 문항 사이에 섞여 출력이 어긋난다.
+    final List<PracticeStatement> statements;
+    if (stage == PracticeStage.ox) {
+      statements = bank.draw(stage, 10, round: round);
+    } else if (stage == PracticeStage.evidence) {
+      final rawEvidence = bank.statementPool(stage).toList();
+      if (rawEvidence.any((s) => s.pairId != null)) {
+        final groupCount = rawEvidence.map((s) => bank.pairGroupOf(s.id)).toSet().length;
+        statements = bank.draw(stage, groupCount, round: round);
+      } else {
+        rawEvidence.shuffle(Random(_stableSeed('${bank.unitId}/${stage.name}/s/$round')));
+        statements = rawEvidence;
+      }
+    } else {
+      statements = const <PracticeStatement>[];
+    }
     return [
       for (final s in statements)
         AssessmentItem(
@@ -119,25 +158,39 @@ class SocialElectiveUnit {
           material: _material(s.sourceId),
         ),
       for (final q in questions)
-        AssessmentItem(
-          id: '${bank.unitId}-${q.id}',
-          prompt: q.bogi.isEmpty
-              ? q.prompt
-              : [
-                  q.prompt,
-                  '',
-                  '〈보기〉',
-                  for (final (label, id) in q.bogi)
-                    '$label. ${bank.statements[id]!.text}',
-                ].join('\n'),
-          explanation: q.explanation,
-          options: q.options,
-          correctOption: q.answerIndex,
-          material: _material(q.sourceId),
-          wholeStatementOx: q.answerIndex == null,
-          falseClause: q.answer == 'X' ? 0 : null,
-          correction: q.correction,
-        ),
+        () {
+          var options = q.options;
+          var correctOption = q.answerIndex;
+          if (correctOption != null &&
+              options.length >= 2 &&
+              !_optionNumberRef.hasMatch(q.explanation)) {
+            final order = [for (var i = 0; i < options.length; i++) i];
+            order.shuffle(
+              Random(_stableSeed('${bank.unitId}/${stage.name}/${q.id}/opt/$round')),
+            );
+            options = [for (final i in order) q.options[i]];
+            correctOption = order.indexOf(q.answerIndex!);
+          }
+          return AssessmentItem(
+            id: '${bank.unitId}-${q.id}',
+            prompt: q.bogi.isEmpty
+                ? q.prompt
+                : [
+                    q.prompt,
+                    '',
+                    '〈보기〉',
+                    for (final (label, id) in q.bogi)
+                      '$label. ${bank.statements[id]!.text}',
+                  ].join('\n'),
+            explanation: q.explanation,
+            options: options,
+            correctOption: correctOption,
+            material: _material(q.sourceId),
+            wholeStatementOx: q.answerIndex == null,
+            falseClause: q.answer == 'X' ? 0 : null,
+            correction: q.correction,
+          );
+        }(),
     ];
   }
 }
@@ -159,8 +212,9 @@ Future<SocialElectiveUnit> loadSocialElectiveUnit(
     knownUnitIds: {id},
     assetExists: assets.contains,
   );
-  if (!concept.ok ||
-      concept.route.label.replaceAll(' ', '') != course.replaceAll(' ', '')) {
+  // 일부 원고는 「@교과 사회 · 국제 관계의 이해」처럼 교과 갈래를 앞에 붙여 적는다.
+  final routeLabel = concept.route.label.replaceAll(' ', '').replaceFirst(RegExp(r'^사회[·:]'), '');
+  if (!concept.ok || routeLabel != course.replaceAll(' ', '')) {
     throw FormatException('사회 대화 원고 오류: $id ${concept.issues.join(' / ')}');
   }
   final lesson = ElemConceptMarkdown.parseDocument(
@@ -179,6 +233,15 @@ Future<SocialElectiveUnit> loadSocialElectiveUnit(
       socialKoreanGeographyPreviewCourse => RegExp(r'^KGT-(?:0[1-9]|1[0-5])$'),
       socialUrbanFuturePreviewCourse => RegExp(r'^UFT-(?:0[1-9]|1[0-2])$'),
       socialWorldCitizensGeographyCourse => RegExp(r'^WCG-(?:0[1-9]|1[0-3])$'),
+      socialHumanitiesEthicsCourse => RegExp(r'^HUE-(?:0[1-9]|1[0-2])$'),
+      socialInternationalRelationsCourse => RegExp(r'^INTL-(?:0[1-9]|1[0-2])$'),
+      socialTravelGeographyCourse => RegExp(r'^TRG-(?:0[1-9]|1[0-2])$'),
+      socialModernWorldHistoryCourse => RegExp(r'^HMW-(?:0[1-9]|1[0-4])$'),
+      socialProblemInquiryCourse => RegExp(r'^SPI-(?:0[1-9]|1[0-2])$'),
+      socialFinanceEconomyCourse => RegExp(r'^FEL-(?:0[1-9]|1[0-2])$'),
+      socialEthicsInquiryCourse => RegExp(r'^EIN-(?:0[1-9]|1[0-3])$'),
+      socialClimateSustainabilityCourse => RegExp(r'^CCS-(?:0[1-9]|1[0-2])$'),
+      socialModernSocietyEthicsCourse => RegExp(r'^MSE-(?:0[1-9]|1[0-7])$'),
       _ => RegExp(r'^(SAC|ECO|EAH|WHI)-[0-9]{2}$'),
     },
     imageExists: assets.contains,

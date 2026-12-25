@@ -18,6 +18,7 @@ import 'package:morpheusmath/features/lounge_block_pvp/domain/pvp_ai_levels.dart
 import 'package:morpheusmath/features/lounge_block_pvp/domain/pvp_board.dart';
 import 'package:morpheusmath/features/lounge_block_pvp/domain/pvp_match.dart';
 import 'package:morpheusmath/features/lounge_block_pvp/domain/pvp_rules.dart';
+import 'package:morpheusmath/features/lounge_block_pvp/presentation/pvp_battle_screen.dart';
 import 'package:morpheusmath/features/lounge_block_pvp/presentation/pvp_launch.dart';
 import 'package:morpheusmath/features/lounge_block_pvp/presentation/pvp_lobby_screen.dart';
 import 'package:morpheusmath/features/lounge_block_pvp/presentation/pvp_result_screen.dart';
@@ -29,13 +30,32 @@ ValueKey<String> _k(String s) => ValueKey(s);
 
 /// 실제 대전처럼 각 단계가 자기 배치 간격([PvpHorongLevel.interval])마다 한 수씩 두며
 /// 함정을 주고받는 [seconds]초 모의 경기(같은 손패 순서).
-({int a, int b, bool aKo, bool bKo}) _timedDuel(PvpHorongLevel la, PvpHorongLevel lb, int seed, {int seconds = 180}) {
-  final a = LoungePvpBoard(colorCount: 3, stats: PvpPlayerStats.friendlyStandard, random: math.Random(seed));
-  final b = LoungePvpBoard(colorCount: 3, stats: PvpPlayerStats.friendlyStandard, random: math.Random(seed));
+({int a, int b, bool aKo, bool bKo}) _timedDuel(
+  PvpHorongLevel la,
+  PvpHorongLevel lb,
+  int seed, {
+  int seconds = 180,
+}) {
+  final a = LoungePvpBoard(
+    colorCount: 3,
+    stats: PvpPlayerStats.friendlyStandard,
+    random: math.Random(seed),
+  );
+  final b = LoungePvpBoard(
+    colorCount: 3,
+    stats: PvpPlayerStats.friendlyStandard,
+    random: math.Random(seed),
+  );
   final ra = math.Random(seed * 7 + 1);
   final rb = math.Random(seed * 7 + 2);
   var seq = 0;
-  void play(LoungePvpBoard me, LoungePvpBoard other, PvpHorongLevel lv, math.Random rnd, String tag) {
+  void play(
+    LoungePvpBoard me,
+    LoungePvpBoard other,
+    PvpHorongLevel lv,
+    math.Random rnd,
+    String tag,
+  ) {
     if (me.ko) return;
     final m = pvpHorongChooseMove(me, rnd, lv);
     if (m == null) {
@@ -47,7 +67,13 @@ ValueKey<String> _k(String s) => ValueKey(s);
     }
     final r = me.place(m.$1, m.$3, m.$4);
     if (r != null && r.outgoing.isNotEmpty) {
-      other.receive(PvpIncomingTrap(packetId: '$tag-${++seq}', tiles: r.outgoing, combo: r.endedCombo));
+      other.receive(
+        PvpIncomingTrap(
+          packetId: '$tag-${++seq}',
+          tiles: r.outgoing,
+          combo: r.endedCombo,
+        ),
+      );
     }
   }
 
@@ -70,11 +96,19 @@ ValueKey<String> _k(String s) => ValueKey(s);
 }
 
 /// 혼자 [moves]수 두었을 때의 정확도 지표: 깨지 못한 배치 수 · 보낸 공격량.
-({double miss, double attack}) _accuracy(PvpHorongLevel lv, {int seeds = 12, int moves = 60}) {
+({double miss, double attack}) _accuracy(
+  PvpHorongLevel lv, {
+  int seeds = 12,
+  int moves = 60,
+}) {
   var miss = 0;
   var attack = 0;
   for (var seed = 1; seed <= seeds; seed++) {
-    final b = LoungePvpBoard(colorCount: 3, stats: PvpPlayerStats.friendlyStandard, random: math.Random(seed));
+    final b = LoungePvpBoard(
+      colorCount: 3,
+      stats: PvpPlayerStats.friendlyStandard,
+      random: math.Random(seed),
+    );
     final rnd = math.Random(seed + 99);
     for (var i = 0; i < moves && !b.ko; i++) {
       final m = pvpHorongChooseMove(b, rnd, lv);
@@ -95,7 +129,8 @@ ValueKey<String> _k(String s) => ValueKey(s);
 }
 
 bool _wins(({int a, int b, bool aKo, bool bKo}) r) =>
-    pvpJudge(myScore: r.a, oppScore: r.b, myKo: r.aKo, oppKo: r.bKo) == PvpOutcome.win;
+    pvpJudge(myScore: r.a, oppScore: r.b, myKo: r.aKo, oppKo: r.bKo) ==
+    PvpOutcome.win;
 
 void main() {
   group('Lv.1~10 정의', () {
@@ -108,14 +143,31 @@ void main() {
         expect(pvpHorongLevels[i].intro, isNotEmpty);
       }
       for (var i = 1; i < 10; i++) {
-        expect(pvpHorongLevels[i].intervalMs, lessThan(pvpHorongLevels[i - 1].intervalMs));
-        expect(pvpHorongLevels[i].skill, greaterThan(pvpHorongLevels[i - 1].skill));
+        expect(
+          pvpHorongLevels[i].intervalMs,
+          lessThan(pvpHorongLevels[i - 1].intervalMs),
+        );
+        expect(
+          pvpHorongLevels[i].skill,
+          greaterThan(pvpHorongLevels[i - 1].skill),
+        );
         expect(
           pvpHorongLevels[i].blunderChance,
           lessThanOrEqualTo(pvpHorongLevels[i - 1].blunderChance),
         );
       }
-      expect(pvpHorongLevels.map((l) => l.intervalMs), [3500, 3000, 2750, 2500, 2250, 2000, 1750, 1500, 1100, 800]);
+      expect(pvpHorongLevels.map((l) => l.intervalMs), [
+        3500,
+        3000,
+        2750,
+        2500,
+        2250,
+        2000,
+        1750,
+        1500,
+        1100,
+        800,
+      ]);
       expect(pvpHorongLevel(0).level, 1);
       expect(pvpHorongLevel(99).level, 10);
     });
@@ -130,7 +182,11 @@ void main() {
         final board = LoungePvpBoard(colorCount: 3, random: math.Random(seed));
         for (var i = 0; i < 8; i++) {
           final a = pvpHorongChooseMove(board, math.Random(seed * 31 + i), lv8);
-          final b = pvpAiChooseMove(board, math.Random(seed * 31 + i), skill: 0.7);
+          final b = pvpAiChooseMove(
+            board,
+            math.Random(seed * 31 + i),
+            skill: 0.7,
+          );
           expect(a, b);
           if (a == null) break;
           for (var r = 0; r < a.$2; r++) {
@@ -143,12 +199,23 @@ void main() {
 
     test('최초 클리어 보상: Lv.1~7 별빛 파편, Lv.8~10 호롱의 구슬', () {
       expect(
-        [for (final l in pvpHorongLevels.take(7)) (l.rewardKind, l.rewardAmount)],
-        [for (final n in [2, 3, 4, 5, 6, 8, 10]) (PvpHorongRewardKind.shard, n)],
+        [
+          for (final l in pvpHorongLevels.take(7))
+            (l.rewardKind, l.rewardAmount),
+        ],
+        [
+          for (final n in [2, 3, 4, 5, 6, 8, 10])
+            (PvpHorongRewardKind.shard, n),
+        ],
       );
       expect(
-        [for (final l in pvpHorongLevels.skip(7)) (l.rewardKind, l.rewardAmount)],
-        [for (final n in [1, 2, 3]) (PvpHorongRewardKind.orb, n)],
+        [
+          for (final l in pvpHorongLevels.skip(7))
+            (l.rewardKind, l.rewardAmount),
+        ],
+        [
+          for (final n in [1, 2, 3]) (PvpHorongRewardKind.orb, n),
+        ],
       );
     });
 
@@ -179,13 +246,25 @@ void main() {
 
   group('실력 시뮬레이션', () {
     test('정확도: Lv.9~10은 Lv.1~3보다 깨지 못한 배치가 적고 공격을 더 많이 보낸다', () {
-      final acc = {for (final l in [1, 2, 3, 8, 9, 10]) l: _accuracy(pvpHorongLevel(l))};
+      final acc = {
+        for (final l in [1, 2, 3, 8, 9, 10]) l: _accuracy(pvpHorongLevel(l)),
+      };
       // ignore: avoid_print
-      print('horong accuracy(60수 평균): ${{for (final e in acc.entries) 'Lv.${e.key}': '빗나감 ${e.value.miss.toStringAsFixed(1)} · 공격 ${e.value.attack.toStringAsFixed(1)}'}}');
-      double avg(List<int> ls, double Function(({double miss, double attack})) f) =>
-          ls.map((l) => f(acc[l]!)).reduce((x, y) => x + y) / ls.length;
-      expect(avg([9, 10], (a) => a.miss), lessThan(avg([1, 2, 3], (a) => a.miss)));
-      expect(avg([9, 10], (a) => a.attack), greaterThan(avg([1, 2, 3], (a) => a.attack)));
+      print(
+        'horong accuracy(60수 평균): ${{for (final e in acc.entries) 'Lv.${e.key}': '빗나감 ${e.value.miss.toStringAsFixed(1)} · 공격 ${e.value.attack.toStringAsFixed(1)}'}}',
+      );
+      double avg(
+        List<int> ls,
+        double Function(({double miss, double attack})) f,
+      ) => ls.map((l) => f(acc[l]!)).reduce((x, y) => x + y) / ls.length;
+      expect(
+        avg([9, 10], (a) => a.miss),
+        lessThan(avg([1, 2, 3], (a) => a.miss)),
+      );
+      expect(
+        avg([9, 10], (a) => a.attack),
+        greaterThan(avg([1, 2, 3], (a) => a.attack)),
+      );
       expect(acc[10]!.miss, lessThan(acc[1]!.miss));
     });
 
@@ -196,20 +275,36 @@ void main() {
         for (var seed = 1; seed <= games; seed++) {
           // 자리(a/b)를 번갈아 바꿔 치우침을 없앤다.
           if (seed.isEven) {
-            if (_wins(_timedDuel(pvpHorongLevel(hi), pvpHorongLevel(lo), seed))) w++;
+            if (_wins(_timedDuel(pvpHorongLevel(hi), pvpHorongLevel(lo), seed)))
+              w++;
           } else {
             final r = _timedDuel(pvpHorongLevel(lo), pvpHorongLevel(hi), seed);
-            if (pvpJudge(myScore: r.b, oppScore: r.a, myKo: r.bKo, oppKo: r.aKo) == PvpOutcome.win) w++;
+            if (pvpJudge(
+                  myScore: r.b,
+                  oppScore: r.a,
+                  myKo: r.bKo,
+                  oppKo: r.aKo,
+                ) ==
+                PvpOutcome.win)
+              w++;
           }
         }
         // ignore: avoid_print
         print('horong 3분 대결 Lv.$hi vs Lv.$lo: $w/$games 승');
-        expect(w / games, greaterThanOrEqualTo(0.875), reason: 'Lv.$hi vs Lv.$lo');
+        expect(
+          w / games,
+          greaterThanOrEqualTo(0.875),
+          reason: 'Lv.$hi vs Lv.$lo',
+        );
       }
     });
 
     test('Lv.10 한 수 계산은 배치 간격보다 훨씬 짧다', () {
-      final b = LoungePvpBoard(colorCount: 4, stats: PvpPlayerStats.friendlyStandard, random: math.Random(3));
+      final b = LoungePvpBoard(
+        colorCount: 4,
+        stats: PvpPlayerStats.friendlyStandard,
+        random: math.Random(3),
+      );
       final rnd = math.Random(4);
       final sw = Stopwatch()..start();
       var n = 0;
@@ -231,7 +326,9 @@ void main() {
   });
 
   group('진행도 · 최초 보상', () {
-    Future<ProviderContainer> container([Map<String, Object> init = const {}]) async {
+    Future<ProviderContainer> container([
+      Map<String, Object> init = const {},
+    ]) async {
       SharedPreferences.setMockInitialValues(init);
       final prefs = await SharedPreferences.getInstance();
       final c = ProviderContainer(
@@ -281,7 +378,10 @@ void main() {
         expect(r.rewardGranted, isTrue, reason: 'Lv.$l');
         expect(r.unlockedLevel, l < 10 ? l + 1 : null);
       }
-      expect(c.read(starlightShardControllerProvider).balance, 2 + 3 + 4 + 5 + 6 + 8 + 10);
+      expect(
+        c.read(starlightShardControllerProvider).balance,
+        2 + 3 + 4 + 5 + 6 + 8 + 10,
+      );
       expect(c.read(horongOrbControllerProvider).balance, 1 + 2 + 3);
       p = c.read(pvpHorongProgressProvider);
       expect(p.highestClearedLevel, 10);
@@ -290,11 +390,16 @@ void main() {
 
       // 다시 이겨도 보상은 늘지 않는다.
       for (var l = 1; l <= 10; l++) {
-        expect((await ctrl.recordMatch(level: l, won: true, score: 1)).rewardGranted, isFalse);
+        expect(
+          (await ctrl.recordMatch(level: l, won: true, score: 1)).rewardGranted,
+          isFalse,
+        );
       }
       expect(c.read(horongOrbControllerProvider).balance, 6);
 
-      final saved = (await SharedPreferences.getInstance()).getString(pvpHorongProgressPrefsKey)!;
+      final saved = (await SharedPreferences.getInstance()).getString(
+        pvpHorongProgressPrefsKey,
+      )!;
       final reloaded = PvpHorongProgress.fromMap(jsonDecode(saved));
       expect(reloaded.highestClearedLevel, 10);
       expect(reloaded.bestScoreOf(1), 500);
@@ -303,7 +408,10 @@ void main() {
 
     test('같은 승리를 동시에 두 번 기록해도 보상은 한 번', () async {
       final c = await container({
-        pvpHorongProgressPrefsKey: jsonEncode({'highest': 7, 'claimed': [1, 2, 3, 4, 5, 6, 7]}),
+        pvpHorongProgressPrefsKey: jsonEncode({
+          'highest': 7,
+          'claimed': [1, 2, 3, 4, 5, 6, 7],
+        }),
       });
       final ctrl = c.read(pvpHorongProgressProvider.notifier);
       final rs = await Future.wait([
@@ -322,7 +430,9 @@ void main() {
         }),
         pvpHorongProgressPrefsKey: jsonEncode({'highest': 8}),
       });
-      final r = await c.read(pvpHorongProgressProvider.notifier).recordMatch(level: 9, won: true, score: 1);
+      final r = await c
+          .read(pvpHorongProgressProvider.notifier)
+          .recordMatch(level: 9, won: true, score: 1);
       expect(r.rewardGranted, isFalse);
       expect(c.read(horongOrbControllerProvider).balance, 0);
     });
@@ -360,7 +470,9 @@ void main() {
           container: c,
           child: MaterialApp(
             builder: (ctx, ch) => MediaQuery(
-              data: MediaQuery.of(ctx).copyWith(textScaler: TextScaler.linear(scale)),
+              data: MediaQuery.of(
+                ctx,
+              ).copyWith(textScaler: TextScaler.linear(scale)),
               child: ch!,
             ),
             home: home,
@@ -371,34 +483,44 @@ void main() {
       return c;
     }
 
-    for (final (size, scale) in [(const Size(1280, 720), 1.0), (const Size(800, 360), 1.3)]) {
-      testWidgets('로비: Lv.1~10 격자 · 잠김 · 넘침 없음 · ${size.width.toInt()} ${scale}x', (t) async {
-        await pumpApp(
-          t,
-          const LoungePvpLobbyScreen(initialSettings: PvpMatchSettings(mode: PvpMatchMode.practiceAi)),
-          size: size,
-          scale: scale,
-        );
-        expect(t.takeException(), isNull);
-        for (var l = 1; l <= 10; l++) {
-          expect(find.byKey(_k('pvp-horong-lv-$l')), findsOneWidget);
-        }
-        expect(find.text('최고 Lv.-'), findsOneWidget);
-        expect(find.text('호롱 Lv.1 도전 시작 (무료)'), findsOneWidget);
-        expect(find.textContaining('별빛 파편 2개 · 미수령'), findsOneWidget);
-        // 잠긴 Lv.2를 눌러도 선택은 Lv.1 그대로.
-        await t.ensureVisible(find.byKey(_k('pvp-horong-lv-2')));
-        await t.tap(find.byKey(_k('pvp-horong-lv-2')));
-        await t.pump();
-        expect(find.text('호롱 Lv.1 도전 시작 (무료)'), findsOneWidget);
-        expect(find.text('호롱이와 대결'), findsWidgets);
-      });
+    for (final (size, scale) in [
+      (const Size(1280, 720), 1.0),
+      (const Size(800, 360), 1.3),
+    ]) {
+      testWidgets(
+        '로비: Lv.1~10 격자 · 잠김 · 넘침 없음 · ${size.width.toInt()} ${scale}x',
+        (t) async {
+          await pumpApp(
+            t,
+            const LoungePvpLobbyScreen(
+              initialSettings: PvpMatchSettings(mode: PvpMatchMode.practiceAi),
+            ),
+            size: size,
+            scale: scale,
+          );
+          expect(t.takeException(), isNull);
+          for (var l = 1; l <= 10; l++) {
+            expect(find.byKey(_k('pvp-horong-lv-$l')), findsOneWidget);
+          }
+          expect(find.text('최고 Lv.-'), findsOneWidget);
+          expect(find.text('호롱 Lv.1 콤보전 도전 (무료)'), findsOneWidget);
+          expect(find.textContaining('별빛 파편 2개 · 미수령'), findsOneWidget);
+          // 잠긴 Lv.2를 눌러도 선택은 Lv.1 그대로.
+          await t.ensureVisible(find.byKey(_k('pvp-horong-lv-2')));
+          await t.tap(find.byKey(_k('pvp-horong-lv-2')));
+          await t.pump();
+          expect(find.text('호롱 Lv.1 콤보전 도전 (무료)'), findsOneWidget);
+          expect(find.text('호롱이와 대결'), findsWidgets);
+        },
+      );
     }
 
     testWidgets('로비: 깬 단계 다음까지 열리고 골라서 도전 시작 → 상대 이름 「호롱 Lv.N」', (t) async {
       await pumpApp(
         t,
-        const LoungePvpLobbyScreen(initialSettings: PvpMatchSettings(mode: PvpMatchMode.practiceAi)),
+        const LoungePvpLobbyScreen(
+          initialSettings: PvpMatchSettings(mode: PvpMatchMode.practiceAi),
+        ),
         prefs: {
           pvpHorongProgressPrefsKey: jsonEncode({
             'highest': 3,
@@ -408,16 +530,23 @@ void main() {
       );
       expect(find.text('최고 Lv.3'), findsOneWidget);
       // 기본 선택 = 지금 도전할 Lv.4.
-      expect(find.text('호롱 Lv.4 도전 시작 (무료)'), findsOneWidget);
+      expect(find.text('호롱 Lv.4 콤보전 도전 (무료)'), findsOneWidget);
       await t.ensureVisible(find.byKey(_k('pvp-horong-lv-2')));
       await t.tap(find.byKey(_k('pvp-horong-lv-2')));
       await t.pump();
-      expect(find.text('호롱 Lv.2 도전 시작 (무료)'), findsOneWidget);
+      expect(find.text('호롱 Lv.2 콤보전 도전 (무료)'), findsOneWidget);
       expect(find.textContaining('수령 완료'), findsOneWidget);
       await t.tap(find.byKey(_k('pvp-horong-lv-5')));
       await t.pump();
-      expect(find.text('호롱 Lv.2 도전 시작 (무료)'), findsOneWidget, reason: 'Lv.5는 잠김');
+      expect(
+        find.text('호롱 Lv.2 콤보전 도전 (무료)'),
+        findsOneWidget,
+        reason: 'Lv.5는 잠김',
+      );
       await t.tap(find.byKey(_k('pvp-horong-lv-4')));
+      await t.pump();
+      await t.ensureVisible(find.byKey(_k('pvp-rule-skills')));
+      await t.tap(find.byKey(_k('pvp-rule-skills')));
       await t.pump();
       await t.ensureVisible(find.byKey(_k('pvp-practice-start')));
       await t.tap(find.byKey(_k('pvp-practice-start')));
@@ -426,40 +555,64 @@ void main() {
       await t.pump(const Duration(milliseconds: 400));
       expect(find.byKey(_k('pvp-my-board')), findsOneWidget);
       expect(find.text('호롱 Lv.4'), findsWidgets);
+      expect(
+        t
+            .widget<LoungePvpBattleScreen>(find.byType(LoungePvpBattleScreen))
+            .controller
+            .settings
+            .rule,
+        PvpBattleRule.skills,
+      );
       expect(t.takeException(), isNull);
       await t.pumpWidget(const SizedBox());
     });
 
-    for (final (size, scale) in [(const Size(1280, 720), 1.0), (const Size(800, 360), 1.3)]) {
-      testWidgets('결과: 해금·최초 보상 안내와 「다음 단계」 버튼 · ${size.width.toInt()} ${scale}x', (t) async {
-        await pumpApp(
-          t,
-          LoungePvpResultScreen(
-            summary: buildPvpResultSummary(),
-            horongLevel: pvpHorongLevel(3),
-            horongRecord: const PvpHorongMatchRecord(
-              level: 3,
-              won: true,
-              firstClear: true,
-              newBest: true,
-              unlockedLevel: 4,
-              rewardKind: PvpHorongRewardKind.shard,
-              rewardAmount: 4,
+    for (final (size, scale) in [
+      (const Size(1280, 720), 1.0),
+      (const Size(800, 360), 1.3),
+    ]) {
+      testWidgets(
+        '결과: 해금·최초 보상 안내와 「다음 단계」 버튼 · ${size.width.toInt()} ${scale}x',
+        (t) async {
+          await pumpApp(
+            t,
+            LoungePvpResultScreen(
+              summary: buildPvpResultSummary(),
+              horongLevel: pvpHorongLevel(3),
+              horongRecord: const PvpHorongMatchRecord(
+                level: 3,
+                won: true,
+                firstClear: true,
+                newBest: true,
+                unlockedLevel: 4,
+                rewardKind: PvpHorongRewardKind.shard,
+                rewardAmount: 4,
+              ),
             ),
-          ),
-          size: size,
-          scale: scale,
-        );
-        expect(t.takeException(), isNull);
-        expect(find.text('다음 단계(Lv.4) 도전'), findsOneWidget);
-        expect(find.text('Lv.4 열림'), findsOneWidget);
-        expect(find.text('최초 클리어 보상 · 별빛 파편 4개 받음'), findsOneWidget);
-        final screen = Offset.zero & size;
-        for (final k in ['pvp-result-again', 'pvp-result-next', 'pvp-result-exit', 'pvp-result-horong-reward']) {
-          final r = t.getRect(find.byKey(_k(k)));
-          expect(screen.inflate(0.5).contains(r.topLeft) && screen.inflate(0.5).contains(r.bottomRight), isTrue, reason: k);
-        }
-      });
+            size: size,
+            scale: scale,
+          );
+          expect(t.takeException(), isNull);
+          expect(find.text('다음 단계(Lv.4) 도전'), findsOneWidget);
+          expect(find.text('Lv.4 열림'), findsOneWidget);
+          expect(find.text('최초 클리어 보상 · 별빛 파편 4개 받음'), findsOneWidget);
+          final screen = Offset.zero & size;
+          for (final k in [
+            'pvp-result-again',
+            'pvp-result-next',
+            'pvp-result-exit',
+            'pvp-result-horong-reward',
+          ]) {
+            final r = t.getRect(find.byKey(_k(k)));
+            expect(
+              screen.inflate(0.5).contains(r.topLeft) &&
+                  screen.inflate(0.5).contains(r.bottomRight),
+              isTrue,
+              reason: k,
+            );
+          }
+        },
+      );
     }
 
     testWidgets('결과: 진 판이나 Lv.10 승리에는 「다음 단계」가 없다', (t) async {
@@ -484,7 +637,12 @@ void main() {
         LoungePvpResultScreen(
           summary: buildPvpResultSummary(),
           horongLevel: pvpHorongLevel(5),
-          horongRecord: const PvpHorongMatchRecord(level: 5, won: false, firstClear: false, newBest: false),
+          horongRecord: const PvpHorongMatchRecord(
+            level: 5,
+            won: false,
+            firstClear: false,
+            newBest: false,
+          ),
         ),
       );
       expect(find.byKey(_k('pvp-result-next')), findsNothing);
@@ -494,9 +652,15 @@ void main() {
       await pumpApp(
         t,
         LoungePvpResultScreen(
-          summary: buildPvpResultSummary(),
+          summary: buildPvpResultSummary(rule: PvpBattleRule.skills),
           horongLevel: pvpHorongLevel(1),
-          horongRecord: const PvpHorongMatchRecord(level: 1, won: true, firstClear: true, newBest: true, unlockedLevel: 2),
+          horongRecord: const PvpHorongMatchRecord(
+            level: 1,
+            won: true,
+            firstClear: true,
+            newBest: true,
+            unlockedLevel: 2,
+          ),
         ),
       );
       await t.tap(find.byKey(_k('pvp-result-next')));
@@ -505,6 +669,14 @@ void main() {
       await t.pump(const Duration(milliseconds: 400));
       expect(find.byKey(_k('pvp-my-board')), findsOneWidget);
       expect(find.text('호롱 Lv.2'), findsWidgets);
+      expect(
+        t
+            .widget<LoungePvpBattleScreen>(find.byType(LoungePvpBattleScreen))
+            .controller
+            .settings
+            .rule,
+        PvpBattleRule.skills,
+      );
       await t.pumpWidget(const SizedBox());
     });
   });

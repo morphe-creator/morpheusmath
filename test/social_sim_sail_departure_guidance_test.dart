@@ -14,7 +14,7 @@ import 'package:morpheusmath/features/social/sim_room/sail/presentation/sail_pan
 const now = 1798761600000;
 const dest = 'london';
 
-SailEngine makeEngine() => SailEngine(SailEngine.newState(seed: 81, nowMs: now));
+SailEngine makeEngine({int level = 2}) => SailEngine(SailEngine.newState(seed: 81, nowMs: now, unlockedLevel: level));
 
 void main() {
   test('destination guidance reports unknown, historical rumor, and current quote', () {
@@ -45,15 +45,18 @@ void main() {
       SharedPreferences.setMockInitialValues({});
       final prefs = await SharedPreferences.getInstance();
       final e = makeEngine();
+      // Rumors cannot be bought before the start of a season. Buy at day
+      // zero and open the departure planning screen two game days later.
+      final departureNow = hasQuote ? now + 2 * kSailMsPerGameDay : now;
       if (hasQuote) {
-        expect(e.buyRumor(dest, now - 2 * kSailMsPerGameDay).ok, isTrue);
+        expect(e.buyRumor(dest, now).ok, isTrue);
       }
-      expect(e.buy('lisbon', 'sugar', 2, now).ok, isTrue);
+      expect(e.buy('lisbon', 'sugar', 2, departureNow).ok, isTrue);
       final c = SailController(
         repo: SailRepository(prefs),
         notifier: SailInAppNotifier(),
         isDeveloper: false,
-        clock: () => now,
+        clock: () => departureNow,
         initial: e.state,
         autoTick: false,
       );

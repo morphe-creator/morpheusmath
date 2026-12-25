@@ -605,24 +605,18 @@ class _StrokeTracingCanvasState extends State<StrokeTracingCanvas>
       ),
     );
 
-    final canvasWithPopup = Stack(
-      children: [
-        canvasBox,
-        Positioned(
-          top: 8,
-          left: 8,
-          right: 8,
-          child: IgnorePointer(
-            child: AnimatedOpacity(
-              key: const ValueKey('second-lang-tracing-popup'),
-              opacity: _popupVisible ? 1 : 0,
-              duration: const Duration(milliseconds: 320),
-              curve: Curves.easeOut,
-              child: Center(child: _FeedbackPopup(text: _popupText, tone: _popupTone)),
-            ),
-          ),
+    // 안내·피드백 팝업은 글씨판(캔버스) 위에 겹치지 않도록, 글씨판 바깥 위쪽에 둔다.
+    final popupAboveBoard = SizedBox(
+      height: 44,
+      child: IgnorePointer(
+        child: AnimatedOpacity(
+          key: const ValueKey('second-lang-tracing-popup'),
+          opacity: _popupVisible ? 1 : 0,
+          duration: const Duration(milliseconds: 320),
+          curve: Curves.easeOut,
+          child: Center(child: _FeedbackPopup(text: _popupText, tone: _popupTone)),
         ),
-      ],
+      ),
     );
 
     if (widget.expand) {
@@ -632,19 +626,28 @@ class _StrokeTracingCanvasState extends State<StrokeTracingCanvas>
           final w = constraints.maxWidth;
           final sideWidth = w < 420 ? 76.0 : (w < 560 ? 92.0 : 104.0);
           final compactSide = sideWidth < 90;
-          return Row(
+          return Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              SizedBox(
-                width: sideWidth,
-                child: _sideColumn(_leftTools(compactSide)),
-              ),
-              const SizedBox(width: 6),
-              Expanded(child: canvasWithPopup),
-              const SizedBox(width: 6),
-              SizedBox(
-                width: sideWidth,
-                child: _sideColumn(_rightTools(compactSide)),
+              popupAboveBoard,
+              const SizedBox(height: 4),
+              Expanded(
+                child: Row(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    SizedBox(
+                      width: sideWidth,
+                      child: _sideColumn(_leftTools(compactSide)),
+                    ),
+                    const SizedBox(width: 6),
+                    Expanded(child: canvasBox),
+                    const SizedBox(width: 6),
+                    SizedBox(
+                      width: sideWidth,
+                      child: _sideColumn(_rightTools(compactSide)),
+                    ),
+                  ],
+                ),
               ),
             ],
           );
@@ -656,7 +659,9 @@ class _StrokeTracingCanvasState extends State<StrokeTracingCanvas>
       crossAxisAlignment: CrossAxisAlignment.stretch,
       mainAxisSize: MainAxisSize.min,
       children: [
-        canvasWithPopup,
+        popupAboveBoard,
+        const SizedBox(height: 4),
+        canvasBox,
         const SizedBox(height: 10),
         _buildControls(),
       ],
@@ -839,7 +844,7 @@ class _StrokeTracingCanvasState extends State<StrokeTracingCanvas>
 
 enum _PopupTone { info, success, retry }
 
-/// 캔버스 위에 잠깐 떴다 사라지는 안내·피드백 팝업(종이 바탕 + 청록/잉크 테두리).
+/// 글씨판 위쪽에 잠깐 떴다 사라지는 안내·피드백 팝업(종이 바탕 + 청록/잉크 테두리).
 class _FeedbackPopup extends StatelessWidget {
   const _FeedbackPopup({required this.text, required this.tone});
 

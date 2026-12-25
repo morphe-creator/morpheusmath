@@ -1211,7 +1211,7 @@
   },
   "shopFutureUseHint": "Stars will be used for premium features such as English passage analysis.",
   "shopBetaPaymentNotice": "Star packs use store in-app purchase. Use the separate test charge section for free stars.",
-  "shopAdmobNotice": "Ad rewards use AdMob rewarded ads. (Currently using Google test ad IDs.)",
+  "shopAdmobNotice": "Ad rewards use AdMob rewarded ads. Non-personalized ads are shown to all users.",
   "shopAdSimulatedNotice": "AdMob is unavailable on this device; stars are granted via a dev simulation.",
   "shopAdLoading": "Loading ad…",
   "shopAdLoadFailed": "Could not load the ad. Check your network and try again.",

@@ -35,8 +35,10 @@ enum PvpInviteStatus {
   /// 방이 사라졌거나 가득 차서 쓸 수 없게 된 초대.
   cancelled;
 
-  static PvpInviteStatus fromName(Object? v) =>
-      values.firstWhere((s) => s.name == v, orElse: () => PvpInviteStatus.cancelled);
+  static PvpInviteStatus fromName(Object? v) => values.firstWhere(
+    (s) => s.name == v,
+    orElse: () => PvpInviteStatus.cancelled,
+  );
 }
 
 class PvpFriendInvite {
@@ -71,23 +73,26 @@ class PvpFriendInvite {
   bool isExpired(int nowMs) => nowMs >= expiresAtMs;
 
   /// 받는 쪽이 아직 수락/거절할 수 있는지.
-  bool isActionable(int nowMs) => status == PvpInviteStatus.pending && !isExpired(nowMs);
+  bool isActionable(int nowMs) =>
+      status == PvpInviteStatus.pending && !isExpired(nowMs);
 
-  static String docId(String roomCode, String toUid) => '${normalizePvpCode(roomCode)}_$toUid';
+  static String docId(String roomCode, String toUid) =>
+      '${normalizePvpCode(roomCode)}_$toUid';
 
-  PvpFriendInvite copyWith({PvpInviteStatus? status, int? respondedAtMs}) => PvpFriendInvite(
-    id: id,
-    roomCode: roomCode,
-    fromUid: fromUid,
-    fromName: fromName,
-    toUid: toUid,
-    toName: toName,
-    settings: settings,
-    status: status ?? this.status,
-    createdAtMs: createdAtMs,
-    expiresAtMs: expiresAtMs,
-    respondedAtMs: respondedAtMs ?? this.respondedAtMs,
-  );
+  PvpFriendInvite copyWith({PvpInviteStatus? status, int? respondedAtMs}) =>
+      PvpFriendInvite(
+        id: id,
+        roomCode: roomCode,
+        fromUid: fromUid,
+        fromName: fromName,
+        toUid: toUid,
+        toName: toName,
+        settings: settings,
+        status: status ?? this.status,
+        createdAtMs: createdAtMs,
+        expiresAtMs: expiresAtMs,
+        respondedAtMs: respondedAtMs ?? this.respondedAtMs,
+      );
 
   PvpDoc toMap() => {
     'roomCode': roomCode,
@@ -104,7 +109,8 @@ class PvpFriendInvite {
   };
 
   static PvpFriendInvite? fromMap(String id, Object? raw) {
-    if (raw is! Map || raw['roomCode'] is! String || raw['toUid'] is! String) return null;
+    if (raw is! Map || raw['roomCode'] is! String || raw['toUid'] is! String)
+      return null;
     int i(String k) => (raw[k] as num?)?.toInt() ?? 0;
     return PvpFriendInvite(
       id: id,
@@ -124,7 +130,11 @@ class PvpFriendInvite {
 
 /// 초대 시트에 보여 줄 친구 한 명.
 class PvpInviteFriend {
-  const PvpInviteFriend({required this.uid, required this.name, this.label = '친구'});
+  const PvpInviteFriend({
+    required this.uid,
+    required this.name,
+    this.label = '친구',
+  });
   final String uid;
   final String name;
 
@@ -157,14 +167,18 @@ class PvpFriendInviteService {
     required PvpInviteFriend friend,
   }) async {
     if (myUid.isEmpty) throw StateError('로그인하면 친구를 초대할 수 있어요.');
-    if (friend.uid.isEmpty || friend.uid == myUid) throw StateError('초대할 수 없는 상대예요.');
+    if (friend.uid.isEmpty || friend.uid == myUid)
+      throw StateError('초대할 수 없는 상대예요.');
     final code = normalizePvpCode(roomCode);
     final id = PvpFriendInvite.docId(code, friend.uid);
     return _store.transaction<PvpFriendInvite>((tx) async {
-      final room = PvpRoomState.fromMap(await tx.get(FirestorePvpRoomService.roomPath(code)));
+      final room = PvpRoomState.fromMap(
+        await tx.get(FirestorePvpRoomService.roomPath(code)),
+      );
       if (room == null) throw StateError('방을 찾을 수 없어요.');
       if (room.host.uid != myUid) throw StateError('방장만 친구를 초대할 수 있어요.');
-      if (room.status != PvpRoomStatus.waiting) throw StateError('이미 시작된 방이에요.');
+      if (room.status != PvpRoomStatus.waiting)
+        throw StateError('이미 시작된 방이에요.');
       if (room.guest?.uid == friend.uid) throw StateError('이미 방에 들어온 친구예요.');
       if (room.full) throw StateError('방이 가득 찼어요.');
       final now = _nowMs();
@@ -192,26 +206,38 @@ class PvpFriendInviteService {
   /// 나에게 온 초대(새로 오거나 바뀐 것). 만료 여부는 받는 쪽에서 [PvpFriendInvite.isActionable]로 거른다.
   Stream<List<PvpFriendInvite>> watchIncoming() => _store
       .watchChanges(collection, whereField: 'toUid', isEqualTo: myUid)
-      .map((changes) => [for (final c in changes) PvpFriendInvite.fromMap(c.$1, c.$2)].whereType<PvpFriendInvite>().toList());
+      .map(
+        (changes) => [
+          for (final c in changes) PvpFriendInvite.fromMap(c.$1, c.$2),
+        ].whereType<PvpFriendInvite>().toList(),
+      );
 
   /// 내가 보낸 초대의 상태 변화(수락·거절 표시용).
   Stream<List<PvpFriendInvite>> watchSent() => _store
       .watchChanges(collection, whereField: 'fromUid', isEqualTo: myUid)
-      .map((changes) => [for (final c in changes) PvpFriendInvite.fromMap(c.$1, c.$2)].whereType<PvpFriendInvite>().toList());
+      .map(
+        (changes) => [
+          for (final c in changes) PvpFriendInvite.fromMap(c.$1, c.$2),
+        ].whereType<PvpFriendInvite>().toList(),
+      );
 
   /// 초대를 다시 읽어 아직 수락할 수 있는지 확인한다.
   Future<PvpFriendInvite> _checkActionable(PvpFriendInvite invite) async {
-    final cur = PvpFriendInvite.fromMap(invite.id, await _store.get(invitePath(invite.id)));
+    final cur = PvpFriendInvite.fromMap(
+      invite.id,
+      await _store.get(invitePath(invite.id)),
+    );
     if (cur == null || cur.toUid != myUid) throw StateError('초대를 찾을 수 없어요.');
     if (cur.status != PvpInviteStatus.pending) throw StateError('이미 처리된 초대예요.');
     if (cur.isExpired(_nowMs())) throw StateError('초대 시간이 지났어요.');
     return cur;
   }
 
-  Future<void> _setStatus(PvpFriendInvite invite, PvpInviteStatus status) => _store.set(
-    invitePath(invite.id),
-    invite.copyWith(status: status, respondedAtMs: _nowMs()).toMap(),
-  );
+  Future<void> _setStatus(PvpFriendInvite invite, PvpInviteStatus status) =>
+      _store.set(
+        invitePath(invite.id),
+        invite.copyWith(status: status, respondedAtMs: _nowMs()).toMap(),
+      );
 
   /// 수락: 초대가 살아 있으면 [rooms]로 그 방에 들어가고 초대를 accepted로 바꾼다.
   /// 방이 없거나 가득 찼으면 초대를 cancelled로 바꾸고 [StateError]를 다시 던진다.
@@ -224,7 +250,12 @@ class PvpFriendInviteService {
     final cur = await _checkActionable(invite);
     final PvpRoomState room;
     try {
-      room = await rooms.joinByCode(cur.roomCode, displayName: displayName, statsLabel: statsLabel);
+      room = await rooms.joinByCode(
+        cur.roomCode,
+        displayName: displayName,
+        statsLabel: statsLabel,
+        expectedRule: cur.settings.rule,
+      );
     } on StateError {
       await _setStatus(cur, PvpInviteStatus.cancelled);
       rethrow;
@@ -234,7 +265,12 @@ class PvpFriendInviteService {
   }
 
   Future<void> decline(PvpFriendInvite invite) async {
-    final cur = PvpFriendInvite.fromMap(invite.id, await _store.get(invitePath(invite.id))) ?? invite;
+    final cur =
+        PvpFriendInvite.fromMap(
+          invite.id,
+          await _store.get(invitePath(invite.id)),
+        ) ??
+        invite;
     if (cur.status != PvpInviteStatus.pending) return;
     await _setStatus(cur, PvpInviteStatus.declined);
   }
@@ -258,17 +294,22 @@ final pvpFriendInviteServiceProvider = Provider<PvpFriendInviteService?>((ref) {
 });
 
 /// 초대 시트에 띄울 친구 목록(기존 친구·사제 관계 목록을 그대로 쓴다).
-final pvpInviteFriendsLoaderProvider = Provider<Future<List<PvpInviteFriend>> Function()>((ref) {
-  return () async {
-    final repo = ref.read(friendRepositoryProvider);
-    final myUid = ref.read(pvpInviteAuthUidProvider).value ?? '';
-    final friends = await repo.listFriends();
-    return [
-      for (final f in friends)
-        PvpInviteFriend(uid: f.uid, name: f.displayName, label: f.relationLabelFor(myUid)),
-    ];
-  };
-});
+final pvpInviteFriendsLoaderProvider =
+    Provider<Future<List<PvpInviteFriend>> Function()>((ref) {
+      return () async {
+        final repo = ref.read(friendRepositoryProvider);
+        final myUid = ref.read(pvpInviteAuthUidProvider).value ?? '';
+        final friends = await repo.listFriends();
+        return [
+          for (final f in friends)
+            PvpInviteFriend(
+              uid: f.uid,
+              name: f.displayName,
+              label: f.relationLabelFor(myUid),
+            ),
+        ];
+      };
+    });
 
 /// 지금 블록게임 대전 화면([LoungePvpBattleScreen])이 떠 있는지. 대전 화면이 열릴 때 [enter], 닫힐 때 [leave].
 /// 화면을 바꿔 끼울 때(결과 → 다음 단계)처럼 잠깐 두 화면이 겹쳐도 맞게 세도록 개수로 센다.

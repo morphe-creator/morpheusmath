@@ -12,6 +12,7 @@ import 'package:morpheusmath/features/social/sim_room/sail/domain/sail_pricing.d
 import 'package:morpheusmath/features/social/sim_room/sail/domain/sail_world.dart';
 import 'package:morpheusmath/features/social/sim_room/sail/presentation/sail_controller.dart';
 import 'package:morpheusmath/features/social/sim_room/sail/presentation/sail_game_screen.dart';
+import 'package:morpheusmath/features/social/sim_room/sail/presentation/sail_panels.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 const int kT0 = 1798761600000;
@@ -51,7 +52,7 @@ Future<SharedPreferences> _prefs([Map<String, Object> init = const {}]) async {
   return SharedPreferences.getInstance();
 }
 
-Future<(SailController, _Clock, SailSoundController, _FakeBackend)> _make({int seed = 20261203, Map<String, Object> prefsInit = const {}}) async {
+Future<(SailController, _Clock, SailSoundController, _FakeBackend)> _make({int seed = 20261203, Map<String, Object> prefsInit = const {}, int unlockedLevel = 1}) async {
   final prefs = await _prefs(prefsInit);
   final clock = _Clock();
   final backend = _FakeBackend();
@@ -61,7 +62,7 @@ Future<(SailController, _Clock, SailSoundController, _FakeBackend)> _make({int s
     notifier: SailInAppNotifier(),
     isDeveloper: true,
     clock: () => clock.now,
-    initial: SailEngine.newState(seed: seed, nowMs: kT0),
+    initial: SailEngine.newState(seed: seed, nowMs: kT0, unlockedLevel: unlockedLevel),
     autoTick: false,
     sound: sound,
   );
@@ -246,7 +247,7 @@ void main() {
 
   group('이벤트 지점 연결', () {
     test('사고팔기→코인, 흥정→성공/거절음, 출항→출항음', () async {
-      final (c, _, s, _) = await _make();
+      final (c, _, s, _) = await _make(unlockedLevel: 2);
       addTearDown(c.dispose);
       c.buy('sugar', 10);
       expect(s.played, [SailSfx.coin]);
@@ -279,7 +280,10 @@ void main() {
 
     test('위험 사건(해적·폭풍 등)이 드러나면 경고음, 도착하면 도착음', () async {
       for (var seed = 1; seed < 400; seed++) {
-        final (c, clock, s, _) = await _make(seed: seed);
+        // At Lv1 all weather/raid dangers are deliberately disabled.
+        // Search at the first level with weather hazards, with real cargo.
+        final (c, clock, s, _) = await _make(seed: seed, unlockedLevel: 2);
+        expect(c.buy('sugar', 4).ok, isTrue);
         final ship = c.state.ships.first;
         final r = c.engine.launch(
           SailPlan(
@@ -287,7 +291,7 @@ void main() {
             dest: 'london',
             routeId: 'lis-lon-safe',
             shipId: ship.id,
-            cargo: const {},
+            cargo: const {'sugar': 4},
             crew: SailCrew(sailors: sailShipType(ship.typeId).minCrew),
           ),
           c.now(),
@@ -298,7 +302,7 @@ void main() {
         }
         final v = c.state.voyages.first;
         final danger = v.events.any(sailIsDangerEvent);
-        if (!danger) {
+        if (!danger || v.encounter != null) {
           c.dispose();
           continue;
         }
@@ -359,8 +363,20 @@ void main() {
       await t.tap(find.byKey(const ValueKey('sail-rail-tavern')));
       await _settle(t);
       expect(s.played, contains(SailSfx.tap)); // 메뉴 클릭음
-      expect(find.byKey(const ValueKey('sail-bgm-switch')), findsOneWidget);
-      await t.tap(find.byKey(const ValueKey('sail-bgm-switch')));
+      final bgmSwitch = find.byKey(const ValueKey('sail-bgm-switch'));
+      final tavern = find.byType(SailTavernPanel);
+      expect(tavern, findsOneWidget);
+      // The panel uses a lazy ListView. Scroll until the sound controls
+      // below rumors, banking and lodging are actually built.
+      final scroll = find.descendant(of: tavern, matching: find.byType(Scrollable));
+      expect(scroll, findsOneWidget);
+      if (bgmSwitch.evaluate().isEmpty) {
+        await t.scrollUntilVisible(bgmSwitch, 180, scrollable: scroll);
+      }
+      expect(bgmSwitch, findsOneWidget);
+      await t.ensureVisible(bgmSwitch);
+      await _settle(t);
+      await t.tap(bgmSwitch);
       await _settle(t);
       expect(s.settings.bgmOn, isFalse);
       await t.tap(find.byKey(const ValueKey('sail-bgm-switch')));

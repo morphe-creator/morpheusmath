@@ -1,7 +1,7 @@
 name: morpheusmath
-description: "모르페우스 훈련소 - 영어·수학 학습 연산 앱"
+description: "모페스쿨(Morpheschool) - 학교처럼 이어지는 설명·체험형 학습 앱"
 publish_to: 'none'
-version: 1.1.0+44
+version: 1.2.0+45
 environment:
   sdk: ^3.11.5
 
@@ -61,6 +61,8 @@ flutter:
   uses-material-design: true
   generate: true
   assets:
+    # 별관 유아 놀이터 색상 찾기 그림 (2026-12-23)
+    - assets/images/annex/
     - assets/math_script/
     # 5층 제2외국어관 (일본어·한자 학습소)
     - assets/second_language/
@@ -296,6 +298,10 @@ flutter:
     - assets/science/reaction_world_2022/
     - assets/science/cell_metabolism_2022/
     - assets/science/biological_inheritance_2022/
+    - assets/science/planet_space_2022/
+    - assets/science/climate_ecology_2022/
+    - assets/science/science_history_culture_2022/
+    - assets/science/fusion_science_inquiry_2022/
     - assets/science/practice/
     - assets/science/high1/data/
     - assets/science/high1/infographics/

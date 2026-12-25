@@ -131,14 +131,22 @@ class _SecondLanguageHubScreenState extends State<SecondLanguageHubScreen> {
                       ? Icons.lock_open_rounded
                       : Icons.lock_outline_rounded,
                   size: 16,
-                  color: SecondLanguageChrome.ink,
+                  color: _unlockForTesting
+                      ? Colors.white
+                      : SecondLanguageChrome.ink,
                 ),
                 label: const Text('잠금해제'),
-                labelStyle: const TextStyle(
+                labelStyle: TextStyle(
                   fontSize: 12,
-                  color: SecondLanguageChrome.ink,
+                  color: _unlockForTesting
+                      ? Colors.white
+                      : SecondLanguageChrome.ink,
                   fontWeight: FontWeight.w700,
                 ),
+                backgroundColor: SecondLanguageChrome.paperDeep,
+                selectedColor: SecondLanguageChrome.seal,
+                checkmarkColor: Colors.white,
+                side: const BorderSide(color: SecondLanguageChrome.line),
                 selected: _unlockForTesting,
                 onSelected: (value) =>
                     setState(() => _unlockForTesting = value),

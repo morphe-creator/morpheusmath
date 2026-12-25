@@ -6,10 +6,10 @@ import 'dart:async';
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
+import 'package:morpheusmath/core/layout/app_safe_viewport.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-import 'package:morpheusmath/features/lounge_block_game/data/lounge_block_upgrades.dart';
 import 'package:morpheusmath/features/lounge_block_game/domain/lounge_block_engine.dart';
 import 'package:morpheusmath/features/lounge_block_game/domain/lounge_block_skills.dart';
 import 'package:morpheusmath/features/lounge_block_game/presentation/lounge_block_effects.dart';
@@ -88,6 +88,7 @@ Future<void> startPvpHorongBattle(
   );
   if (!context.mounted) return;
   final route = MaterialPageRoute<void>(
+    settings: const ViewportRouteSettings(backgroundColor: PvpPalette.bg),
     builder: (_) => LoungePvpBattleScreen(
       controller: setup.controller,
       ai: setup.ai,
@@ -144,6 +145,10 @@ class _LoungePvpBattleScreenState extends ConsumerState<LoungePvpBattleScreen> {
   int _countdownMs = 0;
   Duration _aiAcc = Duration.zero;
   int? _selected;
+  int? _armedSkill;
+  LoungeBlockPos? _skillTarget;
+  LoungeSkillResult? _skillPlayback;
+  bool _actionBusy = false;
   int? _hoverIndex;
   LoungeBlockPos? _hover;
   final _fxKey = GlobalKey<PvpBoardFxLayerState>();
@@ -217,6 +222,9 @@ class _LoungePvpBattleScreenState extends ConsumerState<LoungePvpBattleScreen> {
           unawaited(
             Navigator.of(context).pushReplacement(
               MaterialPageRoute<void>(
+                settings: const ViewportRouteSettings(
+                  backgroundColor: PvpPalette.bg,
+                ),
                 builder: (_) => LoungePvpResultScreen(
                   summary: summary,
                   horongLevel: horong,
@@ -249,11 +257,134 @@ class _LoungePvpBattleScreenState extends ConsumerState<LoungePvpBattleScreen> {
     }
   }
 
-  bool get _locked => _countdownMs > 0 || c.finished;
+  bool get _locked =>
+      _countdownMs > 0 || c.finished || _actionBusy || _skillPlayback != null;
+
+  void _cancelAim() {
+    _armedSkill = null;
+    _skillTarget = null;
+  }
+
+  void _chooseSkill(int index) {
+    if (_locked || !c.canUseSkill) return;
+    final s = c.board.equippedSkills[index];
+    if (s.kind.targeting == LoungeSkillTargeting.instant) {
+      unawaited(_castSkill(index));
+      return;
+    }
+    setState(() {
+      _selected = null;
+      _hover = null;
+      _hoverIndex = null;
+      if (_armedSkill == index) {
+        _cancelAim();
+      } else {
+        _armedSkill = index;
+        _skillTarget = null;
+      }
+    });
+  }
+
+  Future<void> _castSkill(
+    int index, {
+    LoungeBlockPos? target,
+    LoungeSkillDir? dir,
+  }) async {
+    if (_locked || !c.canUseSkill) return;
+    setState(() {
+      _actionBusy = true;
+      _cancelAim();
+      _selected = null;
+    });
+    LoungeSkillResult? result;
+    try {
+      result = await c.castSkill(index, target: target, dir: dir);
+    } finally {
+      if (mounted)
+        setState(() {
+          _actionBusy = false;
+          _skillPlayback = result;
+        });
+    }
+    if (!mounted || result == null) return;
+    unawaited(HapticFeedback.mediumImpact());
+    playLoungeBlockSound(ref, LoungeBlockSound.castOf(result.kind));
+  }
+
+  List<LoungeBlockPos> _previewCells() {
+    final i = _armedSkill;
+    final t = _skillTarget;
+    if (i == null || t == null) return const [];
+    final skill = c.board.equippedSkills[i];
+    if (skill.kind.targeting == LoungeSkillTargeting.cellAndDirection) {
+      return {
+        for (final d in LoungeSkillDir.values)
+          ...c.board.previewSkill(i, t, dir: d),
+      }.toList();
+    }
+    return c.board.previewSkill(i, t);
+  }
+
+  Widget _skillFx(PvpBattleLayout l, LoungeSkillResult result) {
+    Rect rectOf(LoungeBlockPos p) =>
+        Rect.fromLTWH(p.x * l.cell, p.y * l.cell, l.cell, l.cell);
+    final rect = Offset.zero & Size.square(l.boardSide);
+    return LoungeSkillEffectLayer(
+      key: ValueKey('pvp-skill-fx-${c.skillCastCount}'),
+      playback: LoungeSkillPlayback(
+        id: c.skillCastCount,
+        kind: result.kind,
+        stage: result.stage,
+        level: result.level,
+        origin: rect.centerRight,
+        boardRect: rect,
+        cellRects: result.area.map(rectOf).toList(),
+        target: result.target == null
+            ? rect.center
+            : rectOf(result.target!).center,
+        sparkCenters: result.sparkCenters.map((p) => rectOf(p).center).toList(),
+        dir: result.dir,
+      ),
+      onImpact: () {
+        if (!mounted) return;
+        playLoungeBlockSound(ref, LoungeBlockSound.impactOf(result.kind));
+        unawaited(HapticFeedback.heavyImpact());
+        final step = LoungeBlockClearStep(
+          combo: 1,
+          cleared: result.destroyed,
+          colors: result.destroyedCodes,
+          cracked: result.cracked,
+          points: result.skillPoints + result.bonusPoints,
+        );
+        _fxKey.currentState?.play(
+          PvpMoveResult(
+            steps: [step, ...result.chain],
+            gained: result.gained,
+            comboEnded: false,
+            endedCombo: 0,
+          ),
+        );
+        setState(() {
+          _shakeToken++;
+          _shakeIntensity = 0.35 + 0.2 * (result.stage - 1);
+          _shakeDelay = Duration.zero;
+        });
+      },
+      onFinished: () {
+        if (mounted) setState(() => _skillPlayback = null);
+      },
+    );
+  }
 
   Future<void> _place(int index, int x, int y) async {
-    if (_locked) return;
-    final r = await c.place(index, x, y);
+    if (_locked || _armedSkill != null) return;
+    setState(() => _actionBusy = true);
+    PvpMoveResult? r;
+    try {
+      r = await c.place(index, x, y);
+    } finally {
+      if (mounted) setState(() => _actionBusy = false);
+    }
     if (!mounted || r == null) return;
     // 개인모드와 같은 연출·소리·진동: 파편·충격파·떠오르는 글자·함정 낙하 + 흔들림.
     final plan = _fxKey.currentState?.play(r);
@@ -279,8 +410,25 @@ class _LoungePvpBattleScreenState extends ConsumerState<LoungePvpBattleScreen> {
   }
 
   void _tapCell(int x, int y) {
+    if (_locked) return;
+    final armed = _armedSkill;
+    if (armed != null) {
+      if (!c.canUseSkill) {
+        setState(_cancelAim);
+        return;
+      }
+      final target = LoungeBlockPos(x, y);
+      final skill = c.board.equippedSkills[armed];
+      if (skill.kind.targeting == LoungeSkillTargeting.cell &&
+          target == _skillTarget) {
+        unawaited(_castSkill(armed, target: target));
+      } else {
+        setState(() => _skillTarget = target);
+      }
+      return;
+    }
     final i = _selected;
-    if (i == null || _locked) return;
+    if (i == null) return;
     final p = c.board.hand[i];
     final ax = (x - (p.width - 1) ~/ 2).clamp(0, PvpRules.boardSize - p.width);
     final ay = (y - (p.height - 1) ~/ 2).clamp(
@@ -415,7 +563,7 @@ class _LoungePvpBattleScreenState extends ConsumerState<LoungePvpBattleScreen> {
     bool ghostOk,
   ) {
     return DragTarget<int>(
-      onWillAcceptWithDetails: (_) => !_locked,
+      onWillAcceptWithDetails: (_) => !_locked && _armedSkill == null,
       onMove: (d) {
         final pos = _cellFromGlobal(d.offset);
         if (pos != _hover || d.data != _hoverIndex) {
@@ -478,6 +626,31 @@ class _LoungePvpBattleScreenState extends ConsumerState<LoungePvpBattleScreen> {
                 hidden: _hidden,
               ),
             ),
+            if (_armedSkill != null)
+              for (final p in _previewCells())
+                Positioned(
+                  left: p.x * l.cell,
+                  top: p.y * l.cell,
+                  width: l.cell,
+                  height: l.cell,
+                  child: IgnorePointer(
+                    child: Container(
+                      decoration: BoxDecoration(
+                        color: LoungeSkillVisuals.colorOf(
+                          b.equippedSkills[_armedSkill!].kind,
+                        ).withValues(alpha: 0.26),
+                        border: Border.all(
+                          color: Colors.white70,
+                          width: p == _skillTarget ? 2 : 1,
+                        ),
+                      ),
+                    ),
+                  ),
+                ),
+            if (_skillPlayback != null)
+              Positioned.fill(
+                child: IgnorePointer(child: _skillFx(l, _skillPlayback!)),
+              ),
             if (b.ko)
               Positioned.fill(
                 child: Container(
@@ -538,7 +711,9 @@ class _LoungePvpBattleScreenState extends ConsumerState<LoungePvpBattleScreen> {
                 top: 2,
                 child: GestureDetector(
                   key: ValueKey('pvp-rotate-$i'),
-                  onTap: () => c.rotate(i),
+                  onTap: () {
+                    if (!_locked && _armedSkill == null) c.rotate(i);
+                  },
                   child: Icon(
                     Icons.rotate_right_rounded,
                     size: math.max(14, cell * 0.8),
@@ -558,12 +733,15 @@ class _LoungePvpBattleScreenState extends ConsumerState<LoungePvpBattleScreen> {
             if (_selected == i) {
               c.rotate(i);
             } else {
-              setState(() => _selected = i);
+              setState(() {
+                _cancelAim();
+                _selected = i;
+              });
             }
           },
           child: Draggable<int>(
             data: i,
-            maxSimultaneousDrags: _locked ? 0 : 1,
+            maxSimultaneousDrags: _locked || _armedSkill != null ? 0 : 1,
             dragAnchorStrategy: (d, ctx, pos) => Offset(fw / 2, fh / 2),
             feedback: IgnorePointer(
               child: CustomPaint(
@@ -645,7 +823,7 @@ class _LoungePvpBattleScreenState extends ConsumerState<LoungePvpBattleScreen> {
               mainAxisSize: MainAxisSize.min,
               children: [
                 PvpBadge(
-                  s.mode.label,
+                  '${s.mode.label} · ${s.rule.label}',
                   key: const ValueKey('pvp-badge-mode'),
                   color: s.mode == PvpMatchMode.ranked
                       ? PvpPalette.accent
@@ -713,7 +891,8 @@ class _LoungePvpBattleScreenState extends ConsumerState<LoungePvpBattleScreen> {
               Expanded(
                 child: OutlinedButton(
                   key: const ValueKey('pvp-shuffle'),
-                  onPressed: b.shufflesLeft > 0 && !_locked
+                  onPressed:
+                      b.shufflesLeft > 0 && !_locked && _armedSkill == null
                       ? () => c.shuffle()
                       : null,
                   style: OutlinedButton.styleFrom(
@@ -793,9 +972,59 @@ class _LoungePvpBattleScreenState extends ConsumerState<LoungePvpBattleScreen> {
   );
 
   Widget _skillPanel() {
-    final equipped = ref.watch(loungeSkillControllerProvider).equippedSkills;
-    // PvP rules do not yet support charging/casting solo-mode skills.
-    // Show the current loadout without presenting a working control.
+    if (c.settings.rule == PvpBattleRule.combo) {
+      return PvpPanel(
+        key: const ValueKey('pvp-skill-panel'),
+        padding: const EdgeInsets.all(8),
+        child: Column(
+          key: const ValueKey('pvp-combo-only'),
+          mainAxisAlignment: MainAxisAlignment.center,
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: const [
+            Icon(Icons.extension_rounded, color: PvpPalette.accent, size: 24),
+            PvpFitText(
+              '콤보전',
+              alignment: Alignment.center,
+              style: TextStyle(
+                color: PvpPalette.ink,
+                fontWeight: FontWeight.w900,
+                fontSize: 15,
+              ),
+            ),
+            PvpFitText(
+              '스킬 없이 콤보로 승부해요',
+              alignment: Alignment.center,
+              style: TextStyle(color: PvpPalette.soft, fontSize: 11),
+            ),
+            PvpFitText(
+              '스킬을 쓰려면 로비에서 스킬전을 시작하세요.',
+              alignment: Alignment.center,
+              style: TextStyle(color: PvpPalette.soft, fontSize: 11),
+            ),
+          ],
+        ),
+      );
+    }
+    final b = c.board;
+    final equipped = b.equippedSkills;
+    final armed = _armedSkill;
+    final selected = armed == null ? null : equipped[armed];
+    final directions =
+        selected?.kind.targeting == LoungeSkillTargeting.cellAndDirection &&
+        _skillTarget != null;
+    final text = !c.skillsCompatible
+        ? (c.opponent == null ? '상대 연결 확인 중' : '상대 앱 업데이트 필요')
+        : equipped.isEmpty
+        ? '장착된 스킬 없음'
+        : selected != null
+        ? (directions
+              ? '방향 선택'
+              : _skillTarget == null
+              ? '내 보드 칸 선택'
+              : '한 번 더 눌러 발동')
+        : b.skillStage == 0
+        ? '블록을 깨서 충전'
+        : '${b.skillStage}단계 발동 가능';
     return PvpPanel(
       key: const ValueKey('pvp-skill-panel'),
       padding: const EdgeInsets.all(8),
@@ -803,20 +1032,48 @@ class _LoungePvpBattleScreenState extends ConsumerState<LoungePvpBattleScreen> {
         mainAxisAlignment: MainAxisAlignment.center,
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          const PvpFitText(
+          PvpFitText(
             '스킬 게이지',
             alignment: Alignment.center,
-            style: TextStyle(
+            style: const TextStyle(
               color: PvpPalette.ink,
               fontWeight: FontWeight.w900,
               fontSize: 15,
             ),
           ),
-          const PvpFitText(
-            '대전 스킬 준비 중',
+          PvpFitText(
+            text,
             alignment: Alignment.center,
-            style: TextStyle(color: PvpPalette.soft, fontSize: 11),
+            style: const TextStyle(color: PvpPalette.soft, fontSize: 11),
           ),
+          if (directions)
+            Row(
+              children: [
+                for (final d in LoungeSkillDir.values)
+                  Expanded(
+                    child: InkWell(
+                      key: ValueKey('pvp-skill-dir-${d.name}'),
+                      onTap: _locked
+                          ? null
+                          : () => _castSkill(
+                              armed!,
+                              target: _skillTarget,
+                              dir: d,
+                            ),
+                      child: Icon(
+                        switch (d) {
+                          LoungeSkillDir.up => Icons.keyboard_arrow_up,
+                          LoungeSkillDir.down => Icons.keyboard_arrow_down,
+                          LoungeSkillDir.left => Icons.keyboard_arrow_left,
+                          LoungeSkillDir.right => Icons.keyboard_arrow_right,
+                        },
+                        color: PvpPalette.accent,
+                        size: 24,
+                      ),
+                    ),
+                  ),
+              ],
+            ),
           const SizedBox(height: 5),
           Row(
             key: const ValueKey('pvp-skill-gauge'),
@@ -830,6 +1087,16 @@ class _LoungePvpBattleScreenState extends ConsumerState<LoungePvpBattleScreen> {
                       color: PvpPalette.boardBg,
                       border: Border.all(color: PvpPalette.line),
                       borderRadius: BorderRadius.circular(4),
+                    ),
+                    child: FractionallySizedBox(
+                      alignment: Alignment.centerLeft,
+                      widthFactor: b.skillSegment(i),
+                      child: DecoratedBox(
+                        decoration: BoxDecoration(
+                          color: PvpPalette.accent,
+                          borderRadius: BorderRadius.circular(4),
+                        ),
+                      ),
                     ),
                   ),
                 ),
@@ -862,40 +1129,55 @@ class _LoungePvpBattleScreenState extends ConsumerState<LoungePvpBattleScreen> {
     final tone = skill == null
         ? PvpPalette.soft
         : LoungeSkillVisuals.colorOf(skill.kind);
+    final enabled =
+        skill != null &&
+        c.canUseSkill &&
+        !_locked &&
+        c.board.emptyCells < PvpRules.boardSize * PvpRules.boardSize;
+    final selected = _armedSkill == index;
     return Semantics(
-      enabled: false,
-      label: '스킬 ${index + 1}: $label, 대전에서 사용 불가',
+      button: true,
+      enabled: enabled,
+      label:
+          '스킬 ${index + 1}: $label ${skill == null ? "" : "Lv.${skill.level}"}, ${enabled ? "발동 가능" : "충전 중"}',
       excludeSemantics: true,
-      child: Container(
-        key: ValueKey('pvp-skill-slot-$index'),
-        decoration: BoxDecoration(
-          color: PvpPalette.boardBg,
-          border: Border.all(color: tone.withValues(alpha: 0.36)),
-          borderRadius: BorderRadius.circular(8),
-        ),
-        padding: const EdgeInsets.symmetric(horizontal: 2, vertical: 4),
-        child: FittedBox(
-          fit: BoxFit.scaleDown,
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              Icon(
-                skill == null
-                    ? Icons.lock_outline_rounded
-                    : LoungeSkillVisuals.iconOf(skill.kind),
-                color: tone.withValues(alpha: 0.72),
-                size: 20,
-              ),
-              const SizedBox(height: 2),
-              Text(
-                label,
-                style: const TextStyle(
-                  color: PvpPalette.soft,
-                  fontSize: 10,
-                  fontWeight: FontWeight.w700,
+      child: GestureDetector(
+        onTap: enabled ? () => _chooseSkill(index) : null,
+        behavior: HitTestBehavior.opaque,
+        child: Container(
+          key: ValueKey('pvp-skill-slot-$index'),
+          decoration: BoxDecoration(
+            color: selected ? PvpPalette.panelSoft : PvpPalette.boardBg,
+            border: Border.all(
+              color: tone.withValues(alpha: enabled ? 1 : 0.36),
+              width: selected ? 2 : 1,
+            ),
+            borderRadius: BorderRadius.circular(8),
+          ),
+          padding: const EdgeInsets.symmetric(horizontal: 2, vertical: 4),
+          child: FittedBox(
+            fit: BoxFit.scaleDown,
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                Icon(
+                  skill == null
+                      ? Icons.lock_outline_rounded
+                      : LoungeSkillVisuals.iconOf(skill.kind),
+                  color: tone.withValues(alpha: enabled ? 1 : 0.5),
+                  size: 20,
                 ),
-              ),
-            ],
+                const SizedBox(height: 2),
+                Text(
+                  skill == null ? label : '$label Lv.${skill.level}',
+                  style: TextStyle(
+                    color: enabled ? PvpPalette.ink : PvpPalette.soft,
+                    fontSize: 10,
+                    fontWeight: FontWeight.w700,
+                  ),
+                ),
+              ],
+            ),
           ),
         ),
       ),
@@ -980,6 +1262,10 @@ class _LoungePvpBattleScreenState extends ConsumerState<LoungePvpBattleScreen> {
     final board =
         o?.board ?? PvpBoardSnapshot.decodeBoard(PvpBoardSnapshot.emptyCells);
     final alive = o?.alive ?? true;
+    final recentSkill =
+        c.opponentSkillAt != null &&
+        c.elapsed - c.opponentSkillAt! < const Duration(seconds: 2);
+    final rivalSkill = LoungeSkillInfo.fromId(o?.lastSkillKind);
     final small = l.height < 420;
     return Column(
       key: const ValueKey('pvp-rival-area'),
@@ -1034,7 +1320,9 @@ class _LoungePvpBattleScreenState extends ConsumerState<LoungePvpBattleScreen> {
         SizedBox(
           height: small ? 18 : 22,
           child: PvpFitText(
-            '점수 ${_fmt(o?.score ?? 0)} · ${o?.combo ?? 0}콤보 · 최대 ${o?.maxCombo ?? 0} · 보낸 함정 ${o?.trapsSent ?? 0}',
+            recentSkill && rivalSkill != null
+                ? '${rivalSkill.title} ${o?.lastSkillStage}단계 발동!'
+                : '점수 ${_fmt(o?.score ?? 0)} · ${o?.combo ?? 0}콤보 · 최대 ${o?.maxCombo ?? 0} · 스킬 ${o?.skillStage ?? 0}단계',
             key: const ValueKey('pvp-rival-stats'),
             style: const TextStyle(
               color: PvpPalette.ink,

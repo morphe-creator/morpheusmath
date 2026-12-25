@@ -18,6 +18,10 @@ import 'package:morpheusmath/features/learning_status/presentation/learning_stat
 import 'package:morpheusmath/features/math_diagnostic/domain/learner_grade_preference.dart';
 import 'package:morpheusmath/features/social/data/cloud_sync_service.dart';
 import 'package:morpheusmath/features/social/domain/social_models.dart';
+import 'package:morpheusmath/core/constants/admin_config.dart';
+import 'package:morpheusmath/core/services/settings_repository.dart';
+import 'package:morpheusmath/features/guardian_report/data/guardian_developer_preview_sample.dart';
+import 'package:morpheusmath/features/guardian_report/presentation/developer_guardian_preview.dart';
 
 /// 선생님 학생관리에서 분석 리포트로 넘기는 담당 학생 한 명.
 class TeacherReportStudent {
@@ -79,6 +83,7 @@ class GuardianReportScreen extends ConsumerStatefulWidget {
     this.bypassPinForTest = false,
     this.teacherStudents,
     this.initialTeacherStudentUid,
+    this.developerPreview = false,
   });
 
   /// 선생님 열람 모드 진입: 담당 학생 목록과 처음 보여 줄 학생.
@@ -89,12 +94,29 @@ class GuardianReportScreen extends ConsumerStatefulWidget {
     this.clock,
   })  : bypassPinForTest = false,
         teacherStudents = students,
-        initialTeacherStudentUid = initialStudentUid;
+        initialTeacherStudentUid = initialStudentUid,
+        developerPreview = false;
+
+  /// 개발자 보호자 체험 모드.
+  ///
+  /// 보호자 PIN을 묻지 않고, 체험용 샘플 자녀(메모리 전용)와 이미 등록된 자녀를
+  /// 함께 보여 준다. 자녀 자동 생성·추가·수정·삭제, PIN 변경, 숙제 전송처럼
+  /// 저장되는 동작은 하지 않으며, 개발자 계정이 아니면 내용을 보여 주지 않는다.
+  const GuardianReportScreen.developerPreview({
+    super.key,
+    this.clock,
+  })  : bypassPinForTest = false,
+        teacherStudents = null,
+        initialTeacherStudentUid = null,
+        developerPreview = true;
 
   final DateTime? clock;
   final bool bypassPinForTest;
   final List<TeacherReportStudent>? teacherStudents;
   final String? initialTeacherStudentUid;
+
+  /// 개발자 보호자 체험 모드 여부.
+  final bool developerPreview;
 
   @override
   ConsumerState<GuardianReportScreen> createState() =>
@@ -121,11 +143,20 @@ class _GuardianReportScreenState extends ConsumerState<GuardianReportScreen> {
 
   bool get _teacherMode => widget.teacherStudents != null;
 
+  bool get _previewMode => widget.developerPreview;
+
+  /// 자녀 목록을 바꾸지 않는 열람 모드(선생님·개발자 체험).
+  bool get _readOnlyChildren => _teacherMode || _previewMode;
+
+  bool get _previewAllowed =>
+      !_previewMode ||
+      AdminConfig.isAdminFromPrefs(ref.read(sharedPreferencesProvider));
+
   @override
   void initState() {
     super.initState();
     // 선생님 모드는 로그인한 선생님 본인 화면이라 보호자 PIN을 묻지 않는다.
-    _unlocked = widget.bypassPinForTest || _teacherMode;
+    _unlocked = widget.bypassPinForTest || _teacherMode || _previewMode;
     if (_unlocked) {
       _loadChildrenAndReport();
     }
@@ -134,6 +165,10 @@ class _GuardianReportScreenState extends ConsumerState<GuardianReportScreen> {
   Future<void> _loadChildrenAndReport({String? selectChildId}) async {
     if (_teacherMode) {
       await _loadTeacherStudentsAndReport(selectChildId: selectChildId);
+      return;
+    }
+    if (_previewMode) {
+      await _loadPreviewChildrenAndReport(selectChildId: selectChildId);
       return;
     }
     setState(() => _loading = true);
@@ -241,6 +276,50 @@ class _GuardianReportScreenState extends ConsumerState<GuardianReportScreen> {
           for (final s in students)
             if (s.grade == null) 'teacher-${s.uid}',
         ]);
+    });
+  }
+
+  /// 개발자 체험: 샘플 자녀 + 이미 등록된 자녀(읽기만, 자동 생성 없음).
+  Future<void> _loadPreviewChildrenAndReport({String? selectChildId}) async {
+    setState(() => _loading = true);
+    final registered = ref.read(guardianChildrenRepositoryProvider).loadAll();
+    final list = <GuardianChildProfile>[
+      ...developerGuardianSampleChildren(now: _now),
+      ...registered,
+    ];
+    final preferred = selectChildId ?? _selectedChildId;
+    final activeChild = preferred != null && list.any((c) => c.id == preferred)
+        ? list.firstWhere((c) => c.id == preferred)
+        : list.first;
+
+    GuardianChildReport report;
+    var homework = const <GuardianHomeworkRecord>[];
+    final sample = developerGuardianSampleReport(activeChild, now: _now);
+    if (sample != null) {
+      report = sample;
+    } else {
+      CloudSyncService? cloud;
+      try {
+        cloud = ref.read(cloudSyncServiceProvider);
+      } catch (_) {
+        cloud = null;
+      }
+      report = await ref
+          .read(guardianReportServiceProvider)
+          .loadReportForChild(activeChild, now: _now, cloudSync: cloud);
+      homework = ref
+          .read(guardianHomeworkRepositoryProvider)
+          .forChild(activeChild.id);
+    }
+
+    if (!mounted) return;
+    setState(() {
+      _children = list;
+      _homework = homework;
+      _selectedChildId = activeChild.id;
+      _report = report;
+      _showPreviousYear = false;
+      _loading = false;
     });
   }
 
@@ -647,6 +726,7 @@ class _GuardianReportScreenState extends ConsumerState<GuardianReportScreen> {
       child: report.child,
       now: _now,
       teacherMode: _teacherMode,
+      previewOnly: _previewMode,
     );
     if (!sent || !mounted) return;
     ScaffoldMessenger.of(context).showSnackBar(
@@ -756,6 +836,24 @@ class _GuardianReportScreenState extends ConsumerState<GuardianReportScreen> {
     setState(() => _unlocked = false);
   }
 
+  /// 상단 「로비로」: 개발자 체험이면 체험 화면을 모두 닫고, 아니면 로비로 돌아간다.
+  void _goToLobby() {
+    if (_previewMode) {
+      exitDeveloperGuardianPreview(context);
+      return;
+    }
+    final navigator = Navigator.of(context);
+    if (navigator.canPop()) {
+      navigator.pop();
+      return;
+    }
+    try {
+      context.go(AppRoutes.intro);
+    } catch (_) {
+      // 라우터가 없는 화면(테스트 등)에서는 더 할 일이 없다.
+    }
+  }
+
   @override
   Widget build(BuildContext context) {
     return Theme(
@@ -774,7 +872,31 @@ class _GuardianReportScreenState extends ConsumerState<GuardianReportScreen> {
             style: TextStyle(fontWeight: FontWeight.w800, fontSize: 16.5),
           ),
           actions: [
-            if (_unlocked && !_teacherMode)
+            if (!_teacherMode && (!_previewMode || _previewAllowed))
+              Padding(
+                padding: const EdgeInsets.only(right: 8),
+                child: Center(
+                  child: OutlinedButton.icon(
+                    key: const ValueKey('guardian-report-lobby-btn'),
+                    onPressed: _goToLobby,
+                    style: OutlinedButton.styleFrom(
+                      foregroundColor: Colors.white,
+                      side: const BorderSide(color: Colors.white70),
+                      visualDensity: VisualDensity.compact,
+                      padding: const EdgeInsets.symmetric(horizontal: 10),
+                    ),
+                    icon: const Icon(Icons.logout_rounded, size: 16),
+                    label: const Text(
+                      '로비로',
+                      style: TextStyle(
+                        fontSize: 12.5,
+                        fontWeight: FontWeight.w800,
+                      ),
+                    ),
+                  ),
+                ),
+              ),
+            if (_unlocked && !_readOnlyChildren)
               PopupMenuButton<String>(
                 icon: const Icon(Icons.lock_outline_rounded),
                 tooltip: 'PIN 설정',
@@ -789,7 +911,16 @@ class _GuardianReportScreenState extends ConsumerState<GuardianReportScreen> {
               ),
           ],
         ),
-        body: SafeArea(
+        body: _previewMode && !_previewAllowed
+            ? const Center(
+                key: ValueKey('dev-guardian-preview-denied'),
+                child: Text('개발자 계정에서만 볼 수 있어요.'),
+              )
+            : Column(
+          children: [
+            Expanded(
+              child: SafeArea(
+          top: true,
           child: !_unlocked
               ? GuardianPinGate(
                   onUnlocked: () {
@@ -804,6 +935,9 @@ class _GuardianReportScreenState extends ConsumerState<GuardianReportScreen> {
                           ? _buildTeacherEmpty()
                           : const Center(child: CircularProgressIndicator()))
                       : _buildUnlockedBody(_report!),
+              ),
+            ),
+          ],
         ),
       ),
     );
@@ -867,7 +1001,7 @@ class _GuardianReportScreenState extends ConsumerState<GuardianReportScreen> {
                                 visualDensity: VisualDensity.compact,
                                 onPressed: () =>
                                     _loadChildrenAndReport(selectChildId: c.id),
-                                onDeleted: !_teacherMode && _children.length > 1
+                                onDeleted: !_readOnlyChildren && _children.length > 1
                                     ? () => _confirmDeleteChild(c)
                                     : null,
                                 deleteIconColor: c.id == activeChild.id
@@ -876,12 +1010,16 @@ class _GuardianReportScreenState extends ConsumerState<GuardianReportScreen> {
                               ),
                             ),
                           ],
-                          if (_teacherMode)
+                          if (_readOnlyChildren)
                             Padding(
                               padding: const EdgeInsets.only(left: 4),
                               child: Text(
-                                '담당 학생 ${_children.length}명',
-                                key: const ValueKey('teacher-report-student-count'),
+                                _previewMode
+                                    ? '등록 자녀 ${_children.where((c) => !isDeveloperGuardianSampleChild(c)).length}명'
+                                    : '담당 학생 ${_children.length}명',
+                                key: ValueKey(_previewMode
+                                    ? 'dev-guardian-preview-child-count'
+                                    : 'teacher-report-student-count'),
                                 style: const TextStyle(
                                   fontSize: 11.5,
                                   fontWeight: FontWeight.w700,
@@ -1086,6 +1224,7 @@ class _GuardianReportScreenState extends ConsumerState<GuardianReportScreen> {
         onHomeworkSent: () =>
             _loadChildrenAndReport(selectChildId: report.child.id),
         teacherMode: _teacherMode,
+        previewOnly: _previewMode,
       );
     } else if (twoColumns) {
       body = Row(

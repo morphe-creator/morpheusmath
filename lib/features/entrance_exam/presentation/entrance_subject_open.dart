@@ -111,8 +111,11 @@ bool tryOpenEntranceUnit(BuildContext context, String levelId) {
     if (lab == null) return false;
     Navigator.of(context).push(
       MaterialPageRoute<void>(
-        builder: (_) =>
-            ElemCourseScreen(grade: lab.grade, initialUnitId: lab.unit.id),
+        builder: (_) => ElemCourseScreen(
+          grade: lab.grade,
+          subject: entranceHighMathSubjectOfLevel(levelId),
+          initialUnitId: lab.unit.id,
+        ),
       ),
     );
     return true;
@@ -151,7 +154,7 @@ bool tryOpenEntranceUnit(BuildContext context, String levelId) {
     return true;
   }
   if (levelId.startsWith('AV12-')) {
-    context.push(AppRoutes.childrenLearning);
+    context.push('${AppRoutes.koreanVocabulary}?scope=elementary&grade=12');
     return true;
   }
   if (levelId.startsWith('MV34-')) {

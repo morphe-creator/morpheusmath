@@ -15,7 +15,9 @@ import 'package:morpheusmath/features/social/sim_room/sail/domain/sail_world.dar
 const int t0 = 1767225600000;
 const int day = kSailMsPerGameDay;
 
-SailEngine fresh({int seed = 42}) => SailEngine(SailEngine.newState(seed: seed, nowMs: t0));
+// Patch 2: 프리미엄·신뢰도·브랜드 테스트는 경험자(Lv4) 기준이에요.
+SailEngine fresh({int seed = 42}) =>
+    SailEngine(SailEngine.newState(seed: seed, nowMs: t0, unlockedLevel: 4));
 
 // ── 독립 재계산 ──
 int refSellUnit(int seed, String port, String good, double d, double p) {
@@ -396,7 +398,8 @@ void main() {
         final surge = seasonFactor >= 1.1;
         final eff = tier.pct > 0 ? diff : SailDiffStrategy.none;
         final rate = refRate(tier, eff, trust, demand, surge, 0);
-        final sold = (offered * rate).round().clamp(0, offered);
+        // Patch 1B: 프리미엄은 수요 잔량 누적(첫 판매 잔량 0이라 내림), 시장가 이하는 전부 팔려요.
+        final sold = (offered * rate + 1e-9).floor().clamp(0, offered);
         final depth = sailGood(good).depth;
         var p = 0.0, rev = 0;
         for (var k = 0; k < sold; k++) {

@@ -6,6 +6,7 @@ library;
 import 'dart:async';
 
 import 'package:flutter/material.dart';
+import 'package:morpheusmath/core/layout/app_safe_viewport.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import 'package:morpheusmath/features/entrance_exam/presentation/horong_daily_mission_box_screen.dart';
@@ -13,6 +14,7 @@ import 'package:morpheusmath/features/horong_orb/data/horong_orb_wallet.dart';
 import 'package:morpheusmath/features/lounge_block_game/data/lounge_block_free_plays.dart';
 import 'package:morpheusmath/features/lounge_block_game/data/lounge_block_ranking.dart';
 import 'package:morpheusmath/features/lounge_block_game/data/lounge_block_upgrades.dart';
+import 'package:morpheusmath/features/lounge_block_game/presentation/lounge_block_bgm_scope.dart';
 import 'package:morpheusmath/features/lounge_block_game/presentation/lounge_block_game_screen.dart';
 import 'package:morpheusmath/features/profile/widgets/profile_composer.dart';
 
@@ -95,7 +97,10 @@ class LoungeOrbChip extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final balance = ref.watch(horongOrbControllerProvider).balance;
     final adminFree = ref.watch(horongOrbAdminBypassProvider);
-    return Semantics(
+    // 블록게임 허브·혼자하기 메뉴·대전 로비에 늘 보이는 칩이라, 그 화면들에서도
+    // 타일게임 배경음이 이어지도록 여기서 구역을 잡는다(보이지 않는 조각).
+    return LoungeBlockBgmScope(
+      child: Semantics(
       label: adminFree ? '호롱의 구슬 $balance개, 개발자 무료' : '호롱의 구슬 $balance개',
       child: DecoratedBox(
         decoration: BoxDecoration(
@@ -127,6 +132,7 @@ class LoungeOrbChip extends ConsumerWidget {
             ],
           ),
         ),
+      ),
       ),
     );
   }
@@ -219,7 +225,14 @@ Future<bool> startLoungeBlockRun(
       .read(loungeBlockUpgradeControllerProvider)
       .toBoosts(skillsEnabled: skills.isNotEmpty);
   final route = MaterialPageRoute<void>(
-    builder: (_) => LoungeBlockGameScreen(boosts: boosts, skills: skills, speedMode: speedMode),
+    settings: const ViewportRouteSettings(
+      backgroundColor: LoungeBlockPalette.bg,
+    ),
+    builder: (_) => LoungeBlockGameScreen(
+      boosts: boosts,
+      skills: skills,
+      speedMode: speedMode,
+    ),
   );
   final nav = Navigator.of(context);
   if (replace) {

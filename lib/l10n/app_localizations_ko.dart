@@ -1759,7 +1759,7 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get shopAdmobNotice =>
-      '광고 시청 보상은 AdMob 리워드 광고로 제공됩니다. (현재 테스트 광고 ID 사용)';
+      '광고 시청 보상은 AdMob 리워드 광고로 제공됩니다. 모든 사용자에게 개인 맞춤이 아닌 광고가 표시됩니다.';
 
   @override
   String get shopAdSimulatedNotice =>

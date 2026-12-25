@@ -4,12 +4,13 @@ abstract final class AppLaunchConfig {
   static const packageId = 'com.morpheus_academy.app';
 
   /// Play Console·App Store 스토어 표기명.
-  static const storeDisplayNameKo = '모패스쿨';
+  static const storeDisplayNameKo = '모페스쿨';
   static const storeDisplayNameEn = 'Morpheschool';
 
-  /// [pubspec.yaml] version 과 동기화.
-  static const appVersion = '0.1.8';
-  static const buildNumber = 43;
+  /// [pubspec.yaml] version 과 동기화. 버전을 올릴 때는 pubspec.yaml을
+  /// 먼저 바꾸고 이 값과 README를 함께 맞춘다(동기화 테스트가 검사한다).
+  static const appVersion = '1.1.0';
+  static const buildNumber = 44;
 
   static String get versionLabel => '$appVersion+$buildNumber';
 

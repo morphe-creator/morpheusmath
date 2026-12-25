@@ -40,7 +40,7 @@ void main() {
     expect(pages, hasLength(94));
     expect(pages.expand((page) => page.shortChecks), hasLength(189));
     expect(practice, hasLength(60));
-    expect(exam, hasLength(105));
+    expect(exam, hasLength(109));
     expect(advanced, hasLength(34));
     expect(statements, hasLength(745));
 

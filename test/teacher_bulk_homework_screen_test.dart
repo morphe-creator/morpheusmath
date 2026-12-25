@@ -109,8 +109,9 @@ Future<void> _tap(WidgetTester tester, Finder f) async {
 }
 
 /// 단원 고르기 창에서 첫 갈래 전체를 체크하고 닫는다.
-Future<void> _pickFirstBranch(WidgetTester tester, String groupKey) async {
+Future<void> _pickFirstBranch(WidgetTester tester, String groupKey, {bool legacy = false}) async {
   await _tap(tester, find.byKey(Key('bulk-pick-$groupKey')));
+  if (legacy) await _tap(tester, find.byKey(const Key('bulk-math-mode-byGrade')));
   final boxes = find.descendant(
     of: find.byType(HomeworkStageTreePicker),
     matching: find.byType(Checkbox),
@@ -178,13 +179,14 @@ void main() {
     await _tap(tester, find.byKey(const Key('bulk-quick-m1')));
     expect(find.text('선택 3명'), findsOneWidget);
 
+    // 명시적으로 기존 학년별을 선택해도 예전 숙제 ID를 그대로 쓴다.
     // 고르지 않은 학년이 있으면 막는다.
-    await _pickFirstBranch(tester, 'e3');
+    await _pickFirstBranch(tester, 'e3', legacy: true);
     await _tap(tester, find.byKey(const Key('bulk-send')));
     expect(find.byKey(const Key('bulk-confirm')), findsNothing);
     expect(find.text('중1 숙제를 골라 주세요.'), findsOneWidget);
 
-    await _pickFirstBranch(tester, 'm1');
+    await _pickFirstBranch(tester, 'm1', legacy: true);
     await _tap(tester, find.byKey(const Key('bulk-send')));
     expect(find.byKey(const Key('bulk-confirm')), findsOneWidget);
     expect(find.text('3명에게 숙제 보내기'), findsOneWidget);
@@ -226,6 +228,28 @@ void main() {
     final plan = sender.sent.single;
     expect(plan.groups, hasLength(1));
     expect(plan.groups.single.studentUids.toSet(), {'b', 'c', 'e'});
+  });
+
+  testWidgets('고등 학습소는 학생 버전을 확인하기 전에는 보내지 않는다', (tester) async {
+    final sender = await _pump(tester);
+    await _tap(tester, find.byKey(const Key('bulk-edit-e')));
+    await _tap(tester, find.byKey(const Key('bulk-tag-grade-h3')));
+    await _tap(tester, find.byKey(const Key('bulk-tag-save')));
+    await _tap(tester, find.byKey(const Key('bulk-quick-h3')));
+    await _pickFirstBranch(tester, 'all');
+    Future<void> confirmPlan() async {
+      await _tap(tester, find.byKey(const Key('bulk-send')));
+      await _tap(tester, find.byKey(const Key('bulk-confirm-send')));
+      expect(find.text('학생 앱 버전 확인'), findsOneWidget);
+      expect(sender.sent, isEmpty);
+    }
+    await confirmPlan();
+    await _tap(tester, find.text('돌아가기'));
+    expect(sender.sent, isEmpty);
+    await confirmPlan();
+    await _tap(tester, find.byKey(const Key('confirm-high-homework-version')));
+    expect(sender.sent, hasLength(1));
+    expect(sender.sent.single.groups.single.stages.every((s) => s.stageId.startsWith('elem:고3-')), isTrue);
   });
 
   testWidgets('보내기 실패 문장은 화면에 남는다', (tester) async {

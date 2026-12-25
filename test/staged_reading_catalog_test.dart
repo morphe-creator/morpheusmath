@@ -15,10 +15,11 @@ void main() {
         StagedReadingField.people,
         StagedReadingField.arts,
         StagedReadingField.socialScience,
+        StagedReadingField.technology,
       ]);
-      expect(StagedReadingCatalog.unitCount, 97);
+      expect(StagedReadingCatalog.unitCount, 181);
       expect(StagedReadingCatalog.examCount, 14);
-      expect(StagedReadingCatalog.questionCount, 757);
+      expect(StagedReadingCatalog.questionCount, 1209);
       expect(StagedReadingCatalog.stagesFor('philosophy'), [
         1,
         2,

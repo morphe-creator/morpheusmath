@@ -6,6 +6,10 @@ import 'package:morpheusmath/features/guardian_report/domain/guardian_report_mod
 import 'package:morpheusmath/features/guardian_report/domain/guardian_sequential_homework.dart';
 import 'package:morpheusmath/features/learning_status/domain/learning_status_models.dart';
 import 'package:morpheusmath/features/math_training/data/training_score_repository.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/elem_homework.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/elem_progress_store.dart';
+import 'package:morpheusmath/features/social/presentation/high_homework_version_notice.dart';
+import 'package:morpheusmath/features/social/presentation/math_homework_catalog.dart';
 import 'package:morpheusmath/features/social/data/assignment_repository.dart';
 import 'package:morpheusmath/features/social/data/cloud_sync_service.dart';
 import 'package:morpheusmath/features/social/data/school_record_repository.dart';
@@ -289,11 +293,16 @@ Future<bool> showGuardianHomeworkSheet(
   required GuardianChildProfile child,
   DateTime? now,
   bool teacherMode = false,
+  bool previewOnly = false,
 }) async {
   final sent = await showDialog<bool>(
     context: context,
-    builder: (_) =>
-        GuardianHomeworkDialog(child: child, now: now, teacherMode: teacherMode),
+    builder: (_) => GuardianHomeworkDialog(
+      child: child,
+      now: now,
+      teacherMode: teacherMode,
+      previewOnly: previewOnly,
+    ),
   );
   return sent == true;
 }
@@ -304,10 +313,14 @@ class GuardianHomeworkDialog extends ConsumerStatefulWidget {
     required this.child,
     this.now,
     this.teacherMode = false,
+    this.previewOnly = false,
   });
 
   final GuardianChildProfile child;
   final DateTime? now;
+
+  /// 개발자 보호자 체험: 숙제 전송을 저장·발송하지 않는다.
+  final bool previewOnly;
 
   /// 선생님 학생관리에서 연 리포트: 안내 문구를 '학생' 기준으로 바꾼다.
   final bool teacherMode;
@@ -321,6 +334,8 @@ class _GuardianHomeworkDialogState
     extends ConsumerState<GuardianHomeworkDialog> {
   GuardianHomeworkSubjectChoice _subject = GuardianHomeworkSubjectChoice.math;
   int _count = 1;
+  MathHomeworkMode _mathMode = MathHomeworkMode.byCenter;
+  int _loadGeneration = 0;
   bool _loading = true;
   bool _sending = false;
   List<GuardianRecommendedUnit> _ordered = const [];
@@ -336,6 +351,10 @@ class _GuardianHomeworkDialogState
   }
 
   Future<void> _reloadUnits() async {
+    final generation = ++_loadGeneration;
+    final subject = _subject;
+    final mathMode = _mathMode;
+    final prefs = ref.read(sharedPreferencesProvider);
     setState(() => _loading = true);
     final child = widget.child;
     final hwRepo = ref.read(guardianHomeworkRepositoryProvider);
@@ -370,7 +389,7 @@ class _GuardianHomeworkDialogState
     }
     final completed = child.isLocalDevice
         ? guardianCompletedStageIds(
-            prefs: ref.read(sharedPreferencesProvider),
+            prefs: prefs,
             child: child,
           )
         : remoteDone;
@@ -385,13 +404,23 @@ class _GuardianHomeworkDialogState
     List<GuardianRecommendedUnit> ordered = const [];
     try {
       ordered = await GuardianSequentialHomeworkPlanner.orderedUnits(
-        subject: _subject,
+        subject: subject,
         grade: child.grade,
+        mathMode: mathMode,
       );
     } catch (_) {
       ordered = const [];
     }
-    if (!mounted) return;
+    if (!mounted || generation != _loadGeneration) return;
+    if (child.isLocalDevice && subject == GuardianHomeworkSubjectChoice.math && mathMode == MathHomeworkMode.byCenter) {
+      final store = ElemProgressStore(prefs);
+      for (final s in ordered.expand((u) => u.stages)) {
+        final tree = ElemHomework.treeOf(s.stageId);
+        if (tree != null && tree.stages.isNotEmpty && store.passed(tree.stages.first.id)) {
+          completed.add(s.stageId);
+        }
+      }
+    }
     setState(() {
       _ordered = ordered;
       _completed = completed;
@@ -414,7 +443,19 @@ class _GuardianHomeworkDialogState
   Future<void> _send() async {
     final rec = _rec;
     final subject = _subject.homeworkSubject;
-    if (rec == null || rec.units.isEmpty || subject == null) return;
+    if (_sending || _loading || rec == null || rec.units.isEmpty || subject == null) return;
+    if (widget.previewOnly) {
+      // 저장·발송 없이 닫고, 바깥에서 실제 보호자 화면과 같은 완료 안내를 띄운다.
+      Navigator.pop(context, true);
+      return;
+    }
+    if (!widget.child.isLocalDevice) {
+      final compatible = await confirmHighHomeworkRecipientVersion(
+        context,
+        stageIds: rec.units.expand((unit) => unit.stages.map((stage) => stage.stageId)),
+      );
+      if (!compatible || !mounted) return;
+    }
     setState(() {
       _sending = true;
       _message = null;
@@ -534,13 +575,32 @@ class _GuardianHomeworkDialogState
                       ),
                       selected: s == _subject,
                       visualDensity: VisualDensity.compact,
-                      onSelected: (_) {
+                      onSelected: _sending ? null : (_) {
                         setState(() => _subject = s);
                         _reloadUnits();
                       },
                     ),
                 ],
               ),
+              if (_subject == GuardianHomeworkSubjectChoice.math) ...[
+                const SizedBox(height: 8),
+                Wrap(
+                  spacing: 6,
+                  children: [
+                    for (final mode in const [MathHomeworkMode.byCenter, MathHomeworkMode.byGrade, MathHomeworkMode.byConcept])
+                      ChoiceChip(
+                        key: ValueKey('guardian-hw-math-mode-${mode.name}'),
+                        label: Text(mode.labelKo),
+                        selected: mode == _mathMode,
+                        visualDensity: VisualDensity.compact,
+                        onSelected: _sending ? null : (_) {
+                          setState(() => _mathMode = mode);
+                          _reloadUnits();
+                        },
+                      ),
+                  ],
+                ),
+              ],
               const SizedBox(height: 8),
               Wrap(
                 spacing: 6,

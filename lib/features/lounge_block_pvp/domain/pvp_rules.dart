@@ -13,6 +13,7 @@ import 'dart:math' as math;
 
 import 'package:morpheusmath/features/lounge_block_game/data/lounge_block_upgrades.dart';
 import 'package:morpheusmath/features/lounge_block_game/domain/lounge_block_engine.dart';
+import 'package:morpheusmath/features/lounge_block_game/domain/lounge_block_skills.dart';
 
 /// 경기 종류.
 enum PvpMatchMode {
@@ -29,7 +30,8 @@ enum PvpMatchMode {
   final String id;
   final String label;
 
-  static PvpMatchMode fromId(Object? id) => values.firstWhere((m) => m.id == id, orElse: () => PvpMatchMode.friendly);
+  static PvpMatchMode fromId(Object? id) =>
+      values.firstWhere((m) => m.id == id, orElse: () => PvpMatchMode.friendly);
 }
 
 /// 제한시간.
@@ -60,27 +62,54 @@ enum PvpColorCount {
       values.firstWhere((v) => v.count == c, orElse: () => PvpColorCount.three);
 }
 
+enum PvpBattleRule {
+  combo('combo', '콤보전'),
+  skills('skills', '스킬전');
+
+  const PvpBattleRule(this.id, this.label);
+  final String id;
+  final String label;
+  static PvpBattleRule fromId(Object? id) => id == skills.id ? skills : combo;
+}
+
 /// 방 하나의 경기 설정(서버 방 문서에도 그대로 저장된다).
 class PvpMatchSettings {
   const PvpMatchSettings({
     this.mode = PvpMatchMode.friendly,
+    this.rule = PvpBattleRule.combo,
     this.timeLimit = PvpTimeLimit.min3,
     this.colors = PvpColorCount.three,
   });
 
   final PvpMatchMode mode;
+  final PvpBattleRule rule;
   final PvpTimeLimit timeLimit;
   final PvpColorCount colors;
 
-  PvpMatchSettings copyWith({PvpMatchMode? mode, PvpTimeLimit? timeLimit, PvpColorCount? colors}) =>
-      PvpMatchSettings(mode: mode ?? this.mode, timeLimit: timeLimit ?? this.timeLimit, colors: colors ?? this.colors);
+  PvpMatchSettings copyWith({
+    PvpMatchMode? mode,
+    PvpBattleRule? rule,
+    PvpTimeLimit? timeLimit,
+    PvpColorCount? colors,
+  }) => PvpMatchSettings(
+    mode: mode ?? this.mode,
+    rule: rule ?? this.rule,
+    timeLimit: timeLimit ?? this.timeLimit,
+    colors: colors ?? this.colors,
+  );
 
-  Map<String, Object?> toMap() => {'mode': mode.id, 'seconds': timeLimit.seconds, 'colors': colors.count};
+  Map<String, Object?> toMap() => {
+    'mode': mode.id,
+    if (rule != PvpBattleRule.combo) 'rule': rule.id,
+    'seconds': timeLimit.seconds,
+    'colors': colors.count,
+  };
 
   static PvpMatchSettings fromMap(Object? raw) {
     if (raw is! Map) return const PvpMatchSettings();
     return PvpMatchSettings(
       mode: PvpMatchMode.fromId(raw['mode']),
+      rule: PvpBattleRule.fromId(raw['rule']),
       timeLimit: PvpTimeLimit.fromSeconds(raw['seconds']),
       colors: PvpColorCount.fromCount(raw['colors']),
     );
@@ -88,10 +117,14 @@ class PvpMatchSettings {
 
   @override
   bool operator ==(Object other) =>
-      other is PvpMatchSettings && other.mode == mode && other.timeLimit == timeLimit && other.colors == colors;
+      other is PvpMatchSettings &&
+      other.mode == mode &&
+      other.rule == rule &&
+      other.timeLimit == timeLimit &&
+      other.colors == colors;
 
   @override
-  int get hashCode => Object.hash(mode, timeLimit, colors);
+  int get hashCode => Object.hash(mode, rule, timeLimit, colors);
 }
 
 abstract final class PvpRules {
@@ -103,6 +136,17 @@ abstract final class PvpRules {
 
   /// 한 번에 보낼 수 있는 함정 타일 최대 개수.
   static const int maxSend = 12;
+
+  /// Total attack cap, including upgrades and clear-size bonuses.
+  static const int maxTotalSend = maxSend + 2;
+
+  /// Each pair of actually removed cells beyond the usual four earns one
+  /// cracked-steel trap. A crack without removal does not count.
+  static int crackedTrapsForClear(int cleared) =>
+      math.max(0, (cleared - LoungeBlockRules.minGroup) ~/ 2);
+
+  static int attackWithClearBonus(int base, int bonus) =>
+      math.min(maxTotalSend, base + bonus);
 
   /// 한 번의 투하에서 보드에 떨어지는 기본 최대 개수(나머지는 예고 바에 남는다).
   static const int baseDropCap = 6;
@@ -117,17 +161,28 @@ abstract final class PvpRules {
 
   /// 함정 타일 [count]개의 실제 목록. 세 번째마다 금속(내구도 2), 나머지는 벽돌(내구도 1).
   static List<int> trapTiles(int count) => [
-    for (var i = 0; i < count; i++) (i % 3 == 2) ? LoungeBlockCell.steel : LoungeBlockCell.stone,
+    for (var i = 0; i < count; i++)
+      (i % 3 == 2) ? LoungeBlockCell.steel : LoungeBlockCell.stone,
   ];
 
   /// 친선전·AI 연습의 표준 스펙(모든 능력치 Lv 2).
   static const int friendlyStandardLevel = 2;
+  static const double friendlyLanternChance = 0.06;
+
+  /// 친선전·호롱이와 대결은 동일한 세 스킬과 동일한 레벨을 사용한다.
+  static const standardSkills = [
+    LoungeEquippedSkill(LoungeSkillKind.red, friendlyStandardLevel),
+    LoungeEquippedSkill(LoungeSkillKind.blue, friendlyStandardLevel),
+    LoungeEquippedSkill(LoungeSkillKind.green, friendlyStandardLevel),
+  ];
 }
 
 /// 한 선수의 대전용 능력치.
 class PvpPlayerStats {
   const PvpPlayerStats({
     this.attackRate = 1,
+    this.skillChargeRate = 1,
+    this.comboSkillChargeBoost = 1,
     this.scoreComboBoost = 1,
     this.lanternChance = LoungeBlockRules.baseLanternChance,
     this.shuffles = 1,
@@ -137,6 +192,8 @@ class PvpPlayerStats {
 
   /// 공격(함정 수)에 곱하는 배율. 점수 배율 강화 1단계마다 +6%.
   final double attackRate;
+  final double skillChargeRate;
+  final double comboSkillChargeBoost;
 
   /// 콤보 점수 배율(블록게임 점수 배율 강화와 같다).
   final double scoreComboBoost;
@@ -153,36 +210,57 @@ class PvpPlayerStats {
   final String label;
 
   /// 블록게임 능력치 강화 단계를 대전 능력치로 바꾼다.
-  factory PvpPlayerStats.fromLevels(LoungeBlockUpgradeLevels l, {String label = '내 강화'}) {
+  factory PvpPlayerStats.fromLevels(
+    LoungeBlockUpgradeLevels l, {
+    String label = '내 강화',
+    double? lanternChance,
+  }) {
     return PvpPlayerStats(
       attackRate: 1 + 0.06 * l.of(LoungeBlockUpgrade.comboBoost),
+      skillChargeRate: 1 + 0.15 * l.of(LoungeBlockUpgrade.gaugeCharge),
+      comboSkillChargeBoost: 1 + 0.20 * l.of(LoungeBlockUpgrade.comboGauge),
       scoreComboBoost: 1 + 0.25 * l.of(LoungeBlockUpgrade.comboBoost),
-      lanternChance: LoungeBlockRules.baseLanternChance + 0.03 * l.of(LoungeBlockUpgrade.lantern),
+      lanternChance:
+          lanternChance ??
+          LoungeBlockRules.lanternChanceForLevel(l.of(LoungeBlockUpgrade.lantern)),
       shuffles: 1 + l.of(LoungeBlockUpgrade.helper),
-      dropCap: math.max(3, PvpRules.baseDropCap - l.of(LoungeBlockUpgrade.stoneDelay) ~/ 2),
+      dropCap: math.max(
+        3,
+        PvpRules.baseDropCap - l.of(LoungeBlockUpgrade.stoneDelay) ~/ 2,
+      ),
       label: label,
     );
   }
 
   /// 친선전·AI 연습 표준 스펙.
   static final PvpPlayerStats friendlyStandard = PvpPlayerStats.fromLevels(
-    LoungeBlockUpgradeLevels({for (final u in LoungeBlockUpgrade.values) u: PvpRules.friendlyStandardLevel}),
+    LoungeBlockUpgradeLevels({
+      for (final u in LoungeBlockUpgrade.values)
+        u: PvpRules.friendlyStandardLevel,
+    }),
     label: '표준 스펙',
+    lanternChance: PvpRules.friendlyLanternChance,
   );
 
   /// 경기 종류에 맞는 스펙. 일반전만 내 강화를 쓰고, 나머지는 양쪽 같은 표준 스펙.
-  static PvpPlayerStats resolve(PvpMatchMode mode, LoungeBlockUpgradeLevels mine) =>
-      mode == PvpMatchMode.ranked ? PvpPlayerStats.fromLevels(mine) : friendlyStandard;
+  static PvpPlayerStats resolve(
+    PvpMatchMode mode,
+    LoungeBlockUpgradeLevels mine,
+  ) => mode == PvpMatchMode.ranked
+      ? PvpPlayerStats.fromLevels(mine)
+      : friendlyStandard;
 
   /// [combo]로 끝난 연속기의 공격량(함정 수).
   int attackFor(int combo) {
     final base = PvpRules.trapsForCombo(combo);
     if (base == 0) return 0;
-    return math.min(PvpRules.maxSend + 2, (base * attackRate).round());
+    return math.min(PvpRules.maxTotalSend, (base * attackRate).round());
   }
 
   Map<String, Object?> toMap() => {
     'attackRate': attackRate,
+    'skillChargeRate': skillChargeRate,
+    'comboSkillChargeBoost': comboSkillChargeBoost,
     'scoreComboBoost': scoreComboBoost,
     'lanternChance': lanternChance,
     'shuffles': shuffles,
@@ -196,8 +274,13 @@ class PvpPlayerStats {
     int i(Object? v, int f) => v is num ? v.toInt() : f;
     return PvpPlayerStats(
       attackRate: d(raw['attackRate'], 1),
+      skillChargeRate: d(raw['skillChargeRate'], 1),
+      comboSkillChargeBoost: d(raw['comboSkillChargeBoost'], 1),
       scoreComboBoost: d(raw['scoreComboBoost'], 1),
-      lanternChance: d(raw['lanternChance'], LoungeBlockRules.baseLanternChance),
+      lanternChance: d(
+        raw['lanternChance'],
+        LoungeBlockRules.baseLanternChance,
+      ),
       shuffles: i(raw['shuffles'], 1),
       dropCap: i(raw['dropCap'], PvpRules.baseDropCap),
       label: raw['label'] is String ? raw['label'] as String : '기본',
@@ -212,7 +295,12 @@ enum PvpOutcome { win, lose, draw }
 enum PvpEndReason { ko, timeUp }
 
 /// 승패 판정. KO가 먼저, 아니면(시간 종료) 점수. 둘 다 KO면 점수로 가른다.
-PvpOutcome pvpJudge({required int myScore, required int oppScore, required bool myKo, required bool oppKo}) {
+PvpOutcome pvpJudge({
+  required int myScore,
+  required int oppScore,
+  required bool myKo,
+  required bool oppKo,
+}) {
   if (myKo != oppKo) return myKo ? PvpOutcome.lose : PvpOutcome.win;
   if (myScore == oppScore) return PvpOutcome.draw;
   return myScore > oppScore ? PvpOutcome.win : PvpOutcome.lose;

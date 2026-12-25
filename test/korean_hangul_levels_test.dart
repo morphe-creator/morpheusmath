@@ -368,13 +368,9 @@ void main() {
     );
   }
 
-  testWidgets('모든 레벨 열기는 다음 단계마다 노랑별 75개를 사용한다', (tester) async {
+  testWidgets('단계 목록에 노랑별 75개 열기 버튼이 없고 이미 별로 연 단계는 유지된다', (tester) async {
     SharedPreferences.setMockInitialValues({
-      StorageKeys.redStars: 0,
-      StorageKeys.blueStars: 0,
-      StorageKeys.yellowStars: 75,
-      StorageKeys.starsTriColorMigrated: true,
-      StorageKeys.starsStarterPackV2: true,
+      StorageKeys.hangulPaidLevelUnlock: '{"word":2}',
     });
     final prefs = await SharedPreferences.getInstance();
     await tester.pumpWidget(
@@ -399,13 +395,10 @@ void main() {
     await tester.pump();
     await tester.pump(const Duration(milliseconds: 100));
 
-    await tester.tap(find.byKey(const Key('hangul-unlock-next-word')));
-    await tester.pumpAndSettle();
-
+    expect(find.byKey(const Key('hangul-unlock-next-word')), findsNothing);
+    expect(find.textContaining('별 75개'), findsNothing);
     final progress = await KoreanHangulLevelProgress.load();
     expect(progress.openThrough(KoreanHangulActivity.word), 2);
-    expect(prefs.getInt(StorageKeys.yellowStars), 0);
-    expect(find.text('2단계를 열었어요. 노랑별 75개를 사용했어요.'), findsOneWidget);
     expect(tester.takeException(), isNull);
   });
 }

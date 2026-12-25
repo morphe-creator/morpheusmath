@@ -407,7 +407,7 @@ void main() {
       expect(eng.shufflesLeft, 6);
       expect(eng.hintsLeft, 6);
       expect(eng.stoneInterval, 8);
-      expect(boosts.lanternChance, closeTo(0.10, 1e-9));
+      expect(boosts.lanternChance, closeTo(0.08, 1e-9));
       expect(LoungeBlockUpgradeRules.costFor(0), 1);
       expect(LoungeBlockUpgradeRules.costFor(4), 5);
     });
@@ -653,6 +653,8 @@ void main() {
       await tester.pumpWidget(app(prefs, const LoungeScreen()));
       await tester.pumpAndSettle();
       expect(find.text('호롱의 구슬 0'), findsOneWidget);
+      await tester.tap(find.byKey(const ValueKey('lounge-block-solo-open')));
+      await tester.pumpAndSettle();
       await tester.tap(find.byKey(const ValueKey('lounge-block-start')));
       await tester.pumpAndSettle();
       expect(find.text('호롱의 구슬이 부족해요. 오늘의 미션에서 모아 오세요!'), findsOneWidget);
@@ -671,10 +673,16 @@ void main() {
       await tester.pumpWidget(app(prefs, const LoungeScreen()));
       await tester.pumpAndSettle();
       expect(find.text('호롱의 구슬 2'), findsOneWidget);
+      await tester.tap(find.byKey(const ValueKey('lounge-hub-ranking-open')));
+      await tester.pumpAndSettle();
       expect(
         find.byKey(const ValueKey('lounge-ranking-board')),
         findsOneWidget,
       );
+      await tester.tap(find.text('닫기'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.byKey(const ValueKey('lounge-block-solo-open')));
+      await tester.pumpAndSettle();
       await tester.tap(find.byKey(const ValueKey('lounge-block-start')));
       await tester.pumpAndSettle();
       expect(find.byType(LoungeBlockGameScreen), findsOneWidget);
@@ -771,6 +779,10 @@ void main() {
       }
       expect(find.text('장애물 저항'), findsOneWidget);
       expect(find.text('스킬 게이지 충전'), findsOneWidget);
+      await tester.tap(
+        find.byKey(const ValueKey('lounge-upgrade-card-stone_delay')),
+      );
+      await tester.pumpAndSettle();
       expect(_text(tester, 'lounge-upgrade-level-stone_delay'), 'Lv.0 / 5');
       expect(_text(tester, 'lounge-upgrade-next-stone_delay'), '6턴마다 장애물');
       await tester.tap(
@@ -797,7 +809,9 @@ void main() {
       await tester.pumpWidget(app(prefs, const LoungeScreen()));
       await tester.pumpAndSettle();
       expect(find.text('호롱의 구슬 0 · 개발자 무료'), findsWidgets);
-      expect(find.text('블록깨기 · 무한 모드 (개발자 무료)'), findsOneWidget);
+      await tester.tap(find.byKey(const ValueKey('lounge-block-solo-open')));
+      await tester.pumpAndSettle();
+      expect(find.text('개발자 무료'), findsWidgets);
       await tester.tap(find.byKey(const ValueKey('lounge-block-start')));
       await tester.pumpAndSettle();
       expect(find.byType(LoungeBlockGameScreen), findsOneWidget);
@@ -817,6 +831,10 @@ void main() {
         find.byKey(const ValueKey('lounge-tile-admin-free')),
         findsOneWidget,
       );
+      await tester.tap(
+        find.byKey(const ValueKey('lounge-upgrade-card-stone_delay')),
+      );
+      await tester.pumpAndSettle();
       await tester.tap(
         find.byKey(const ValueKey('lounge-upgrade-buy-stone_delay')),
       );
@@ -1846,7 +1864,11 @@ void main() {
       final prefs = await setup(tester, 20, shards: 20);
       await tester.pumpWidget(app(prefs, const LoungeScreen()));
       await tester.pumpAndSettle();
+      await tester.tap(find.byKey(const ValueKey('lounge-hub-summary-open')));
+      await tester.pumpAndSettle();
       expect(find.byKey(const ValueKey('lounge-hub-skills')), findsOneWidget);
+      await tester.tap(find.byKey(const ValueKey('lounge-hub-summary-close')));
+      await tester.pumpAndSettle();
       await tester.tap(find.byKey(const ValueKey('lounge-block-upgrade-open')));
       await tester.pumpAndSettle();
       // 능력치 강화 탭: 주 재료는 별빛 파편이고 구슬(플레이 입장용)은 보이지 않는다.
@@ -1904,12 +1926,18 @@ void main() {
       );
       await tester.tap(find.byKey(const ValueKey('lounge-tile-upgrade-back')));
       await tester.pumpAndSettle();
+      await tester.tap(find.byKey(const ValueKey('lounge-hub-summary-open')));
+      await tester.pumpAndSettle();
       expect(
         find.text('파도 쓸기 Lv.2'),
         findsOneWidget,
-        reason: '휴게실 카드에 장착 스킬 표시',
+        reason: '기록·재화 안내 팝업에 장착 스킬 표시',
       );
+      await tester.tap(find.byKey(const ValueKey('lounge-hub-summary-close')));
+      await tester.pumpAndSettle();
 
+      await tester.tap(find.byKey(const ValueKey('lounge-block-solo-open')));
+      await tester.pumpAndSettle();
       await tester.tap(find.byKey(const ValueKey('lounge-block-start')));
       await tester.pumpAndSettle();
       expect(find.byType(LoungeBlockGameScreen), findsOneWidget);

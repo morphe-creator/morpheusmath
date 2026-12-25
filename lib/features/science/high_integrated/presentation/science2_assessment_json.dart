@@ -1,4 +1,5 @@
 import 'dart:convert';
+import 'dart:math';
 import 'package:flutter/material.dart';
 
 import 'package:morpheusmath/templates/response/assessment_screen.dart';
@@ -20,6 +21,18 @@ Future<Science2Banks> loadScience2Assessment(
   unit,
 );
 
+const _science2BaseCounts = [6, 2, 5, 5];
+
+/// OX, 자료해석, 실전1, 실전2. Register expansions here so the
+/// validation and the classroom map share the same approved counts.
+const _science2ExpandedCounts = <String, List<int>>{
+  'SCI2-05': [6, 4, 6, 6],
+  'SCI2-08': [6, 4, 6, 6],
+};
+
+List<int> science2ExpectedCounts(String unit) =>
+    _science2ExpandedCounts[unit] ?? _science2BaseCounts;
+
 Science2Banks parseScience2Assessment(String raw, String unit) {
   final data = jsonDecode(raw);
   if (data is! Map ||
@@ -40,7 +53,12 @@ Science2Banks parseScience2Assessment(String raw, String unit) {
   };
   String readId(Map<dynamic, dynamic> q, RegExp pattern) {
     final id = needed(q['id'], '문항 ID가 필요해요.');
-    if (!id.startsWith('$unit-') || !pattern.hasMatch(id) || !ids.add(id)) {
+    final match = pattern.firstMatch(id);
+    if (!id.startsWith('$unit-') ||
+        match == null ||
+        match.start != unit.length ||
+        match.end != id.length ||
+        !ids.add(id)) {
       throw FormatException('문항 ID 오류: $id');
     }
     return id;
@@ -139,11 +157,12 @@ Science2Banks parseScience2Assessment(String raw, String unit) {
       ),
     );
   }
-  if (ox.length != 6 ||
-      ox.where((q) => q.isTrue).length != 3 ||
-      categories['D']!.length != 2 ||
-      categories['P1']!.length != 5 ||
-      categories['P2']!.length != 5) {
+  final expectedCounts = science2ExpectedCounts(unit);
+  if (ox.length != expectedCounts[0] ||
+      ox.where((q) => q.isTrue).length * 2 != ox.length ||
+      categories['D']!.length != expectedCounts[1] ||
+      categories['P1']!.length != expectedCounts[2] ||
+      categories['P2']!.length != expectedCounts[3]) {
     throw FormatException('단계별 문항 수 또는 OX 균형 오류: $unit');
   }
   return (
@@ -151,6 +170,39 @@ Science2Banks parseScience2Assessment(String raw, String unit) {
     evidence: List.unmodifiable(categories['D']!),
     first: List.unmodifiable(categories['P1']!),
     second: List.unmodifiable(categories['P2']!),
+  );
+}
+
+/// Preserve the authoring ID and original option order for wrong-note storage.
+/// The display key and per-option feedback follow the same permutation.
+AssessmentItem shuffledScience2Options(AssessmentItem item, Random random) {
+  if (!item.id.startsWith('SCI2-') ||
+      item.options.length < 2 ||
+      item.correctOption == null ||
+      item.optionFeedback.length != item.options.length) {
+    return item;
+  }
+  final original = item.canonicalSource ?? item;
+  final indexes = List<int>.generate(original.options.length, (i) => i)
+    ..shuffle(random);
+  return AssessmentItem(
+    id: original.id,
+    prompt: original.prompt,
+    explanation: original.explanation,
+    clauses: original.clauses,
+    falseClause: original.falseClause,
+    correction: original.correction,
+    options: List.unmodifiable(indexes.map((i) => original.options[i])),
+    correctOption: indexes.indexOf(original.correctOption!),
+    material: original.material,
+    wholeStatementOx: original.wholeStatementOx,
+    optionFeedback: List.unmodifiable(indexes.map((i) => original.optionFeedback[i])),
+    hint: original.hint,
+    wideMaterial: original.wideMaterial,
+    statementContext: original.statementContext,
+    phraseChoices: original.phraseChoices,
+    falsePhrase: original.falsePhrase,
+    canonicalSource: original,
   );
 }
 
@@ -193,7 +245,9 @@ class Science2AssessmentMenu extends StatelessWidget {
                     subtitle: Text('${items.length}문항'),
                     trailing: const Icon(Icons.chevron_right),
                     onTap: () {
-                      final order = items.toList()..shuffle();
+                      final random = Random();
+                      final order = items.map((q) => shuffledScience2Options(q, random)).toList()
+                        ..shuffle(random);
                       Navigator.of(context).push<void>(
                         MaterialPageRoute(
                           builder: (_) => AssessmentScreen(

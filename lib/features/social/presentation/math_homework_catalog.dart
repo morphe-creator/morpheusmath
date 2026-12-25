@@ -2,6 +2,8 @@ import 'package:morpheusmath/features/math_training/data/skill_levels.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/elem_courses.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/elem_homework.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/elem_legacy_links.dart';
+import 'package:morpheusmath/features/math_training/elementary/domain/elem_course.dart';
+import 'package:morpheusmath/features/math_training/elementary/domain/elem_high_subject.dart';
 import 'package:morpheusmath/features/math_training/domain/curriculum_placement.dart';
 import 'package:morpheusmath/features/math_training/domain/curriculum_progress_tree.dart';
 import 'package:morpheusmath/features/math_training/domain/grade_band.dart';
@@ -24,7 +26,7 @@ extension MathHomeworkModeX on MathHomeworkMode {
 ///
 /// - 학년별: 학년(과목) → 교과서 단원(교과 순서) → 세부 레벨
 /// - 개념별: 개념 영역(스킬 트리 탭) → 범주 → 세부 레벨
-/// - 학습소별: 새 초·중등 학습소 학년 → 단원 → 트리. 리프는 `elem:` 숙제 유형
+/// - 학습소별: 초·중·고 학습소 학년 → 단원 → 트리. 리프는 `elem:` 숙제 유형
 ///
 /// 학년별·개념별의 레벨 ID는 그대로 쓰고, 이미 나간 숙제·진도 키·별은
 /// 바꾸지 않는다.
@@ -100,7 +102,10 @@ class MathHomeworkCatalog {
 
   static const _elementaryExtraLaneTitles = {'심화', '중학 맛보기'};
 
-  static String _elementaryTabGrade(CurriculumProgressTab tab, String laneTitle) {
+  static String _elementaryTabGrade(
+    CurriculumProgressTab tab,
+    String laneTitle,
+  ) {
     if (_elementaryExtraLaneTitles.contains(laneTitle)) {
       return elementaryMixedGrade;
     }
@@ -288,9 +293,13 @@ class MathHomeworkCatalog {
           for (final leaf in unit.children)
             if (findSkillLevel(leaf.id) != null) findSkillLevel(leaf.id)!,
     ];
-    final areas = <MathSkillTab, Map<OperationCategory, List<SkillLevelDefinition>>>{};
+    final areas =
+        <MathSkillTab, Map<OperationCategory, List<SkillLevelDefinition>>>{};
     for (final l in ordered) {
-      areas.putIfAbsent(l.tab, () => {}).putIfAbsent(l.category, () => []).add(l);
+      areas
+          .putIfAbsent(l.tab, () => {})
+          .putIfAbsent(l.category, () => [])
+          .add(l);
     }
     final labels = {for (final e in conceptOrder) e.$1: e.$2};
     final tabs = [
@@ -325,27 +334,49 @@ class MathHomeworkCatalog {
   /// 구 연산학습소 항목은 학년별·개념별에 그대로 남아 있다.
   static List<HomeworkTreeNode> byCenter() {
     final roots = <HomeworkTreeNode>[];
-    for (final grade in ElemLegacyLinks.grades) {
+    for (final grade in [
+      ...ElemLegacyLinks.grades,
+      ...ElemCourses.highGrades,
+    ]) {
       final course = ElemCourses.forGrade(grade);
       if (course == null) continue;
       final units = <HomeworkTreeNode>[];
-      for (final term in const [1, 2]) {
-        for (final unit in course.unitsForTerm(term)) {
-          final trees = [
-            for (final tree in unit.allTrees)
+      if (grade >= 10) {
+        for (final group in _highGroups(grade, course)) {
+          final groupUnits = <HomeworkTreeNode>[];
+          for (final unit in group.units) {
+            final children = _assignableTrees(unit);
+            if (children.isEmpty) continue;
+            groupUnits.add(
               HomeworkTreeNode(
-                id: ElemHomework.stageIdOf(tree.id),
-                titleKo: plainMathTitle(tree.title),
+                id: 'mathl:$grade:${unit.id}',
+                titleKo: plainMathTitle(unit.title),
+                children: children,
               ),
-          ];
-          if (trees.isEmpty) continue;
+            );
+          }
+          if (groupUnits.isEmpty) continue;
           units.add(
             HomeworkTreeNode(
-              id: 'mathl:$grade:${unit.id}',
-              titleKo: '$term학기 · ${plainMathTitle(unit.title)}',
-              children: trees,
+              id: 'mathl:$grade:${group.key}',
+              titleKo: group.title,
+              children: groupUnits,
             ),
           );
+        }
+      } else {
+        for (final term in const [1, 2]) {
+          for (final unit in course.unitsForTerm(term)) {
+            final trees = _assignableTrees(unit);
+            if (trees.isEmpty) continue;
+            units.add(
+              HomeworkTreeNode(
+                id: 'mathl:$grade:${unit.id}',
+                titleKo: '$term학기 · ${plainMathTitle(unit.title)}',
+                children: trees,
+              ),
+            );
+          }
         }
       }
       if (units.isEmpty) continue;
@@ -358,6 +389,41 @@ class MathHomeworkCatalog {
       );
     }
     return roots;
+  }
+
+  static List<HomeworkTreeNode> _assignableTrees(ElemUnit unit) => [
+    for (final tree in unit.allTrees)
+      if (tree.stages.isNotEmpty)
+        HomeworkTreeNode(
+          id: ElemHomework.stageIdOf(tree.id),
+          titleKo: plainMathTitle(tree.title),
+        ),
+  ];
+
+  static Iterable<({String key, String title, List<ElemUnit> units})>
+  _highGroups(int grade, ElemGradeCourse course) sync* {
+    if (grade == 10) {
+      for (final term in const [1, 2]) {
+        yield (
+          key: 'common$term',
+          title: '공통수학$term',
+          units: course.unitsForTerm(term),
+        );
+      }
+    }
+    if (grade == 11) {
+      yield (key: 'algebra', title: '대수', units: course.unitsForTerm(1));
+    }
+    for (final subject in ElemHighSubject.values) {
+      if (subject.grade != grade) continue;
+      yield (
+        key: subject.name,
+        title: subject.label,
+        units: course.units
+            .where((unit) => subject.unitIds.contains(unit.id))
+            .toList(),
+      );
+    }
   }
 
   static List<HomeworkTreeNode> rootsFor(MathHomeworkMode mode) =>

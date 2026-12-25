@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
+import 'package:morpheusmath/core/layout/app_safe_viewport.dart';
 import 'package:morpheusmath/core/services/settings_repository.dart';
 import 'package:morpheusmath/features/shop/presentation/store_product_block_screen.dart';
 import 'package:morpheusmath/features/profile/presentation/profile_setup_screen.dart';
@@ -19,6 +20,7 @@ import 'package:morpheusmath/features/counsel/presentation/floor3_hub_screen.dar
 import 'package:morpheusmath/features/floor4/presentation/floor4_hub_screen.dart';
 import 'package:morpheusmath/features/floor5/presentation/floor5_hub_screen.dart';
 import 'package:morpheusmath/features/lounge/presentation/lounge_screen.dart';
+import 'package:morpheusmath/features/lounge_block_pvp/presentation/pvp_cute_motion.dart';
 import 'package:morpheusmath/features/iq_lab/domain/iq_result.dart';
 import 'package:morpheusmath/features/iq_lab/domain/iq_session.dart';
 import 'package:morpheusmath/features/iq_lab/presentation/iq_lab_screen.dart';
@@ -113,6 +115,7 @@ import 'package:morpheusmath/features/nonfiction/data/nonfiction_wrong_repositor
 import 'package:morpheusmath/features/nonfiction/presentation/nonfiction_wrong_note_screen.dart';
 import 'package:morpheusmath/features/staged_reading/presentation/nonfiction_corner_hub_screen.dart';
 import 'package:morpheusmath/features/staged_reading/data/staged_reading_routes.dart';
+import 'package:morpheusmath/features/staged_reading/data/staged_reading_track.dart';
 import 'package:morpheusmath/features/staged_reading/presentation/staged_reading_daily_screen.dart';
 import 'package:morpheusmath/features/staged_reading/presentation/staged_reading_field_screen.dart';
 import 'package:morpheusmath/features/staged_reading/presentation/staged_reading_quiz_screen.dart';
@@ -191,6 +194,9 @@ abstract final class AppRoutes {
   static const lobbyDorm = '/lobby/dorm';
   static const dormMine = '/lobby/dorm/mine';
   static const dormStudy = '/lobby/dorm/study';
+
+  /// 리다이렉트 전용 옛 경로(→ dormMine). 딥링크·복원 호환용이라 유지하고,
+  /// 사용량 확인 전에는 지우지 않는다.
   static const dormRoom = '/lobby/dorm/room';
   static const dormDiary = '/lobby/dorm/diary';
   static const dormPlanner = '/lobby/dorm/planner';
@@ -207,6 +213,10 @@ abstract final class AppRoutes {
   static const classroomHistory = '/classroom/history';
   static const classroomSocial = '/classroom/social';
   static const socialIntegratedNew = '/social-dialogue-classroom';
+
+  /// 옛 통합사회 구현이지만 **도달 가능**하다(숙제·평가 파라미터 포함).
+  /// 도달 가능한 옛 코드는 현재 제품으로 취급해 보안·보상·평가 정책을
+  /// 새 구현과 같은 기준으로 감사해야 한다. 임의로 지우지 않는다.
   static const socialIntegrated = '/social-training/integrated-2';
   static const historyTraining = '/history-training';
 
@@ -224,6 +234,9 @@ abstract final class AppRoutes {
   static const curriculumExamSession = '/curriculum-exam/session';
   static const mathTraining = '/math-training';
   static const mathEarlyPlay = '/math-early-play';
+
+  /// 리다이렉트 전용 옛 경로(전역 redirect가 classroomMath로 보냄).
+  /// 아래 builder는 현재 도달할 수 없지만 복원 상태 호환을 위해 유지한다.
   static const mathAdvancedTraining = '/math-advanced';
   static const mathPracticalExam = '/math-practical';
   static const mathGraphLab = '/math-graph-lab';
@@ -287,6 +300,9 @@ abstract final class AppRoutes {
   static const scienceElectricLab = '/science-lab/electric-lab';
   static const scienceProjectileLab = '/science-lab/projectile-lab';
   static const shop = '/shop';
+
+  /// 리다이렉트 전용 옛 경로(전역 redirect가 intro로 보냄).
+  /// 이전 빌드 복원 상태 해제용이라 사용량 확인 전에는 지우지 않는다.
   static const storeProductsMissing = '/store-products';
   static const progressFriends = '/progress-friends';
   static const learningStatus = '/learning-status';
@@ -315,11 +331,20 @@ abstract final class AppRoutes {
 
 final rootNavigatorKey = GlobalKey<NavigatorState>();
 
+final viewportNavigationObserverProvider = Provider<ViewportNavigationObserver>(
+  (ref) {
+    final observer = ViewportNavigationObserver();
+    ref.onDispose(observer.dispose);
+    return observer;
+  },
+);
+
 final routerProvider = Provider<GoRouter>((ref) {
   final settings = ref.watch(settingsRepositoryProvider);
 
   return GoRouter(
     navigatorKey: rootNavigatorKey,
+    observers: [ref.watch(viewportNavigationObserverProvider)],
     initialLocation: !settings.isLanguageSelected
         ? AppRoutes.language
         : (ref.read(profileRepositoryProvider).isSetupComplete
@@ -458,7 +483,11 @@ final routerProvider = Provider<GoRouter>((ref) {
       ),
       GoRoute(
         path: AppRoutes.lounge,
-        builder: (context, state) => const LoungeScreen(),
+        pageBuilder: (context, state) => pvpCutePage(
+          key: state.pageKey,
+          name: state.name,
+          child: const LoungeScreen(),
+        ),
       ),
       GoRoute(
         path: AppRoutes.iqLab,
@@ -742,7 +771,9 @@ final routerProvider = Provider<GoRouter>((ref) {
             path: 'staged',
             redirect: (context, state) {
               final track = StagedReadingRoutes.trackOf(state);
-              if (state.uri.path == StagedReadingRoutes.root && track != null) {
+              if (state.uri.path == StagedReadingRoutes.root &&
+                  track != null &&
+                  track != StagedReadingTrack.high) {
                 return StagedReadingRoutes.trainingOf(track: track);
               }
               return null;
@@ -1077,13 +1108,16 @@ final routerProvider = Provider<GoRouter>((ref) {
       GoRoute(
         path: AppRoutes.koreanVocabulary,
         builder: (context, state) {
-          // ?scope=elementary(초등 어휘) / secondary(중·고등). 없으면 예전처럼 전체.
+          // ?scope=elementary(초등 어휘) / secondary(중·고등), ?grade=12(1·2학년 어휘 바로 열기).
           final scope = KoreanVocabularyScope.parse(
             state.uri.queryParameters[KoreanVocabularyScope.queryKey],
           );
+          final grade12 = state.uri.queryParameters['grade'] == '12';
           return KoreanVocabularyTreeScreen(
             scope: scope,
-            initialGrade34: scope == KoreanVocabularyScope.elementary,
+            initialGrade12: grade12,
+            initialGrade34:
+                scope == KoreanVocabularyScope.elementary && !grade12,
           );
         },
       ),
@@ -1364,7 +1398,8 @@ final routerProvider = Provider<GoRouter>((ref) {
           return null;
         },
         builder: (context, state) => const DeveloperInboxScreen(),
-      ),      GoRoute(
+      ),
+      GoRoute(
         path: AppRoutes.adminTtsVoices,
         redirect: (context, state) {
           final email = ref.read(googleAccountProvider)?.email;

@@ -216,7 +216,7 @@ class _ScienceTxtClassroomState extends State<ScienceTxtClassroom> {
             unit:
                 '선택 단원 ${selection.unitIds.length}개 · 하 ${selection.quota.low} / 중 ${selection.quota.middle} / 상 ${selection.quota.high}',
             mode: AssessmentMode.practice2,
-            items: List.unmodifiable(selected),
+            items: List.unmodifiable(grade == 2 ? selected.map((q) => shuffledScience2Options(q, rng)) : selected),
           ),
         ),
       );
@@ -468,7 +468,9 @@ class _ScienceTxtClassroomState extends State<ScienceTxtClassroom> {
       2 => (AssessmentMode.practice1, data.first),
       _ => (AssessmentMode.practice2, data.second),
     };
-    final selected = items.toList()..shuffle();
+    final random = Random();
+    final selected = items.map((q) => shuffledScience2Options(q, random)).toList()
+      ..shuffle(random);
     Navigator.of(context).push<void>(
       MaterialPageRoute<void>(
         builder: (_) => AssessmentScreen(
@@ -524,10 +526,10 @@ class _ScienceTxtClassroomState extends State<ScienceTxtClassroom> {
 
   Widget _science2Map(ScienceTxtCatalog catalog, List<ElemLessonPlan> plans) {
     const stages = [
-      ('ox', '개념 OX', '6문항'),
-      ('data', '자료해석', '2문항'),
-      ('practice1', '실전문제 1', '5문항'),
-      ('practice2', '실전문제 2', '5문항'),
+      ('ox', '개념 OX'),
+      ('data', '자료해석'),
+      ('practice1', '실전문제 1'),
+      ('practice2', '실전문제 2'),
     ];
     return ScienceMathUnitMap(
       key: const ValueKey('science2-math-map'),
@@ -539,10 +541,11 @@ class _ScienceTxtClassroomState extends State<ScienceTxtClassroom> {
   ScienceMathMapUnit _science2Unit(
     ScienceTxtCatalog catalog,
     ElemLessonPlan plan,
-    List<(String, String, String)> stages,
+    List<(String, String)> stages,
   ) {
     final id = plan.unitId;
     final number = int.parse(id.substring(5));
+    final counts = science2ExpectedCounts(id);
     final hasAssessment = catalog.science2Assessments.contains(id);
     final hasSummary = catalog.finalSummaries.contains(id);
     return ScienceMathMapUnit(
@@ -562,11 +565,11 @@ class _ScienceTxtClassroomState extends State<ScienceTxtClassroom> {
           '호롱이와 학습',
           () => _openStudy(plan, () => _openConcept(context, catalog, plan)),
         ),
-        for (final (i, (key, label, count)) in stages.indexed)
+        for (final (i, (key, label)) in stages.indexed)
           ScienceMathMapStage(
             'science2-map-$id-$key',
             label,
-            hasAssessment ? count : '준비 중',
+            hasAssessment ? '${counts[i]}문항' : '준비 중',
             () => _openStudy(plan, () => _openScience2Stage(plan, i, label)),
             available: hasAssessment,
           ),

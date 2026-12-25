@@ -24,7 +24,7 @@ void main() {
   test('초등 3분야의 첫 단원과 15개 문항이 서로 섞이지 않는다', () {
     final all = <String>{};
     for (final entry in titles.entries) {
-      final unit = StagedReadingCatalog.regularUnits(entry.key, 1).single;
+      final unit = StagedReadingCatalog.regularUnits(entry.key, 1).first;
       expect(unit.title, entry.value);
       expect(StagedReadingCatalog.previousOf(unit), isNull);
       expect(usesPhilosophyPassageSpeech(unit), isTrue);
@@ -60,7 +60,7 @@ void main() {
 
   test('세 분야 4컷의 앱 번들 디코딩과 대사 순서를 확인한다', () async {
     for (final field in titles.keys) {
-      final unit = StagedReadingCatalog.regularUnits(field, 1).single;
+      final unit = StagedReadingCatalog.regularUnits(field, 1).first;
       final bytes = await rootBundle.load(stagedReadingComicAsset(unit)!);
       final codec = await ui.instantiateImageCodec(bytes.buffer.asUint8List());
       final frame = await codec.getNextFrame();

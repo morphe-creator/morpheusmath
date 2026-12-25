@@ -4,6 +4,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:morpheusmath/core/constants/storage_keys.dart';
+import 'package:morpheusmath/core/services/settings_repository.dart';
 import 'package:morpheusmath/core/learning_pass/learning_pass.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/subject_lab_entry_screen.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_figure.dart';
@@ -35,7 +36,9 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   setUp(() async {
     SharedPreferences.setMockInitialValues({
-      StorageKeys.directContentUnlocksV1: [LearningPassIds.full('science_live.rw22')],
+      StorageKeys.directContentUnlocksV1: [
+        LearningPassIds.full('science_live.rw22'),
+      ],
     });
     await SharedPreferences.getInstance();
   });
@@ -57,10 +60,17 @@ void main() {
               .where((b) => b.prompt != null),
           hasLength(4),
         );
-        expect([
-          for (final stage in PracticeStage.values)
-            lesson.items(stage, round: 7).length,
-        ], n == 3 ? [10, 3, 3, 4] : [10, 2, 2, 2]);
+        expect(
+          [
+            for (final stage in PracticeStage.values)
+              lesson.items(stage, round: 7).length,
+          ],
+          n == 3
+              ? [10, 5, 4, 5]
+              : n == 9
+              ? [10, 4, 3, 3]
+              : [10, 2, 2, 2],
+        );
         final ox = lesson.items(PracticeStage.ox, round: 7);
         expect(ox.where((item) => item.isTrue), hasLength(5));
         if (n == 4) {
@@ -99,7 +109,12 @@ void main() {
       await t.binding.setSurfaceSize(const Size(1280, 780));
       addTearDown(() => t.binding.setSurfaceSize(null));
       await t.pumpWidget(
-        const ProviderScope(
+        ProviderScope(
+          overrides: [
+            sharedPreferencesProvider.overrideWithValue(
+              await SharedPreferences.getInstance(),
+            ),
+          ],
           child: MaterialApp(
             home: SubjectLabEntryScreen(kind: SubjectLabKind.science),
           ),

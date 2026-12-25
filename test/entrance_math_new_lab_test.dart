@@ -16,6 +16,7 @@ import 'package:morpheusmath/features/math_diagnostic/domain/learner_grade_prefe
 import 'package:morpheusmath/features/math_training/domain/math_problem.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/elem_courses.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_course.dart';
+import 'package:morpheusmath/features/math_training/elementary/domain/elem_high_subject.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_course_screen.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_figure_view.dart';
 
@@ -27,14 +28,22 @@ const _elementary = [
   LearnerGradeChoice.e5,
   LearnerGradeChoice.e6,
 ];
-const _middle = [LearnerGradeChoice.m1, LearnerGradeChoice.m2, LearnerGradeChoice.m3];
-const _high = [LearnerGradeChoice.h1, LearnerGradeChoice.h2, LearnerGradeChoice.h3];
+const _middle = [
+  LearnerGradeChoice.m1,
+  LearnerGradeChoice.m2,
+  LearnerGradeChoice.m3,
+];
+const _high = [
+  LearnerGradeChoice.h1,
+  LearnerGradeChoice.h2,
+  LearnerGradeChoice.h3,
+];
 
 /// 새 학습소에서 출제하는 (학년, 학기) 묶음. 초등은 학기 없음(학년 전체), 중등은 1 · 2학기.
 List<(LearnerGradeChoice, int?)> get _covered => [
-      for (final g in _elementary) (g, null),
-      for (final g in _middle) ...[(g, 1), (g, 2)],
-    ];
+  for (final g in _elementary) (g, null),
+  for (final g in _middle) ...[(g, 1), (g, 2)],
+];
 
 final _figureWords = RegExp(
   r'그림|(그래프|표|도형|수직선|좌표평면)(을|를)\s*보고|(다음|아래|위|오른쪽|왼쪽)\s*(의\s*)?(도형|그래프|표|수직선|좌표평면)',
@@ -70,15 +79,38 @@ void _expectValidPaper(
     expect(p.isOx, isFalse, reason: label);
     // 그림을 가리키는 문항은 반드시 그림이 있다.
     if (_figureWords.hasMatch(p.prompt)) {
-      expect(p.figure != null || p.choiceFigures != null, isTrue, reason: '$label 그림 없음: ${p.prompt}');
+      expect(
+        p.figure != null || p.choiceFigures != null,
+        isTrue,
+        reason: '$label 그림 없음: ${p.prompt}',
+      );
     }
     if (p.isChoice) {
       expect(p.choices, contains(p.answer), reason: label);
-      expect(gradeEntranceNewLabAnswer(problem: p, grade: lab.grade, input: p.answer), isTrue, reason: label);
+      expect(
+        gradeEntranceNewLabAnswer(
+          problem: p,
+          grade: lab.grade,
+          input: p.answer,
+        ),
+        isTrue,
+        reason: label,
+      );
     } else {
-      expect(gradeEntranceNewLabAnswer(problem: p, grade: lab.grade, input: p.answer), isTrue, reason: '$label ${p.answer}');
+      expect(
+        gradeEntranceNewLabAnswer(
+          problem: p,
+          grade: lab.grade,
+          input: p.answer,
+        ),
+        isTrue,
+        reason: '$label ${p.answer}',
+      );
     }
-    expect(gradeEntranceNewLabAnswer(problem: p, grade: lab.grade, input: ''), isFalse);
+    expect(
+      gradeEntranceNewLabAnswer(problem: p, grade: lab.grade, input: ''),
+      isFalse,
+    );
     final ref = entranceNewLabStageRef(lab.grade, item.newLabStageId!)!;
     expect(ref.unit.id, lab.unit.id, reason: label);
     if (applied) {
@@ -97,28 +129,112 @@ void _expectValidPaper(
 
 void main() {
   group('새 학습소 연결 범위', () {
-    test('초1~초6 · 중1~중3(1 · 2학기)은 새 학습소, 고1~고3 · 학년 없음은 기존 경로', () {
+    test('초1~고2는 새 학습소, 고3은 선택 과목이 있어야 출제', () {
       for (final (g, sem) in _covered) {
-        expect(entranceUsesNewLab(grade: g, semester: sem), isTrue, reason: '${g.name}/$sem');
+        expect(
+          entranceUsesNewLab(grade: g, semester: sem),
+          isTrue,
+          reason: '${g.name}/$sem',
+        );
         expect(ElemCourses.forGrade(entranceNewLabGradeOf(g)!), isNotNull);
       }
       for (final g in _middle) {
         expect(entranceUsesNewLab(grade: g), isTrue);
       }
-      for (final g in [..._high, LearnerGradeChoice.none]) {
+      expect(
+        entranceUsesNewLab(grade: LearnerGradeChoice.h1, semester: 1),
+        isTrue,
+      );
+      expect(entranceUsesNewLab(grade: LearnerGradeChoice.h2), isTrue);
+      for (final g in [LearnerGradeChoice.h3, LearnerGradeChoice.none]) {
         for (final sem in [null, 1, 2]) {
-          expect(entranceUsesNewLab(grade: g, semester: sem), isFalse, reason: '${g.name}/$sem');
           expect(
-            selectEntranceNewLabItems(grade: g, semester: sem, questionCount: 15, random: Random(1)),
+            entranceUsesNewLab(grade: g, semester: sem),
+            isFalse,
+            reason: '${g.name}/$sem',
+          );
+          expect(
+            selectEntranceNewLabItems(
+              grade: g,
+              semester: sem,
+              questionCount: 15,
+              random: Random(1),
+            ),
             isEmpty,
           );
         }
       }
     });
 
-    test('고등은 기존 math_training 트리에서 그대로 고른다', () {
+    test('고등 범위는 각각 별도 시험지를 만들며 정보 수학을 포함하지 않는다', () {
+      final scopes = <(LearnerGradeChoice, ElemHighSubject?)>[
+        (LearnerGradeChoice.h1, null),
+        (LearnerGradeChoice.h2, null),
+        (LearnerGradeChoice.h2, ElemHighSubject.calculus1),
+        (LearnerGradeChoice.h3, ElemHighSubject.calculus2),
+        (LearnerGradeChoice.h3, ElemHighSubject.probability),
+        (LearnerGradeChoice.h3, ElemHighSubject.geometry),
+      ];
+      for (final (grade, subject) in scopes) {
+        for (final seed in [1, 7, 2026]) {
+          final items = selectEntranceNewLabItems(
+            grade: grade,
+            subject: subject,
+            questionCount: 20,
+            random: Random(seed),
+          );
+          _expectValidPaper(items, grade: grade, semester: null, count: 20);
+          final allowed = entranceNewLabUnitsFor(
+            grade: grade,
+            subject: subject,
+          );
+          expect(
+            items
+                .map((i) => parseEntranceNewLabLevelId(i.levelId)!.unit.id)
+                .toSet(),
+            allowed.map((unit) => unit.id).toSet(),
+          );
+          for (final item in items) {
+            expect(item.levelId, isNot(contains('h3-ai-')));
+            expect(item.levelId, isNot(contains('h1-matrix')));
+            expect(item.question, isNot(contains('역함수')));
+            expect(entranceHighMathSubjectOfLevel(item.levelId), subject);
+          }
+        }
+      }
+    });
+
+    test('고2 학기 구분을 보존한다: 1학기 대수, 2학기 미적분Ⅰ', () {
+      for (final (semester, label) in [(1, '대수'), (2, '미적분Ⅰ')]) {
+        final items = selectEntranceNewLabItems(
+          grade: LearnerGradeChoice.h2,
+          semester: semester,
+          questionCount: 15,
+          random: Random(8),
+        );
+        _expectValidPaper(
+          items,
+          grade: LearnerGradeChoice.h2,
+          semester: semester,
+          count: 15,
+        );
+        expect(
+          items
+              .map((i) => entranceHighMathScopeLabelOfLevel(i.levelId))
+              .toSet(),
+          {label},
+        );
+      }
+    });
+
+    test('기존 math_training 트리는 저장된 구버전과 호환된다', () {
       for (final g in _high) {
-        final units = selectEntranceMathUnits(grade: g, semester: 1, questionCount: 15, random: Random(3));
+        final units = selectEntranceMathUnits(
+          grade: g,
+          semester: 1,
+          questionCount: 15,
+          random: Random(3),
+        );
         expect(units, isNotEmpty, reason: g.name);
         for (final u in units) {
           expect(isEntranceNewLabLevelId(u.levelId), isFalse);
@@ -152,8 +268,18 @@ void main() {
         random: Random(5),
       );
       final units = {for (final i in items) i.levelId};
-      expect(units.length, entranceNewLabUnitsFor(grade: LearnerGradeChoice.m2, semester: 2).length);
-      final e3 = selectEntranceNewLabItems(grade: LearnerGradeChoice.e3, questionCount: 12, random: Random(9));
+      expect(
+        units.length,
+        entranceNewLabUnitsFor(
+          grade: LearnerGradeChoice.m2,
+          semester: 2,
+        ).length,
+      );
+      final e3 = selectEntranceNewLabItems(
+        grade: LearnerGradeChoice.e3,
+        questionCount: 12,
+        random: Random(9),
+      );
       expect({for (final i in e3) i.levelId}.length, 12);
     });
 
@@ -166,7 +292,13 @@ void main() {
           random: Random(11),
           applied: true,
         );
-        _expectValidPaper(items, grade: g, semester: sem, count: EntrancePromotion.questionCount, applied: true);
+        _expectValidPaper(
+          items,
+          grade: g,
+          semester: sem,
+          count: EntrancePromotion.questionCount,
+          applied: true,
+        );
       }
     });
   });
@@ -180,7 +312,11 @@ void main() {
         random: Random(4),
       );
       for (final item in items) {
-        final raw = jsonDecode(jsonEncode(item.withAttempt(userAnswer: '1', correct: false).toJson()));
+        final raw = jsonDecode(
+          jsonEncode(
+            item.withAttempt(userAnswer: '1', correct: false).toJson(),
+          ),
+        );
         final back = EntranceMathSessionItem.fromJson(raw)!;
         expect(back.isNewLab, isTrue);
         expect(back.newLabStageId, item.newLabStageId);
@@ -207,12 +343,28 @@ void main() {
     });
 
     test('분수 답은 학습소와 같은 규칙으로 채점한다', () {
-      const p = ElemProblem(prompt: '1/4 + 1/4 = ?', answer: '1/2', explanation: '');
-      expect(gradeEntranceNewLabAnswer(problem: p, grade: 3, input: '2/4'), isTrue);
-      expect(gradeEntranceNewLabAnswer(problem: p, grade: 7, input: '2/4'), isFalse);
-      expect(gradeEntranceNewLabAnswer(problem: p, grade: 7, input: '1/2'), isTrue);
+      const p = ElemProblem(
+        prompt: '1/4 + 1/4 = ?',
+        answer: '1/2',
+        explanation: '',
+      );
+      expect(
+        gradeEntranceNewLabAnswer(problem: p, grade: 3, input: '2/4'),
+        isTrue,
+      );
+      expect(
+        gradeEntranceNewLabAnswer(problem: p, grade: 7, input: '2/4'),
+        isFalse,
+      );
+      expect(
+        gradeEntranceNewLabAnswer(problem: p, grade: 7, input: '1/2'),
+        isTrue,
+      );
       const d = ElemProblem(prompt: '0.5 = ?', answer: '0.5', explanation: '');
-      expect(gradeEntranceNewLabAnswer(problem: d, grade: 5, input: '0.50'), isTrue);
+      expect(
+        gradeEntranceNewLabAnswer(problem: d, grade: 5, input: '0.50'),
+        isTrue,
+      );
     });
 
     test('채점 결과의 단원 ID는 실제 새 학습소 대단원을 가리키고, 첫 미션은 틀린 단원', () {
@@ -224,13 +376,26 @@ void main() {
       );
       final answered = [
         for (var i = 0; i < items.length; i++)
-          items[i].withAttempt(userAnswer: i == 2 ? '' : items[i].answer, correct: i != 2),
+          items[i].withAttempt(
+            userAnswer: switch (i) {
+              1 => '', // 건너뛴 문항은 오답·보완 단원으로 집계하지 않는다.
+              2 => '${items[i].answer}0',
+              _ => items[i].answer,
+            },
+            correct: i > 2 || i == 0,
+          ),
       ];
-      final r = scoreEntranceMathPaper(items: answered, stampedGrade: LearnerGradeChoice.m1);
+      final r = scoreEntranceMathPaper(
+        items: answered,
+        stampedGrade: LearnerGradeChoice.m1,
+      );
       expect(r.firstMissionLevelId, items[2].levelId);
       final lab = parseEntranceNewLabLevelId(r.firstMissionLevelId!)!;
       expect(lab.grade, 7);
-      expect(ElemCourses.forGrade(7)!.units.map((u) => u.id), contains(lab.unit.id));
+      expect(
+        ElemCourses.forGrade(7)!.units.map((u) => u.id),
+        contains(lab.unit.id),
+      );
       expect(entranceNewLabTitleOf(r.firstMissionLevelId!), lab.unit.title);
       expect(r.weakItemScores.single.titleKo, lab.unit.title);
       expect(parseEntranceNewLabLevelId('elab:7:없는-단원'), isNull);
@@ -245,12 +410,16 @@ void main() {
       addTearDown(tester.view.reset);
       SharedPreferences.setMockInitialValues({});
       final prefs = await SharedPreferences.getInstance();
-      final container = ProviderContainer(overrides: [sharedPreferencesProvider.overrideWithValue(prefs)]);
+      final container = ProviderContainer(
+        overrides: [sharedPreferencesProvider.overrideWithValue(prefs)],
+      );
       addTearDown(container.dispose);
-      await tester.pumpWidget(UncontrolledProviderScope(
-        container: container,
-        child: MaterialApp(home: home),
-      ));
+      await tester.pumpWidget(
+        UncontrolledProviderScope(
+          container: container,
+          child: MaterialApp(home: home),
+        ),
+      );
       await tester.pump();
       return container;
     }
@@ -264,8 +433,15 @@ void main() {
       (LearnerGradeChoice.m3, 1),
       (LearnerGradeChoice.m3, 2),
     ]) {
-      testWidgets('${g.name}/${sem ?? '-'} 시험지: 모든 문항이 그림과 함께 그려지고 끝까지 풀린다', (tester) async {
-        final items = selectEntranceNewLabItems(grade: g, semester: sem, questionCount: 15, random: Random(21));
+      testWidgets('${g.name}/${sem ?? '-'} 시험지: 모든 문항이 그림과 함께 그려지고 끝까지 풀린다', (
+        tester,
+      ) async {
+        final items = selectEntranceNewLabItems(
+          grade: g,
+          semester: sem,
+          questionCount: 15,
+          random: Random(21),
+        );
         final problems = [for (final i in items) entranceNewLabProblemOf(i)!];
         List<ProblemAttempt>? result;
         final progress = <int>[];
@@ -298,10 +474,17 @@ void main() {
         await tester.tap(find.byKey(const ValueKey('open')));
         await tester.pumpAndSettle();
         for (var i = 0; i < items.length; i++) {
-          expect(find.byKey(const ValueKey('entrance-newlab-quiz')), findsOneWidget);
+          expect(
+            find.byKey(const ValueKey('entrance-newlab-quiz')),
+            findsOneWidget,
+          );
           final p = problems[i];
           if (p.figure != null || p.choiceFigures != null) {
-            expect(find.byType(ElemFigureView), findsWidgets, reason: '${i + 1}번 그림');
+            expect(
+              find.byType(ElemFigureView),
+              findsWidgets,
+              reason: '${i + 1}번 그림',
+            );
           }
           if (i.isEven) {
             // 정답으로 풀기(보기면 정답 보기, 아니면 숫자판 대신 바로 제출 경로를 쓰지 않고 모르겠어요).
@@ -317,7 +500,10 @@ void main() {
           }
           await tester.tap(find.byKey(const ValueKey('entrance-newlab-skip')));
           await tester.pumpAndSettle();
-          expect(find.byKey(const ValueKey('entrance-newlab-feedback')), findsOneWidget);
+          expect(
+            find.byKey(const ValueKey('entrance-newlab-feedback')),
+            findsOneWidget,
+          );
           await tester.tap(find.byKey(const ValueKey('entrance-newlab-next')));
           await tester.pumpAndSettle();
         }
@@ -328,7 +514,8 @@ void main() {
         expect(progress.last, items.length);
         for (final a in result!) {
           final p = problems[a.problemIndex];
-          if (a.userAnswer.isNotEmpty) expect(a.isCorrect, isTrue, reason: p.prompt);
+          if (a.userAnswer.isNotEmpty)
+            expect(a.isCorrect, isTrue, reason: p.prompt);
         }
       });
     }
@@ -337,7 +524,12 @@ void main() {
       EntranceMathSessionItem? findItem(bool Function(ElemProblem p) want) {
         for (final (g, sem) in _covered) {
           for (var seed = 0; seed < 40; seed++) {
-            for (final i in selectEntranceNewLabItems(grade: g, semester: sem, questionCount: 20, random: Random(seed))) {
+            for (final i in selectEntranceNewLabItems(
+              grade: g,
+              semester: sem,
+              questionCount: 20,
+              random: Random(seed),
+            )) {
               final p = entranceNewLabProblemOf(i)!;
               if (want(p)) return i;
             }
@@ -346,8 +538,12 @@ void main() {
         return null;
       }
 
-      final whole = findItem((p) => !p.isChoice && RegExp(r'^\d{1,4}$').hasMatch(p.answer))!;
-      final frac = findItem((p) => p.isFraction && RegExp(r'^\d{1,3}/\d{1,3}$').hasMatch(p.answer))!;
+      final whole = findItem(
+        (p) => !p.isChoice && RegExp(r'^\d{1,4}$').hasMatch(p.answer),
+      )!;
+      final frac = findItem(
+        (p) => p.isFraction && RegExp(r'^\d{1,3}/\d{1,3}$').hasMatch(p.answer),
+      )!;
       for (final item in [whole, frac]) {
         final p = entranceNewLabProblemOf(item)!;
         List<ProblemAttempt>? result;
@@ -375,7 +571,9 @@ void main() {
         await tester.tap(find.byKey(const ValueKey('open')));
         await tester.pumpAndSettle();
         Future<void> key(String k) async {
-          await tester.tap(find.byKey(ValueKey('elem-key-${k == '/' ? 'slash' : k}')));
+          await tester.tap(
+            find.byKey(ValueKey('elem-key-${k == '/' ? 'slash' : k}')),
+          );
           await tester.pump();
         }
 
@@ -398,7 +596,11 @@ void main() {
         await tester.pumpAndSettle();
         expect(tester.takeException(), isNull);
         expect(result, isNotNull, reason: p.prompt);
-        expect(result!.single.isCorrect, isTrue, reason: '${p.prompt} = ${p.answer}');
+        expect(
+          result!.single.isCorrect,
+          isTrue,
+          reason: '${p.prompt} = ${p.answer}',
+        );
         expect(result!.single.userAnswer, p.answer);
       }
     });
@@ -423,9 +625,37 @@ void main() {
       await tester.pump();
       await tester.pump(const Duration(milliseconds: 500));
       expect(opened, isTrue);
-      final screen = tester.widget<ElemCourseScreen>(find.byType(ElemCourseScreen));
+      final screen = tester.widget<ElemCourseScreen>(
+        find.byType(ElemCourseScreen),
+      );
       expect(screen.grade, 8);
       expect(screen.initialUnitId, unit.id);
+    });
+
+    testWidgets('고등 통지표는 선택 과목의 실제 대단원을 연다', (tester) async {
+      const id = 'elab:12:h3-prob';
+      var opened = false;
+      await pumpHost(
+        tester,
+        Builder(
+          builder: (ctx) => Scaffold(
+            body: FilledButton(
+              onPressed: () => opened = tryOpenEntranceUnit(ctx, id),
+              child: const Text('과목 열기'),
+            ),
+          ),
+        ),
+      );
+      await tester.tap(find.text('과목 열기'));
+      await tester.pump();
+      await tester.pump(const Duration(milliseconds: 500));
+      expect(opened, isTrue);
+      final screen = tester.widget<ElemCourseScreen>(
+        find.byType(ElemCourseScreen),
+      );
+      expect(screen.grade, 12);
+      expect(screen.subject, ElemHighSubject.probability);
+      expect(screen.initialUnitId, 'h3-prob');
     });
 
     testWidgets('없는 새 학습소 단원 ID는 열지 않는다', (tester) async {

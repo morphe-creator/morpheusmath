@@ -8,13 +8,31 @@
 /// - [SailSettlement] → 도착 정산서 연출
 library;
 
+import 'sail_contribution.dart';
 import 'sail_core.dart';
 import 'sail_corp.dart';
 import 'sail_types.dart';
 import 'sail_voyage_progress.dart';
+import 'sail_level_record.dart';
+import 'sail_pirate_battle.dart';
+import 'sail_role_content.dart';
 
 Map<String, int> _intMap(Object? j) =>
     {for (final e in ((j as Map?) ?? const {}).entries) e.key as String: (e.value as num).toInt()};
+
+/// 피로도 맵(0~100으로 자르고 0은 버려요). 옛 저장에 키가 없으면 빈 맵이에요.
+Map<String, double> _fatigueMap(Object? j) => {
+      for (final e in ((j as Map?) ?? const {}).entries)
+        if (e.value is num && (e.value as num) > 0)
+          e.key as String: (e.value as num).toDouble().clamp(0, 100).toDouble(),
+    };
+
+/// 프리미엄 수요 잔량 맵(0 이상 1 미만으로 자르고 0은 버려요).
+Map<String, double> _residualMap(Object? j) => {
+      for (final e in ((j as Map?) ?? const {}).entries)
+        if (e.value is num && (e.value as num) > 0)
+          e.key as String: (e.value as num).toDouble().clamp(0, 0.999999).toDouble(),
+    };
 
 Map<String, num> _trustMap(Object? j) => {
   for (final e in ((j as Map?) ?? const {}).entries)
@@ -258,6 +276,7 @@ class SailPlan {
     this.marginDays = 1,
     this.autoSell = true,
     this.items = const {},
+    this.insured = false,
   });
 
   final String origin;
@@ -278,6 +297,9 @@ class SailPlan {
   /// 이번 항해에 쓰는 블록깨기 공용 아이템(보호막·순풍).
   final Set<SailItemKind> items;
 
+  /// 화물 보험 가입 여부(Lv3부터, 보험료는 출항 때 내요).
+  final bool insured;
+
   int get crates => cargo.values.fold(0, (a, b) => a + b);
 
   SailPlan copyWith({
@@ -289,6 +311,7 @@ class SailPlan {
     int? marginDays,
     bool? autoSell,
     Set<SailItemKind>? items,
+    bool? insured,
   }) =>
       SailPlan(
         origin: origin,
@@ -300,6 +323,7 @@ class SailPlan {
         marginDays: marginDays ?? this.marginDays,
         autoSell: autoSell ?? this.autoSell,
         items: items ?? this.items,
+        insured: insured ?? this.insured,
       );
 }
 
@@ -312,6 +336,15 @@ class SailSettlement {
     required this.lost,
     required this.reasons,
     required this.autoSold,
+    this.contributions = const [],
+    this.insurancePremium = 0,
+    this.insuranceVerifiedLoss = 0,
+    this.insurancePayout = 0,
+    this.battleOutcome = '',
+    this.battleCargoLossValue = 0,
+    this.bounty = 0,
+    this.negotiationPaid = 0,
+    this.surrenderValue = 0,
   });
 
   final String voyageId;
@@ -324,6 +357,21 @@ class SailSettlement {
   final List<String> reasons;
   final bool autoSold;
 
+  /// 동료 기여 기록(출항 스냅샷 + 판매 기여). 옛 저장은 빈 목록이에요.
+  final List<SailContribution> contributions;
+
+  /// 낸 보험료·검증된 손실·받은 보험 보상(가입 안 했으면 0).
+  final int insurancePremium;
+  final int insuranceVerifiedLoss;
+  final int insurancePayout;
+
+  /// Patch 4B 전투 결과 분리 표시: 무역 손익과 섞지 않아요.
+  final String battleOutcome;
+  final int battleCargoLossValue;
+  final int bounty;
+  final int negotiationPaid;
+  final int surrenderValue;
+
   int get net => ledger.net;
 
   Map<String, dynamic> toJson() => {
@@ -334,6 +382,16 @@ class SailSettlement {
         'x': lost,
         'r': reasons,
         'a': autoSold,
+        if (contributions.isNotEmpty)
+          'ct': [for (final c in contributions) c.toJson()],
+        if (insurancePremium != 0) 'ipr': insurancePremium,
+        if (insuranceVerifiedLoss != 0) 'ivl': insuranceVerifiedLoss,
+        if (insurancePayout != 0) 'ipo': insurancePayout,
+        if (battleOutcome.isNotEmpty) 'bo': battleOutcome,
+        if (battleCargoLossValue != 0) 'blv': battleCargoLossValue,
+        if (bounty != 0) 'bty': bounty,
+        if (negotiationPaid != 0) 'npd': negotiationPaid,
+        if (surrenderValue != 0) 'svv': surrenderValue,
       };
   factory SailSettlement.fromJson(Map<String, dynamic> j) => SailSettlement(
         voyageId: j['v'] as String,
@@ -343,6 +401,18 @@ class SailSettlement {
         lost: _intMap(j['x']),
         reasons: [for (final r in (j['r'] as List)) r as String],
         autoSold: j['a'] as bool? ?? true,
+        contributions: [
+          for (final c in ((j['ct'] as List?) ?? const []))
+            SailContribution.fromJson(Map<String, dynamic>.from(c as Map)),
+        ],
+        insurancePremium: ((j['ipr'] as num?)?.toInt() ?? 0).clamp(0, 1 << 30).toInt(),
+        insuranceVerifiedLoss: ((j['ivl'] as num?)?.toInt() ?? 0).clamp(0, 1 << 30).toInt(),
+        insurancePayout: ((j['ipo'] as num?)?.toInt() ?? 0).clamp(0, 1 << 30).toInt(),
+        battleOutcome: j['bo'] as String? ?? '',
+        battleCargoLossValue: ((j['blv'] as num?)?.toInt() ?? 0).clamp(0, 1 << 30).toInt(),
+        bounty: ((j['bty'] as num?)?.toInt() ?? 0).clamp(0, 1 << 30).toInt(),
+        negotiationPaid: ((j['npd'] as num?)?.toInt() ?? 0).clamp(0, 1 << 30).toInt(),
+        surrenderValue: ((j['svv'] as num?)?.toInt() ?? 0).clamp(0, 1 << 30).toInt(),
       );
 }
 
@@ -375,6 +445,17 @@ class SailVoyage {
     this.items = const [],
     this.taxMul = 1.0,
     this.conflictNote = '',
+    this.contributions = const [],
+    this.windNote = '',
+    this.timeScale = 1.0,
+    this.quickTurnaround = false,
+    this.fatigueAtLaunch = const {},
+    this.insured = false,
+    this.insurancePremium = 0,
+    this.governmentNote = '',
+    this.patrolMul = 1.0,
+    this.govTaxMul = 1.0,
+    this.encounter,
   });
 
   final String id;
@@ -388,7 +469,9 @@ class SailVoyage {
   final int marginDays;
   final bool autoSell;
   final int launchMs;
-  final int arriveMs;
+
+  /// 도착 시각. 조우가 멈춘 시간과 전투 지연만큼 뒤로 밀려요(Patch 4B).
+  int arriveMs;
 
   /// 날씨를 빼고 계산한 기본 소요(게임 일).
   final double baseDays;
@@ -396,12 +479,12 @@ class SailVoyage {
   /// 계획 일수 = 기본 소요를 올림한 값(예상 정산서·보급품에 써요).
   final int plannedDays;
 
-  /// 날씨·사건까지 반영한 실제 소요.
-  final double actualDays;
-  final List<SailKeyframe> keyframes;
+  /// 날씨·사건까지 반영한 실제 소요. 전투 지연이 더해져요.
+  double actualDays;
+  List<SailKeyframe> keyframes;
   final List<SailWeather> dayWeather;
   final List<SailRegion> dayRegion;
-  final List<SailVoyageEvent> events;
+  List<SailVoyageEvent> events;
   final SailLedger estimate;
 
   /// 출발할 때 미리 낸 돈(고용 수수료 + 보급품).
@@ -418,6 +501,42 @@ class SailVoyage {
 
   /// 분쟁 인근 항로·우회 메모(없으면 빈 문자열).
   final String conflictNote;
+
+  /// 출항 때 동료 기여 스냅샷(정산서 표시용).
+  final List<SailContribution> contributions;
+
+  /// 바람 판정 메모(Lv2부터, 없으면 빈 문자열).
+  final String windNote;
+
+  /// 현실 시간 배속(1 = 평소 비동기). 첫 왕복 튜토리얼만 1보다 작아요.
+  final double timeScale;
+
+  /// 도착 뒤 쉬지 않고 바로 다시 출항했는지(피로도 가산).
+  final bool quickTurnaround;
+
+  /// 출항 때 동료·선원 피로도 스냅샷(직군 id 또는 배 id → 0~100).
+  final Map<String, double> fatigueAtLaunch;
+
+  /// 화물 보험 가입 여부와 출항 때 낸 보험료(Patch 3, Lv3부터).
+  final bool insured;
+  final int insurancePremium;
+
+  /// 출항 때의 정부 세율·민란·순찰 안내(Patch 4A, Lv4부터).
+  final String governmentNote;
+
+  /// 출항 때 이 항로의 해적·산적 출몰 배율(정부 순찰·민란 반영).
+  /// Patch 4B 조우 전투가 조우 확률·정부군 신호에 이어 써요.
+  final double patrolMul;
+
+  /// 출항 때 목적지의 정부 세율 배율(브랜드 배율과 분리).
+  final double govTaxMul;
+
+  /// Patch 4B 해적 조우. 탐지·전투·결과를 함께 저장해 앱을 종료해도
+  /// 같은 상태로 복원해요. 옛 항해는 null이에요.
+  SailPirateEncounter? encounter;
+
+  bool get encounterPending =>
+      encounter != null && !encounter!.resolved && settlement == null;
 
   bool get isCaravan => shipId == null;
   int get crates => cargo.values.fold(0, (a, b) => a + b);
@@ -450,6 +569,18 @@ class SailVoyage {
         if (items.isNotEmpty) 'it': [for (final i in items) i.name],
         if (taxMul != 1.0) 'tm': taxMul,
         if (conflictNote.isNotEmpty) 'cn': conflictNote,
+        if (contributions.isNotEmpty)
+          'ct': [for (final c in contributions) c.toJson()],
+        if (windNote.isNotEmpty) 'wn': windNote,
+        if (timeScale != 1.0) 'ts': timeScale,
+        if (quickTurnaround) 'qt': true,
+        if (fatigueAtLaunch.isNotEmpty) 'fat0': fatigueAtLaunch,
+        if (insured) 'ins': true,
+        if (insurancePremium != 0) 'ipr': insurancePremium,
+        if (governmentNote.isNotEmpty) 'gn': governmentNote,
+        if (patrolMul != 1.0) 'pm': patrolMul,
+        if (govTaxMul != 1.0) 'gtm': govTaxMul,
+        if (encounter != null) 'enc': encounter!.toJson(),
       };
 
   factory SailVoyage.fromJson(Map<String, dynamic> j) => SailVoyage(
@@ -483,6 +614,22 @@ class SailVoyage {
         ],
         taxMul: (j['tm'] as num?)?.toDouble() ?? 1.0,
         conflictNote: j['cn'] as String? ?? '',
+        contributions: [
+          for (final c in ((j['ct'] as List?) ?? const []))
+            SailContribution.fromJson(Map<String, dynamic>.from(c as Map)),
+        ],
+        windNote: j['wn'] as String? ?? '',
+        timeScale: ((j['ts'] as num?)?.toDouble() ?? 1.0).clamp(0.05, 1.0).toDouble(),
+        quickTurnaround: j['qt'] == true,
+        fatigueAtLaunch: _fatigueMap(j['fat0']),
+        insured: j['ins'] == true,
+        insurancePremium: ((j['ipr'] as num?)?.toInt() ?? 0).clamp(0, 1 << 30).toInt(),
+        governmentNote: j['gn'] as String? ?? '',
+        patrolMul: ((j['pm'] as num?)?.toDouble() ?? 1.0).clamp(0.1, 3.0).toDouble(),
+        govTaxMul: ((j['gtm'] as num?)?.toDouble() ?? 1.0).clamp(0.1, 3.0).toDouble(),
+        encounter: j['enc'] is Map
+            ? SailPirateEncounter.fromJson(Map<String, dynamic>.from(j['enc'] as Map))
+            : null,
       );
 }
 
@@ -591,7 +738,7 @@ class SailFeedItem {
 SailVoyageProgress _recoverVoyageProgress(List<SailVoyage> voyages) {
   final settled = voyages.where((voyage) => voyage.settlement != null).toList()
     ..sort((a, b) => a.arriveMs.compareTo(b.arriveMs));
-  var progress = const SailVoyageProgress();
+  var progress = const SailVoyageProgress(rulesVersion: 1);
   for (final voyage in settled) {
     progress = progress.record(sailSettledTradeNet(voyage, voyage.settlement!));
   }
@@ -600,7 +747,9 @@ SailVoyageProgress _recoverVoyageProgress(List<SailVoyage> voyages) {
 
 /// Warehouse shipments keep surviving costs in stock until the goods sell.
 int sailSettledTradeNet(SailVoyage voyage, SailSettlement settlement) {
-  if (settlement.autoSold) return settlement.net;
+  // 전투 현상금·협상금은 무역 손익이 아니에요(Patch 4B 분리).
+  final battleAdjust = settlement.negotiationPaid - settlement.bounty;
+  if (settlement.autoSold) return settlement.net + battleAdjust;
   var lostCost = 0, remaining = 0;
   for (final entry in voyage.cargo.entries) {
     if (entry.value <= 0) continue;
@@ -612,7 +761,16 @@ int sailSettledTradeNet(SailVoyage voyage, SailSettlement settlement) {
   }
   // Freight is allocated to survivors by settlement, so only expense it here
   // if nothing remains with which to carry it.
-  return -lostCost - (remaining == 0 ? settlement.ledger.totalCost : 0);
+  // 보험료는 쓴 돈, 보험 보상은 받은 돈이라 창고 보관 항해에서도
+  // 실현 손익에 넣어요(보상은 검증된 습격·폭풍 손실만이에요).
+  final insuranceNet = settlement.insurancePayout - settlement.insurancePremium;
+  // Warehouse voyages already exclude battle rewards and negotiation fees
+  // from this trade-only calculation. Lost cargo is charged exactly once.
+  final uncapitalizedFreight = remaining == 0
+      ? settlement.ledger.totalCost - settlement.ledger.costOf('cargo') -
+          settlement.insurancePremium - settlement.negotiationPaid
+      : 0;
+  return -lostCost - uncapitalizedFreight + insuranceNet;
 }
 
 class SailState {
@@ -639,6 +797,7 @@ class SailState {
     this.trades = 0,
     this.quizRight = 0,
     this.quizTried = 0,
+    Map<String, int?>? estimateQuizAttempts,
     this.haggleTries = 0,
     this.nextId = 1,
     this.dailyReport = true,
@@ -660,8 +819,27 @@ class SailState {
     this.onboardStep = -1,
     Set<String>? hiredCompanions,
     Map<String, int>? restBonus,
-  })  : hiredCompanions = hiredCompanions ?? <String>{},
+    Map<String, double>? companionFatigue,
+    Map<String, double>? crewFatigue,
+    Map<String, double>? premiumDemandResidual,
+    this.seasonStartAssets,
+    int? fatigueClockMs,
+    this.lodgingRestUntilDay = -1,
+    List<SailLevelRecord>? levelRecords,
+    this.bankruptcyCount = 0,
+    Set<String>? governmentApplied,
+    this.autoBattleMode = SailAutoBattleMode.balanced,
+    List<String>? battlePartyIds,
+    Map<String, int>? pirateWinsByGroup,
+    this.seasonBountyTotal = 0,
+    this.pirateEncountersResolved = 0,
+    SailRoleBaseState? roleBase,
+  })  : estimateQuizAttempts = estimateQuizAttempts ?? <String, int?>{},
+        hiredCompanions = hiredCompanions ?? <String>{},
         restBonus = restBonus ?? <String, int>{},
+        companionFatigue = companionFatigue ?? <String, double>{},
+        crewFatigue = crewFatigue ?? <String, double>{},
+        premiumDemandResidual = premiumDemandResidual ?? <String, double>{},
         voyageProgress = voyageProgress ?? _recoverVoyageProgress(voyages),
         seaDepartures = seaDepartures ?? voyages.where((v) => !v.isCaravan).length,
         saleHeat = saleHeat ?? <String, List<double>>{},
@@ -673,7 +851,13 @@ class SailState {
         merchantAnswers = merchantAnswers ?? <String, int>{},
         lodgingRead = lodgingRead ?? <String>{},
         lodgingUsage = lodgingUsage ?? <String, int>{},
-        lodgingHelpDay = lodgingHelpDay ?? -1;
+        lodgingHelpDay = lodgingHelpDay ?? -1,
+        fatigueClockMs = fatigueClockMs ?? lastSeenMs,
+        levelRecords = levelRecords ?? <SailLevelRecord>[],
+        governmentApplied = governmentApplied ?? <String>{},
+        battlePartyIds = battlePartyIds ?? <String>[],
+        pirateWinsByGroup = pirateWinsByGroup ?? <String, int>{},
+        roleBase = roleBase ?? const SailRoleBaseState();
 
   final Set<String> townBooks;
   final Map<String, num> merchantTrust;
@@ -691,8 +875,59 @@ class SailState {
   /// C등급으로 고용한 숙소 동료(직군 id).
   final Set<String> hiredCompanions;
 
-  /// 항해 id → 푹 쉰 선원 보너스(%): 오래 정박했다 떠난 배는 도착 때 화물 원가의 일부를 보너스로 받아요.
+  /// 항해 id → 옛 푹 쉰 선원 보너스(%). Patch 1부터 현금 보너스는 지급하지
+  /// 않고, 진행 중이던 옛 항해의 `rb`를 읽어 도착 때 제거만 해요.
   final Map<String, int> restBonus;
+
+  /// 동료 직군 id → 개인 피로도(0~100). 없으면 0(정상)이에요.
+  /// Patch 2부터 항해 정산 때 쌓이고 정박·숙소 휴식으로 회복해요.
+  final Map<String, double> companionFatigue;
+
+  /// 피로도 회복을 마지막으로 계산한 시각(ms). 옛 저장은 lastSeenMs예요.
+  int fatigueClockMs;
+
+  /// 숙소 휴식이 이어지는 게임 날짜(그날까지 회복이 빨라요). -1이면 없음.
+  double lodgingRestUntilDay;
+
+  /// 배 id → 선원 전체 피로도(0~100). 없으면 0(정상)이에요.
+  final Map<String, double> crewFatigue;
+
+  /// 항구|품목|가격대 → 프리미엄 판매 소수 수요 잔량(0 이상 1 미만).
+  final Map<String, double> premiumDemandResidual;
+
+  /// 시즌 시작 순자산(시작 금화 + 배 되팔 값 − 이월 빚). 옛 저장은 null이라
+  /// 엔진이 기본 시작 자산으로 계산해요. 빚을 이월한 시즌에서 같은 빚이
+  /// 두 시즌 등급에 중복 반영되지 않게 해요.
+  int? seasonStartAssets;
+
+  /// 레벨 클리어 기록(로컬 개방 즉시 남기고, 서버 확정은 상태로 나눠요).
+  final List<SailLevelRecord> levelRecords;
+
+  /// 파산 재시작 횟수(Lv4). 동료·학습 기록·열린 레벨은 유지돼요.
+  int bankruptcyCount;
+
+  /// 시작 효과를 이미 적용한 정부 사건 id(Patch 4A). 민란 신뢰도
+  /// 변화와 시작 안내를 한 번만 적용해요.
+  final Set<String> governmentApplied;
+
+  /// Patch 4B 자동전투 태도. 직접 지휘면 조우가 멈춰 기다려요.
+  SailAutoBattleMode autoBattleMode;
+
+  /// 투입 동료 4명 선택(직군 id). 비어 있으면 기본 조합이에요.
+  List<String> battlePartyIds;
+
+  /// 해적단별 승리 횟수(반복 현상금 감소용, 시즌마다 초기화).
+  final Map<String, int> pirateWinsByGroup;
+
+  /// 이번 시즌 받은 현상금 합계(상한 적용용).
+  int seasonBountyTotal;
+
+  /// 지금까지 해결한 조우 수(첫 조우 튜토리얼 손실 상한용).
+  int pirateEncountersResolved;
+
+  /// Patch 5 역할 콘텐츠 거점 상태. Lv4 클리어 + 서버 검증 전에는
+  /// 시작할 수 없고, 옛 저장은 시작 전 준비 상태로 읽혀요.
+  SailRoleBaseState roleBase;
 
   int seed;
   int seasonNo;
@@ -724,6 +959,9 @@ class SailState {
   int trades;
   int quizRight;
   int quizTried;
+  /// First estimate quiz selection by numeric ledger; null means revealed
+  /// without answering. Cleared by a committed departure or new season.
+  final Map<String, int?> estimateQuizAttempts;
   int haggleTries;
   int nextId;
   bool dailyReport;
@@ -772,6 +1010,12 @@ class SailState {
         if (onboardStep >= 0) 'ob': onboardStep,
         if (hiredCompanions.isNotEmpty) 'hc': hiredCompanions.toList(),
         if (restBonus.isNotEmpty) 'rb': restBonus,
+        if (companionFatigue.isNotEmpty) 'cfat': companionFatigue,
+        if (crewFatigue.isNotEmpty) 'sfat': crewFatigue,
+        if (premiumDemandResidual.isNotEmpty) 'pdr': premiumDemandResidual,
+        if (seasonStartAssets != null) 'ssa': seasonStartAssets,
+        'fclk': fatigueClockMs,
+        if (lodgingRestUntilDay >= 0) 'lrest': lodgingRestUntilDay,
         'debt': debt,
         'ships': [for (final s in ships) s.toJson()],
         'wh': {
@@ -793,6 +1037,7 @@ class SailState {
         'trades': trades,
         'qr': quizRight,
         'qt': quizTried,
+        if (estimateQuizAttempts.isNotEmpty) 'qa': estimateQuizAttempts,
         'ht': haggleTries,
         'nid': nextId,
         'daily': dailyReport,
@@ -802,6 +1047,17 @@ class SailState {
         'br': brand,
         if (conflictChoices.isNotEmpty) 'cc': {for (final e in conflictChoices.entries) e.key: e.value.name},
         if (advisorUntil.isNotEmpty) 'au': advisorUntil,
+        if (levelRecords.isNotEmpty)
+          'lr': [for (final r in levelRecords) r.toJson()],
+        if (bankruptcyCount != 0) 'bkc': bankruptcyCount,
+        if (governmentApplied.isNotEmpty)
+          'gov': governmentApplied.toList(),
+        'abm': autoBattleMode.name,
+        if (battlePartyIds.isNotEmpty) 'bparty': battlePartyIds,
+        if (pirateWinsByGroup.isNotEmpty) 'pwins': pirateWinsByGroup,
+        if (seasonBountyTotal != 0) 'sbty': seasonBountyTotal,
+        if (pirateEncountersResolved != 0) 'penc': pirateEncountersResolved,
+        if (roleBase.started) 'role': roleBase.toJson(),
       };
 
   factory SailState.fromJson(Map<String, dynamic> j) => SailState(
@@ -824,6 +1080,12 @@ class SailState {
         onboardStep: (j['ob'] as num?)?.toInt() ?? -1,
         hiredCompanions: (j['hc'] as List?)?.whereType<String>().toSet(),
         restBonus: _intMap(j['rb']),
+        companionFatigue: _fatigueMap(j['cfat']),
+        crewFatigue: _fatigueMap(j['sfat']),
+        premiumDemandResidual: _residualMap(j['pdr']),
+        seasonStartAssets: (j['ssa'] as num?)?.toInt(),
+        fatigueClockMs: (j['fclk'] as num?)?.toInt(),
+        lodgingRestUntilDay: (j['lrest'] as num?)?.toDouble() ?? -1,
         debt: (j['debt'] as num?)?.toInt() ?? 0,
         ships: [for (final s in (j['ships'] as List)) SailShip.fromJson(Map<String, dynamic>.from(s as Map))],
         warehouses: {
@@ -862,6 +1124,12 @@ class SailState {
         trades: (j['trades'] as num?)?.toInt() ?? 0,
         quizRight: (j['qr'] as num?)?.toInt() ?? 0,
         quizTried: (j['qt'] as num?)?.toInt() ?? 0,
+        estimateQuizAttempts: {
+          if (j['qa'] is Map)
+            for (final e in (j['qa'] as Map).entries)
+              if (e.key is String && (e.value == null || e.value is int))
+                e.key as String: e.value as int?,
+        },
         haggleTries: (j['ht'] as num?)?.toInt() ?? 0,
         nextId: (j['nid'] as num?)?.toInt() ?? 1,
         dailyReport: j['daily'] as bool? ?? true,
@@ -880,6 +1148,26 @@ class SailState {
         advisorUntil: {
           for (final e in ((j['au'] as Map?) ?? const {}).entries) e.key as String: (e.value as num).toDouble(),
         },
+        levelRecords: [
+          for (final r in ((j['lr'] as List?) ?? const []))
+            if (r is Map) SailLevelRecord.fromJson(Map<String, dynamic>.from(r)),
+        ],
+        bankruptcyCount: ((j['bkc'] as num?)?.toInt() ?? 0).clamp(0, 1 << 30).toInt(),
+        governmentApplied:
+            (j['gov'] as List?)?.whereType<String>().toSet(),
+        autoBattleMode: _enumByName(SailAutoBattleMode.values, j['abm'],
+            SailAutoBattleMode.balanced),
+        battlePartyIds:
+            (j['bparty'] as List?)?.whereType<String>().toList(),
+        pirateWinsByGroup: _intMap(j['pwins']),
+        seasonBountyTotal:
+            ((j['sbty'] as num?)?.toInt() ?? 0).clamp(0, 1 << 30).toInt(),
+        pirateEncountersResolved:
+            ((j['penc'] as num?)?.toInt() ?? 0).clamp(0, 1 << 30).toInt(),
+        roleBase: j['role'] is Map
+            ? SailRoleBaseState.fromJson(
+                Map<String, dynamic>.from(j['role'] as Map))
+            : null,
       );
 }
 

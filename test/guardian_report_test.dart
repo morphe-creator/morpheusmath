@@ -717,6 +717,14 @@ void main() {
         grade: LearnerGradeChoice.m2,
       );
       expect(mathUnits, isNotEmpty);
+      expect(mathUnits.first.unitId, startsWith('mathl:8:'));
+      expect(mathUnits.first.stages.first.stageId, startsWith('elem:중2-'));
+      final high = await GuardianSequentialHomeworkPlanner.orderedUnits(
+        subject: GuardianHomeworkSubjectChoice.math,
+        grade: LearnerGradeChoice.h3,
+      );
+      expect(high.map((unit) => unit.unitId), contains('mathl:12:h3-prob'));
+      expect(high.every((u) => u.stages.every((s) => s.stageId.startsWith('elem:고3-'))), isTrue);
     });
 
     test('guardian homework is stored per child and local homework appears for the device student', () async {

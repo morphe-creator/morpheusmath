@@ -1,7 +1,7 @@
-# Play Console 스토어 등록정보 (모패스쿨 / Morpheschool)
+# Play Console 스토어 등록정보 (모페스쿨 / Morpheschool)
 
 현재 앱 코드 기준 기입용 초안입니다.  
-브랜드 표기: **모패스쿨 (Morpheschool)** · 지원 메일: `morpheschool@gmail.com`  
+브랜드 표기: **모페스쿨 (Morpheschool)** · 지원 메일: `morpheschool@gmail.com`  
 버전: `0.1.4` (versionCode 27) · 패키지: `com.morpheus_academy.app`
 
 가격·상품 이름은 Play Console에 등록된 값을 따릅니다. 아래 금액은 앱에 적어 둔 폴백입니다.
@@ -10,7 +10,7 @@
 
 | 항목 | 값 |
 |------|-----|
-| 앱 이름 (한국어) | 모패스쿨 |
+| 앱 이름 (한국어) | 모페스쿨 |
 | 앱 이름 (영어) | Morpheschool |
 | 패키지 ID | `com.morpheus_academy.app` |
 | 카테고리 | 교육 |
@@ -26,12 +26,12 @@
 
 ### 안 A (36자)
 ```
-국어·수학·영어·사회·역사 학습, 숙제·대결·문제 제작. 모패스쿨
+국어·수학·영어·사회·역사 학습, 숙제·대결·문제 제작. 모페스쿨
 ```
 
 ### 안 B (36자)
 ```
-모패스쿨. 국어·수학·영어·사회·역사와 숙제, 대결, 문제 제작.
+모페스쿨. 국어·수학·영어·사회·역사와 숙제, 대결, 문제 제작.
 ```
 
 ### 영문 (71자)
@@ -44,7 +44,7 @@ Morpheschool: study Korean, math, English, history, and social studies.
 ## 자세한 설명
 
 ```
-모패스쿨(Morpheschool)은 학교 건물을 걸어 다니며 국어, 수학, 영어, 과학, 사회, 역사를 공부하는 학습 앱입니다.
+모페스쿨(Morpheschool)은 학교 건물을 걸어 다니며 국어, 수학, 영어, 과학, 사회, 역사를 공부하는 학습 앱입니다.
 
 ■ 이런 분께
 • 연산, 그래프, 단어, 문법, 역사, 통합사회를 한 앱에서 이어서 하고 싶은 학생
@@ -82,7 +82,7 @@ Morpheschool: study Korean, math, English, history, and social studies.
 지원 이메일: morpheschool@gmail.com
 개인정보처리방침: https://morphe-creator.github.io/morpheusmath/privacy-policy.html
 
-모패스쿨과 함께 매일 조금 더 성장해 보세요.
+모페스쿨과 함께 매일 조금 더 성장해 보세요.
 ```
 
 ### 영문 전체 설명

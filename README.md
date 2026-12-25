@@ -1,7 +1,7 @@
 # 모페스쿨 (Morpheschool)
 
 Flutter 학습 앱. 패키지 `com.morpheus_academy.app`.  
-스토어 표기명 **모패스쿨 / Morpheschool**. 경로 `C:\Users\janghwi\StudioProjects\morpheusmath`.
+스토어 표기명 **모페스쿨 / Morpheschool**. 경로 `C:\Users\janghwi\StudioProjects\morpheusmath`.
 
 루트는 Flutter 프로젝트다. Android Studio가 루트를 네이티브 Gradle 앱으로 열면 USB 연결과 스토어 AAB가 서로 다른 파일을 건드린다. Gradle 모듈은 `android/` 만 쓴다.
 
@@ -14,7 +14,7 @@ Flutter 학습 앱. 패키지 `com.morpheus_academy.app`.
 | `android/` | 유일한 Android 모듈. applicationId `com.morpheus_academy.app` |
 | `ios/` | iOS 러너 |
 | `assets/` | 앱에 실리는 그림·단어 JSON·사운드 |
-| `pubspec.yaml` | 버전·의존성·번들 에셋. 현재 `0.1.4+20` |
+| `pubspec.yaml` | 버전·의존성·번들 에셋. 현재 `1.1.0+44` (버전 정본) |
 | `lib/core/constants/app_launch_config.dart` | 패키지 ID·스토어명·빌드번호 동기화 |
 
 교실 허브는 `lib/features/main/presentation/classroom_hub_screen.dart`.  
@@ -58,7 +58,7 @@ flutter test
 
 ```powershell
 flutter build appbundle --release
-node tool/repack_aab_native.js build\app\outputs\bundle\release\app-release.aab 모페스쿨_0.1.4+N.aab
+node tool/repack_aab_native.js build\app\outputs\bundle\release\app-release.aab 모페스쿨_1.1.0+44.aab
 ```
 
 업로드 파일은 재포장본이다. Gradle `app-release.aab` 를 그대로 올리지 않는다.

@@ -142,30 +142,54 @@ void main() {
             find.byKey(const ValueKey('lounge-sail-portal')),
             findsNothing,
           );
-          // 기존 계약 키
+          // 첫 페이지: 혼자하기 · 같이하기 · 능력치 강화 큰 카드 + 오른쪽 위 작은 버튼
           for (final k in [
             'lounge-block-card',
+            'lounge-block-solo-open',
+            'lounge-block-pvp-open',
+            'lounge-block-upgrade-open',
+            'lounge-hub-info',
+            'lounge-hub-ranking-open',
+            'lounge-hub-summary-open',
+            'lounge-shard-balance',
+          ]) {
+            expect(find.byKey(ValueKey(k)), findsOneWidget, reason: k);
+          }
+          for (final t in ['어떻게 놀까요?', '혼자하기', '같이하기']) {
+            expect(find.text(t), findsOneWidget, reason: t);
+          }
+          final solo = tester.getRect(
+            find.byKey(const ValueKey('lounge-block-solo-open')),
+          );
+          final together = tester.getRect(
+            find.byKey(const ValueKey('lounge-block-pvp-open')),
+          );
+          final up = tester.getRect(
+            find.byKey(const ValueKey('lounge-block-upgrade-open')),
+          );
+          expect(solo.overlaps(together), isFalse);
+          expect(together.overlaps(up), isFalse);
+          expect(up.bottom, lessThanOrEqualTo(size.height + 0.5));
+          expect(solo.left, greaterThanOrEqualTo(-0.5));
+
+          // 기록·재화 안내 팝업: 예전 허브의 기록·재화·장착 스킬·하는 방법·강화 현황
+          await tester.tap(
+            find.byKey(const ValueKey('lounge-hub-summary-open')),
+          );
+          await tester.pumpAndSettle();
+          expect(tester.takeException(), isNull);
+          for (final k in [
             'lounge-hub-stat-best',
             'lounge-hub-stat-orbs',
             'lounge-hub-stat-shards',
             'lounge-hub-stat-upgrades',
             'lounge-hub-skills',
-            'lounge-hub-info',
-            'lounge-block-start',
-            'lounge-block-upgrade-open',
-            'lounge-ranking-board',
-          ]) {
-            expect(find.byKey(ValueKey(k)), findsOneWidget, reason: k);
-          }
-          // 새 허브 요소
-          for (final k in [
             'lounge-hub-howto',
             'lounge-hub-board-preview',
             'lounge-hub-upgrades',
             'lounge-hub-orb-guide',
             'lounge-hub-orb-guide-orb',
             'lounge-hub-orb-guide-shard',
-            'lounge-shard-balance',
           ]) {
             expect(find.byKey(ValueKey(k)), findsOneWidget, reason: k);
           }
@@ -186,22 +210,49 @@ void main() {
           expect(shardGuide, contains('기본 문제'));
           expect(shardGuide, contains('높은 등급을 받을수록 별빛 파편이 더 잘 나와요'));
           expect(shardGuide, contains('능력치 강화'));
-          expect(find.byKey(const ValueKey('lounge-orb-balance')), findsOneWidget);
-          // 시작·강화 버튼은 스크롤 없이 화면 안에 있고 서로 겹치지 않는다.
-          final start = tester.getRect(
-            find.byKey(const ValueKey('lounge-block-start')),
-          );
-          final up = tester.getRect(
-            find.byKey(const ValueKey('lounge-block-upgrade-open')),
-          );
-          expect(start.overlaps(up), isFalse);
-          expect(start.bottom, lessThanOrEqualTo(size.height + 0.5));
-          expect(up.bottom, lessThanOrEqualTo(size.height + 0.5));
-          // 안내 패널은 스크롤 영역 안에서 끝까지 볼 수 있다.
           await tester.ensureVisible(
             find.byKey(const ValueKey('lounge-hub-up-combo_boost')),
           );
           await tester.pump();
+          await tester.tap(
+            find.byKey(const ValueKey('lounge-hub-summary-close')),
+          );
+          await tester.pumpAndSettle();
+
+          // 랭킹 팝업
+          await tester.tap(
+            find.byKey(const ValueKey('lounge-hub-ranking-open')),
+          );
+          await tester.pumpAndSettle();
+          expect(
+            find.byKey(const ValueKey('lounge-ranking-board')),
+            findsOneWidget,
+          );
+          expect(tester.takeException(), isNull);
+          await tester.tap(find.text('닫기'));
+          await tester.pumpAndSettle();
+          expect(find.byKey(const ValueKey('lounge-orb-balance')), findsOneWidget);
+
+          // 혼자하기 페이지: 무한 모드·스피드 모드 시작 버튼이 화면 안에 있다.
+          await tester.tap(
+            find.byKey(const ValueKey('lounge-block-solo-open')),
+          );
+          await tester.pumpAndSettle();
+          expect(find.byType(LoungeBlockSoloScreen), findsOneWidget);
+          expect(tester.takeException(), isNull);
+          for (final k in [
+            'lounge-block-start',
+            'lounge-block-speed-open',
+            'lounge-solo-horong-open',
+            'lounge-solo-upgrade-open',
+          ]) {
+            final r = tester.getRect(find.byKey(ValueKey(k)));
+            expect(r.bottom, lessThanOrEqualTo(size.height + 0.5), reason: k);
+            expect(r.top, greaterThanOrEqualTo(-0.5), reason: k);
+          }
+          await tester.pageBack();
+          await tester.pumpAndSettle();
+          expect(find.text('어떻게 놀까요?'), findsOneWidget);
           expect(tester.takeException(), isNull);
         },
       );
@@ -220,6 +271,8 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.text('호롱의 구슬 5'), findsOneWidget);
     expect(find.text('별빛 파편 7'), findsOneWidget);
+    await tester.tap(find.byKey(const ValueKey('lounge-hub-summary-open')));
+    await tester.pumpAndSettle();
     expect(find.text('입장용 구슬'), findsOneWidget);
     expect(find.text('강화용 파편'), findsOneWidget);
     expect(find.text('5개'), findsOneWidget);
@@ -235,9 +288,13 @@ void main() {
     final prefs = await SharedPreferences.getInstance();
     await tester.pumpWidget(app(prefs, const LoungeScreen()));
     await tester.pumpAndSettle();
+    await tester.tap(find.byKey(const ValueKey('lounge-hub-summary-open')));
+    await tester.pumpAndSettle();
     expect(find.text('Lv.0'), findsWidgets);
     expect(find.text('이렇게 해요'), findsOneWidget);
     expect(find.text('내 강화 현황'), findsOneWidget);
+    await tester.tap(find.byKey(const ValueKey('lounge-hub-summary-close')));
+    await tester.pumpAndSettle();
     await tester.tap(find.byKey(const ValueKey('lounge-hub-info')));
     await tester.pumpAndSettle();
     expect(
@@ -305,15 +362,21 @@ void main() {
             findsOneWidget,
           );
           expect(find.textContaining('강화 합계 Lv.10 / 30'), findsOneWidget);
-          // 2열: 첫 두 카드는 같은 줄, 세 번째는 다음 줄.
+          // 개편: 왼쪽 목록(첫 두 강화가 위아래로), 오른쪽 고른 강화의 상세.
           final c0 = tester.getRect(
             find.byKey(const ValueKey('lounge-upgrade-card-combo_boost')),
           );
           final c1 = tester.getRect(
             find.byKey(const ValueKey('lounge-upgrade-card-combo_gauge')),
           );
-          expect(c0.top, c1.top);
-          expect(c1.left, greaterThan(c0.right));
+          expect(c1.top, greaterThanOrEqualTo(c0.bottom));
+          expect(c1.left, c0.left);
+          final detail = tester.getRect(
+            find.byKey(
+              const ValueKey('lounge-upgrade-detail-combo_boost'),
+            ),
+          );
+          expect(detail.left, greaterThanOrEqualTo(c0.right));
           // 끝까지 내려 보며 여섯 카드를 모두 만든다.
           for (final u in LoungeBlockUpgrade.values) {
             final f = find.byKey(ValueKey('lounge-upgrade-card-${u.id}'));
@@ -328,6 +391,8 @@ void main() {
                   .first,
             );
             expect(f, findsOneWidget, reason: u.id);
+            await tester.tap(f);
+            await tester.pumpAndSettle();
             expect(
               find.byKey(ValueKey('lounge-upgrade-buy-${u.id}')),
               findsOneWidget,
@@ -341,7 +406,7 @@ void main() {
     }
   }
 
-  testWidgets('능력치 강화: 1280×800에서 3행이 스크롤 없이 한 화면에 들어온다', (tester) async {
+  testWidgets('능력치 강화: 1280×800에서 강화 6종 목록이 스크롤 없이 한 화면에 들어온다', (tester) async {
     setView(tester, const Size(1280, 800));
     final prefs = await prefsWith({});
     await tester.pumpWidget(app(prefs, const LoungeScreen()));
@@ -383,6 +448,10 @@ void main() {
       find.byKey(const ValueKey('lounge-upgrade-buy-combo_boost')),
     );
     expect(buyMax.onPressed, isNull);
+    await tester.tap(
+      find.byKey(const ValueKey('lounge-upgrade-card-lantern')),
+    );
+    await tester.pumpAndSettle();
     await tester.tap(find.byKey(const ValueKey('lounge-upgrade-buy-lantern')));
     await tester.pumpAndSettle();
     expect(

@@ -12,7 +12,10 @@
 # (play-services-basement/ads/auth-base etc. already keep SafeParcelable, DynamiteApi, ClientApi...).
 # Revert: restore proguard-rules.pro.bak_20261031a.
 -keep class com.google.android.gms.actions.** { *; }
--keep class com.google.android.gms.ads.** { *; }
+# Ads SDK publishes precise consumer rules (ClientApi, mediation adapters,
+# WorkManagerUtil, MobileAds, NativeAd, etc.). The previous package-wide retain
+# prevented normal R8 shrinking/optimization/obfuscation of 659 mapped classes.
+# Keep all known startup/storage/Flutter guards below; release smoke is required.
 -keep class com.google.android.gms.ads_identifier.** { *; }
 -keep class com.google.android.gms.appset.** { *; }
 -keep class com.google.android.gms.auth.** { *; }
@@ -28,7 +31,7 @@
 -keep class com.google.android.gms.security.** { *; }
 -keep class com.google.android.gms.signin.** { *; }
 -keep class com.google.android.gms.stats.** { *; }
--keep class com.google.android.gms.tasks.** { *; }
+# Tasks SDK already includes the same keep rule in its own consumer configuration.
 
 # WorkManager/Room: keep so R8 does not strip WorkDatabase_Impl (startup crash).
 -keep class androidx.work.** { *; }

@@ -2,6 +2,7 @@
 library;
 
 import 'dart:math' as math;
+import 'package:morpheusmath/features/lounge_block_game/domain/lounge_block_skills.dart';
 
 import 'package:morpheusmath/features/lounge_block_pvp/data/pvp_room_memory.dart';
 import 'package:morpheusmath/features/lounge_block_pvp/domain/pvp_ai_levels.dart';
@@ -29,7 +30,8 @@ class PvpPracticeSetup {
   final PvpHorongLevel? level;
 
   /// 대전 화면에 넘길 AI 배치 간격. 단계가 없으면 기존 1.5초.
-  Duration get aiInterval => level?.interval ?? const Duration(milliseconds: 1500);
+  Duration get aiInterval =>
+      level?.interval ?? const Duration(milliseconds: 1500);
 }
 
 /// 「호롱이와 대결」(AI 모의 대전): 인메모리 서버에 나와 호롱이가 방을 만들고 들어가 준비까지 마친 상태로 돌려준다.
@@ -49,7 +51,11 @@ Future<PvpPracticeSetup> createPvpPracticeMatch({
   final me = InMemoryPvpRoomService(server, 'me');
   final ai = InMemoryPvpRoomService(server, 'ai');
   final room = await me.createRoom(settings: settings, displayName: myName);
-  await ai.joinByCode(room.code, displayName: name);
+  await ai.joinByCode(
+    room.code,
+    displayName: name,
+    expectedRule: settings.rule,
+  );
   await me.setReady(room.code, true);
   await ai.setReady(room.code, true);
   final s = seed ?? pvpSeedFor(room.code);
@@ -59,7 +65,12 @@ Future<PvpPracticeSetup> createPvpPracticeMatch({
     service: me,
     roomCode: room.code,
     opponentUid: 'ai',
-    board: LoungePvpBoard(colorCount: settings.colors.count, stats: stats, random: math.Random(s)),
+    board: LoungePvpBoard(
+      colorCount: settings.colors.count,
+      stats: stats,
+      random: math.Random(s),
+      skillRandom: math.Random(s + 17),
+    ),
     myName: myName,
     opponentName: name,
   );
@@ -72,6 +83,7 @@ Future<PvpPracticeSetup> createPvpPracticeMatch({
       colorCount: settings.colors.count,
       stats: PvpPlayerStats.friendlyStandard,
       random: math.Random(s),
+      skillRandom: math.Random(s + 17),
     ),
     myName: name,
     opponentName: myName,
@@ -94,6 +106,9 @@ PvpMatchController createPvpRoomMatch({
   required PvpRoomService service,
   required PvpRoomState room,
   required PvpPlayerStats myStats,
+  List<LoungeEquippedSkill> mySkills = const [
+    LoungeEquippedSkill(LoungeSkillKind.red, 1),
+  ],
 }) {
   final me = room.player(service.myUid);
   final opp = room.opponentOf(service.myUid);
@@ -106,6 +121,10 @@ PvpMatchController createPvpRoomMatch({
       colorCount: room.settings.colors.count,
       stats: myStats,
       random: math.Random(pvpSeedFor(room.code)),
+      skillRandom: math.Random(pvpSeedFor(room.code) + 17),
+      equippedSkills: room.settings.mode == PvpMatchMode.ranked
+          ? mySkills
+          : PvpRules.standardSkills,
     ),
     myName: me?.name ?? '나',
     opponentName: opp?.name ?? '상대',

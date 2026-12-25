@@ -5,6 +5,9 @@ import 'package:morpheusmath/core/constants/storage_keys.dart';
 import 'package:morpheusmath/core/services/settings_repository.dart';
 import 'package:morpheusmath/features/entrance_exam/data/entrance_exam_repository.dart';
 import 'package:morpheusmath/features/entrance_exam/domain/entrance_exam_models.dart';
+import 'package:morpheusmath/features/entrance_exam/domain/entrance_math_selection.dart';
+import 'package:morpheusmath/features/entrance_exam/domain/entrance_new_lab_math_adapter.dart';
+import 'package:morpheusmath/features/math_training/elementary/domain/elem_high_subject.dart';
 import 'package:morpheusmath/features/entrance_exam/presentation/entrance_subject_select_screen.dart';
 import 'package:morpheusmath/features/math_diagnostic/domain/learner_grade_preference.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -16,6 +19,74 @@ double _contrast(Color a, Color b) {
 }
 
 void main() {
+  testWidgets('고3은 범위 선택과 확인 뒤에만 지불하고 그 시험지를 저장한다', (tester) async {
+    SharedPreferences.setMockInitialValues({
+      StorageKeys.learnerSchoolGrade: LearnerGradeChoice.h3.id,
+      StorageKeys.blueStars: 5,
+    });
+    final prefs = await SharedPreferences.getInstance();
+    final container = ProviderContainer(
+      overrides: [sharedPreferencesProvider.overrideWithValue(prefs)],
+    );
+    addTearDown(container.dispose);
+    await tester.pumpWidget(
+      UncontrolledProviderScope(
+        container: container,
+        child: const MaterialApp(home: EntranceSubjectSelectScreen()),
+      ),
+    );
+    final math = find.text(EntranceSubject.math.labelKo);
+    final probability = find.byKey(
+      const ValueKey('entrance-math-subject-probability'),
+    );
+    final confirm = find.text('파란별 5개로 시작');
+    await tester.tap(math);
+    await tester.pumpAndSettle();
+    expect(probability, findsOneWidget);
+    expect(confirm, findsNothing);
+    expect(prefs.getInt(StorageKeys.blueStars), 5);
+    await tester.tap(probability);
+    await tester.pumpAndSettle();
+    expect(find.text('확률과 통계 진단평가'), findsOneWidget);
+    await tester.tap(find.text('취소'));
+    await tester.pumpAndSettle();
+    expect(prefs.getInt(StorageKeys.blueStars), 5);
+    expect(
+      container
+          .read(entranceExamControllerProvider)
+          .statusOf(EntranceSubject.math)
+          .kind,
+      EntranceStatusKind.notStarted,
+    );
+    await tester.tap(math);
+    await tester.pumpAndSettle();
+    await tester.tap(probability);
+    await tester.pumpAndSettle();
+    await tester.tap(confirm);
+    await tester.pumpAndSettle();
+    expect(prefs.getInt(StorageKeys.blueStars), 0);
+    expect(find.byKey(const ValueKey('entrance-newlab-quiz')), findsOneWidget);
+
+    final restarted = ProviderContainer(
+      overrides: [sharedPreferencesProvider.overrideWithValue(prefs)],
+    );
+    addTearDown(restarted.dispose);
+    final progress = restarted
+        .read(entranceExamControllerProvider)
+        .statusOf(EntranceSubject.math)
+        .progress!;
+    expect(progress.sessionItems.length, greaterThanOrEqualTo(10));
+    expect(progress.nextIndex, 0);
+    for (final raw in progress.sessionItems) {
+      final item = EntranceMathSessionItem.fromJson(raw)!;
+      expect(entranceNewLabProblemOf(item), isNotNull);
+      expect(
+        entranceHighMathSubjectOfLevel(item.levelId),
+        ElemHighSubject.probability,
+      );
+    }
+  });
+
   testWidgets(
     'dark-theme retake picker and confirmation remain readable and cancel safely',
     (tester) async {

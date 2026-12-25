@@ -1,13 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-import 'package:morpheusmath/core/constants/star_economy.dart';
 import 'package:morpheusmath/core/layout/responsive_layout.dart';
-import 'package:morpheusmath/core/constants/star_ledger_category.dart';
 import 'package:morpheusmath/features/korean/data/korean_hangul_level_progress.dart';
-import 'package:morpheusmath/features/math_training/data/gamification_repository.dart';
-import 'package:morpheusmath/features/social/data/cloud_sync_service.dart';
-import 'package:morpheusmath/core/services/wallet_star_gate.dart';
 
 /// 단계 목록의 한 칸.
 class HangulLevelSpec {
@@ -78,9 +73,6 @@ class _HangulLevelListScreenState extends ConsumerState<HangulLevelListScreen> {
   KoreanHangulLevelProgress? _progress;
   var _cleared = 0;
   var _openThrough = 0;
-  var _unlocking = false;
-
-  static const _paidUnlockCost = 75;
 
   @override
   void initState() {
@@ -111,72 +103,6 @@ class _HangulLevelListScreenState extends ConsumerState<HangulLevelListScreen> {
       if (label != null && label.isNotEmpty) return label;
     }
     return '$level';
-  }
-
-  bool get _canUnlockNext => !_unlocking && _openThrough < widget.levels.length;
-
-  Future<void> _unlockNextLevel() async {
-    if (!_canUnlockNext) return;
-    final messenger = ScaffoldMessenger.of(context);
-    final target = _openThrough + 1;
-    final stars = ref.read(gamificationRepositoryProvider);
-    // await 뒤에 화면이 닫혀도 업로드가 되도록 미리 잡아 둔다.
-    final sync = ref.read(cloudSyncServiceProvider);
-    if (stars.yellowStars < _paidUnlockCost) {
-      messenger.hideCurrentSnackBar();
-      final filled = await WalletStarGate.ensureEnough(
-        context: context,
-        ref: ref,
-        kind: StarKind.yellow,
-        needed: _paidUnlockCost,
-      );
-      if (!filled || !mounted) return;
-    }
-
-    setState(() => _unlocking = true);
-    final starsReady = ref.read(gamificationRepositoryProvider);
-    final spent = await starsReady.spendStars(
-      StarKind.yellow,
-      _paidUnlockCost,
-      category: StarLedgerCategory.other,
-      labelKo: '한글 레벨 열기',
-      contentId: '${widget.activityId}:$target',
-    );
-    if (!spent) {
-      if (mounted) setState(() => _unlocking = false);
-      return;
-    }
-
-    final progress = _progress ?? await KoreanHangulLevelProgress.load();
-    final opened = await progress.unlockWithStars(
-      activity: widget.activityId,
-      level: target,
-    );
-    if (opened) sync.pushTreePasses().ignore();
-    if (!opened) {
-      await stars.addStars(
-        StarKind.yellow,
-        _paidUnlockCost,
-        category: StarLedgerCategory.refund,
-        labelKo: '한글 레벨 열기 실패 환급',
-        contentId: '${widget.activityId}:$target',
-      );
-    }
-    if (!mounted) return;
-    setState(() {
-      _unlocking = false;
-      if (opened) _openThrough = target;
-    });
-    messenger.hideCurrentSnackBar();
-    messenger.showSnackBar(
-      SnackBar(
-        content: Text(
-          opened
-              ? '${_labelOf(target)}단계를 열었어요. 노랑별 $_paidUnlockCost개를 사용했어요.'
-              : '이미 열려 있거나 열 수 없는 단계예요. 별은 돌려드렸어요.',
-        ),
-      ),
-    );
   }
 
   Future<void> _open(int level) async {
@@ -212,25 +138,8 @@ class _HangulLevelListScreenState extends ConsumerState<HangulLevelListScreen> {
       backgroundColor: const Color(0xFFBFE8FF),
       appBar: AppBar(
         title: Text(widget.title),
-        actions: [
-          TextButton.icon(
-            key: Key('hangul-unlock-next-${widget.activityId}'),
-            onPressed: _canUnlockNext ? _unlockNextLevel : null,
-            icon: const Icon(Icons.star_rounded, size: 18),
-            label: const Text('모든 레벨 열기'),
-            style: TextButton.styleFrom(
-              foregroundColor: const Color(0xFFB77900),
-              disabledForegroundColor: const Color(0xFF9AAAB8),
-              padding: const EdgeInsets.symmetric(horizontal: 6),
-              minimumSize: const Size(0, 36),
-              tapTargetSize: MaterialTapTargetSize.shrinkWrap,
-              textStyle: const TextStyle(
-                fontSize: 12,
-                fontWeight: FontWeight.w900,
-              ),
-            ),
-          ),
-        ],
+        iconTheme: const IconThemeData(color: Color(0xFF12345B)),
+        titleTextStyle: const TextStyle(color: Color(0xFF12345B), fontSize: 20, fontWeight: FontWeight.w900),
         backgroundColor: const Color(0xFFEAF8FF),
         elevation: 0,
         foregroundColor: const Color(0xFF12345B),

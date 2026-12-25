@@ -1,3 +1,4 @@
+import 'package:morpheusmath/core/services/lesson_mastery_store.dart';
 import 'package:morpheusmath/features/english_grammar/data/grammar_score_repository.dart';
 import 'package:morpheusmath/features/math_training/data/skill_levels.dart';
 import 'package:morpheusmath/features/math_training/data/training_score_repository.dart';
@@ -86,14 +87,32 @@ class SailCompanionProgress {
     final science = ScienceScoreRepository(prefs).getAllBestRecords().values.where((r) => r.total > 0).toList();
     final scienceS = science.where((r) => ScienceAccuracyGrading.gradeFromPercent(r.percent) == 'S').length;
     final grammar = GrammarScoreRepository(prefs).getAllBestRecords().values.where((r) => r.total > 0).toList();
-    // 영문법은 별 3개(90점 이상)를 S등급으로 봐요.
+    // 바이올렛(정보 품질)은 영문법만이 아니라 국어·영어 읽기·정보 해석으로
+    // 자라요. 기존 영문법 S(90점 이상)는 그대로 보존하고, 국어문법·비문학·
+    // 단계별 읽기의 연습/실전 3별 단원을 S등급으로 함께 세요.
+    // 영어 읽기 전용 S등급 저장소는 확인되지 않아 지어내지 않았어요.
     final grammarS = grammar.where((r) => r.score >= 90).length;
+    final readingChapters = <String>{};
+    for (final e in LessonMasteryStore(prefs).snapshot().entries) {
+      if (e.value < 3) continue;
+      final parts = e.key.split('|');
+      if (parts.length < 3) continue;
+      final track = parts.first;
+      final stage = parts.last;
+      if (stage == 'concept') continue; // 읽기 완료 자동 3별은 제외
+      if (track == 'koreanGrammar' ||
+          track == 'nonfiction' ||
+          track == 'stagedReading') {
+        readingChapters.add('$track|${parts.sublist(1, parts.length - 1).join('|')}');
+      }
+    }
+    final violetS = grammarS + readingChapters.length;
     return {
       'accountant': SailCompanionProgress(math, '수학', '정산력', sCount: mathS),
       'sailor': SailCompanionProgress(math, '수학', '적재 관리', sCount: mathS),
       'guard': SailCompanionProgress(math, '수학', '위험 판단', sCount: mathS),
       'negotiator': SailCompanionProgress(english, '영어 어휘', '교섭력', sCount: englishS),
-      'secretary': SailCompanionProgress(grammarS * 5, grammarS > 0 ? '영문법' : null, '정보판단력', sCount: grammarS),
+      'secretary': SailCompanionProgress(violetS * 5, violetS > 0 ? '국어·영어 읽기·정보 해석' : null, '정보판단력', sCount: violetS),
       'navigator': SailCompanionProgress(scienceS * 5, scienceS > 0 ? '과학' : null, '항로 판단', sCount: scienceS),
     };
   }

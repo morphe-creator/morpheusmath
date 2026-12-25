@@ -1,3 +1,5 @@
+import 'dart:math';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
@@ -9,6 +11,8 @@ import 'package:morpheusmath/features/entrance_exam/data/entrance_exam_repositor
 import 'package:morpheusmath/features/entrance_exam/data/entrance_exam_retake_store.dart';
 import 'package:morpheusmath/features/entrance_exam/domain/entrance_exam_models.dart';
 import 'package:morpheusmath/features/entrance_exam/domain/entrance_history_selection.dart';
+import 'package:morpheusmath/features/entrance_exam/domain/entrance_math_selection.dart';
+import 'package:morpheusmath/features/entrance_exam/domain/entrance_new_lab_math_adapter.dart';
 import 'package:morpheusmath/features/entrance_exam/domain/entrance_revised_course.dart';
 import 'package:morpheusmath/features/entrance_exam/presentation/entrance_exam_placeholder_screen.dart';
 import 'package:morpheusmath/features/entrance_exam/presentation/entrance_math_exam_screen.dart';
@@ -209,25 +213,59 @@ class _EntranceSubjectSelectScreenState
 
   Future<void> _openSubject(EntranceSubject subject, EntranceBand band) async {
     final spec = entranceSpecFor(subject, band);
-    if (spec == null || _actionBusy || _grade == null) return;
+    final grade = _grade;
+    if (spec == null || _actionBusy || grade == null) return;
     final status = ref.read(entranceExamControllerProvider).statusOf(subject);
     if (status.isInProgress || status.isCompleted) {
       _start(subject, spec);
       return;
     }
+    String? rangeLabel;
+    int? mathSeed;
+    List<EntranceMathSessionItem> mathItems = const [];
+    if (subject == EntranceSubject.math &&
+        (entranceNewLabGradeOf(grade) ?? 0) >= 10) {
+      final highSubjects = entranceHighMathSubjectsFor(grade);
+      final selected = highSubjects.length > 1
+          ? await pickEntranceHighMathSubject(context, grade)
+          : null;
+      if (!mounted || _grade != grade || _actionBusy) return;
+      if (highSubjects.length > 1 && selected == null) return;
+      final step = entranceMathStartStepFor(grade);
+      rangeLabel =
+          selected?.label ??
+          (grade == LearnerGradeChoice.h2 ? '대수' : '고1 공통수학');
+      mathSeed = DateTime.now().millisecondsSinceEpoch;
+      mathItems = selectEntranceNewLabItems(
+        grade: grade,
+        semester: step.semester,
+        subject: selected,
+        questionCount: spec.questionCount,
+        random: Random(mathSeed),
+      );
+      if (mathItems.length !=
+          capEntranceMathQuestionCount(spec.questionCount)) {
+        _showNotice('$rangeLabel 범위의 시험지를 만들지 못했어요. 파란별은 쓰지 않았어요.');
+        return;
+      }
+    }
     final confirmed = await _confirmAction(
-      title: '${subject.labelKo} 진단평가',
+      title: rangeLabel == null
+          ? '${subject.labelKo} 진단평가'
+          : '$rangeLabel 진단평가',
       icon: Icons.assignment_outlined,
       message: '파란별 5개를 써서 진단평가를 진행할까요?',
       confirmLabel: '파란별 5개로 시작',
     );
-    if (!confirmed || !mounted || _actionBusy) return;
+    if (!confirmed || !mounted || _actionBusy || _grade != grade) return;
     setState(() => _actionBusy = true);
     final repo = ref.read(gamificationRepositoryProvider);
     final result = await ref
         .read(entranceExamControllerProvider.notifier)
         .beginPaidDiagnostic(
           subject,
+          seed: mathSeed,
+          sessionItems: [for (final item in mathItems) item.toJson()],
           spend: () => repo.spendStars(
             StarKind.blue,
             _startBlueCost,

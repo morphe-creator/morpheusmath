@@ -41,12 +41,7 @@ class StagedReadingFieldScreen extends StatelessWidget {
               key: ValueKey('staged-reading-field-${field.id}'),
               onTap: () => context.push(
                 track == null
-                    ? StagedReadingRoutes.fieldOf(
-                        field.id,
-                        track: field == StagedReadingField.philosophy
-                            ? null
-                            : StagedReadingTrack.elementary,
-                      )
+                    ? StagedReadingRoutes.fieldOf(field.id)
                     : StagedReadingRoutes.trainingOf(
                         field: field.id,
                         track: track!,
@@ -77,7 +72,10 @@ class _FieldTile extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final stages = StagedReadingCatalog.stagesFor(field.id);
+    final allStages = StagedReadingCatalog.stagesFor(field.id);
+    final stages = track == null
+        ? allStages
+        : allStages.where(track!.containsStage).toList(growable: false);
     final subtitle = field == StagedReadingField.philosophy
         ? track?.fieldSubtitle ?? '계단을 따라 차례로 읽어요.'
         : stages.length == 1

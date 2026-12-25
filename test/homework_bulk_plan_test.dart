@@ -4,6 +4,8 @@ import 'package:fake_cloud_firestore/fake_cloud_firestore.dart';
 import 'package:firebase_auth_mocks/firebase_auth_mocks.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:morpheusmath/core/constants/storage_keys.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/elem_homework.dart';
+import 'package:morpheusmath/features/nonfiction/data/nonfiction_catalog.dart';
 import 'package:morpheusmath/features/social/data/assignment_repository.dart';
 import 'package:morpheusmath/features/social/data/cloud_sync_service.dart';
 import 'package:morpheusmath/features/social/data/homework_bulk_sender.dart';
@@ -261,6 +263,93 @@ void main() {
       expect(countOpenHomework(sent), {'b': 2, 'c': 2, 'd': 1});
     });
 
+    test('고등 학습소 단건과 일괄 숙제는 같은 버전과 ID로 열리고 완료된다', () async {
+      final high = MathHomeworkCatalog.byCenter().last;
+      final stageId = high.children.first.children.first.leafIds.first;
+      expect(ElemHomework.isHighStage(stageId), isTrue);
+      final deadline = DateTime.now().add(const Duration(days: 2));
+      expect(
+        await repo().assignHomework(
+          studentUid: 'b',
+          subject: HomeworkSubject.math,
+          stageId: stageId,
+          titleKo: '고등 학습소',
+          minScore: 80,
+          deadlineAt: deadline,
+        ),
+        isNull,
+      );
+      expect(
+        await repo().assignHomeworkPlan(
+          BulkHomeworkPlan.same(
+            subject: HomeworkSubject.math,
+            students: [_students[1]],
+            stages: [StagePick(stageId: stageId, titleKo: '고등 학습소')],
+            minScore: 80,
+            deadlineAt: deadline,
+          ),
+        ),
+        isNull,
+      );
+      final sent = await repo().listSentByMe();
+      expect(sent, hasLength(2));
+      for (final a in sent) {
+        expect(a.stageId, stageId);
+        expect(a.minAppVersion, ElemHomework.highMinAppVersion);
+        expect(
+          ElemHomework.playableTree(
+            a.stageId,
+            installedVersion: '0.1.7+42',
+            assignmentMinVersion: a.minAppVersion,
+          ),
+          isNull,
+        );
+        expect(
+          ElemHomework.playableTree(
+            a.stageId,
+            installedVersion: '0.1.8+43',
+            assignmentMinVersion: a.minAppVersion,
+          )?.stages,
+          isNotEmpty,
+        );
+        expect(
+          ElemHomework.playableTree(
+            a.stageId,
+            installedVersion: '1.1.0+44',
+            assignmentMinVersion: a.minAppVersion,
+          )?.id,
+          ElemHomework.treeIdOf(a.stageId),
+        );
+        final student = AssignmentRepository(
+          sync: _Sync(),
+          prefs: prefs,
+          firestore: db,
+          auth: MockFirebaseAuth(
+            mockUser: MockUser(uid: a.studentUid),
+            signedIn: true,
+          ),
+        );
+        await student.checkOpenAssignmentsAndNotify(
+          stageId: stageId,
+          subject: 'math',
+          score: 79,
+        );
+        expect(
+          (await student.listMyHomework()).single.status,
+          HomeworkStatus.assigned,
+        );
+        await student.checkOpenAssignmentsAndNotify(
+          stageId: stageId,
+          subject: 'math',
+          score: 80,
+        );
+        expect(
+          (await student.listMyHomework()).single.status,
+          HomeworkStatus.completed,
+        );
+      }
+    });
+
     test('연결 안 된 학생이 섞이면 아무것도 쓰지 않는다', () async {
       final plan = BulkHomeworkPlan.same(
         subject: HomeworkSubject.math,
@@ -371,14 +460,15 @@ void main() {
     });
   });
 
-  test('비문학 훈련소 숙제: 계보·시대별 49단원(PH-*)', () async {
+  test('비문학 훈련소 숙제: 최신 철학 카탈로그의 모든 단원(PH-*)', () async {
     expect(HomeworkSubjectX.fromWire('nonfiction'), HomeworkSubject.nonfiction);
     expect(HomeworkSubject.nonfiction.labelKo, '비문학');
     final roots = await HomeworkCurriculumTrees.forSubject(
       HomeworkSubject.nonfiction,
     );
     final leaves = HomeworkCurriculumTrees.leafTitles(roots);
-    expect(leaves, hasLength(49));
+    expect(leaves, hasLength(NonfictionCatalog.unitCount));
+    expect(leaves.keys.toSet(), NonfictionCatalog.units.map((u) => u.id).toSet());
     expect(leaves.keys.every((id) => id.startsWith('PH-')), isTrue);
     expect(roots.first.titleKo, '서양철학');
     expect(roots.last.titleKo, '동양철학');

@@ -244,11 +244,14 @@ SailNews? sailNewsAt(int seed, double gameDay) =>
 
 // ───────────────────────── 날씨 ─────────────────────────
 
-/// 지역·날짜별 실제 날씨.
-SailWeather sailWeatherAt(int seed, SailRegion region, int gameDay, {double stormExposure = 1.0}) {
+/// 지역·날짜별 실제 날씨. [weatherRiskOn]이 꺼져 있으면(Lv1 중립화)
+/// 날씨 위험이 계산에 들어가지 않도록 늘 쾌청이에요.
+SailWeather sailWeatherAt(int seed, SailRegion region, int gameDay,
+    {double stormExposure = 1.0, bool weatherRiskOn = true, bool newsOn = true}) {
+  if (!weatherRiskOn) return SailWeather.clear;
   final season = SailClock.seasonOf(gameDay.toDouble());
   final w = Map<SailWeather, double>.from(sailWeatherWeights(region, season));
-  final news = sailNewsAt(seed, gameDay.toDouble());
+  final news = newsOn ? sailNewsAt(seed, gameDay.toDouble()) : null;
   if (w.containsKey(SailWeather.storm)) {
     w[SailWeather.storm] = (w[SailWeather.storm]! + (news?.stormBoost(region) ?? 0)) * stormExposure;
   }
@@ -260,8 +263,10 @@ double sailForecastAccuracy(int navigators) => math.min(0.9, 0.65 + 0.12 * navig
 
 /// 예보: 정확도만큼은 실제 날씨, 나머지는 그럴듯한 다른 날씨.
 SailWeather sailForecastAt(int seed, SailRegion region, int gameDay, int navigators,
-    {double stormExposure = 1.0}) {
-  final truth = sailWeatherAt(seed, region, gameDay, stormExposure: stormExposure);
+    {double stormExposure = 1.0, bool weatherRiskOn = true, bool newsOn = true}) {
+  if (!weatherRiskOn) return SailWeather.clear;
+  final truth = sailWeatherAt(seed, region, gameDay,
+      stormExposure: stormExposure, newsOn: newsOn);
   final r = sailRand(seed, [region.index + 11, gameDay, 97]);
   if (r < sailForecastAccuracy(navigators)) return truth;
   final season = SailClock.seasonOf(gameDay.toDouble());
@@ -334,33 +339,46 @@ class SailPriceParts {
 
 double sailPressureFactor(double p) => 1 + kSailPressureK * p.clamp(-0.6, 0.8);
 
+/// 가격 배율 묶음. 꺼진 변수는 배율 1(중립)로 계산해요(Patch 2 Lv1~2 중립화).
 SailPriceParts sailPriceParts(int seed, String portId, String goodId, double gameDay, double pressure,
-    {double conflict = 1.0}) {
+    {double conflict = 1.0, bool seasonOn = true, bool newsOn = true, bool pressureOn = true}) {
   final port = sailPort(portId);
   final season = SailClock.seasonOf(gameDay);
-  final news = sailNewsAt(seed, gameDay);
+  final news = newsOn ? sailNewsAt(seed, gameDay) : null;
   return SailPriceParts(
     raw: sailRawPrice(portId, goodId),
-    season: sailSeasonFactor(goodId, season, port.roleOf(goodId)),
+    season: seasonOn ? sailSeasonFactor(goodId, season, port.roleOf(goodId)) : 1.0,
     news: news?.priceFactor(portId, goodId) ?? 1.0,
-    pressure: sailPressureFactor(pressure),
+    pressure: pressureOn ? sailPressureFactor(pressure) : 1.0,
     conflict: conflict,
   );
 }
 
 /// 지금 1상자를 살 때 값.
-int sailBuyUnit(int seed, String portId, String goodId, double gameDay, double pressure, {double conflict = 1.0}) =>
-    math.max(1, sailPriceParts(seed, portId, goodId, gameDay, pressure, conflict: conflict).total.round());
+int sailBuyUnit(int seed, String portId, String goodId, double gameDay, double pressure,
+        {double conflict = 1.0, bool seasonOn = true, bool newsOn = true, bool pressureOn = true}) =>
+    math.max(
+        1,
+        sailPriceParts(seed, portId, goodId, gameDay, pressure,
+                conflict: conflict, seasonOn: seasonOn, newsOn: newsOn, pressureOn: pressureOn)
+            .total
+            .round());
 
 /// 지금 1상자를 팔 때 값(상인 몫 10%를 떼요).
 /// [sellMul]: 브랜드 이미지 거래 혜택(보통 등급이면 1).
 int sailSellUnit(int seed, String portId, String goodId, double gameDay, double pressure,
-        {double conflict = 1.0, double sellMul = 1.0}) =>
+        {double conflict = 1.0,
+        double sellMul = 1.0,
+        bool seasonOn = true,
+        bool newsOn = true,
+        bool pressureOn = true}) =>
     math.max(
         1,
-        (sellMul == 1.0
-                ? sailPriceParts(seed, portId, goodId, gameDay, pressure, conflict: conflict).total * kSailSellSpread
-                : sailPriceParts(seed, portId, goodId, gameDay, pressure, conflict: conflict).total * kSailSellSpread * sellMul)
+        (sailPriceParts(seed, portId, goodId, gameDay, pressure,
+                    conflict: conflict, seasonOn: seasonOn, newsOn: newsOn, pressureOn: pressureOn)
+                .total *
+            kSailSellSpread *
+            sellMul)
             .round());
 
 /// 여러 상자를 한꺼번에 사고팔 때 합계. 한 상자마다 압력이 1/깊이씩 움직여요.
@@ -374,15 +392,25 @@ int sailSellUnit(int seed, String portId, String goodId, double gameDay, double 
   required bool buying,
   double conflict = 1.0,
   double sellMul = 1.0,
+  bool seasonOn = true,
+  bool newsOn = true,
+  bool pressureOn = true,
 }) {
   final depth = sailGood(goodId).depth;
   var p = startPressure;
   var total = 0;
   for (var i = 0; i < qty; i++) {
     total += buying
-        ? sailBuyUnit(seed, portId, goodId, gameDay, p, conflict: conflict)
-        : sailSellUnit(seed, portId, goodId, gameDay, p, conflict: conflict, sellMul: sellMul);
-    p += (buying ? 1 : -1) / depth;
+        ? sailBuyUnit(seed, portId, goodId, gameDay, p,
+            conflict: conflict, seasonOn: seasonOn, newsOn: newsOn, pressureOn: pressureOn)
+        : sailSellUnit(seed, portId, goodId, gameDay, p,
+            conflict: conflict,
+            sellMul: sellMul,
+            seasonOn: seasonOn,
+            newsOn: newsOn,
+            pressureOn: pressureOn);
+    // 거래 압력이 잠긴 레벨에서는 압력 자체도 쌓지 않아요(중립).
+    if (pressureOn) p += (buying ? 1 : -1) / depth;
   }
-  return (total: total, endPressure: p);
+  return (total: total, endPressure: pressureOn ? p : startPressure);
 }

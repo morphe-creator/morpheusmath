@@ -9,6 +9,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import 'package:morpheusmath/core/services/settings_repository.dart';
 import 'package:morpheusmath/features/lounge_block_game/domain/lounge_block_engine.dart';
+import 'package:morpheusmath/features/lounge_block_game/presentation/lounge_block_bgm_scope.dart';
 import 'package:morpheusmath/features/lounge_block_game/presentation/lounge_block_game_screen.dart';
 import 'package:morpheusmath/features/lounge_block_game/presentation/lounge_block_widgets.dart';
 import 'package:morpheusmath/features/lounge_block_pvp/presentation/pvp_tile_sprites.dart';
@@ -1049,26 +1050,28 @@ class PvpSoundToggles extends ConsumerWidget {
       onPressed: tap,
       icon: Icon(v ? on : off),
     );
-    return Row(
-      mainAxisSize: MainAxisSize.min,
-      children: [
-        btn(
-          const ValueKey('pvp-bgm-toggle'),
-          Icons.music_note_rounded,
-          Icons.music_off_rounded,
-          bgm,
-          bgm ? '배경음 끄기' : '배경음 켜기',
-          () => ref.read(backgroundMusicEnabledProvider.notifier).setEnabled(!bgm),
-        ),
-        btn(
-          const ValueKey('pvp-sfx-toggle'),
-          Icons.volume_up_rounded,
-          Icons.volume_off_rounded,
-          sfx,
-          sfx ? '효과음 끄기' : '효과음 켜기',
-          () => ref.read(soundEffectsEnabledProvider.notifier).setEnabled(!sfx),
-        ),
-      ],
+    return LoungeBlockBgmScope(
+      child: Row(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          btn(
+            const ValueKey('pvp-bgm-toggle'),
+            Icons.music_note_rounded,
+            Icons.music_off_rounded,
+            bgm,
+            bgm ? '배경음 끄기' : '배경음 켜기',
+            () => ref.read(backgroundMusicEnabledProvider.notifier).setEnabled(!bgm),
+          ),
+          btn(
+            const ValueKey('pvp-sfx-toggle'),
+            Icons.volume_up_rounded,
+            Icons.volume_off_rounded,
+            sfx,
+            sfx ? '효과음 끄기' : '효과음 켜기',
+            () => ref.read(soundEffectsEnabledProvider.notifier).setEnabled(!sfx),
+          ),
+        ],
+      ),
     );
   }
 }

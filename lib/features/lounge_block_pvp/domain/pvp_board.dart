@@ -1,17 +1,22 @@
 /// 대전모드 한 선수의 보드. 블록게임(무한 모드)과 같은 8×8 · 손패 3개 · 같은 색 4칸 깨기 규칙에
 /// 대전 전용 규칙(고정 색 수, 함정 예고 바, 콤보 종료 시 공격·상쇄·투하)을 더했다.
 ///
-/// 무한 모드의 시간 경과 장애물(웨이브)과 스킬은 쓰지 않는다. 장애물은 오직 상대가 보낸 함정뿐이다.
+/// 무한 모드의 시간 경과 장애물(웨이브)은 쓰지 않는다. 장애물은 오직 상대가 보낸 함정뿐이다.
 library;
 
 import 'dart:math' as math;
 
 import 'package:morpheusmath/features/lounge_block_game/domain/lounge_block_engine.dart';
+import 'package:morpheusmath/features/lounge_block_game/domain/lounge_block_skills.dart';
 import 'package:morpheusmath/features/lounge_block_pvp/domain/pvp_rules.dart';
 
 /// 예고 바에 쌓인 함정 묶음 하나(서버에서 받은 패킷 하나와 같다).
 class PvpIncomingTrap {
-  PvpIncomingTrap({required this.packetId, required List<int> tiles, this.combo = 0}) : tiles = [...tiles];
+  PvpIncomingTrap({
+    required this.packetId,
+    required List<int> tiles,
+    this.combo = 0,
+  }) : tiles = [...tiles];
 
   final String packetId;
   final List<int> tiles;
@@ -63,8 +68,17 @@ class PvpMoveResult {
 }
 
 class LoungePvpBoard {
-  LoungePvpBoard({required this.colorCount, this.stats = const PvpPlayerStats(), math.Random? random})
-    : _random = random ?? math.Random() {
+  LoungePvpBoard({
+    required this.colorCount,
+    this.stats = const PvpPlayerStats(),
+    math.Random? random,
+    math.Random? skillRandom,
+    List<LoungeEquippedSkill> equippedSkills = PvpRules.standardSkills,
+  }) : _random = random ?? math.Random(),
+       _skillRandom = skillRandom ?? math.Random(),
+       equippedSkills = List.unmodifiable(
+         equippedSkills.take(LoungeSkillRules.maxEquipped),
+       ) {
     _board = _grid(0);
     _lantern = _grid(false);
     shufflesLeft = stats.shuffles;
@@ -80,7 +94,14 @@ class LoungePvpBoard {
     math.Random? random,
     this.combo = 0,
     this.score = 0,
-  }) : _random = random ?? math.Random(1) {
+    this.skillCharge = 0,
+    math.Random? skillRandom,
+    List<LoungeEquippedSkill> equippedSkills = PvpRules.standardSkills,
+  }) : _random = random ?? math.Random(1),
+       _skillRandom = skillRandom ?? math.Random(1),
+       equippedSkills = List.unmodifiable(
+         equippedSkills.take(LoungeSkillRules.maxEquipped),
+       ) {
     _board = [
       for (final r in board) [...r],
     ];
@@ -96,6 +117,23 @@ class LoungePvpBoard {
   final int colorCount;
   final PvpPlayerStats stats;
   final math.Random _random;
+  final math.Random _skillRandom;
+  final List<LoungeEquippedSkill> equippedSkills;
+  double skillCharge = 0;
+  // Disabled when an opponent has an older app without PvP skill support.
+  bool skillsEnabled = true;
+  static const maxCharge =
+      LoungeSkillRules.stageSize * LoungeSkillRules.maxStage;
+  int get skillStage => (skillCharge ~/ LoungeSkillRules.stageSize).clamp(
+    0,
+    LoungeSkillRules.maxStage,
+  );
+  bool get canUseSkill =>
+      skillsEnabled && equippedSkills.isNotEmpty && skillStage >= 1 && !ko;
+  double skillSegment(int index) =>
+      ((skillCharge - index * LoungeSkillRules.stageSize) /
+              LoungeSkillRules.stageSize)
+          .clamp(0.0, 1.0);
 
   late List<List<int>> _board;
   late List<List<bool>> _lantern;
@@ -110,6 +148,17 @@ class LoungePvpBoard {
 
   /// 지금 콤보가 끊기면 나갈 공격량(상쇄 전).
   int chainAttack = 0;
+
+  /// Earned in each individual clear step; ordinary four-cell clears do
+  /// not accumulate excess cells merely by continuing a combo.
+  int _chainClearBonus = 0;
+
+  void _updateChainAttack() {
+    chainAttack = PvpRules.attackWithClearBonus(
+      stats.attackFor(combo),
+      _chainClearBonus,
+    );
+  }
 
   int placements = 0;
   int blocksCleared = 0;
@@ -134,9 +183,11 @@ class LoungePvpBoard {
     for (final r in _board) [...r],
   ];
 
-  int get emptyCells => _board.fold(0, (a, r) => a + r.where((v) => v == 0).length);
+  int get emptyCells =>
+      _board.fold(0, (a, r) => a + r.where((v) => v == 0).length);
 
-  static List<List<T>> _grid<T>(T v) => List.generate(n, (_) => List<T>.filled(n, v));
+  static List<List<T>> _grid<T>(T v) =>
+      List.generate(n, (_) => List<T>.filled(n, v));
 
   bool _in(int x, int y) => x >= 0 && y >= 0 && x < n && y < n;
 
@@ -155,8 +206,13 @@ class LoungePvpBoard {
     final shape = LoungeBlockPiece.shapes[idx];
     var piece = LoungeBlockPiece(
       cells: shape,
-      colors: [for (var i = 0; i < shape.length; i++) 1 + _random.nextInt(colorCount)],
-      lanterns: [for (var i = 0; i < shape.length; i++) _random.nextDouble() < stats.lanternChance],
+      colors: [
+        for (var i = 0; i < shape.length; i++) 1 + _random.nextInt(colorCount),
+      ],
+      lanterns: [
+        for (var i = 0; i < shape.length; i++)
+          _random.nextDouble() < stats.lanternChance,
+      ],
     );
     final turns = _random.nextInt(4);
     for (var i = 0; i < turns; i++) {
@@ -204,7 +260,7 @@ class LoungePvpBoard {
   }
 
   void _checkKo() {
-    if (!hasAnyMove && shufflesLeft <= 0) ko = true;
+    if (!hasAnyMove && shufflesLeft <= 0 && !canUseSkill) ko = true;
   }
 
   /// 서버에서 받은 함정 패킷을 예고 바에 쌓는다(같은 패킷은 한 번만).
@@ -245,8 +301,7 @@ class LoungePvpBoard {
         for (var x = 0; x < n; x++)
           if (_board[y][x] == LoungeBlockCell.empty) LoungeBlockPos(x, y),
     ]..shuffle(_random);
-    // 위쪽 줄부터 차오르도록(떨어지는 느낌) 같은 줄 안에서만 섞인 순서를 유지한다.
-    empties.sort((a, b) => a.y.compareTo(b.y));
+    // 무작위로 섞은 모든 빈칸에서 중복 없이 골라 투하한다.
     final picked = <LoungeBlockPos>[];
     final codes = <int>[];
     for (var i = 0; i < tiles.length; i++) {
@@ -281,9 +336,26 @@ class LoungePvpBoard {
     final gained = steps.fold(0, (a, s) => a + s.points);
     if (steps.isNotEmpty) {
       // 콤보가 이어지는 중: 공격 게이지만 쌓인다. 예고 바의 함정은 떨어지지 않는다.
-      chainAttack = stats.attackFor(combo);
+      _updateChainAttack();
+      if (skillsEnabled && equippedSkills.isNotEmpty) {
+        final cleared = steps.fold<int>(0, (a, s) => a + s.cleared.length);
+        skillCharge = math.min(
+          maxCharge,
+          skillCharge +
+              cleared *
+                  LoungeSkillRules.chargePerBlock *
+                  stats.skillChargeRate *
+                  (combo >= 2 ? stats.comboSkillChargeBoost : 1),
+        );
+      }
       _checkKo();
-      return PvpMoveResult(steps: steps, gained: gained, comboEnded: false, endedCombo: 0, ko: ko);
+      return PvpMoveResult(
+        steps: steps,
+        gained: gained,
+        comboEnded: false,
+        endedCombo: 0,
+        ko: ko,
+      );
     }
 
     // 깨지 못한 배치: 콤보가 있었다면 여기서 끊기고 공격이 나간다.
@@ -295,12 +367,20 @@ class LoungePvpBoard {
       offset = _offset(attack);
       final rest = attack - offset;
       if (rest > 0) {
-        outgoing = PvpRules.trapTiles(math.min(PvpRules.maxSend + 2, rest));
+        // Spend base attacks first for cancellation, preserving the earned
+        // cracked-steel tiles in any remaining outgoing packet.
+        final base = math.min(attack, stats.attackFor(endedCombo));
+        final normal = math.max(0, base - offset);
+        outgoing = [
+          ...PvpRules.trapTiles(normal),
+          for (var i = normal; i < rest; i++) LoungeBlockCell.crackedSteel,
+        ];
         trapsSent += outgoing.length;
       }
     }
     combo = 0;
     chainAttack = 0;
+    _chainClearBonus = 0;
     final (dropped, codes) = _drop();
     if (!ko) _checkKo();
     return PvpMoveResult(
@@ -314,6 +394,90 @@ class LoungePvpBoard {
       dropped: dropped,
       droppedCodes: codes,
       ko: ko,
+    );
+  }
+
+  /// 개인 모드와 같은 검증된 기하/장애물/색 변환 효과만 사용한다.
+  /// PvP의 손패, 콤보, 함정 큐는 이 보드에서 독립적으로 관리한다.
+  LoungeBlockEngine _skillEngine() => LoungeBlockEngine.fromState(
+    board: _board,
+    hand: hand,
+    lanterns: _lantern,
+    skillCharge: skillCharge,
+    random: _skillRandom,
+  );
+
+  List<LoungeBlockPos> previewSkill(
+    int index,
+    LoungeBlockPos target, {
+    LoungeSkillDir? dir,
+  }) {
+    if (!canUseSkill || index < 0 || index >= equippedSkills.length)
+      return const [];
+    final skill = equippedSkills[index];
+    return _skillEngine().previewSkill(
+      skill.kind,
+      level: skill.level,
+      stage: skillStage,
+      target: target,
+      dir: dir,
+    );
+  }
+
+  LoungeSkillResult? castSkill(
+    int index, {
+    LoungeBlockPos? target,
+    LoungeSkillDir? dir,
+  }) {
+    if (!canUseSkill || index < 0 || index >= equippedSkills.length)
+      return null;
+    final skill = equippedSkills[index];
+    if (skill.kind.targeting == LoungeSkillTargeting.cellAndDirection &&
+        dir == null)
+      return null;
+    // 빈 보드에 잘못 눌러 충전을 잃는 일은 방지한다.
+    if (emptyCells == n * n) return null;
+    final engine = _skillEngine();
+    final res = engine.castSkill(
+      skill.kind,
+      level: skill.level,
+      target: target,
+      dir: dir,
+      resolveConversions: false,
+    );
+    if (res == null) return null;
+    _board = engine.boardSnapshot;
+    _lantern = engine.lanternSnapshot;
+    skillCharge = engine.skillCharge;
+    score += res.skillPoints + res.bonusPoints;
+    blocksCleared += res.destroyed.length;
+    // 색 변환으로 발생한 연쇄에는 대전 규칙을 적용하되 게이지는 재충전하지 않는다.
+    final chain = res.converted.isEmpty
+        ? const <LoungeBlockClearStep>[]
+        : _resolveChain();
+    if (chain.isNotEmpty) _updateChainAttack();
+    _checkKo();
+    return LoungeSkillResult(
+      kind: res.kind,
+      level: res.level,
+      stage: res.stage,
+      target: res.target,
+      dir: res.dir,
+      area: res.area,
+      destroyed: res.destroyed,
+      destroyedCodes: res.destroyedCodes,
+      cracked: res.cracked,
+      converted: res.converted,
+      convertColor: res.convertColor,
+      sparkCenters: res.sparkCenters,
+      chain: chain,
+      skillPoints: res.skillPoints,
+      bonusPoints: res.bonusPoints,
+      gained:
+          res.skillPoints +
+          res.bonusPoints +
+          chain.fold<int>(0, (a, s) => a + s.points),
+      gameOver: ko,
     );
   }
 
@@ -407,13 +571,19 @@ class LoungePvpBoard {
       maxCombo = math.max(maxCombo, combo);
       final main = matched.length;
       final rate =
-          1 + LoungeBlockRules.sameTurnRate(main) + LoungeBlockRules.comboRate(combo, boost: stats.scoreComboBoost);
+          1 +
+          LoungeBlockRules.sameTurnRate(main) +
+          LoungeBlockRules.comboRate(combo, boost: stats.scoreComboBoost);
       final points =
           (main * LoungeBlockRules.pointsPerBlock * rate).round() +
           extra.length * LoungeBlockRules.pointsPerBonusBlock +
           cracked.length * LoungeBlockRules.pointsPerCrack;
       score += points;
       final cleared = [...matched, ...extra];
+      _chainClearBonus = math.min(
+        PvpRules.maxTotalSend,
+        _chainClearBonus + PvpRules.crackedTrapsForClear(cleared.length),
+      );
       final colors = [for (final p in cleared) _board[p.y][p.x]];
       for (final p in cleared) {
         _board[p.y][p.x] = LoungeBlockCell.empty;
@@ -423,13 +593,25 @@ class LoungePvpBoard {
         _board[p.y][p.x] = LoungeBlockCell.crackedSteel;
       }
       blocksCleared += cleared.length;
-      steps.add(LoungeBlockClearStep(combo: combo, cleared: cleared, colors: colors, points: points, cracked: cracked));
+      steps.add(
+        LoungeBlockClearStep(
+          combo: combo,
+          cleared: cleared,
+          colors: colors,
+          points: points,
+          cracked: cracked,
+        ),
+      );
     }
     return steps;
   }
 
   /// AI·힌트용: (ax, ay)에 놓았을 때 바로 깨지는 칸 수와 같은 색 이웃 수(보드는 바꾸지 않는다).
-  (int cleared, int adjacency) evaluate(LoungeBlockPiece piece, int ax, int ay) {
+  (int cleared, int adjacency) evaluate(
+    LoungeBlockPiece piece,
+    int ax,
+    int ay,
+  ) {
     final g = boardSnapshot;
     for (var i = 0; i < piece.cells.length; i++) {
       final c = piece.cells[i];

@@ -275,13 +275,36 @@ class SailVoyageMods {
     this.notes = const [],
     this.conflict,
     this.detour = false,
+    this.raidMul = 1.0,
+    this.customsMul = 1.0,
+    this.patrolStrength = 1.0,
+    this.govTaxFactor = 1.0,
+    this.governmentNote = '',
   });
 
   final double daysMul;
   final double raidAdd;
   final double damageMul;
+
+  /// 입항세 배율 전체(브랜드 × 정부 세율 사건).
   final double taxMul;
   final List<String> notes;
+
+  /// 정부 순찰·민란에 따른 해적·산적 출몰 배율(Patch 4A).
+  /// Patch 4B 조우 전투의 조우 확률이 이 값을 이어 써요.
+  final double raidMul;
+
+  /// 정부 순찰·세율 사건에 따른 관세 검문 배율(확률·금액).
+  final double customsMul;
+
+  /// 이 항로의 정부 순찰 강도(1 = 평소).
+  final double patrolStrength;
+
+  /// 목적지 항구의 정부 세율 배율(브랜드 배율과 분리해 보여 줘요).
+  final double govTaxFactor;
+
+  /// 세율·민란·순찰 한 줄 안내(없으면 빈 문자열).
+  final String governmentNote;
 
   /// 이 항로에 닿은 분쟁(없으면 null).
   final SailConflict? conflict;

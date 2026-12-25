@@ -10,7 +10,9 @@ import '../domain/sail_crew_dialogue.dart';
 import 'sail_crew_line.dart';
 import '../domain/sail_corp.dart';
 import '../domain/sail_departure_guidance.dart';
+import '../domain/sail_contribution.dart';
 import '../domain/sail_engine.dart';
+import '../domain/sail_fatigue.dart';
 import '../domain/sail_models.dart';
 import '../domain/sail_types.dart';
 import '../domain/sail_voyage_sim.dart';
@@ -22,6 +24,7 @@ import 'sail_corp_ui.dart';
 import 'sail_dialogs.dart';
 import 'sail_sound_ui.dart';
 import 'sail_info_button.dart';
+import 'sail_role_panel.dart';
 import 'sail_theme.dart';
 
 /// 패널 틀(제목 + 닫기 + 스크롤 본문).
@@ -137,7 +140,8 @@ class _SailMarketPanelState extends State<SailMarketPanel> {
     final h = c.state.haggle;
     final pending = e.pendingDiscount(port, now);
     final lock = c.state.haggleLocks[port];
-    final locked = lock != null && lock > e.dayAt(now);
+    final haggleUnlocked = e.variableUnlocked(SailVariable.haggle);
+    final locked = !haggleUnlocked || (lock != null && lock > e.dayAt(now));
     return SailPanelFrame(
       title: '${sailPort(port).name} 시장',
       icon: Icons.storefront_rounded,
@@ -156,7 +160,7 @@ class _SailMarketPanelState extends State<SailMarketPanel> {
             child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
               Row(children: [
                 Expanded(
-                  child: Text('흥정하기 · 신뢰도 ${e.trustScoreOf(port)}', style: kSailBody.copyWith(fontWeight: FontWeight.w800)),
+                  child: Text(haggleUnlocked ? '흥정하기 · 신뢰도 ${e.trustScoreOf(port)}' : '흥정하기 · Lv2부터', style: kSailBody.copyWith(fontWeight: FontWeight.w800)),
                 ),
                 const SailInfoButton(
                   key: ValueKey('sail-info-haggle'),
@@ -202,7 +206,8 @@ class _SailMarketPanelState extends State<SailMarketPanel> {
                 Expanded(child: Text(useCompass ? '다음 흥정 성공률 +20%p (흥정할 때 1개 써요)' : '항해 전용 아이템', style: kSailDim)),
               ]),
               if (pending > 0) Text('흥정 성공! 다음 거래에 $pending%가 적용돼요.', style: kSailBody.copyWith(color: SailColors.good)),
-              if (locked) Text(h.portId == port && h.message.isNotEmpty ? h.message : '오늘은 흥정할 수 없어요.', style: kSailBody.copyWith(color: SailColors.danger)),
+              if (!haggleUnlocked) Text(e.lockedMessage(SailVariable.haggle), style: kSailBody.copyWith(color: SailColors.warn)),
+              if (haggleUnlocked && locked) Text(h.portId == port && h.message.isNotEmpty ? h.message : '오늘은 흥정할 수 없어요.', style: kSailBody.copyWith(color: SailColors.danger)),
             ]),
           ),
           const SizedBox(height: 8),
@@ -264,6 +269,9 @@ class _SailMarketPanelState extends State<SailMarketPanel> {
             ]),
             Text(q.buy == null ? '시세 모름' : '사기 ${sailFmt(q.buy!)} · 팔기 ${sailFmt(q.sell!)}두캇', style: kSailBody.copyWith(color: SailColors.gold)),
             Text(lot.qty > 0 ? '창고 ${lot.qty}상자 · 총원가 ${sailFmt(lot.avgCost)}' : '창고 비어 있음', style: kSailDim),
+            if (q.sellLow != null)
+              Text('바이올렛 예상 판매가 ${sailFmt(q.sellLow!)}~${sailFmt(q.sellHigh!)}두캇', style: kSailDim),
+            if (q.infoNote.isNotEmpty) Text(q.infoNote, style: kSailDim),
           ]),
         ),
         if (post)
@@ -314,8 +322,8 @@ class _SailVoyagePanelState extends State<SailVoyagePanel> {
   final Map<String, int> cargo = {};
   int sailors = 0, navigators = 0, guards = 0, margin = 1;
   bool autoSell = true;
-  int? quizPick;
-  bool reveal = false;
+  bool insured = false;
+
   Set<SailItemKind> useItems = {};
 
   SailController get c => widget.c;
@@ -349,8 +357,7 @@ class _SailVoyagePanelState extends State<SailVoyagePanel> {
       sailors = sailors.clamp(t.minCrew, t.maxCrew);
       guards = guards.clamp(0, t.maxGuards);
     }
-    quizPick = null;
-    reveal = false;
+
   }
 
   SailPlan get plan => SailPlan(
@@ -363,13 +370,10 @@ class _SailVoyagePanelState extends State<SailVoyagePanel> {
         marginDays: margin,
         autoSell: autoSell,
         items: useItems,
+        insured: insured && c.engine.variableUnlocked(SailVariable.insurance),
       );
 
-  void _changed(VoidCallback f) => setState(() {
-        f();
-        quizPick = null;
-        reveal = false;
-      });
+  void _changed(VoidCallback f) => setState(f);
 
   @override
   Widget build(BuildContext context) {
@@ -379,9 +383,7 @@ class _SailVoyagePanelState extends State<SailVoyagePanel> {
     final ships = e.shipsAt(from);
     final t = e.transportFor(plan);
     final opts = e.routeOptions(from, dest, plan.crew, isLand ? null : shipId, now, items: useItems);
-    final acct = e.advisorActive(SailAdvisor.accountant, now);
     final est = e.estimate(plan, now);
-    final quiz = est.revenueKnown ? e.quizChoices(est) : const <SailQuizChoice>[];
     final wh = c.state.warehouses[from] ?? const {};
     final pt = isLand ? SailTransport.caravanSpec : t;
     return SailPanelFrame(
@@ -397,8 +399,9 @@ class _SailVoyagePanelState extends State<SailVoyagePanel> {
           label: '출항! (출발 비용 ${sailFmt(est.prepaid)}두캇)',
           onPressed: est.ok
               ? () async {
-                  final answer = acct || quizPick == null ? null : quiz[quizPick!].value;
-                  final r = useItems.isEmpty ? c.launch(plan, quizAnswer: answer) : await c.launchWithItems(plan, quizAnswer: answer);
+                  final r = useItems.isEmpty
+                      ? c.launch(plan, useEstimateQuiz: true)
+                      : await c.launchWithItems(plan, useEstimateQuiz: true);
                   if (!r.ok && context.mounted) _toast(context, r.error ?? '출항할 수 없어요.');
                 }
               : null,
@@ -406,12 +409,26 @@ class _SailVoyagePanelState extends State<SailVoyagePanel> {
       ]),
       children: [
         Text(
-          '항해 Lv ${c.state.voyageProgress.level} · 누적 거래 순이익 '
-          '${sailSigned(c.state.voyageProgress.net)}두캇'
-          '${c.state.voyageProgress.level2Unlocked ? ' · Lv 2 달성' : ' / ${sailFmt(SailVoyageProgress.level2Target)}두캇 목표'}',
+          '${e.levelProgressText} · 누적 거래 순이익 ${sailSigned(c.state.voyageProgress.net)}두캇',
           key: const ValueKey('sail-voyage-progress'),
           style: kSailDim,
         ),
+        if (est.windNote.isNotEmpty)
+          Text('바람: ${est.windNote}', style: kSailDim),
+        if (est.governmentNote.isNotEmpty)
+          Text('정부 세율·순찰: ${est.governmentNote}',
+              key: const ValueKey('sail-estimate-government'),
+              style: kSailDim.copyWith(color: SailColors.warn)),
+        if (est.tutorialMinutes != null)
+          Text('첫 왕복 튜토리얼: 현실 약 ${est.tutorialMinutes}분으로 압축돼요. 이후 항해는 비동기 시간이에요.',
+              style: kSailDim.copyWith(color: SailColors.gold)),
+        for (final contrib in est.contributions)
+          Text(contrib.displayText, style: kSailDim),
+        if (e.variableUnlocked(SailVariable.fatigue))
+          for (final id in c.state.hiredCompanions)
+            if ((c.state.companionFatigue[id] ?? 0) >= 50)
+              Text(sailFatigueAdvice(sailCompanionName(id), c.state.companionFatigue[id]!),
+                  style: kSailDim.copyWith(color: SailColors.warn)),
         SailCrewLine(
           compact: true,
           beat: sailCrewBeat(
@@ -556,6 +573,41 @@ class _SailVoyagePanelState extends State<SailVoyagePanel> {
                 value: autoSell,
                 onChanged: (v) => _changed(() => autoSell = v),
               ),
+              SwitchListTile(
+                key: const ValueKey('sail-insurance'),
+                contentPadding: EdgeInsets.zero,
+                activeThumbColor: SailColors.holo,
+                activeTrackColor: SailColors.holoDim,
+                title: const Text('화물 보험 가입', style: kSailBody),
+                subtitle: Text(
+                  e.variableUnlocked(SailVariable.insurance)
+                      ? '보험료는 화물 가치의 5.5%예요. 해적·산적 습격과 폭풍으로 잃은 화물의 65%를 보상해요. 관세·세금·가격 하락은 보상하지 않아요.${est.insurancePremium > 0 ? ' 이번 보험료 ${sailFmt(est.insurancePremium)}두캇.' : ''}'
+                      : e.lockedMessage(SailVariable.insurance),
+                  style: kSailDim,
+                ),
+                value: insured && e.variableUnlocked(SailVariable.insurance),
+                onChanged: e.variableUnlocked(SailVariable.insurance)
+                    ? (v) => _changed(() => insured = v)
+                    : null,
+              ),
+              const Text('해적 조우 자동전투 태도', style: kSailBody),
+              const SizedBox(height: 4),
+              Wrap(spacing: 6, runSpacing: 4, children: [
+                for (final mode in SailAutoBattleMode.values)
+                  GestureDetector(
+                    key: ValueKey('sail-auto-mode-${mode.name}'),
+                    onTap: () => c.setAutoBattleMode(mode),
+                    child: SailChip(mode.label,
+                        color: c.state.autoBattleMode == mode
+                            ? SailColors.holo
+                            : SailColors.textDim),
+                  ),
+              ]),
+              Text(
+                'Lv2 약한 해적부터 탐지·도주·전투 선택이 열려요. ${c.state.autoBattleMode.description}',
+                style: kSailDim,
+              ),
+              const SizedBox(height: 6),
               const Padding(
                 padding: EdgeInsets.only(bottom: 6),
                 child: Text('선원·항해사·호위병 수수료와 하루 임금은 경로 「세부 정보」에서 볼 수 있어요.', style: kSailDim),
@@ -601,27 +653,44 @@ class _SailVoyagePanelState extends State<SailVoyagePanel> {
     );
   }
 
-  void _openEstimate() {
+  Future<void> _openEstimate() async {
+    // Freeze the displayed card for this dialog: an hourly quote change must
+    // not alter the question or permit a new selection after seeing the answer.
+    final now = c.now();
+    final snapshot = plan;
+    final est = c.engine.estimate(snapshot, now);
+    final quiz = est.revenueKnown
+        ? c.engine.quizChoices(est)
+        : const <SailQuizChoice>[];
+    final assisted = c.engine.advisorActive(SailAdvisor.accountant, now);
+    final rewards = c.engine.variableUnlocked(SailVariable.trust);
+    final prices = sailDeparturePrices(c.engine, snapshot, now);
+    if (assisted) await c.recordEstimateAnswer(est, null);
+    if (!mounted) return;
     showSailDialog<void>(context, builder: (_) {
       return StatefulBuilder(builder: (ctx, setD) {
-        final now = c.now();
-        final est = c.engine.estimate(plan, now);
-        final quiz = est.revenueKnown ? c.engine.quizChoices(est) : const <SailQuizChoice>[];
+        final answer = c.estimateAnswer(est);
+        final picked = quiz.indexWhere((q) => q.value == answer?.value);
+        final finished = c.estimateAnswered(est);
         return SailEstimateDialog(
           est: est,
           quiz: quiz,
-          quizPick: quizPick,
-          reveal: reveal,
-          autoSell: autoSell,
-          plannedCrates: plan.crates,
-          prices: sailDeparturePrices(c.engine, plan, now),
-          onPick: (i) {
-            setState(() => quizPick = i);
-            setD(() {});
+          quizPick: picked < 0 ? null : picked,
+          reveal: finished,
+          trustReward: rewards,
+          advisorAssisted: assisted,
+          autoSell: snapshot.autoSell,
+          plannedCrates: snapshot.crates,
+          prices: prices,
+          onPick: (i) async {
+            if (finished || assisted) return;
+            await c.recordEstimateAnswer(est, quiz[i]);
+            if (ctx.mounted) setD(() {});
           },
-          onSkip: () {
-            setState(() => reveal = true);
-            setD(() {});
+          onSkip: () async {
+            if (finished) return;
+            await c.recordEstimateAnswer(est, null);
+            if (ctx.mounted) setD(() {});
           },
         );
       });
@@ -668,8 +737,19 @@ class _SailVoyagePanelState extends State<SailVoyagePanel> {
                   Text('${o.baseDays.toStringAsFixed(1)}일', style: kSailBody.copyWith(fontSize: 12.5)),
                 ]),
                 SailChip('위험 ${risk.label}', color: sailRiskColor(risk), icon: Icons.warning_amber_rounded),
+                if (o.windLabel.isNotEmpty)
+                  SailChip(o.windLabel, color: SailColors.holo, icon: Icons.air_rounded),
                 if (o.conflictNote.isNotEmpty)
                   SailChip(o.detour ? '분쟁 우회' : '분쟁 인근', color: o.detour ? SailColors.holo : SailColors.danger, icon: Icons.local_fire_department_rounded),
+                if (o.governmentNote.isNotEmpty)
+                  SailChip(
+                      o.pirateActivityMul > 1
+                          ? '순찰 약화 · 해적 증가'
+                          : '정부 순찰 · 세율',
+                      color: o.pirateActivityMul > 1
+                          ? SailColors.danger
+                          : SailColors.holo,
+                      icon: Icons.shield_outlined),
               ]),
             ),
             SailHoloButton(
@@ -774,6 +854,8 @@ class SailFleetPanel extends StatelessWidget {
         for (final v in e.activeVoyages.where((v) => v.isCaravan)) _caravanRow(v, now),
         const SizedBox(height: 10),
         Text(post ? '조선소에서 배 사기${SailEngine.shipyardMul(c.portId) < 1 ? ' (베네치아 조선소 10% 할인!)' : ''}' : '상관이 있는 항구에서만 배를 살 수 있어요.', style: kSailDim),
+        if (c.state.ships.isNotEmpty && !e.variableUnlocked(SailVariable.multipleShips))
+          Text(e.lockedMessage(SailVariable.multipleShips), style: kSailDim.copyWith(color: SailColors.warn)),
         if (post)
           for (final t in kSailShipTypes.where((t) => t.id != 'sloop' || c.state.ships.isEmpty))
             Container(
@@ -795,10 +877,13 @@ class SailFleetPanel extends StatelessWidget {
                   dense: true,
                   color: SailColors.gold,
                   label: '사기',
-                  onPressed: () {
-                    final r = c.buyShip(t.id);
-                    _toast(context, r.message);
-                  },
+                  onPressed: c.state.ships.isNotEmpty &&
+                          !e.variableUnlocked(SailVariable.multipleShips)
+                      ? null
+                      : () {
+                          final r = c.buyShip(t.id);
+                          _toast(context, r.message);
+                        },
                 ),
               ]),
             ),
@@ -842,6 +927,10 @@ class SailFleetPanel extends StatelessWidget {
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             Text('${s.name} · ${t.name}', style: kSailBody.copyWith(fontWeight: FontWeight.w800)),
             if (view == null) Text('${sailPort(s.portId!).name}에 정박 중', style: kSailDim),
+            if (e.variableUnlocked(SailVariable.fatigue) &&
+                (c.state.crewFatigue[s.id] ?? 0) > 0)
+              Text('선원 피로도 ${c.state.crewFatigue[s.id]!.round()} · 정박·숙소 휴식으로 회복해요',
+                  style: kSailDim.copyWith(color: SailColors.warn)),
             if (view != null) ...[
               Text('${sailPort(v!.origin).name} → ${sailPort(v.dest).name} · ${view.weather.label} · 남은 ${sailDuration(view.remainingMs)}', style: kSailDim),
               const SizedBox(height: 3),
@@ -898,7 +987,7 @@ class SailTavernPanel extends StatelessWidget {
             title: '소문과 은행',
             lines: [
               '상관이 없는 항구의 시세를 알아봐요. 산 순간의 시세라서 시간이 지나면 달라질 수 있어요.',
-              '소문 값은 ${SailEngine.rumorFee}두캇이에요. 비서 동료를 고용하면 정보판단력 1점마다 1두캇씩 깎아 줘요.',
+              '소문 값은 ${SailEngine.rumorFee}두캇이에요. 바이올렛(정보 품질)을 고용하면 정보판단력 1점마다 1두캇씩 깎고, B등급부터 신선도·가격 범위를, A등급부터 뉴스 선행 확인을 해요.',
               '은행에서 ${sailFmt(SailEngine.loanUnit)}두캇을 빌리면 이자 ${SailEngine.loanInterestPct}%를 더해 갚아야 해요. 시즌 성적에서 빚은 빼고 계산해요.',
             ],
           ),
@@ -910,7 +999,11 @@ class SailTavernPanel extends StatelessWidget {
             leading: SailFlag(p.id, width: 30),
             title: Text(p.name, style: kSailBody),
             subtitle: Text(
-              c.state.rumors[p.id] == null ? '소문 없음' : '${(e.dayAt(now) - c.state.rumors[p.id]!.day).floor()}일 전 소문',
+              c.state.rumors[p.id] == null
+                  ? '소문 없음'
+                  : e.variableUnlocked(SailVariable.rumorFreshness)
+                      ? '${(e.dayAt(now) - c.state.rumors[p.id]!.day).floor()}일 전 소문${e.effectiveCrewPerks.violetInfoQuality > 0 ? ' · 바이올렛 정보 품질 ${(e.effectiveCrewPerks.violetInfoQuality * 100).round()}%' : ''}'
+                      : '소문 있음 · 신선도는 Lv2부터',
               style: kSailDim,
             ),
             trailing: SailHoloButton(
@@ -920,14 +1013,42 @@ class SailTavernPanel extends StatelessWidget {
               onPressed: () => _toast(context, c.buyRumor(p.id).message),
             ),
           ),
+        if (e.violetNextNewsPreview(now) != null)
+          Text('바이올렛 선행 확인: ${e.violetNextNewsPreview(now)!.headline}',
+              style: kSailBody.copyWith(color: SailColors.holo)),
+        if (e.violetConflictPreview(now) != null)
+          Text('바이올렛 선행 확인: ${e.violetConflictPreview(now)!.headline}',
+              style: kSailBody.copyWith(color: SailColors.warn)),
         const Divider(color: SailColors.holoDim),
         Text('은행 · 빚 ${sailFmt(c.state.debt)}두캇', style: kSailDim),
-        Text('${sailFmt(SailEngine.loanUnit)}두캇 대출 · 이자 ${SailEngine.loanInterestPct}%', style: kSailBody),
+        if (!e.variableUnlocked(SailVariable.loan))
+          Text(e.lockedMessage(SailVariable.loan), style: kSailDim.copyWith(color: SailColors.warn)),
+        Text('${sailFmt(SailEngine.loanUnit)}두캇 대출 · 이자 ${SailEngine.loanInterestPct}% · 빚 한도 ${sailFmt(SailEngine.debtLimit)}두캇', style: kSailBody),
+        Text(e.bankruptcyPolicyText, style: kSailDim),
+        Text(e.serverRecordText, key: const ValueKey('sail-server-record'), style: kSailDim),
         const SizedBox(height: 4),
         Wrap(spacing: 6, children: [
-          SailHoloButton(key: const ValueKey('sail-borrow'), dense: true, color: SailColors.warn, label: '빌리기', onPressed: () => _toast(context, c.borrow().message)),
+          SailHoloButton(key: const ValueKey('sail-borrow'), dense: true, color: SailColors.warn, label: '빌리기', onPressed: e.variableUnlocked(SailVariable.loan) ? () => _toast(context, c.borrow().message) : null),
           SailHoloButton(key: const ValueKey('sail-repay'), dense: true, label: '갚기', onPressed: c.state.debt > 0 ? () => _toast(context, c.repay().message) : null),
         ]),
+        const Divider(color: SailColors.holoDim),
+        Text('숙소 휴식 · 피로도 회복', style: kSailDim),
+        Text(
+          e.variableUnlocked(SailVariable.fatigue)
+              ? '쉬면 정상 성능으로 돌아와요. 오래 쉬어도 현금 보너스는 없어요.'
+              : e.lockedMessage(SailVariable.fatigue),
+          style: kSailBody,
+        ),
+        const SizedBox(height: 4),
+        SailHoloButton(
+          key: const ValueKey('sail-rest-lodging'),
+          dense: true,
+          icon: Icons.hotel_rounded,
+          label: '숙소에서 쉬기',
+          onPressed: e.variableUnlocked(SailVariable.fatigue) && e.activeVoyages.isEmpty
+              ? () => _toast(context, c.restAtLodging().message)
+              : null,
+        ),
         if (c.sound != null) ...[
           const Divider(color: SailColors.holoDim),
           Text('소리', style: kSailDim.copyWith(color: SailColors.holo, fontWeight: FontWeight.w800)),
@@ -977,7 +1098,9 @@ class SailInfoPanel extends StatelessWidget {
     final p = sailPort(c.portId);
     final season = e.seasonAt(now);
     final news = e.newsAt(now);
-    final weather = sailWeatherAt(c.state.seed, sailPortRegion(p.id), e.dayAt(now).floor());
+    final weather = sailWeatherAt(c.state.seed, sailPortRegion(p.id), e.dayAt(now).floor(),
+        weatherRiskOn: e.variableUnlocked(SailVariable.weatherRisk),
+        newsOn: e.variableUnlocked(SailVariable.news));
     return SailPanelFrame(
       title: '${p.name} 항구 정보',
       icon: Icons.info_outline_rounded,
@@ -991,17 +1114,30 @@ class SailInfoPanel extends StatelessWidget {
         const SizedBox(height: 6),
         Text(p.intro, style: kSailBody),
         const SizedBox(height: 6),
-        Text('지금 ${season.label} · 다음 계절까지 ${SailClock.daysToNextSeason(e.dayAt(now)).ceil()}일 · 앞바다 ${weather.label}', style: kSailDim),
+        Text(
+          e.variableUnlocked(SailVariable.season)
+              ? '지금 ${season.label} · 다음 계절까지 ${SailClock.daysToNextSeason(e.dayAt(now)).ceil()}일 · 앞바다 ${weather.label}'
+              : '계절 시세·날씨 위험은 항해 Lv 2부터 열려요. 지금은 핵심 무역 판단에 집중해요.',
+          style: kSailDim,
+        ),
+        Text(e.levelProgressText, style: kSailDim),
+        const SizedBox(height: 8),
+        SailRoleGateCard(c: c),
         if (news != null) Padding(padding: const EdgeInsets.only(top: 6), child: Text(news.headline, style: kSailBody.copyWith(color: SailColors.warn))),
         if (e.activeConflict(now) != null)
           Padding(padding: const EdgeInsets.only(top: 6), child: Text(e.activeConflict(now)!.headline, style: kSailBody.copyWith(color: SailColors.danger))),
         const SizedBox(height: 8),
-        SailBrandCard(c: c),
+        if (e.variableUnlocked(SailVariable.brand))
+          SailBrandCard(c: c)
+        else
+          Text(e.lockedMessage(SailVariable.brand), style: kSailDim),
         const SizedBox(height: 8),
-        const Text('신뢰도 지도', style: kSailDim),
-        for (final q in kSailPorts)
-          Padding(
-            padding: const EdgeInsets.only(top: 3),
+        Text(e.variableUnlocked(SailVariable.trust) ? '신뢰도 지도' : e.lockedMessage(SailVariable.trust),
+            style: kSailDim),
+        if (e.variableUnlocked(SailVariable.trust))
+          for (final q in kSailPorts)
+            Padding(
+              padding: const EdgeInsets.only(top: 3),
             child: Row(children: [
               SailFlag(q.id, width: 22),
               const SizedBox(width: 6),

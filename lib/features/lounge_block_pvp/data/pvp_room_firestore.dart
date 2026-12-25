@@ -19,9 +19,13 @@ import 'package:morpheusmath/features/lounge_block_pvp/domain/pvp_protocol.dart'
 import 'package:morpheusmath/features/lounge_block_pvp/domain/pvp_rules.dart';
 
 class FirestorePvpRoomService implements PvpRoomService {
-  FirestorePvpRoomService(this._store, this.myUid, {math.Random? random, int Function()? nowMs})
-    : _random = random ?? math.Random(),
-      _nowMs = nowMs ?? (() => DateTime.now().millisecondsSinceEpoch);
+  FirestorePvpRoomService(
+    this._store,
+    this.myUid, {
+    math.Random? random,
+    int Function()? nowMs,
+  }) : _random = random ?? math.Random(),
+       _nowMs = nowMs ?? (() => DateTime.now().millisecondsSinceEpoch);
 
   /// 앱에서 쓰는 Cloud Firestore 연결.
   factory FirestorePvpRoomService.cloud(FirebaseFirestore db, String uid) =>
@@ -39,10 +43,12 @@ class FirestorePvpRoomService implements PvpRoomService {
 
   static const String collection = 'blockPvpRooms';
 
-  static String roomPath(String code) => '$collection/${normalizePvpCode(code)}';
+  static String roomPath(String code) =>
+      '$collection/${normalizePvpCode(code)}';
 
   String _newCode() => String.fromCharCodes([
-    for (var i = 0; i < kPvpCodeLength; i++) kPvpCodeAlphabet.codeUnitAt(_random.nextInt(kPvpCodeAlphabet.length)),
+    for (var i = 0; i < kPvpCodeLength; i++)
+      kPvpCodeAlphabet.codeUnitAt(_random.nextInt(kPvpCodeAlphabet.length)),
   ]);
 
   PvpRoomState _parse(PvpDoc? data) {
@@ -61,29 +67,50 @@ class FirestorePvpRoomService implements PvpRoomService {
     String? fixedCode,
   }) async {
     for (var attempt = 0; attempt < 8; attempt++) {
-      final code = fixedCode != null ? normalizePvpCode(fixedCode) : _newCode();
+      final base = fixedCode != null ? normalizePvpCode(fixedCode) : _newCode();
+      final code = settings.rule == PvpBattleRule.skills ? '0$base' : base;
       final created = await _store.transaction<PvpRoomState?>((tx) async {
         if (await tx.get(roomPath(code)) != null) return null;
         final s = PvpRoomState(
           code: code,
           settings: settings,
           status: PvpRoomStatus.waiting,
-          host: PvpRoomPlayer(uid: myUid, name: displayName, statsLabel: statsLabel),
+          host: PvpRoomPlayer(
+            uid: myUid,
+            name: displayName,
+            statsLabel: statsLabel,
+            skillProtocol: 1,
+          ),
         );
         tx.set(roomPath(code), {..._write(s), 'createdAt': _nowMs()});
         return s;
       });
       if (created != null) return created;
-      if (fixedCode != null) return joinByCode(fixedCode, displayName: displayName, statsLabel: statsLabel);
+      if (fixedCode != null)
+        return joinByCode(
+          code,
+          displayName: displayName,
+          statsLabel: statsLabel,
+          expectedRule: settings.rule,
+        );
     }
     throw StateError('방 코드를 만들지 못했어요. 다시 시도해 주세요.');
   }
 
   @override
-  Future<PvpRoomState> joinByCode(String code, {required String displayName, String statsLabel = ''}) {
+  Future<PvpRoomState> joinByCode(
+    String code, {
+    required String displayName,
+    String statsLabel = '',
+    PvpBattleRule expectedRule = PvpBattleRule.combo,
+  }) {
     final path = roomPath(code);
     return _store.transaction<PvpRoomState>((tx) async {
       final r = _parse(await tx.get(path));
+      if (r.settings.rule != expectedRule)
+        throw StateError('이 방은 ${r.settings.rule.label}이에요. 경기 방식을 변경해 주세요.');
+      if (expectedRule == PvpBattleRule.skills && r.host.skillProtocol != 1)
+        throw StateError('방장의 앱 업데이트가 필요해요.');
       if (r.host.uid == myUid || r.guest?.uid == myUid) return r;
       if (r.full || r.status != PvpRoomStatus.waiting) {
         throw StateError('이미 가득 찬 방이에요.');
@@ -93,7 +120,12 @@ class FirestorePvpRoomService implements PvpRoomService {
         settings: r.settings,
         status: r.status,
         host: r.host,
-        guest: PvpRoomPlayer(uid: myUid, name: displayName, statsLabel: statsLabel),
+        guest: PvpRoomPlayer(
+          uid: myUid,
+          name: displayName,
+          statsLabel: statsLabel,
+          skillProtocol: 1,
+        ),
       );
       tx.set(path, _write(s));
       return s;
@@ -105,9 +137,16 @@ class FirestorePvpRoomService implements PvpRoomService {
     final path = roomPath(code);
     return _store.transaction<void>((tx) async {
       final r = _parse(await tx.get(path));
+      if (ready && !r.ruleCompatible)
+        throw StateError('스킬전은 두 선수 모두 앱 업데이트가 필요해요.');
       final host = r.host.uid == myUid ? r.host.copyWith(ready: ready) : r.host;
-      final guest = r.guest?.uid == myUid ? r.guest!.copyWith(ready: ready) : r.guest;
-      final start = host.ready && (guest?.ready ?? false) && r.status == PvpRoomStatus.waiting;
+      final guest = r.guest?.uid == myUid
+          ? r.guest!.copyWith(ready: ready)
+          : r.guest;
+      final start =
+          host.ready &&
+          (guest?.ready ?? false) &&
+          r.status == PvpRoomStatus.waiting;
       tx.set(
         path,
         _write(
@@ -117,7 +156,9 @@ class FirestorePvpRoomService implements PvpRoomService {
             status: start ? PvpRoomStatus.playing : r.status,
             host: host,
             guest: guest,
-            startAtMs: start ? _nowMs() + PvpRules.countdownSeconds * 1000 : r.startAtMs,
+            startAtMs: start
+                ? _nowMs() + PvpRules.countdownSeconds * 1000
+                : r.startAtMs,
             results: r.results,
           ),
         ),
@@ -126,20 +167,32 @@ class FirestorePvpRoomService implements PvpRoomService {
   }
 
   @override
-  Stream<PvpRoomState> watchRoom(String code) =>
-      _store.watchDoc(roomPath(code)).map(PvpRoomState.fromMap).where((s) => s != null).cast<PvpRoomState>();
+  Stream<PvpRoomState> watchRoom(String code) => _store
+      .watchDoc(roomPath(code))
+      .map(PvpRoomState.fromMap)
+      .where((s) => s != null)
+      .cast<PvpRoomState>();
 
   @override
-  Future<void> sendTraps(PvpTrapPacket packet) =>
-      _store.set('${roomPath(packet.roomCode)}/traps/${packet.id}', packet.toMap());
+  Future<void> sendTraps(PvpTrapPacket packet) => _store.set(
+    '${roomPath(packet.roomCode)}/traps/${packet.id}',
+    packet.toMap(),
+  );
 
   /// where 하나만 쓴다(복합 색인 불필요). 순서는 seq로 클라이언트에서 맞춘다.
   @override
   Stream<PvpTrapPacket> watchIncomingTraps(String code) => _store
-      .watchChanges('${roomPath(code)}/traps', whereField: 'toUid', isEqualTo: myUid, addedOnly: true)
+      .watchChanges(
+        '${roomPath(code)}/traps',
+        whereField: 'toUid',
+        isEqualTo: myUid,
+        addedOnly: true,
+      )
       .expand(
         (changes) =>
-            [for (final c in changes) PvpTrapPacket.fromMap(c.$2)].whereType<PvpTrapPacket>().toList()
+            [
+                for (final c in changes) PvpTrapPacket.fromMap(c.$2),
+              ].whereType<PvpTrapPacket>().toList()
               ..sort((a, b) => a.seq.compareTo(b.seq)),
       );
 
@@ -186,7 +239,8 @@ class FirestorePvpRoomService implements PvpRoomService {
     return _store.transaction<void>((tx) async {
       final r = PvpRoomState.fromMap(await tx.get(path));
       if (r == null) return;
-      final guestLeavesLobby = r.status == PvpRoomStatus.waiting && r.guest?.uid == myUid;
+      final guestLeavesLobby =
+          r.status == PvpRoomStatus.waiting && r.guest?.uid == myUid;
       tx.set(
         path,
         _write(

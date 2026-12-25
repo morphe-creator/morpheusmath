@@ -15,8 +15,11 @@ class ComboGrammar {
   static const tense = ComboGrammar(id: 'tense', nameKo: '시제');
   static const modal = ComboGrammar(id: 'modal', nameKo: '조동사');
   static const inf = ComboGrammar(id: 'inf', nameKo: 'to부정사');
+  static const perf = ComboGrammar(id: 'perf', nameKo: '현재완료');
+  static const adv = ComboGrammar(id: 'adv', nameKo: '시간 부사');
+  static const pass = ComboGrammar(id: 'pass', nameKo: '수동태');
 
-  static const all = <ComboGrammar>[tense, modal, inf];
+  static const all = <ComboGrammar>[tense, modal, inf, perf, adv, pass];
 
   static ComboGrammar byId(String id) => all.firstWhere(
     (g) => g.id == id,

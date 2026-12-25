@@ -1395,7 +1395,9 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
               )),
               child: const Text('문항별 정답과 풀이'),
             ),
-          if (widget.problemSet == null) ElemCountPicker(
+          if (widget.problemSet == null && _stage.maxUniqueQuestions != null)
+            Text('고유 문항 최대 개'),
+          if (widget.problemSet == null && _stage.maxUniqueQuestions == null) ElemCountPicker(
             label: '다음 회 문제 수',
             value: _count,
             onChanged: (n) {

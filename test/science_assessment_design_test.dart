@@ -185,7 +185,7 @@ void main() {
           set.length,
           mode == AssessmentMode.ox
               ? (entry.key == 'SCI1-04' ? 14 : 12)
-              : (entry.key == 'SCI1-04' && mode == AssessmentMode.practice2
+              : (entry.key == 'SCI1-04' && mode != AssessmentMode.ox
                     ? 7
                     : bank.sessionSize(mode)),
         );
@@ -223,7 +223,7 @@ void main() {
         }
       }
     }
-    expect(ids.length, 488);
+    expect(ids.length, 490);
   });
 
   test('통합과학1의 여러 문장 X는 틀린 완전한 문장에 연결된다', () async {

@@ -13,21 +13,29 @@ import 'package:morpheusmath/features/main/presentation/widgets/school_nameplate
 import 'package:morpheusmath/features/second_language/presentation/second_language_hub_screen.dart';
 import 'package:morpheusmath/features/tech_home/tech_home_classroom.dart';
 
-/// 5층 로비: 왼쪽 문은 기술·가정(게이트), 중앙 문은 고등 정보교실, 오른쪽 문은 제2외국어관(일반 학생에게도 개방, 2026-12-22).
+/// 5층 로비: 왼쪽 문은 기술·가정(일반 학생에게도 개방, 2026-12-25), 중앙 문은 고등 정보교실, 오른쪽 문은 제2외국어관(일반 학생에게도 개방, 2026-12-22).
+/// 세 문 위 이름판은 배경 그림의 빈 나무 명판 위에 중앙 「고등 정보교실」과 같은 글자 스타일([_Floor5PlaqueText])로 쓴다.
 /// 배경은 1~3층 로비처럼 BoxFit.cover로 화면을 채우고, 문·이름판은 cover 좌표로 맞춘다.
 class Floor5HubScreen extends ConsumerWidget {
   const Floor5HubScreen({
     super.key,
-    this.techHomeEnabled = const bool.fromEnvironment('TECH_HOME_READY'),
+    this.techHomeEnabled = techHomeReadyByBuild,
     this.secondLanguageEnabled = secondLanguageReadyByBuild,
   });
+
+  /// 왼쪽 문: 기술·가정 학습실.
+  /// 기본값 true — 2026-12-25부터 일반 학생에게도 열린다.
+  /// --dart-define=TECH_HOME_READY=false로 다시 닫을 수 있다.
+  static const techHomeReadyByBuild = bool.fromEnvironment(
+    'TECH_HOME_READY',
+    defaultValue: true,
+  );
 
   static const secondLanguageReadyByBuild = bool.fromEnvironment(
     'SECOND_LANGUAGE_READY',
     defaultValue: true,
   );
 
-  /// Public access is off until curriculum and device checks are complete.
   final bool techHomeEnabled;
 
   /// 오른쪽 문: 제2외국어관(일본어·한자 학습소).
@@ -143,11 +151,8 @@ class Floor5HubScreen extends ConsumerWidget {
                     ),
                   ),
                   child: const IgnorePointer(
-                    child: Center(
-                      child: FittedBox(
-                        fit: BoxFit.scaleDown,
-                        child: SchoolNameplate(label: '기술·가정', compact: true),
-                      ),
+                    child: ExcludeSemantics(
+                      child: _Floor5PlaqueText(label: '기술·가정'),
                     ),
                   ),
                 ),
@@ -199,27 +204,7 @@ class Floor5HubScreen extends ConsumerWidget {
                 rect: fromArt(_doorPlaque),
                 child: const IgnorePointer(
                   child: ExcludeSemantics(
-                    child: Center(
-                      child: FittedBox(
-                        fit: BoxFit.scaleDown,
-                        child: Text(
-                          '고등 정보교실',
-                          maxLines: 1,
-                          style: TextStyle(
-                            color: Color(0xFFFFF3C4),
-                            fontSize: 22,
-                            fontWeight: FontWeight.w900,
-                            shadows: [
-                              Shadow(
-                                color: Color(0xE12A180D),
-                                offset: Offset(0, 1),
-                                blurRadius: 3,
-                              ),
-                            ],
-                          ),
-                        ),
-                      ),
-                    ),
+                    child: _Floor5PlaqueText(label: '고등 정보교실'),
                   ),
                 ),
               ),
@@ -304,11 +289,8 @@ class _SecondLanguageDoor extends StatelessWidget {
           Positioned.fromRect(
             rect: plaque,
             child: const IgnorePointer(
-              child: Center(
-                child: FittedBox(
-                  fit: BoxFit.scaleDown,
-                  child: SchoolNameplate(label: '제2외국어관', compact: true),
-                ),
+              child: ExcludeSemantics(
+                child: _Floor5PlaqueText(label: '제2외국어관'),
               ),
             ),
           ),
@@ -342,14 +324,53 @@ class _PendingRoomPlaque extends StatelessWidget {
       enabled: false,
       label: accessibleName,
       excludeSemantics: true,
-      child: const Center(
-        child: FittedBox(
-          fit: BoxFit.scaleDown,
-          child: SchoolNameplate(label: '공사 중', compact: true, locked: true),
-        ),
-      ),
+      child: const _Floor5PlaqueText(label: '공사 중', locked: true),
     ),
   );
+}
+
+/// 문 위 이름판 글자. 중앙 「고등 정보교실」 스타일을 세 문에 똑같이 쓴다.
+/// 배경 그림에 그려진 빈 나무 명판 위에 글자만 올리고, 따로 판을 그리지 않는다.
+class _Floor5PlaqueText extends StatelessWidget {
+  const _Floor5PlaqueText({required this.label, this.locked = false});
+
+  final String label;
+  final bool locked;
+
+  @override
+  Widget build(BuildContext context) {
+    const ink = Color(0xFFFFF3C4);
+    return Center(
+      child: FittedBox(
+        fit: BoxFit.scaleDown,
+        child: Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            if (locked) ...[
+              const Icon(Icons.lock_outline, size: 18, color: ink),
+              const SizedBox(width: 6),
+            ],
+            Text(
+              label,
+              maxLines: 1,
+              style: const TextStyle(
+                color: ink,
+                fontSize: 22,
+                fontWeight: FontWeight.w900,
+                shadows: [
+                  Shadow(
+                    color: Color(0xE12A180D),
+                    offset: Offset(0, 1),
+                    blurRadius: 3,
+                  ),
+                ],
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
 }
 
 class _Floor5BackgroundFallback extends StatelessWidget {

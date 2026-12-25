@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:morpheusmath/core/constants/admin_config.dart';
+import 'package:morpheusmath/core/constants/storage_keys.dart';
 import 'package:go_router/go_router.dart';
 import 'package:morpheusmath/core/router/app_router.dart';
 import 'package:morpheusmath/core/services/settings_repository.dart';
@@ -143,6 +145,7 @@ void main() {
   });
 
   testWidgets('별관에는 3~4학년 국어를 두지 않는다', (tester) async {
+    SharedPreferences.setMockInitialValues({StorageKeys.googleUserEmail: AdminConfig.googleEmail});
     tester.view.physicalSize = const Size(800, 360);
     tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.resetPhysicalSize);
@@ -154,11 +157,13 @@ void main() {
     );
     await tester.pump();
 
-    expect(find.text('1·2학년 한글 길'), findsOneWidget);
-    // 3·4학년은 본관 3·4학년 어휘 길로 잇는 카드만 두고, 개념 단원은 두지 않는다.
-    expect(find.text('3·4학년 국어 길'), findsOneWidget);
-    // 수학 놀이 카드는 별관에서 무료로 함께 보인다.
-    expect(find.text('수학 놀이'), findsOneWidget);
+    await tester.pumpAndSettle();
+    expect(find.text('공사중이에요'), findsNothing);
+    expect(find.text('한글 길'), findsOneWidget);
+    expect(find.text('숫자 길'), findsOneWidget);
+    // 3·4학년 어휘(이야기 낱말 놀이) 카드는 별관 허브에서 제거되었다.
+    expect(find.text('이야기 낱말 놀이'), findsNothing);
+    expect(find.text('3·4학년 국어 길'), findsNothing);
     expect(find.text('3~4학년 국어'), findsNothing);
     expect(find.byKey(const Key('annex-elementary-band')), findsNothing);
   });

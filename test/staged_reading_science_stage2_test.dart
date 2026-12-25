@@ -9,13 +9,15 @@ void main() {
       'SR-science-S2-01',
       'SR-science-S2-02',
       'SR-science-S2-03',
+      'SR-science-S2-04',
     ]);
-    expect(StagedReadingCatalog.stagesFor('science'), [1, 2, 3, 4]);
+    expect(StagedReadingCatalog.stagesFor('science'), [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]);
     expect(StagedReadingCatalog.exams('science', 2), isEmpty);
     expect(units.map((u) => StagedReadingCatalog.previousOf(u)?.id), [
-      'SR-science-S1-03',
+      'SR-science-S1-04',
       'SR-science-S2-01',
       'SR-science-S2-02',
+      'SR-science-S2-03',
     ]);
     expect(units.every(usesPhilosophyPassageSpeech), isTrue);
   });
@@ -27,7 +29,7 @@ void main() {
       [0, 2, 1, 3, 0],
       [1, 0, 3, 2, 0],
     ];
-    for (var i = 0; i < units.length; i++) {
+    for (var i = 0; i < answers.length; i++) {
       final unit = units[i];
       expect(unit.questions.map((q) => q.answerIndex), answers[i]);
       for (final q in unit.questions) {

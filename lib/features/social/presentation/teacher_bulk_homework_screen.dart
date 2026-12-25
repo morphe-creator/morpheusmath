@@ -9,6 +9,7 @@ import 'package:morpheusmath/features/social/domain/homework_models.dart';
 import 'package:morpheusmath/features/social/domain/homework_send_cost.dart';
 import 'package:morpheusmath/features/social/domain/social_models.dart';
 import 'package:morpheusmath/features/social/presentation/homework_grade_match.dart';
+import 'package:morpheusmath/features/social/presentation/high_homework_version_notice.dart';
 import 'package:morpheusmath/features/social/presentation/homework_stage_tree_picker.dart';
 import 'package:morpheusmath/features/social/presentation/math_homework_catalog.dart';
 
@@ -73,7 +74,7 @@ class _TeacherBulkHomeworkScreenState
 
   HomeworkSubject _subject = HomeworkSubject.math;
   List<HomeworkTreeNode> _subjectRoots = const [];
-  List<HomeworkTreeNode> _mathGradeRoots = const [];
+  Map<MathHomeworkMode, List<HomeworkTreeNode>> _mathRoots = const {};
   bool _loadingTree = false;
   int _treeVersion = 0;
 
@@ -123,13 +124,15 @@ class _TeacherBulkHomeworkScreenState
     });
     try {
       final roots = await HomeworkCurriculumTrees.forSubject(subject);
-      final gradeRoots = subject == HomeworkSubject.math
-          ? MathHomeworkCatalog.byGrade()
-          : const <HomeworkTreeNode>[];
+      final mathRoots = <MathHomeworkMode, List<HomeworkTreeNode>>{
+        if (subject == HomeworkSubject.math)
+          for (final mode in MathHomeworkMode.values)
+            mode: MathHomeworkCatalog.rootsFor(mode),
+      };
       if (!mounted || version != _treeVersion) return;
       setState(() {
         _subjectRoots = roots;
-        _mathGradeRoots = gradeRoots;
+        _mathRoots = mathRoots;
         _loadingTree = false;
       });
     } catch (_) {
@@ -242,16 +245,20 @@ class _TeacherBulkHomeworkScreenState
 
   // ───────────────────────── 숙제 고르기 ─────────────────────────
 
-  ({List<HomeworkTreeNode> roots, bool matched}) _rootsFor(SchoolGrade? grade) {
+  ({List<HomeworkTreeNode> roots, bool matched}) _rootsFor(
+    SchoolGrade? grade,
+    MathHomeworkMode mode,
+  ) {
     final base = _subject == HomeworkSubject.math
-        ? (grade == null ? _subjectRoots : _mathGradeRoots)
+        ? (_mathRoots[mode] ?? const <HomeworkTreeNode>[])
         : _subjectRoots;
-    if (grade == null) return (roots: base, matched: false);
     return HomeworkGradeMatch.rootsFor(
       subject: _subject,
       grade: grade,
-      subjectRoots: _subjectRoots,
-      mathGradeRoots: _mathGradeRoots,
+      subjectRoots: base,
+      mathMode: mode,
+      mathGradeRoots: _mathRoots[MathHomeworkMode.byGrade],
+      mathModeRoots: base,
     );
   }
 
@@ -261,12 +268,19 @@ class _TeacherBulkHomeworkScreenState
     required bool gradeGroup,
   }) async {
     // 한 학년만 골랐으면 「모두 같은 숙제」도 그 학년 단원으로 좁힌다.
-    final tree = _rootsFor(grade);
-    final titles = HomeworkCurriculumTrees.leafTitles(tree.roots);
+    var mode = MathHomeworkMode.byCenter;
     final current = gradeGroup
         ? (_stagesByGrade[grade] ?? const <StagePick>[])
         : _commonStages;
     var ids = {for (final s in current) s.stageId};
+    final titles = {
+      if (_subject == HomeworkSubject.math)
+        for (final roots in _mathRoots.values)
+          ...HomeworkCurriculumTrees.leafTitles(roots)
+      else
+        ...HomeworkCurriculumTrees.leafTitles(_subjectRoots),
+      for (final s in current) s.stageId: s.titleKo,
+    };
     final picked = await showDialog<Set<String>>(
       context: context,
       builder: (ctx) {
@@ -274,69 +288,93 @@ class _TeacherBulkHomeworkScreenState
         return _themed(
           ctx,
           StatefulBuilder(
-            builder: (ctx, setLocal) => Dialog(
-              backgroundColor: _paper,
-              insetPadding: const EdgeInsets.all(16),
-              child: SizedBox(
-                width: size.width * 0.86,
-                height: size.height * 0.86,
-                child: Padding(
-                  padding: const EdgeInsets.all(14),
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.stretch,
-                    children: [
-                      Text(
-                        '$label · ${_subject.labelKo} 단원 고르기',
-                        style: const TextStyle(
-                          fontWeight: FontWeight.w800,
-                          fontSize: 16,
-                          color: _ink,
+            builder: (ctx, setLocal) {
+              final tree = _rootsFor(grade, mode);
+              return Dialog(
+                backgroundColor: _paper,
+                insetPadding: const EdgeInsets.all(16),
+                child: SizedBox(
+                  width: size.width * 0.86,
+                  height: size.height * 0.86,
+                  child: Padding(
+                    padding: const EdgeInsets.all(14),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      children: [
+                        Text(
+                          '$label · ${_subject.labelKo} 단원 고르기',
+                          style: const TextStyle(
+                            fontWeight: FontWeight.w800,
+                            fontSize: 16,
+                            color: _ink,
+                          ),
                         ),
-                      ),
-                      Text(
-                        tree.matched
-                            ? '$label에 맞는 단원만 보여 줘요.'
-                            : '단원을 눌러 들어가 세부 진도를 체크해 주세요.',
-                        style: const TextStyle(color: _muted, fontSize: 12),
-                      ),
-                      const SizedBox(height: 8),
-                      Expanded(
-                        child: HomeworkStageTreePicker(
-                          roots: tree.roots,
-                          selectedIds: ids,
-                          onChanged: (next) => setLocal(() => ids = next),
-                          rootLabel: tree.matched ? '$label 단원' : '단원 목록',
-                          showUnitSelectAll: true,
+                        Text(
+                          tree.matched
+                              ? '$label에 맞는 단원만 보여 줘요.'
+                              : '단원을 눌러 들어가 세부 진도를 체크해 주세요.',
+                          style: const TextStyle(color: _muted, fontSize: 12),
                         ),
-                      ),
-                      const SizedBox(height: 8),
-                      Row(
-                        children: [
-                          Text(
-                            '${ids.length}개 선택',
-                            style: const TextStyle(
-                              color: _accent,
-                              fontWeight: FontWeight.w700,
+                        if (_subject == HomeworkSubject.math)
+                          Wrap(
+                            spacing: 6,
+                            children: [
+                              for (final option in const [
+                                MathHomeworkMode.byCenter,
+                                MathHomeworkMode.byGrade,
+                                MathHomeworkMode.byConcept,
+                              ])
+                                ChoiceChip(
+                                  key: ValueKey(
+                                    'bulk-math-mode-${option.name}',
+                                  ),
+                                  label: Text(option.labelKo),
+                                  selected: option == mode,
+                                  onSelected: (_) =>
+                                      setLocal(() => mode = option),
+                                ),
+                            ],
+                          ),
+                        const SizedBox(height: 8),
+                        Expanded(
+                          child: HomeworkStageTreePicker(
+                            key: ValueKey(mode),
+                            roots: tree.roots,
+                            selectedIds: ids,
+                            onChanged: (next) => setLocal(() => ids = next),
+                            rootLabel: tree.matched ? '$label 단원' : '단원 목록',
+                            showUnitSelectAll: true,
+                          ),
+                        ),
+                        const SizedBox(height: 8),
+                        Row(
+                          children: [
+                            Text(
+                              '${ids.length}개 선택',
+                              style: const TextStyle(
+                                color: _accent,
+                                fontWeight: FontWeight.w700,
+                              ),
                             ),
-                          ),
-                          const Spacer(),
-                          TextButton(
-                            onPressed: () => Navigator.of(ctx).pop(),
-                            child: const Text('취소'),
-                          ),
-                          const SizedBox(width: 6),
-                          FilledButton(
-                            key: const Key('bulk-stage-done'),
-                            onPressed: () => Navigator.of(ctx).pop(ids),
-                            child: const Text('이 단원으로'),
-                          ),
-                        ],
-                      ),
-                    ],
+                            const Spacer(),
+                            TextButton(
+                              onPressed: () => Navigator.of(ctx).pop(),
+                              child: const Text('취소'),
+                            ),
+                            const SizedBox(width: 6),
+                            FilledButton(
+                              key: const Key('bulk-stage-done'),
+                              onPressed: () => Navigator.of(ctx).pop(ids),
+                              child: const Text('이 단원으로'),
+                            ),
+                          ],
+                        ),
+                      ],
+                    ),
                   ),
                 ),
-              ),
-            ),
+              );
+            },
           ),
         );
       },
@@ -427,6 +465,13 @@ class _TeacherBulkHomeworkScreenState
       ),
     );
     if (ok != true || !mounted) return;
+    final compatible = await confirmHighHomeworkRecipientVersion(
+      context,
+      stageIds: plan.groups.expand(
+        (group) => group.stages.map((stage) => stage.stageId),
+      ),
+    );
+    if (!compatible || !mounted) return;
     setState(() {
       _busy = true;
       _error = null;
@@ -913,7 +958,7 @@ class _TeacherBulkHomeworkScreenState
   Widget _groupTile(BulkHomeworkGroup g) {
     final gradeGroup = _useGradePlan;
     final keyName = gradeGroup ? (g.grade?.wire ?? 'none') : 'all';
-    final matched = _rootsFor(g.grade).matched;
+    final matched = _rootsFor(g.grade, MathHomeworkMode.byCenter).matched;
     final stages = g.stages;
     final preview = stages.isEmpty
         ? '아직 고르지 않았어요'

@@ -1,0 +1,29 @@
+M1-PRIME-L3-GCD-INTERVAL-01-S01
+6 이상 16 이하의 자연수 x 중 4과 x의 최대공약수가 2인 x는 몇 개인가?
+
+M1-PRIME-L3-GCD-INTERVAL-01-S02
+12 이상 30 이하의 자연수 x 중 9과 x의 최대공약수가 3인 x는 몇 개인가?
+
+M1-PRIME-L3-GCD-INTERVAL-01-S03
+8 이상 32 이하의 자연수 x 중 20과 x의 최대공약수가 4인 x는 몇 개인가?
+
+M1-PRIME-L3-GCD-INTERVAL-01-S04
+30 이상 65 이하의 자연수 x 중 35과 x의 최대공약수가 5인 x는 몇 개인가?
+
+M1-PRIME-L3-GCD-INTERVAL-01-S05
+30 이상 78 이하의 자연수 x 중 12과 x의 최대공약수가 6인 x는 몇 개인가?
+
+M1-PRIME-L3-GCD-INTERVAL-01-S06
+14 이상 77 이하의 자연수 x 중 21과 x의 최대공약수가 7인 x는 몇 개인가?
+
+M1-PRIME-L3-GCD-INTERVAL-01-S07
+56 이상 136 이하의 자연수 x 중 40과 x의 최대공약수가 8인 x는 몇 개인가?
+
+M1-PRIME-L3-GCD-INTERVAL-01-S08
+27 이상 126 이하의 자연수 x 중 63과 x의 최대공약수가 9인 x는 몇 개인가?
+
+M1-PRIME-L3-GCD-INTERVAL-01-S09
+80 이상 190 이하의 자연수 x 중 20과 x의 최대공약수가 10인 x는 몇 개인가?
+
+M1-PRIME-L3-GCD-INTERVAL-01-S10
+48 이상 192 이하의 자연수 x 중 36과 x의 최대공약수가 12인 x는 몇 개인가?

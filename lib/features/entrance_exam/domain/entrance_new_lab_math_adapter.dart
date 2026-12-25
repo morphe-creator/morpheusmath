@@ -2,7 +2,7 @@
 ///
 /// - 초1~초6(1~6) · 중1~중3(7~9) 중 새 학습소에 대단원이 있는 학년(+학기)은
 ///   진단 · 승급 문항을 새 학습소 연습 단계 생성기([ElemStage.gen])에서 뽑는다.
-/// - 고1~고3 · 아직 비어 있는 학기는 [entranceUsesNewLab]가 false라 기존 `math_training` 경로를 그대로 쓴다.
+/// - 고1 공통수학, 고2 대수·미적분Ⅰ, 고3 선택 과목은 해당 학습소 범위에만 출제한다.
 /// - 문항 그림([ElemFigure])은 JSON으로 저장하지 않는다. 대신 단계 id · 씨앗 · 번호를 저장해
 ///   이어 풀 때 같은 문항을 다시 만들고, 글 · 답이 같은지 확인한다(다르면 새 시험지로 바꾼다).
 /// - 통지표 단원 ID는 `elab:<학년>:<대단원 id>` (예: `elab:7:m1-prime`). 학생 화면에는 대단원 제목만 보인다.
@@ -14,6 +14,7 @@ import 'package:morpheusmath/features/entrance_exam/domain/entrance_math_selecti
 import 'package:morpheusmath/features/math_diagnostic/domain/learner_grade_preference.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/elem_courses.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_course.dart';
+import 'package:morpheusmath/features/math_training/elementary/domain/elem_high_subject.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_fraction_policy.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_paren_problem.dart';
 
@@ -23,42 +24,89 @@ const String kEntranceNewLabPrefix = 'elab:';
 /// 새 학습소 문항의 [EntranceMathSessionItem.tabName] 표지.
 const String kEntranceNewLabTabName = 'elemLab';
 
-/// 입학시험 학년 → 새 학습소 학년 번호(초1~6 = 1~6, 중1~3 = 7~9). 고등 · 학년 없음은 null.
+/// 입학시험 학년 → 새 학습소 학년 번호(초1~고3 = 1~12).
 int? entranceNewLabGradeOf(LearnerGradeChoice grade) => switch (grade) {
-      LearnerGradeChoice.e1 => 1,
-      LearnerGradeChoice.e2 => 2,
-      LearnerGradeChoice.e3 => 3,
-      LearnerGradeChoice.e4 => 4,
-      LearnerGradeChoice.e5 => 5,
-      LearnerGradeChoice.e6 => 6,
-      LearnerGradeChoice.m1 => 7,
-      LearnerGradeChoice.m2 => 8,
-      LearnerGradeChoice.m3 => 9,
-      _ => null,
-    };
+  LearnerGradeChoice.e1 => 1,
+  LearnerGradeChoice.e2 => 2,
+  LearnerGradeChoice.e3 => 3,
+  LearnerGradeChoice.e4 => 4,
+  LearnerGradeChoice.e5 => 5,
+  LearnerGradeChoice.e6 => 6,
+  LearnerGradeChoice.m1 => 7,
+  LearnerGradeChoice.m2 => 8,
+  LearnerGradeChoice.m3 => 9,
+  LearnerGradeChoice.h1 => 10,
+  LearnerGradeChoice.h2 => 11,
+  LearnerGradeChoice.h3 => 12,
+  _ => null,
+};
 
-/// 그 학년(+학기)에서 출제할 새 학습소 대단원. 없으면 빈 목록(→ 기존 경로).
+List<ElemHighSubject> entranceHighMathSubjectsFor(LearnerGradeChoice grade) => [
+  for (final subject in ElemHighSubject.values)
+    if (subject.grade == entranceNewLabGradeOf(grade)) subject,
+];
+
+/// 통지표의 최신 단원 ID에서 과목을 복원한다. 기존 기록의 ID는 수정하지 않는다.
+ElemHighSubject? entranceHighMathSubjectOfLevel(String levelId) {
+  final lab = parseEntranceNewLabLevelId(levelId);
+  if (lab == null) return null;
+  for (final subject in ElemHighSubject.values) {
+    if (subject.grade == lab.grade && subject.unitIds.contains(lab.unit.id)) {
+      return subject;
+    }
+  }
+  return null;
+}
+
+String? entranceHighMathScopeLabelOfLevel(String levelId) {
+  final lab = parseEntranceNewLabLevelId(levelId);
+  if (lab == null) return null;
+  return entranceHighMathSubjectOfLevel(levelId)?.label ??
+      switch (lab.grade) {
+        10 => '공통수학',
+        11 when lab.unit.term == 1 => '대수',
+        _ => null,
+      };
+}
+
+/// 그 학년(+학기)에서 출제할 새 학습소 대단원. 고3은 선택 과목이 있어야 한다.
 /// 학기가 없으면(초등 진단 · 학기 없는 단계) 학년 전체 대단원을 쓴다.
 List<ElemUnit> entranceNewLabUnitsFor({
   required LearnerGradeChoice grade,
   int? semester,
+  ElemHighSubject? subject,
 }) {
   final g = entranceNewLabGradeOf(grade);
-  if (g == null) return const [];
+  if (g == null || (subject != null && subject.grade != g)) return const [];
+  final scopedSubject = subject;
+  final term = semester ?? (g == 11 ? 1 : null);
+  if (g == 12 && scopedSubject == null) return const [];
   final course = ElemCourses.forGrade(g);
   if (course == null) return const [];
-  final units = semester == 1 || semester == 2
-      ? course.unitsForTerm(semester!)
+  final units = scopedSubject == null && (term == 1 || term == 2)
+      ? course.unitsForTerm(term!)
       : course.units;
   return [
     for (final u in units)
-      if (u.grade == g && _unitHasUsableStages(u)) u,
+      if (u.grade == g &&
+          !u.id.startsWith('h3-ai-') &&
+          u.id != 'h1-matrix' &&
+          (scopedSubject == null || scopedSubject.unitIds.contains(u.id)) &&
+          _unitHasUsableStages(u))
+        u,
   ];
 }
 
 /// 이 학년(+학기)을 새 학습소로 출제하는지.
-bool entranceUsesNewLab({required LearnerGradeChoice grade, int? semester}) =>
-    entranceNewLabUnitsFor(grade: grade, semester: semester).isNotEmpty;
+bool entranceUsesNewLab({
+  required LearnerGradeChoice grade,
+  int? semester,
+  ElemHighSubject? subject,
+}) => entranceNewLabUnitsFor(
+  grade: grade,
+  semester: semester,
+  subject: subject,
+).isNotEmpty;
 
 bool _unitHasUsableStages(ElemUnit u) =>
     u.trees.any((t) => _diagnosticStages(t).isNotEmpty);
@@ -133,6 +181,19 @@ bool entranceNewLabProblemUsable(ElemProblem p) {
     return false;
   }
   return true;
+}
+
+/// 고등 문제에서는 긴 분수 칸이나 숫자판에 없는 기호가 필요한 답을 걸러낸다.
+bool _fitsHighDiagnosticPad(ElemProblem p) {
+  if (p.isChoice) return true;
+  final compact = p.answer
+      .trim()
+      .replaceAll('−', '-')
+      .replaceAll(RegExp(r'[ {}]'), '');
+  if (compact.contains('/')) {
+    return p.isFraction && RegExp(r'^-?\d{1,3}/\d{1,3}$').hasMatch(compact);
+  }
+  return compact.length <= p.inputLimit;
 }
 
 /// 단계 위치(대단원 · 소단원 · 단계).
@@ -225,7 +286,10 @@ ElemProblem? entranceNewLabProblemOf(EntranceMathSessionItem item) {
     return null;
   }
   final ref = entranceNewLabStageRef(grade, stageId);
-  if (ref == null) return null;
+  if (ref == null ||
+      entranceNewLabLevelId(grade, ref.unit.id) != item.levelId) {
+    return null;
+  }
   final p = _build(ref, seed, index);
   if (p == null || !entranceNewLabProblemUsable(p)) return null;
   if (normalizeEntranceMathTerminology(p.prompt) != item.question ||
@@ -243,7 +307,11 @@ bool gradeEntranceNewLabAnswer({
 }) {
   if (input.trim().isEmpty) return false;
   if (problem.isUnsure(input)) return false;
-  return ElemFractionPolicy.accepts(grade: grade, problem: problem, input: input);
+  return ElemFractionPolicy.accepts(
+    grade: grade,
+    problem: problem,
+    input: input,
+  );
 }
 
 /// 학년(+학기)의 새 학습소 대단원에서 고르게 [questionCount]문항(10~20)을 뽑는다.
@@ -254,10 +322,15 @@ List<EntranceMathSessionItem> selectEntranceNewLabItems({
   required int questionCount,
   required Random random,
   bool applied = false,
+  ElemHighSubject? subject,
 }) {
   final g = entranceNewLabGradeOf(grade);
   if (g == null) return const [];
-  final units = entranceNewLabUnitsFor(grade: grade, semester: semester);
+  final units = entranceNewLabUnitsFor(
+    grade: grade,
+    semester: semester,
+    subject: subject,
+  );
   if (units.isEmpty) return const [];
   final cap = capEntranceMathQuestionCount(questionCount);
 
@@ -279,15 +352,29 @@ List<EntranceMathSessionItem> selectEntranceNewLabItems({
   final seenKeys = <String>{};
   final out = <EntranceMathSessionItem>[];
 
-  EntranceMathSessionItem? makeFrom(ElemUnit u, ElemTree tree, List<ElemStage> stages) {
+  EntranceMathSessionItem? makeFrom(
+    ElemUnit u,
+    ElemTree tree,
+    List<ElemStage> stages,
+  ) {
     if (stages.isEmpty) return null;
     for (var attempt = 0; attempt < 30; attempt++) {
       final stage = stages[random.nextInt(stages.length)];
       final seed = random.nextInt(0x7fffffff);
       final index = random.nextInt(10);
-      final ref = EntranceNewLabStageRef(grade: g, unit: u, tree: tree, stage: stage);
+      final ref = EntranceNewLabStageRef(
+        grade: g,
+        unit: u,
+        tree: tree,
+        stage: stage,
+      );
       final p = _build(ref, seed, index);
       if (p == null || !entranceNewLabProblemUsable(p)) continue;
+      if (g >= 10 &&
+          (!_fitsHighDiagnosticPad(p) ||
+              p.prompt.contains('역함수') ||
+              p.explanation.contains('역함수')))
+        continue;
       if (!seenKeys.add(p.key)) continue;
       return EntranceMathSessionItem(
         levelId: entranceNewLabLevelId(g, u.id),

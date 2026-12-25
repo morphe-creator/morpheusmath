@@ -65,6 +65,14 @@ class StagedReadingStairsScreen extends ConsumerWidget {
       title: title,
       onBack: track == null
           ? null
+          : track == StagedReadingTrack.high
+          ? () {
+              if (context.canPop()) {
+                context.pop();
+              } else {
+                context.go(AppRoutes.nonfictionTraining);
+              }
+            }
           : () => context.go(AppRoutes.classroomKorean),
       body: ListView(
         key: ValueKey('staged-reading-stairs-$fieldId'),
@@ -73,15 +81,19 @@ class StagedReadingStairsScreen extends ConsumerWidget {
           if (field != null) Align(alignment: Alignment.centerLeft, child: StudyWrongNoteButton(
             subject: 'staged-reading.$fieldId', title: field.labelKo, accent: SocialStudyChrome.seal,
           )),
-          if (track != StagedReadingTrack.middle)
-            Align(
-              alignment: Alignment.centerLeft,
-              child: TextButton.icon(
-                onPressed: () => context.push(StagedReadingRoutes.root),
-                icon: const Icon(Icons.category_outlined),
-                label: const Text('다른 분야 고르기'),
+          Align(
+            alignment: Alignment.centerLeft,
+            child: TextButton.icon(
+              key: const ValueKey('staged-reading-change-field'),
+              onPressed: () => context.push(
+                track == StagedReadingTrack.high
+                    ? StagedReadingRoutes.rootOf(track: StagedReadingTrack.high)
+                    : StagedReadingRoutes.root,
               ),
+              icon: const Icon(Icons.category_outlined),
+              label: const Text('다른 분야 고르기'),
             ),
+          ),
           if (field == StagedReadingField.philosophy && daily.offersDiagnostic) ...[
             StagedReadingNextDiagnosticCard(
               message: daily.studentMessage,
@@ -150,7 +162,7 @@ class StagedReadingStairsScreen extends ConsumerWidget {
         ],
       ),
     );
-    if (track == null) return scaffold;
+    if (track == null || track == StagedReadingTrack.high) return scaffold;
     return PopScope(
       canPop: false,
       onPopInvokedWithResult: (didPop, _) {
