@@ -35,16 +35,16 @@ class CosmicDialogShell extends StatelessWidget {
   static final ButtonStyle cancelButtonStyle = TextButton.styleFrom(
     foregroundColor: Colors.white60,
     padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
-    minimumSize: const Size(0, 36),
-    tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+    minimumSize: const Size(0, 48),
+    tapTargetSize: MaterialTapTargetSize.padded,
   );
 
   static ButtonStyle primaryButtonStyle(Color accent) => FilledButton.styleFrom(
         backgroundColor: accent,
         foregroundColor: Colors.black87,
         padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
-        minimumSize: const Size(0, 36),
-        tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+        minimumSize: const Size(0, 48),
+        tapTargetSize: MaterialTapTargetSize.padded,
       );
 
   static const TextStyle bodyStyle = TextStyle(
@@ -58,7 +58,7 @@ class CosmicDialogShell extends StatelessWidget {
     final media = MediaQuery.of(context);
     final screenCap = media.size.height * 0.86;
     final dialogMaxH =
-        (maxHeight ?? screenCap).clamp(120.0, screenCap).toDouble();
+        math.min(maxHeight ?? screenCap, screenCap);
     final hasActions = actions != null && actions!.isNotEmpty;
     final headerActions = actionsInHeader && hasActions;
     final footerActions = !actionsInHeader && hasActions;
@@ -97,65 +97,66 @@ class CosmicDialogShell extends StatelessWidget {
               ),
             ],
           ),
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
-              // ── 제목 (+ 옵션: 우측 액션) ──
-              Row(
-                children: [
+          child: LayoutBuilder(builder: (context, constraints) {
+            final actionWrap = Wrap(
+              alignment: WrapAlignment.end,
+              spacing: 8,
+              runSpacing: 6,
+              children: actions ?? const [],
+            );
+            final heading = Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
                   Icon(Icons.auto_awesome, color: accentColor, size: 20),
                   const SizedBox(width: 8),
-                  Expanded(
-                    child: Text(
-                      title,
-                      style: TextStyle(
-                        color: accentColor,
-                        fontSize: 18,
-                        fontWeight: FontWeight.bold,
-                      ),
-                      maxLines: 1,
-                      overflow: TextOverflow.ellipsis,
-                    ),
+                  Expanded(child: Text(
+                    title,
+                    style: TextStyle(color: accentColor, fontSize: 18, fontWeight: FontWeight.bold),
+                  )),
+                  if (showCloseButton) IconButton(
+                    onPressed: () => Navigator.of(context).pop(),
+                    icon: const Icon(Icons.close_rounded),
+                    color: Colors.white60,
+                    constraints: const BoxConstraints(minWidth: 48, minHeight: 48),
+                    tooltip: MaterialLocalizations.of(context).closeButtonLabel,
                   ),
-                  if (headerActions) ...[
-                    const SizedBox(width: 8),
-                    ...actions!,
-                  ],
-                  if (showCloseButton)
-                    IconButton(
-                      onPressed: () => Navigator.of(context).pop(),
-                      icon: const Icon(Icons.close_rounded),
-                      color: Colors.white60,
-                      visualDensity: VisualDensity.compact,
-                      tooltip:
-                          MaterialLocalizations.of(context).closeButtonLabel,
-                    ),
-                ],
-              ),
-              const SizedBox(height: 10),
-              Flexible(
-                child: SingleChildScrollView(
-                  physics: const BouncingScrollPhysics(
-                    parent: AlwaysScrollableScrollPhysics(),
-                  ),
-                  padding: EdgeInsets.only(
-                    bottom: math.min(media.viewInsets.bottom, 12.0),
-                  ),
-                  child: child,
-                ),
-              ),
-              if (footerActions) ...[
-                const SizedBox(height: 8),
-                const Divider(height: 1, color: Colors.white12),
-                const SizedBox(height: 8),
-                Row(
-                  mainAxisAlignment: MainAxisAlignment.end,
-                  children: actions!,
-                ),
+                ]),
+                if (headerActions) ...[const SizedBox(height: 8), actionWrap],
+                const SizedBox(height: 10),
               ],
-            ],
-          ),
+            );
+            final footer = footerActions ? Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [const SizedBox(height: 8), const Divider(height: 1, color: Colors.white12), const SizedBox(height: 8), actionWrap],
+            ) : const SizedBox.shrink();
+            // A shallow landscape/keyboard viewport or enlarged text may have
+            // more heading/action height than the viewport. In that case scroll
+            // the entire dialog so every control remains reachable.
+            final scale = media.textScaler.scale(14) / 14;
+            if (constraints.maxHeight < 330 || constraints.maxWidth < 280 || scale > 1.3) {
+              return SingleChildScrollView(child: Column(
+                mainAxisSize: MainAxisSize.min,
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [heading, child, footer],
+              ));
+            }
+            return Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                heading,
+                Flexible(child: SingleChildScrollView(
+                  physics: const BouncingScrollPhysics(parent: AlwaysScrollableScrollPhysics()),
+                  padding: EdgeInsets.only(bottom: math.min(media.viewInsets.bottom, 12.0)),
+                  child: child,
+                )),
+                footer,
+              ],
+            );
+          }),
         ),
       ),
     );

@@ -17,6 +17,7 @@ import 'package:morpheusmath/core/widgets/study_template/study_template.dart';
 import 'package:morpheusmath/features/science/elementary/domain/elem_science_models.dart';
 import 'package:morpheusmath/features/science/elementary/domain/elem_science_session.dart';
 import 'package:morpheusmath/features/science/elementary/presentation/elem_science_art.dart';
+import 'package:morpheusmath/features/science/elementary/presentation/elem_science_webp_slot.dart';
 import 'package:morpheusmath/features/science/elementary/presentation/elem_science_chrome.dart';
 import 'package:morpheusmath/features/science/elementary/presentation/elem_science_speech.dart';
 
@@ -93,7 +94,7 @@ class _ElemSciencePracticeScreenState extends ConsumerState<ElemSciencePracticeS
     final subject = widget.wrongNoteSubject!;
     final unit = widget.unit;
     try {
-      final material = p.art == null ? null : await studyWrongMaterial(_wrongFigure);
+      final material = p.art == null && !_hasReviewedWebp(p) ? null : await studyWrongMaterial(_wrongFigure);
       final store = await StudyWrongNoteStore.open();
       await store.wrong(subject, {
         'id': '${unit.id}|${p.id}', 'unit': unit.title,
@@ -249,7 +250,9 @@ class _ElemSciencePracticeScreenState extends ConsumerState<ElemSciencePracticeS
   Widget _question() {
     final p = _p;
     final ok = _picked == p.answer;
-    final art = p.art != null
+    final art = _hasReviewedWebp(p)
+        ? _reviewedProblemArt(p)
+        : p.art != null
         ? RepaintBoundary(key: _wrongFigure, child: ElemSciArtView(key: ValueKey('art-${p.id}'), art: p.art!, mark: _answered ? p.mark : null))
         : _itemCard(p);
     return Stack(
@@ -353,6 +356,45 @@ class _ElemSciencePracticeScreenState extends ConsumerState<ElemSciencePracticeS
           ),
         ],
       ],
+    );
+  }
+
+  // Only an exact reviewed problem slot may replace a scene. Keep items with
+  // classification labels on their existing path until their labels are verified.
+  bool _hasReviewedWebp(ElemScienceProblem p) =>
+      p.item == null && elemSciWebpFor(p.id) != null;
+
+  Widget _reviewedProblemArt(ElemScienceProblem p) {
+    final mark = _answered ? p.mark : null;
+    final fallback = p.art != null
+        ? ElemSciArtView(art: p.art!)
+        : _itemCard(p);
+    return RepaintBoundary(
+      key: _wrongFigure,
+      child: ElemSciWebpOr(
+        key: ValueKey('art-${p.id}'),
+        slotId: p.id,
+        fit: BoxFit.contain,
+        blurBackground: false,
+        fallback: fallback,
+        overlay: mark == null ? null : Align(
+          alignment: Alignment.topLeft,
+          child: Padding(
+            padding: const EdgeInsets.all(10),
+            child: Container(
+              key: const ValueKey('elem-sci-art-mark'),
+              padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
+              decoration: BoxDecoration(
+                color: const Color(0xFFFFF59D),
+                borderRadius: BorderRadius.circular(14),
+                border: Border.all(color: const Color(0xFFF9A825), width: 2),
+              ),
+              child: Text('💡 $mark', style: const TextStyle(
+                color: Color(0xFF4E342E), fontWeight: FontWeight.w900, fontSize: 16)),
+            ),
+          ),
+        ),
+      ),
     );
   }
 

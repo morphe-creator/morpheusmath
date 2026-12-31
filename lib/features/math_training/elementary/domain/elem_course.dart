@@ -446,7 +446,7 @@ class ElemStage {
     while (out.length < n && tries < n * 200 && stall < 400) {
       tries++;
       // 실수 보기는 오름차순(연속 정수 보기는 좌우로 밀어 정답 번호를 고르게) — elem_choice_order.dart
-      final p = elemOrderChoices(gen(random, (out.length + shift) % 10));
+      final p = elemOrderChoices(gen(random, (out.length + shift) % 10), choiceSeed: nextHardDbChoiceSeed());
       if (!dedup.tryAdd(p)) {
         misses++;
         stall++;
@@ -468,7 +468,7 @@ class ElemStage {
       var t = 0;
       while (out.length < n && t < n * 40) {
         t++;
-        final p = elemOrderChoices(gen(random, (out.length + shift + t) % 10));
+        final p = elemOrderChoices(gen(random, (out.length + shift + t) % 10), choiceSeed: nextHardDbChoiceSeed());
         if (dedup.tryAdd(p, maxShown: maxShown)) out.add(p);
       }
       // 한 칸도 못 늘렸으면 생성기가 완전히 같은 문항만 내는 것이라 더 올려도 소용없다.

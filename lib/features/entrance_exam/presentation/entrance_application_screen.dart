@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'package:morpheusmath/core/constants/storage_keys.dart';
+import 'package:morpheusmath/core/services/family_access_policy.dart';
 import 'package:morpheusmath/core/services/settings_repository.dart';
 import 'package:morpheusmath/features/entrance_exam/presentation/entrance_subject_select_screen.dart';
 import 'package:morpheusmath/features/entrance_exam/presentation/horong_owl_badge.dart';
@@ -89,6 +90,7 @@ class _EntranceApplicationScreenState
     final prefs = ref.read(sharedPreferencesProvider);
     final custom = prefs.getString(StorageKeys.customDisplayName)?.trim() ?? '';
     if (custom.isNotEmpty) return custom;
+    if (!FamilyAccessPolicy.onlineAllowed) return '';
     final google =
         prefs.getString(StorageKeys.googleUserDisplayName)?.trim() ?? '';
     return google;

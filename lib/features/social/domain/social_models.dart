@@ -1,3 +1,4 @@
+import 'package:morpheusmath/core/services/display_name_helper.dart';
 import 'package:morpheusmath/features/entrance_exam/domain/entrance_teacher_summary.dart';
 /// 과목별 진도 요약 (수학 · 영단어 · 영문법).
 class SubjectProgress {
@@ -259,13 +260,13 @@ class CloudUserProfile {
   final ProgressSummary progress;
 
   factory CloudUserProfile.fromMap(String uid, Map<String, dynamic> map) {
+    // 친구·선생님·보호자 화면에는 닉네임만 보인다. 예전 문서에 남아 있는
+    // 이메일·구글 이름·사진 주소는 읽어도 쓰지 않는다.
     return CloudUserProfile(
       uid: uid,
-      email: (map['email'] ?? '').toString(),
-      displayName:
-          (map['nickname'] ?? map['displayName'] ?? map['email'] ?? '사용자')
-              .toString(),
-      photoUrl: map['photoUrl']?.toString(),
+      email: '',
+      displayName: publicNameFromProfile(map),
+      photoUrl: null,
       inviteCode: (map['inviteCode'] ?? '').toString(),
       progress: ProgressSummary.fromMap(
         map['progress'] is Map

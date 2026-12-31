@@ -249,7 +249,7 @@ void main() {
     await _drawDownStroke(tester);
 
     expect(controller.offset, 0, reason: '캔버스 드래그가 바깥 스크롤로 새면 안 된다');
-    expect(find.textContaining('총 1획 완료'), findsOneWidget);
+    expect(find.textContaining('따라쓰기 완료!'), findsOneWidget);
     expect(active, [true, false]);
 
     // 안내 줄이 글씨판 위로 올라가 화면 가운데가 글씨판 안이 되었으므로, 글씨판 아래 바깥에서 끈다.
@@ -365,7 +365,11 @@ void main() {
 
     // 2단계: 그림자 없이 필기 인식 2회 (자동 전환 + 핵심 표시에서 글자 숨김)
     expect(find.textContaining('그림자 없이 필기 인식 (1 / 2)'), findsOneWidget);
-    expect(find.text('?  ·  아 [a]'), findsOneWidget);
+    // 띠 아래 중간 행(발음 표기·총 N획·느리게)은 제거되었고, 듣기는 진한 띠 오른쪽에 있다.
+    expect(find.text('?  ·  아 [a]'), findsNothing);
+    expect(find.textContaining('총 3획'), findsNothing);
+    expect(find.text('느리게'), findsNothing);
+    expect(find.byKey(const ValueKey('second-lang-banner-listen')), findsOneWidget);
 
     await _drawDownStroke(tester);
     await tester.tap(find.byKey(const ValueKey('second-lang-ink-check')));

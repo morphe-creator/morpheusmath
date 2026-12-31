@@ -5,6 +5,7 @@ import 'spec.dart';
 import 'screens.dart';
 import 'math_nodes.dart';
 import 'prereq_screen.dart';
+import 'package:morpheusmath/core/learning_nudge/mid_exit_support_dialog.dart';
 
 /// 템플릿 화면이 기대하는 바탕: 화면 높이 배율(gS) + 학습 설정 + 글자 크기 배율.
 /// 앱 라우트마다 한 번씩 감싼다 (PilotApp의 builder와 같은 일).
@@ -88,6 +89,7 @@ class UnitFlowScreen extends StatefulWidget {
         if (start != true || !context.mounted) return false;
       }
     }
+    final startedAt = DateTime.now();
     final finished = await Navigator.of(context).push<bool>(
       MaterialPageRoute<bool>(
         builder: (routeContext) => SciFrame(
@@ -102,6 +104,14 @@ class UnitFlowScreen extends StatefulWidget {
         ),
       ),
     );
+    if (finished != true && context.mounted) {
+      await maybeShowMidExitSupportDialog(
+        context,
+        completed: false,
+        stayed: DateTime.now().difference(startedAt),
+        recommendations: () => LowerContentMapper.forMidScience(unit),
+      );
+    }
     return finished == true;
   }
 
@@ -122,6 +132,21 @@ class UnitFlowScreen extends StatefulWidget {
 
 class _UnitFlowScreenState extends State<UnitFlowScreen> {
   late final StudySettings _settings = widget.settings ?? StudySettings();
+  DateTime? _firstNodeStartedAt;
+
+  /// 연관 개념 확인 화면을 첫 노드로 바꿔 연 경우: 교체된 노드가 닫히면 불린다.
+  Future<void> _afterFirstNode(bool? finished) async {
+    final started = _firstNodeStartedAt;
+    _firstNodeStartedAt = null;
+    if (finished == true || started == null || !mounted) return;
+    await maybeShowMidExitSupportDialog(
+      context,
+      completed: false,
+      stayed: DateTime.now().difference(started),
+      recommendations: () => LowerContentMapper.forMidScience(widget.unit),
+    );
+  }
+
   late int _done = widget.initialDone.clamp(0, UnitFlowScreen.nodeCount(widget.unit));
 
   int get _n => UnitFlowScreen.nodeCount(widget.unit);
@@ -132,21 +157,42 @@ class _UnitFlowScreenState extends State<UnitFlowScreen> {
     super.dispose();
   }
 
-  Route<void> _route(int i) => MaterialPageRoute<void>(
-        builder: (routeCtx) => SciFrame(
+  /// 노드를 끝내고 나왔으면 true, 중간에 뒤로 나왔으면 false.
+  Route<bool> _route(int i, {void Function()? onStarted}) => MaterialPageRoute<bool>(
+        builder: (routeCtx) {
+          onStarted?.call();
+          onStarted = null;
+          return SciFrame(
           settings: _settings,
           child: UnitFlowScope(
             flow: UnitFlow(
               onBack: () => Navigator.of(routeCtx).maybePop(),
               onComplete: () {
-                Navigator.of(routeCtx).maybePop();
+                Navigator.of(routeCtx).pop(true);
                 _complete(i);
               },
             ),
             child: UnitFlowScreen._nodeScreen(widget.unit, i),
           ),
-        ),
+        );
+        },
       );
+
+  /// 노드 화면을 열고, 끝내지 않고 나왔으면 간헐 규칙에 따라 아랫단원 추천 팝업을 띄운다.
+  Future<void> _pushNode(int i) async {
+    DateTime? startedAt;
+    final finished = await Navigator.of(context).push<bool>(
+      _route(i, onStarted: () => startedAt = DateTime.now()),
+    );
+    final started = startedAt;
+    if (finished == true || started == null || !mounted) return;
+    await maybeShowMidExitSupportDialog(
+      context,
+      completed: false,
+      stayed: DateTime.now().difference(started),
+      recommendations: () => LowerContentMapper.forMidScience(widget.unit),
+    );
+  }
 
   void _open(int i) {
     final pre = widget.unit.mathStyle?.prereq;
@@ -154,16 +200,15 @@ class _UnitFlowScreenState extends State<UnitFlowScreen> {
       _openFirst(pre);
       return;
     }
-    Navigator.of(context).push(_route(i));
+    _pushNode(i);
   }
 
   /// 첫 노드: 연관 개념 O/X 를 아직 안 했으면 먼저 묻는다(결과가 저장돼 있으면 바로 연다).
   Future<void> _openFirst(MathPrereq pre) async {
-    final nav = Navigator.of(context);
     final seen = await MidSciPrereqStore.load(widget.unit);
     if (!mounted) return;
     if (seen != null) {
-      nav.push(_route(0));
+      _pushNode(0);
       return;
     }
     _pushPrereq(pre, reopen: false);
@@ -177,7 +222,7 @@ class _UnitFlowScreenState extends State<UnitFlowScreen> {
           unit: widget.unit,
           prereq: pre,
           reopen: reopen,
-          onStart: () => reopen ? Navigator.of(rc).maybePop() : Navigator.of(rc).pushReplacement(_route(0)),
+          onStart: () => reopen ? Navigator.of(rc).maybePop() : Navigator.of(rc).pushReplacement(_route(0, onStarted: () => _firstNodeStartedAt = DateTime.now())).then(_afterFirstNode),
         ),
       ),
     ));

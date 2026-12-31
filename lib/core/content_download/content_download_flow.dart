@@ -5,6 +5,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:morpheusmath/core/constants/star_economy.dart';
 import 'package:morpheusmath/core/constants/star_ledger_category.dart';
 import 'package:morpheusmath/core/firebase/firebase_bootstrap.dart';
+import 'package:morpheusmath/core/services/family_access_policy.dart';
 import 'package:morpheusmath/core/services/google_auth_service.dart';
 import 'package:morpheusmath/core/services/settings_repository.dart';
 import 'package:morpheusmath/core/services/teacher_entitlement.dart';
@@ -44,6 +45,11 @@ Future<File?> runContentDownload({
 
   if (!FirebaseBootstrap.isReady) {
     snack('서버에 연결할 수 없습니다. 잠시 뒤 다시 시도해 주세요.');
+    return null;
+  }
+  if (FamilyAccessPolicy.isRestrictedAge &&
+      !FamilyAccessPolicy.onlineDataAllowed) {
+    snack('보호자 동의가 계정에 연결된 뒤 파일을 받을 수 있어요.');
     return null;
   }
   final svc = service ?? ContentDownloadService();

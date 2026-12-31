@@ -23,6 +23,7 @@ library;
 import 'package:morpheusmath/core/constants/star_ledger_category.dart';
 import 'package:morpheusmath/core/learning_pass/learning_pass.dart';
 import 'package:morpheusmath/features/korean_grammar/data/korean_grammar_learning_pass.dart';
+import 'package:morpheusmath/features/learning_pass/new_classroom_learning_pass.dart';
 import 'package:morpheusmath/features/science/elementary/data/elem_science_courses.dart';
 import 'package:morpheusmath/features/science/high_integrated/data/high_int_science_catalog.dart';
 import 'package:morpheusmath/features/science/high_sci_v2/app/high_sci_v2_learning_pass.dart';
@@ -154,6 +155,7 @@ abstract final class LearningPassSubjects {
         for (final s in highSocV2Subjects) highSocialV2(s),
         for (final s in highSciV2Subjects) highScienceV2(s),
         koreanGrammarMiddle(),
+        ...newClassroomPassSubjects(),
       ];
 
   /// 앱 시작 때 한 번 부른다(여러 번 불러도 같다).

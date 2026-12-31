@@ -125,18 +125,18 @@ ElemAdvancedItem m3FactorLv2(Random r, int i) => switch (i % 5) {
 // ───────────────────────── Lv 3 ─────────────────────────
 
 ElemAdvancedItem _lv3Val(Random r) {
-  final p = rnd(r, 1, 9), q = _nz(r, -8, 8);
+  final p = rnd(r, 1, 9), q = _nz(r, -8, min(8, p * p ~/ 4));
   switch (r.nextInt(3)) {
     case 0:
       final v = p * p - 2 * q;
-      return _int(r, 'x + y = $p, xy = ${mn(q)}일 때, x² + y²의 값은?', v,
+      return _int(r, '두 실수 x, y에 대하여 x + y = $p, xy = ${mn(q)}일 때, x² + y²의 값은?', v,
           trig('x² + y² = (x + y)² − 2xy = ${p * p} − 2 × ${pn(q)} = ${m3Yo(mn(v))}.', '합과 곱이 주어지면 x² + y² = (x + y)² − 2xy로 바꿔요.', '(x + y)² = x² + 2xy + y²이라서 2xy만 빼면 x² + y²이 남아요.'));
     case 1:
       final v = p * p - 4 * q;
-      return _int(r, 'x + y = $p, xy = ${mn(q)}일 때, (x − y)²의 값은?', v,
+      return _int(r, '두 실수 x, y에 대하여 x + y = $p, xy = ${mn(q)}일 때, (x − y)²의 값은?', v,
           trig('(x − y)² = (x + y)² − 4xy = ${p * p} − 4 × ${pn(q)} = ${m3Yo(mn(v))}.', '(x − y)²과 (x + y)²은 4xy만큼 차이 나요.', '(x + y)²과 (x − y)²은 가운데 항이 +2xy와 −2xy라서 차가 4xy예요.'));
     default:
-      return _int(r, 'x + y = $p, xy = ${mn(q)}일 때, x²y + xy²의 값은?', q * p,
+      return _int(r, '두 실수 x, y에 대하여 x + y = $p, xy = ${mn(q)}일 때, x²y + xy²의 값은?', q * p,
           trig('x²y + xy² = xy(x + y) = ${pn(q)} × $p = ${m3Yo(mn(q * p))}.', '공통인수 xy로 묶으면 합과 곱만 남아요.', '두 항 모두 xy를 가지고 있어서 공통인수로 묶으면 x + y와 xy만으로 값이 정해져요.'));
   }
 }
@@ -165,8 +165,8 @@ ElemAdvancedItem _lv3Num(Random r) {
 
 ElemAdvancedItem _lv3Hap(Random r) {
   HapStmt val(bool t) {
-    final p = rnd(r, 1, 9), q = _nz(r, -6, 8), v = p * p - 2 * q;
-    return (text: '${m3Myeon('a + b = $p, ab = ${mn(q)}')} a² + b² = ${mn(t ? v : p * p + 2 * q)}이다.', truth: t, why: '(a + b)² − 2ab = ${m3Yo(mn(v))}');
+    final p = rnd(r, 1, 9), q = _nz(r, -6, min(8, p * p ~/ 4)), v = p * p - 2 * q;
+    return (text: '${m3Myeon('두 실수 a, b에 대하여 a + b = $p, ab = ${mn(q)}')} a² + b² = ${mn(t ? v : p * p + 2 * q)}이다.', truth: t, why: '(a + b)² − 2ab = ${m3Yo(mn(v))}');
   }
 
   HapStmt sq(bool t) {

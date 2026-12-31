@@ -47,8 +47,14 @@ void _checkPrompts(ElemConceptLesson lesson) {
 void _checkTypeset(String text, String where) {
   final lines = text.split('\n');
   for (var i = 0; i < lines.length; i++) {
-    final l = lines[i].trim();
+    var l = lines[i].trim();
     if (l.startsWith('@') || l.startsWith('#') || l.startsWith('정리그림')) continue;
+    // Plane figure parameters are machine-readable coordinates, not displayed
+    // prose. The student-visible caption still follows the typography rule.
+    if (RegExp(r'^그림\d*\s*:\s*plane:').hasMatch(l)) {
+      final bar = l.indexOf('|');
+      l = bar < 0 ? '' : l.substring(bar + 1).trim();
+    }
     expect(l.contains('^'), isFalse, reason: '$where ${i + 1}줄: $l');
     expect(l.contains('-'), isFalse, reason: '$where ${i + 1}줄(하이픈 대신 −): $l');
     expect(RegExp(r'√(?!\{)').hasMatch(l), isFalse, reason: '$where ${i + 1}줄(√{…}로): $l');

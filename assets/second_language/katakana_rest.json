@@ -2779,7 +2779,7 @@
           "script": "katakana",
           "rowId": "kata_wa",
           "romaji": "n",
-          "koreanPronunciation": "응",
+          "koreanPronunciation": "받침 ㄴ·ㅁ·ㅇ에 가까운 한 박의 코소리",
           "mnemonic": "응 하고 왼쪽 아래에서 오른쪽 위를 향해 고개를 들어요. 호롱이 팁: 짧은 점 뒤에 아래에서 위로 긴 획! ソ와는 방향이 반대야.",
           "strokes": [
             {
@@ -3025,13 +3025,13 @@
           "examples": [
             {
               "word": "ガス",
-              "reading": "가쓰",
+              "reading": "ガス (가쓰)",
               "romaji": "gasu",
               "meaningKo": "가스"
             },
             {
               "word": "ガム",
-              "reading": "가무",
+              "reading": "ガム (가무)",
               "romaji": "gamu",
               "meaningKo": "껌"
             }
@@ -3115,13 +3115,13 @@
           "examples": [
             {
               "word": "ギター",
-              "reading": "기타아",
+              "reading": "ギター (기타아)",
               "romaji": "gitaa",
               "meaningKo": "기타"
             },
             {
               "word": "ギア",
-              "reading": "기아",
+              "reading": "ギア (기아)",
               "romaji": "gia",
               "meaningKo": "기어"
             }
@@ -3208,13 +3208,13 @@
           "examples": [
             {
               "word": "グラス",
-              "reading": "구라스",
+              "reading": "グラス (구라스)",
               "romaji": "gurasu",
               "meaningKo": "유리컵"
             },
             {
               "word": "グミ",
-              "reading": "구미",
+              "reading": "グミ (구미)",
               "romaji": "gumi",
               "meaningKo": "구미 젤리"
             }
@@ -3310,13 +3310,13 @@
           "examples": [
             {
               "word": "ゲーム",
-              "reading": "게에무",
+              "reading": "ゲーム (게에무)",
               "romaji": "geemu",
               "meaningKo": "게임"
             },
             {
               "word": "ゲスト",
-              "reading": "게스토",
+              "reading": "ゲスト (게스토)",
               "romaji": "gesuto",
               "meaningKo": "손님(게스트)"
             }
@@ -3391,13 +3391,13 @@
           "examples": [
             {
               "word": "ゴリラ",
-              "reading": "고리라",
+              "reading": "ゴリラ (고리라)",
               "romaji": "gorira",
               "meaningKo": "고릴라"
             },
             {
               "word": "ゴミ",
-              "reading": "고미",
+              "reading": "ゴミ (고미)",
               "romaji": "gomi",
               "meaningKo": "쓰레기"
             }
@@ -3491,13 +3491,13 @@
           "examples": [
             {
               "word": "パン",
-              "reading": "판",
+              "reading": "パン (판)",
               "romaji": "pan",
               "meaningKo": "빵"
             },
             {
               "word": "パスタ",
-              "reading": "파스타",
+              "reading": "パスタ (파스타)",
               "romaji": "pasuta",
               "meaningKo": "파스타"
             }
@@ -3595,13 +3595,13 @@
           "examples": [
             {
               "word": "ピアノ",
-              "reading": "피아노",
+              "reading": "ピアノ (피아노)",
               "romaji": "piano",
               "meaningKo": "피아노"
             },
             {
               "word": "ピンク",
-              "reading": "핀쿠",
+              "reading": "ピンク (핀쿠)",
               "romaji": "pinku",
               "meaningKo": "핑크색"
             }
@@ -3686,13 +3686,13 @@
           "examples": [
             {
               "word": "プール",
-              "reading": "푸우루",
+              "reading": "プール (푸우루)",
               "romaji": "puuru",
               "meaningKo": "수영장"
             },
             {
               "word": "プリン",
-              "reading": "푸린",
+              "reading": "プリン (푸린)",
               "romaji": "purin",
               "meaningKo": "푸딩"
             }
@@ -3777,13 +3777,13 @@
           "examples": [
             {
               "word": "ペン",
-              "reading": "펜",
+              "reading": "ペン (펜)",
               "romaji": "pen",
               "meaningKo": "펜"
             },
             {
               "word": "ペア",
-              "reading": "페아",
+              "reading": "ペア (페아)",
               "romaji": "pea",
               "meaningKo": "한 쌍(페어)"
             }
@@ -3907,13 +3907,13 @@
           "examples": [
             {
               "word": "ポスト",
-              "reading": "포스토",
+              "reading": "ポスト (포스토)",
               "romaji": "posuto",
               "meaningKo": "우체통"
             },
             {
               "word": "ポーチ",
-              "reading": "포오치",
+              "reading": "ポーチ (포오치)",
               "romaji": "poochi",
               "meaningKo": "파우치"
             }
@@ -3923,55 +3923,55 @@
       "reviewWords": [
         {
           "word": "ガス",
-          "reading": "가쓰",
+          "reading": "ガス (가쓰)",
           "romaji": "gasu",
           "meaningKo": "가스"
         },
         {
           "word": "ギター",
-          "reading": "기타아",
+          "reading": "ギター (기타아)",
           "romaji": "gitaa",
           "meaningKo": "기타"
         },
         {
           "word": "ゲーム",
-          "reading": "게에무",
+          "reading": "ゲーム (게에무)",
           "romaji": "geemu",
           "meaningKo": "게임"
         },
         {
           "word": "ゴリラ",
-          "reading": "고리라",
+          "reading": "ゴリラ (고리라)",
           "romaji": "gorira",
           "meaningKo": "고릴라"
         },
         {
           "word": "パン",
-          "reading": "판",
+          "reading": "パン (판)",
           "romaji": "pan",
           "meaningKo": "빵"
         },
         {
           "word": "ピアノ",
-          "reading": "피아노",
+          "reading": "ピアノ (피아노)",
           "romaji": "piano",
           "meaningKo": "피아노"
         },
         {
           "word": "プール",
-          "reading": "푸우루",
+          "reading": "プール (푸우루)",
           "romaji": "puuru",
           "meaningKo": "수영장"
         },
         {
           "word": "ペン",
-          "reading": "펜",
+          "reading": "ペン (펜)",
           "romaji": "pen",
           "meaningKo": "펜"
         },
         {
           "word": "ポスト",
-          "reading": "포스토",
+          "reading": "ポスト (포스토)",
           "romaji": "posuto",
           "meaningKo": "우체통"
         }
@@ -4105,13 +4105,13 @@
           "examples": [
             {
               "word": "キャンプ",
-              "reading": "캰푸",
+              "reading": "キャンプ (캰푸)",
               "romaji": "kyanpu",
               "meaningKo": "캠프"
             },
             {
               "word": "キャリア",
-              "reading": "캬리아",
+              "reading": "キャリア (캬리아)",
               "romaji": "kyaria",
               "meaningKo": "커리어"
             }
@@ -4199,13 +4199,13 @@
           "examples": [
             {
               "word": "キュート",
-              "reading": "큐우토",
+              "reading": "キュート (큐우토)",
               "romaji": "kyuuto",
               "meaningKo": "귀여운(큐트)"
             },
             {
               "word": "キュー",
-              "reading": "큐우",
+              "reading": "キュー (큐우)",
               "romaji": "kyuu",
               "meaningKo": "신호(큐)"
             }
@@ -4306,13 +4306,13 @@
           "examples": [
             {
               "word": "トーキョー",
-              "reading": "토오쿄오",
+              "reading": "トーキョー (토오쿄오)",
               "romaji": "tookyoo",
               "meaningKo": "도쿄"
             },
             {
               "word": "キョロキョロ",
-              "reading": "쿄로쿄로",
+              "reading": "キョロキョロ (쿄로쿄로)",
               "romaji": "kyorokyoro",
               "meaningKo": "두리번두리번"
             }
@@ -4408,13 +4408,13 @@
           "examples": [
             {
               "word": "シャツ",
-              "reading": "샤츠",
+              "reading": "シャツ (샤츠)",
               "romaji": "shatsu",
               "meaningKo": "셔츠"
             },
             {
               "word": "シャワー",
-              "reading": "샤와아",
+              "reading": "シャワー (샤와아)",
               "romaji": "shawaa",
               "meaningKo": "샤워"
             }
@@ -4510,13 +4510,13 @@
           "examples": [
             {
               "word": "シュート",
-              "reading": "슈우토",
+              "reading": "シュート (슈우토)",
               "romaji": "shuuto",
               "meaningKo": "슛"
             },
             {
               "word": "シュークリーム",
-              "reading": "슈우쿠리이무",
+              "reading": "シュークリーム (슈우쿠리이무)",
               "romaji": "shuukuriimu",
               "meaningKo": "슈크림"
             }
@@ -4625,13 +4625,13 @@
           "examples": [
             {
               "word": "ショー",
-              "reading": "쇼오",
+              "reading": "ショー (쇼오)",
               "romaji": "shoo",
               "meaningKo": "쇼 · 공연"
             },
             {
               "word": "ショール",
-              "reading": "쇼오루",
+              "reading": "ショール (쇼오루)",
               "romaji": "shooru",
               "meaningKo": "숄"
             }
@@ -4641,43 +4641,43 @@
       "reviewWords": [
         {
           "word": "キャンプ",
-          "reading": "캰푸",
+          "reading": "キャンプ (캰푸)",
           "romaji": "kyanpu",
           "meaningKo": "캠프"
         },
         {
           "word": "キュート",
-          "reading": "큐우토",
+          "reading": "キュート (큐우토)",
           "romaji": "kyuuto",
           "meaningKo": "귀여운"
         },
         {
           "word": "トーキョー",
-          "reading": "토오쿄오",
+          "reading": "トーキョー (토오쿄오)",
           "romaji": "tookyoo",
           "meaningKo": "도쿄"
         },
         {
           "word": "シャツ",
-          "reading": "샤츠",
+          "reading": "シャツ (샤츠)",
           "romaji": "shatsu",
           "meaningKo": "셔츠"
         },
         {
           "word": "シャワー",
-          "reading": "샤와아",
+          "reading": "シャワー (샤와아)",
           "romaji": "shawaa",
           "meaningKo": "샤워"
         },
         {
           "word": "シュート",
-          "reading": "슈우토",
+          "reading": "シュート (슈우토)",
           "romaji": "shuuto",
           "meaningKo": "슛"
         },
         {
           "word": "ショー",
-          "reading": "쇼오",
+          "reading": "ショー (쇼오)",
           "romaji": "shoo",
           "meaningKo": "쇼 · 공연"
         }

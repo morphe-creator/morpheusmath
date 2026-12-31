@@ -15,6 +15,7 @@ import 'package:morpheusmath/features/learning_pass/learning_pass_catalog.dart';
 import 'package:morpheusmath/features/math_diagnostic/domain/learner_grade_preference.dart';
 
 import 'package:morpheusmath/features/science/elementary/presentation/elem_science_art.dart';
+import 'package:morpheusmath/features/science/elementary/presentation/elem_science_webp_slot.dart';
 import 'package:morpheusmath/features/science/high_integrated/presentation/science_txt_worksheet.dart';
 import 'package:morpheusmath/features/science/physics1_preview/physics22_classroom.dart';
 import 'package:morpheusmath/features/social/elementary/presentation/elem_social_art.dart';
@@ -23,6 +24,7 @@ import 'package:morpheusmath/features/social/presentation/elective_classroom.dar
 import 'package:morpheusmath/features/social/presentation/reviewed_social_worksheet.dart';
 import 'package:morpheusmath/templates/practice_txt/practice_txt.dart';
 import 'package:morpheusmath/templates/response/assessment_screen.dart';
+import 'daily_language_mission.dart';
 
 typedef _MissionChapter = ({
   String id,
@@ -33,6 +35,12 @@ typedef _MissionChapter = ({
 });
 
 WidgetBuilder? _material(SubjectMissionQuestion question) {
+  if (elemSciWebpFor(question.id) != null && question.scienceArt != null) {
+    return (_) => SizedBox(height: 190, child: ElemSciWebpOr(
+      slotId: question.id, fit: BoxFit.contain, blurBackground: false,
+      fallback: ElemSciArtView(art: question.scienceArt!),
+    ));
+  }
   if (question.scienceArt case final art?) {
     return (_) => SizedBox(height: 190, child: ElemSciArtView(art: art));
   }
@@ -111,25 +119,84 @@ List<AssessmentItem> _commonQuestions(SubjectMissionUnit unit, DateTime day) =>
 bool _isOptionalMission(EntranceSubject subject) =>
     supportsSubjectMission(subject);
 
+/// Only courses reached by the live subject lab's shared reviewed TXT loader.
+const missionScienceElectives = <String, (String, String)>{
+  '물리학': ('physics22', physics22Assets),
+  '전자기와 양자': ('eq22', eq22PreviewAssets),
+  '물질과 에너지': ('me22', matterEnergy22Assets),
+  '화학 반응의 세계': ('rw22', reactionWorld22Assets),
+  '세포와 물질대사': ('cm22', cellMetabolism22Assets),
+  '생물의 유전': ('bg22', biologicalInheritance22Assets),
+  '지구시스템과학': ('esys22', earthSystemScience22Assets),
+  '행성우주과학': ('pas22', planetSpace22Assets),
+  '과학의 역사와 문화': ('shc22', scienceHistoryCulture22Assets),
+  '기후변화와 환경생태': ('cee22', climateEcology22Assets),
+  '융합과학 탐구': ('fsi22', fusionScienceInquiry22Assets),
+};
+const missionSocialElectives = <String>[
+  '세계시민과 지리', '세계사', '사회와 문화', '현대사회와 윤리',
+  '한국지리 탐구', '도시의 미래 탐구', '동아시아 역사 기행',
+  '정치', '법과 사회', '경제', '윤리와 사상', '인문학과 윤리',
+  '국제 관계의 이해', '여행지리', '역사로 탐구하는 현대 세계',
+  '사회문제 탐구', '금융과 경제생활', '윤리문제 탐구', '기후변화와 지속가능한 세계',
+];
+
+/// Reviewed same-chapter questions only. Keep multiple choice first; for
+/// chapters with fewer than five distinct choices, represent source O/X as
+/// two-choice practice items (AssessmentScreen uses a global response mode).
+List<AssessmentItem> selectElectiveMissionQuestions(
+  List<AssessmentItem> input,
+  int seed,
+) {
+  final choices = <String, AssessmentItem>{};
+  final ox = <String, AssessmentItem>{};
+  for (final q in input) {
+    final prompt = q.prompt.trim();
+    if (prompt.isEmpty || q.explanation.trim().isEmpty) continue;
+    final correct = q.correctOption;
+    if (correct != null && correct >= 0 && correct < q.options.length &&
+        q.options.length >= 2 &&
+        q.options.every((v) => v.trim().isNotEmpty) &&
+        q.options.map((v) => v.trim()).toSet().length == q.options.length) {
+      choices[prompt] = q;
+    } else if (q.wholeStatementOx && correct == null) {
+      ox[prompt] = AssessmentItem(
+        id: q.id,
+        prompt: q.prompt,
+        explanation: q.explanation,
+        options: const ['O', 'X'],
+        correctOption: q.isTrue ? 0 : 1,
+        material: q.material,
+        wideMaterial: q.wideMaterial,
+      );
+    }
+  }
+  final mc = choices.values.toList()..shuffle(Random(seed));
+  final fill = [
+    for (final e in ox.entries)
+      if (!choices.containsKey(e.key)) e.value,
+  ]..shuffle(Random(seed));
+  return [...mc, ...fill].take(SubjectMissionUnit.size).toList();
+}
 Future<List<_MissionChapter>> _elective(
   AssetBundle bundle,
   EntranceSubject subject,
   DateTime day,
+  String course,
 ) async {
   final science = subject == EntranceSubject.science;
   const stages = [
     PracticeStage.evidence,
     PracticeStage.practicalOne,
     PracticeStage.practicalTwo,
+    PracticeStage.ox,
   ];
   final seed = horongDailyMissionSeed(day);
-  List<AssessmentItem> select(List<AssessmentItem> input) => (([
-    ...{
-      for (final q in input)
-        if (q.correctOption != null && q.options.length >= 2) q.prompt: q,
-    }.values,
-  ]..shuffle(Random(seed))).take(SubjectMissionUnit.size)).toList();
+  List<AssessmentItem> select(List<AssessmentItem> input) => selectElectiveMissionQuestions(input, seed);
   if (science) {
+    final scope = missionScienceElectives[course];
+    if (scope == null) return [];
+    final (mapKey, folder) = scope;
     final assets = (await AssetManifest.loadFromAssetBundle(
       bundle,
     )).listAssets().toSet();
@@ -137,24 +204,24 @@ Future<List<_MissionChapter>> _elective(
         assets
             .where(
               (k) =>
-                  k.startsWith(earthSystemScience22Assets) &&
+                  k.startsWith(folder) &&
                   k.endsWith('.practice.txt'),
             )
             .map(
               (k) => k.substring(
-                earthSystemScience22Assets.length,
+                folder.length,
                 k.length - '.practice.txt'.length,
               ),
             )
             .where(
-              (id) => assets.contains(earthSystemScience22Assets + id + '.txt'),
+              (id) => assets.contains(folder + id + '.txt'),
             )
             .toList()
           ..sort();
     final titles = <String, String>{};
     for (final id in ids) {
       final text = await bundle.loadString(
-        earthSystemScience22Assets + id + '.txt',
+        folder + id + '.txt',
       );
       final title = RegExp(
         r'^@title\s+(.+)$',
@@ -163,8 +230,8 @@ Future<List<_MissionChapter>> _elective(
       if (title != null && title.isNotEmpty) titles[id] = title;
     }
     final pass = LearningPassSubject(
-      id: 'science_live.esys22',
-      title: '지구시스템과학',
+      id: 'science_live.' + mapKey,
+      title: course,
       tier: LearningPassTier.high,
       unitIds: titles.keys.toList(),
       unitTitles: titles,
@@ -187,10 +254,11 @@ Future<List<_MissionChapter>> _elective(
         ),
     ];
   }
-  const course = socialWorldCitizensGeographyCourse;
+  if (!missionSocialElectives.contains(course) || !isSocialElectiveAvailable(course)) return [];
   final catalog = await loadSocialElectiveCatalog(bundle, course);
+  if (catalog.isEmpty) return [];
   final pass = reviewedSocialPass(
-    courseId: 'social_elective_reviewed_wcg',
+    courseId: 'social_elective_reviewed_' + catalog.first.id.split('-').first.toLowerCase(),
     title: course,
     titles: {for (final chapter in catalog) chapter.id: chapter.title},
   );
@@ -225,43 +293,54 @@ Future<String?> openSubjectMissionSequence(
   required EntranceSubject subject,
   required DateTime day,
   String? suggestedId,
+  String? requiredId,
   Set<String> completedToday = const {},
 }) async {
-  if (grade == null || !supportsSubjectMission(subject)) return null;
+  if (grade == null || grade == LearnerGradeChoice.none ||
+      !(supportsSubjectMission(subject) || supportsLanguageMission(subject))) return null;
+  final language = supportsLanguageMission(subject);
   final common = subjectMissionUnits(grade, subject);
-  if (common.isEmpty) return null;
-  final labels = (
-    common: subject == EntranceSubject.science ? '통합과학1·2' : '통합사회1·2',
-    elective: subject == EntranceSubject.science
-        ? '지구시스템과학'
-        : socialWorldCitizensGeographyCourse,
-  );
-  var useElective = false;
+  if (common.isEmpty && !language) return null;
+  final commonLabel = subject == EntranceSubject.science ? '통합과학1·2' : '통합사회1·2';
+  String? elective;
   if (entranceBandFor(grade) == EntranceBand.high &&
-      _isOptionalMission(subject)) {
-    final choice = await showDialog<bool>(
+      _isOptionalMission(subject) && requiredId == null) {
+    final choices = subject == EntranceSubject.science
+        ? missionScienceElectives.keys.toList() : missionSocialElectives;
+    final choice = await showDialog<String>(
       context: context,
       builder: (ctx) => SimpleDialog(
         title: Text(grade.labelKo + ' · ' + subject.labelKo + ' 범위'),
         children: [
-          SimpleDialogOption(
-            onPressed: () => Navigator.pop(ctx, false),
-            child: Text('공통 · ' + labels.common),
-          ),
-          SimpleDialogOption(
-            onPressed: () => Navigator.pop(ctx, true),
-            child: Text('선택 · ' + labels.elective),
-          ),
+          SimpleDialogOption(onPressed: () => Navigator.pop(ctx, '@common'), child: Text('공통 · ' + commonLabel)),
+          for (final course in choices)
+            SimpleDialogOption(onPressed: () => Navigator.pop(ctx, course), child: Text('선택 · ' + course)),
         ],
       ),
     );
     if (choice == null || !context.mounted) return null;
-    useElective = choice;
+    if (choice != '@common') elective = choice;
   }
   final List<_MissionChapter> ordered;
   try {
-    ordered = useElective
-        ? await _elective(DefaultAssetBundle.of(context), subject, day)
+    ordered = language
+        ? [
+            for (final (area, title) in subject == EntranceSubject.korean
+                ? [(EntranceArea.koreanVocab, '국어 어휘'), (EntranceArea.koreanNonfiction, '비문학 독해')]
+                : [(EntranceArea.englishVocab, '영어 어휘'), if (grade.isElementary) (EntranceArea.englishReading, '영어 독해')])
+              (
+                id: 'mission-' + area.name,
+                title: title,
+                pass: null,
+                accessUnit: null,
+                questions: () => currentLanguageMission(
+                  bundle: DefaultAssetBundle.of(context), grade: grade,
+                  area: area, day: day,
+                ),
+              ),
+          ]
+        : elective != null
+        ? await _elective(DefaultAssetBundle.of(context), subject, day, elective)
         : [
             for (final unit in common)
               (
@@ -286,16 +365,17 @@ Future<String?> openSubjectMissionSequence(
       grade.id +
       '/' +
       subject.id +
-      (useElective ? '/' + labels.elective : '/common');
+      (elective != null ? '/' + elective : '/common');
   final ids = [for (final c in ordered) c.id];
   final available = ordered
-      .where((c) => !completedToday.contains(c.id))
+      .where((c) => !completedToday.contains(c.id) && (requiredId == null || c.id == requiredId))
       .toList();
   if (available.isEmpty) return null;
   final resume = cursor.resume(lane, [for (final c in available) c.id]);
   _MissionChapter? chapter = available.where((c) => c.id == resume).firstOrNull;
 
   while (context.mounted) {
+    if (requiredId != null && available.length == 1) chapter = available.single;
     if (chapter == null) {
       chapter = await showDialog<_MissionChapter>(
         context: context,
@@ -338,7 +418,7 @@ Future<String?> openSubjectMissionSequence(
             onPressed: () => Navigator.pop(ctx),
             child: const Text('취소'),
           ),
-          TextButton(
+          if (requiredId == null) TextButton(
             onPressed: () => Navigator.pop(ctx, _MissionEntryChoice.chooseUnit),
             child: const Text('단원 바꾸기'),
           ),
@@ -376,7 +456,11 @@ Future<String?> openSubjectMissionSequence(
           actionLabel: '오늘의 미션 · ' + picked.title,
           category: subject == EntranceSubject.science
               ? StarLedgerCategory.scienceLesson
-              : StarLedgerCategory.socialLesson,
+              : subject == EntranceSubject.social
+                  ? StarLedgerCategory.socialLesson
+                  : subject == EntranceSubject.english
+                      ? StarLedgerCategory.wordTest
+                      : StarLedgerCategory.nonfictionLesson,
           contentId: picked.id,
         ) ||
         !context.mounted)

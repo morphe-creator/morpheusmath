@@ -11,7 +11,6 @@ import 'package:morpheusmath/features/entrance_exam/domain/entrance_exam_models.
 import 'package:morpheusmath/features/entrance_exam/domain/horong_daily_mission_box.dart';
 import 'package:morpheusmath/features/entrance_exam/domain/horong_mission_pools.dart';
 import 'package:morpheusmath/features/math_diagnostic/data/learner_grade_repository.dart';
-import 'package:morpheusmath/features/math_training/data/skill_levels.dart';
 import 'package:morpheusmath/features/math_training/data/training_score_repository.dart';
 
 final horongDailyMissionRepositoryProvider =
@@ -104,7 +103,6 @@ class HorongDailyMissionController extends Notifier<HorongDailyMissionBox> {
     return (id) {
       if (id.isEmpty) return false;
       if (pools.knownIds.contains(id)) return true;
-      if (findSkillLevel(id) != null) return true;
       return horongMissionIdIsKnown(id, pools: pools);
     };
   }

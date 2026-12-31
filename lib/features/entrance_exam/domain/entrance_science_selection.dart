@@ -101,7 +101,10 @@ List<EntranceSessionItem> entranceSciencePool(LearnerGradeChoice grade) {
           area: EntranceArea.science,
           kind: EntranceItemKind.mc,
           question: q.question,
-          passage: q.passage,
+          passage: q.unitId == 'mid_sci_v2_u19' &&
+                  q.question == 'C 지점에서 공의 운동 에너지는?'
+              ? 'A 지점(높이 20 m)에서 공을 가만히 놓았으며 공기 저항은 무시한다.\n${q.passage ?? ""}'
+              : q.passage,
           choices: choices,
           correctIndex: correct,
           explanation: q.explain,

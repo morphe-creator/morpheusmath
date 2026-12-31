@@ -323,6 +323,7 @@ class LoungeSkillResult {
     required this.converted,
     required this.convertColor,
     required this.sparkCenters,
+    this.chainArms = const [],
     required this.chain,
     required this.skillPoints,
     required this.bonusPoints,
@@ -346,6 +347,9 @@ class LoungeSkillResult {
 
   /// 주황 유성이 떨어진 칸.
   final List<LoungeBlockPos> sparkCenters;
+
+  /// 번개 연쇄의 각 타격 지점 십자 팔 길이(0, 1, 2). sparkCenters와 순서가 같다.
+  final List<int> chainArms;
 
   /// 색을 바꾼 뒤 이어서 깨진 연쇄(초록·핑크).
   final List<LoungeBlockClearStep> chain;
@@ -864,23 +868,9 @@ class LoungeBlockEngine {
     return best;
   }
 
-  List<LoungeBlockPos> _nearestOf(
-    LoungeBlockPos from,
-    bool Function(int v) test,
-    int limit,
-  ) {
-    final list =
-        <LoungeBlockPos>[
-          for (var y = 0; y < n; y++)
-            for (var x = 0; x < n; x++)
-              if (test(_board[y][x])) LoungeBlockPos(x, y),
-        ]..sort((a, b) {
-          final da = (a.x - from.x).abs() + (a.y - from.y).abs();
-          final db = (b.x - from.x).abs() + (b.y - from.y).abs();
-          return da != db ? da - db : (a.y != b.y ? a.y - b.y : a.x - b.x);
-        });
-    return list.take(limit).toList();
-  }
+  /// 번개 전용 난수. 다른 손패·장애물 난수를 소비하지 않는다.
+  int? lightningSeed;
+  int lightningCasts = 0;
 
   /// 장전한 스킬이 닿을 칸 미리보기(보드는 바꾸지 않는다). 주황은 무작위라 빈 목록.
   List<LoungeBlockPos> previewSkill(
@@ -895,19 +885,11 @@ class LoungeBlockEngine {
       case LoungeSkillKind.orange:
         return const [];
       case LoungeSkillKind.yellow:
-        final color = _skillColorFor(target);
-        return [
-          ..._nearestOf(
-            target,
-            (v) => v == color,
-            LoungeSkillRules.yellowStrikes(level, stage),
-          ),
-          ..._nearestOf(
-            target,
-            LoungeBlockCell.isObstacle,
-            LoungeSkillRules.yellowObstacleStrikes(level, stage),
-          ),
-        ];
+        return LoungeSkillRules.yellowPath(
+          _board,
+          target,
+          LoungeSkillRules.yellowStrikes(level, stage),
+        );
       default:
         return loungeSkillGeometry(
           kind,
@@ -957,6 +939,7 @@ class LoungeBlockEngine {
     final cracked = <LoungeBlockPos>[];
     final converted = <LoungeBlockPos>[];
     final sparks = <LoungeBlockPos>[];
+    final chainArms = <int>[];
     var area = <LoungeBlockPos>[];
     var convertColor = 0;
     var bonus = 0;
@@ -990,9 +973,59 @@ class LoungeBlockEngine {
           hit(p, dmg);
         }
       case LoungeSkillKind.yellow:
-        area = previewSkill(kind, level: lv, stage: stage, target: tgt);
+        final path = previewSkill(kind, level: lv, stage: stage, target: tgt).toList();
+        var base = lightningSeed ?? 0;
+        if (lightningSeed == null) {
+          // 개인 모드: 현재 판 상태에서 씨앗을 만든다. 공용 난수는 쓰지 않는다.
+          base = (1729 + turns * 31 + score * 17 + blocksCleared * 13) % 2147483646;
+          for (final row in _board) {
+            for (final v in row) {
+              base = (base * 31 + v) % 2147483646;
+            }
+          }
+        }
+        var rng = (LoungeSkillRules.yellowSeedNormalize(base) + lightningCasts * 7919) %
+                (LoungeSkillRules.yellowRngModulus - 1) +
+            1;
+        lightningCasts++;
+        final virtual = <LoungeBlockPos, int>{};
+        final hitArea = <LoungeBlockPos>{};
+        var extra = 0;
+        for (var i = 0; i < path.length; i++) {
+          final c = path[i];
+          rng = LoungeSkillRules.yellowNextSeed(rng);
+          final arm = LoungeSkillRules.yellowArmForRoll(lv, stage, rng % 100);
+          sparks.add(c);
+          chainArms.add(arm);
+          for (final p in LoungeSkillRules.yellowImpactCells(c, arm)) {
+            hitArea.add(p);
+            final v = virtual[p] ?? _board[p.y][p.x];
+            if (v == LoungeBlockCell.empty) continue;
+            if (v == LoungeBlockCell.steel && LoungeSkillRules.yellowMetalDamage(lv) < 2) {
+              virtual[p] = LoungeBlockCell.crackedSteel;
+            } else {
+              virtual[p] = LoungeBlockCell.empty;
+            }
+          }
+          if (arm == 2 && extra < LoungeSkillRules.yellowExtraBounces(lv)) {
+            final extended = LoungeSkillRules.yellowPath(_board, tgt, path.length + 1, path);
+            if (extended.length > path.length) {
+              path.add(extended.last);
+              extra++;
+            }
+          }
+        }
+        area = hitArea.toList();
         for (final p in area) {
-          hit(p, dmg);
+          final original = _board[p.y][p.x];
+          final after = virtual[p] ?? original;
+          if (after == original) continue;
+          if (after == LoungeBlockCell.empty) {
+            destroyed.add(p);
+            destroyedCodes.add(original);
+          } else {
+            cracked.add(p);
+          }
         }
       case LoungeSkillKind.green:
         convertColor = _skillColorFor(tgt);
@@ -1109,6 +1142,7 @@ class LoungeBlockEngine {
       converted: converted,
       convertColor: convertColor,
       sparkCenters: sparks,
+      chainArms: chainArms,
       chain: chain,
       skillPoints: skillPoints,
       bonusPoints: bonusPoints,

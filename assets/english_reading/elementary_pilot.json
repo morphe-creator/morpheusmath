@@ -3,7 +3,10 @@
     {
       "grade": 1,
       "intro": "급식실에 왔어! 친구에게 필요한 걸 영어로 부탁할 때, 어떻게 말하는지 들어 보자.",
-      "scriptSpeakers": ["학생","엘리아"],
+      "scriptSpeakers": [
+        "학생",
+        "엘리아"
+      ],
       "title": "급식실에서 물 부탁하기",
       "scene": "엘리아가 물컵을 건네요.",
       "image": "grade1.webp",
@@ -32,12 +35,20 @@
         "water",
         "some water",
         "a cup of water"
+      ],
+      "fullKo": [
+        "물 좀 마셔도 될까요?",
+        "물론이지. 여기 있어."
       ]
     },
     {
       "grade": 2,
       "intro": "문구점에 왔어! 같은 물건 이름을 매번 말하지 않고 고르는 표현을 들어 보자.",
-      "scriptSpeakers": ["엘리아","학생","엘리아"],
+      "scriptSpeakers": [
+        "엘리아",
+        "학생",
+        "엘리아"
+      ],
       "choiceLadder": "stationery",
       "title": "문구점에서 지우개 고르기",
       "scene": "책상 위로 분홍색과 파란색 지우개가 보여요.",
@@ -71,12 +82,22 @@
         "the blue one",
         "blue one",
         "blue"
+      ],
+      "fullKo": [
+        "어떤 지우개를 원하니?",
+        "파란색으로 주세요.",
+        "여기 있어."
       ]
     },
     {
       "grade": 3,
       "intro": "도서관에 가려면 어디서 내려야 할까? 정류장 이름과 내린 뒤에 걸리는 시간을 따로 들어 보자.",
-      "scriptSpeakers": ["학생","기사님","학생","기사님"],
+      "scriptSpeakers": [
+        "학생",
+        "기사님",
+        "학생",
+        "기사님"
+      ],
       "title": "버스에서 어디에 내릴지 묻기",
       "scene": "버스 정류장에서 도서관에 가는 길을 확인해요.",
       "image": "grade3.webp",
@@ -101,12 +122,24 @@
       ],
       "answer": 2,
       "feedback": "메이플 거리에서 내려. there는 그곳을 가리키고, a two-minute walk는 걸어서 2분 거리라는 뜻이야.",
-      "findLine": "He’s behind the bench!"
+      "findLine": "He’s behind the bench!",
+      "fullKo": [
+        "이 버스는 학교 도서관 근처에 서나요?",
+        "네. 메이플 스트리트에서 내리세요.",
+        "거기서 도서관까지 멀어요?",
+        "아니요, 걸어서 2분 거리예요."
+      ]
     },
     {
       "grade": 4,
       "intro": "장갑이 든 가방의 주인은 누굴까? 친구들이 어떤 단서를 찾는지 들어 보자.",
-      "scriptSpeakers": ["친구 A","친구 B","친구 A","친구 B","친구 A"],
+      "scriptSpeakers": [
+        "친구 A",
+        "친구 B",
+        "친구 A",
+        "친구 B",
+        "친구 A"
+      ],
       "title": "장갑이 든 가방의 주인 찾기",
       "scene": "분실물 가방 속에 파란 장갑이 있어요.",
       "image": "grade4.webp",
@@ -132,7 +165,14 @@
       ],
       "answer": 0,
       "feedback": "가방 자체가 아니라 안에 든 장갑에서 이름을 확인했어. 그래서 확신하는 대신 might be라고 말했지.",
-      "findLine": "He’s behind the basket!"
+      "findLine": "He’s behind the basket!",
+      "fullKo": [
+        "이건 누구의 가방이야?",
+        "벤의 것일지도 몰라.",
+        "왜 그렇게 생각해?",
+        "안에 든 장갑에 벤의 이름이 있어.",
+        "분실물 보관소에 맡기자."
+      ]
     },
     {
       "grade": 5,
@@ -163,7 +203,14 @@
       ],
       "answer": 1,
       "feedback": "마지막 문장의 it doesn’t는 it doesn’t stop raining을 줄여 쓴 말이야. 비가 그치지 않으면 쉼터에서 카드 놀이를 해.",
-      "findLine": "He’s hiding behind the leaves!"
+      "findLine": "He’s hiding behind the leaves!",
+      "fullKo": [
+        "엘리아와 나는 잔디밭에서 소풍을 갈 계획이었어.",
+        "그런데 도시락을 열기 전에 비가 내리기 시작했어.",
+        "우리는 근처의 비를 피할 수 있는 쉼터로 도시락을 가져갔어.",
+        "비가 그치면 점심을 먹고 밖에서 놀 거야.",
+        "그치지 않으면 대신 지붕 아래에서 카드 놀이를 할 거야."
+      ]
     },
     {
       "grade": 6,
@@ -193,7 +240,14 @@
       ],
       "answer": 2,
       "feedback": "어린 학생들은 열 시에 현장 체험을 떠나. 첫 이야기만 아홉 시 반으로 옮기면 떠나기 전에 들을 수 있고, 책 교환은 열 시 그대로야.",
-      "findLine": "He’s peeking out from behind a book!"
+      "findLine": "He’s peeking out from behind a book!",
+      "fullKo": [
+        "우리 독서 행사는 금요일 10시에 시작할 예정이었어.",
+        "하지만 저학년 학생들은 10시에 현장 학습을 떠나.",
+        "9시 30분에 시작하면 떠나기 전에 첫 번째 이야기를 들을 수 있어.",
+        "좋은 생각이야. 첫 번째 이야기는 9시 30분으로 옮기고 책 교환은 10시로 유지하자.",
+        "새로운 시간표를 게시판에 붙일게."
+      ]
     }
   ]
 }

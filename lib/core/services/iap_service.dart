@@ -2,6 +2,7 @@ import 'dart:async';
 
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/foundation.dart';
+import 'package:morpheusmath/core/services/family_access_policy.dart';
 import 'package:flutter_riverpod/legacy.dart';
 import 'package:in_app_purchase/in_app_purchase.dart';
 import 'package:morpheusmath/core/constants/iap_config.dart';
@@ -32,7 +33,7 @@ class IapService extends ChangeNotifier {
   static const _purchaseWaitTimeout = Duration(seconds: 45);
 
   final SharedPreferences _prefs;
-  final InAppPurchase _iap = InAppPurchase.instance;
+  late final InAppPurchase _iap = InAppPurchase.instance;
   late final PurchaseRecorder _recorder = PurchaseRecorder(_prefs);
   bool _closed = false;
 
@@ -91,6 +92,7 @@ class IapService extends ChangeNotifier {
   }
 
   Future<void> initialize() async {
+    if (!FamilyAccessPolicy.commerceAndAdsAllowed) return;
     if (_initialized) return;
     if (!IapConfig.isStorePlatform) {
       _available = false;
@@ -134,6 +136,7 @@ class IapService extends ChangeNotifier {
   }
 
   Future<void> queryProducts() async {
+    if (!FamilyAccessPolicy.commerceAndAdsAllowed) return;
     if (!_available && IapConfig.isStorePlatform) {
       _available = await _iap.isAvailable();
     }
@@ -183,6 +186,7 @@ class IapService extends ChangeNotifier {
 
   /// 스토어에 활성 구매 복원. 구독이 없으면 로컬 store entitlement 해제.
   Future<void> restorePurchases() async {
+    if (!FamilyAccessPolicy.commerceAndAdsAllowed) return;
     if (!_initialized && IapConfig.isStorePlatform) {
       // initialize 내부에서 호출될 때는 이미 리스너가 붙어 있음
     }
@@ -233,6 +237,7 @@ class IapService extends ChangeNotifier {
 
   /// 스토어 결제 시작. 완료·취소·실패까지 대기.
   Future<IapPurchaseOutcome> buyStarPack(StarPack pack) async {
+    if (!FamilyAccessPolicy.commerceAndAdsAllowed) return const IapPurchaseOutcome(status: IapPurchaseStatus.storeUnavailable);
     if (!_initialized) await initialize();
 
     if (!_available) {
@@ -300,6 +305,7 @@ class IapService extends ChangeNotifier {
 
   /// 선생님 월간 구독 구매 (Android/iOS: buyNonConsumable).
   Future<IapPurchaseOutcome> buyTeacherSubscription() async {
+    if (!FamilyAccessPolicy.commerceAndAdsAllowed) return const IapPurchaseOutcome(status: IapPurchaseStatus.storeUnavailable);
     if (!_initialized) await initialize();
 
     if (!_available) {
@@ -367,6 +373,7 @@ class IapService extends ChangeNotifier {
 
   /// 학생 좌석 +10 팩 구매 (구독, buyNonConsumable). 선생님당 최대 1개.
   Future<IapPurchaseOutcome> buyTeacherSeatPack() async {
+    if (!FamilyAccessPolicy.commerceAndAdsAllowed) return const IapPurchaseOutcome(status: IapPurchaseStatus.storeUnavailable);
     if (!_initialized) await initialize();
 
     if (!TeacherEntitlement.canBuySeatPack(_prefs)) {

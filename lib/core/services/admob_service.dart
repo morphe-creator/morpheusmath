@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'package:morpheusmath/core/services/family_access_policy.dart';
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -14,18 +15,71 @@ final adMobServiceProvider = Provider<AdMobService>((ref) {
   return service;
 });
 
+/// Small SDK boundary: injected only by tests; production uses the same SDK.
+abstract interface class AdMobClient {
+  bool get isSupported;
+  Future<void> configure(RequestConfiguration config);
+  Future<void> initialize();
+  Future<void> loadRewarded(
+    String adUnitId,
+    AdRequest request,
+    RewardedAdLoadCallback callback,
+  );
+}
+
+class _GoogleAdMobClient implements AdMobClient {
+  const _GoogleAdMobClient();
+
+  @override
+  bool get isSupported => FamilyAccessPolicy.commerceAndAdsAllowed && AdConfig.isMobileAdsSupported;
+
+  @override
+  Future<void> configure(RequestConfiguration config) =>
+      MobileAds.instance.updateRequestConfiguration(config);
+
+  @override
+  Future<void> initialize() async {
+    await MobileAds.instance.initialize();
+  }
+
+  @override
+  Future<void> loadRewarded(
+    String adUnitId,
+    AdRequest request,
+    RewardedAdLoadCallback callback,
+  ) => RewardedAd.load(
+    adUnitId: adUnitId,
+    request: request,
+    rewardedAdLoadCallback: callback,
+  );
+}
+
 /// AdMob 리워드 광고 로드·표시.
 class AdMobService {
+  AdMobService({AdMobClient? client})
+      : _client = client ?? const _GoogleAdMobClient();
+
+  final AdMobClient _client;
   RewardedAd? _rewardedAd;
   bool _initialized = false;
   bool _loading = false;
+  bool _disposed = false;
+  Future<void>? _initializing;
 
-  bool get isSupported => AdConfig.isMobileAdsSupported;
+  bool get isSupported => _client.isSupported;
 
-  bool get isReady => _rewardedAd != null;
+  bool get isReady => !_disposed && _initialized && _rewardedAd != null;
 
-  Future<void> initialize() async {
-    if (_initialized || !isSupported) return;
+  Future<void> initialize() {
+    if (_disposed || _initialized || !isSupported) {
+      return Future<void>.value();
+    }
+    return _initializing ??= _initializeOnce().whenComplete(() {
+      _initializing = null;
+    });
+  }
+
+  Future<void> _initializeOnce() async {
     try {
       // 비공개테스트: 실유닛을 쓰더라도 테스트 기기로 등록해
       // 무효 클릭·계정 제한을 피한다.
@@ -33,7 +87,7 @@ class AdMobService {
       // 전연령(아동 포함) 대응: 모든 사용자를 아동 기준으로 처리한다.
       // 테스트 기기 목록이 비어 있어도 아동 기준·G 등급 설정은 항상 넣는다.
       // (지원 중단된 tagForChildDirectedTreatment / tagForUnderAgeOfConsent 는 쓰지 않음)
-      await MobileAds.instance.updateRequestConfiguration(
+      await _client.configure(
         RequestConfiguration(
           testDeviceIds: AdConfig.testDeviceIds,
           ageRestrictedTreatment: AdConfig.ageRestrictedTreatment,
@@ -51,7 +105,9 @@ class AdMobService {
           'Logcat에서 setTestDeviceIds("…") 값을 AdConfig.testDeviceIds 에 넣으세요.',
         );
       }
-      await MobileAds.instance.initialize();
+      if (_disposed) return;
+      await _client.initialize();
+      if (_disposed) return;
       _initialized = true;
       debugPrint(
         'AdMob initialized · preferTestAds=${AdConfig.preferTestAds} '
@@ -61,20 +117,27 @@ class AdMobService {
       // 비동기 프리로드 (실패해도 앱 기동은 계속)
       unawaited(preloadRewarded());
     } catch (e, st) {
+      _initialized = false;
       debugPrint('AdMobService.initialize failed: $e\n$st');
     }
   }
 
   Future<void> preloadRewarded() async {
-    if (!isSupported || _loading || _rewardedAd != null) return;
+    if (_disposed || !_initialized || !isSupported || _loading || _rewardedAd != null) return;
     _loading = true;
     try {
       final completer = Completer<void>();
-      await RewardedAd.load(
-        adUnitId: AdConfig.rewardedUnitId,
-        request: AdConfig.adRequest,
-        rewardedAdLoadCallback: RewardedAdLoadCallback(
+      await _client.loadRewarded(
+        AdConfig.rewardedUnitId,
+        AdConfig.adRequest,
+        RewardedAdLoadCallback(
           onAdLoaded: (ad) {
+            if (_disposed || !_initialized) {
+              ad.dispose();
+              _loading = false;
+              if (!completer.isCompleted) completer.complete();
+              return;
+            }
             _rewardedAd = ad;
             _loading = false;
             if (!completer.isCompleted) completer.complete();
@@ -108,20 +171,21 @@ class AdMobService {
   /// - 닫힘(보상 없음): [AdShowResult.dismissedWithoutReward]
   /// - 보상 획득: [AdShowResult.rewarded]
   Future<AdShowResult> showRewardedAd() async {
-    if (!isSupported) {
+    if (_disposed || !isSupported) {
       return AdShowResult.notSupported;
     }
 
     if (!_initialized) {
       await initialize();
     }
+    if (_disposed || !_initialized) return AdShowResult.loadFailed;
 
     if (_rewardedAd == null) {
       await preloadRewarded();
     }
 
     final ad = _rewardedAd;
-    if (ad == null) {
+    if (_disposed || !_initialized || ad == null) {
       return AdShowResult.loadFailed;
     }
 
@@ -170,6 +234,8 @@ class AdMobService {
   }
 
   void dispose() {
+    _disposed = true;
+    _initialized = false;
     _rewardedAd?.dispose();
     _rewardedAd = null;
   }

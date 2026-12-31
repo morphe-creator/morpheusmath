@@ -20,6 +20,8 @@ import 'package:morpheusmath/core/services/content_progression.dart';
 import 'package:morpheusmath/core/services/display_name_helper.dart';
 import 'package:morpheusmath/core/services/device_session_service.dart';
 import 'package:morpheusmath/core/services/google_auth_service.dart';
+import 'package:morpheusmath/core/services/family_access_policy.dart';
+import 'package:morpheusmath/core/services/parental_consent_service.dart';
 import 'package:morpheusmath/core/services/entitlement_sync_codec.dart';
 import 'package:morpheusmath/core/services/purchase_recorder.dart';
 import 'package:morpheusmath/core/services/teacher_entitlement.dart';
@@ -70,6 +72,7 @@ final cloudSyncServiceProvider = Provider<CloudSyncService>((ref) {
   Future<void> releaseDeviceBeforeSignOut() async {
     await service.releaseActiveDeviceIfOwned();
   }
+
   GoogleAuthService.beforeSignOutReleaseDevice = releaseDeviceBeforeSignOut;
   KoreanVocabularyCloudProgress.onChanged = onKoreanVocabularyChanged;
   NonfictionCloudProgress.onChanged = onNonfictionChanged;
@@ -84,7 +87,10 @@ final cloudSyncServiceProvider = Provider<CloudSyncService>((ref) {
     if (identical(NonfictionCloudProgress.onChanged, onNonfictionChanged)) {
       NonfictionCloudProgress.onChanged = null;
     }
-    if (identical(LessonMasteryStore.onBestStarsChanged, onLessonStarsChanged)) {
+    if (identical(
+      LessonMasteryStore.onBestStarsChanged,
+      onLessonStarsChanged,
+    )) {
       LessonMasteryStore.onBestStarsChanged = null;
     }
     if (identical(
@@ -111,12 +117,14 @@ class CloudSyncService {
     @visibleForTesting Future<void> Function()? pushOverride,
     @visibleForTesting FirebaseFirestore? firestoreOverride,
     @visibleForTesting User? userOverride,
+    @visibleForTesting ParentalConsentVerifier? consentVerifierOverride,
   }) : _prefs = prefs,
        _debounce = debounce ?? pushDebounce,
        _cloudAvailableOverride = cloudAvailableOverride,
        _pushOverride = pushOverride,
        _firestoreOverride = firestoreOverride,
        _userOverride = userOverride,
+       _consentVerifierOverride = consentVerifierOverride,
        _pushDirty = prefs.getBool(summaryDirtyKey) ?? false,
        _koreanVocabDirty = prefs.getBool(koreanVocabDirtyKey) ?? false,
        _gamification = gamification,
@@ -127,6 +135,9 @@ class CloudSyncService {
        _ownership = ProgressOwnership(prefs);
 
   final SharedPreferences _prefs;
+
+  /// 대결 등에서 내 공개 이름(닉네임, 없으면 '학습자')을 정할 때 쓴다.
+  SharedPreferences get prefsForDisplayName => _prefs;
   final GamificationRepository _gamification;
   final TrainingScoreRepository _scores;
   final WordScoreRepository _wordScores;
@@ -166,6 +177,7 @@ class CloudSyncService {
   final Future<void> Function()? _pushOverride;
   final FirebaseFirestore? _firestoreOverride;
   final User? _userOverride;
+  final ParentalConsentVerifier? _consentVerifierOverride;
   Timer? _pushDebounce;
   bool _pushDirty;
   bool _koreanVocabDirty;
@@ -174,6 +186,10 @@ class CloudSyncService {
   String? _pendingStarSnapshotEventId;
 
   FirebaseFirestore? get _db {
+    if (!FamilyAccessPolicy.onlineDataAllowed &&
+        FamilyAccessPolicy.hasSelection) {
+      return null;
+    }
     final override = _firestoreOverride;
     if (override != null) return override;
     if (!FirebaseBootstrap.isReady) return null;
@@ -185,6 +201,20 @@ class CloudSyncService {
     if (override != null) return override;
     if (!FirebaseBootstrap.isReady) return null;
     return FirebaseAuth.instance.currentUser;
+  }
+
+  /// 동의 연결처럼 계정 관리에 쓰는 로그인 사용자.
+  /// 데이터 업로드 게이트([_db], [isCloudAvailable])와 분리한다.
+  /// Firebase가 초기화되어 있으면 정책상 [FirebaseBootstrap.isReady]가 닫혀 있어도 읽는다.
+  User? get _authUser {
+    final override = _userOverride;
+    if (override != null) return override;
+    if (!FirebaseBootstrap.isInitialized) return null;
+    try {
+      return FirebaseAuth.instance.currentUser;
+    } catch (_) {
+      return null;
+    }
   }
 
   bool get isCloudAvailable =>
@@ -300,6 +330,7 @@ class CloudSyncService {
           _gamification.applyServerBalances(red: serverBalance),
     );
   }
+
   Future<void> declineGuestStarTransfer() async {
     await _guestIap.markTransferAsked();
   }
@@ -544,7 +575,9 @@ class CloudSyncService {
     }
 
     if (plan.elemLabTrees.isNotEmpty) {
-      await LessonMasteryStore(_prefs).addElemLabOwnedTreeIds(plan.elemLabTrees);
+      await LessonMasteryStore(
+        _prefs,
+      ).addElemLabOwnedTreeIds(plan.elemLabTrees);
     }
     if (plan.restoredBoolFields.isNotEmpty) {
       await _prefs.setString(
@@ -695,6 +728,38 @@ class CloudSyncService {
   /// 로그인 직후: 프로필 보장 + 로컬↔클라우드 병합 후 푸시.
   /// [claimDevice]는 사용자가 직접 로그인한 경우에만 true로 넘긴다.
   Future<void> onSignedIn({bool claimDevice = false}) async {
+    // 연결 준비는 데이터 업로드 가능 여부와 분리한다.
+    // 미연결 제한 연령은 _db가 닫혀 isCloudAvailable이 false여도
+    // 동의 연결(linkParentalConsentToAccount)은 먼저 시도한다.
+    final signingIn = _authUser;
+    final restrictedSelected =
+        FamilyAccessPolicy.hasSelection && FamilyAccessPolicy.isRestrictedAge;
+    if (signingIn != null) {
+      var consentLinked = true;
+      try {
+        consentLinked = await ParentalConsentAccountBinder(
+          _prefs,
+          verifier: _consentVerifierOverride,
+        ).onSignedIn(signingIn.uid, inviteCode: cachedInviteCode);
+      } catch (e) {
+        consentLinked = false;
+        debugPrint('CloudSyncService.onSignedIn consent link failed: $e');
+      }
+      if (restrictedSelected &&
+          (!consentLinked ||
+              !FamilyAccessPolicy.onlineDataAllowedFor(signingIn.uid))) {
+        debugPrint(
+          'CloudSyncService.onSignedIn: consent not linked - keep local only',
+        );
+        return;
+      }
+      if (_authUser?.uid != signingIn.uid) {
+        debugPrint(
+          'CloudSyncService.onSignedIn: account changed during consent link',
+        );
+        return;
+      }
+    }
     if (!isCloudAvailable) {
       debugPrint('CloudSyncService.onSignedIn: cloud unavailable');
       return;
@@ -703,7 +768,6 @@ class CloudSyncService {
       debugPrint(
         'CloudSyncService.onSignedIn: uid=${_user?.uid} email=${_user?.email}',
       );
-      final signingIn = _user;
       if (signingIn != null) {
         _rememberTeacherAttachNotice(signingIn);
         await _bindEntitlementOwner(signingIn);
@@ -725,6 +789,8 @@ class CloudSyncService {
         );
       }
       final code = await ensureUserProfile();
+      final accountUser = _user;
+      if (accountUser != null) await _writePrivateAccount(accountUser);
       debugPrint('CloudSyncService.onSignedIn: inviteCode=$code');
       // 프로필 처리 뒤에 실제로 선점한다. 실패하면 pending이 남아 다음 확인 때 재시도한다.
       if (claimDevice) await claimActiveDevice();
@@ -753,16 +819,18 @@ class CloudSyncService {
   Map<String, dynamic> _profileNameFields(
     User user, {
     bool deleteNicknameIfEmpty = true,
+    bool forCreate = false,
   }) {
     final custom = _prefs.getString(StorageKeys.customDisplayName)?.trim();
-    final googleName = (user.displayName ?? '').trim();
-    final email = user.email ?? '';
+    // 친구가 읽을 수 있는 users/{uid}에는 공개 이름만 둔다.
+    // 닉네임이 없으면 '학습자'. 구글 이름·이메일로 대신하지 않는다.
     final social = resolveDisplayName(_prefs, user: user);
     final map = <String, dynamic>{
-      'email': email,
       'displayName': social,
-      'googleDisplayName': googleName.isNotEmpty ? googleName : email,
-      'photoUrl': user.photoURL,
+      // 예전 버전이 올려 둔 이메일·구글 이름·사진 주소는 내 문서에서 지운다.
+      if (!forCreate) 'email': FieldValue.delete(),
+      if (!forCreate) 'googleDisplayName': FieldValue.delete(),
+      if (!forCreate) 'photoUrl': FieldValue.delete(),
     };
     if (custom != null && custom.isNotEmpty) {
       map['nickname'] = custom;
@@ -836,14 +904,16 @@ class CloudSyncService {
       var code = (data['inviteCode'] as String?) ?? '';
       if (code.isEmpty) {
         // inviteIndex 에 이미 있는 코드와 겹치지 않는 코드를 고른다(최대 5회).
-        code = await _pickUnusedInviteCode(user.uid) ?? _generateInviteCode(user.uid);
+        code =
+            await _pickUnusedInviteCode(user.uid) ??
+            _generateInviteCode(user.uid);
         await ref.set({'inviteCode': code}, SetOptions(merge: true));
       }
       try {
         // 인덱스가 다른 계정 것이면(드물게 코드가 겹친 경우) 규칙상 코드를 바꿀 수
         // 없으므로 기록만 남기고, 비어 있으면 등록, 내 것이면 그대로 둔다.
         await _ensureInviteIndex(code, user.uid);
-        await _writeEmailIndex(user.email, user.uid);
+        await _removeOwnEmailIndex(user.email, user.uid);
       } catch (e, st) {
         debugPrint('CloudSyncService.ensureUserProfile index: $e\n$st');
         // 프로필·코드는 유지. 인덱스만 실패해도 코드는 반환.
@@ -868,7 +938,11 @@ class CloudSyncService {
     final code =
         await _pickUnusedInviteCode(user.uid) ?? _generateInviteCode(user.uid);
     await ref.set({
-      ..._profileNameFields(user, deleteNicknameIfEmpty: false),
+      ..._profileNameFields(
+        user,
+        deleteNicknameIfEmpty: false,
+        forCreate: true,
+      ),
       ..._lookFieldsToBackfill(const <String, dynamic>{}),
       'inviteCode': code,
       'createdAt': DateTime.now().toIso8601String(),
@@ -877,7 +951,7 @@ class CloudSyncService {
     await _prefs.setString(StorageKeys.userInviteCodeCache, code);
     try {
       await _writeInviteIndex(code, user.uid);
-      await _writeEmailIndex(user.email, user.uid);
+      await _removeOwnEmailIndex(user.email, user.uid);
     } catch (e, st) {
       debugPrint('CloudSyncService.ensureUserProfile index: $e\n$st');
     }
@@ -903,8 +977,10 @@ class CloudSyncService {
     for (var attempt = 0; attempt < _inviteCodeMaxAttempts; attempt++) {
       final candidate = _generateInviteCode(uid);
       try {
-        final idx =
-            await db.collection('inviteIndex').doc(candidate.toUpperCase()).get();
+        final idx = await db
+            .collection('inviteIndex')
+            .doc(candidate.toUpperCase())
+            .get();
         if (!idx.exists || idx.data()?['uid'] == uid) return candidate;
         debugPrint(
           'CloudSyncService invite code collision: $candidate (attempt ${attempt + 1})',
@@ -922,7 +998,10 @@ class CloudSyncService {
   Future<void> _ensureInviteIndex(String code, String uid) async {
     final db = _db;
     if (db == null || code.isEmpty) return;
-    final idx = await db.collection('inviteIndex').doc(code.toUpperCase()).get();
+    final idx = await db
+        .collection('inviteIndex')
+        .doc(code.toUpperCase())
+        .get();
     if (idx.exists) {
       final owner = idx.data()?['uid'];
       if (owner != uid) {
@@ -941,11 +1020,44 @@ class CloudSyncService {
     return e;
   }
 
-  Future<void> _writeEmailIndex(String? email, String uid) async {
+  /// 이메일로 남을 찾는 기능은 쓰지 않는다. 예전 버전이 만든 내 emailIndex 항목이
+  /// 있으면 지운다(로그인한 누구나 읽을 수 있어 이메일이 드러나기 때문).
+  Future<void> _removeOwnEmailIndex(String? email, String uid) async {
     final db = _db;
     final key = normalizeEmail(email);
     if (db == null || key == null) return;
-    await db.collection('emailIndex').doc(key).set({'uid': uid, 'email': key});
+    try {
+      final ref = db.collection('emailIndex').doc(key);
+      final idx = await ref.get();
+      if (idx.exists && idx.data()?['uid'] == uid) {
+        await ref.delete();
+      }
+    } catch (e) {
+      debugPrint('CloudSyncService emailIndex cleanup: $e');
+    }
+  }
+
+  /// 이메일·구글 이름·사진 주소는 본인만 읽는 users/{uid}/private/account 에 둔다.
+  /// 규칙이 아직 배포되지 않아 거부되면 조용히 넘어간다(로그인·동기화는 계속).
+  Future<void> _writePrivateAccount(User user) async {
+    final db = _db;
+    if (db == null) return;
+    try {
+      await db
+          .collection('users')
+          .doc(user.uid)
+          .collection('private')
+          .doc('account')
+          .set({
+            'email': user.email ?? '',
+            'googleDisplayName': (user.displayName ?? '').trim(),
+            'photoUrl': user.photoURL ?? '',
+            'updatedAt': DateTime.now().toIso8601String(),
+          }, SetOptions(merge: true))
+          .timeout(const Duration(seconds: 8));
+    } catch (e) {
+      debugPrint('CloudSyncService private account: $e');
+    }
   }
 
   ProgressSummary buildLocalProgress() {
@@ -1222,11 +1334,13 @@ class CloudSyncService {
           Map<String, dynamic>.from(science!['records'] as Map),
         );
       }
-      if (school?['records'] is Map && _user?.uid == user.uid &&
+      if (school?['records'] is Map &&
+          _user?.uid == user.uid &&
           !_ownership.hasConflict(user.uid)) {
         final records = Map<String, dynamic>.from(school!['records'] as Map);
         await RevisedClassroomProgress.restore(
-          _prefs, records.remove(RevisedClassroomProgress.section),
+          _prefs,
+          records.remove(RevisedClassroomProgress.section),
         );
         await schoolRepo.mergeStoredRecords(records);
       }
@@ -1381,7 +1495,9 @@ class CloudSyncService {
         s.entranceExam == null || !s.entranceExam!.hasAnyCompleted;
     return s.mathLevelsCompleted == 0 &&
         s.recentLevels.isEmpty &&
-        subjects.every((p) => p.levelsCompleted == 0 && p.recentLevels.isEmpty) &&
+        subjects.every(
+          (p) => p.levelsCompleted == 0 && p.recentLevels.isEmpty,
+        ) &&
         entranceEmpty;
   }
 
@@ -1533,7 +1649,8 @@ class CloudSyncService {
               break;
             case 'school':
               await RevisedClassroomProgress.restore(
-                _prefs, stored.remove(RevisedClassroomProgress.section),
+                _prefs,
+                stored.remove(RevisedClassroomProgress.section),
               );
               await SchoolRecordRepository(_prefs).mergeStoredRecords(stored);
               break;
@@ -1553,7 +1670,8 @@ class CloudSyncService {
     final classroom = RevisedClassroomProgress.export(_prefs);
     final school = SchoolRecordRepository(_prefs).exportAll()
       ..remove(RevisedClassroomProgress.section);
-    if (classroom.isNotEmpty) school[RevisedClassroomProgress.section] = classroom;
+    if (classroom.isNotEmpty)
+      school[RevisedClassroomProgress.section] = classroom;
     final docs = <String, Map<String, dynamic>>{
       'math': {
         'records': {
@@ -1595,7 +1713,10 @@ class CloudSyncService {
         }
         final target = base.doc(subject);
         if (subject != 'school') {
-          await target.set({...data, 'updatedAt': stamp}, SetOptions(merge: true));
+          await target.set({
+            ...data,
+            'updatedAt': stamp,
+          }, SetOptions(merge: true));
           return;
         }
         await db.runTransaction((transaction) async {
@@ -1609,7 +1730,8 @@ class CloudSyncService {
             previous is Map ? previous[RevisedClassroomProgress.section] : null,
             classroom,
           );
-          if (exact.isNotEmpty) merged[RevisedClassroomProgress.section] = exact;
+          if (exact.isNotEmpty)
+            merged[RevisedClassroomProgress.section] = exact;
           final payload = {'records': merged, 'updatedAt': stamp};
           final bytes = PrivateProgressUploader.sizeOf(payload) + 64;
           if (bytes > PrivateProgressUploader.maxDocBytes) {
@@ -2013,16 +2135,10 @@ class CloudSyncService {
     return CloudUserProfile.fromMap(uid, {'inviteCode': key});
   }
 
-  /// 구글 이메일(대소문자 무시)로 사용자 찾기. [emailIndex] 사용.
+  /// 이메일로 사용자 찾기. 이메일 노출을 막기 위해 더 이상 찾지 않고 null을 돌려준다.
+  /// 친구·선생님·보호자 연결은 아이디코드로 한다.
   Future<CloudUserProfile?> fetchByEmail(String email) async {
-    final db = _db;
-    if (db == null) return null;
-    final key = normalizeEmail(email);
-    if (key == null) return null;
-    final idx = await db.collection('emailIndex').doc(key).get();
-    final uid = idx.data()?['uid']?.toString();
-    if (uid == null || uid.isEmpty) return null;
-    return CloudUserProfile.fromMap(uid, {'email': key});
+    return null;
   }
 
   /// 아이디코드 또는 이메일을 자동 판별해 찾기.
@@ -2112,42 +2228,73 @@ class CloudSyncService {
     }
   }
 
-  /// 계정 삭제: inviteIndex + users/{uid} 제거.
-  Future<void> deleteMyCloudData() async {
-    final user = _user;
-    final db = _db;
-    if (user == null || db == null) return;
-
-    var code = cachedInviteCode;
-    if (code == null || code.isEmpty) {
-      try {
-        final snap = await db.collection('users').doc(user.uid).get();
-        code = snap.data()?['inviteCode']?.toString();
-      } catch (e) {
-        debugPrint('CloudSyncService.deleteMyCloudData read profile: $e');
-      }
-    }
-    if (code != null && code.isNotEmpty) {
-      try {
-        await db.collection('inviteIndex').doc(code.toUpperCase()).delete();
-      } catch (e) {
-        debugPrint('CloudSyncService.deleteMyCloudData inviteIndex: $e');
-      }
-    }
-    final emailKey = normalizeEmail(user.email);
-    if (emailKey != null) {
-      try {
-        await db.collection('emailIndex').doc(emailKey).delete();
-      } catch (e) {
-        debugPrint('CloudSyncService.deleteMyCloudData emailIndex: $e');
-      }
-    }
+  /// 계정 삭제 전용 DB. 일반 업로드 게이트와 분리하고, 삭제만 허용한다.
+  FirebaseFirestore? get _deletionDb {
+    final override = _firestoreOverride;
+    if (override != null) return override;
+    if (!FirebaseBootstrap.isInitialized) return null;
     try {
-      await db.collection('users').doc(user.uid).delete();
-    } catch (e) {
-      debugPrint('CloudSyncService.deleteMyCloudData users: $e');
-      rethrow;
+      return FirebaseFirestore.instance;
+    } catch (_) {
+      return null;
     }
+  }
+
+  void _ensureDeletionUid(String uid) {
+    final current = _authUser?.uid;
+    if (current == null || current != uid) {
+      throw StateError('계정이 바뀌어 계정 삭제를 보류했습니다. 다시 시도해 주세요.');
+    }
+  }
+
+  /// 계정 삭제: inviteIndex + users/{uid} 제거.
+  /// 동의 게이트가 닫혀 있어도 현재 로그인한 같은 UID만 지운다.
+  /// DB나 로그인 사용자를 확인할 수 없으면 성공으로 넘기지 않고 실패한다.
+  Future<void> deleteMyCloudData({String? expectedUid}) async {
+    final user = _authUser;
+    final db = _deletionDb;
+    if (user == null || db == null) {
+      throw StateError('Account or database unavailable');
+    }
+    final uid = expectedUid ?? user.uid;
+    _ensureDeletionUid(uid);
+
+    // Query by owner instead of a cached invite code or guessed email key.
+    // Empty queries are idempotent, while any failure stops auth deletion.
+    Future<void> wipeQuery(Query<Map<String, dynamic>> query) async {
+      while (true) {
+        _ensureDeletionUid(uid);
+        final snap = await query
+            .limit(200)
+            .get(const GetOptions(source: Source.server));
+        _ensureDeletionUid(uid);
+        if (snap.docs.isEmpty) return;
+        for (final doc in snap.docs) {
+          _ensureDeletionUid(uid);
+          await doc.reference.delete();
+          _ensureDeletionUid(uid);
+        }
+        if (snap.docs.length < 200) return;
+      }
+    }
+
+    for (final collection in ['inviteIndex', 'emailIndex']) {
+      await wipeQuery(db.collection(collection).where('uid', isEqualTo: uid));
+    }
+    final profile = db.collection('users').doc(uid);
+    for (final collection in [
+      'private',
+      'privateProgress',
+      'sharedWrongNotes',
+      'wrongCheckViewers',
+      'wrongCheckViewerRequests',
+      'fcmTokens',
+    ]) {
+      await wipeQuery(profile.collection(collection));
+    }
+    _ensureDeletionUid(uid);
+    await profile.delete();
+    _ensureDeletionUid(uid);
   }
 
   static String _generateInviteCode(String uid) {

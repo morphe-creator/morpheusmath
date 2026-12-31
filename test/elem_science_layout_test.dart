@@ -61,7 +61,7 @@ void main() {
         await tester.pumpWidget(await _app(tester, ElemScienceConceptScreen(unit: unit), size));
         await _settle(tester);
         for (var i = 0; i < unit.steps.length; i++) {
-          final art = find.byType(ElemSciArtView);
+          final art = find.byKey(ValueKey('art-${unit.steps[i].id}'));
           final title = find.byKey(const ValueKey('elem-sci-concept-title'));
           expect(art, findsOneWidget);
           expect(title, findsOneWidget);

@@ -8,6 +8,7 @@ import 'package:morpheusmath/core/constants/app_launch_config.dart';
 import 'package:morpheusmath/core/layout/app_safe_viewport.dart';
 import 'package:morpheusmath/core/router/app_router.dart';
 import 'package:morpheusmath/core/services/quiz_sound_service.dart';
+import 'package:morpheusmath/core/services/parental_consent_service.dart';
 import 'package:morpheusmath/core/services/settings_repository.dart';
 import 'package:morpheusmath/core/theme/app_theme.dart';
 import 'package:morpheusmath/core/widgets/update_notice_gate.dart';
@@ -63,6 +64,13 @@ class _MorpheusAppState extends ConsumerState<MorpheusApp>
     unawaited(soundService.handleAppLifecycle(state));
     // 설정이 꺼져 있으면 resume 시에도 재생되지 않도록 desired 동기화
     if (state == AppLifecycleState.resumed) {
+      // 제한 상태로 시작한 세션: 보호자 답장이 확인되었으면 앱을 다시 켜지 않아도 제한을 푼다.
+      // 대기 중인 동의 요청이 없으면 서버를 부르지 않는다.
+      unawaited(
+        ParentalConsentResumeSync.checkOnResume(
+          ref.read(sharedPreferencesProvider),
+        ),
+      );
       final enabled = ref.read(backgroundMusicEnabledProvider);
       if (!enabled) {
         unawaited(soundService.stopBackground());

@@ -330,13 +330,6 @@ class _ClassroomHubScreenState extends State<ClassroomHubScreen>
             );
           },
         ),
-        _BoardAction(
-          label: '구 연산학습소',
-          icon: Icons.calculate_outlined,
-          onPressed: () async {
-            context.go(AppRoutes.mathTraining);
-          },
-        ),
         if (ClassroomHubScreen.showMathPracticalExamDoor)
           _BoardAction(
             label: '실전학습소',
@@ -352,6 +345,17 @@ class _ClassroomHubScreenState extends State<ClassroomHubScreen>
             },
           ),
         _BoardAction(
+          label: '중고등 수학학습소',
+          icon: Icons.school_outlined,
+          onPressed: () async {
+            await Navigator.of(context).push(
+              MaterialPageRoute<void>(
+                builder: (_) => const MidLabEntryScreen(),
+              ),
+            );
+          },
+        ),
+        _BoardAction(
           label: '그래프 연구소',
           icon: Icons.show_chart_outlined,
           onPressed: () async {
@@ -363,17 +367,6 @@ class _ClassroomHubScreenState extends State<ClassroomHubScreen>
           icon: Icons.note_alt_outlined,
           onPressed: () async {
             context.push(AppRoutes.aiWrongNote);
-          },
-        ),
-        _BoardAction(
-          label: '중고등 수학학습소',
-          icon: Icons.school_outlined,
-          onPressed: () async {
-            await Navigator.of(context).push(
-              MaterialPageRoute<void>(
-                builder: (_) => const MidLabEntryScreen(showSubjectPickerOnEntry: true),
-              ),
-            );
           },
         ),
       ],

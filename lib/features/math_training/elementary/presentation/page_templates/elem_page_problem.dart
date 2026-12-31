@@ -314,7 +314,7 @@ class _ElemProblemPracticeBodyState extends State<ElemProblemPracticeBody> {
   /// 오른쪽 칸의 제목 줄 높이를 그림 유무와 관계없이 같게 두어 연습장 크기가 바뀌지 않게 한다.
   Widget _rightHeader() {
     return SizedBox(
-      height: 34,
+      height: 36,
       child: Row(
         children: [
           if (_figureOnRight) ...[
@@ -333,6 +333,9 @@ class _ElemProblemPracticeBodyState extends State<ElemProblemPracticeBody> {
             ),
           ] else
             const Align(alignment: Alignment.centerLeft, child: ElemPaneLabel('연습장')),
+          const Spacer(),
+          if (!_figureOnRight || !_rightFigure)
+            ElemInkPageControls(pages: _padInk),
         ],
       ),
     );
@@ -353,6 +356,7 @@ class _ElemProblemPracticeBodyState extends State<ElemProblemPracticeBody> {
                 ? ElemPagedScratchPad(
                     key: ValueKey('elem-scratch-${widget.padKey}'),
                     pages: _padInk,
+                    showPageControls: false,
                   )
                 : IndexedStack(
                     index: _rightFigure ? 1 : 0,
@@ -361,6 +365,7 @@ class _ElemProblemPracticeBodyState extends State<ElemProblemPracticeBody> {
                       ElemPagedScratchPad(
                         key: ValueKey('elem-scratch-${widget.padKey}'),
                         pages: _padInk,
+                        showPageControls: false,
                       ),
                       _rightFigureBody(fig),
                     ],
@@ -434,13 +439,16 @@ Widget elemProblemScratchPad({required String keySuffix, ElemInkController? cont
     child: Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        const ElemPaneLabel('연습장'),
-        const SizedBox(height: 6),
-        Expanded(
-          child: controller != null && pages == null
-              ? ElemScratchPad(key: ValueKey('elem-scratch-$keySuffix'), controller: controller)
-              : ElemPagedScratchPad(key: ValueKey('elem-scratch-$keySuffix'), pages: pages, surfaceKey: const ValueKey('elem-scratch-pad')),
-        ),
+        if (controller != null && pages == null) ...[
+          const ElemPaneLabel('연습장'),
+          const SizedBox(height: 6),
+          Expanded(child: ElemScratchPad(key: ValueKey('elem-scratch-$keySuffix'), controller: controller)),
+        ] else
+          Expanded(child: ElemPagedScratchPad(
+            key: ValueKey('elem-scratch-$keySuffix'), pages: pages,
+            header: const Align(alignment: Alignment.centerLeft, child: ElemPaneLabel('연습장')),
+            surfaceKey: const ValueKey('elem-scratch-pad'),
+          )),
       ],
     ),
   );

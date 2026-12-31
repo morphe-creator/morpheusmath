@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:convert';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -9,7 +10,10 @@ import 'package:morpheusmath/features/guardian_report/domain/guardian_report_mod
 import 'package:morpheusmath/features/math_diagnostic/data/learner_grade_repository.dart';
 import 'package:morpheusmath/features/math_diagnostic/domain/learner_grade_preference.dart';
 import 'package:morpheusmath/features/math_training/data/gamification_repository.dart';
+import 'package:cloud_firestore/cloud_firestore.dart';
+import 'package:firebase_auth/firebase_auth.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:morpheusmath/features/guardian_report/data/wrong_check_share_sync.dart';
 
 final guardianChildrenRepositoryProvider =
     Provider<GuardianChildrenRepository>(
@@ -259,6 +263,22 @@ class GuardianChildrenRepository {
     return child;
   }
 
+  Future<void> _withdrawWrongCheckAccess(GuardianChildProfile child) async {
+    try {
+      final me = FirebaseAuth.instance.currentUser?.uid;
+      if (me == null) return;
+      final reader = WrongCheckShareReader(FirebaseFirestore.instance);
+      var uid = child.remoteUid?.trim() ?? '';
+      if (uid.isEmpty) {
+        uid = await reader.uidForInviteCode(child.inviteCode ?? '') ?? '';
+      }
+      if (uid.isEmpty) return;
+      await reader.withdrawGuardianAccess(studentUid: uid, guardianUid: me);
+    } catch (_) {
+      // 오프라인이거나 규칙이 아직 없으면 그대로 둔다.
+    }
+  }
+
   Future<void> updateChild(GuardianChildProfile updated) async {
     final list = loadAll();
     final next = [
@@ -269,6 +289,11 @@ class GuardianChildrenRepository {
 
   /// 자녀 프로필만 지운다. 해금된 슬롯 수는 그대로 유지된다(재결제 없음).
   Future<void> removeChild(String childId) async {
+    // 원격 자녀를 지우면 그 자녀 오답에 대한 보호자 열람 허용·요청도 거둔다.
+    final removing = loadAll().where((c) => c.id == childId).firstOrNull;
+    if (removing != null && !removing.isLocalDevice) {
+      unawaited(_withdrawWrongCheckAccess(removing));
+    }
     final slots = unlockedSlots;
     if (_prefs.getInt(StorageKeys.guardianUnlockedSlotsV1) != slots) {
       await _prefs.setInt(StorageKeys.guardianUnlockedSlotsV1, slots);

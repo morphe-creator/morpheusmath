@@ -57,6 +57,8 @@ Future<SharedPreferences> _prefs({int yellow = 0}) async {
     StorageKeys.starsStarterPackV2: true,
     StorageKeys.blueStars: 0,
     StorageKeys.yellowStars: yellow,
+    // 화면 배치 검사라 대단원 이용권은 가진 상태로 연다.
+    StorageKeys.directContentUnlocksV1: <String>['learningPass:science_live.ey:all'],
   });
   return SharedPreferences.getInstance();
 }

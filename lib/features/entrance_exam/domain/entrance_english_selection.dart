@@ -194,8 +194,14 @@ Future<List<EntranceSessionItem>> _selectWords({
           (theme: theme, word: word),
   ];
   if (pairs.isEmpty) return const [];
+  // A spelling may occur in several themes; one paper must not ask it twice.
+  final seenWords = <String>{};
+  final uniquePairs = [
+    for (final p in pairs)
+      if (seenWords.add(p.word.en.trim().toLowerCase())) p,
+  ];
   final sampled = evenSampleByKey(
-    pairs,
+    uniquePairs,
     keyOf: (p) => p.theme.id,
     targetCount: count,
     random: random,
@@ -219,7 +225,7 @@ EntranceSessionItem _wordItem(
   final distractors = [
     for (final m in meaningPool)
       if (isUsableEntranceEnglishMeaning(m) && m != correct) m,
-  ]..shuffle(random);
+  ].toSet().toList()..shuffle(random);
   final choices = [correct, ...distractors.take(3)]..shuffle(random);
   return EntranceSessionItem(
     levelId: theme.id,

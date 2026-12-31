@@ -329,7 +329,8 @@ void main() {
       ),
     );
 
-    expect(find.textContaining('총 2획'), findsOneWidget);
+    expect(find.textContaining('번호 순서대로 그림자 위를 따라 써 보세요.'), findsOneWidget);
+    expect(find.textContaining('총 2획'), findsNothing);
 
     final pad = find.byKey(const ValueKey('second-lang-tracing-pad'));
     final padRect = tester.getRect(pad);
@@ -346,7 +347,7 @@ void main() {
     );
     await tester.pump();
     expect(goalReached, isTrue);
-    expect(find.textContaining('총 2획 완료'), findsOneWidget);
+    expect(find.textContaining('따라쓰기 완료!'), findsOneWidget);
 
     // 되돌리기 → 1획
     await tester.tap(find.byKey(const ValueKey('second-lang-undo-stroke')));

@@ -1995,6 +1995,23 @@ class _LoungePvpLobbyScreenState extends ConsumerState<LoungePvpLobbyScreen> {
             key: const ValueKey('pvp-horong-best'),
             fontSize: 12 * _u,
           ),
+          const SizedBox(width: 6),
+          TextButton.icon(
+            key: const ValueKey('pvp-horong-records-open'),
+            onPressed: () => showPvpHorongRecordsDialog(context),
+            icon: Icon(Icons.leaderboard_rounded, size: 16 * _u),
+            label: Text(
+              '기록보기',
+              style: TextStyle(fontSize: 12 * _u, fontWeight: FontWeight.w800),
+            ),
+            style: TextButton.styleFrom(
+              foregroundColor: PvpPalette.ink,
+              padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+              minimumSize: const Size(0, 32),
+              tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+              visualDensity: VisualDensity.compact,
+            ),
+          ),
         ],
       ),
       SizedBox(height: 6 * _u),
@@ -2283,4 +2300,208 @@ class _LoungePvpLobbyScreenState extends ConsumerState<LoungePvpLobbyScreen> {
       ),
     ),
   );
+}
+
+
+/// 「호롱이와 대결」 기록보기: 「내 기록」과 「서버 기록」을 한 창에서 전환해 본다.
+Future<void> showPvpHorongRecordsDialog(BuildContext context) {
+  return showDialog<void>(
+    context: context,
+    builder: (_) => const Dialog(
+      key: ValueKey('pvp-horong-records-dialog'),
+      backgroundColor: PvpPalette.panel,
+      insetPadding: EdgeInsets.symmetric(horizontal: 24, vertical: 16),
+      child: _PvpHorongRecordsBody(),
+    ),
+  );
+}
+
+class _PvpHorongRecordsBody extends ConsumerStatefulWidget {
+  const _PvpHorongRecordsBody();
+
+  @override
+  ConsumerState<_PvpHorongRecordsBody> createState() =>
+      _PvpHorongRecordsBodyState();
+}
+
+class _PvpHorongRecordsBodyState extends ConsumerState<_PvpHorongRecordsBody> {
+  bool _server = false;
+
+  Widget _tab(Key key, String label, bool server) {
+    final on = _server == server;
+    return Expanded(
+      child: InkWell(
+        key: key,
+        borderRadius: BorderRadius.circular(8),
+        onTap: () => setState(() => _server = server),
+        child: Container(
+          padding: const EdgeInsets.symmetric(vertical: 8),
+          decoration: BoxDecoration(
+            color: on ? PvpPalette.accent.withValues(alpha: 0.22) : null,
+            borderRadius: BorderRadius.circular(8),
+            border: Border.all(
+              color: on ? PvpPalette.accent : PvpPalette.line,
+            ),
+          ),
+          alignment: Alignment.center,
+          child: Text(
+            label,
+            style: TextStyle(
+              color: on ? PvpPalette.ink : PvpPalette.soft,
+              fontWeight: FontWeight.w900,
+              fontSize: 14,
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final progress = ref.watch(pvpHorongProgressProvider);
+    return ConstrainedBox(
+      constraints: const BoxConstraints(maxWidth: 520, maxHeight: 520),
+      child: Padding(
+        padding: const EdgeInsets.fromLTRB(16, 10, 8, 12),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            Row(
+              children: [
+                const Expanded(
+                  child: Text(
+                    '호롱이와 대결 기록',
+                    style: TextStyle(
+                      color: PvpPalette.ink,
+                      fontSize: 18,
+                      fontWeight: FontWeight.w900,
+                    ),
+                  ),
+                ),
+                IconButton(
+                  key: const ValueKey('pvp-horong-records-close'),
+                  onPressed: () => Navigator.of(context).pop(),
+                  icon: const Icon(Icons.close_rounded, color: PvpPalette.soft),
+                ),
+              ],
+            ),
+            Padding(
+              padding: const EdgeInsets.only(right: 8),
+              child: Row(
+                children: [
+                  _tab(
+                    const ValueKey('pvp-horong-records-tab-mine'),
+                    '내 기록',
+                    false,
+                  ),
+                  const SizedBox(width: 6),
+                  _tab(
+                    const ValueKey('pvp-horong-records-tab-server'),
+                    '서버 기록',
+                    true,
+                  ),
+                ],
+              ),
+            ),
+            const SizedBox(height: 8),
+            Flexible(
+              child: SingleChildScrollView(
+                padding: const EdgeInsets.only(right: 8),
+                child: _server ? _serverBody() : _mineBody(progress),
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+
+  Widget _mineBody(PvpHorongProgress progress) {
+    return Column(
+      key: const ValueKey('pvp-horong-records-mine'),
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        Text(
+          progress.highestClearedLevel == 0
+              ? '아직 클리어한 단계가 없어요'
+              : '최고 클리어 Lv.${progress.highestClearedLevel}',
+          style: const TextStyle(
+            color: PvpPalette.accent,
+            fontWeight: FontWeight.w800,
+            fontSize: 14,
+          ),
+        ),
+        const SizedBox(height: 6),
+        for (var lv = 1; lv <= pvpHorongMaxLevel; lv++)
+          Container(
+            margin: const EdgeInsets.only(bottom: 4),
+            padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
+            decoration: BoxDecoration(
+              color: PvpPalette.panelSoft,
+              borderRadius: BorderRadius.circular(8),
+            ),
+            child: Row(
+              children: [
+                SizedBox(
+                  width: 56,
+                  child: Text(
+                    'Lv.$lv',
+                    style: const TextStyle(
+                      color: PvpPalette.ink,
+                      fontWeight: FontWeight.w900,
+                    ),
+                  ),
+                ),
+                Expanded(
+                  child: Text(
+                    progress.isCleared(lv)
+                        ? '클리어'
+                        : progress.isUnlocked(lv)
+                        ? '도전 가능'
+                        : '잠김',
+                    style: TextStyle(
+                      color: progress.isCleared(lv)
+                          ? PvpPalette.me
+                          : PvpPalette.soft,
+                      fontWeight: FontWeight.w700,
+                      fontSize: 13,
+                    ),
+                  ),
+                ),
+                Text(
+                  progress.bestScoreOf(lv) > 0
+                      ? '최고 ${formatPvpScore(progress.bestScoreOf(lv))}점'
+                      : '-',
+                  key: ValueKey('pvp-horong-records-best-$lv'),
+                  style: const TextStyle(
+                    color: PvpPalette.ink,
+                    fontWeight: FontWeight.w800,
+                    fontSize: 13,
+                  ),
+                ),
+              ],
+            ),
+          ),
+      ],
+    );
+  }
+
+  Widget _serverBody() {
+    // 호롱이와 대결 점수는 지금 기기(SharedPreferences)에만 저장된다.
+    // 서버 랭킹 컬렉션과 보안 규칙이 아직 없어 서버 기록은 불러올 수 없다.
+    return Container(
+      key: const ValueKey('pvp-horong-records-server'),
+      padding: const EdgeInsets.all(14),
+      decoration: BoxDecoration(
+        color: PvpPalette.panelSoft,
+        borderRadius: BorderRadius.circular(10),
+      ),
+      child: const Text(
+        '호롱이와 대결 기록은 아직 이 기기에만 저장돼요.\n서버 기록은 준비 중이에요.',
+        style: TextStyle(color: PvpPalette.ink, fontSize: 14, height: 1.4),
+      ),
+    );
+  }
 }

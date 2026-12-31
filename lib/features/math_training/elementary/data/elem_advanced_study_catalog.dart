@@ -1,16 +1,169 @@
+import 'advanced/h1_counting_advanced.dart';
+import 'advanced/h1_set_hard_addon.dart';
+import 'advanced/h1_prop_hard_addon.dart';
+import 'advanced/h1_fn_hard_addon.dart';
+import 'advanced/h3_comb_advanced.dart';
+import 'advanced/h3_comb_hard_addon.dart';
+import 'advanced/h1_line_hard_addon.dart';
+import 'advanced/h1_circle_movement_hard_addon.dart';
+import 'advanced/h2_explog_hard_addon.dart';
+import 'advanced/h1_equation_advanced.dart';
+import 'advanced/h2_seq_hard_addon.dart';
+import 'advanced/h2_limit_hard_addon.dart';
+import 'advanced/h2_trig_hard_addon.dart';
+import 'advanced/h1_polynomial_advanced.dart';
 import '../domain/elem_advanced.dart';
 import '../domain/elem_advanced_study.dart';
+import '../domain/elem_concept_ox.dart';
 import '../domain/elem_course.dart';
+import 'ox/adv_type_ox_h1.dart';
 
 /// Explicitly audited types. A title alone is not proof of generation order.
 abstract final class ElemAdvancedStudyCatalog {
   static List<ElemAdvancedTypePlan>? plans(
     String unitId,
     ElemAdvancedStep step,
+  ) =>
+      attachHighSchoolAdvTypeOx(unitId, step, _plans(unitId, step));
+
+  static List<ElemAdvancedTypePlan>? _plans(
+    String unitId,
+    ElemAdvancedStep step,
   ) {
     final level = step.level.number;
     final pages = step.guideScreens;
     switch (unitId) {
+      case 'h1-counting':
+        return h1CountingStudyPlans(step);
+      case 'h1-set':
+        if (level < 2 || level > 4) return null;
+        if (pages.length != 3) return null;
+        final added = switch (level) {
+          2 => <ElemAdvancedTypePlan>[
+              ElemAdvancedTypePlan([3], h1SetHardGuide02, coaching: h1SetCoach02),
+              ElemAdvancedTypePlan([4], h1SetHardGuide03, coaching: h1SetCoach03),
+              ElemAdvancedTypePlan([5], h1SetHardGuide06, coaching: h1SetCoach06),
+          ],
+          3 => <ElemAdvancedTypePlan>[
+              ElemAdvancedTypePlan([3], h1SetHardGuide01, coaching: h1SetCoach01),
+              ElemAdvancedTypePlan([4], h1SetHardGuide04, coaching: h1SetCoach04),
+              ElemAdvancedTypePlan([5], h1SetHardGuide05, coaching: h1SetCoach05),
+          ],
+          4 => <ElemAdvancedTypePlan>[
+              ElemAdvancedTypePlan([3], h1SetHardGuide07, coaching: h1SetCoach07),
+          ],
+          _ => const <ElemAdvancedTypePlan>[],
+        };
+        if (step.typeTitles.length != 3 + added.length) return null;
+        return [
+          for (var i = 0; i < 3; i++)
+            ElemAdvancedTypePlan([i], [
+              ElemScreen(
+                title: pages[i].title,
+                lines: pages[i].lines,
+                figure: pages[i].figure,
+                figures: pages[i].figures,
+                figureOpen: pages[i].figureOpen,
+                check: pages[i].check,
+              ),
+            ]),
+          ...added,
+        ];
+      case 'h1-prop':
+        if (level != 3) return null;
+        if (pages.length != 3) return null;
+        final added = switch (level) {
+          3 => <ElemAdvancedTypePlan>[
+              ElemAdvancedTypePlan([3], h1PropHardGuide09, coaching: h1PropCoach09),
+              ElemAdvancedTypePlan([4], h1PropHardGuide10, coaching: h1PropCoach10),
+              ElemAdvancedTypePlan([5], h1PropHardGuide11, coaching: h1PropCoach11),
+              ElemAdvancedTypePlan([6], h1PropHardGuide15, coaching: h1PropCoach15),
+          ],
+          _ => const <ElemAdvancedTypePlan>[],
+        };
+        if (step.typeTitles.length != 3 + added.length) return null;
+        return [
+          for (var i = 0; i < 3; i++)
+            ElemAdvancedTypePlan([i], [
+              ElemScreen(
+                title: pages[i].title,
+                lines: pages[i].lines,
+                figure: pages[i].figure,
+                figures: pages[i].figures,
+                figureOpen: pages[i].figureOpen,
+                check: pages[i].check,
+              ),
+            ]),
+          ...added,
+        ];
+      case 'h1-fn':
+        if (level < 2 || level > 4) return null;
+        if (pages.length != 3) return null;
+        final added = switch (level) {
+          2 => <ElemAdvancedTypePlan>[
+              ElemAdvancedTypePlan([3], h1FnHardGuide04, coaching: h1FnCoach04),
+              ElemAdvancedTypePlan([4], h1FnHardGuide08, coaching: h1FnCoach08),
+              ElemAdvancedTypePlan([5], h1FnHardGuide12, coaching: h1FnCoach12),
+              ElemAdvancedTypePlan([6], h1FnHardGuide13, coaching: h1FnCoach13),
+          ],
+          3 => <ElemAdvancedTypePlan>[
+              ElemAdvancedTypePlan([3], h1FnHardGuide05, coaching: h1FnCoach05),
+              ElemAdvancedTypePlan([4], h1FnHardGuide06, coaching: h1FnCoach06),
+              ElemAdvancedTypePlan([5], h1FnHardGuide10, coaching: h1FnCoach10),
+              ElemAdvancedTypePlan([6], h1FnHardGuide14, coaching: h1FnCoach14),
+          ],
+          4 => <ElemAdvancedTypePlan>[
+              ElemAdvancedTypePlan([3], h1FnHardGuide02, coaching: h1FnCoach02),
+              ElemAdvancedTypePlan([4], h1FnHardGuide03, coaching: h1FnCoach03),
+          ],
+          _ => const <ElemAdvancedTypePlan>[],
+        };
+        if (step.typeTitles.length != 3 + added.length) return null;
+        return [
+          for (var i = 0; i < 3; i++)
+            ElemAdvancedTypePlan([i], [
+              ElemScreen(
+                title: pages[i].title,
+                lines: pages[i].lines,
+                figure: pages[i].figure,
+                figures: pages[i].figures,
+                figureOpen: pages[i].figureOpen,
+                check: pages[i].check,
+              ),
+            ]),
+          ...added,
+        ];
+      case 'h1-line':
+        if(pages.length != 3) return null;
+        return [
+          for(var i=0;i<3;i++) ElemAdvancedTypePlan([i],[pages[i]]),
+          ...switch(level){
+            2=>const [ElemAdvancedTypePlan([3],[],coaching:h1LineCoach03),ElemAdvancedTypePlan([4],[],coaching:h1LineCoach05),ElemAdvancedTypePlan([5],[],coaching:h1LineCoach08)],
+            3=>const [ElemAdvancedTypePlan([3],[],coaching:h1LineCoach07)],
+            4=>const [ElemAdvancedTypePlan([3],[],coaching:h1LineCoach01),ElemAdvancedTypePlan([4],[],coaching:h1LineCoach04),ElemAdvancedTypePlan([5],[],coaching:h1LineCoach06)],
+            _=>const <ElemAdvancedTypePlan>[],
+          },
+        ];
+      case 'h1-circle':
+        if(pages.length != 3) return null;
+        return [
+          for(var i=0;i<3;i++) ElemAdvancedTypePlan([i],[pages[i]]),
+          ...switch(level){
+            2=>const [ElemAdvancedTypePlan([3],[],coaching:h1CircleCoach09),ElemAdvancedTypePlan([4],[],coaching:h1CircleCoach11)],
+            3=>const [ElemAdvancedTypePlan([3],[],coaching:h1CircleCoach12)],
+            4=>const [ElemAdvancedTypePlan([3],[],coaching:h1CircleCoach13)],
+            _=>const <ElemAdvancedTypePlan>[],
+          },
+        ];
+      case 'h1-movement':
+        if(pages.isEmpty)return null;
+        if(level==3)return [ElemAdvancedTypePlan(const [0,2,4,6,8,10],pages),const ElemAdvancedTypePlan([1],[],coaching:h1MovCoach14),const ElemAdvancedTypePlan([3],[],coaching:h1MovCoach15)];
+        if(level==5)return [ElemAdvancedTypePlan(const [0,2],pages)];
+        return null;
+      case 'h1-polynomial':
+        return h1PolynomialStudyPlans(step);
+      case 'h1-equation':
+        return h1EquationStudyPlans(step);
       case 'm1-integer':
         if (level != 3) return null;
         return _map(step, pages, [
@@ -107,8 +260,8 @@ abstract final class ElemAdvancedStudyCatalog {
         return null;
       case 'h3-comb':
         if (level == 2 || level == 4) {
-          return _map(
-            step,
+          final legacy = _map(
+            level == 2 ? h3CombBaselineLadder.step(2)! : step,
             pages,
             [
               [0],
@@ -138,13 +291,17 @@ abstract final class ElemAdvancedStudyCatalog {
                 ),
             },
           );
+          if (level == 4) return legacy;
+          if (legacy == null || step.typeTitles.length != 5) return null;
+          return [
+            ...legacy,
+            ElemAdvancedTypePlan([3], h3CombHardGuide10, coaching: h3CombCoach10),
+            ElemAdvancedTypePlan([4], h3CombHardGuide13, coaching: h3CombCoach13),
+          ];
         }
-        if (level == 3)
-          return _map(step, pages, [
-            [0],
-            [1],
-            [2],
-          ]);
+        if (level == 3) {
+          return _map(h3CombBaselineLadder.step(3)!, pages, [[0], [1], [2]]);
+        }
         if (level == 5)
           return _map(
             step,
@@ -220,13 +377,195 @@ abstract final class ElemAdvancedStudyCatalog {
             },
           );
         return null;
+      case 'h2-explog':
+        if (level < 2 || level > 5) return null;
+        if (pages.length < 3) return null;
+        final existingCount = level == 5 ? 4 : 3;
+        final added = switch (level) {
+          2 => <ElemAdvancedTypePlan>[
+              ElemAdvancedTypePlan([3], h2ExpLogGuide01, coaching: h2ExpLogCoach01),
+              ElemAdvancedTypePlan([4], h2ExpLogGuide09, coaching: h2ExpLogCoach09),
+              ElemAdvancedTypePlan([5], h2ExpLogGuide13, coaching: h2ExpLogCoach13),
+          ],
+          3 => <ElemAdvancedTypePlan>[
+              ElemAdvancedTypePlan([3], h2ExpLogGuide02, coaching: h2ExpLogCoach02),
+              ElemAdvancedTypePlan([4], h2ExpLogGuide04, coaching: h2ExpLogCoach04),
+              ElemAdvancedTypePlan([5], h2ExpLogGuide10, coaching: h2ExpLogCoach10),
+          ],
+          4 => <ElemAdvancedTypePlan>[
+              ElemAdvancedTypePlan([3], h2ExpLogGuide07, coaching: h2ExpLogCoach07),
+              ElemAdvancedTypePlan([4], h2ExpLogGuide11, coaching: h2ExpLogCoach11),
+              ElemAdvancedTypePlan([5], h2ExpLogGuide14, coaching: h2ExpLogCoach14),
+          ],
+          5 => <ElemAdvancedTypePlan>[
+              ElemAdvancedTypePlan([4], h2ExpLogGuide08, coaching: h2ExpLogCoach08),
+              ElemAdvancedTypePlan([5], h2ExpLogGuide12, coaching: h2ExpLogCoach12),
+          ],
+          _ => <ElemAdvancedTypePlan>[],
+        };
+        if (step.typeTitles.length != existingCount + added.length) return null;
+        return [
+          for (var i = 0; i < existingCount; i++)
+            ElemAdvancedTypePlan([i], [
+              ElemScreen(
+                title: pages[i < pages.length ? i : pages.length - 1].title,
+                lines: pages[i < pages.length ? i : pages.length - 1].lines,
+                figure: pages[i < pages.length ? i : pages.length - 1].figure,
+                figures: pages[i < pages.length ? i : pages.length - 1].figures,
+                figureOpen: pages[i < pages.length ? i : pages.length - 1].figureOpen,
+                check: pages[i < pages.length ? i : pages.length - 1].check,
+              ),
+            ]),
+          ...added,
+        ];
+      case 'h2-trig':
+        if (level < 2 || level > 5) return null;
+        final existingCount = level == 5 ? 4 : 3;
+        if (pages.length < existingCount) return null;
+        final added = switch (level) {
+          2 => <ElemAdvancedTypePlan>[
+              ElemAdvancedTypePlan([3], h2TrigGuide04, coaching: h2TrigCoach04),
+              ElemAdvancedTypePlan([4], h2TrigGuide07, coaching: h2TrigCoach07),
+          ],
+          3 => <ElemAdvancedTypePlan>[
+              ElemAdvancedTypePlan([3], h2TrigGuide01, coaching: h2TrigCoach01),
+              ElemAdvancedTypePlan([4], h2TrigGuide08, coaching: h2TrigCoach08),
+              ElemAdvancedTypePlan([5], h2TrigGuide09, coaching: h2TrigCoach09),
+              ElemAdvancedTypePlan([6], h2TrigGuide10, coaching: h2TrigCoach10),
+          ],
+          4 => <ElemAdvancedTypePlan>[
+              ElemAdvancedTypePlan([3], h2TrigGuide02, coaching: h2TrigCoach02),
+              ElemAdvancedTypePlan([4], h2TrigGuide03, coaching: h2TrigCoach03),
+              ElemAdvancedTypePlan([5], h2TrigGuide06, coaching: h2TrigCoach06),
+              ElemAdvancedTypePlan([6], h2TrigGuide11, coaching: h2TrigCoach11),
+              ElemAdvancedTypePlan([7], h2TrigGuide14, coaching: h2TrigCoach14),
+          ],
+          5 => <ElemAdvancedTypePlan>[
+              ElemAdvancedTypePlan([4], h2TrigGuide05, coaching: h2TrigCoach05),
+              ElemAdvancedTypePlan([5], h2TrigGuide12, coaching: h2TrigCoach12),
+              ElemAdvancedTypePlan([6], h2TrigGuide13, coaching: h2TrigCoach13),
+          ],
+          _ => <ElemAdvancedTypePlan>[],
+        };
+        if (step.typeTitles.length != existingCount + added.length) return null;
+        return [
+          for (var i = 0; i < existingCount; i++)
+            ElemAdvancedTypePlan([i], [pages[i]]),
+          ...added,
+        ];
+      case 'h2-seq':
+        if (level < 2 || level > 5) return null;
+        if (pages.length < 3) return null;
+        final existingCount = level == 5 ? 4 : 3;
+        final added = switch (level) {
+          2 => <ElemAdvancedTypePlan>[
+              ElemAdvancedTypePlan([3], h2SeqGuide08, coaching: h2SeqCoach08),
+              ElemAdvancedTypePlan([4], h2SeqGuide02, coaching: h2SeqCoach02),
+              ElemAdvancedTypePlan([5], h2SeqGuide04, coaching: h2SeqCoach04),
+              ElemAdvancedTypePlan([6], h2SeqGuide03, coaching: h2SeqCoach03),
+          ],
+          3 => <ElemAdvancedTypePlan>[
+              ElemAdvancedTypePlan([3], h2SeqGuide05, coaching: h2SeqCoach05),
+              ElemAdvancedTypePlan([4], h2SeqGuide06, coaching: h2SeqCoach06),
+              ElemAdvancedTypePlan([5], h2SeqGuide09, coaching: h2SeqCoach09),
+          ],
+          4 => <ElemAdvancedTypePlan>[
+              ElemAdvancedTypePlan([3], h2SeqGuide07, coaching: h2SeqCoach07),
+          ],
+          5 => <ElemAdvancedTypePlan>[
+              ElemAdvancedTypePlan([4], h2SeqGuide01, coaching: h2SeqCoach01),
+              ElemAdvancedTypePlan([5], h2SeqGuide11, coaching: h2SeqCoach11),
+          ],
+          _ => <ElemAdvancedTypePlan>[],
+        };
+        if (step.typeTitles.length != existingCount + added.length) return null;
+        return [
+          for (var i = 0; i < existingCount; i++)
+            ElemAdvancedTypePlan([i], [
+              ElemScreen(
+                title: pages[i < pages.length ? i : pages.length - 1].title,
+                lines: pages[i < pages.length ? i : pages.length - 1].lines,
+                figure: pages[i < pages.length ? i : pages.length - 1].figure,
+                figures: pages[i < pages.length ? i : pages.length - 1].figures,
+                figureOpen: pages[i < pages.length ? i : pages.length - 1].figureOpen,
+                check: pages[i < pages.length ? i : pages.length - 1].check,
+              ),
+            ]),
+          ...added,
+        ];
       case 'h2-limit':
+        if (level < 2 || level > 5) return null;
+        if (level <= 3) {
+          return _map(
+            step,
+            pages,
+            [
+              [0],
+              [1],
+              [2],
+            ],
+            ox: level == 2
+                ? const {
+                    1: [
+                      ElemConceptOxItem(
+                        statement:
+                            'x = a에서 불연속인 함수 f(x)와 연속인 함수 g(x)의 곱 f(x)g(x)는 g(a) = 0이면 x = a에서 연속이다. (단, f(x)의 좌극한·우극한이 모두 유한하다.)',
+                        answer: true,
+                        reason:
+                            'f(x)의 좌극한·우극한과 함숫값이 달라도 g(a) = 0이 곱해지면 세 값이 모두 0으로 같아져 연속이 돼요.',
+                        misconceptionTag: 'lim_prod_zero_kills_jump',
+                      ),
+                      ElemConceptOxItem(
+                        statement:
+                            '두 함수 f(x), g(x)의 곱 f(x)g(x)가 x = a에서 연속이면 f(x)와 g(x)도 모두 x = a에서 연속이다.',
+                        answer: false,
+                        reason:
+                            'f(x)가 x = a에서 불연속이어도 연속인 g(x)가 g(a) = 0이면 곱함수 f(x)g(x)는 연속이 될 수 있어요.',
+                        misconceptionTag: 'lim_prod_converse_false',
+                      ),
+                      ElemConceptOxItem(
+                        statement:
+                            'x = a에서 불연속인 두 함수 f(x), g(x)의 곱 f(x)g(x)는 x = a에서 연속이 될 수 없다.',
+                        answer: false,
+                        reason:
+                            '반례로 x < 0에서 −1, x ≥ 0에서 1인 f(x)와 같은 함수 g(x) = f(x)는 둘 다 x = 0에서 불연속이지만 곱 f(x)g(x) = 1은 연속이에요.',
+                        misconceptionTag: 'lim_prod_two_discont_can_cont',
+                      ),
+                    ],
+                  }
+                : const {},
+          );
+        }
+        if (level == 4) {
+          if (pages.length < 3 || step.typeTitles.length != 9) return null;
+          return [
+            for (var i = 0; i < 3; i++)
+              ElemAdvancedTypePlan([i], [pages[i]]),
+            ElemAdvancedTypePlan([3], h2LimitGuide01, coaching: h2LimitCoach01),
+            ElemAdvancedTypePlan([4], h2LimitGuide04, coaching: h2LimitCoach04),
+            ElemAdvancedTypePlan([5], h2LimitGuide05, coaching: h2LimitCoach05),
+            ElemAdvancedTypePlan([6], h2LimitGuide06, coaching: h2LimitCoach06),
+            ElemAdvancedTypePlan([7], h2LimitGuide08, coaching: h2LimitCoach08),
+            ElemAdvancedTypePlan([8], h2LimitGuide10, coaching: h2LimitCoach10),
+          ];
+        }
+        if (step.typeTitles.length != 9) return null;
+        return [
+          ElemAdvancedTypePlan([0], h2LimitGuide02, coaching: h2LimitCoach02),
+          ElemAdvancedTypePlan([1], h2LimitGuide03, coaching: h2LimitCoach03),
+          ElemAdvancedTypePlan([2], h2LimitGuide07, coaching: h2LimitCoach07),
+          ElemAdvancedTypePlan([3], h2LimitGuide09, coaching: h2LimitCoach09),
+          ElemAdvancedTypePlan([4], h2LimitGuide11, coaching: h2LimitCoach11),
+          ElemAdvancedTypePlan([5], h2LimitGuide12, coaching: h2LimitCoach12),
+          ElemAdvancedTypePlan([6], h2LimitGuide13, coaching: h2LimitCoach13),
+          ElemAdvancedTypePlan([7], h2LimitGuide14, coaching: h2LimitCoach14),
+          ElemAdvancedTypePlan([8], h2LimitGuide15, coaching: h2LimitCoach15),
+        ];
       case 'h2-diff':
       case 'h2-integ':
       case 'h3-vec':
       case 'h3-space':
       case 'h3-integ2':
-      case 'h1-set':
         return level >= 2 && level <= 4
             ? _map(step, pages, [
                 [0],
@@ -406,6 +745,7 @@ abstract final class ElemAdvancedStudyCatalog {
     List<ElemScreen> pages,
     List<List<int>> pageSlots, {
     Map<int, ElemScreen> extras = const {},
+    Map<int, List<ElemConceptOxItem>> ox = const {},
   }) {
     if (pageSlots.length != step.typeTitles.length ||
         pageSlots.indexed.any(
@@ -430,6 +770,7 @@ abstract final class ElemAdvancedStudyCatalog {
               ),
             if (extras[slot] case final extra?) extra,
           ],
+          ox: ox[slot] ?? const [],
         ),
     ];
   }

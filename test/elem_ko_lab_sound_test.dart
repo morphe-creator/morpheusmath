@@ -66,7 +66,9 @@ Future<void> tapKey(WidgetTester t, String id) async {
 
 void main() {
   testWidgets('국어 공용 연습은 보기 선택이 아니라 첫 확정에서만 정오답음을 낸다', (t) async {
-    SharedPreferences.setMockInitialValues({});
+    SharedPreferences.setMockInitialValues({
+    'direct_content_unlocks_v1': <String>['learningPass:elem_korean_12:all'],
+  });
     final prefs = await SharedPreferences.getInstance();
     final sound = _Sound();
     await t.binding.setSurfaceSize(const Size(820, 420));
@@ -127,7 +129,9 @@ void main() {
     (2, const Size(820, 390)),
   ]) {
     testWidgets('초등 국어 $grade학년의 타이틀 설정과 실제 낭독 정지', (t) async {
-      SharedPreferences.setMockInitialValues({});
+      SharedPreferences.setMockInitialValues({
+    'direct_content_unlocks_v1': <String>['learningPass:elem_korean_12:all'],
+  });
       final prefs = await SharedPreferences.getInstance();
       final sound = _Sound();
       final voice = _Voice();

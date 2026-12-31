@@ -14,7 +14,7 @@ Flutter 학습 앱. 패키지 `com.morpheus_academy.app`.
 | `android/` | 유일한 Android 모듈. applicationId `com.morpheus_academy.app` |
 | `ios/` | iOS 러너 |
 | `assets/` | 앱에 실리는 그림·단어 JSON·사운드 |
-| `pubspec.yaml` | 버전·의존성·번들 에셋. 현재 `1.1.0+44` (버전 정본) |
+| `pubspec.yaml` | 버전·의존성·번들 에셋. 현재 `1.2.0+45` (버전 정본) |
 | `lib/core/constants/app_launch_config.dart` | 패키지 ID·스토어명·빌드번호 동기화 |
 
 교실 허브는 `lib/features/main/presentation/classroom_hub_screen.dart`.  
@@ -58,7 +58,7 @@ flutter test
 
 ```powershell
 flutter build appbundle --release
-node tool/repack_aab_native.js build\app\outputs\bundle\release\app-release.aab 모페스쿨_1.1.0+44.aab
+node tool/repack_aab_native.js build\app\outputs\bundle\release\app-release.aab 모페스쿨_1.2.0+45.aab
 ```
 
 업로드 파일은 재포장본이다. Gradle `app-release.aab` 를 그대로 올리지 않는다.

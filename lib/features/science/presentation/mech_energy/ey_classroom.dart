@@ -11,6 +11,7 @@ import 'package:morpheusmath/features/science/presentation/mech_energy/ey_topic_
 import '../science_math_unit_map.dart';
 import 'ey_live_worksheet.dart';
 import 'package:morpheusmath/core/learning_pass/learning_pass.dart';
+import 'package:morpheusmath/core/learning_pass/learning_pass_sheet.dart';
 import 'package:morpheusmath/features/worksheet_export/learning_tree_actions.dart';
 
 class EyClassroom extends ConsumerStatefulWidget {
@@ -33,6 +34,22 @@ class _EyClassroomState extends ConsumerState<EyClassroom> {
       );
       if (mounted && changed) setState(() {});
     });
+  }
+
+  /// 이용권 도입 전에 이 대단원을 이미 공부한 학생은 막지 않는다.
+  bool _groupStarted(EyGroup group, Map<String, dynamic> records) =>
+      MechEnergyCatalog.levelsOf(group).any((l) => records.containsKey(l.id));
+
+  /// 대단원 Ⅰ은 맛보기. Ⅱ·Ⅲ은 그 대단원 이용권(또는 전단원)이 있어야 연다.
+  Future<bool> _gateGroup(EyGroup group) async {
+    final records = ref.read(scienceScoreRepositoryProvider).getAllBestRecords();
+    return ensureLearningPassUnit(
+      context,
+      subject: eyLearningPassSubject,
+      unitId: group.zoneId,
+      started: _groupStarted(group, records),
+      accent: const Color(MechEnergyCatalog.zoneAccent),
+    );
   }
 
   Future<void> _open(String id) async {
@@ -81,17 +98,19 @@ class _EyClassroomState extends ConsumerState<EyClassroom> {
       );
     }
 
-    void visit(String id) {
-      if (stateOf(id).$1) {
-        _open(id);
-      } else {
+    Future<void> visit(String id) async {
+      if (!stateOf(id).$1) {
         ScaffoldMessenger.of(context)
           ..hideCurrentSnackBar()
           ..showSnackBar(
             const SnackBar(content: Text('이 대단원의 앞 학습부터 마치면 열려요.')),
           );
+        return;
       }
+      if (!await _gateGroup(group) || !mounted) return;
+      await _open(id);
     }
+
 
     ScienceMathMapStage stage(String title, String id) =>
         ScienceMathMapStage(id, title, stateOf(id).$2, () => visit(id));

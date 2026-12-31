@@ -14,6 +14,8 @@ library;
 
 import 'dart:math';
 
+import 'h2_trig_hard_addon.dart';
+
 import 'package:morpheusmath/features/math_training/elementary/data/advanced/h2_trig_guides.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/high2_trig_kit.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_advanced.dart';
@@ -176,10 +178,12 @@ ElemAdvancedItem _lv2Compare(Random r) {
   ], '한 삼각함수 값에서 다른 값을 구할 때는 「크기는 sin²θ + cos²θ = 1이나 직각삼각형으로, 부호는 사분면으로」 두 단계로 나눠요.');
 }
 
-ElemAdvancedItem h2TrigLv2(Random r, int i) => switch (i % 3) {
+ElemAdvancedItem h2TrigLv2(Random r, int i) => switch (i % 5) {
       0 => _lv2Hap(r),
       1 => _lv2Sum(r),
-      _ => _lv2Compare(r),
+      2 => _lv2Compare(r),
+      3 => h2TrigHardGenLv2(r, 0),
+      _ => h2TrigHardGenLv2(r, 1),
     };
 
 // ───────────────────────── Lv 3 ─────────────────────────
@@ -230,6 +234,7 @@ ElemAdvancedItem _lv3Hap(Random r) {
   }
 
   final stmts = [for (var j = 0; j < 3; j++) make(kinds[j], want[j])];
+  if (stmts.map((s) => s.text).toSet().length != stmts.length) return _lv3Hap(r);
   return _hap('함수 f(x) = $fx에 대하여', stmts, 'y = a sin bx + d는 「|a|는 높이, b는 주기 {2π/b}, d는 위아래 이동」으로 나눠 읽어요. 대칭은 f(−x)를 계산해 f(x) · −f(x)와 비교해요.');
 }
 
@@ -284,10 +289,14 @@ ElemAdvancedItem _lv3Compare(Random r) {
   }
 }
 
-ElemAdvancedItem h2TrigLv3(Random r, int i) => switch (i % 3) {
+ElemAdvancedItem h2TrigLv3(Random r, int i) => switch (i % 7) {
       0 => _lv3Hap(r),
       1 => _lv3MaxMin(r),
-      _ => _lv3Compare(r),
+      2 => _lv3Compare(r),
+      3 => h2TrigHardGenLv3(r, 0),
+      4 => h2TrigHardGenLv3(r, 1),
+      5 => h2TrigHardGenLv3(r, 2),
+      _ => h2TrigHardGenLv3(r, 3),
     };
 
 // ───────────────────────── Lv 4 ─────────────────────────
@@ -412,10 +421,15 @@ ElemAdvancedItem _lv4Compare(Random r) {
   ], '치환한 부등식은 「t의 범위(−1 ≤ t ≤ 1)에서 늘 양수 · 음수인 인수」를 먼저 찾아 지워요. 음수로 나누면 부등호 방향이 바뀌어요.');
 }
 
-ElemAdvancedItem h2TrigLv4(Random r, int i) => switch (i % 3) {
+ElemAdvancedItem h2TrigLv4(Random r, int i) => switch (i % 8) {
       0 => _lv4Hap(r),
       1 => _lv4Roots(r),
-      _ => _lv4Compare(r),
+      2 => _lv4Compare(r),
+      3 => h2TrigHardGenLv4(r, 0),
+      4 => h2TrigHardGenLv4(r, 1),
+      5 => h2TrigHardGenLv4(r, 2),
+      6 => h2TrigHardGenLv4(r, 3),
+      _ => h2TrigHardGenLv4(r, 4),
     };
 
 // ───────────────────────── Lv 5 ─────────────────────────
@@ -543,11 +557,14 @@ ElemAdvancedItem _lv5Compare(Random r) {
   ], '두 변과 그 끼인각이 아닌 한 각이 주어지면(SSA) 삼각형이 둘일 수 있어요. 사인법칙이면 sin B = k에서 B와 180° − B를 모두 확인하고, 코사인법칙이면 c에 대한 이차방정식의 양수인 근을 세요.');
 }
 
-ElemAdvancedItem h2TrigLv5(Random r, int i) => switch (i % 4) {
+ElemAdvancedItem h2TrigLv5(Random r, int i) => switch (i % 7) {
       0 => _lv5Sym(r),
       1 => _lv5Inter(r),
       2 => _lv5Hap(r),
-      _ => _lv5Compare(r),
+      3 => _lv5Compare(r),
+      4 => h2TrigHardGenLv5(r, 0),
+      5 => h2TrigHardGenLv5(r, 1),
+      _ => h2TrigHardGenLv5(r, 2),
     };
 
 final ElemAdvancedLadder h2TrigLadder = ElemAdvancedLadder(
@@ -558,7 +575,7 @@ final ElemAdvancedLadder h2TrigLadder = ElemAdvancedLadder(
       level: ElemAdvancedLevel.applied,
       title: '값 · 부호 · 각의 변환 ㄱ·ㄴ·ㄷ · sin θ + cos θ의 활용 · 풀이 비교(사분면의 부호)',
       summary: '삼각함수의 값과 부호, 각의 변환을 ㄱ·ㄴ·ㄷ으로 판단하고, sin θ + cos θ에서 곱과 네제곱의 합을 구하고, 사분면으로 부호를 정한 풀이와 놓친 풀이를 비교해요.',
-      typeTitles: const ['ㄱ·ㄴ·ㄷ 삼각함수의 값 · 부호 · 각의 변환', 'sin⁴θ + cos⁴θ · |sin θ − cos θ|', '풀이 1 vs 풀이 2 사분면의 부호'],
+      typeTitles: const ['ㄱ·ㄴ·ㄷ 삼각함수의 값 · 부호 · 각의 변환', 'sin⁴θ + cos⁴θ · |sin θ − cos θ|', '풀이 1 vs 풀이 2 사분면의 부호', '최댓값·주기·한 점으로 정하는 사인함수', '배각 방정식의 근의 합'],
       seconds: 80,
       gen: h2TrigLv2,
       guideSource: h2TrigGuideLv2,
@@ -567,7 +584,7 @@ final ElemAdvancedLadder h2TrigLadder = ElemAdvancedLadder(
       level: ElemAdvancedLevel.deep,
       title: '그래프의 성질 ㄱ·ㄴ·ㄷ · 치환한 최대 · 최소 · 풀이 비교(바뀌는 범위)',
       summary: 'y = a sin bx + d의 주기 · 최댓값 · 대칭을 ㄱ·ㄴ·ㄷ으로 가리고, cos²x와 sin x가 섞인 함수의 최댓값과 최솟값을 치환으로 구하고, sin bx = k의 근을 세는 두 풀이를 비교해요.',
-      typeTitles: const ['ㄱ·ㄴ·ㄷ y = a sin bx + d의 성질', '치환한 이차함수의 최댓값 + 최솟값', '풀이 1 vs 풀이 2 치환한 범위와 주기'],
+      typeTitles: const ['ㄱ·ㄴ·ㄷ y = a sin bx + d의 성질', '치환한 이차함수의 최댓값 + 최솟값', '풀이 1 vs 풀이 2 치환한 범위와 주기', '조건이 정하는 동경과 사분면의 개수', '함숫값과 최솟값 위치로 정하는 사인함수', '치환한 삼각방정식의 근의 합', '삼각부등식을 만족시키는 격자각의 개수'],
       seconds: 100,
       gen: h2TrigLv3,
       guideSource: h2TrigGuideLv3,
@@ -576,7 +593,7 @@ final ElemAdvancedLadder h2TrigLadder = ElemAdvancedLadder(
       level: ElemAdvancedLevel.top,
       title: '사인법칙 · 코사인법칙 ㄱ·ㄴ·ㄷ · 실근의 개수 · 풀이 비교(부등호 방향)',
       summary: '세 변이 주어진 삼각형의 각 · 외접원 · 넓이를 ㄱ·ㄴ·ㄷ으로 판단하고, 치환한 t의 근으로 x의 실근을 세고, 치환한 부등식에서 인수의 부호를 다룬 두 풀이를 비교해요.',
-      typeTitles: const ['ㄱ·ㄴ·ㄷ 사인법칙 · 코사인법칙', 'sin²x + p cos x + k = 0의 실근의 개수', '풀이 1 vs 풀이 2 치환한 부등식의 방향'],
+      typeTitles: const ['ㄱ·ㄴ·ㄷ 사인법칙 · 코사인법칙', 'sin²x + p cos x + k = 0의 실근의 개수', '풀이 1 vs 풀이 2 치환한 부등식의 방향', '둘레가 정해진 부채꼴의 자연수 넓이', '단위원 직사각형의 둘레와 넓이', '절댓값 삼각방정식의 근의 합', '치환한 삼각방정식이 서로 다른 네 실근을 가질 조건', '각의 이등분선의 길이'],
       seconds: 120,
       gen: h2TrigLv4,
       guideSource: h2TrigGuideLv4,
@@ -585,7 +602,7 @@ final ElemAdvancedLadder h2TrigLadder = ElemAdvancedLadder(
       level: ElemAdvancedLevel.challenge,
       title: '대칭성과 근의 합 · 그래프의 교점 · 외접원 도형 복합 ㄱ·ㄴ·ㄷ · 풀이 비교(사인법칙 vs 코사인법칙)',
       summary: '모의고사 21 · 22 · 30번 수준이에요. 대칭축으로 근의 합을 구하고, 곡선 y = sin πx와 직선의 교점을 세고, 외접원과 삼각형을 ㄱ·ㄴ·ㄷ으로 판단하고, 두 삼각형이 생기는 경우를 사인법칙과 코사인법칙으로 비교해요.',
-      typeTitles: const ['대칭성을 이용한 근의 합', '곡선 y = sin πx와 직선의 교점', 'ㄱ·ㄴ·ㄷ 외접원과 삼각형', '풀이 1 vs 풀이 2 사인법칙 vs 코사인법칙'],
+      typeTitles: const ['대칭성을 이용한 근의 합', '곡선 y = sin πx와 직선의 교점', 'ㄱ·ㄴ·ㄷ 외접원과 삼각형', '풀이 1 vs 풀이 2 사인법칙 vs 코사인법칙', '절댓값 사인과 코사인의 합의 교점', '외접원 위 삼각형 넓이의 최댓값', '원에 내접하는 사각형의 넓이'],
       seconds: 150,
       gen: h2TrigLv5,
       guideSource: h2TrigGuideLv5,

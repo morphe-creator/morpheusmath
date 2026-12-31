@@ -164,8 +164,8 @@ ElemAdvancedItem _lv3Hap(Random r) {
       final v = qsub(qn(1), qmul(simp(d1 - p, d1), simp(d2 - q, d2)));
       final bad = qadd(simp(p, d1), simp(q, d2));
       final shown = t ? v : (qeq(bad, v) ? qmul(simp(p, d1), simp(q, d2)) : bad);
-      if (!t && qeq(shown, v)) return (text: '명중률이 각각 ${qs(simp(p, d1))}, ${qs(simp(q, d2))}인 두 사람이 한 번씩 쏠 때 적어도 한 사람이 명중할 확률은 ${qs(qadd(v, (1, 100)))}이다.', truth: false, why: '1 − (둘 다 빗나갈 확률) = ${yo(qs(v))}');
-      return (text: '명중률이 각각 ${qs(simp(p, d1))}, ${qs(simp(q, d2))}인 두 사람이 한 번씩 쏠 때 적어도 한 사람이 명중할 확률은 ${qs(shown)}이다.', truth: t, why: '1 − (둘 다 빗나갈 확률) = ${yo(qs(v))}');
+      if (!t && qeq(shown, v)) return (text: '명중률이 각각 ${qs(simp(p, d1))}, ${qs(simp(q, d2))}인 두 사람이 한 번씩 쏘고 두 사격 결과가 서로 독립일 때 적어도 한 사람이 명중할 확률은 ${qs(qadd(v, (1, 100)))}이다.', truth: false, why: '1 − (둘 다 빗나갈 확률) = ${yo(qs(v))}');
+      return (text: '명중률이 각각 ${qs(simp(p, d1))}, ${qs(simp(q, d2))}인 두 사람이 한 번씩 쏘고 두 사격 결과가 서로 독립일 때 적어도 한 사람이 명중할 확률은 ${qs(shown)}이다.', truth: t, why: '1 − (둘 다 빗나갈 확률) = ${yo(qs(v))}');
     },
   ];
   return m1Hap('다음에 대하여', _uniq(r, makers), '「적어도」는 반대 사건, 「다시 넣지 않음」은 전체가 줄어드는 것을 확인해요.');
@@ -264,7 +264,7 @@ ElemAdvancedItem _lv4Hap(Random r) {
     (t) {
       final (m, n, p, q) = _grid(r);
       final x = m2C(p + q, p), y = m2C(m - p + n - q, m - p), v = x * y, shown = t ? v : x + y;
-      return (text: '가로 $m칸, 세로 $n칸인 바둑판 모양의 길에서 A에서 B까지 최단 거리로 갈 때, 오른쪽으로 $p칸, 위쪽으로 $q칸 간 점 P를 지나는 경우는 $shown가지이다.', truth: t, why: '$x × $y = $v가지예요');
+      return (text: '가로 $m칸, 세로 $n칸인 바둑판 모양의 길에서 왼쪽 아래 꼭짓점 A에서 오른쪽 위 꼭짓점 B까지 최단 거리로 갈 때, A에서 오른쪽으로 $p칸, 위쪽으로 $q칸 간 점 P를 지나는 경우는 $shown가지이다.', truth: t, why: '$x × $y = $v가지예요');
     },
     (t) {
       final k = rnd(r, 4, 7), v = _cards3(k, '3의 배수'), shown = t ? v : v + pick<int>(r, const [2, 4, -2]);

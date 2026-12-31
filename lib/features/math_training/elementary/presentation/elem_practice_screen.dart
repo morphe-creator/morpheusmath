@@ -43,6 +43,8 @@ import 'package:morpheusmath/features/math_training/elementary/presentation/elem
 import 'package:morpheusmath/features/science/presentation/mech_energy/ey_chrome.dart';
 import 'package:morpheusmath/features/science/presentation/mech_energy/ey_concept_view.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_math_text.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_synthetic_board.dart';
+import 'package:morpheusmath/core/learning_nudge/mid_exit_support_dialog.dart' show LearningExitFlag;
 import 'package:morpheusmath/features/horong_orb/data/grade_reward_policy.dart';
 import 'package:morpheusmath/features/horong_orb/data/starlight_shard_wallet.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/elem_final_shard_rewards.dart';
@@ -65,6 +67,7 @@ class ElemPracticeScreen extends ConsumerStatefulWidget {
     this.autoAdvance = const Duration(milliseconds: 800),
     this.questionCount,
     this.onRunReward,
+    this.mirrorStageId,
     this.subunitShardContentGrade,
     this.offerFinalWhenDone = false,
     this.nextLevel,
@@ -73,6 +76,7 @@ class ElemPracticeScreen extends ConsumerStatefulWidget {
     this.skipTypeGuidance = false,
     this.problemSet,
     this.contentGrade,
+    this.exitFlag,
   });
 
   final ElemTree tree;
@@ -90,6 +94,9 @@ class ElemPracticeScreen extends ConsumerStatefulWidget {
   /// 한 회가 끝나면 통과 여부를 넘겨 부른다. 글을 돌려주면 결과 화면에 보상 배지로 보여 준다
   /// (예: 심화 Lv 3·4 최초 클리어 「별빛 결정 +N 획득!」). 진도 저장은 그대로다.
   final Future<String?> Function(bool passed)? onRunReward;
+
+  /// 종합 평가 결과를 기존 /advN 레벨 진도·등급 키에도 함께 기록할 때 쓴다.
+  final String? mirrorStageId;
 
   /// Only the real subunit assessment route opts into shard rewards.
   final int? subunitShardContentGrade;
@@ -109,6 +116,9 @@ class ElemPracticeScreen extends ConsumerStatefulWidget {
   final List<ElemProblem> Function(Random)? problemSet;
   final int? contentGrade;
 
+  /// 중도 이탈 안내용: 한 회를 끝까지 마쳐 결과 화면이 나오면 완료로 표시한다.
+  final LearningExitFlag? exitFlag;
+
   @override
   ConsumerState<ElemPracticeScreen> createState() => _ElemPracticeScreenState();
 }
@@ -121,7 +131,9 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
   int _mockRemaining = 0;
   bool _mockTimedOut = false;
   bool get _isMock => widget.mockGrade != null;
-  bool get _deferredFeedback => _isMock || widget.problemSet != null;
+  // OX learning routes also supply a custom problem set; that does not make them exams.
+  bool get _isLearningOx => _stage.kind == ElemStageKind.conceptCheck && _stage.id.endsWith('/ox');
+  bool get _deferredFeedback => _isMock || (widget.problemSet != null && !_isLearningOx);
   var _index = 0;
   var _input = '';
   var _fracNum = '';
@@ -372,7 +384,7 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
       _answered = true;
       _picked = value;
       _results.add(ok);
-      if (_deferredFeedback) _mockAnswers.add(value);
+      if (_isMock || widget.problemSet != null) _mockAnswers.add(value);
       if (unsure) _unsureIdx.add(_results.length - 1);
       _times.add(_watch.elapsedMilliseconds / 1000);
     });
@@ -392,7 +404,7 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
     }
     _sound(ok);
     ElemPageSfx.play(ok ? ElemSfxEvent.correct : ElemSfxEvent.wrong);
-    if (ok) {
+    if (ok && !_isLearningOx) {
       _advance = Timer(widget.autoAdvance, _next);
     }
   }
@@ -400,7 +412,7 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
   void _next() {
     _advance?.cancel();
     // 마지막 문제에서 「다음」을 빠르게 두 번 눌러도 결과(등급·D 누적)는 한 번만 낸다.
-    if (!mounted || _finished) return;
+    if (!mounted || _finished || (_isLearningOx && !_answered)) return;
     if (_index >= _problems.length - 1) {
       _finish();
       return;
@@ -426,6 +438,7 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
 
   void _finish() {
     if (_finished) return;
+    widget.exitFlag?.completed = true;
     if (_isMock) {
       _mockCountdown?.cancel();
       _stopSpeech();
@@ -474,6 +487,16 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
       averageSeconds: _avg,
       grade: grade,
     ));
+    final mirrorId = widget.mirrorStageId;
+    if (mirrorId != null && mirrorId != _stage.id) {
+      unawaited(_store?.saveRun(
+        mirrorId,
+        passed: verdict == ElemVerdict.passed,
+        correct: _correct,
+        averageSeconds: _avg,
+        grade: grade,
+      ));
+    }
     // 내 학년보다 아래 학년 콘텐츠: 학습은 자유, 구슬·별빛 결정 보상은 없음(학년 미설정·선생님·개발자는 제외).
     final rewardEligible = GradeRewardPolicy.eligibleForId(_prefsOrNull(), widget.tree.id);
     _rewardText = rewardEligible ? null : GradeRewardPolicy.reviewOnlyNote;
@@ -720,7 +743,7 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
                 ),
               ],
             ),
-      bottom: _answered && (_deferredFeedback || !_results.last)
+      bottom: _answered && (_deferredFeedback || _isLearningOx || !_results.last)
           ? _nextRow()
           : (mid && _problem.isChoice ? null : _answerRow()),
     );
@@ -1020,7 +1043,7 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
             ),
           ],
           const SizedBox(height: 4),
-          elemMathText(
+          ElemExplanationText(
             _problem.explanation,
             style: const TextStyle(color: EyChrome.ink, fontSize: 19, height: 1.35, fontWeight: FontWeight.w700),
           ),
@@ -1334,7 +1357,7 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
                 elemMathText('내 답: ${_mockAnswers[i]}'),
                 elemMathText('정답: ${_problems[i].answer}'),
                 const SizedBox(height: 6),
-                elemMathText(_problems[i].explanation),
+                ElemExplanationText(_problems[i].explanation),
                 if (_problems[i].solutionFigure case final figure?)
                   SizedBox(height: 220, child: ElemFigureView(figure, showCaption: true)),
               ],
@@ -1387,7 +1410,7 @@ class _ElemPracticeScreenState extends ConsumerState<ElemPracticeScreen> {
                       children: [
                         elemMathText('내 답: ${_mockAnswers[i]}'),
                         elemMathText('정답: ${_problems[i].answer}'),
-                        elemMathText(_problems[i].explanation),
+                        ElemExplanationText(_problems[i].explanation),
                       ],
                     ),
                 ])),

@@ -97,6 +97,12 @@ service cloud.firestore {
           || request.resource.data.get('inviteCode', '') == resource.data.get('inviteCode', ''));
       allow delete: if isMe(uid);
 
+      // 본인 전용 계정 정보(이메일·구글 이름·사진 주소). 본인만 읽고 쓴다.
+      // 친구·선생님·보호자는 users/{uid}만 읽을 수 있고 이 하위 문서는 읽을 수 없다.
+      match /private/{docId} {
+        allow read, write: if isMe(uid);
+      }
+
       match /fcmTokens/{tokenId} {
         allow read: if isMe(uid);
         allow write: if isMe(uid);
@@ -190,6 +196,51 @@ service cloud.firestore {
           && (!('updatedAt' in request.resource.data)
               || request.resource.data.updatedAt is string);
         allow delete: if isMe(uid);
+      }
+
+      // 선생님·보호자 오답 체크용 문항별 오답 사본.
+      // 본인, 현재 연결된 담당 선생님, 학생이 허용한 보호자만 읽는다.
+      // 친구·다른 학생은 읽을 수 없다. 쓰기는 학생 본인만.
+      match /sharedWrongNotes/{docId} {
+        allow read: if isMe(uid)
+          || isTeacherOfStudent(request.auth.uid, uid)
+          || (signedIn()
+            && exists(/databases/$(database)/documents/users/$(uid)/wrongCheckViewers/$(request.auth.uid)));
+        allow create, update: if isMe(uid)
+          && (
+            (docId == 'meta'
+              && request.resource.data.keys().hasOnly([
+                'version', 'chunkCount', 'itemCount', 'fingerprint', 'updatedAt'
+              ])
+              && request.resource.data.chunkCount is int
+              && request.resource.data.chunkCount >= 0
+              && request.resource.data.chunkCount <= 40)
+            || (docId.matches('^c[0-9]{1,2}$')
+              && request.resource.data.keys().hasOnly(['index', 'payload'])
+              && request.resource.data.payload is string
+              && request.resource.data.payload.size() <= 200000)
+          );
+        allow delete: if isMe(uid);
+      }
+
+      // 학생이 오답 열람을 허용한 보호자. 허용·취소는 학생만, 보호자는 스스로 거둘 수 있다.
+      match /wrongCheckViewers/{viewerUid} {
+        allow read: if isMe(uid) || isMe(viewerUid);
+        allow create, update: if isMe(uid)
+          && viewerUid != uid
+          && request.resource.data.viewerUid == viewerUid
+          && request.resource.data.keys().hasOnly(['viewerUid', 'viewerName', 'grantedAt']);
+        allow delete: if isMe(uid) || isMe(viewerUid);
+      }
+
+      // 보호자의 오답 열람 요청. 요청만으로는 오답을 읽을 수 없다.
+      match /wrongCheckViewerRequests/{viewerUid} {
+        allow read: if isMe(uid) || isMe(viewerUid);
+        allow create, update: if isMe(viewerUid)
+          && viewerUid != uid
+          && request.resource.data.viewerUid == viewerUid
+          && request.resource.data.keys().hasOnly(['viewerUid', 'viewerName', 'createdAt']);
+        allow delete: if isMe(uid) || isMe(viewerUid);
       }
     }
 
@@ -316,9 +367,11 @@ service cloud.firestore {
       allow write: if false;
     }
 
-    // 정규화 이메일 → uid. 친구·선생 찾기용. 본인 이메일만 씀.
+    // 정규화 이메일 → uid. 예전 버전이 쓰던 이메일 찾기용.
+    // 이메일이 다른 사용자에게 드러나지 않게 본인 항목만 읽을 수 있다.
+    // 새 앱은 이 색인을 쓰지 않고, 로그인하면 자기 항목을 지운다.
     match /emailIndex/{emailKey} {
-      allow read: if signedIn();
+      allow read: if signedIn() && resource.data.uid == request.auth.uid;
       allow create, update: if signedIn()
         && request.resource.data.uid == request.auth.uid
         && request.resource.data.email is string
@@ -644,5 +697,19 @@ service cloud.firestore {
     match /blockPvpTournaments/{code} {
       allow read, write: if signedIn();
     }
-  }
+
+    // 만 14세 미만 보호자 동의 기록: 본인(targetUid)만 읽기 가능, 클라이언트 쓰기 전면 금지 (서버 Admin SDK 전용).
+    match /parental_consents/{consentId} {
+      allow read: if signedIn() && resource.data.targetUid == request.auth.uid;
+      allow write: if false;
+    }
+
+    // 보호자 동의 요청 토큰 및 일일 한도 집계: 클라이언트 읽기/쓰기 전면 금지 (서버 Admin SDK 전용).
+    match /parental_consent_requests/{requestId} {
+      allow read, write: if false;
+    }
+
+    match /parental_consent_quota/{quotaId} {
+      allow read, write: if false;
+    }  }
 }

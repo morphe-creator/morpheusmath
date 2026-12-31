@@ -10,6 +10,7 @@ import 'package:morpheusmath/features/science/elementary/data/elem_science_g1_qu
 import 'package:morpheusmath/features/science/elementary/domain/elem_science_models.dart';
 import 'package:morpheusmath/features/science/elementary/domain/elem_science_session.dart';
 import 'package:morpheusmath/features/science/elementary/presentation/elem_science_art.dart';
+import 'package:morpheusmath/features/science/elementary/presentation/elem_science_webp_slot.dart';
 import 'package:morpheusmath/features/science/elementary/presentation/elem_science_practice_screen.dart';
 import 'package:morpheusmath/features/science/elementary/presentation/elem_science_props.dart';
 import 'package:morpheusmath/features/science/elementary/presentation/elem_science_speech.dart';
@@ -251,12 +252,17 @@ void main() {
           final session = ElemScienceSession.build(_everyProblem(unit), random: Random(5));
           expect(session.length, unit.allProblems.length, reason: unit.id);
           for (final p in session) {
-            final art = find.byType(ElemSciArtView);
+            final art = find.byKey(ValueKey('art-${p.id}'));
             final prompt = find.byKey(const ValueKey('elem-sci-prompt'));
             final choice = find.byKey(const ValueKey('elem-sci-choice-0'));
             expect(art, findsOneWidget, reason: '${p.id} 그림 없음');
-            final view = tester.widget<ElemSciArtView>(art);
+            final view = tester.widget(art);
             final id = (view.key! as ValueKey<String>).value.replaceFirst('art-', '');
+            if (elemSciWebpFor(p.id) != null) {
+              expect(view, isA<ElemSciWebpOr>());
+            } else {
+              expect(view, isA<ElemSciArtView>());
+            }
             expect(id, p.id);
             shown.add(id);
             final r = tester.getRect(art);
@@ -269,7 +275,7 @@ void main() {
               expect(r.right, lessThanOrEqualTo(tester.getRect(choice).left), reason: '$id: 그림은 왼쪽, 보기는 오른쪽');
               expect(r.bottom, lessThanOrEqualTo(size.height), reason: id);
             }
-            for (final s in view.art.stickers.where((s) => ElemSciProp.isProp(s.emoji))) {
+            for (final s in (view is ElemSciArtView ? view.art.stickers : <ElemSciSticker>[]).where((s) => ElemSciProp.isProp(s.emoji))) {
               final code = ElemSciProp.codeOf(s.emoji);
               props.add(code);
               final prop = find.descendant(of: art, matching: find.byKey(ValueKey('elem-sci-prop-$code')));

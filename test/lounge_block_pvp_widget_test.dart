@@ -279,7 +279,7 @@ void main() {
           'pvp-rival-area',
           'pvp-rival-mini-board',
           'pvp-rival-trap-queue',
-          'pvp-trap-history',
+          'pvp-settings-open',
           'pvp-skill-gauge',
           'pvp-skill-slot-0',
           'pvp-skill-slot-1',
@@ -294,7 +294,7 @@ void main() {
         expectApart(t, 'pvp-timer', 'pvp-combo-gauge');
         expectApart(t, 'pvp-combo-gauge', 'pvp-attack-banner');
         expectApart(t, 'pvp-timer', 'pvp-rival-mini-board');
-        expectApart(t, 'pvp-rival-mini-board', 'pvp-trap-history');
+        expectApart(t, 'pvp-rival-mini-board', 'pvp-rival-stats');
         expectApart(t, 'pvp-rival-mini-board', 'pvp-combo-gauge');
         expectApart(t, 'pvp-skill-panel', 'pvp-tray');
         expectApart(t, 'pvp-skill-slot-0', 'pvp-skill-slot-1');
@@ -471,7 +471,8 @@ void main() {
     expect(server.rooms[code]!.status, PvpRoomStatus.playing);
     expect(find.byKey(_k('pvp-my-board')), findsOneWidget);
     expect(find.byKey(_k('pvp-countdown')), findsOneWidget);
-    expect(find.byKey(_k('pvp-trap-history')), findsOneWidget);
+    expect(find.byKey(_k('pvp-trap-history')), findsNothing);
+    expect(find.byKey(_k('pvp-settings-open')), findsOneWidget);
     expect(find.byKey(_k('pvp-combo-only')), findsOneWidget);
     expect(find.byKey(_k('pvp-skill-slot-2')), findsNothing);
     await t.pump(const Duration(seconds: 3));
@@ -566,7 +567,7 @@ void main() {
     expect(find.byKey(_k('pvp-slot-guest')), findsOneWidget);
   });
 
-  testWidgets('AI 연습 로비에서 공용 대전 배치가 열리고 함정 기록을 닫을 수 있다', (t) async {
+  testWidgets('AI 연습 로비에서 공용 대전 배치가 열리고 설정 창을 닫을 수 있다', (t) async {
     await pumpApp(t, const LoungePvpLobbyScreen(
       initialSettings: PvpMatchSettings(mode: PvpMatchMode.practiceAi),
     ), orbs: 0);
@@ -579,14 +580,15 @@ void main() {
     expect(find.byKey(_k('pvp-skill-slot-2')), findsNothing);
     expect(find.byKey(_k('pvp-server-trap-log')), findsNothing);
     await t.pump(const Duration(seconds: 3));
-    await t.tap(find.byKey(_k('pvp-trap-history')));
+    expect(find.byKey(_k('pvp-trap-history')), findsNothing);
+    await t.tap(find.byKey(_k('pvp-settings-open')));
     await t.pump();
     await t.pump(const Duration(milliseconds: 250));
-    expect(find.byKey(_k('pvp-server-trap-log')), findsOneWidget);
-    await t.tap(find.text('닫기'));
+    expect(find.byKey(_k('pvp-settings-dialog')), findsOneWidget);
+    await t.tap(find.byKey(_k('pvp-settings-close')));
     await t.pump();
     await t.pump(const Duration(milliseconds: 250));
-    expect(find.byKey(_k('pvp-server-trap-log')), findsNothing);
+    expect(find.byKey(_k('pvp-settings-dialog')), findsNothing);
     expect(t.takeException(), isNull);
     await t.pumpWidget(const SizedBox());
   });
@@ -641,10 +643,7 @@ void main() {
     await t.pump(const Duration(seconds: 2));
     await t.pump(const Duration(milliseconds: 180));
     expect(find.byKey(_k('pvp-attack-banner')), findsNothing);
-    await t.tap(find.byKey(_k('pvp-trap-history')));
-    await t.pump();
-    await t.pump(const Duration(milliseconds: 220));
-    expect(find.textContaining('나 ▶ 상대  함정 1'), findsOneWidget);
+    expect(find.byKey(_k('pvp-trap-history')), findsNothing);
     expect(t.takeException(), isNull);
     await t.pumpWidget(const SizedBox());
   });
@@ -661,6 +660,9 @@ void main() {
     );
     final bgm0 = c.read(backgroundMusicEnabledProvider);
     final sfx0 = c.read(soundEffectsEnabledProvider);
+    await t.tap(find.byKey(_k('pvp-settings-open')));
+    await t.pump();
+    await t.pump(const Duration(milliseconds: 250));
     await t.tap(find.byKey(_k('pvp-bgm-toggle')));
     await t.pump();
     expect(c.read(backgroundMusicEnabledProvider), !bgm0);
@@ -742,15 +744,15 @@ void main() {
     for (var i = 0; i < 179; i++) {
       await t.pump(const Duration(seconds: 1));
     }
-    await t.tap(find.byKey(_k('pvp-trap-history')));
+    await t.tap(find.byKey(_k('pvp-settings-open')));
     await t.pump();
     await t.pump(const Duration(milliseconds: 250));
-    expect(find.byKey(_k('pvp-server-trap-log')), findsOneWidget);
+    expect(find.byKey(_k('pvp-settings-dialog')), findsOneWidget);
     for (var i = 0; i < 3; i++) {
       await t.pump(const Duration(seconds: 1));
     }
     await t.pump(const Duration(milliseconds: 500));
-    expect(find.byKey(_k('pvp-server-trap-log')), findsNothing);
+    expect(find.byKey(_k('pvp-settings-dialog')), findsNothing);
     expect(
       find.byType(LoungePvpBattleScreen, skipOffstage: false),
       findsNothing,

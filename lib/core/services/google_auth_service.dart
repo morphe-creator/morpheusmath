@@ -1,6 +1,7 @@
 import 'dart:async';
 
 import 'package:firebase_auth/firebase_auth.dart';
+import 'package:morpheusmath/core/services/family_access_policy.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:google_sign_in/google_sign_in.dart';
@@ -46,11 +47,17 @@ class GoogleAuthService {
   GoogleAuthService(this._prefs);
 
   final SharedPreferences _prefs;
+  GoogleSignInResult _restrictedSignIn() => GoogleSignInResult.failed(
+    failureStage: 'Family access',
+    errorCode: 'LOCAL_ONLY',
+    errorMessage: '이 학습 모드에서는 온라인 로그인을 이용할 수 없어요.',
+  );
 
   /// Play 서명·GMS 실패가 생성자에서 앱을 죽이지 않도록 지연 생성.
   GoogleSignIn? _googleSignIn;
 
-  GoogleSignIn? _client() {
+  GoogleSignIn? _client({bool allowWhenRestricted = false}) {
+    if (!allowWhenRestricted && !FamilyAccessPolicy.onlineAllowed) return null;
     final existing = _googleSignIn;
     if (existing != null) return existing;
     try {
@@ -67,6 +74,7 @@ class GoogleAuthService {
   }
 
   GoogleAccountSnapshot? get currentAccount {
+    if (!FamilyAccessPolicy.onlineAllowed) return null;
     // Firebase uid 우선
     if (FirebaseBootstrap.isReady) {
       final u = FirebaseAuth.instance.currentUser;
@@ -105,6 +113,7 @@ class GoogleAuthService {
     Duration persistedAuthTimeout = const Duration(seconds: 5),
     Stream<User?>? authStateChanges,
   }) async {
+    if (!FamilyAccessPolicy.onlineAllowed) return null;
     try {
       if (FirebaseBootstrap.isReady) {
         final existing = await waitForPersistedAuthState<User>(
@@ -132,6 +141,7 @@ class GoogleAuthService {
   }
 
   Future<GoogleSignInResult> signIn() async {
+    if (!FamilyAccessPolicy.onlineAllowed) return _restrictedSignIn();
     try {
       debugPrint('GoogleAuthService.signIn: starting Google Sign-In UI…');
       final google = _client();
@@ -147,9 +157,7 @@ class GoogleAuthService {
         debugPrint('GoogleAuthService.signIn: canceled by user (account=null)');
         return const GoogleSignInResult(success: false, canceled: true);
       }
-      debugPrint(
-        'GoogleAuthService.signIn: google ok id=${account.id} email=${account.email}',
-      );
+      debugPrint('GoogleAuthService.signIn: Google account authenticated');
       final linkError = await _linkFirebaseIfReady(account);
       if (FirebaseBootstrap.isReady &&
           FirebaseAuth.instance.currentUser == null) {
@@ -171,10 +179,7 @@ class GoogleAuthService {
       }
       await _persistGoogle(account);
       final snap = currentAccount;
-      debugPrint(
-        'GoogleAuthService.signIn: SUCCESS display=${snap?.displayName} '
-        'uid=${snap?.id} firebaseReady=${FirebaseBootstrap.isReady}',
-      );
+      debugPrint('GoogleAuthService.signIn: completed');
       return GoogleSignInResult(success: true, account: snap);
     } catch (e, st) {
       debugPrint('GoogleAuthService.signIn: FAILED $e\n$st');
@@ -207,10 +212,9 @@ class GoogleAuthService {
     return user.providerData.any((info) => info.providerId == 'apple.com');
   }
 
-  AppleAuthProvider _appleProvider() =>
-      AppleAuthProvider()
-        ..addScope('email')
-        ..addScope('name');
+  AppleAuthProvider _appleProvider() => AppleAuthProvider()
+    ..addScope('email')
+    ..addScope('name');
 
   static bool _isAppleCancel(FirebaseAuthException e) {
     final code = e.code.toLowerCase();
@@ -270,6 +274,7 @@ class GoogleAuthService {
 
   /// Apple로 로그인 (iOS).
   Future<GoogleSignInResult> signInWithApple() async {
+    if (!FamilyAccessPolicy.onlineAllowed) return _restrictedSignIn();
     if (!isAppleSignInAvailable) {
       return GoogleSignInResult.failed(
         failureStage: 'Apple 로그인',
@@ -302,7 +307,9 @@ class GoogleAuthService {
       );
       return GoogleSignInResult(success: true, account: currentAccount);
     } on FirebaseAuthException catch (e, st) {
-      debugPrint('GoogleAuthService.signInWithApple: \${e.code} \${e.message}\n$st');
+      debugPrint(
+        'GoogleAuthService.signInWithApple: \${e.code} \${e.message}\n$st',
+      );
       if (_isAppleCancel(e)) {
         return const GoogleSignInResult(success: false, canceled: true);
       }
@@ -331,6 +338,7 @@ class GoogleAuthService {
   /// 성공하면 새 authorization code로 [FirebaseAuth.revokeTokenWithAuthorizationCode]를
   /// 호출한다(폐기 실패는 기록만 하고 삭제는 계속). 취소하면 canceled 결과를 돌려준다.
   Future<GoogleSignInResult> reauthenticateWithAppleForDeletion() async {
+    if (!FamilyAccessPolicy.onlineAllowed) return _restrictedSignIn();
     final user = FirebaseAuth.instance.currentUser;
     if (user == null) {
       return const GoogleSignInResult(
@@ -363,7 +371,9 @@ class GoogleAuthService {
         errorMessage: _appleErrorMessage(e),
       );
     } catch (e, st) {
-      debugPrint('GoogleAuthService.reauthenticateWithAppleForDeletion: $e\n$st');
+      debugPrint(
+        'GoogleAuthService.reauthenticateWithAppleForDeletion: $e\n$st',
+      );
       return GoogleSignInResult.failed(
         failureStage: 'Apple 재인증',
         errorCode: 'APPLE_REAUTH_FAILED',
@@ -377,6 +387,21 @@ class GoogleAuthService {
   static Future<void> Function()? beforeSignOutReleaseDevice;
 
   Future<void> signOut() async {
+    // 로그아웃은 온라인 데이터 허용 여부와 관계없이, 로그인된 계정이면 진행한다.
+    // 제한 연령이라도 이미 로그인된 계정은 빠져나올 수 있어야 한다.
+    // 로그인되어 있지 않은 제한 모드에서는 기존처럼 로컬 계정 캐시를 지우지 않는다.
+    if (!FamilyAccessPolicy.onlineAllowed) {
+      try {
+        await FirebaseBootstrap.ensureInitializedForParentalConsent();
+      } catch (_) {}
+      var signedIn = false;
+      if (FirebaseBootstrap.isInitialized) {
+        try {
+          signedIn = FirebaseAuth.instance.currentUser != null;
+        } catch (_) {}
+      }
+      if (!signedIn) return;
+    }
     // 인증이 살아 있을 때, 이 설치가 선점한 활성 기기 기록을 서버에서 비운다.
     final releaseDevice = beforeSignOutReleaseDevice;
     if (releaseDevice != null) {
@@ -390,11 +415,11 @@ class GoogleAuthService {
     await _releaseEntitlements();
     await _releaseProgressToGuest();
     try {
-      await _client()?.signOut();
+      await _client(allowWhenRestricted: true)?.signOut();
     } catch (e, st) {
       debugPrint('GoogleAuthService.signOut google: $e\n$st');
     }
-    if (FirebaseBootstrap.isReady) {
+    if (FirebaseBootstrap.isInitialized) {
       try {
         await FirebaseAuth.instance.signOut();
       } catch (e, st) {
@@ -402,6 +427,7 @@ class GoogleAuthService {
       }
     }
     await _clearPrefs();
+    FamilyAccessPolicy.noteCurrentUid(null);
   }
 
   Future<String?> _linkFirebaseIfReady(GoogleSignInAccount account) async {
@@ -495,7 +521,11 @@ class GoogleAuthService {
               ? FirebaseAuth.instance.currentUser?.uid
               : null) ??
           _prefs.getString(StorageKeys.googleUserId);
-      await AccountEntitlementGuard.releaseOnSignOut(_prefs, id, discard: discard);
+      await AccountEntitlementGuard.releaseOnSignOut(
+        _prefs,
+        id,
+        discard: discard,
+      );
     } catch (e, st) {
       debugPrint('GoogleAuthService._releaseEntitlements: $e\n$st');
     }
@@ -528,6 +558,7 @@ class GoogleAuthService {
 
   /// 최근 로그인 재확인 — Google 로그인 UI + Firebase reauthenticate.
   Future<GoogleSignInResult> reauthenticateWithGoogle() async {
+    if (!FamilyAccessPolicy.onlineAllowed) return _restrictedSignIn();
     try {
       if (!FirebaseBootstrap.isReady) {
         return const GoogleSignInResult(
@@ -596,12 +627,22 @@ class GoogleAuthService {
   /// [wipeCloud]에서 친구·우편·users/inviteIndex 등 Firestore 정리를 수행한 뒤
   /// Auth 사용자를 삭제하고 로컬 Google/초대/선물/진도스냅샷 prefs만 지웁니다.
   Future<AccountDeleteResult> deleteMyAccount({
-    required Future<void> Function() wipeCloud,
+    required Future<void> Function(String expectedUid) wipeCloud,
+    @visibleForTesting User? userOverride,
+    @visibleForTesting Future<void> Function(User user)? deleteUserOverride,
+    @visibleForTesting User? Function()? currentUserOverride,
   }) async {
-    if (!FirebaseBootstrap.isReady) {
-      return const AccountDeleteResult.failed('Firebase가 준비되지 않았습니다.');
+    if (userOverride == null) {
+      if (!FirebaseBootstrap.isInitialized) {
+        try {
+          await FirebaseBootstrap.ensureInitializedForParentalConsent();
+        } catch (_) {}
+      }
+      if (!FirebaseBootstrap.isInitialized) {
+        return const AccountDeleteResult.failed('Firebase가 준비되지 않았습니다.');
+      }
     }
-    var user = FirebaseAuth.instance.currentUser;
+    var user = userOverride ?? FirebaseAuth.instance.currentUser;
     if (user == null) {
       return const AccountDeleteResult.needsReauth();
     }
@@ -620,14 +661,35 @@ class GoogleAuthService {
       user = FirebaseAuth.instance.currentUser ?? user;
     }
     try {
-      await wipeCloud();
+      final currentBeforeWipe = currentUserOverride != null
+          ? currentUserOverride()
+          : (userOverride ?? FirebaseAuth.instance.currentUser);
+      if (currentBeforeWipe?.uid != deletedUid || user.uid != deletedUid) {
+        throw StateError('Account changed before deletion');
+      }
+      await wipeCloud(deletedUid);
     } catch (e, st) {
       debugPrint('GoogleAuthService.deleteMyAccount wipeCloud: $e\n$st');
-      return AccountDeleteResult.failed('클라우드 데이터 삭제 실패: $e');
+      return AccountDeleteResult.failed(
+        '클라우드 데이터를 지우지 못해 계정 삭제를 보류했습니다. 다시 시도해 주세요.',
+      );
+    }
+
+    final currentAfterWipe = currentUserOverride != null
+        ? currentUserOverride()
+        : (userOverride ?? FirebaseAuth.instance.currentUser);
+    if (currentAfterWipe == null || currentAfterWipe.uid != deletedUid) {
+      return const AccountDeleteResult.failed(
+        '계정이 바뀌어 계정 삭제를 보류했습니다. 다시 시도해 주세요.',
+      );
     }
 
     try {
-      await user.delete();
+      if (deleteUserOverride != null) {
+        await deleteUserOverride(user);
+      } else {
+        await user.delete();
+      }
     } on FirebaseAuthException catch (e) {
       debugPrint(
         'GoogleAuthService.deleteMyAccount delete: ${e.code} ${e.message}',

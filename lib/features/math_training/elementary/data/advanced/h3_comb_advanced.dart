@@ -12,6 +12,8 @@
 /// 틀린 풀이는 늘 참값과 다른 값을 내도록 만든다(두 풀이의 답이 같아 보이는 모호한 보기를 막는다).
 library;
 
+import 'h3_comb_hard_addon.dart';
+
 import 'dart:math';
 
 import 'package:morpheusmath/features/math_training/elementary/data/advanced/h3_comb_guides.dart';
@@ -550,7 +552,7 @@ ElemAdvancedItem h3CombLv5(Random r, int i) => switch (i % 5) {
       _ => _lv5Hap(r),
     };
 
-final ElemAdvancedLadder h3CombLadder = ElemAdvancedLadder(
+final ElemAdvancedLadder h3CombBaselineLadder = ElemAdvancedLadder(
   unitId: 'h3-comb',
   treeId: '고3-경우-01',
   steps: [
@@ -591,5 +593,36 @@ final ElemAdvancedLadder h3CombLadder = ElemAdvancedLadder(
       gen: h3CombLv5,
       guideSource: h3CombGuideLv5,
     ),
+  ],
+);
+
+ElemAdvancedStep _appendH3Hard(ElemAdvancedStep step, String title, ElemAdvancedItem Function(Random) extra) => ElemAdvancedStep(
+  level: step.level, title: step.title, summary: step.summary,
+  typeTitles: [...step.typeTitles, title], seconds: step.seconds,
+  guideSource: step.guideSource, displayDifficulty: step.displayDifficulty,
+  directTypeReview: step.directTypeReview,
+  gen: (r, i) => i % 4 == 3 ? extra(r) : step.gen(r, i % 4),
+);
+
+// 02-13은 Lv 2 슬롯 4로 이동한다. 기존 Lv 2 슬롯 0~3의 생성 결과는 유지한다.
+ElemAdvancedStep _appendH3Comb13(ElemAdvancedStep s) => ElemAdvancedStep(
+  level: s.level, title: s.title, summary: s.summary,
+  typeTitles: [...s.typeTitles, '같은 것이 있는 순열과 포함배제'],
+  seconds: s.seconds, guideSource: s.guideSource,
+  displayDifficulty: s.displayDifficulty, directTypeReview: s.directTypeReview,
+  gen: (r, i) {
+    final k = i % 5;
+    return k == 4 ? h3CombHardGenLv3(r) : s.gen(r, k);
+  },
+);
+
+final ElemAdvancedLadder h3CombLadder = ElemAdvancedLadder(
+  unitId: h3CombBaselineLadder.unitId,
+  treeId: h3CombBaselineLadder.treeId,
+  branches: h3CombBaselineLadder.branches,
+  steps: [
+    _appendH3Comb13(_appendH3Hard(h3CombBaselineLadder.steps[0], '원순열 블록 묶기와 간격 삽입', h3CombHardGenLv2)),
+    h3CombBaselineLadder.steps[1],
+    ...h3CombBaselineLadder.steps.skip(2),
   ],
 );

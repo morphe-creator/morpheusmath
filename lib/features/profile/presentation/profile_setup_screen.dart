@@ -1,12 +1,15 @@
 import 'dart:math' as math;
 import 'dart:ui' show ImageFilter;
 
+import 'package:flutter/foundation.dart' show kDebugMode;
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
+import 'package:morpheusmath/core/constants/admin_config.dart';
 import 'package:morpheusmath/core/constants/storage_keys.dart';
 import 'package:morpheusmath/core/router/app_router.dart';
 import 'package:morpheusmath/core/services/display_name_helper.dart';
+import 'package:morpheusmath/core/services/family_access_policy.dart';
 import 'package:morpheusmath/core/services/google_auth_service.dart';
 import 'package:morpheusmath/core/widgets/apple_sign_in_button.dart';
 import 'package:morpheusmath/core/services/installed_app_version.dart';
@@ -86,7 +89,8 @@ class _ProfileSetupScreenState extends ConsumerState<ProfileSetupScreen> {
   @override
   void initState() {
     super.initState();
-    _step = widget.editMode ? _SetupStep.character : _SetupStep.google;
+    _step = widget.editMode || !FamilyAccessPolicy.onlineAllowed
+        ? _SetupStep.character : _SetupStep.google;
     _nameCtrl = TextEditingController();
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (!mounted) return;
@@ -97,7 +101,7 @@ class _ProfileSetupScreenState extends ConsumerState<ProfileSetupScreen> {
         _backgroundId = repo.effectiveBackgroundId;
         _frameId = repo.effectiveFrameId;
         _nameCtrl.text = prefs.getString(StorageKeys.customDisplayName) ?? '';
-        if (widget.editMode || ref.read(googleAuthServiceProvider).isSignedIn) {
+        if (widget.editMode || !FamilyAccessPolicy.onlineAllowed || ref.read(googleAuthServiceProvider).isSignedIn) {
           _step = _SetupStep.character;
         }
       });
@@ -113,7 +117,7 @@ class _ProfileSetupScreenState extends ConsumerState<ProfileSetupScreen> {
   /// 진행 표시와 '뒤로'가 실제 방문 가능한 단계와 항상 같게 맞춘다.
   /// editMode에서는 구글 로그인 단계를 빼 문서화된 동작을 지킨다.
   List<_SetupStep> get _visibleSteps {
-    if (widget.editMode) {
+    if (widget.editMode || !FamilyAccessPolicy.onlineAllowed) {
       return const [
         _SetupStep.character,
         _SetupStep.look,
@@ -186,8 +190,10 @@ class _ProfileSetupScreenState extends ConsumerState<ProfileSetupScreen> {
           content: Text(
             result.canceled
                 ? '로그인이 취소되었어요.'
-                : (result.errorMessage ??
-                      (apple ? 'Apple 로그인에 실패했어요.' : '구글 로그인에 실패했어요.')),
+                 : (apple || _showGoogleDiagnostics
+                      ? (result.errorMessage ??
+                          (apple ? 'Apple 로그인에 실패했어요.' : '구글 로그인에 실패했어요.'))
+                      : _googleFailureSummary(result)),
           ),
         ),
       );
@@ -232,9 +238,12 @@ class _ProfileSetupScreenState extends ConsumerState<ProfileSetupScreen> {
     await repo.saveBackgroundId(_backgroundId);
     await repo.saveFrameId(_frameId);
 
-    final syncErr = await ref
-        .read(cloudSyncServiceProvider)
-        .saveCustomDisplayName(_nameCtrl.text);
+    String? syncErr;
+    if (FamilyAccessPolicy.onlineAllowed) {
+      syncErr = await ref.read(cloudSyncServiceProvider).saveCustomDisplayName(_nameCtrl.text);
+    } else {
+      await ref.read(sharedPreferencesProvider).setString(StorageKeys.customDisplayName, _nameCtrl.text.trim());
+    }
     if (syncErr != null && mounted) {
       setState(() => _busy = false);
       ScaffoldMessenger.of(
@@ -247,7 +256,9 @@ class _ProfileSetupScreenState extends ConsumerState<ProfileSetupScreen> {
     final bytes = await ProfileComposerExporter.capture(_composeKey);
     if (bytes != null) await repo.saveComposedBytes(bytes);
     await repo.markSetupComplete();
-    await ref.read(cloudSyncServiceProvider).saveProfileLook();
+    if (FamilyAccessPolicy.onlineAllowed) {
+      await ref.read(cloudSyncServiceProvider).saveProfileLook();
+    }
     if (!mounted) return;
     setState(() => _busy = false);
     if (widget.testMode) {
@@ -463,6 +474,19 @@ class _ProfileSetupScreenState extends ConsumerState<ProfileSetupScreen> {
     }
   }
 
+  /// 개발 빌드이거나 개발자 계정이면 기존 상세 진단을 그대로 보여 준다.
+  bool get _showGoogleDiagnostics =>
+      kDebugMode ||
+      AdminConfig.isAdminFromPrefs(ref.read(sharedPreferencesProvider));
+
+  String _googleFailureSummary(GoogleSignInResult result) {
+    if (result.canceled) return '로그인이 취소되었어요.';
+    if (result.errorCode == 'LOCAL_ONLY') {
+      return '이 학습 모드에서는 온라인 로그인을 이용할 수 없어요.';
+    }
+    return '구글 로그인에 실패했어요. 네트워크 연결을 확인하고 다시 시도해 주세요.';
+  }
+
   Widget _buildGoogleStep(GoogleAccountSnapshot? account) {
     return Center(
       child: SingleChildScrollView(
@@ -492,20 +516,27 @@ class _ProfileSetupScreenState extends ConsumerState<ProfileSetupScreen> {
                     const SizedBox(height: 12),
                     AppleSignInButton(onPressed: _busy ? null : _signInApple),
                   ],
-                  if (_googleFailure != null) ...[
-                    const SizedBox(height: 18),
-                    GoogleSignInDiagnosticBody(result: _googleFailure),
-                    const SizedBox(height: 8),
-                    TextButton(
-                      onPressed: () => GoogleSignInProbeSheet.show(
-                        context,
-                        result: _googleFailure,
-                      ),
-                      child: const Text(
-                        '자세히 점검·복사',
-                        style: TextStyle(color: _SetupLook.gold),
-                      ),
-                    ),
+                   if (_googleFailure != null) ...[
+                     const SizedBox(height: 18),
+                     if (_showGoogleDiagnostics) ...[
+                       GoogleSignInDiagnosticBody(result: _googleFailure),
+                       const SizedBox(height: 8),
+                       TextButton(
+                         onPressed: () => GoogleSignInProbeSheet.show(
+                           context,
+                           result: _googleFailure,
+                         ),
+                         child: const Text(
+                           '자세히 점검·복사',
+                           style: TextStyle(color: _SetupLook.gold),
+                         ),
+                       ),
+                     ] else
+                       Text(
+                         _googleFailureSummary(_googleFailure!),
+                         textAlign: TextAlign.center,
+                         style: const TextStyle(color: Colors.white70),
+                       ),
                   ],
                 ],
               ),

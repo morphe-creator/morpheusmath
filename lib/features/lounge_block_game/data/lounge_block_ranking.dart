@@ -15,6 +15,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'package:morpheusmath/core/constants/storage_keys.dart';
+import 'package:morpheusmath/core/services/family_access_policy.dart';
 import 'package:morpheusmath/core/firebase/firebase_bootstrap.dart';
 import 'package:morpheusmath/core/services/settings_repository.dart';
 import 'package:morpheusmath/features/profile/data/profile_repository.dart';
@@ -353,10 +354,10 @@ LoungeBlockPlayer loungeBlockPlayerFrom(
   String? signedInUid,
 }) {
   final custom = prefs.getString(StorageKeys.customDisplayName)?.trim() ?? '';
-  final google = prefs.getString(StorageKeys.googleUserDisplayName)?.trim() ?? '';
-  final name = custom.isNotEmpty ? custom : (google.isNotEmpty ? google : '나');
+  // 순위표·대결 상대에게 구글 이름이 보이지 않게 닉네임만 쓴다.
+  final name = custom.isNotEmpty ? custom : '학습자';
   return LoungeBlockPlayer(
-    uid: (signedInUid != null && signedInUid.isNotEmpty)
+    uid: (FamilyAccessPolicy.onlineDuelAllowed && signedInUid != null && signedInUid.isNotEmpty)
         ? signedInUid
         : LoungeBlockPlayer.localUid,
     name: name,

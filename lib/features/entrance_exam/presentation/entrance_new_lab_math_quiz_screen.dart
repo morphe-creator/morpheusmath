@@ -332,6 +332,7 @@ class _EntranceNewLabMathQuizScreenState
                   child: ElemFigurePanel(
                     key: ValueKey('entrance-newlab-figure-$_index'),
                     figure: p.figure,
+                    hideComputedLabels: true,
                     emptyText: '그림 없이 문장만 읽고 풀어요.',
                   ),
                 ),
@@ -586,7 +587,7 @@ class _EntranceNewLabMathQuizScreenState
           Positioned.fill(
             child: ColoredBox(
               color: Colors.white,
-              child: ElemFigureView(figure, showCaption: false),
+              child: ElemFigureView(figure, showCaption: false, hideComputedLabels: true),
             ),
           ),
           Positioned(

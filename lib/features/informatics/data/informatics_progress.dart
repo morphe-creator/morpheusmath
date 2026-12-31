@@ -1,4 +1,5 @@
 import 'package:morpheusmath/core/constants/storage_keys.dart';
+import 'package:morpheusmath/core/services/family_access_policy.dart';
 import 'package:morpheusmath/features/informatics/domain/informatics_practice_txt.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -7,12 +8,12 @@ typedef InformaticsScore = ({int correct, int total});
 class InformaticsProgress {
   InformaticsProgress(this.prefs)
     : _owner = Uri.encodeComponent(
-        prefs.getString(StorageKeys.progressOwnerUid)?.trim() ??
+        !FamilyAccessPolicy.onlineAllowed ? '' : (prefs.getString(StorageKeys.progressOwnerUid)?.trim() ??
             prefs
                 .getString(StorageKeys.googleUserEmail)
                 ?.trim()
                 .toLowerCase() ??
-            '',
+            ''),
       );
 
   final SharedPreferences prefs;

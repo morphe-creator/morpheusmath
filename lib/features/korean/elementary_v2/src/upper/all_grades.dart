@@ -24,7 +24,11 @@ class UpperKoCourse extends StatefulWidget {
     this.onRewardTap,
     this.selectTopBar,
     this.onAnswer,
+    this.beforeOpen,
   });
+
+  /// 단원을 열기 전 확인(학습 자유이용권). false면 열지 않는다.
+  final Future<bool> Function(String unitId)? beforeOpen;
   final List<UpperKoTerm> terms;
   final String title;
   final Set<String> initialCompleted;
@@ -56,10 +60,14 @@ class _UpperKoCourseState extends State<UpperKoCourse> {
         initialTerm: _term,
         topBar: widget.selectTopBar,
         onTermChanged: (i) => _term = i,
-        onOpen: (x) => setState(() {
-          _review = _completed.contains(x.id);
-          _current = x;
-        }),
+        onOpen: (x) async {
+          final gate = widget.beforeOpen;
+          if (gate != null && (!await gate(x.id) || !mounted)) return;
+          setState(() {
+            _review = _completed.contains(x.id);
+            _current = x;
+          });
+        },
       );
     }
     return UpperUnitFlow(
@@ -152,7 +160,10 @@ class GradeBandBar extends StatelessWidget {
 
 /// 초1~6 통합 코스.
 class ElemKoAllCourse extends StatefulWidget {
-  const ElemKoAllCourse({super.key, this.initialBand = 0, this.initialCompleted = const <String>{}, this.unlockAll = false, this.onRewardTap, this.onLeave, this.speaker = const ElemKoSilentSpeaker(), this.lowerSoundButton, this.onAnswer});
+  const ElemKoAllCourse({super.key, this.initialBand = 0, this.initialCompleted = const <String>{}, this.unlockAll = false, this.onRewardTap, this.onLeave, this.speaker = const ElemKoSilentSpeaker(), this.lowerSoundButton, this.onAnswer, this.beforeOpen});
+
+  /// 학년군(0: 1·2, 1: 3·4, 2: 5·6)과 단원 id를 받아, 열어도 되면 true.
+  final Future<bool> Function(int band, String unitId)? beforeOpen;
   final int initialBand;
   final Set<String> initialCompleted;
   final bool unlockAll;
@@ -189,6 +200,7 @@ class _ElemKoAllCourseState extends State<ElemKoAllCourse> {
         onRewardTap: widget.onRewardTap,
         selectTopBar: bar,
         onChapterCompleted: (ElemKoChapter c, ChapterResult r) => _completed.add(c.id),
+        beforeOpen: widget.beforeOpen == null ? null : (id) => widget.beforeOpen!(0, id),
       ),
       1 => UpperKoCourse(
         key: const ValueKey('course-34'),
@@ -200,6 +212,7 @@ class _ElemKoAllCourseState extends State<ElemKoAllCourse> {
         onRewardTap: widget.onRewardTap,
         selectTopBar: bar,
         onUnitCompleted: (u, r) => _completed.add(u.id),
+        beforeOpen: widget.beforeOpen == null ? null : (id) => widget.beforeOpen!(1, id),
       ),
       _ => UpperKoCourse(
         key: const ValueKey('course-56'),
@@ -211,6 +224,7 @@ class _ElemKoAllCourseState extends State<ElemKoAllCourse> {
         onRewardTap: widget.onRewardTap,
         selectTopBar: bar,
         onUnitCompleted: (u, r) => _completed.add(u.id),
+        beforeOpen: widget.beforeOpen == null ? null : (id) => widget.beforeOpen!(2, id),
       ),
     };
     return AnimatedSwitcher(

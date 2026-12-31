@@ -13,6 +13,8 @@ library;
 
 import 'dart:math';
 
+import 'h2_limit_hard_addon.dart';
+
 import 'package:morpheusmath/features/math_training/elementary/data/advanced/h2_limit_guides.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/high2_limit_kit.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_advanced.dart';
@@ -276,10 +278,28 @@ ElemAdvancedItem _lv4Compare(Random r) {
   }
 }
 
-ElemAdvancedItem h2LimitLv4(Random r, int i) => switch (i % 3) {
+ElemAdvancedItem h2LimitLv4(Random r, int i) => switch (i % 9) {
       0 => _lv4Hap(r),
       1 => _lv4Cubic(r),
-      _ => _lv4Compare(r),
+      2 => _lv4Compare(r),
+      3 => h2LimitHardGenLv4(r, 0),
+      4 => h2LimitHardGenLv4(r, 1),
+      5 => h2LimitHardGenLv4(r, 2),
+      6 => h2LimitHardGenLv4(r, 3),
+      7 => h2LimitHardGenLv4(r, 4),
+      _ => h2LimitHardGenLv4(r, 5),
+    };
+
+ElemAdvancedItem h2LimitLv5(Random r, int i) => switch (i % 9) {
+      0 => h2LimitHardGenLv5(r, 0),
+      1 => h2LimitHardGenLv5(r, 1),
+      2 => h2LimitHardGenLv5(r, 2),
+      3 => h2LimitHardGenLv5(r, 3),
+      4 => h2LimitHardGenLv5(r, 4),
+      5 => h2LimitHardGenLv5(r, 5),
+      6 => h2LimitHardGenLv5(r, 6),
+      7 => h2LimitHardGenLv5(r, 7),
+      _ => h2LimitHardGenLv5(r, 8),
     };
 
 final ElemAdvancedLadder h2LimitLadder = ElemAdvancedLadder(
@@ -308,10 +328,19 @@ final ElemAdvancedLadder h2LimitLadder = ElemAdvancedLadder(
       level: ElemAdvancedLevel.top,
       title: '연속함수의 표 ㄱ·ㄴ·ㄷ · 삼차함수 결정 · 풀이 비교(미정계수)',
       summary: '연속함수의 표로 사잇값 정리 · 최대 · 최소 정리를 ㄱ·ㄴ·ㄷ으로 판단하고, 두 극한 조건으로 삼차함수를 정하고, 미정계수의 결정을 두 풀이로 비교해요.',
-      typeTitles: const ['ㄱ·ㄴ·ㄷ 연속함수의 표', '두 극한 조건과 삼차함수', '풀이 1 vs 풀이 2 미정계수의 결정'],
+      typeTitles: const ['ㄱ·ㄴ·ㄷ 연속함수의 표', '두 극한 조건과 삼차함수', '풀이 1 vs 풀이 2 미정계수의 결정', '무한대 극한과 두 근 조건으로 삼차함수 결정', '가우스 기호가 있는 왼쪽 극한으로 이차함수 결정', '좌우 극한이 갈리는 |x|/x 항의 상수 결정', '샌드위치 부등식으로 0/0 극한 구하기', '포물선 위의 점이 원점에 가까워질 때 거리 제곱의 비', '부호 함수와 일차식의 곱이 연속일 조건'],
       seconds: 120,
       gen: h2LimitLv4,
       guideSource: h2LimitGuideLv4,
+    ),
+    ElemAdvancedStep(
+      level: ElemAdvancedLevel.challenge,
+      title: '무리식 무한대 차 · 절댓값 극한 · 원과 포물선의 거리 극한 · 곱과 합성의 연속 · 교점 개수 함수',
+      summary: '무리식의 무한대 차와 절댓값 극한으로 함수를 정하고, 도형 위의 점이 가까워질 때의 극한, 곱함수와 합성함수의 연속, 교점 개수 함수의 불연속을 다뤄요.',
+      typeTitles: const ['무리식 무한대 차의 유리화로 일차식 결정', '절댓값 극한의 두 부호와 함숫값의 합', '원 위의 점이 가까워질 때 거리 차의 극한', '곱함수가 연속이 되게 하는 최소 차수 다항함수', '합성함수 g(f(x))의 불연속점의 합', '불연속인 안쪽 함수와 합성함수의 연속 조건', '삼차함수와 수평선의 교점 개수 함수가 뛰는 값', '절댓값 포물선의 교점 개수 함수와 매개변수', '사잇값 정리와 삼차방정식의 서로 다른 세 실근'],
+      seconds: 150,
+      gen: h2LimitLv5,
+      guideSource: h2LimitGuideSource02,
     ),
   ],
 );

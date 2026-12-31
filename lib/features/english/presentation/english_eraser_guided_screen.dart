@@ -2,6 +2,7 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'english_eraser_messenger.dart';
+import 'english_horongi_find.dart';
 
 /// The first guided story lesson. Other reading lessons keep their own flow.
 class EnglishEraserGuidedScreen extends StatefulWidget {
@@ -15,6 +16,7 @@ class EnglishEraserGuidedScreen extends StatefulWidget {
     required this.stopSpeaking,
     required this.correctSound,
     this.dialogueCue,
+    this.speakAs,
   });
 
   final String title, imageAsset;
@@ -22,6 +24,7 @@ class EnglishEraserGuidedScreen extends StatefulWidget {
   final Future<void> Function(String) speakKorean, speakEnglish;
   final Future<void> Function() stopSpeaking, correctSound;
   final Future<void> Function(EraserSpeaker)? dialogueCue;
+  final Future<void> Function(String,EraserSpeaker,bool,bool Function())? speakAs;
 
   @override
   State<EnglishEraserGuidedScreen> createState() =>
@@ -64,6 +67,8 @@ class _EnglishEraserGuidedScreenState extends State<EnglishEraserGuidedScreen>
   bool _speaking = false;
   bool _found = false;
   bool _hint = false;
+  bool _skippedFind = false;
+  int _findMisses = 0;
   int? _choice;
   final _chat = <EraserChatLine>[];
   bool _chatCues = true;
@@ -167,9 +172,13 @@ class _EnglishEraserGuidedScreenState extends State<EnglishEraserGuidedScreen>
       12 => '엘리아와 학생이 말하는 순서대로 영어를 다시 들어요.',
       13 =>
         _found
-            ? (_hint
-                  ? '못 찾겠어? 빨간 동그라미를 봐. 여기 있지! 이제 **문제**를 풀어볼까?'
-                  : '날 찾았구나! 이제 **문제**를 풀어볼까?')
+            ? '날 찾았구나! 이제 **문제**를 풀어볼까?'
+            : _skippedFind
+            ? '그림 놀이는 건너뛰고 문제를 풀어볼까?'
+            : _hint
+            ? '표시된 곳에서 나를 찾아 눌러 봐!'
+            : _findMisses > 0
+            ? '아직 못 찾았어. 그림을 다시 살펴봐!'
             : '이번엔 **내가 어디 숨었는지** 찾아보자. 그림에서 나를 눌러 봐!',
       15 => '엘리아가 지우개를 건네며 **Here you go.**라고 했어. 다음은 응용 문제를 풀어볼까?',
       17 => '잘 부탁했어! 엘리아가 빨간 지우개를 건네며 **Here you go.**라고 했어.',
@@ -236,6 +245,14 @@ class _EnglishEraserGuidedScreenState extends State<EnglishEraserGuidedScreen>
     return EraserSpeaker.horongi;
   }
 
+  Future<void> _speakActor(String text,EraserSpeaker actor,bool korean,int token) {
+    bool guard()=>mounted&&token==_speechToken;
+    if(!guard())return Future<void>.value();
+    final speakAs=widget.speakAs;
+    if(speakAs!=null)return speakAs(text,actor,korean,guard);
+    return korean?widget.speakKorean(text):widget.speakEnglish(text);
+  }
+
   Future<void> _listen({bool withCue = false}) async {
     final token = ++_speechToken;
     final page = _page;
@@ -254,19 +271,19 @@ class _EnglishEraserGuidedScreenState extends State<EnglishEraserGuidedScreen>
         setState(() => _replayIndex = i);
         if (withCue) await _cue(_role(_dialogue[i]));
         if (!mounted || token != _speechToken) break;
-        await _quiet(() => widget.speakEnglish(_dialogue[i].en));
+        await _quiet(() => _speakActor(_dialogue[i].en,_role(_dialogue[i]),false,token));
       }
     } else if (_actor case final actor? when (page >= 1 && page <= 3)) {
-      await _quiet(() => widget.speakKorean(actor.ko));
+      await _quiet(() => _speakActor(actor.ko,_role(actor),true,token));
     } else if (_actor case final actor?
         when ((page >= 5 && page <= 7) || page == 15 || page == 17)) {
-      await _quiet(() => widget.speakEnglish(actor.en));
+      await _quiet(() => _speakActor(actor.en,_role(actor),false,token));
     } else {
       // Korean system voices can pronounce embedded English poorly. Send
       // emphasized English fragments to the English voice separately.
       if (_quiz && (_choice == null || _isCorrect)) {
         final actor = _actor;
-        if (actor != null) await _quiet(() => widget.speakEnglish(actor.en));
+        if (actor != null) await _quiet(() => _speakActor(actor.en,_role(actor),false,token));
       }
       final segments = _host.split('**');
       for (final (i, text) in segments.indexed) {
@@ -274,7 +291,7 @@ class _EnglishEraserGuidedScreenState extends State<EnglishEraserGuidedScreen>
         if (text.trim().isEmpty) continue;
         final english = i.isOdd && !RegExp(r'[가-힣]').hasMatch(text);
         await _quiet(
-          () => english ? widget.speakEnglish(text) : widget.speakKorean(text),
+          () => _speakActor(text,EraserSpeaker.horongi,!english,token),
         );
       }
     }
@@ -282,7 +299,9 @@ class _EnglishEraserGuidedScreenState extends State<EnglishEraserGuidedScreen>
   }
 
   void _next() {
-    if ((_page == 13 && !_found) || (_quiz && !_isCorrect) || _page == 18) {
+    if ((_page == 13 && !_found && !_skippedFind) ||
+        (_quiz && !_isCorrect) ||
+        _page == 18) {
       return;
     }
     setState(() {
@@ -295,24 +314,23 @@ class _EnglishEraserGuidedScreenState extends State<EnglishEraserGuidedScreen>
   }
 
   void _find({required bool hint}) {
-    if (_page != 13 || _found) return;
+    if (_page != 13 || _found || _skippedFind) return;
+    if (hint) {
+      setState(() => _hint = true);
+      return;
+    }
     setState(() {
       _found = true;
-      _hint = hint;
       _add(EraserSpeaker.horongi, '여기 있지!');
       _add(EraserSpeaker.horongi, _host);
     });
-    if (!hint) {
-      _speechToken++;
-      setState(() => _speaking = false);
-      unawaited(() async {
-        await _quiet(widget.stopSpeaking);
-        await _quiet(widget.correctSound);
-        if (mounted && _page == 13 && _found) unawaited(_listen(withCue: true));
-      }());
-    } else {
-      unawaited(_listen(withCue: true));
-    }
+    _speechToken++;
+    setState(() => _speaking = false);
+    unawaited(() async {
+      await _quiet(widget.stopSpeaking);
+      await _quiet(widget.correctSound);
+      if (mounted && _page == 13 && _found) unawaited(_listen(withCue: true));
+    }());
   }
 
   void _pick(int index) {
@@ -353,54 +371,34 @@ class _EnglishEraserGuidedScreenState extends State<EnglishEraserGuidedScreen>
           widget.hotspot.width * w,
           widget.hotspot.height * h,
         );
-        final hitWidth = target.width < 48 ? 48.0 : target.width;
-        final hitHeight = target.height < 48 ? 48.0 : target.height;
+
         final actor = _actor;
         return ClipRRect(
           borderRadius: BorderRadius.circular(16),
           child: Stack(
             fit: StackFit.expand,
             children: [
-              Image.asset(
-                widget.imageAsset,
-                fit: BoxFit.fill,
-                semanticLabel: '문구점에서 엘리아가 학생에게 지우개를 보여주는 그림',
-                errorBuilder: (_, _, _) => const ColoredBox(color: _paper),
-              ),
-              if (_page == 13 && !_found)
-                Positioned(
-                  left: target.center.dx - hitWidth / 2,
-                  top: target.center.dy - hitHeight / 2,
-                  width: hitWidth,
-                  height: hitHeight,
-                  child: Semantics(
-                    label: '그림 속 호롱이',
-                    button: true,
-                    child: GestureDetector(
-                      key: const ValueKey('eraser-hotspot'),
-                      behavior: HitTestBehavior.opaque,
-                      onTap: () => _find(hint: false),
-                    ),
-                  ),
+              if (_page == 13)
+                HorongiTargetImage(
+                  asset: widget.imageAsset,
+                  target: widget.hotspot,
+                  active: !_found && !_skippedFind,
+                  found: _found,
+                  hint: _hint && !_skippedFind,
+                  onCorrect: () => _find(hint: false),
+                  onMiss: () => setState(() => _findMisses++),
+                  sceneLabel: '문구점에서 숨어 있는 호롱이를 찾아요',
+                  hitKey: const ValueKey('eraser-hotspot'),
+                  ringKey: const ValueKey('eraser-found-ring'),
+                )
+              else
+                Image.asset(
+                  widget.imageAsset,
+                  fit: BoxFit.fill,
+                  semanticLabel: '문구점에서 엘리아가 학생에게 지우개를 보여주는 그림',
+                  errorBuilder: (_, _, _) => const ColoredBox(color: _paper),
                 ),
-              if (_page == 13 && _found) ...[
-                Positioned(
-                  left: target.center.dx - hitWidth / 2,
-                  top: target.center.dy - hitHeight / 2,
-                  width: hitWidth,
-                  height: hitHeight,
-                  child: const IgnorePointer(
-                    child: DecoratedBox(
-                      key: ValueKey('eraser-found-ring'),
-                      decoration: BoxDecoration(
-                        shape: BoxShape.circle,
-                        border: Border.fromBorderSide(
-                          BorderSide(color: _red, width: 4),
-                        ),
-                      ),
-                    ),
-                  ),
-                ),
+              if (_page == 13 && _found)
                 Positioned(
                   left: 6,
                   bottom: h - target.top + 4,
@@ -411,7 +409,6 @@ class _EnglishEraserGuidedScreenState extends State<EnglishEraserGuidedScreen>
                     color: Color(0xffffedbd),
                   ),
                 ),
-              ],
               if (actor != null)
                 Positioned(
                   top: 5,
@@ -653,19 +650,27 @@ class _EnglishEraserGuidedScreenState extends State<EnglishEraserGuidedScreen>
     }
     return Row(
       children: [
-        if (_page == 13 && !_found)
+        if (_page == 13 && !_found && !_skippedFind) ...[
           Expanded(
             child: OutlinedButton.icon(
               key: const ValueKey('eraser-hint'),
-              onPressed: () => _find(hint: true),
+              onPressed: _hint ? null : () => _find(hint: true),
               icon: const Icon(Icons.help_outline),
-              label: const Text('못 찾겠어'),
+              label: const Text('힌트 보기'),
               style: OutlinedButton.styleFrom(foregroundColor: _teal),
             ),
-          )
-        else
+          ),
+          const SizedBox(width: 6),
+          Expanded(
+            child: TextButton(
+              key: const ValueKey('eraser-find-skip'),
+              onPressed: () => setState(() => _skippedFind = true),
+              child: const Text('건너뛰기'),
+            ),
+          ),
+        ] else
           const Spacer(),
-        if (_page != 13 || _found)
+        if (_page != 13 || _found || _skippedFind)
           Flexible(
             flex: 2,
             child: FilledButton.icon(

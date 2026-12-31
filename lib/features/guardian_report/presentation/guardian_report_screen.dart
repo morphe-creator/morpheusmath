@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'guardian_report_dialog_theme.dart';
 import 'package:morpheusmath/features/math_training/data/gamification_repository.dart';
 import 'package:morpheusmath/core/router/app_router.dart';
 import 'package:go_router/go_router.dart';
@@ -11,6 +12,7 @@ import 'package:morpheusmath/features/guardian_report/presentation/guardian_repo
 import 'package:morpheusmath/features/guardian_report/presentation/guardian_recent_homework_panel.dart';
 import 'package:morpheusmath/features/guardian_report/data/guardian_homework_repository.dart';
 import 'package:morpheusmath/features/guardian_report/presentation/guardian_pin_gate.dart';
+import 'package:morpheusmath/features/guardian_report/presentation/wrong_check_screen.dart';
 import 'package:morpheusmath/features/guardian_report/domain/guardian_score_policy.dart';
 import 'package:morpheusmath/features/guardian_report/presentation/guardian_quadrant_chart.dart';
 import 'package:morpheusmath/features/learning_status/domain/learning_status_models.dart';
@@ -364,9 +366,10 @@ class _GuardianReportScreenState extends ConsumerState<GuardianReportScreen> {
     if (nextSlot == null || cost == null) return;
     final balance = childRepo.universalStarBalance();
 
-    final confirmed = await showDialog<bool>(
+    final confirmed = await showGuardianReportDialog<bool>(
       context: context,
       builder: (ctx) => AlertDialog(
+        scrollable: true,
         key: const ValueKey('guardian-unlock-slot-dialog'),
         title: Text('$nextSlot번째 자녀 슬롯 해금'),
         content: Column(
@@ -427,9 +430,10 @@ class _GuardianReportScreenState extends ConsumerState<GuardianReportScreen> {
   Future<void> _showInsufficientStarsDialog(int cost) async {
     final balance =
         ref.read(guardianChildrenRepositoryProvider).universalStarBalance();
-    final goShop = await showDialog<bool>(
+    final goShop = await showGuardianReportDialog<bool>(
       context: context,
       builder: (ctx) => AlertDialog(
+        scrollable: true,
         key: const ValueKey('guardian-insufficient-stars-dialog'),
         title: const Text('만능별이 부족해요'),
         content: Text(
@@ -543,7 +547,7 @@ class _GuardianReportScreenState extends ConsumerState<GuardianReportScreen> {
       }
     }
 
-    final saved = await showDialog<bool>(
+    final saved = await showGuardianReportDialog<bool>(
       context: context,
       builder: (ctx) => StatefulBuilder(
         builder: (ctx, setLocal) => AlertDialog(
@@ -736,9 +740,10 @@ class _GuardianReportScreenState extends ConsumerState<GuardianReportScreen> {
   }
 
   Future<void> _confirmDeleteChild(GuardianChildProfile child) async {
-    final ok = await showDialog<bool>(
+    final ok = await showGuardianReportDialog<bool>(
       context: context,
       builder: (ctx) => AlertDialog(
+        scrollable: true,
         title: const Text('자녀 프로필 삭제'),
         content: Text('${child.name} 프로필을 목록에서 삭제할까요? (앱의 학습 기록 자체는 삭제되지 않아요.)'),
         actions: [
@@ -762,9 +767,10 @@ class _GuardianReportScreenState extends ConsumerState<GuardianReportScreen> {
     final curCtrl = TextEditingController();
     final newCtrl = TextEditingController();
     final repo = ref.read(guardianPinRepositoryProvider);
-    final ok = await showDialog<bool>(
+    final ok = await showGuardianReportDialog<bool>(
       context: context,
       builder: (ctx) => AlertDialog(
+        scrollable: true,
         title: const Text('보호자 PIN 변경'),
         content: Column(
           mainAxisSize: MainAxisSize.min,
@@ -813,9 +819,10 @@ class _GuardianReportScreenState extends ConsumerState<GuardianReportScreen> {
   }
 
   Future<void> _confirmResetPin() async {
-    final ok = await showDialog<bool>(
+    final ok = await showGuardianReportDialog<bool>(
       context: context,
       builder: (ctx) => AlertDialog(
+        scrollable: true,
         title: const Text('보호자 PIN 초기화'),
         content: const Text('PIN 잠금을 초기화하고 다음 진입 시 새로 설정할까요?'),
         actions: [
@@ -1057,6 +1064,52 @@ class _GuardianReportScreenState extends ConsumerState<GuardianReportScreen> {
                           ),
                           ],
                         ],
+                      ),
+                    ),
+                  ),
+                  const SizedBox(width: 6),
+                  OutlinedButton.icon(
+                    key: const ValueKey('wrong-check-entry-btn'),
+                    onPressed: () {
+                      final learners = _teacherMode
+                          ? teacherWrongCheckLearners(
+                              students: widget.teacherStudents ??
+                                  const <TeacherReportStudent>[],
+                              prefs: ref.read(sharedPreferencesProvider),
+                              currentUid: () {
+                                try {
+                                  return ref
+                                      .read(cloudSyncServiceProvider)
+                                      .currentUid;
+                                } catch (_) {
+                                  return null;
+                                }
+                              }(),
+                            )
+                          : parentWrongCheckLearners(_children);
+                      Navigator.of(context).push(
+                        MaterialPageRoute<void>(
+                          builder: (_) => WrongCheckScreen(
+                            teacherMode: _teacherMode,
+                            learners: learners,
+                            initialLearnerId: _teacherMode
+                                ? 'teacher-${activeChild.remoteUid ?? ''}'
+                                : activeChild.id,
+                          ),
+                        ),
+                      );
+                    },
+                    style: OutlinedButton.styleFrom(
+                      visualDensity: VisualDensity.compact,
+                      backgroundColor: Colors.white,
+                      foregroundColor: const Color(0xFF1D3557),
+                    ),
+                    icon: const Icon(Icons.fact_check_outlined, size: 15),
+                    label: Text(
+                      _teacherMode ? '학생 오답 체크하기' : '자녀 오답 체크하기',
+                      style: const TextStyle(
+                        fontSize: 11.5,
+                        fontWeight: FontWeight.w700,
                       ),
                     ),
                   ),

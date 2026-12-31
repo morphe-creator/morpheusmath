@@ -91,7 +91,7 @@ ElemAdvancedItem _lv2Between(Random r) {
 ElemAdvancedItem _lv2Calc(Random r) {
   final (e, v, how) = retry(() => _expr(r), ((String, Q, String) t) => t.$2.$2 <= 30 && t.$2.$1.abs() <= 300);
   return m1QAns(r, '$e의 값은?', v, [qneg(v), qadd(v, qn(1)), qsub(v, qn(1)), qmul(v, qn(2))],
-      trig('거듭제곱 → 괄호 → 곱셈 · 나눗셈 → 덧셈 · 뺄셈 순서로 계산해요. $how', '−k²은 −(k × k), (−k)²은 (−k) × (−k)예요. 괄호 위치부터 확인해요.', '거듭제곱은 바로 앞의 수에만 붙는 약속이라 −k²은 k²에 −를 붙인 것이고, (−k)²은 음수를 두 번 곱해 양수예요.'), forceChoice: !qisInt(v) || v.$1 < 0);
+      trig('괄호 안 계산 → 거듭제곱 → 곱셈 · 나눗셈 → 덧셈 · 뺄셈 순서로 계산해요. $how', '−k²은 −(k × k), (−k)²은 (−k) × (−k)예요. 괄호 위치부터 확인해요.', '거듭제곱은 바로 앞의 수에만 붙는 약속이라 −k²은 k²에 −를 붙인 것이고, (−k)²은 음수를 두 번 곱해 양수예요.'), forceChoice: !qisInt(v) || v.$1 < 0);
 }
 
 HapStmt _stCmp(Random r, bool truth) {

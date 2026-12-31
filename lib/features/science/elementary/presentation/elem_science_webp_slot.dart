@@ -7,6 +7,7 @@
 import 'dart:ui' show ImageFilter;
 
 import 'package:flutter/material.dart';
+import 'package:morpheusmath/features/science/elementary/data/elem_science_g1_webp_slots.dart';
 import 'package:morpheusmath/features/science/elementary/data/elem_science_g2_webp_slots.dart';
 import 'package:morpheusmath/features/science/elementary/data/elem_science_g3_webp_slots.dart';
 import 'package:morpheusmath/features/science/elementary/data/elem_science_g4_webp_slots.dart';
@@ -17,8 +18,14 @@ import 'package:morpheusmath/features/science/elementary/data/elem_science_g6_we
 typedef ElemSciWebpResolver = String? Function(String slotId);
 
 String? elemSciWebpFor(String slotId) =>
-    elemSciG2WebpFor(slotId) ??
+    elemSciG1WebpFor(slotId) ?? elemSciG2WebpFor(slotId) ??
     elemSciG3WebpFor(slotId) ?? elemSciG4WebpFor(slotId) ?? elemSciG5WebpFor(slotId) ?? elemSciG6WebpFor(slotId);
+
+/// Return a target only when the reviewed artwork path still matches the slot.
+({String asset, String name, Rect target})? elemSciHiddenObjectFor(String slotId) {
+  final item = kElemSciG1HiddenObjects[slotId] ?? kElemSciG3HiddenObjects[slotId];
+  return item != null && elemSciWebpFor(slotId) == item.asset ? item : null;
+}
 
 class ElemSciWebpOr extends StatelessWidget {
   const ElemSciWebpOr({
@@ -29,6 +36,7 @@ class ElemSciWebpOr extends StatelessWidget {
     this.resolver = elemSciWebpFor,
     this.radius = 22,
     this.fit = BoxFit.cover,
+    this.blurBackground = true,
   });
 
   final String slotId;
@@ -42,6 +50,7 @@ class ElemSciWebpOr extends StatelessWidget {
   /// [BoxFit.contain]이면 그림 전체가 잘리지 않게 보여 주고, 남는 칸은 같은 그림을
   /// 흐리게 깔아 채워요(세로로 긴 칸에서 좌우 비교 장면이 잘리지 않도록).
   final BoxFit fit;
+  final bool blurBackground;
 
   @override
   Widget build(BuildContext context) {
@@ -53,7 +62,7 @@ class ElemSciWebpOr extends StatelessWidget {
       child: Stack(
         fit: StackFit.expand,
         children: [
-          if (fit == BoxFit.contain) ...[
+          if (fit == BoxFit.contain && blurBackground) ...[
             const ColoredBox(color: Color(0xFFFFF8EC)),
             ImageFiltered(
               imageFilter: ImageFilter.blur(sigmaX: 18, sigmaY: 18),
@@ -63,7 +72,7 @@ class ElemSciWebpOr extends StatelessWidget {
               ),
             ),
           ] else
-            const ColoredBox(color: Colors.white),
+            const ColoredBox(color: Color(0xFFFFF8EC)),
           Image.asset(
             path,
             key: ValueKey('elem-sci-webp-img-$slotId'),

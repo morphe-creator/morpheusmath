@@ -4,6 +4,9 @@ library;
 import 'dart:async';
 
 import 'package:flutter/material.dart';
+import 'package:morpheusmath/core/learning_pass/learning_pass.dart';
+import 'package:morpheusmath/core/learning_pass/learning_pass_sheet.dart';
+import 'package:morpheusmath/features/learning_pass/new_classroom_learning_pass.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:morpheusmath/core/services/app_sound_apply.dart';
 import 'package:morpheusmath/core/services/quiz_answer_sound.dart';
@@ -98,6 +101,30 @@ class _ElemKoLabEntryState extends ConsumerState<ElemKoLabEntryScreen> {
     ),
   );
 
+  /// 학년군별 단원 순서(고르기 화면의 학기 탭 순서).
+  static List<String> _unitIds(int band) => switch (band) {
+    0 => [
+      for (final t in kElemKo12AllTerms)
+        for (final c in t.chapters) c.id,
+    ],
+    1 => [
+      for (final t in kUpper34Terms)
+        for (final u in t.units) u.id,
+    ],
+    _ => [
+      for (final t in kUpper56Terms)
+        for (final u in t.units) u.id,
+    ],
+  };
+
+  /// 학년군마다 앞 2단원은 맛보기. 이후 단원은 이용권이 있어야 연다.
+  Future<bool> _gate(int band, String unitId) async {
+    final pass = elemKoreanPass(band, _unitIds(band));
+    LearningPassCatalog.register(pass);
+    if (!pass.containsUnit(unitId)) return true;
+    return ensureLearningPassUnit(context, subject: pass, unitId: unitId);
+  }
+
   @override
   Widget build(BuildContext context) {
     final narration = ref.watch(_narrationProvider);
@@ -113,6 +140,7 @@ class _ElemKoLabEntryState extends ConsumerState<ElemKoLabEntryScreen> {
         body: ElemKoNarrationScope(
           enabled: narration,
           child: ElemKoAllCourse(
+            beforeOpen: _gate,
             onLeave: () => Navigator.of(context).maybePop(),
             speaker: _speaker,
             onAnswer: (correct) =>

@@ -1,4 +1,5 @@
 import 'package:flutter/foundation.dart';
+import 'package:morpheusmath/core/services/family_access_policy.dart';
 import 'package:flutter/services.dart';
 import 'package:speech_to_text/speech_to_text.dart' as speech;
 
@@ -17,6 +18,7 @@ class DeviceWordSpeechInput implements WordSpeechInput {
 
   @override
   Future<bool> prepare(void Function(String error) onError) async {
+    if (!FamilyAccessPolicy.externalAiAndMediaAllowed && defaultTargetPlatform != TargetPlatform.android) return false;
     if (kIsWeb) return false;
     switch (defaultTargetPlatform) {
       case TargetPlatform.android:
@@ -37,6 +39,7 @@ class DeviceWordSpeechInput implements WordSpeechInput {
 
   @override
   Future<void> start(void Function(String text, bool isFinal) onResult) async {
+    if (!FamilyAccessPolicy.externalAiAndMediaAllowed && defaultTargetPlatform != TargetPlatform.android) return;
     await _speech.listen(
       listenOptions: speech.SpeechListenOptions(
         localeId: 'en_US',

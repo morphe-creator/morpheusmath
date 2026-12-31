@@ -45,6 +45,28 @@ class LessonMasteryStore {
   bool get socialInt2Owned =>
       _prefs.getBool(StorageKeys.socialInt2TreeOwned) ?? false;
 
+  /// 새 사회교실(대화형 통합사회)의 학습 자유이용권으로 열렸는지.
+  ///
+  /// 전단원(`learningPass:social_integrated_reviewed_<책>:all`)이면 책 전체,
+  /// 단원별 구매면 [levelId] 단원만 본다. 예전 bool 키는 [socialInt1Owned]·
+  /// [socialInt2Owned]가 따로 본다. 새 이용권을 산 학생이 개념 정리에서
+  /// 하늘별 9개를 다시 내지 않게 한다.
+  bool ownsReviewedSocialIntegratedPass(int term, String? levelId) {
+    final pass = LearningPassStore(_prefs);
+    final subject = LearningPassSubject(
+      id: 'social_integrated_reviewed_$term',
+      title: '통합사회$term',
+      tier: LearningPassTier.high,
+      unitIds: [?levelId],
+      legacyFullPassStorageKey: term == 1
+          ? StorageKeys.socialInt1TreeOwned
+          : StorageKeys.socialInt2TreeOwned,
+    );
+    if (pass.hasFullPass(subject)) return true;
+    if (levelId == null) return false;
+    return pass.boughtUnit(subject, levelId);
+  }
+
   /// 중등 세계사(HST3-) 트리자유이용권.
   bool get historyWorldOwned =>
       _prefs.getBool(StorageKeys.historyWorldTreeOwned) ?? false;
@@ -100,8 +122,10 @@ class LessonMasteryStore {
   };
 
   bool ownsSocialTree(LessonTrack track, {String? levelId}) => switch (track) {
-    LessonTrack.socialInt1 => socialInt1Owned,
-    LessonTrack.socialInt2 => socialInt2Owned,
+    LessonTrack.socialInt1 =>
+      socialInt1Owned || ownsReviewedSocialIntegratedPass(1, levelId),
+    LessonTrack.socialInt2 =>
+      socialInt2Owned || ownsReviewedSocialIntegratedPass(2, levelId),
     LessonTrack.historyWorld => historyWorldOwned,
     LessonTrack.history => ownsHistoryTreeForLevel(levelId),
     LessonTrack.nonfiction => nonfictionOwned,

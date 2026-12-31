@@ -8,6 +8,7 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import 'package:morpheusmath/features/science/elementary/domain/elem_science_models.dart';
 import 'package:morpheusmath/features/science/elementary/presentation/elem_science_props.dart';
+import 'package:morpheusmath/features/science/elementary/presentation/elem_science_scene_sticker.dart';
 
 /// 이모지 한 글자(실루엣이면 까맣게).
 class ElemSciEmoji extends StatelessWidget {
@@ -57,6 +58,44 @@ class ElemSciArtView extends StatelessWidget {
   final String? mark;
   final double radius;
 
+  Widget _sticker(ElemSciSticker s, double w, double h) {
+    final glyph = s.glyph;
+    final scene = ElemSciSceneStickerPainter.handles(glyph);
+    final prop = !scene && ElemSciProp.isProp(s.emoji);
+    final person = ElemSciSceneStickerPainter.people.contains(glyph);
+    final height = s.size * h * (person ? 1.5 : 1);
+    final aspect = scene
+        ? ElemSciSceneStickerPainter.aspect(glyph)
+        : prop ? ElemSciProp.aspectOf(ElemSciProp.codeOf(s.emoji)) : 1.24;
+    final boxHeight = scene || prop ? height : height * 1.18;
+    final boxWidth = height * aspect;
+    // Retain the data's anchor but keep every complete sticker within the
+    // visible scene, even on narrow phones and strongly off-centre examples.
+    final scale = math.min(1.0, math.min(w * .96 / boxWidth, h * .96 / boxHeight));
+    final sh = boxHeight * scale, sw = boxWidth * scale;
+    final left = (s.x * w - sw / 2).clamp(0.0, math.max(0.0, w - sw)).toDouble();
+    final anchorY = (s.y + (person ? s.size * .18 : 0)) * h;
+    final top = (anchorY - sh / 2).clamp(0.0, math.max(0.0, h - sh)).toDouble();
+    Widget child;
+    if (scene) {
+      child = CustomPaint(
+        key: ValueKey('elem-sci-scene-$glyph'),
+        painter: ElemSciSceneStickerPainter(glyph),
+      );
+      if (s.isSilhouette) {
+        child = ColorFiltered(colorFilter: const ColorFilter.mode(Color(0xD915131C), BlendMode.srcIn), child: child);
+      }
+    } else if (prop) {
+      final code = ElemSciProp.codeOf(s.emoji);
+      child = ElemSciProp(code, key: ValueKey('elem-sci-prop-$code'));
+    } else {
+      child = Center(child: ElemSciEmoji(glyph, size: height * scale, silhouette: s.isSilhouette));
+    }
+    return Positioned(
+      left: left, top: top, width: sw, height: sh, child: child,
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     return ClipRRect(
@@ -77,30 +116,11 @@ class ElemSciArtView extends StatelessWidget {
                       bg: art.bg,
                       moon: art.moon,
                       showLabels: showLabels,
+                      showSun: !art.stickers.any((s) => s.glyph == '🌈'),
                     ),
                   ),
                 ),
-                for (final s in art.stickers)
-                  if (ElemSciProp.isProp(s.emoji))
-                    // `@코드` 스티커: 이모지가 없는 사물을 직접 그린 소품.
-                    Positioned(
-                      left: s.x * w - ElemSciProp.widthFor(s.emoji, s.size * h) / 2,
-                      top: s.y * h - s.size * h / 2,
-                      width: ElemSciProp.widthFor(s.emoji, s.size * h),
-                      height: s.size * h,
-                      child: ElemSciProp(ElemSciProp.codeOf(s.emoji), key: ValueKey('elem-sci-prop-${ElemSciProp.codeOf(s.emoji)}')),
-                    )
-                  else
-                    Positioned(
-                      left: s.x * w - s.size * h * 0.6,
-                      top: s.y * h - s.size * h * 0.66,
-                      width: s.size * h * 1.2,
-                      child: ElemSciEmoji(
-                        s.glyph,
-                        size: s.size * h,
-                        silhouette: s.isSilhouette,
-                      ),
-                    ),
+                for (final s in art.stickers) _sticker(s, w, h),
                 if (mark != null)
                   Positioned(
                     left: 10,
@@ -143,12 +163,14 @@ class ElemSciScenePainter extends CustomPainter {
     this.moon,
     this.showLabels = false,
     this.t = 0,
+    this.showSun = true,
   });
 
   final ElemSciBg bg;
   final ElemSciMoon? moon;
   final bool showLabels;
   final double t;
+  final bool showSun;
 
   @override
   void paint(Canvas canvas, Size size) {
@@ -381,7 +403,7 @@ class ElemSciScenePainter extends CustomPainter {
 
   void _park(Canvas c, Size s) {
     _sky(c, s, const Color(0xFF64B5F6), const Color(0xFFD6EEFF));
-    _sun(c, Offset(s.width * 0.85, s.height * 0.16), s.height * 0.08);
+    if (showSun) _sun(c, Offset(s.width * 0.85, s.height * 0.16), s.height * 0.08);
     _cloud(c, Offset(s.width * 0.25, s.height * 0.2), s.width * 0.14);
     _ground(c, s, const Color(0xFF9CCC65), 0.62);
     final path = Path()
@@ -882,5 +904,5 @@ class ElemSciScenePainter extends CustomPainter {
 
   @override
   bool shouldRepaint(covariant ElemSciScenePainter old) =>
-      old.bg != bg || old.moon != moon || old.showLabels != showLabels || old.t != t;
+      old.bg != bg || old.moon != moon || old.showLabels != showLabels || old.t != t || old.showSun != showSun;
 }

@@ -4,6 +4,7 @@ import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:morpheusmath/core/firebase/firebase_bootstrap.dart';
+import 'package:morpheusmath/core/services/family_access_policy.dart';
 import 'package:morpheusmath/core/constants/star_economy.dart';
 import 'package:morpheusmath/core/constants/star_ledger_category.dart';
 import 'package:morpheusmath/core/constants/storage_keys.dart';
@@ -46,8 +47,23 @@ class GamificationRepository {
   /// 로그인 여부. null 이면(테스트·Firebase 미초기화) 제한하지 않는다.
   static bool Function()? signedInCheck;
 
-  /// 게스트(로그인 안 함)면 true. 게스트는 기기에서 어떤 별도 늘리지 않는다.
+  /// 게스트(로그인 안 함)면 true. 14세 이상 일반 비로그인 게스트는 기기에서 별을 늘리지 않는다.
   static bool get isGuest => !(signedInCheck?.call() ?? true);
+
+  /// 제한 연령(13세 이하/미응답)으로 보호자 동의 전 로컬 전용 모드인지.
+  /// 13세 이하가 아직 로그인하지 않은 동안에는 동의 전후 모두 기기 안 별 적립을 허용한다.
+  /// 동의 후라도 아직 로그인하지 않았으면 기기 안 별 적립을 허용한다.
+  /// 동의 후 로그인하면 일반 로그인 학생과 같이 서버 대기열을 쓴다.
+  static bool get isRestrictedAgeLocalMode {
+    if (!FamilyAccessPolicy.hasSelection || !FamilyAccessPolicy.isRestrictedAge) {
+      return false;
+    }
+    final signedIn = signedInCheck?.call() ?? false;
+    return !(FamilyAccessPolicy.hasParentalConsent && signedIn);
+  }
+
+  /// 별 지급·교환이 차단되는지 (14세 이상 일반 비로그인 게스트만 차단; 13세 이하 로컬 모드는 허용).
+  static bool get isStarGrantBlocked => isGuest && !isRestrictedAgeLocalMode;
 
   /// 사용 대기열 최대 길이. 넘치면 오래된 사용을 색별 합계 하나로 압축한다.
   static const int spendEventCap = 2000;
@@ -221,8 +237,8 @@ class GamificationRepository {
     String? serverReason,
   }) async {
     if (amount <= 0) return;
-    // 게스트: 하늘·노랑·만능 어떤 별도 지급하지 않는다(환급·보상·교환 포함).
-    if (isGuest) return;
+    // 14세 이상 일반 비로그인 게스트는 별을 지급하지 않는다. 13세 이하 동의 전 로컬 모드는 기기 내 별 적립을 허용한다.
+    if (isStarGrantBlocked) return;
     final key = switch (kind) {
       StarKind.red => StorageKeys.redStars,
       StarKind.blue => StorageKeys.blueStars,
@@ -236,15 +252,18 @@ class GamificationRepository {
           StarLedgerCategory.exchangeYellow => 'exchange',
           _ => null,
         };
+    final localOnlyRestricted = isRestrictedAgeLocalMode;
     // 노랑·만능은 기기에서 늘리지 않는다(오프라인 증가 금지). 서버 확인 뒤 잔액을 받는다.
-    final deferred = reason != null &&
+    // 단, 13세 이하 동의 전 로컬 전용 모드에서는 서버 대기열 없이 기기 내 잔액만 반영한다.
+    final deferred = !localOnlyRestricted &&
+        reason != null &&
         kind != StarKind.blue &&
         (deferServerGrants?.call() ?? false);
     if (!deferred) {
       final current = starsOf(kind);
       await _prefs.setInt(key, (current + amount).clamp(0, 999999));
     }
-    if (reason != null) {
+    if (!localOnlyRestricted && reason != null) {
       await _enqueueGrantEvent(
         reason: reason,
         kind: kind,
@@ -524,8 +543,8 @@ class GamificationRepository {
   /// 만능 → 하늘: 만능 [redAmount]개 소모, 하늘 redAmount×3 지급.
   Future<bool> exchangeRedToBlue(int redAmount) async {
     if (redAmount <= 0) return false;
-    // 게스트는 교환(별 지급)도 할 수 없다.
-    if (isGuest) return false;
+    // 14세 이상 일반 비로그인 게스트는 교환할 수 없다. 13세 이하 동의 전 로컬 모드는 기기 내 교환을 허용한다.
+    if (isStarGrantBlocked) return false;
     if (redStars < redAmount) return false;
     final yieldBlue = redAmount * StarEconomy.redToBlueRate;
     final ok = await spendStars(
@@ -549,8 +568,8 @@ class GamificationRepository {
   /// 만능 → 노랑: 1:1
   Future<bool> exchangeRedToYellow(int redAmount) async {
     if (redAmount <= 0) return false;
-    // 게스트는 교환(별 지급)도 할 수 없다.
-    if (isGuest) return false;
+    // 14세 이상 일반 비로그인 게스트는 교환할 수 없다. 13세 이하 동의 전 로컬 모드는 기기 내 교환을 허용한다.
+    if (isStarGrantBlocked) return false;
     if (redStars < redAmount) return false;
     final yieldYellow = redAmount * StarEconomy.redToYellowRate;
     final ok = await spendStars(
@@ -767,7 +786,7 @@ class GamificationRepository {
       StorageKeys.starLedgerV1,
       jsonEncode(list.map((e) => e.toJson()).toList()),
     );
-    if (entry.delta < 0) {
+    if (entry.delta < 0 && !isRestrictedAgeLocalMode) {
       final events = pendingStarSpendEvents().toList();
       final spendEventId =
           'spend_${entry.at.microsecondsSinceEpoch}_${events.length}';

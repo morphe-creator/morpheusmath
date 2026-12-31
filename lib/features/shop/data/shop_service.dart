@@ -1,4 +1,5 @@
 import 'package:flutter/foundation.dart';
+import 'package:morpheusmath/core/services/family_access_policy.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:morpheusmath/core/constants/ad_config.dart';
 import 'package:morpheusmath/core/constants/iap_config.dart';
@@ -198,6 +199,7 @@ class ShopService {
   /// 리워드 광고만 재생한다. 보상 지급은 호출 쪽이 한다.
   /// 성공(보상 조건 충족)이면 null, 실패면 이유.
   Future<AdRewardFailure?> playRewardedAd() async {
+    if (!FamilyAccessPolicy.commerceAndAdsAllowed) return AdRewardFailure.notSupported;
     // 게스트는 광고 보상을 받을 수 없다. 광고를 보여 주기 전에 막는다.
     if (GamificationRepository.isGuest) {
       return AdRewardFailure.notSupported;

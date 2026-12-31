@@ -1196,26 +1196,22 @@ void main() {
       }
     });
 
-    test('번개 연쇄: 고른 칸과 같은 색 + 가까운 장애물에 낙뢰', () {
-      final b = filled()..[0][0] = _s;
+    test('번개 연쇄: 고른 칸에서 가까운 강철로 튀고 충격파가 퍼진다', () {
+      final b = filled()..[0][0] = st;
       final e = eng(b);
-      final color = e.cellAt(4, 4);
       final r = e.castSkill(
         LoungeSkillKind.yellow,
         level: 1,
         target: const LoungeBlockPos(4, 4),
       )!;
-      final colorHits = r.destroyedCodes.where((c) => c == color).length;
-      expect(colorHits, LoungeSkillRules.yellowStrikes(1, 1));
-      expect(
-        r.destroyed,
-        contains(const LoungeBlockPos(0, 0)),
-        reason: '장애물 낙뢰',
-      );
-      expect(
-        r.destroyedCodes.where((c) => LoungeBlockCell.isColor(c) && c != color),
-        isEmpty,
-      );
+      expect(r.sparkCenters, [
+        const LoungeBlockPos(4, 4),
+        const LoungeBlockPos(0, 0),
+      ]);
+      expect(r.sparkCenters.length, LoungeSkillRules.yellowStrikes(1, 1));
+      expect(e.cellAt(4, 4), LoungeBlockCell.empty);
+      expect(e.cellAt(0, 0), LoungeBlockCell.crackedSteel);
+      expect(r.cracked, contains(const LoungeBlockPos(0, 0)));
     });
 
     test('숲빛 변환: 주변을 같은 색으로 물들이고 이어서 깨진다(게이지는 0)', () {

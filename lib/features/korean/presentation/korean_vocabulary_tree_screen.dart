@@ -513,6 +513,11 @@ class _KoreanVocabularyTreeScreenState
     if (container == null) return true;
     if (free) return true;
     if (!_grade12 && !_grade34 && !_expressions && !_nonfiction && _ownsBandPass(_band)) return true;
+    // 별관 1·2학년 어휘(초성): 초등 어휘 학년 이용권(초등 고학년)이 있으면 3단계 이후 파란별 1개를 면제한다.
+    if (_grade12 &&
+        _ownsBandPass(KoreanVocabularyTrainingBand.elementary5to6)) {
+      return true;
+    }
     final wallet = container.read(gamificationRepositoryProvider);
     const cost = StarEconomy.koreanVocabularyAttemptCost;
     if (wallet.blueStars < cost) {

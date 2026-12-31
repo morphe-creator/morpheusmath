@@ -1,4 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:morpheusmath/core/learning_pass/learning_pass.dart';
+import 'package:morpheusmath/core/learning_pass/learning_pass_sheet.dart';
+import 'package:morpheusmath/features/learning_pass/new_classroom_learning_pass.dart';
 import 'package:morpheusmath/core/widgets/study_wrong_note_button.dart';
 import 'package:go_router/go_router.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -89,11 +92,50 @@ class _InformaticsClassroomScreenState
     }
   }
 
+  LearningPassSubject _passFor(
+    InformaticsCourse course,
+    List<InformaticsCatalogEntry> units,
+  ) {
+    final ids = [for (final u in units) u.id];
+    final titles = {for (final u in units) u.id: u.title};
+    final pass = course == InformaticsCourse.aiBasics
+        ? aiBasicsPass(ids, titles)
+        : informaticsPass(ids, titles);
+    LearningPassCatalog.register(pass);
+    return pass;
+  }
+
+  /// 1단원은 맛보기. 이후 단원은 단원 이용권이나 전단원 이용권이 있어야 연다.
+  Future<bool> _gate(
+    InformaticsCatalogEntry unit,
+    List<InformaticsCatalogEntry> units,
+  ) async {
+    final pass = _passFor(unit.course, units);
+    if (!pass.containsUnit(unit.id)) return true;
+    final progress = _progress;
+    final started =
+        progress != null &&
+        (progress.conceptDone(unit.id) ||
+            InformaticsPracticeStage.values.any(
+              (stage) => progress.best(unit.id, stage) != null,
+            ));
+    return ensureLearningPassUnit(
+      context,
+      subject: pass,
+      unitId: unit.id,
+      started: started,
+    );
+  }
+
   void _openUnit(
     InformaticsCatalogEntry unit, {
     bool concept = false,
     InformaticsPracticeStage? stage,
+    List<InformaticsCatalogEntry>? units,
   }) async {
+    if (units != null) {
+      if (!await _gate(unit, units) || !mounted) return;
+    }
     await Navigator.of(context).push<void>(
       MaterialPageRoute(
         builder: (_) => _InformaticsUnitScreen(
@@ -106,7 +148,10 @@ class _InformaticsClassroomScreenState
     if (mounted) await _refreshProgress();
   }
 
-  Widget _unitRow(InformaticsCatalogEntry unit) {
+  Widget _unitRow(
+    InformaticsCatalogEntry unit,
+    List<InformaticsCatalogEntry> units,
+  ) {
     final stages = InformaticsPracticeStage.values;
     final hasPractice = unit.practice != null;
     final done = _progress?.conceptDone(unit.id) ?? false;
@@ -123,7 +168,7 @@ class _InformaticsClassroomScreenState
             index: unit.number,
             stars: null,
             showStars: false,
-            onTap: () => _openUnit(unit),
+            onTap: () => _openUnit(unit, units: units),
           ),
           const ElemChainLink(),
           ElemSubunitNode(
@@ -134,7 +179,7 @@ class _InformaticsClassroomScreenState
             total: 1,
             finalState: ElemFinalState.none,
             statusText: done ? '학습 완료' : '학습 가능',
-            onTap: () => _openUnit(unit, concept: true),
+            onTap: () => _openUnit(unit, concept: true, units: units),
           ),
           for (final stage in stages) ...[
             if (_progress?.best(unit.id, stage) case final best?) ...[
@@ -147,7 +192,7 @@ class _InformaticsClassroomScreenState
                 total: 1,
                 finalState: ElemFinalState.none,
                 statusText: '최고 ${best.correct}/${best.total}',
-                onTap: () => _openUnit(unit, stage: stage),
+                onTap: () => _openUnit(unit, stage: stage, units: units),
               ),
             ] else ...[
               const ElemChainLink(),
@@ -160,7 +205,7 @@ class _InformaticsClassroomScreenState
                 finalState: ElemFinalState.none,
                 available: hasPractice,
                 statusText: hasPractice ? '풀이 가능' : '준비 중',
-                onTap: () => _openUnit(unit, stage: stage),
+                onTap: () => _openUnit(unit, stage: stage, units: units),
               ),
             ],
           ],
@@ -213,7 +258,7 @@ class _InformaticsClassroomScreenState
                         '${course.heading} · ${units.length}개 단원',
                       ),
                     ),
-                    for (final unit in units) _unitRow(unit),
+                    for (final unit in units) _unitRow(unit, units),
                   ],
                 ),
               ),

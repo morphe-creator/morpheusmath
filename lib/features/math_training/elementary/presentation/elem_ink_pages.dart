@@ -68,6 +68,83 @@ class ElemInkPages extends ChangeNotifier {
   }
 }
 
+/// Compact page navigation, also usable alongside a pane title.
+class ElemInkPageControls extends StatelessWidget {
+  const ElemInkPageControls({super.key, required this.pages, this.enabled = true});
+
+  final ElemInkPages pages;
+  final bool enabled;
+
+  @override
+  Widget build(BuildContext context) {
+    return ListenableBuilder(
+      listenable: pages,
+      builder: (context, _) => _controls(pages),
+    );
+  }
+
+  Widget _controls(ElemInkPages p) {
+    Widget button(
+      String key,
+      String label,
+      IconData icon,
+      VoidCallback? action,
+    ) => IconButton(
+      key: ValueKey(key),
+      tooltip: label,
+      constraints: const BoxConstraints.tightFor(width: 30, height: 36),
+      padding: EdgeInsets.zero,
+      color: EyChrome.ink,
+      onPressed: action,
+      icon: Icon(icon, size: 18),
+    );
+    return Row(
+      key: const ValueKey('elem-pad-pages'),
+      mainAxisSize: MainAxisSize.min,
+      crossAxisAlignment: CrossAxisAlignment.center,
+      children: [
+        button(
+          'elem-pad-prev',
+          '이전 쪽',
+          Icons.chevron_left,
+          enabled && p.hasPrev ? p.prev : null,
+        ),
+        SizedBox(
+          width: 52,
+          height: 36,
+          child: Center(
+            child: FittedBox(
+              fit: BoxFit.scaleDown,
+              child: Text(
+                '${p.index + 1} / ${p.count}쪽',
+                key: const ValueKey('elem-pad-page-label'),
+                style: const TextStyle(
+                  color: EyChrome.ink,
+                  fontSize: 14,
+                  fontWeight: FontWeight.w900,
+                ),
+              ),
+            ),
+          ),
+        ),
+        button(
+          'elem-pad-next',
+          '다음 쪽',
+          Icons.chevron_right,
+          enabled && p.hasNext ? p.next : null,
+        ),
+        button(
+          'elem-pad-add',
+          '쪽 추가',
+          Icons.add_rounded,
+          enabled && p.canAdd ? p.addPage : null,
+        ),
+      ],
+    );
+  }
+
+}
+
 /// 쪽 넘김이 있는 연습장. 위에 [‹] 1 / 3쪽 [›] [＋ 쪽] 과 필기 도구, 아래에 종이.
 class ElemPagedScratchPad extends StatefulWidget {
   const ElemPagedScratchPad({
@@ -75,12 +152,18 @@ class ElemPagedScratchPad extends StatefulWidget {
     this.pages,
     this.enabled = true,
     this.showTools = true,
+    this.showPageControls = true,
+    this.header,
     this.surfaceKey = const ValueKey('elem-pad-ink'),
   });
 
   final ElemInkPages? pages;
   final bool enabled;
   final bool showTools;
+  /// False when the parent puts the page controls in its own header.
+  final bool showPageControls;
+  /// Optional title to share a row with the page controls.
+  final Widget? header;
   final Key surfaceKey;
 
   @override
@@ -107,64 +190,6 @@ class ElemPagedScratchPadState extends State<ElemPagedScratchPad> {
     super.dispose();
   }
 
-  Widget _pageControls(ElemInkPages p) {
-    Widget button(
-      String key,
-      String label,
-      IconData icon,
-      VoidCallback? action,
-    ) => IconButton(
-      key: ValueKey(key),
-      tooltip: label,
-      constraints: const BoxConstraints.tightFor(width: 30, height: 36),
-      padding: EdgeInsets.zero,
-      color: EyChrome.ink,
-      onPressed: action,
-      icon: Icon(icon, size: 18),
-    );
-    return Wrap(
-      key: const ValueKey('elem-pad-pages'),
-      crossAxisAlignment: WrapCrossAlignment.center,
-      children: [
-        button(
-          'elem-pad-prev',
-          '이전 쪽',
-          Icons.chevron_left,
-          widget.enabled && p.hasPrev ? p.prev : null,
-        ),
-        SizedBox(
-          width: 52,
-          height: 36,
-          child: Center(
-            child: FittedBox(
-              fit: BoxFit.scaleDown,
-              child: Text(
-                '${p.index + 1} / ${p.count}쪽',
-                key: const ValueKey('elem-pad-page-label'),
-                style: const TextStyle(
-                  color: EyChrome.ink,
-                  fontSize: 14,
-                  fontWeight: FontWeight.w900,
-                ),
-              ),
-            ),
-          ),
-        ),
-        button(
-          'elem-pad-next',
-          '다음 쪽',
-          Icons.chevron_right,
-          widget.enabled && p.hasNext ? p.next : null,
-        ),
-        button(
-          'elem-pad-add',
-          '쪽 추가',
-          Icons.add_rounded,
-          widget.enabled && p.canAdd ? p.addPage : null,
-        ),
-      ],
-    );
-  }
 
   @override
   Widget build(BuildContext context) {
@@ -176,13 +201,26 @@ class ElemPagedScratchPadState extends State<ElemPagedScratchPad> {
         return Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
+            if (widget.showTools && widget.header != null)
+              Padding(
+                padding: const EdgeInsets.only(bottom: 6),
+                child: Row(
+                  children: [
+                    Expanded(child: widget.header!),
+                    if (widget.showPageControls)
+                      ElemInkPageControls(pages: p, enabled: widget.enabled),
+                  ],
+                ),
+              ),
             if (widget.showTools)
               Padding(
                 padding: const EdgeInsets.only(bottom: 6),
                 child: ElemInkToolbar(
                   controller: ink,
                   enabled: widget.enabled,
-                  leading: [_pageControls(p), const SizedBox(width: 8)],
+                  leading: widget.showPageControls && widget.header == null
+                      ? [ElemInkPageControls(pages: p, enabled: widget.enabled), const SizedBox(width: 8)]
+                      : const [],
                 ),
               ),
             Expanded(

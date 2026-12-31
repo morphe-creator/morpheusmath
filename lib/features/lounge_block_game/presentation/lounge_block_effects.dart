@@ -91,6 +91,7 @@ class LoungeSkillPlayback {
     required this.cellRects,
     required this.target,
     this.sparkCenters = const [],
+    this.chainArms = const [],
     this.dir,
   });
 
@@ -111,6 +112,7 @@ class LoungeSkillPlayback {
 
   /// 주황 유성 낙하점.
   final List<Offset> sparkCenters;
+  final List<int> chainArms;
   final LoungeSkillDir? dir;
 
   /// 단계가 높을수록 묵직하게 길어진다.
@@ -570,34 +572,101 @@ class LoungeSkillEffectPainter extends CustomPainter {
 
   void _impactYellow(Canvas canvas, Offset c) {
     final e = _impact;
-    final board = playback.boardRect;
-    final cells = playback.cellRects;
-    // 하늘(보드 위)에서 칸마다 차례로 낙뢰.
-    for (var i = 0; i < cells.length; i++) {
-      final delay = i / math.max(1, cells.length) * 0.5;
-      final q = _clamp01((e - delay) / 0.3);
-      if (q <= 0 || q >= 1) continue;
-      final cc = cells[i].center;
-      final sky = Offset(cc.dx + (i.isEven ? 14 : -14), board.top - 30);
-      _lightning(canvas, sky, cc, _color, width: 2.2 + 0.6 * _st, seed: playback.id + i);
-      canvas.drawCircle(
-        cc,
-        _cell * (0.4 + 0.5 * q),
-        Paint()
-          ..style = PaintingStyle.stroke
-          ..strokeWidth = 2.5
-          ..color = _color.withValues(alpha: 1 - q),
-      );
+    final centers = playback.sparkCenters.isEmpty ? [c] : playback.sparkCenters;
+    final cell = _cell;
+    final endFade = (1 - ((e - 0.82) / 0.18)).clamp(0.0, 1.0);
+    canvas.save();
+    canvas.clipRect(playback.boardRect.inflate(4));
+
+    void bolt(Offset a, Offset b, double alpha, int seed) {
+      final d = b - a;
+      final n = d.distance == 0 ? Offset.zero : Offset(-d.dy, d.dx) / d.distance;
+      final rng = math.Random(seed);
+      final path = Path()..moveTo(a.dx, a.dy);
+      const seg = 7;
+      for (var k = 1; k < seg; k++) {
+        final side = k.isEven ? 1.0 : -1.0;
+        final p = Offset.lerp(a, b, k / seg)! +
+            n * side * cell * (0.10 + rng.nextDouble() * 0.22);
+        path.lineTo(p.dx, p.dy);
+      }
+      path.lineTo(b.dx, b.dy);
+      for (final (w, col) in [
+        (cell * 0.28, _color.withValues(alpha: 0.18 * alpha)),
+        (cell * 0.13, _color.withValues(alpha: 0.55 * alpha)),
+        (cell * 0.05, Colors.white.withValues(alpha: alpha)),
+      ]) {
+        canvas.drawPath(
+          path,
+          Paint()
+            ..style = PaintingStyle.stroke
+            ..strokeWidth = w
+            ..strokeCap = StrokeCap.round
+            ..strokeJoin = StrokeJoin.round
+            ..color = col,
+        );
+      }
     }
-    _shockRings(canvas, c, _cell * (1.6 + 0.6 * _st), rings: 2);
-    final glow = (1 - e).clamp(0.0, 1.0);
-    canvas.drawCircle(
-      c,
-      _cell * 1.6,
-      Paint()
-        ..color = _glow.withValues(alpha: 0.35 * glow)
-        ..maskFilter = const MaskFilter.blur(BlurStyle.normal, 16),
-    );
+
+    for (var i = 0; i < centers.length; i++) {
+      final start = centers.length <= 1 ? 0.0 : i / (centers.length - 1) * 0.48;
+      if (e < start) continue;
+      final age = e - start;
+      final arm = i < playback.chainArms.length ? playback.chainArms[i] : 1;
+      final at = centers[i];
+      final flicker = 0.82 + 0.18 * math.sin(age * 45 + i);
+      final boltFade = (1 - age / 0.75).clamp(0.25, 1.0) * endFade;
+      final from = i == 0 ? at + Offset(cell * 0.35, -cell * 1.8) : centers[i - 1];
+      bolt(from, at, boltFade * flicker, playback.id * 31 + i);
+
+      final scale = arm == 0 ? 0.50 : arm == 1 ? 0.95 : 1.50;
+      final flash = (1 - age / 0.30).clamp(0.0, 1.0) * 0.62;
+      if (flash > 0) {
+        final r = cell * scale * (0.75 + 0.25 * flash);
+        canvas.drawCircle(
+          at,
+          r,
+          Paint()
+            ..shader = RadialGradient(
+              colors: [
+                Colors.white.withValues(alpha: 0.95 * flash),
+                _color.withValues(alpha: 0.65 * flash),
+                _color.withValues(alpha: 0),
+              ],
+            ).createShader(Rect.fromCircle(center: at, radius: r)),
+        );
+      }
+      if (arm > 0) {
+        for (var ring = 0; ring < 2; ring++) {
+          final q = ((age - ring * 0.08) / 0.5).clamp(0.0, 1.0);
+          if (q <= 0 || q >= 1) continue;
+          final reach = cell * (0.35 + (arm + 0.2) * Curves.easeOutCubic.transform(q));
+          // 네 방향으로 퍼지는 십자 충격파.
+          final path = Path()
+            ..moveTo(at.dx - reach, at.dy)
+            ..lineTo(at.dx + reach, at.dy)
+            ..moveTo(at.dx, at.dy - reach)
+            ..lineTo(at.dx, at.dy + reach);
+          canvas.drawPath(
+            path,
+            Paint()
+              ..style = PaintingStyle.stroke
+              ..strokeCap = StrokeCap.round
+              ..strokeWidth = cell * (ring == 0 ? 0.38 : 0.12) * (1 - q * 0.6)
+              ..color = (ring == 0 ? _color : _glow).withValues(alpha: (ring == 0 ? 0.22 : 0.75) * (1 - q) * endFade),
+          );
+          canvas.drawCircle(
+            at,
+            reach * 0.8,
+            Paint()
+              ..style = PaintingStyle.stroke
+              ..strokeWidth = 1.5
+              ..color = _color.withValues(alpha: 0.45 * (1 - q) * endFade),
+          );
+        }
+      }
+    }
+    canvas.restore();
   }
 
   void _impactGreen(Canvas canvas, Offset c) {

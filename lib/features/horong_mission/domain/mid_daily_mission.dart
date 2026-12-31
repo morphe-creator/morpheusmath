@@ -43,7 +43,9 @@ enum MidStudySubject {
   bool get ready =>
       this == MidStudySubject.math ||
       this == MidStudySubject.science ||
-      this == MidStudySubject.social;
+      this == MidStudySubject.social ||
+      this == MidStudySubject.korean ||
+      this == MidStudySubject.english;
 
   /// 진단평가(입학 진단)에서 같은 과목.
   EntranceSubject get entranceSubject => switch (this) {

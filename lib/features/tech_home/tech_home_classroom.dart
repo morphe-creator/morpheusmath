@@ -2,6 +2,9 @@ import 'dart:convert';
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:morpheusmath/core/learning_pass/learning_pass.dart';
+import 'package:morpheusmath/core/learning_pass/learning_pass_sheet.dart';
+import 'package:morpheusmath/features/learning_pass/new_classroom_learning_pass.dart';
 import 'package:morpheusmath/core/widgets/study_wrong_note_button.dart';
 
 import 'tech_home_recap_note.dart';
@@ -178,7 +181,43 @@ class _TechHomeClassroomState extends State<TechHomeClassroom> {
   Future<void> _push(WidgetBuilder builder) =>
       Navigator.of(context).push<void>(MaterialPageRoute(builder: builder));
 
+  List<TechHomeChapter> _allChapters = const [];
+
+  LearningPassSubject _passFor(TechHomeLevel level) {
+    final titles = {
+      for (final c in _allChapters)
+        if (c.level == level) c.id: c.title,
+    };
+    final pass = level == TechHomeLevel.middle
+        ? techHomeMiddlePass(titles)
+        : techHomeHighPass(titles);
+    LearningPassCatalog.register(pass);
+    return pass;
+  }
+
+  /// 1차시는 맛보기. 이후 차시는 그 차시 이용권이나 전단원 이용권이 있어야 연다.
+  Future<bool> _gate(TechHomeChapter chapter) async {
+    final pass = _passFor(chapter.level);
+    if (!pass.containsUnit(chapter.id)) return true;
+    final started = const [
+      'concept',
+      'memory',
+      'ox',
+      'evidence',
+      'practicalOne',
+      'practicalTwo',
+    ].any((part) => _done(chapter.id, part));
+    return ensureLearningPassUnit(
+      context,
+      subject: pass,
+      unitId: chapter.id,
+      started: started,
+      accent: _accent,
+    );
+  }
+
   Future<void> _openStage(TechHomeChapter chapter, String part) async {
+    if (!await _gate(chapter) || !mounted) return;
     final SocialElectiveUnit data;
     try {
       data = await _unit(chapter);
@@ -350,6 +389,7 @@ class _TechHomeClassroomState extends State<TechHomeClassroom> {
         if (!snapshot.hasData) {
           return const Center(child: CircularProgressIndicator());
         }
+        _allChapters = snapshot.requireData;
         final visible = snapshot.requireData
             .where((chapter) => chapter.level == _level)
             .toList(growable: false);

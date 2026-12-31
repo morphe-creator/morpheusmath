@@ -73,7 +73,7 @@ ElemAdvancedItem h3AiOptLv2(Random r, int i) => switch (i % 3) {
 
 ElemAdvancedItem _lv3Hap(Random r) {
   final a = rnd(r, 1, 4), p = rnd(r, -2, 5);
-  final lead = 'L(w) = ${a == 1 ? '' : a}${aiW(p)}² + 1에 학습률 η로 경사하강법 w ← w − ηL′(w)를 쓸 때';
+  final lead = 'L(w) = ${a == 1 ? '' : a}${aiW(p)}² + 1에 학습률 η로 경사하강법 w ← w − ηL′(w)를 쓸 때 (단, 시작값은 ${numText(p)}가 아니다)';
   return aiHap(r, lead, [
     ('η = ${Fr(1, 2 * a).text}이면 어느 출발점에서든 한 번에 w = ${numText(p)}에 도착한다.', '1 − ${2 * a}η = 0이에요', 'η = ${Fr(1, a).text}이면 어느 출발점에서든 한 번에 w = ${numText(p)}에 도착한다.', '1 − ${2 * a}η = −1이라 반대편으로 같은 거리만큼 튀어 왕복해요'),
     ('η = ${Fr(1, a).text}이면 w는 두 값을 번갈아 오간다.', '오차가 매번 −1배라 왔다 갔다 해요', 'η = ${Fr(1, a).text}이면 w는 ${numText(p)}에 수렴한다.', '오차가 매번 −1배라 줄지 않아요'),
@@ -86,14 +86,14 @@ ElemAdvancedItem _lv3Fast(Random r) {
   final a = rnd(r, 1, 4);
   final cands = [for (final k in const [1, 2, 3, 4, 5, 6, 7, 8]) Fr(k, 8 * a)];
   // |1 − 2aη|가 가장 작은 η: k = 4 (η = 1/(2a))
-  final shown = ([...cands]..shuffle(r)).take(4).toList();
+  final shown = ([...cands]..shuffle(r)).take(5).toList();
   if (!shown.contains(Fr(1, 2 * a))) {
     shown[0] = Fr(1, 2 * a);
   }
   shown.sort((x, y) => (x.n * y.d).compareTo(y.n * x.d));
   final best = Fr(1, 2 * a);
-  final p0 = aiFrQ(r, 'L(w) = ${a == 1 ? '' : a}(w − 1)²에 경사하강법을 쓸 때, 학습률 후보 ${shown.map((e) => e.text).join(', ')} 중 w를 가장 빨리 1에 가까워지게 하는 학습률은?', best,
-      [for (final e in shown) if (e != best) e],
+  final p0 = h1Fixed( 'L(w) = ${a == 1 ? '' : a}(w − 1)²에 경사하강법을 쓸 때, 학습률 후보 ${shown.map((e) => e.text).join(', ')} 중 w를 가장 빨리 1에 가까워지게 하는 학습률은? (단, 처음 w ≠ 1이다.)', best.text,
+      [for (final e in shown) e.text],
       aiDeep('w − 1은 한 번마다 (1 − ${2 * a}η)배가 돼요. 이 수의 절댓값이 가장 작은 η가 가장 빨라서 η = ${fyo(best.text)}',
           '수렴 속도는 「한 번에 남는 오차의 비율」 |1 − 2aη|로 정해져요. 0에 가까울수록 빨라요.',
           '후보마다 두세 번 직접 갱신해 볼 수도 있지만, 비율 하나만 견주면 계산 없이 끝나요.',

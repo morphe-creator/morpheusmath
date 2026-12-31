@@ -1,6 +1,7 @@
 import 'dart:math' as math;
 
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_course.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/hard_db_choice_sets.dart';
 
 // 수학 객관식 보기 순서(2026-12-03 장휘님 확정).
 //
@@ -33,7 +34,38 @@ double? elemChoiceValue(String s) {
 /// [p]의 보기를 실수 오름차순으로 놓은 같은 문항. 바꿀 수 없거나 바꿀 필요가 없으면 [p] 그대로.
 /// [slide]가 참이면 연속 정수 보기를 좌우로 민다(정답 번호 고르게). 미는 칸 수는 문제 글 · 정답으로 정해지는
 /// 고정 난수로 고른다 — 세션 난수를 쓰지 않으므로 문항 생성 순서 · 다른 문항은 예전과 똑같고, 같은 문항은 늘 같은 모양이다.
-ElemProblem elemOrderChoices(ElemProblem p, {bool slide = true}) {
+int _hardDbChoiceTick = 0;
+
+/// 세션 난수를 쓰지 않고 고정 보기 세트를 고르는 번호.
+/// Random.nextInt를 호출하면 다른 문항의 생성 순서가 바뀌므로 쓰지 않는다.
+int nextHardDbChoiceSeed() => ++_hardDbChoiceTick;
+
+ElemProblem elemOrderChoices(ElemProblem p, {bool slide = true, int? choiceSeed}) {
+  final sets = hardDbChoiceSets[p.prompt];
+  if (sets != null && sets.isNotEmpty) {
+    final seed = choiceSeed ?? _stableHash('${p.prompt}|${p.answer}');
+    final picked = sets[seed.abs() % sets.length];
+    final feedback = <String, String>{
+      for (final choice in picked.choices)
+        if (choice != p.answer && (picked.feedback[choice] ?? '').isNotEmpty)
+          choice: picked.feedback[choice]!,
+    };
+    return ElemProblem(
+      prompt: p.prompt,
+      answer: p.answer,
+      explanation: p.explanation,
+      choices: List<String>.of(picked.choices),
+      figure: p.figure,
+      signed: p.signed,
+      choiceFigures: p.choiceFigures,
+      solutionFigure: p.solutionFigure,
+      figurePlacement: p.figurePlacement,
+      ox: p.ox,
+      twoPass: p.twoPass,
+      choiceFeedback: feedback.isEmpty ? p.choiceFeedback : feedback,
+      misconceptionTags: p.misconceptionTags,
+    );
+  }
   final c = p.choices;
   if (c == null || c.length < 2 || p.ox || p.choiceFigures != null) return p;
   if (!c.contains(p.answer) || c.toSet().length != c.length) return p;

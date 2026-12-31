@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import 'package:morpheusmath/core/constants/storage_keys.dart';
+import 'package:morpheusmath/core/services/family_access_policy.dart';
 import 'package:morpheusmath/core/services/settings_repository.dart';
 import 'package:morpheusmath/features/entrance_exam/data/entrance_exam_repository.dart';
 import 'package:morpheusmath/features/entrance_exam/presentation/entrance_cloud_push.dart';
@@ -139,6 +140,7 @@ String entranceStudentDisplayName(WidgetRef ref) {
   final prefs = ref.read(sharedPreferencesProvider);
   final custom = prefs.getString(StorageKeys.customDisplayName)?.trim() ?? '';
   if (custom.isNotEmpty) return custom;
+  if (!FamilyAccessPolicy.onlineAllowed) return '';
   return prefs.getString(StorageKeys.googleUserDisplayName)?.trim() ?? '';
 }
 

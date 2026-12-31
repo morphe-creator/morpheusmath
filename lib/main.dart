@@ -12,6 +12,7 @@ import 'package:morpheusmath/app.dart';
 import 'package:morpheusmath/core/constants/ad_config.dart';
 import 'package:morpheusmath/core/constants/iap_config.dart';
 import 'package:morpheusmath/core/firebase/firebase_bootstrap.dart';
+import 'package:morpheusmath/core/services/family_access_policy.dart';
 import 'package:morpheusmath/core/router/app_router.dart';
 import 'package:morpheusmath/core/services/admob_service.dart';
 import 'package:morpheusmath/core/services/device_session_gate.dart';
@@ -22,8 +23,10 @@ import 'package:morpheusmath/core/services/settings_repository.dart';
 import 'package:morpheusmath/features/history/data/history_record_migration.dart';
 import 'package:morpheusmath/features/history/data/history_unlock_key_migration.dart';
 import 'package:morpheusmath/features/profile/data/profile_repository.dart';
+import 'package:morpheusmath/features/math_training/data/gamification_repository.dart';
 import 'package:morpheusmath/features/shop/data/shop_service.dart';
 import 'package:morpheusmath/features/social/data/cloud_sync_service.dart';
+import 'package:morpheusmath/features/guardian_report/data/wrong_check_share_bootstrap.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 Future<void> _configureQuizAudio() async {
@@ -130,11 +133,39 @@ Future<void> main() async {
   // Startup guard: every pre-runApp step is time-boxed and caught so the
   // native splash can never hang forever (release/R8/plugin failures).
   final prefs = await _obtainPrefs();
-  await _guardedStep(
-    'FirebaseBootstrap',
-    FirebaseBootstrap.ensureInitialized,
-    timeout: const Duration(seconds: 8),
-  );
+  FamilyAccessPolicy.load(prefs);
+  if (!FamilyAccessPolicy.hasSelection) {
+    runApp(FamilyAgeSelectionScreen(onSelected: (band) async {
+      await FamilyAccessPolicy.select(prefs, band);
+      await _initializeAndRun(prefs);
+    }));
+    return;
+  }
+  await _initializeAndRun(prefs);
+}
+
+Future<void> _initializeAndRun(SharedPreferences prefs) async {
+  if (!kIsWeb && Platform.isAndroid) {
+    try {
+      final confirmed = await const MethodChannel('mophe/family_push_gate')
+          .invokeMethod<bool>('reconcile').timeout(const Duration(seconds: 3));
+      if (confirmed != true) debugPrint('Native familial push gate not confirmed');
+    } catch (_) {
+      debugPrint('Native familial push gate unavailable');
+    }
+  }
+  if (FamilyAccessPolicy.onlineAllowed) {
+    await _guardedStep(
+      'FirebaseBootstrap',
+      FirebaseBootstrap.ensureInitialized,
+      timeout: const Duration(seconds: 8),
+    );
+    if (FirebaseBootstrap.isReady) {
+      try {
+        FamilyAccessPolicy.noteCurrentUid(FirebaseAuth.instance.currentUser?.uid);
+      } catch (_) {}
+    }
+  }
   await _guardedStep(
     'ProfileRepository.migrate',
     () => ProfileRepository(prefs).migrateIfNeeded(),
@@ -207,6 +238,20 @@ class _BootstrapState extends ConsumerState<_Bootstrap>
   @override
   void initState() {
     super.initState();
+    if (!FamilyAccessPolicy.onlineAllowed) {
+      // Fail closed for reward paths; keep saved star/progress data intact.
+      // 동의 직후 앱을 다시 켜지 않아도 로그인 여부를 다시 판단한다.
+      GamificationRepository.signedInCheck = () {
+        if (!FamilyAccessPolicy.coreOnlineAllowed || !FirebaseBootstrap.isReady) {
+          return false;
+        }
+        return FirebaseAuth.instance.currentUser != null;
+      };
+      Future.microtask(() {
+        if (mounted) ref.read(authRestoreFinishedProvider.notifier).markFinished();
+      });
+      return;
+    }
     WidgetsBinding.instance.addObserver(this);
     // 로그아웃 시 기기 선점 해제 연결을 앱 시작 때부터 등록해 둔다.
     ref.read(cloudSyncServiceProvider);
@@ -279,6 +324,10 @@ class _BootstrapState extends ConsumerState<_Bootstrap>
             const Duration(seconds: 10),
           );
         }
+        // 선생님·보호자 오답 체크용: 이 기기의 오답을 공유 사본으로 올린다.
+        unawaited(
+          WrongCheckShareBootstrap.run(ref.read(sharedPreferencesProvider)),
+        );
       }
     } catch (e, st) {
       debugPrint('_Bootstrap.Google: $e\n$st');
@@ -310,10 +359,14 @@ class _BootstrapState extends ConsumerState<_Bootstrap>
 
   @override
   void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (!FamilyAccessPolicy.onlineAllowed) return;
     // 다시 열리면 오프라인 동안 쌓인 별 사용·지급을 서버에 보낸다.
     if (state == AppLifecycleState.resumed) {
       unawaited(
         ref.read(cloudSyncServiceProvider).flushPushNow(reason: 'resume'),
+      );
+      unawaited(
+        WrongCheckShareBootstrap.run(ref.read(sharedPreferencesProvider)),
       );
       unawaited(_checkDeviceSession());
     }
@@ -325,6 +378,9 @@ class _BootstrapState extends ConsumerState<_Bootstrap>
         ref
             .read(cloudSyncServiceProvider)
             .flushPushNow(reason: 'lifecycle-$state'),
+      );
+      unawaited(
+        WrongCheckShareBootstrap.run(ref.read(sharedPreferencesProvider)),
       );
     }
   }

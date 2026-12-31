@@ -11,6 +11,8 @@ library;
 
 import 'dart:math';
 
+import 'h2_seq_hard_addon.dart';
+
 import 'package:morpheusmath/features/math_training/elementary/data/advanced/h2_seq_guides.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/high2_seq_kit.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_advanced.dart';
@@ -134,10 +136,14 @@ ElemAdvancedItem _lv2Compare(Random r) {
   }
 }
 
-ElemAdvancedItem h2SeqLv2(Random r, int i) => switch (i % 3) {
+ElemAdvancedItem h2SeqLv2(Random r, int i) => switch (i % 7) {
       0 => _lv2Hap(r),
       1 => _lv2Three(r),
-      _ => _lv2Compare(r),
+      2 => _lv2Compare(r),
+      3 => h2SeqHardGenLv2(r, 0),
+      4 => h2SeqHardGenLv2(r, 1),
+      5 => h2SeqHardGenLv2(r, 2),
+      _ => h2SeqHardGenLv2(r, 3),
     };
 
 // ───────────────────────── Lv 3 ─────────────────────────
@@ -220,10 +226,13 @@ ElemAdvancedItem _lv3Compare(Random r) {
   }
 }
 
-ElemAdvancedItem h2SeqLv3(Random r, int i) => switch (i % 3) {
+ElemAdvancedItem h2SeqLv3(Random r, int i) => switch (i % 6) {
       0 => _lv3Hap(r),
       1 => _lv3Calc(r),
-      _ => _lv3Compare(r),
+      2 => _lv3Compare(r),
+      3 => h2SeqHardGenLv3(r, 0),
+      4 => h2SeqHardGenLv3(r, 1),
+      _ => h2SeqHardGenLv3(r, 2),
     };
 
 // ───────────────────────── Lv 4 ─────────────────────────
@@ -303,10 +312,11 @@ ElemAdvancedItem _lv4Compare(Random r) {
   }
 }
 
-ElemAdvancedItem h2SeqLv4(Random r, int i) => switch (i % 3) {
+ElemAdvancedItem h2SeqLv4(Random r, int i) => switch (i % 4) {
       0 => _lv4Hap(r),
       1 => _lv4Calc(r),
-      _ => _lv4Compare(r),
+      2 => _lv4Compare(r),
+      _ => h2SeqHardGenLv4(r, 0),
     };
 
 // ───────────────────────── Lv 5 ─────────────────────────
@@ -447,11 +457,13 @@ ElemAdvancedItem _lv5Compare(Random r) {
   }
 }
 
-ElemAdvancedItem h2SeqLv5(Random r, int i) => switch (i % 4) {
+ElemAdvancedItem h2SeqLv5(Random r, int i) => switch (i % 6) {
       0 => _lv5Reverse(r),
       1 => _lv5AbsSn(r),
       2 => _lv5Hap(r),
-      _ => _lv5Compare(r),
+      3 => _lv5Compare(r),
+      4 => h2SeqHardGenLv5(r, 0),
+      _ => h2SeqHardGenLv5(r, 1),
     };
 
 final ElemAdvancedLadder h2SeqLadder = ElemAdvancedLadder(
@@ -462,7 +474,7 @@ final ElemAdvancedLadder h2SeqLadder = ElemAdvancedLadder(
       level: ElemAdvancedLevel.applied,
       title: '등차 · 등비수열 ㄱ·ㄴ·ㄷ · 세 수의 조건 · 풀이 비교(a₁ = S₁)',
       summary: '등차수열과 등비수열의 성질을 ㄱ·ㄴ·ㄷ으로 판단하고, 세 수가 등차 · 등비수열을 이룰 때 가운데 수부터 구하고, Sₙ에서 a₁을 따로 구한 풀이와 놓친 풀이를 비교해요.',
-      typeTitles: const ['ㄱ·ㄴ·ㄷ 등차수열과 등비수열', '등차 · 등비수열을 이루는 세 수', '풀이 1 vs 풀이 2 Sₙ과 aₙ'],
+      typeTitles: const ['ㄱ·ㄴ·ㄷ 등차수열과 등비수열', '등차 · 등비수열을 이루는 세 수', '풀이 1 vs 풀이 2 Sₙ과 aₙ', '유리화와 부분분수로 구하는 합', '부분합의 대칭축과 최댓값', '공차의 두 부호와 절댓값 합', '최댓값과 합이 0인 위치의 절댓값 합'],
       seconds: 80,
       gen: h2SeqLv2,
       guideSource: h2SeqGuideLv2,
@@ -471,7 +483,7 @@ final ElemAdvancedLadder h2SeqLadder = ElemAdvancedLadder(
       level: ElemAdvancedLevel.deep,
       title: '∑ 계산 ㄱ·ㄴ·ㄷ · Sₙ과 부분분수 · 풀이 비교(아래끝이 1이 아닌 ∑)',
       summary: '∑의 성질과 거듭제곱의 합을 ㄱ·ㄴ·ㄷ으로 확인하고, Sₙ에서 구한 등차수열로 부분분수 합을 구하고, 아래끝이 1이 아닌 합의 두 풀이를 비교해요.',
-      typeTitles: const ['ㄱ·ㄴ·ㄷ 합의 기호 ∑', 'Sₙ → aₙ → 부분분수', '풀이 1 vs 풀이 2 아래끝이 1이 아닌 ∑'],
+      typeTitles: const ['ㄱ·ㄴ·ㄷ 합의 기호 ∑', 'Sₙ → aₙ → 부분분수', '풀이 1 vs 풀이 2 아래끝이 1이 아닌 ∑', '부분합의 비로 구하는 등비수열의 합', '음수 공비의 두 경우와 절댓값 합', '군수열의 경계와 부분 군의 합'],
       seconds: 100,
       gen: h2SeqLv3,
       guideSource: h2SeqGuideLv3,
@@ -480,7 +492,7 @@ final ElemAdvancedLadder h2SeqLadder = ElemAdvancedLadder(
       level: ElemAdvancedLevel.top,
       title: '주기가 있는 관계식 ㄱ·ㄴ·ㄷ · 크기로 나뉜 관계식의 합 · 풀이 비교(차의 개수)',
       summary: '이웃한 두 항으로 정해지는 관계식의 주기를 ㄱ·ㄴ·ㄷ으로 판단하고, 크기에 따라 나뉜 관계식의 합을 마디로 묶어 구하고, aₙ₊₁ − aₙ = f(n)에서 더하는 차의 개수를 비교해요.',
-      typeTitles: const ['ㄱ·ㄴ·ㄷ 주기가 있는 관계식', '크기로 나뉜 관계식의 합', '풀이 1 vs 풀이 2 차의 개수'],
+      typeTitles: const ['ㄱ·ㄴ·ㄷ 주기가 있는 관계식', '크기로 나뉜 관계식의 합', '풀이 1 vs 풀이 2 차의 개수', '등차수열 안의 등비 조건과 부등식의 최대 n'],
       seconds: 120,
       gen: h2SeqLv4,
       guideSource: h2SeqGuideLv4,
@@ -489,7 +501,7 @@ final ElemAdvancedLadder h2SeqLadder = ElemAdvancedLadder(
       level: ElemAdvancedLevel.challenge,
       title: '나뉜 관계식 거꾸로 따라가기 · 절댓값이 같은 두 항과 Sₙ · 나뉜 관계식 ㄱ·ㄴ·ㄷ · 풀이 비교(절댓값의 합)',
       summary: '모의고사 15 · 21 · 22번 수준이에요. 조건에 따라 나뉜 관계식을 거꾸로 따라가 가능한 첫째항을 모두 찾고, 부호가 바뀌는 등차수열의 Sₙ · |aₙ|을 다루고, 절댓값의 합을 구하는 두 풀이를 비교해요.',
-      typeTitles: const ['나뉜 관계식 거꾸로 따라가기', '절댓값이 같은 두 항이 있는 등차수열의 Sₙ', 'ㄱ·ㄴ·ㄷ 크기로 나뉜 관계식', '풀이 1 vs 풀이 2 절댓값의 합'],
+      typeTitles: const ['나뉜 관계식 거꾸로 따라가기', '절댓값이 같은 두 항이 있는 등차수열의 Sₙ', 'ㄱ·ㄴ·ㄷ 크기로 나뉜 관계식', '풀이 1 vs 풀이 2 절댓값의 합', '부분합의 대칭과 뒤쪽 절댓값의 합', '홀짝으로 나뉜 관계식의 주기와 합'],
       seconds: 150,
       gen: h2SeqLv5,
       guideSource: h2SeqGuideLv5,

@@ -1,13 +1,23 @@
 import 'dart:math';
 import 'elem_advanced.dart';
 import 'elem_choice_order.dart';
+import 'elem_coaching.dart';
+import 'elem_concept_ox.dart';
 import 'elem_course.dart';
+import 'elem_hard_relevel_progress.dart';
 
 /// Only register levels whose visible type order was checked against their generator.
 class ElemAdvancedTypePlan {
-  const ElemAdvancedTypePlan(this.slots, this.guide);
+  const ElemAdvancedTypePlan(
+    this.slots,
+    this.guide, {
+    this.coaching,
+    this.ox = const [],
+  });
   final List<int> slots;
   final List<ElemScreen> guide;
+  final ElemCoachingScript? coaching;
+  final List<ElemConceptOxItem> ox;
 }
 
 abstract final class ElemAdvancedStudy {
@@ -24,8 +34,9 @@ abstract final class ElemAdvancedStudy {
     ElemAdvancedTypePlan plan, {
     void Function(String)? onPrompt,
   }) {
-    final id =
-        '${ElemAdvanced.stageId(base.id, step.level.number)}/type-${type + 1}';
+    final id = ElemHardRelevelProgress.resolve(
+      '${ElemAdvanced.stageId(base.id, step.level.number)}/type-${type + 1}',
+    );
     return _tree(
       base,
       id,
@@ -41,6 +52,26 @@ abstract final class ElemAdvancedStudy {
       },
     );
   }
+
+  /// 03-10의 원래 저장 키를 직접 사용한다.
+  /// 현재 표시 위치 고1-원-01/adv3/type-4는 03-12에 매핑되므로 resolve를 거치지 않는다.
+  static ElemTree preservedCircle310Practice(
+    ElemTree base,
+    ElemAdvancedStep step, {
+    required ElemProblem Function(Random random) generate,
+    void Function(String)? onPrompt,
+  }) => _tree(
+    base,
+    ElemHardRelevelProgress.circle310ProgressId,
+    ElemHardRelevelProgress.circle310Title,
+    step.seconds,
+    ElemStageKind.applied,
+    (random, index) {
+      final problem = generate(random);
+      onPrompt?.call(problem.prompt);
+      return problem;
+    },
+  );
 
   static String assessmentId(ElemTree base, ElemAdvancedStep step) =>
       '${ElemAdvanced.stageId(base.id, step.level.number)}/type-final';
@@ -97,14 +128,14 @@ abstract final class ElemAdvancedStudy {
       if (seen.contains(candidate.prompt)) continue;
       if (!practicePrompts.contains(candidate.prompt)) {
         seen.add(candidate.prompt);
-        return elemOrderChoices(candidate);
+        return elemOrderChoices(candidate, choiceSeed: nextHardDbChoiceSeed());
       }
       unusedInExam ??= candidate;
     }
     // A small generator pool must not drop a type or shorten the assessment.
     final fallback = unusedInExam ?? candidate;
     seen.add(fallback.prompt);
-    return elemOrderChoices(fallback);
+    return elemOrderChoices(fallback, choiceSeed: nextHardDbChoiceSeed());
   }
 
   static ElemTree _tree(

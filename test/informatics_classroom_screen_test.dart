@@ -74,7 +74,13 @@ Future<void> _press(WidgetTester tester, String key) async {
 }
 
 void main() {
-  setUp(() => SharedPreferences.setMockInitialValues({}));
+  setUp(() => SharedPreferences.setMockInitialValues({
+    // 수업 화면 검사라 정보·인공지능 기초 전단원 이용권을 가진 상태로 연다.
+    'direct_content_unlocks_v1': <String>[
+      'learningPass:informatics_high:all',
+      'learningPass:ai_basics_high:all',
+    ],
+  }));
 
   testWidgets('real unit menu opens the shared worksheet options', (
     tester,

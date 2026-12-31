@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:morpheusmath/core/services/quiz_sound_service.dart';
+import 'package:morpheusmath/core/services/google_auth_service.dart';
 import 'package:morpheusmath/core/services/settings_repository.dart';
 import 'package:morpheusmath/core/theme/app_typography.dart';
 import 'package:morpheusmath/core/layout/responsive_layout.dart';
@@ -93,7 +94,8 @@ class _MathTrainingScreenState extends ConsumerState<MathTrainingScreen> {
     super.initState();
     // Start background music for the entire learning session (respect user setting)
     Future.microtask(() {
-      if (mounted && ref.read(backgroundMusicEnabledProvider)) {
+      if (!mounted || !(ref.read(googleAccountProvider)?.isAdmin ?? false)) return;
+      if (ref.read(backgroundMusicEnabledProvider)) {
         unawaited(ref.read(quizSoundServiceProvider).startBackground());
       }
       final prefs = ref.read(sharedPreferencesProvider);
@@ -145,6 +147,19 @@ class _MathTrainingScreenState extends ConsumerState<MathTrainingScreen> {
 
   @override
   Widget build(BuildContext context) {
+    // Nested historical quiz routes can build this parent. Never expose its old hub
+    // to ordinary accounts even when a legacy quiz is still supported.
+    if (!(ref.watch(googleAccountProvider)?.isAdmin ?? false)) {
+      return Scaffold(
+        key: const ValueKey('legacy-math-developer-only'),
+        body: Center(
+          child: FilledButton(
+            onPressed: () => context.go(AppRoutes.classroomMath),
+            child: const Text('수학학습실로 돌아가기'),
+          ),
+        ),
+      );
+    }
     final l10n = AppLocalizations.of(context)!;
 
     return PopScope(

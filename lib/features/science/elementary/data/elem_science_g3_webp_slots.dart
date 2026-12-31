@@ -4,6 +4,8 @@
 // WebP를 assets 폴더에 넣고 그 id를 [kElemSciG3WebpReady]에 추가하면 그 장면만 WebP로 바뀌어요.
 // (pubspec.yaml에 `- assets/images/science/elementary/g3/<단원>/` 폴더 등록 필요)
 
+import 'dart:ui' show Rect;
+
 /// 슬롯 id(문항·개념 단계·게임 판 id) → 예정 WebP 경로.
 const kElemSciG3WebpSlots = <String, String>{
   'g3-force': 'assets/images/science/elementary/g3/force/g3-force-cover.webp',
@@ -379,8 +381,19 @@ const kElemSciG3WebpReady = <String>{
   'g3-sound-s1',
   'g3-sound-s2',
   'g3-sound-s3',
+  // Haru v6: independently reviewed stringphone, exact 1024 square WebP.
   'g3-sound-s4',
   'g3-sound-s5',
+};
+
+/// Exact baked-in concept-only target, normalized to the full square v6 artwork.
+/// Small pink ribbon on bookshelf; the child's hair clip and owl bow are not targets.
+const kElemSciG3HiddenObjects = <String, ({String asset, String name, Rect target})>{
+  'g3-sound-s4': (
+    asset: 'assets/images/science/elementary/g3/sound/g3-sound-s4.webp',
+    name: '분홍색 리본',
+    target: Rect.fromLTWH(.829,.663,.058,.055),
+  ),
 };
 
 /// 준비된 WebP 경로, 없으면 null(→ 기존 그림으로 폴백).

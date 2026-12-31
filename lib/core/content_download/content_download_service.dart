@@ -1,6 +1,7 @@
 import 'dart:io';
 
 import 'package:cloud_firestore/cloud_firestore.dart';
+import 'package:morpheusmath/core/services/family_access_policy.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:firebase_storage/firebase_storage.dart';
 import 'package:path_provider/path_provider.dart';
@@ -65,6 +66,10 @@ class ContentDownloadService {
   }) async {
     final u = uid;
     if (u == null) return;
+    if (FamilyAccessPolicy.isRestrictedAge &&
+        !FamilyAccessPolicy.onlineDataAllowedFor(u)) {
+      return;
+    }
     final ref = _recordRef(u, f);
     final now = FieldValue.serverTimestamp();
     if (previous == null) {

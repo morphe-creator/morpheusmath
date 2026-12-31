@@ -33,6 +33,7 @@ import 'package:morpheusmath/features/math_training/elementary/presentation/page
 import 'package:morpheusmath/features/science/presentation/mech_energy/ey_chrome.dart';
 import 'package:morpheusmath/features/science/presentation/mech_energy/ey_concept_view.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_math_text.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_synthetic_board.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_choice_mark.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_two_tap.dart';
 
@@ -560,6 +561,12 @@ class _ElemStepConceptViewState extends State<ElemStepConceptView> with ElemTwoT
     return _BoardView(expr: expr, rule: rule, done: done, current: current);
   }
 
+  /// 줄 앞에 붙은 칠판 번호만 돌려준다. 번호가 없으면 빈 글자.
+  String _boardMarkOf(String line) {
+    final t = line.trim();
+    return t.isNotEmpty && _circ.contains(t[0]) ? t[0] : '';
+  }
+
   String _labelWork(int n, String work) {
     final trimmed = work.trim();
     if (trimmed.isEmpty) return trimmed;
@@ -806,7 +813,14 @@ class _ElemStepConceptViewState extends State<ElemStepConceptView> with ElemTwoT
                           for (var i = 0; i < view.done.length; i++)
                             Padding(
                               padding: const EdgeInsets.only(bottom: 6),
-                              child: elemMathText(
+                              child: elemIsSyntheticBoardLine(view.done[i])
+                                  ? ElemSyntheticBoardTable(
+                                      key: ValueKey('elem-board-done-$i'),
+                                      spec: elemStripBoardMark(view.done[i]),
+                                      mark: _boardMarkOf(view.done[i]),
+                                      compact: true,
+                                    )
+                                  : elemMathText(
                                 view.done[i],
                                 key: ValueKey('elem-board-done-$i'),
                                 style: const TextStyle(color: EyChrome.inkSoft, fontSize: 20, fontWeight: FontWeight.w800, height: 1.3),
@@ -823,7 +837,13 @@ class _ElemStepConceptViewState extends State<ElemStepConceptView> with ElemTwoT
                                 borderRadius: BorderRadius.circular(10),
                                 border: Border.all(color: EyChrome.coreBorder.withValues(alpha: 0.35)),
                               ),
-                              child: elemMathText(
+                              child: elemIsSyntheticBoardLine(view.current)
+                                  ? ElemSyntheticBoardTable(
+                                      spec: elemStripBoardMark(view.current),
+                                      mark: '',
+                                      compact: false,
+                                    )
+                                  : elemMathText(
                                 view.current,
                                 textAlign: TextAlign.center,
                                 style: const TextStyle(color: EyChrome.ink, fontSize: 24, fontWeight: FontWeight.w900, height: 1.25),

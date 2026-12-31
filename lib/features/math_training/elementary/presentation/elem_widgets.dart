@@ -159,7 +159,7 @@ class ElemPageScaffold extends StatelessWidget {
                                   ),
                                 ),
                         ?trailing,
-                        const SizedBox(width: 8),
+                        SizedBox(width: MediaQuery.sizeOf(context).width <= 320 ? 4 : 8),
                       ],
                     ),
                   ),
@@ -405,12 +405,14 @@ class ElemFigurePanel extends StatefulWidget {
     this.initiallyOpen = true,
     this.emptyText = '그림 없이 문장만 읽고 풀어요.',
     this.label = '그림',
+    this.hideComputedLabels = false,
   });
 
   final ElemFigure? figure;
   final bool initiallyOpen;
   final String emptyText;
   final String label;
+  final bool hideComputedLabels;
 
   @override
   State<ElemFigurePanel> createState() => _ElemFigurePanelState();
@@ -484,24 +486,25 @@ class _ElemFigurePanelState extends State<ElemFigurePanel> {
               ] else
                 Tooltip(message: widget.emptyText, child: const ElemPaneLabel('연습장')),
               const Spacer(),
+              if (showPad) ElemInkPageControls(pages: _padInk),
               if (fig != null && !showPad)
                 PopupFigureButton(
                   key: const ValueKey('elem-figure-zoom'),
                   label: '크게 보기',
                   style: elemOutlined(),
-                  figureBuilder: (_) => ElemFigureView(fig),
+                  figureBuilder: (_) => ElemFigureView(fig, hideComputedLabels: widget.hideComputedLabels),
                 ),
             ],
           ),
           const SizedBox(height: 6),
-          // 연습장은 쪽 넘김 도구 줄을 스스로 가진다. 그림 위 필기만 바깥 도구 줄을 쓴다.
+          // 쪽 넘김은 제목 줄에, 그림 위 필기 도구만 바깥 줄에 둔다.
           if (!(fig == null || showPad)) ...[
             ElemInkToolbar(controller: _figInk),
             const SizedBox(height: 6),
           ],
           Expanded(
             child: fig == null || showPad
-                ? ElemPagedScratchPad(pages: _padInk, surfaceKey: const ValueKey('elem-scratch-pad'))
+                ? ElemPagedScratchPad(pages: _padInk, showPageControls: false, surfaceKey: const ValueKey('elem-scratch-pad'))
                 : DecoratedBox(
                     decoration: BoxDecoration(
                       color: Colors.white,
@@ -515,7 +518,7 @@ class _ElemFigurePanelState extends State<ElemFigurePanel> {
                         children: [
                           Padding(
                             padding: const EdgeInsets.all(8),
-                            child: ElemFigureView(fig),
+                            child: ElemFigureView(fig, hideComputedLabels: widget.hideComputedLabels),
                           ),
                           ElemInkSurface(
                             controller: _figInk,

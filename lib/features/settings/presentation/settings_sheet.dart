@@ -10,6 +10,9 @@ import 'package:morpheusmath/core/layout/responsive_layout.dart';
 import 'package:morpheusmath/core/services/cloud_ai_provider_utils.dart';
 import 'package:morpheusmath/core/services/display_name_helper.dart';
 import 'package:morpheusmath/core/services/google_auth_service.dart';
+import 'package:morpheusmath/core/services/family_access_policy.dart';
+import 'package:morpheusmath/core/services/parental_consent_service.dart';
+import 'package:morpheusmath/features/settings/presentation/parental_consent_screen.dart';
 import 'package:morpheusmath/core/services/installed_app_version.dart';
 import 'package:morpheusmath/core/widgets/apple_sign_in_button.dart';
 import 'package:morpheusmath/core/constants/storage_keys.dart';
@@ -57,6 +60,7 @@ class _SettingsDialogState extends ConsumerState<_SettingsDialog> {
   @override
   void initState() {
     super.initState();
+    FamilyAccessPolicy.policyRevision.addListener(_onParentalPolicyRevision);
     final prefs = ref.read(sharedPreferencesProvider);
     _displayNameCtrl = TextEditingController(
       text: prefs.getString(StorageKeys.customDisplayName) ?? '',
@@ -81,8 +85,14 @@ class _SettingsDialogState extends ConsumerState<_SettingsDialog> {
     });
   }
 
+  /// 보호자 동의가 앱을 다시 켜지 않고 확인되면 설정 화면도 바로 다시 그린다.
+  void _onParentalPolicyRevision() {
+    if (mounted) setState(() {});
+  }
+
   @override
   void dispose() {
+    FamilyAccessPolicy.policyRevision.removeListener(_onParentalPolicyRevision);
     _displayNameCtrl.dispose();
     super.dispose();
   }
@@ -110,7 +120,7 @@ class _SettingsDialogState extends ConsumerState<_SettingsDialog> {
 
   /// Google·Apple 공통 로그인/로그아웃 처리 (성공 뒤 동기화·아이디코드 흐름 동일).
   Future<void> _handleAuth({required bool signIn, bool apple = false}) async {
-    if (_googleBusy) return;
+    if (!FamilyAccessPolicy.onlineAllowed || _googleBusy) return;
     final l10n = AppLocalizations.of(context)!;
     setState(() => _googleBusy = true);
     final auth = ref.read(googleAuthServiceProvider);
@@ -172,6 +182,7 @@ class _SettingsDialogState extends ConsumerState<_SettingsDialog> {
             .flushPushNow(reason: 'sign-out');
       } catch (_) {}
       await auth.signOut();
+      FamilyAccessPolicy.noteCurrentUid(null);
       if (mounted) {
         ref.invalidate(googleAccountProvider);
         setState(() {
@@ -242,9 +253,16 @@ class _SettingsDialogState extends ConsumerState<_SettingsDialog> {
     final messenger = ScaffoldMessenger.of(context);
 
     final result = await auth.deleteMyAccount(
-      wipeCloud: () async {
-        await ref.read(friendRepositoryProvider).deleteMySocialData();
-        await ref.read(cloudSyncServiceProvider).deleteMyCloudData();
+      wipeCloud: (uid) async {
+        await ref
+            .read(friendRepositoryProvider)
+            .deleteMySocialData(expectedUid: uid);
+        await ref
+            .read(cloudSyncServiceProvider)
+            .deleteMyCloudData(expectedUid: uid);
+        await ParentalConsentAccountBinder(
+          ref.read(sharedPreferencesProvider),
+        ).onAccountDeleted(uid, enforceCurrentUid: true);
       },
     );
 
@@ -369,6 +387,46 @@ class _SettingsDialogState extends ConsumerState<_SettingsDialog> {
                                   context,
                                 ).copyWith(fontSize: 13, height: 1.35),
                               ),
+                              const SizedBox(height: 8),
+                              Align(
+                                alignment: Alignment.centerLeft,
+                                child: TextButton.icon(
+                                  onPressed: () async {
+                                    final prefs = ref.read(
+                                      sharedPreferencesProvider,
+                                    );
+                                    await showDialog<void>(
+                                      context: context,
+                                      builder: (_) =>
+                                          GuardianAgeManagementDialog(
+                                            prefs: prefs,
+                                            existingInviteCode: _inviteCode,
+                                            studentOwnEmail:
+                                                googleAccount?.email,
+                                            onPolicyChanged: () {
+                                              ref.invalidate(
+                                                googleAccountProvider,
+                                              );
+                                              if (mounted) setState(() {});
+                                            },
+                                          ),
+                                    );
+                                    if (mounted) setState(() {});
+                                  },
+                                  icon: const Icon(
+                                    Icons.manage_accounts_outlined,
+                                    size: 16,
+                                    color: Colors.white70,
+                                  ),
+                                  label: Text(
+                                    '연령대 · 보호자 동의 관리 (${FamilyAccessPolicy.bandLabelKo(FamilyAccessPolicy.band)})',
+                                    style: const TextStyle(
+                                      color: Colors.white70,
+                                      fontSize: 12,
+                                    ),
+                                  ),
+                                ),
+                              ),
                               if (googleAccount != null) ...[
                                 const SizedBox(height: 8),
                                 StarBurstButton(
@@ -394,7 +452,58 @@ class _SettingsDialogState extends ConsumerState<_SettingsDialog> {
                                 ),
                               ],
                               const SizedBox(height: 10),
-                              if (_googleBusy)
+                              if (!FamilyAccessPolicy.onlineAllowed)
+                                Column(
+                                  crossAxisAlignment: CrossAxisAlignment.start,
+                                  children: [
+                                    const Text(
+                                      '기기에서 학습 중 · 보호자 동의 후 로그인·진도 저장·선생님 연결을 이용할 수 있어요.',
+                                      style: TextStyle(
+                                        color: Colors.white70,
+                                        fontSize: 12,
+                                      ),
+                                    ),
+                                    const SizedBox(height: 8),
+                                    StarBurstButton(
+                                      onPressed: () async {
+                                        final prefs = ref.read(
+                                          sharedPreferencesProvider,
+                                        );
+                                        await Navigator.of(context).push(
+                                          MaterialPageRoute<void>(
+                                            builder: (_) =>
+                                                ParentalConsentScreen(
+                                                  prefs: prefs,
+                                                  existingInviteCode:
+                                                      _inviteCode,
+                                                  studentOwnEmail:
+                                                      googleAccount?.email,
+                                                  onPolicyChanged: () {
+                                                    ref.invalidate(
+                                                      googleAccountProvider,
+                                                    );
+                                                    if (mounted)
+                                                      setState(() {});
+                                                  },
+                                                ),
+                                          ),
+                                        );
+                                        if (mounted) setState(() {});
+                                      },
+                                      scale: ButtonScale.small,
+                                      padding: const EdgeInsets.symmetric(
+                                        horizontal: 16,
+                                        vertical: 9,
+                                      ),
+                                      borderRadius: 18,
+                                      backgroundColor: Colors.amber.withValues(
+                                        alpha: 0.25,
+                                      ),
+                                      child: const Text('보호자 동의 후 온라인 학습 열기'),
+                                    ),
+                                  ],
+                                )
+                              else if (_googleBusy)
                                 const Center(
                                   child: SizedBox(
                                     width: 22,
@@ -425,7 +534,8 @@ class _SettingsDialogState extends ConsumerState<_SettingsDialog> {
                                         : l10n.googleSignOut,
                                   ),
                                 ),
-                              if (!_googleBusy &&
+                              if (FamilyAccessPolicy.onlineAllowed &&
+                                  !_googleBusy &&
                                   googleAccount == null &&
                                   GoogleAuthService.isAppleSignInAvailable) ...[
                                 const SizedBox(height: 10),
@@ -434,6 +544,46 @@ class _SettingsDialogState extends ConsumerState<_SettingsDialog> {
                                       _handleAuth(signIn: true, apple: true),
                                 ),
                               ],
+                              const SizedBox(height: 8),
+                              Align(
+                                alignment: Alignment.centerLeft,
+                                child: TextButton.icon(
+                                  onPressed: () async {
+                                    final prefs = ref.read(
+                                      sharedPreferencesProvider,
+                                    );
+                                    await showDialog<void>(
+                                      context: context,
+                                      builder: (_) =>
+                                          GuardianAgeManagementDialog(
+                                            prefs: prefs,
+                                            existingInviteCode: _inviteCode,
+                                            studentOwnEmail:
+                                                googleAccount?.email,
+                                            onPolicyChanged: () {
+                                              ref.invalidate(
+                                                googleAccountProvider,
+                                              );
+                                              if (mounted) setState(() {});
+                                            },
+                                          ),
+                                    );
+                                    if (mounted) setState(() {});
+                                  },
+                                  icon: const Icon(
+                                    Icons.manage_accounts_outlined,
+                                    size: 16,
+                                    color: Colors.white70,
+                                  ),
+                                  label: Text(
+                                    '연령대 · 보호자 동의 관리 (${FamilyAccessPolicy.bandLabelKo(FamilyAccessPolicy.band)})',
+                                    style: const TextStyle(
+                                      color: Colors.white70,
+                                      fontSize: 12,
+                                    ),
+                                  ),
+                                ),
+                              ),
                               if (googleAccount != null) ...[
                                 const SizedBox(height: 8),
                                 if (_inviteCode != null)
@@ -540,6 +690,46 @@ class _SettingsDialogState extends ConsumerState<_SettingsDialog> {
                                   ),
                                 ],
                               ],
+                              const SizedBox(height: 8),
+                              Align(
+                                alignment: Alignment.centerLeft,
+                                child: TextButton.icon(
+                                  onPressed: () async {
+                                    final prefs = ref.read(
+                                      sharedPreferencesProvider,
+                                    );
+                                    await showDialog<void>(
+                                      context: context,
+                                      builder: (_) =>
+                                          GuardianAgeManagementDialog(
+                                            prefs: prefs,
+                                            existingInviteCode: _inviteCode,
+                                            studentOwnEmail:
+                                                googleAccount?.email,
+                                            onPolicyChanged: () {
+                                              ref.invalidate(
+                                                googleAccountProvider,
+                                              );
+                                              if (mounted) setState(() {});
+                                            },
+                                          ),
+                                    );
+                                    if (mounted) setState(() {});
+                                  },
+                                  icon: const Icon(
+                                    Icons.manage_accounts_outlined,
+                                    size: 16,
+                                    color: Colors.white70,
+                                  ),
+                                  label: Text(
+                                    '연령대 · 보호자 동의 관리 (${FamilyAccessPolicy.bandLabelKo(FamilyAccessPolicy.band)})',
+                                    style: const TextStyle(
+                                      color: Colors.white70,
+                                      fontSize: 12,
+                                    ),
+                                  ),
+                                ),
+                              ),
                               if (googleAccount != null) ...[
                                 const SizedBox(height: 12),
                                 const Text(
@@ -594,6 +784,23 @@ class _SettingsDialogState extends ConsumerState<_SettingsDialog> {
                               ],
 
                               if (isAdmin) ...[
+                                const SizedBox(height: 8),
+                                StarBurstButton(
+                                  onPressed: () {
+                                    Navigator.of(context).pop();
+                                    context.push(AppRoutes.mathTraining);
+                                  },
+                                  scale: ButtonScale.small,
+                                  padding: const EdgeInsets.symmetric(
+                                    horizontal: 18,
+                                    vertical: 10,
+                                  ),
+                                  borderRadius: 20,
+                                  backgroundColor: Colors.white.withValues(
+                                    alpha: 0.08,
+                                  ),
+                                  child: const Text('개발자 · 구 연산학습소'),
+                                ),
                                 const SizedBox(height: 8),
                                 StarBurstButton(
                                   onPressed: () {
@@ -678,6 +885,46 @@ class _SettingsDialogState extends ConsumerState<_SettingsDialog> {
                                     onChanged: () {
                                       if (mounted) setState(() {});
                                     },
+                                  ),
+                                ),
+                              ),
+                              const SizedBox(height: 8),
+                              Align(
+                                alignment: Alignment.centerLeft,
+                                child: TextButton.icon(
+                                  onPressed: () async {
+                                    final prefs = ref.read(
+                                      sharedPreferencesProvider,
+                                    );
+                                    await showDialog<void>(
+                                      context: context,
+                                      builder: (_) =>
+                                          GuardianAgeManagementDialog(
+                                            prefs: prefs,
+                                            existingInviteCode: _inviteCode,
+                                            studentOwnEmail:
+                                                googleAccount?.email,
+                                            onPolicyChanged: () {
+                                              ref.invalidate(
+                                                googleAccountProvider,
+                                              );
+                                              if (mounted) setState(() {});
+                                            },
+                                          ),
+                                    );
+                                    if (mounted) setState(() {});
+                                  },
+                                  icon: const Icon(
+                                    Icons.manage_accounts_outlined,
+                                    size: 16,
+                                    color: Colors.white70,
+                                  ),
+                                  label: Text(
+                                    '연령대 · 보호자 동의 관리 (${FamilyAccessPolicy.bandLabelKo(FamilyAccessPolicy.band)})',
+                                    style: const TextStyle(
+                                      color: Colors.white70,
+                                      fontSize: 12,
+                                    ),
                                   ),
                                 ),
                               ),

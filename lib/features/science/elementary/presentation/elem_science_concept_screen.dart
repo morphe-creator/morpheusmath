@@ -10,6 +10,8 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:morpheusmath/core/widgets/study_template/study_template.dart';
+import 'package:morpheusmath/core/services/quiz_sound_service.dart';
+import 'package:morpheusmath/features/science/elementary/presentation/elem_science_hidden_object.dart';
 import 'package:morpheusmath/features/science/elementary/domain/elem_science_models.dart';
 import 'package:morpheusmath/features/science/elementary/presentation/elem_science_art.dart';
 import 'package:morpheusmath/features/science/elementary/presentation/elem_science_chrome.dart';
@@ -39,6 +41,42 @@ class ElemScienceConceptScreen extends ConsumerStatefulWidget {
 
 class _ElemScienceConceptScreenState extends ConsumerState<ElemScienceConceptScreen> with ElemSciSpeech {
   var _index = 0;
+  var _huntPhase = 0;
+  var _huntIndex = 0;
+  List<ElemScienceStep> get _huntSteps => widget.unit.steps
+      .where((step) => !step.showLabels && elemSciHiddenObjectFor(step.id) != null)
+      .toList(growable: false);
+  ElemScienceStep get _huntStep => _huntSteps[_huntIndex];
+
+  String get _huntPrompt {
+    final name = elemSciHiddenObjectFor(_huntStep.id)!.name;
+    return '그럼 재미 삼아 숨겨진 물건을 찾아볼까?! 이번엔 그림 속 $name 찾기야!';
+  }
+
+  void _finishLesson() {
+    stopSpeech();
+    if (_huntSteps.isEmpty) {
+      widget.onFinished?.call();
+      return;
+    }
+    setState(() { _huntPhase = 1; _huntIndex = 0; });
+    sayAfterFrame(_huntPrompt);
+  }
+
+  void _leaveHunt() {
+    stopSpeech();
+    widget.onFinished?.call();
+  }
+
+  void _nextHunt() {
+    stopSpeech();
+    if (_huntIndex + 1 >= _huntSteps.length) {
+      _leaveHunt();
+      return;
+    }
+    setState(() { _huntIndex++; _huntPhase = 1; });
+    sayAfterFrame(_huntPrompt);
+  }
 
   ElemScienceStep get _step => widget.unit.steps[_index];
   Color get _accent => Color(widget.unit.accent);
@@ -67,7 +105,7 @@ class _ElemScienceConceptScreenState extends ConsumerState<ElemScienceConceptScr
   @override
   Widget build(BuildContext context) {
     bindSpeechSettings();
-    final step = _step;
+    final step = _huntPhase == 0 ? _step : _huntStep;
     return StudyShell(
       layout: widget.layout,
       background: ElemSciColors.paper,
@@ -78,14 +116,14 @@ class _ElemScienceConceptScreenState extends ConsumerState<ElemScienceConceptScr
       replayFill: elemSciButtonFill(_accent),
       backKey: const ValueKey('elem-sci-back'),
       replayKey: const ValueKey('elem-sci-replay'),
-      onReplay: () => unawaited(say(step.spokenText, force: true)),
+      onReplay: () => unawaited(say(_huntPhase == 0 ? step.spokenText : _huntPrompt, force: true)),
       header: _dots(),
       body: Padding(
         padding: const EdgeInsets.fromLTRB(14, 6, 14, 10),
         // 가로 화면: 왼쪽 장면 그림 / 오른쪽 호롱이 설명 + 핵심 + 이전·다음.
         child: StudySplit(
           left: _sceneSide(step),
-          right: _talkSide(step),
+          right: _huntPhase == 0 ? _talkSide(step) : _huntTalk(),
         ),
       ),
     );
@@ -107,6 +145,7 @@ class _ElemScienceConceptScreenState extends ConsumerState<ElemScienceConceptScr
 
   /// 왼쪽: 장면 번호 배지 + 일상 장면 그림 카드.
   Widget _sceneSide(ElemScienceStep step) {
+    final hidden = _huntPhase == 2 && !step.showLabels ? elemSciHiddenObjectFor(step.id) : null;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
@@ -114,7 +153,7 @@ class _ElemScienceConceptScreenState extends ConsumerState<ElemScienceConceptScr
           alignment: Alignment.centerLeft,
           child: ElemSciBadge(
             key: const ValueKey('elem-sci-concept-badge'),
-            label: '${widget.unit.emoji} 장면 ${_index + 1} / ${widget.unit.steps.length}',
+            label: _huntPhase == 0 ? '${widget.unit.emoji} 장면 ${_index + 1} / ${widget.unit.steps.length}' : '🔎 숨은 물건 찾기 ${_huntIndex + 1} / ${_huntSteps.length}',
             color: _accent,
           ),
         ),
@@ -125,6 +164,15 @@ class _ElemScienceConceptScreenState extends ConsumerState<ElemScienceConceptScr
             // 이름표(showLabels)가 필요한 장면은 그림 위 글자가 중요하므로 기존 그림을 그대로 써요.
             child: step.showLabels
                 ? ElemSciArtView(key: ValueKey('art-${step.id}'), art: step.art, showLabels: true)
+                : hidden != null
+                ? ElemSciHiddenObjectPanel(
+                    key: ValueKey('hunt-${step.id}'),
+                    asset: hidden.asset,
+                    targetName: hidden.name,
+                    target: hidden.target,
+                    fallback: ElemSciArtView(art: step.art),
+                    correctSound: () => ref.read(quizSoundServiceProvider).playCorrect(),
+                  )
                 : ElemSciWebpOr(
                     key: ValueKey('art-${step.id}'),
                     slotId: step.id,
@@ -178,13 +226,10 @@ class _ElemScienceConceptScreenState extends ConsumerState<ElemScienceConceptScr
               child: _last
                   ? ElemSciBigButton(
                       key: const ValueKey('elem-sci-concept-finish'),
-                      label: '미니게임 하러 가기',
+                      label: _huntSteps.isEmpty ? '미니게임 하러 가기' : '학습 마치기',
                       icon: Icons.sports_esports_rounded,
                       color: _accent,
-                      onPressed: () {
-                        stopSpeech();
-                        widget.onFinished?.call();
-                      },
+                      onPressed: _finishLesson,
                     )
                   : ElemSciBigButton(
                       key: const ValueKey('elem-sci-concept-next'),
@@ -195,6 +240,62 @@ class _ElemScienceConceptScreenState extends ConsumerState<ElemScienceConceptScr
                     ),
             ),
           ),
+        ),
+      ],
+    );
+  }
+
+  Widget _huntTalk() {
+    final name = elemSciHiddenObjectFor(_huntStep.id)!.name;
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        Expanded(
+          child: StudyTextPane.right(
+            child: StudyScrollPane(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  Text('학습 끝! 그림 놀이', style: TextStyle(color: _accent,
+                    fontSize: 24, fontWeight: FontWeight.w900)),
+                  const SizedBox(height: 8),
+                  ElemSciBubble(
+                    child: Text(_huntPrompt,
+                      key: const ValueKey('elem-sci-hunt-invitation'),
+                      style: const TextStyle(color: ElemSciColors.ink, fontSize: 21,
+                        height: 1.4, fontWeight: FontWeight.w700)),
+                  ),
+                  if (_huntPhase == 2)
+                    Padding(
+                      padding: const EdgeInsets.only(top: 10),
+                      child: Text('그림을 잘 살펴보고 $name 위치를 눌러 봐!',
+                        style: const TextStyle(color: ElemSciColors.ink, fontSize: 18))),
+                ],
+              ),
+            ),
+          ),
+        ),
+        const SizedBox(height: 8),
+        Wrap(
+          alignment: WrapAlignment.end,
+          spacing: 8,
+          runSpacing: 4,
+          children: [
+            ElemSciBigButton(
+              key: const ValueKey('elem-sci-hunt-decline'),
+              label: '그냥 넘어갈래',
+              icon: Icons.skip_next_rounded,
+              color: const Color(0xFF8D8A94),
+              onPressed: _leaveHunt,
+            ),
+            ElemSciBigButton(
+              key: ValueKey(_huntPhase == 1 ? 'elem-sci-hunt-start' : 'elem-sci-hunt-continue'),
+              label: _huntPhase == 1 ? '찾아볼래!' : '다음으로',
+              icon: _huntPhase == 1 ? Icons.search_rounded : Icons.chevron_right_rounded,
+              color: _accent,
+              onPressed: _huntPhase == 1 ? () => setState(() => _huntPhase = 2) : _nextHunt,
+            ),
+          ],
         ),
       ],
     );

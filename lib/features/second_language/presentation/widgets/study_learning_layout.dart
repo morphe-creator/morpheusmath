@@ -10,6 +10,7 @@ import 'package:morpheusmath/features/second_language/domain/second_language_mod
 import 'package:morpheusmath/features/second_language/presentation/widgets/second_language_chrome.dart';
 import 'package:morpheusmath/features/second_language/presentation/widgets/speaking_practice_panel.dart';
 import 'package:morpheusmath/features/second_language/presentation/widgets/stroke_tracing_canvas.dart';
+import 'package:morpheusmath/features/second_language/services/japanese_correct_sound.dart';
 import 'package:morpheusmath/features/second_language/services/japanese_ink_hook.dart';
 import 'package:morpheusmath/features/second_language/services/japanese_tts_client.dart';
 import 'package:morpheusmath/features/second_language/services/pronunciation_recorder_service.dart';
@@ -118,6 +119,8 @@ class _SecondLanguageStepTemplateState
   int _portraitTab = 0;
   bool _showRecorder = false;
   String? _stepToast;
+  final _examplesAnchor = GlobalKey();
+  bool _portraitLayout = false;
 
   bool get _isFinalTest => widget.stepIndex >= widget.items.length;
 
@@ -140,6 +143,7 @@ class _SecondLanguageStepTemplateState
   }
 
   void _handleGuidedCompleted(int charIdx) {
+    if (_isCharDone(charIdx) || _shadowOf(charIdx) >= widget.shadowGoal) return;
     final next = _shadowOf(charIdx) + 1;
     setState(() {
       _shadowCounts[charIdx] = next;
@@ -155,12 +159,15 @@ class _SecondLanguageStepTemplateState
   }
 
   void _handleFreehandRecognition(int charIdx, bool matched) {
+    if (_isCharDone(charIdx) || widget.stepIndex != charIdx) return;
     if (!matched) {
       setState(() {
         _stepToast = '아쉬워요! 지우고 모양을 떠올리며 한 번 더 써 볼까요?';
       });
       return;
     }
+    if (_freehandOf(charIdx) >= widget.freehandGoal) return;
+    playJapaneseCorrectSound(context, beforePlay: widget.ttsClient.stop);
     final next = _freehandOf(charIdx) + 1;
     final justCompleted = next >= widget.freehandGoal;
     setState(() {
@@ -168,6 +175,9 @@ class _SecondLanguageStepTemplateState
       _canvasResetNonce++;
       if (justCompleted) {
         _completedChars.add(charIdx);
+        if (_portraitLayout && widget.items[charIdx].examples.isNotEmpty) {
+          _portraitTab = 1;
+        }
         _stepToast =
             '「${widget.items[charIdx].char}」 학습 완료! 다음 Step으로 넘어가 보세요.';
       } else {
@@ -177,6 +187,16 @@ class _SecondLanguageStepTemplateState
     });
     if (justCompleted) {
       widget.onCharacterCompleted?.call(charIdx);
+      if (widget.items[charIdx].examples.isNotEmpty) {
+        WidgetsBinding.instance.addPostFrameCallback((_) {
+          if (!mounted || widget.stepIndex != charIdx || !_isCharDone(charIdx)) return;
+          final anchor = _examplesAnchor.currentContext;
+          if (anchor != null) {
+            Scrollable.ensureVisible(anchor, alignment: 0,
+                duration: const Duration(milliseconds: 280), curve: Curves.easeOut);
+          }
+        });
+      }
     }
   }
 
@@ -190,6 +210,7 @@ class _SecondLanguageStepTemplateState
       });
       return;
     }
+    playJapaneseCorrectSound(context, beforePlay: widget.ttsClient.stop);
     setState(() {
       _testPassed.add(currentIdx);
       _canvasResetNonce++;
@@ -243,7 +264,8 @@ class _SecondLanguageStepTemplateState
         Expanded(
           child: LayoutBuilder(
             builder: (context, constraints) {
-              if (constraints.maxWidth < 680) {
+              _portraitLayout = constraints.maxWidth < 680;
+              if (_portraitLayout) {
                 return _buildPortraitBody();
               }
               return _buildLandscapeBody();
@@ -365,56 +387,10 @@ class _SecondLanguageStepTemplateState
         _PaneBanner(
           text: bannerText,
           color: done ? SecondLanguageChrome.doneInk : SecondLanguageChrome.seal,
+          onListen: () => widget.onSpeakNormal(item.speakTarget),
         ),
-        const SizedBox(height: 8),
-        Row(
-          children: [
-            Container(
-              padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
-              decoration: BoxDecoration(
-                color: SecondLanguageChrome.paperDeep,
-                borderRadius: BorderRadius.circular(8),
-                border: Border.all(color: SecondLanguageChrome.line),
-              ),
-              child: Text(
-                freehandStage
-                    ? '?  ·  ${item.readingLine}'
-                    : '${item.char}  ·  ${item.readingLine}',
-                key: const ValueKey('second-lang-core-strip'),
-                style: const TextStyle(
-                  color: SecondLanguageChrome.ink,
-                  fontSize: 15,
-                  fontWeight: FontWeight.w900,
-                ),
-              ),
-            ),
-            const SizedBox(width: 8),
-            Expanded(
-              child: Text(
-                item.metaLine,
-                maxLines: 1,
-                overflow: TextOverflow.ellipsis,
-                style: const TextStyle(
-                  color: SecondLanguageChrome.inkSoft,
-                  fontSize: 12.5,
-                  fontWeight: FontWeight.w700,
-                ),
-              ),
-            ),
-            _MiniAudioButton(
-              tooltip: '발음 듣기',
-              label: '듣기',
-              onTap: () => widget.onSpeakNormal(item.speakTarget),
-            ),
-            const SizedBox(width: 4),
-            _MiniAudioButton(
-              tooltip: '느리게 듣기',
-              label: '느리게',
-              onTap: () => widget.onSpeakSlow(item.speakTarget),
-            ),
-          ],
-        ),
-        const SizedBox(height: 8),
+        // 진한 띠 바로 아래에서 글씨판이 시작된다. 안내 팝업은 띠 위에 잠깐 겹쳐 뜬다.
+        const SizedBox(height: 6),
         Expanded(
           child: StrokeTracingCanvas(
             character: item.char,
@@ -427,6 +403,7 @@ class _SecondLanguageStepTemplateState
                 ? StrokePracticeMode.freehandRecognition
                 : StrokePracticeMode.guidedShadow,
             allowHintPeek: freehandStage,
+            showFeedbackPopup: !done,
             resetNonce: _canvasResetNonce,
             recognitionButtonLabel: freehandStage ? '필기 인식 확인' : '필기 인식',
             onStrokeGoalReached: freehandStage
@@ -545,45 +522,12 @@ class _SecondLanguageStepTemplateState
       children: [
         _PaneBanner(
           text:
-              '행 마무리 필기 테스트 · 문제 $currentNum / ${widget.items.length}',
+              '행 마무리 필기 테스트 · 문제 $currentNum / ${widget.items.length}   ·   출제: ${target.testPrompt}',
           color: SecondLanguageChrome.seal,
+          onListen: () => widget.onSpeakNormal(target.speakTarget),
+          listenTooltip: '문제 발음 듣기',
         ),
-        const SizedBox(height: 8),
-        Row(
-          children: [
-            Expanded(
-              child: Container(
-                padding: const EdgeInsets.symmetric(
-                  horizontal: 12,
-                  vertical: 7,
-                ),
-                decoration: BoxDecoration(
-                  color: SecondLanguageChrome.teacherBubble,
-                  borderRadius: BorderRadius.circular(10),
-                  border: Border.all(
-                    color: const Color(0xFFE0B000).withValues(alpha: 0.7),
-                  ),
-                ),
-                child: Text(
-                  '출제: ${target.testPrompt}',
-                  key: const ValueKey('second-lang-final-test-prompt'),
-                  style: const TextStyle(
-                    color: SecondLanguageChrome.teacherInk,
-                    fontSize: 16,
-                    fontWeight: FontWeight.w900,
-                  ),
-                ),
-              ),
-            ),
-            const SizedBox(width: 8),
-            _MiniAudioButton(
-              tooltip: '문제 발음 듣기',
-              label: '발음 듣기',
-              onTap: () => widget.onSpeakNormal(target.speakTarget),
-            ),
-          ],
-        ),
-        const SizedBox(height: 8),
+        const SizedBox(height: 6),
         Expanded(
           child: StrokeTracingCanvas(
             character: target.char,
@@ -596,7 +540,6 @@ class _SecondLanguageStepTemplateState
             allowHintPeek: false,
             resetNonce: _canvasResetNonce,
             recognitionButtonLabel: '정답 확인',
-            onListen: () => widget.onSpeakNormal(target.speakTarget),
             onRecognitionResult: (matched, _) =>
                 _handleFinalTestRecognition(matched),
           ),
@@ -658,7 +601,7 @@ class _SecondLanguageStepTemplateState
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Text(
-                _stepToast ?? stageMessage,
+                done ? stageMessage : (_stepToast ?? stageMessage),
                 key: const ValueKey('second-lang-stage-guide'),
                 style: const TextStyle(
                   color: SecondLanguageChrome.teacherInk,
@@ -712,6 +655,7 @@ class _SecondLanguageStepTemplateState
         if (item.examples.isNotEmpty) ...[
           const SizedBox(height: 10),
           Container(
+            key: _examplesAnchor,
             padding: const EdgeInsets.fromLTRB(12, 10, 12, 6),
             decoration: BoxDecoration(
               color: SecondLanguageChrome.paper,
@@ -942,29 +886,83 @@ class _SecondLanguageStepTemplateState
 }
 
 class _PaneBanner extends StatelessWidget {
-  const _PaneBanner({required this.text, required this.color});
+  const _PaneBanner({
+    required this.text,
+    required this.color,
+    this.onListen,
+    this.listenTooltip = '발음 듣기',
+  });
 
   final String text;
   final Color color;
 
+  /// 진한 띠 오른쪽 끝의 작은 듣기 버튼. 글씨판의 세로 높이를 쓰지 않는다.
+  final VoidCallback? onListen;
+  final String listenTooltip;
+
   @override
   Widget build(BuildContext context) {
+    final label = Text(
+      text,
+      maxLines: 1,
+      overflow: TextOverflow.ellipsis,
+      style: const TextStyle(
+        color: Colors.white,
+        fontSize: 13.5,
+        fontWeight: FontWeight.w800,
+      ),
+    );
     return Container(
-      padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 7),
+      padding: EdgeInsets.fromLTRB(14, onListen == null ? 7 : 3, 6, onListen == null ? 7 : 3),
       decoration: BoxDecoration(
         color: color,
         borderRadius: BorderRadius.circular(9),
       ),
-      child: Text(
-        text,
-        maxLines: 1,
-        overflow: TextOverflow.ellipsis,
-        style: const TextStyle(
-          color: Colors.white,
-          fontSize: 13.5,
-          fontWeight: FontWeight.w800,
-        ),
-      ),
+      child: onListen == null
+          ? label
+          : Row(
+              children: [
+                Expanded(child: label),
+                const SizedBox(width: 6),
+                Tooltip(
+                  message: listenTooltip,
+                  child: Material(
+                    color: Colors.white.withValues(alpha: 0.16),
+                    borderRadius: BorderRadius.circular(8),
+                    child: InkWell(
+                      key: const ValueKey('second-lang-banner-listen'),
+                      borderRadius: BorderRadius.circular(8),
+                      onTap: onListen,
+                      child: const Padding(
+                        padding: EdgeInsets.symmetric(
+                          horizontal: 8,
+                          vertical: 3,
+                        ),
+                        child: Row(
+                          mainAxisSize: MainAxisSize.min,
+                          children: [
+                            Icon(
+                              Icons.volume_up_rounded,
+                              size: 16,
+                              color: Colors.white,
+                            ),
+                            SizedBox(width: 4),
+                            Text(
+                              '듣기',
+                              style: TextStyle(
+                                color: Colors.white,
+                                fontSize: 12,
+                                fontWeight: FontWeight.w800,
+                              ),
+                            ),
+                          ],
+                        ),
+                      ),
+                    ),
+                  ),
+                ),
+              ],
+            ),
     );
   }
 }
@@ -1038,39 +1036,6 @@ class _BottomStepChip extends StatelessWidget {
             ],
           ),
         ),
-      ),
-    );
-  }
-}
-
-class _MiniAudioButton extends StatelessWidget {
-  const _MiniAudioButton({
-    required this.tooltip,
-    required this.label,
-    required this.onTap,
-  });
-
-  final String tooltip;
-  final String label;
-  final VoidCallback onTap;
-
-  @override
-  Widget build(BuildContext context) {
-    return Tooltip(
-      message: tooltip,
-      child: OutlinedButton.icon(
-        style: SecondLanguageChrome.outlinedButtonStyle(
-          foreground: SecondLanguageChrome.ink,
-        ).copyWith(
-          padding: const WidgetStatePropertyAll(
-            EdgeInsets.symmetric(horizontal: 8, vertical: 4),
-          ),
-          minimumSize: const WidgetStatePropertyAll(Size(0, 30)),
-          tapTargetSize: MaterialTapTargetSize.shrinkWrap,
-        ),
-        onPressed: onTap,
-        icon: const Icon(Icons.volume_up_rounded, size: 15),
-        label: Text(label, style: const TextStyle(fontSize: 12)),
       ),
     );
   }

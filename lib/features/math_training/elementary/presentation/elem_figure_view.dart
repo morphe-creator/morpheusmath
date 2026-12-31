@@ -27,10 +27,12 @@ const double kElemFigureShortBox = 240;
 
 /// 그림 하나. 주어진 공간에 맞게 비율을 지켜 늘리거나 줄인다.
 class ElemFigureView extends StatelessWidget {
-  const ElemFigureView(this.figure, {super.key, this.showCaption = true});
+  const ElemFigureView(this.figure, {super.key, this.showCaption = true, this.hideComputedLabels = false, this.nativeLabelFontFamily});
 
   final ElemFigure figure;
   final bool showCaption;
+  final bool hideComputedLabels;
+  final String? nativeLabelFontFamily;
 
   @override
   Widget build(BuildContext context) {
@@ -42,7 +44,7 @@ class ElemFigureView extends StatelessWidget {
         : f is ElemPlaneFigure && f.isGuide
         ? ElemPlaneGuideView(f)
         : SizedBox.expand(
-            child: FittedBox(fit: BoxFit.contain, child: _build(figure)),
+            child: FittedBox(fit: BoxFit.contain, child: _build(figure, hideComputedLabels, nativeLabelFontFamily)),
           );
     if (!showCaption || figure.caption.trim().isEmpty) {
       return body;
@@ -81,11 +83,11 @@ class ElemFigureView extends StatelessWidget {
     });
   }
 
-  static Widget _build(ElemFigure f) => switch (f) {
+  static Widget _build(ElemFigure f, bool hideComputedLabels, [String? nativeLabelFontFamily]) => switch (f) {
         ElemGroupsFigure() => _GroupsView(f),
         ElemTenFrameFigure() => _TenFrameView(f),
         ElemPartWholeFigure() => _PartWholeView(f),
-        ElemTensOnesFigure() => _TensOnesView(f),
+        ElemTensOnesFigure() => _TensOnesView(f, hideComputedLabels),
         ElemNumberLineFigure() => _NumberLineView(f),
         ElemClockFigure() => SizedBox(
             width: 260,
@@ -100,7 +102,7 @@ class ElemFigureView extends StatelessWidget {
         ElemPlaceValueFigure() => _PlaceValueView(f),
         ElemCubesFigure() => _CubesView(f),
         ElemRulerFigure() => _RulerView(f),
-        ElemUnitMeasureFigure() => _UnitMeasureView(f),
+        ElemUnitMeasureFigure() => _UnitMeasureView(f, hideComputedLabels),
         ElemTapeFigure() => _TapeView(f),
         ElemSortFigure() => _SortView(f),
         ElemTableFigure() => _TableView(f),
@@ -113,7 +115,7 @@ class ElemFigureView extends StatelessWidget {
         ElemGeoFigure() ||
         ElemOrderFlowFigure() ||
         ElemVerticalCalcFigure() =>
-          elemInfoFigure(f)!,
+          elemInfoFigure(f, nativeLabelFontFamily: nativeLabelFontFamily)!,
         ElemScatterFigure() || ElemBoxPlotFigure() => elemStatFigure(f)!,
         ElemVennFigure() => ElemVennView(f),
         ElemExternalFigure() => const SizedBox(width: 320, height: 200),
@@ -132,7 +134,7 @@ class ElemFigureView extends StatelessWidget {
         ElemSolidFigure() ||
         ElemNetFigure() ||
         ElemRatioGraphFigure() =>
-          elemUpperFigure(f)!,
+          elemUpperFigure(f, nativeLabelFontFamily: nativeLabelFontFamily)!,
         ElemRowFigure() => Row(
             mainAxisSize: MainAxisSize.min,
             children: [
@@ -145,7 +147,7 @@ class ElemFigureView extends StatelessWidget {
                       style: const TextStyle(fontSize: 44, color: _ink, fontWeight: FontWeight.w900),
                     ),
                   ),
-                _build(f.children[i]),
+                _build(f.children[i], hideComputedLabels, nativeLabelFontFamily),
               ],
             ],
           ),
@@ -568,7 +570,8 @@ class _TreeLinesPainter extends CustomPainter {
 // ───────────────────────── 수 막대(십 모형 · 낱개) ─────────────────────────
 
 class _TensOnesView extends StatelessWidget {
-  const _TensOnesView(this.f);
+  const _TensOnesView(this.f, this.hideComputedLabels);
+  final bool hideComputedLabels;
 
   final ElemTensOnesFigure f;
 
@@ -634,8 +637,8 @@ class _TensOnesView extends StatelessWidget {
             children: [
               _number(f.rows[i].$1, f.rows[i].$2,
                   faded: i == f.rows.length - 1 ? f.fadedOnes : 0),
-              const SizedBox(height: 8),
-              Text(
+              if (!hideComputedLabels) const SizedBox(height: 8),
+              if (!hideComputedLabels) Text(
                 '${f.rows[i].$1 * 10 + f.rows[i].$2}',
                 style: const TextStyle(fontSize: 36, color: _ink, fontWeight: FontWeight.w900),
               ),
@@ -1459,7 +1462,8 @@ class _RulerPainter extends CustomPainter {
 }
 
 class _UnitMeasureView extends StatelessWidget {
-  const _UnitMeasureView(this.f);
+  const _UnitMeasureView(this.f, this.hideComputedLabels);
+  final bool hideComputedLabels;
 
   final ElemUnitMeasureFigure f;
 
@@ -1499,7 +1503,7 @@ class _UnitMeasureView extends StatelessWidget {
           ],
         ),
         const SizedBox(height: 6),
-        Text('${f.unit} ${f.count}번', style: const TextStyle(fontSize: 20, color: _ink, fontWeight: FontWeight.w800)),
+        Text(hideComputedLabels ? f.unit : '${f.unit} ${f.count}번', style: const TextStyle(fontSize: 20, color: _ink, fontWeight: FontWeight.w800)),
       ],
     );
   }

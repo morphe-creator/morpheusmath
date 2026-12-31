@@ -5,6 +5,9 @@
 library;
 
 import 'package:flutter/material.dart';
+import 'package:morpheusmath/core/learning_pass/learning_pass.dart';
+import 'package:morpheusmath/core/learning_pass/learning_pass_sheet.dart';
+import 'package:morpheusmath/features/learning_pass/new_classroom_learning_pass.dart';
 import 'package:go_router/go_router.dart';
 import 'package:morpheusmath/core/constants/admin_config.dart';
 import 'package:morpheusmath/core/router/app_router.dart';
@@ -61,7 +64,11 @@ class _SecondLanguageHubScreenState extends State<SecondLanguageHubScreen> {
   SecondLanguageSegmentId _segment = SecondLanguageSegmentId.intro;
   String? _selectedUnitId;
   bool _developer = false;
-  bool _unlockForTesting = false;
+  /// 개발자 계정이 「잠금해제」 칩을 꺼서 학생에게 보이는 순차 잠금을 미리 볼 때만 true.
+  bool _previewStudentLocks = false;
+
+  /// 개발자 계정은 칩을 누르지 않아도 처음부터 모든 단원이 열려 있다.
+  bool get _sequenceUnlocked => _developer && !_previewStudentLocks;
   late final Future<SecondLanguageCatalog> _catalogFuture;
 
   @override
@@ -127,18 +134,18 @@ class _SecondLanguageHubScreenState extends State<SecondLanguageHubScreen> {
                 key: const ValueKey('second-lang-bypass'),
                 visualDensity: VisualDensity.compact,
                 avatar: Icon(
-                  _unlockForTesting
+                  _sequenceUnlocked
                       ? Icons.lock_open_rounded
                       : Icons.lock_outline_rounded,
                   size: 16,
-                  color: _unlockForTesting
+                  color: _sequenceUnlocked
                       ? Colors.white
                       : SecondLanguageChrome.ink,
                 ),
                 label: const Text('잠금해제'),
                 labelStyle: TextStyle(
                   fontSize: 12,
-                  color: _unlockForTesting
+                  color: _sequenceUnlocked
                       ? Colors.white
                       : SecondLanguageChrome.ink,
                   fontWeight: FontWeight.w700,
@@ -147,9 +154,9 @@ class _SecondLanguageHubScreenState extends State<SecondLanguageHubScreen> {
                 selectedColor: SecondLanguageChrome.seal,
                 checkmarkColor: Colors.white,
                 side: const BorderSide(color: SecondLanguageChrome.line),
-                selected: _unlockForTesting,
+                selected: _sequenceUnlocked,
                 onSelected: (value) =>
-                    setState(() => _unlockForTesting = value),
+                    setState(() => _previewStudentLocks = !value),
               ),
             ),
           IconButton(
@@ -197,6 +204,7 @@ class _SecondLanguageHubScreenState extends State<SecondLanguageHubScreen> {
 
           final catalog = snapshot.data!;
           final roadmap = _buildRoadmap(context, catalog);
+          _registerPasses(roadmap);
           final units = roadmap[_segment]!;
           final ready = roadmap.values
               .expand((entries) => entries)
@@ -311,7 +319,7 @@ class _SecondLanguageHubScreenState extends State<SecondLanguageHubScreen> {
       return [
         for (final entry in entries)
           (() {
-            final locked = entry.ready && !nextOpen && !_unlockForTesting;
+            final locked = entry.ready && !nextOpen && !_sequenceUnlocked;
             if (entry.ready && !entry.completed) nextOpen = false;
             return _RoadmapUnit(
               unit: entry.unit,
@@ -429,6 +437,61 @@ class _SecondLanguageHubScreenState extends State<SecondLanguageHubScreen> {
     if (mounted) setState(() {});
   }
 
+  /// 단원 id → 그 단원이 속한 이용권. 목록을 읽을 때 채운다.
+  final Map<String, LearningPassSubject> _passOfUnit = {};
+
+  void _registerPasses(
+    Map<SecondLanguageSegmentId, List<_RoadmapUnit>> roadmap,
+  ) {
+    Map<String, String> titles(SecondLanguageSegmentId seg) => {
+      for (final e in roadmap[seg]!)
+        if (e.ready) e.unit.id: e.unit.title,
+    };
+    final passes = japanesePasses(
+      intro: titles(SecondLanguageSegmentId.intro),
+      school: titles(SecondLanguageSegmentId.school),
+      kanji: titles(SecondLanguageSegmentId.kanji),
+      jlpt: titles(SecondLanguageSegmentId.jlpt),
+    );
+    final segs = [
+      SecondLanguageSegmentId.intro,
+      SecondLanguageSegmentId.school,
+      SecondLanguageSegmentId.kanji,
+      SecondLanguageSegmentId.jlpt,
+    ];
+    for (final (i, seg) in segs.indexed) {
+      LearningPassCatalog.register(passes[i]);
+      for (final e in roadmap[seg]!) {
+        _passOfUnit[e.unit.id] = passes[i];
+      }
+    }
+  }
+
+  /// 맛보기 단원(입문 앞 2단원, 나머지 앞 1단원)은 바로 열고,
+  /// 이후 단원은 단원 이용권이나 전단원 이용권이 있어야 연다.
+  Future<bool> _gateUnit(BuildContext ctx, String unitId) async {
+    final pass = _passOfUnit[unitId];
+    if (pass == null || !pass.containsUnit(unitId)) return true;
+    final started =
+        SecondLanguageProgress.isDone(
+          ctx,
+          unitId,
+          SecondLanguageProgress.partStudy,
+        ) ||
+        SecondLanguageProgress.isDone(
+          ctx,
+          unitId,
+          SecondLanguageProgress.partQuiz,
+        );
+    return ensureLearningPassUnit(
+      ctx,
+      subject: pass,
+      unitId: unitId,
+      started: started,
+      accent: _accent,
+    );
+  }
+
   UnitSelectUnit _displayTile(_RoadmapUnit entry, int number) {
     final unit = entry.unit;
     return UnitSelectUnit(
@@ -455,7 +518,22 @@ class _SecondLanguageHubScreenState extends State<SecondLanguageHubScreen> {
                   },
                 ),
             ]
-          : unit.stages,
+          : [
+              for (final stage in unit.stages)
+                UnitSelectStage(
+                  id: stage.id,
+                  title: stage.title,
+                  description: stage.description,
+                  icon: stage.icon,
+                  completed: stage.completed,
+                  statusLabel: stage.statusLabel,
+                  tone: stage.tone,
+                  onOpen: (ctx) async {
+                    if (!await _gateUnit(ctx, unit.id) || !ctx.mounted) return;
+                    await stage.onOpen(ctx);
+                  },
+                ),
+            ],
     );
   }
 

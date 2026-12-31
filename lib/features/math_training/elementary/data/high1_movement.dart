@@ -1,3 +1,4 @@
+import 'advanced/h1_circle_movement_hard_addon.dart';
 import 'dart:math';
 
 import 'package:morpheusmath/features/math_training/elementary/data/elem_upper_kit.dart'
@@ -321,29 +322,87 @@ final unitH1Movement = ElemUnit(
 
 
 /// /adv4는 고등 맵의 심화 Lv2. 2순환 응용 기록과는 별개다.
-final h1MovementLadder = ElemAdvancedLadder(
+final h1MovementBaselineLadder = ElemAdvancedLadder(
   unitId: unitH1Movement.id,
   treeId: unitH1Movement.trees.last.id,
   steps: [
     _movementStep(ElemAdvancedLevel.applied, '이동량과 대칭축', 45, (r, i) =>
-        i.isEven ? _translateEquation(r, i) : _diagonal(r, i)),
-    _movementStep(ElemAdvancedLevel.deep, '순서와 역이동', 65, _appliedMovement),
-    _movementStep(ElemAdvancedLevel.top, '같은 결과를 내는 이동', 80, _sameMove),
-    _movementStep(ElemAdvancedLevel.challenge, '다른 대칭축, 같은 도착점', 110, _sameEndpoint),
+        i.isEven ? _translateEquation(r, i) : _diagonal(r, i),
+        guideSource: _h1MovementGuideLv2),
+    _movementStep(ElemAdvancedLevel.deep, '순서와 역이동', 65, _appliedMovement,
+        guideSource: _h1MovementGuideLv3),
+    _movementStep(ElemAdvancedLevel.top, '같은 결과를 내는 이동', 80, _sameMove,
+        guideSource: _h1MovementGuideLv4),
+    _movementStep(ElemAdvancedLevel.challenge, '다른 대칭축, 같은 도착점', 110, _sameEndpoint,
+        guideSource: _h1MovementGuideLv5),
   ],
 );
 
 ElemAdvancedStep _movementStep(
   ElemAdvancedLevel level, String title, double seconds,
-  ElemProblem Function(Random, int) gen,
-) => ElemAdvancedStep(
+  ElemProblem Function(Random, int) gen, {
+  String guideSource = '',
+}) => ElemAdvancedStep(
   level: level,
   title: title,
   summary: '두 방법의 중간점과 도착점을 구하고, 어떤 좌표가 달라지는지 비교해요.',
   typeTitles: [title],
   seconds: seconds,
   gen: (r, i) => ElemAdvancedItem(gen(r, i)),
+  guideSource: guideSource,
 );
+
+const String _h1MovementGuideLv2 = r'''
+@unit h1-movement
+@level 2
+@title Lv 2 응용 · 호롱이 풀이 요령
+
+## 이동량과 대칭축
+핵심: 도형의 방정식을 (a, b)만큼 평행이동하면 x 대신 x − a, y 대신 y − b를 넣고, 직선 y = x에 대칭이동하면 x와 y의 자리를 바꾼다
+호롱: 점은 (x, y) → (x + a, y + b)로 바로 더하지만, 도형의 식에서는 새 좌표에서 이동량을 빼서 x − a, y − b를 대입해요.
+호롱: 원은 중심 좌표만 점처럼 옮기고 반지름은 그대로 두면 실수가 확 줄어요.
+주의: 직선 y = x 대칭은 부호를 바꾸는 것이 아니라 x와 y를 서로 맞바꾸는 거예요.
+기억: 점은 더하고 식은 빼기, 원은 중심만 점처럼 이동!
+''';
+
+const String _h1MovementGuideLv3 = r'''
+@unit h1-movement
+@level 3
+@title Lv 3 심화 · 호롱이 풀이 요령
+
+## 순서와 역이동
+핵심: 평행이동과 대칭이동은 순서를 바꾸면 대칭축에 수직인 이동량의 부호가 달라지고, 출발점을 거꾸로 찾을 때는 마지막 이동부터 반대로 되돌린다
+호롱: (x, y)를 (a, b)만큼 옮긴 뒤 x축 대칭하면 (x + a, −y − b)이지만, x축 대칭을 먼저 하면 (x + a, −y + b)로 y좌표가 2b만큼 달라져요.
+호롱: 도착점에서 출발점을 찾을 때는 마지막 대칭부터 되돌린 뒤 이동량을 빼면 깔끔해요.
+주의: 두 순서의 결과가 항상 같으려면 대칭축에 수직인 이동량(x축 대칭이면 b)이 0이어야 해요.
+기억: 순서가 바뀌면 결과도 바뀐다 — 역추적은 마지막 동작부터 반대로!
+''';
+
+const String _h1MovementGuideLv4 = r'''
+@unit h1-movement
+@level 4
+@title Lv 4 심화 · 호롱이 풀이 요령
+
+## 같은 결과를 내는 이동
+핵심: 「평행이동 → 대칭이동」을 「대칭이동 → 평행이동」으로 바꿀 때는 먼저 대칭한 중간점을 구한 뒤 도착점에서 빼면 새 이동 벡터가 바로 나온다
+호롱: (x, y)를 (a, b)만큼 옮겨 x축 대칭한 도착점 (x + a, −y − b)에서 먼저 x축 대칭한 중간점 (x, −y)를 빼면 새 벡터는 (a, −b)예요.
+호롱: 직선 y = x 대칭이면 새 벡터는 (b, a)처럼 이동 벡터 자체에도 같은 대칭이 적용돼요.
+요점: 공식으로 외우지 않아도 「도착점 − 중간점 = 새 이동 벡터」 한 줄로 바로 검산할 수 있어요.
+기억: 순서를 바꾸면 평행이동 벡터에도 대칭이동이 적용된다!
+''';
+
+const String _h1MovementGuideLv5 = r'''
+@unit h1-movement
+@level 5
+@title Lv 5 최상위 · 호롱이 풀이 요령
+
+## 다른 대칭축, 같은 도착점
+핵심: 대칭축이 달라도 첫 방법의 도착점과 두 번째 방법의 중간점을 좌표로 적고, (도착점 − 중간점)을 계산하면 필요한 평행이동 벡터를 바로 찾는다
+호롱: 첫 번째 경로의 도착점 (tx, ty)와 두 번째 경로에서 먼저 대칭한 중간점 (mx, my)를 따로 적어 두세요.
+호롱: 그다음 (tx − mx, ty − my)를 구하면 어떤 대칭축 조합이 나와도 흔들리지 않아요.
+주의: 두 번째 방법의 대칭축이 첫 번째와 다르므로, 이동 벡터만 대칭해서 구하려 하면 출발점 좌표 항이 빠져 틀려요.
+기억: 다른 대칭축 조합은 반드시 「도착점 − 중간점」으로 좌표 차이를 직접 계산!
+''';
 
 ElemProblem _sameMove(Random r, int i) {
   final x = rnd(r, -7, 7), y = _nz(r, 7);
@@ -385,3 +444,35 @@ ElemProblem _sameEndpoint(Random r, int i) {
     '대칭 기준이 다르므로 이동 벡터의 두 성분만 바꾸면 안 돼요. 도착점에서 중간점을 빼면 $result예요.',
   );
 }
+
+ElemAdvancedStep _appendHardMovement(ElemAdvancedStep s, String title, ElemAdvancedGen added) => ElemAdvancedStep(
+  level:s.level,title:s.title,summary:s.summary,typeTitles:[...s.typeTitles,title],seconds:s.seconds,guideSource:s.guideSource,
+  displayDifficulty:s.displayDifficulty,directTypeReview:s.directTypeReview,
+  gen:(r,i)=>i.isEven?s.gen(r,i~/2):added(r,i~/2),
+);
+// 03-15 제외 뒤에도 Lv 5 기존 유형의 슬롯 0, 2가 같은 문제를 내도록 유지한다.
+ElemAdvancedStep _movementLv5Without15(ElemAdvancedStep s) => ElemAdvancedStep(
+  level: s.level, title: s.title, summary: s.summary,
+  typeTitles: s.typeTitles, seconds: s.seconds, guideSource: s.guideSource,
+  displayDifficulty: s.displayDifficulty, directTypeReview: s.directTypeReview,
+  gen: (r, i) => s.gen(r, i ~/ 2),
+);
+
+// 03-15를 Lv 3 끝에 추가한다. 기존 Lv 3의 사용 슬롯(0, 1, 2, 4, 6, 8, 10)은 그대로 둔다.
+ElemAdvancedStep _addMovedMovement15(ElemAdvancedStep s) => ElemAdvancedStep(
+  level: s.level, title: s.title, summary: s.summary,
+  typeTitles: [...s.typeTitles, h1MovCoach15.problemTitle],
+  seconds: s.seconds, guideSource: s.guideSource,
+  displayDifficulty: s.displayDifficulty, directTypeReview: s.directTypeReview,
+  gen: (r, i) => i == 3 ? h1MovHardGenLv5(r) : s.gen(r, i),
+);
+
+final ElemAdvancedLadder h1MovementLadder=ElemAdvancedLadder(
+  unitId:h1MovementBaselineLadder.unitId,treeId:h1MovementBaselineLadder.treeId,branches:h1MovementBaselineLadder.branches,
+  steps:[
+    h1MovementBaselineLadder.steps[0],
+    _addMovedMovement15(_appendHardMovement(h1MovementBaselineLadder.steps[1],h1MovCoach14.problemTitle,(r,i)=>h1MovHardGenLv3(r))),
+    h1MovementBaselineLadder.steps[2],
+    _movementLv5Without15(h1MovementBaselineLadder.steps[3]),
+  ],
+);

@@ -1,6 +1,7 @@
 import 'dart:ui';
 
 import 'package:flutter/foundation.dart';
+import 'package:morpheusmath/core/services/family_access_policy.dart';
 import 'package:google_mlkit_digital_ink_recognition/google_mlkit_digital_ink_recognition.dart';
 
 bool get digitalInkSupported =>
@@ -65,6 +66,7 @@ class DigitalInkService {
       'DigitalInkService: model=$_languageCode downloaded=$downloaded',
     );
     if (!downloaded) {
+      if (!FamilyAccessPolicy.externalAiAndMediaAllowed) throw StateError('Offline ink model is not installed');
       debugPrint('DigitalInkService: downloading model=$_languageCode');
       final ok = await _modelManager.downloadModel(
         _languageCode,
@@ -97,6 +99,7 @@ class DigitalInkService {
       _koreanLanguageCode,
     );
     if (!downloaded) {
+      if (!FamilyAccessPolicy.externalAiAndMediaAllowed) throw StateError('Offline ink model is not installed');
       final ok = await _modelManager.downloadModel(
         _koreanLanguageCode,
         isWifiRequired: false,

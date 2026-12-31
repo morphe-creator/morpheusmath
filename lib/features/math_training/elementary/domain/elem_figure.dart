@@ -629,10 +629,20 @@ class ElemPlaneFigure extends ElemFigure {
     this.dots = const [],
     this.guideBoard = false,
     this.numberLine = false,
+    this.labelFontFamily,
+    this.functionPlotAxisScale = false,
+    this.functionPlotAxisRatioCap = 6.0,
+    this.functionPlotSparseGrid = false,
     super.caption,
   });
 
   final int range;
+  final String? labelFontFamily;
+  /// Function plots only: separate labeled x/y scales; never for geometric length or angle comparisons.
+  final bool functionPlotAxisScale;
+  /// Opt-in only for non-geometric function plots with unequal labeled axis units.
+  final double functionPlotAxisRatioCap;
+  final bool functionPlotSparseGrid;
 
   /// 안내 그래프(개념 화면 왼쪽 판): 눈금 범위를 (xmin, xmax, ymin, ymax)로 잘라 보이고(눈금 −[range]~[range] 대신),
   /// 아래 선분 · 삼각형 · 직각 표시 · 글 · 소수 점을 그린다. null 이면 예전 그림 그대로.

@@ -10,6 +10,8 @@
 /// 칸은 끝에 붙이기만 하면 Lv 5 · 6으로 늘릴 수 있다(ElemAdvancedLadder.steps).
 /// 풀이 비교 문항은 두 풀이를 나란히 보여 주고, 왜 한 풀이가 더 빠르거나 안전한지 「발상 트리거」 한 줄로 정리한다.
 library;
+import 'h1_circle_movement_hard_addon.dart';
+
 
 import 'dart:math';
 
@@ -309,7 +311,7 @@ ElemAdvancedItem h1CircleLv4(Random r, int i) => switch (i % 3) {
       _ => _lv4Compare(r),
     };
 
-final ElemAdvancedLadder h1CircleLadder = ElemAdvancedLadder(
+final ElemAdvancedLadder h1CircleBaselineLadder = ElemAdvancedLadder(
   unitId: 'h1-circle',
   treeId: '고1-원-01',
   steps: [
@@ -340,5 +342,20 @@ final ElemAdvancedLadder h1CircleLadder = ElemAdvancedLadder(
       gen: h1CircleLv4,
       guideSource: h1CircleGuideLv4,
     ),
+  ],
+);
+
+ElemAdvancedStep _appendHard(ElemAdvancedStep step, List<String> labels, ElemAdvancedGen extra) => ElemAdvancedStep(
+  level: step.level, title: step.title, summary: step.summary,
+  typeTitles: [...step.typeTitles, ...labels], seconds: step.seconds,
+  guideSource: step.guideSource, displayDifficulty: step.displayDifficulty, directTypeReview: step.directTypeReview,
+  gen: (r,i) { final k = i % (step.typeTitles.length + labels.length); return k < step.typeTitles.length ? step.gen(r,k) : extra(r,k-step.typeTitles.length); },
+);
+final ElemAdvancedLadder h1CircleLadder = ElemAdvancedLadder(
+  unitId: h1CircleBaselineLadder.unitId, treeId: h1CircleBaselineLadder.treeId, branches: h1CircleBaselineLadder.branches,
+  steps: [
+    _appendHard(h1CircleBaselineLadder.steps[0], [h1CircleCoach09.problemTitle,h1CircleCoach11.problemTitle], (r,i)=>i==0?h1CircleHardGenLv3(r):h1CircleHardGenLv4(r)),
+    _appendHard(h1CircleBaselineLadder.steps[1], [h1CircleCoach12.problemTitle], (r,i)=>h1CircleHardGenLv5(r,0)),
+    _appendHard(h1CircleBaselineLadder.steps[2], [h1CircleCoach13.problemTitle], (r,i)=>h1CircleHardGenLv5(r,1)),
   ],
 );

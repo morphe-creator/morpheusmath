@@ -7,6 +7,7 @@ import 'dart:io';
 
 import 'package:audioplayers/audioplayers.dart';
 import 'package:flutter/foundation.dart';
+import 'package:morpheusmath/core/services/family_access_policy.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:record/record.dart';
 import 'package:speech_to_text/speech_to_text.dart' as stt;
@@ -129,6 +130,7 @@ class DevicePronunciationRecorderService
     required void Function(String recognizedText, bool isFinal) onResult,
     required void Function(String message) onError,
   }) async {
+    if (!FamilyAccessPolicy.externalAiAndMediaAllowed) return false;
     if (kIsWeb ||
         (defaultTargetPlatform != TargetPlatform.android &&
             defaultTargetPlatform != TargetPlatform.iOS)) {

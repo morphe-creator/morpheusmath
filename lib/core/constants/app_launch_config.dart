@@ -9,8 +9,8 @@ abstract final class AppLaunchConfig {
 
   /// [pubspec.yaml] version 과 동기화. 버전을 올릴 때는 pubspec.yaml을
   /// 먼저 바꾸고 이 값과 README를 함께 맞춘다(동기화 테스트가 검사한다).
-  static const appVersion = '1.1.0';
-  static const buildNumber = 44;
+  static const appVersion = '1.2.0';
+  static const buildNumber = 45;
 
   static String get versionLabel => '$appVersion+$buildNumber';
 

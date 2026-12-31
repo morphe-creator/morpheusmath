@@ -8,7 +8,8 @@ import {getAuth} from "firebase-admin/auth";
 import {getMessaging} from "firebase-admin/messaging";
 import {setGlobalOptions} from "firebase-functions/v2";
 import {defineSecret} from "firebase-functions/params";
-import {onCall, HttpsError, CallableRequest} from "firebase-functions/v2/https";
+import {onCall, onRequest, HttpsError, CallableRequest} from "firebase-functions/v2/https";
+import {handleConfirmParentalConsentReply, handleGetParentalConsentStatus, handleRequestParentalConsentEmail, handleRevokeParentalConsent} from "./parental_consent";
 import {onDocumentCreated, onDocumentDeleted, onDocumentUpdated} from "firebase-functions/v2/firestore";
 import {onSchedule} from "firebase-functions/v2/scheduler";
 import {androidpublisher, androidpublisher_v3, auth as googleAuth} from "@googleapis/androidpublisher";
@@ -2033,3 +2034,63 @@ export const submitSailPracticeScore = onCall({region: REGION, invoker: "public"
 
 export const listSailPracticeScores = onCall({region: REGION, invoker: "public"}, (request) =>
   getSailPracticeRanking(adminDb, sailRankingUid(request)));
+
+/** Parental consent email workflow (Apps Script morpheschool@gmail.com reply verification). */
+const parentalConsentAppsScriptUrl = defineSecret("PARENTAL_CONSENT_APPS_SCRIPT_URL");
+const parentalConsentWebhookSecret = defineSecret("PARENTAL_CONSENT_WEBHOOK_SECRET");
+
+export const requestParentalConsentEmail = onCall(
+  {
+    region: REGION,
+    invoker: "public",
+    secrets: [parentalConsentAppsScriptUrl, parentalConsentWebhookSecret],
+  },
+  (request) =>
+    handleRequestParentalConsentEmail(adminDb, request, {
+      webAppUrl: parentalConsentAppsScriptUrl.value(),
+      webhookSecret: parentalConsentWebhookSecret.value(),
+    }),
+);
+
+export const getParentalConsentStatus = onCall(
+  {region: REGION, invoker: "public"},
+  (request) => handleGetParentalConsentStatus(adminDb, request),
+);
+
+export const revokeParentalConsent = onCall(
+  {region: REGION, invoker: "public"},
+  (request) => handleRevokeParentalConsent(adminDb, request),
+);
+
+export const confirmParentalConsentReply = onRequest(
+  {
+    region: REGION,
+    invoker: "public",
+    secrets: [parentalConsentWebhookSecret],
+  },
+  async (req, res) => {
+    if (req.method !== "POST") {
+      res.status(405).json({ok: false, reason: "method_not_allowed"});
+      return;
+    }
+    const provided = String(req.get("X-Mophe-Consent-Secret") ?? "").trim();
+    const out = await handleConfirmParentalConsentReply(
+      adminDb,
+      (req.body ?? {}) as Record<string, unknown>,
+      provided,
+      parentalConsentWebhookSecret.value(),
+    );
+    res.status(out.statusCode).json(out.body);
+  },
+);
+import {handleDeleteMyParentalConsentRecords, handleLinkParentalConsentToAccount} from "./parental_consent_link";
+
+export const linkParentalConsentToAccount = onCall(
+  {region: REGION, invoker: "public"},
+  (request) => handleLinkParentalConsentToAccount(adminDb, request),
+);
+
+export const deleteMyParentalConsentRecords = onCall(
+  {region: REGION, invoker: "public"},
+  (request) => handleDeleteMyParentalConsentRecords(adminDb, request),
+);

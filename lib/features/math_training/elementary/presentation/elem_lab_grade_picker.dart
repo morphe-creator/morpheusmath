@@ -179,6 +179,7 @@ class ElemLabGradePicker extends StatefulWidget {
   /// true 이면 「중고등 학습소」: 위 줄 중1~중3, 아래 줄 고1~고3(2×3).
   /// 고1은 모든 사용자가 열 수 있고, 아직 과정이 없는 고2·고3은 「준비중」이다.
   final bool combined;
+  /// Legacy caller compatibility only. Entry always shows grade cards.
   final bool showSubjectPickerOnEntry;
 
   @override
@@ -194,7 +195,7 @@ class _ElemLabGradePickerState extends State<ElemLabGradePicker> {
 
   bool get _combined => widget.combined;
   bool get _hasSubjectPicker => _combined || widget.high;
-  bool _subjectDialogOpen = false;
+  bool _showSubjects = false;
 
   /// 2행 3열 격자로 그리는 화면(초등 · 중고등).
   bool get _grid => _combined || _band == ElemLabBand.elementary;
@@ -219,11 +220,6 @@ class _ElemLabGradePickerState extends State<ElemLabGradePicker> {
     }
     if (_combined) {
       unawaited(_loadCombinedPrefs());
-    }
-    if (_hasSubjectPicker && widget.showSubjectPickerOnEntry) {
-      WidgetsBinding.instance.addPostFrameCallback((_) {
-        if (mounted) unawaited(_pickSubject());
-      });
     }
   }
 
@@ -289,55 +285,15 @@ class _ElemLabGradePickerState extends State<ElemLabGradePicker> {
     return elemLabInferRecent(store, band: _band);
   }
 
-  Future<void> _pickSubject() async {
-    if (!mounted || _subjectDialogOpen || ModalRoute.of(context)?.isCurrent == false) return;
-    _subjectDialogOpen = true;
-    ElemHighSubject? subject;
-    try {
-      subject = await showDialog<ElemHighSubject>(
-        context: context,
-        builder: (dialogContext) => AlertDialog(
-          key: const ValueKey('math-lab-subject-dialog'),
-          title: const Text('어떤 과목을 공부할까요?'),
-          scrollable: true,
-          content: SizedBox(
-            width: 430,
-            child: Column(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                for (final option in ElemHighSubject.values)
-                  ListTile(
-                    key: ValueKey('math-lab-subject-'+option.name),
-                    contentPadding: EdgeInsets.zero,
-                    dense: true,
-                    leading: Icon(switch (option) {
-                      ElemHighSubject.calculus1 => Icons.show_chart,
-                      ElemHighSubject.calculus2 => Icons.timeline,
-                      ElemHighSubject.probability => Icons.bar_chart,
-                      ElemHighSubject.geometry => Icons.category_outlined,
-                    }),
-                    title: Text(option.label),
-                    subtitle: Text(option.description),
-                    trailing: const Icon(Icons.chevron_right),
-                    onTap: () => Navigator.pop(dialogContext, option),
-                  ),
-              ],
-            ),
-          ),
-          actions: [
-            TextButton(
-              key: const ValueKey('math-lab-subject-all'),
-              onPressed: () => Navigator.pop(dialogContext),
-              child: const Text('학년별 전체 보기'),
-            ),
-          ],
-        ),
-      );
-    } finally {
-      _subjectDialogOpen = false;
-    }
-    if (!mounted || subject == null) return;
-    await _openGrade(subject.grade, subject: subject, rememberGrade: false);
+  void _toggleSubjects() {
+    setState(() => _showSubjects = !_showSubjects);
+  }
+
+  void _openSubject(ElemHighSubject subject) {
+    if (!mounted || ModalRoute.of(context)?.isCurrent == false) return;
+    // Return to the grade cards after a subject route, just as before.
+    setState(() => _showSubjects = false);
+    unawaited(_openGrade(subject.grade, subject: subject, rememberGrade: false));
   }
 
   Future<void> _openGrade(
@@ -395,10 +351,10 @@ class _ElemLabGradePickerState extends State<ElemLabGradePicker> {
       showRightScale: false,
       trailing: _hasSubjectPicker
           ? TextButton.icon(
-              key: const ValueKey('math-lab-subject-open'),
-              onPressed: _pickSubject,
-              icon: const Icon(Icons.category_outlined, size: 18),
-              label: const Text('과목 선택'),
+              key: ValueKey(_showSubjects ? 'math-lab-subject-all' : 'math-lab-subject-open'),
+              onPressed: _toggleSubjects,
+              icon: Icon(_showSubjects ? Icons.school_outlined : Icons.category_outlined, size: 18),
+              label: Text(_showSubjects ? '학년별 보기' : '과목 선택'),
             )
           : null,
       body: Stack(
@@ -476,7 +432,7 @@ class _ElemLabGradePickerState extends State<ElemLabGradePicker> {
   Widget _greeting(ElemLabRecent? recent, bool compact) {
     final size = compact ? 56.0 : 72.0;
     final body = recent == null
-        ? '안녕! 오늘은 어느 학년부터 볼까요? 오른쪽 카드를 눌러 시작해 보세요.'
+        ? (_showSubjects ? '안녕! 오른쪽에서 공부할 과목을 골라 보세요.' : '안녕! 오늘은 어느 학년부터 볼까요? 오른쪽 카드를 눌러 시작해 보세요.')
         : '${recent.gradeLabel}에서 「${recent.unitTitle.isEmpty ? recent.gradeLabel : recent.unitTitle}」 공부를 하고 있었어요. 이어서 할까요?';
     return Row(
       crossAxisAlignment: CrossAxisAlignment.start,
@@ -517,7 +473,9 @@ class _ElemLabGradePickerState extends State<ElemLabGradePicker> {
             ),
             const SizedBox(height: 6),
             Text(
-              _combined
+              _showSubjects
+                  ? '고등 선택 과목을 고르면 그 과목에 해당하는 단원만 볼 수 있어요.'
+                  : _combined
                   ? '위 줄은 중등, 아래 줄은 고등이에요. 학년을 고르면 원리부터 짚는 개념학습으로 가요.'
                   : _upper
                   ? '학년을 고르면 원리부터 짚는 개념학습으로 가요. 오른쪽 카드를 눌러 시작해 보세요.'
@@ -622,6 +580,7 @@ class _ElemLabGradePickerState extends State<ElemLabGradePicker> {
   }
 
   Widget _rightPane(bool compact) {
+    if (_showSubjects && _hasSubjectPicker) return _subjectPane(compact);
     if (!_grid) {
       return Row(
         crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -663,6 +622,84 @@ class _ElemLabGradePickerState extends State<ElemLabGradePicker> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: rows,
+    );
+  }
+
+  /// Four electives are a normal 2 x 2 note-card pane, never a modal route.
+  Widget _subjectPane(bool compact) {
+    final options = ElemHighSubject.values;
+    return Column(
+      key: const ValueKey('math-lab-subject-pane'),
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        for (var row = 0; row < 2; row++) ...[
+          if (row > 0) SizedBox(height: compact ? 8 : 12),
+          Expanded(
+            child: Row(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Expanded(child: _subjectCard(options[row * 2], compact)),
+                SizedBox(width: compact ? 8 : 12),
+                Expanded(child: _subjectCard(options[row * 2 + 1], compact)),
+              ],
+            ),
+          ),
+        ],
+        if (_combined && widget.corner != null)
+          Align(alignment: Alignment.centerRight, child: widget.corner),
+      ],
+    );
+  }
+
+  Widget _subjectCard(ElemHighSubject option, bool compact) {
+    final (icon, accent) = switch (option) {
+      ElemHighSubject.calculus1 => (Icons.show_chart, elemLabGradeAccent(11)),
+      ElemHighSubject.calculus2 => (Icons.timeline, elemLabGradeAccent(12)),
+      ElemHighSubject.probability => (Icons.bar_chart, const Color(0xFF1E4D8C)),
+      ElemHighSubject.geometry => (Icons.category_outlined, const Color(0xFF2D8C5F)),
+    };
+    return _PressScale(
+      key: ValueKey('math-lab-subject-' + option.name),
+      onPressed: () => _openSubject(option),
+      child: DecoratedBox(
+        decoration: BoxDecoration(
+          color: EyChrome.paperCard,
+          borderRadius: BorderRadius.circular(16),
+          border: Border.all(color: EyChrome.line),
+        ),
+        child: Padding(
+          padding: EdgeInsets.all(compact ? 6 : 10),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              Container(height: 5, decoration: BoxDecoration(color: accent, borderRadius: BorderRadius.circular(5))),
+              const SizedBox(height: 4),
+              Expanded(
+                child: LayoutBuilder(
+                  builder: (context, box) => Center(
+                    child: FittedBox(
+                      fit: BoxFit.scaleDown,
+                      child: SizedBox(
+                        width: math.max(1.0, box.maxWidth),
+                        child: Column(
+                          mainAxisSize: MainAxisSize.min,
+                          children: [
+                            Icon(icon, size: compact ? 28 : 38, color: accent),
+                            const SizedBox(height: 4),
+                            Text(option.label, textAlign: TextAlign.center, style: TextStyle(color: EyChrome.ink, fontWeight: FontWeight.w900, fontSize: compact ? 18 : 24)),
+                            const SizedBox(height: 3),
+                            Text(option.description, textAlign: TextAlign.center, style: TextStyle(color: EyChrome.inkSoft, fontWeight: FontWeight.w700, fontSize: compact ? 12 : 14, height: 1.2)),
+                          ],
+                        ),
+                      ),
+                    ),
+                  ),
+                ),
+              ),
+            ],
+          ),
+        ),
+      ),
     );
   }
 

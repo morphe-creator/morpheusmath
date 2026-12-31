@@ -72,19 +72,17 @@ class ElemLearningChoiceRow extends StatelessWidget {
     final button = current && !locked
         ? FilledButton(
             key: buttonKey,
-            style: elemFilled(),
+            style: elemFilled().copyWith(minimumSize: const WidgetStatePropertyAll(Size(72, 48))),
             onPressed: onPick,
             child: Text(label),
           )
         : OutlinedButton(
             key: buttonKey,
-            style: elemOutlined(),
+            style: elemOutlined().copyWith(minimumSize: const WidgetStatePropertyAll(Size(64, 48))),
             onPressed: onPick,
             child: Text(label),
           );
-    return Padding(
-      padding: const EdgeInsets.symmetric(vertical: 4),
-      child: Row(
+    final description = Row(
         children: [
           if (gradeLabel case final grade?)
             Tooltip(
@@ -129,10 +127,21 @@ class ElemLearningChoiceRow extends StatelessWidget {
               ],
             ),
           ),
-          const SizedBox(width: 8),
-          button,
         ],
-      ),
+      );
+    return Padding(
+      padding: const EdgeInsets.symmetric(vertical: 4),
+      child: LayoutBuilder(builder: (context, constraints) {
+        final scale = MediaQuery.textScalerOf(context).scale(14) / 14;
+        if (constraints.maxWidth < 300 || scale > 1.3) {
+          return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+            description,
+            const SizedBox(height: 8),
+            Align(alignment: Alignment.centerRight, child: button),
+          ]);
+        }
+        return Row(children: [Expanded(child: description), const SizedBox(width: 8), button]);
+      }),
     );
   }
 }

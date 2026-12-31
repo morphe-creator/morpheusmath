@@ -9,6 +9,7 @@
 
 ## Step 1 정보의 저장
 호롱: 피부 세포와 근육 세포가 서로 다른 단백질을 만든다는 사실에서 출발해요.
+그림: docs/science_concepts/sci1_final/SCI1-25_s1_dna_base_pairing.webp | DNA의 두 가닥에서 A는 T와, G는 C와 짝을 이루고, 두 가닥은 서로 반대 방향이에요.
 호롱: DNA는 유전 정보를 저장하는 핵산이라는 물질이에요.
 호롱: 염기는 DNA를 구성하는 작은 단위의 일부예요.
 호롱: A, T, G, C 네 종류의 염기 배열이 정보를 나타내요.
@@ -31,6 +32,7 @@
 
 ## Step 2 전사
 호롱: 세포의 핵에 있는 정보를 리보솜까지 전달할 방법이 필요해요.
+그림: docs/science_concepts/sci1_final/SCI1-25_s2_transcription.webp | DNA 주형 3′-TACCCA-5′에 대응하는 mRNA는 5′-AUGGGU-3′이고, RNA는 티민 대신 유라실을 사용해요.
 호롱: 핵에 보관된 DNA 전체를 작업장으로 옮길 필요는 없어요.
 호롱: 필요한 정보를 RNA라는 핵산에 옮겨 전달할 수 있어요.
 호롱: 이렇게 DNA를 바탕으로 RNA를 만드는 과정을 전사라고 해요.
@@ -59,6 +61,7 @@
 
 ## Step 3 번역
 호롱: 전령 RNA(mRNA)는 DNA에서 옮겨 온 정보를 리보솜에 전달해요.
+그림: docs/science_concepts/sci1_final/SCI1-25_s3_translation.webp | 코돈 AUG는 메싸이오닌, GGU는 글라이신을 지정하고, 리보솜에서 아미노산이 연결되어 폴리펩타이드가 돼요.
 
 물음: DNA 정보가 단백질에 연결되는 과정은?
 보기: RNA를 거쳐 아미노산을 연결 | DNA가 그대로 단백질로 변함 | 세포막이 직접 합성

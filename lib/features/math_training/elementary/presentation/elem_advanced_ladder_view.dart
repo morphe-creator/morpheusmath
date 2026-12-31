@@ -29,6 +29,7 @@ class ElemAdvancedRow {
     this.rewardBlocked = false,
     this.grade = 5,
     this.bestGrade,
+    this.displayDifficulty,
   });
 
   final ElemAdvancedLevel level;
@@ -37,6 +38,7 @@ class ElemAdvancedRow {
   final String? bestGrade;
   final int grade;
   final String title;
+  final String? displayDifficulty;
   final bool passed;
   final bool locked;
 
@@ -52,7 +54,7 @@ class ElemAdvancedRow {
   /// 노드 아래 한 줄 안내.
   String get rewardLine {
     if (rewardBlocked) return '복습 전용';
-    if (crystal <= 0) return '개념 · 문제';
+    if (crystal <= 0) return displayDifficulty == null ? '개념 · 문제' : '유형 · 문제';
     return claimed ? '별빛 결정 받음' : '별빛 결정 +$crystal';
   }
 }
@@ -75,6 +77,7 @@ List<ElemAdvancedRow> elemAdvancedRows({
         grade: grade,
         level: s.level,
         title: s.title,
+        displayDifficulty: s.displayDifficulty,
         passed: ElemAdvanced.levelPassed(unit, ladder, s.level.number, passed),
         locked: !allowDirectEntry && !ElemAdvanced.unlocked(unit, ladder, s.level.number, passed, admin: admin),
         crystal: s.level.crystalReward,
@@ -187,7 +190,7 @@ class ElemAdvancedMapNode extends StatelessWidget {
                 ),
               ),
               Text(
-                row.level.labelForGrade(row.grade),
+                row.displayDifficulty ?? row.level.labelForGrade(row.grade),
                 maxLines: 1,
                 style: TextStyle(color: row.locked ? EyChrome.inkSoft : EyChrome.ink, fontSize: 13, fontWeight: FontWeight.w900),
               ),
@@ -309,6 +312,7 @@ Future<ElemAdvancedEntry?> showElemAdvancedLevelSheet({
   String? lockedWhy,
   bool hasGuide = true,
   bool hasTypeStudy = false,
+  bool directTypeReview = false,
 }) {
   final lv = row.level.number;
   final color = elemAdvancedLevelColor(row.level);
@@ -337,7 +341,7 @@ Future<ElemAdvancedEntry?> showElemAdvancedLevelSheet({
                     Container(
                       padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
                       decoration: BoxDecoration(color: color, borderRadius: BorderRadius.circular(999)),
-                      child: Text(row.level.badgeForGrade(row.grade), style: const TextStyle(color: Colors.white, fontSize: 14, fontWeight: FontWeight.w900)),
+                      child: Text(row.displayDifficulty ?? row.level.badgeForGrade(row.grade), style: const TextStyle(color: Colors.white, fontSize: 14, fontWeight: FontWeight.w900)),
                     ),
                     const SizedBox(width: 8),
                     Expanded(
@@ -395,7 +399,7 @@ Future<ElemAdvancedEntry?> showElemAdvancedLevelSheet({
                   ElemHollongHint(key: ValueKey('elem-adv-sheet-locked-$lv'), text: lockedWhy),
                 ],
                 const SizedBox(height: 12),
-                if (hasTypeStudy && !row.locked) ...[
+                if (hasTypeStudy && !directTypeReview && !row.locked) ...[
                   FilledButton.icon(
                     key: ValueKey('elem-adv-type-study-$lv'),
                     onPressed: () => Navigator.of(ctx).pop(ElemAdvancedEntry.types),
@@ -412,7 +416,7 @@ Future<ElemAdvancedEntry?> showElemAdvancedLevelSheet({
                         style: elemOutlined().copyWith(minimumSize: const WidgetStatePropertyAll(Size(0, 54))),
                         onPressed: hasGuide ? () => Navigator.of(ctx).pop(ElemAdvancedEntry.concept) : null,
                         icon: const Icon(Icons.menu_book_rounded),
-                        label: const Text('① 개념정리'),
+                        label: Text(directTypeReview ? '① 유형정리' : '① 개념정리'),
                       ),
                     ),
                     const SizedBox(width: 10),

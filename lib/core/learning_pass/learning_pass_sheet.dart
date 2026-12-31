@@ -343,7 +343,8 @@ class _LearningPassSheetState extends ConsumerState<LearningPassSheet> {
                           ),
                           child: Text(
                             '${LearningPassLabels.fullPurchase}: 전체 ${s.unitCount}단원 '
-                            '${s.unitCount * s.unitPrice}개 → 1단원 할인 −${s.fullPassDiscount}개'
+                            '${s.excludeFreeUnitsFromFullPrice ? '(무료 ${s.freeUnitCount}단원 제외) ' : ''}'
+                            '${s.pricedUnitCount * s.unitPrice}개 → 1단원 할인 −${s.fullPassDiscount}개'
                             '${owned > 0 ? '\n이미 산 $owned단원 공제 −$credit개' : ''}'
                             '\n결제: ${kind.labelKo} $fullPrice개',
                             key: const ValueKey('lpFullBreakdown'),

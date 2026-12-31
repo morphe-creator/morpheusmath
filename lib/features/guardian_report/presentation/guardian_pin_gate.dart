@@ -17,12 +17,21 @@ class GuardianPinGate extends ConsumerStatefulWidget {
 
 class _GuardianPinGateState extends ConsumerState<GuardianPinGate> {
   String _entry = '';
+  static int _failCount = 0;
+  static DateTime? _lockedUntil;
   String? _firstPinForSetup;
   String? _errorText;
 
   bool get _hasPin => ref.read(guardianPinRepositoryProvider).hasPin;
 
   void _onDigit(String d) {
+    final lockedUntil = _lockedUntil;
+    if (lockedUntil != null && DateTime.now().isBefore(lockedUntil)) {
+      setState(() {
+        _errorText = '잠시 후 다시 입력해 주세요.';
+      });
+      return;
+    }
     if (_entry.length >= 4) return;
     setState(() {
       _errorText = null;
@@ -65,11 +74,20 @@ class _GuardianPinGateState extends ConsumerState<GuardianPinGate> {
     }
 
     if (repo.verifyPin(code)) {
+      _failCount = 0;
+      _lockedUntil = null;
       widget.onUnlocked();
     } else {
+      _failCount++;
+      if (_failCount >= 5) {
+        _lockedUntil = DateTime.now().add(const Duration(seconds: 30));
+        _failCount = 0;
+      }
       setState(() {
         _entry = '';
-        _errorText = 'PIN이 일치하지 않아요. 다시 입력해 주세요.';
+        _errorText = _lockedUntil != null && DateTime.now().isBefore(_lockedUntil!)
+            ? 'PIN이 여러 번 틀렸어요. 30초 뒤에 다시 입력해 주세요.'
+            : 'PIN이 일치하지 않아요. 다시 입력해 주세요.';
       });
     }
   }

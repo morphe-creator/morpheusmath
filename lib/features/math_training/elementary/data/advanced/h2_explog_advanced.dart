@@ -14,6 +14,8 @@ library;
 
 import 'dart:math';
 
+import 'h2_explog_hard_addon.dart';
+
 import 'package:morpheusmath/features/math_training/elementary/data/advanced/h2_explog_guides.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/high2_explog_kit.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_advanced.dart';
@@ -168,10 +170,13 @@ ElemAdvancedItem _lv2Compare(Random r) {
   }
 }
 
-ElemAdvancedItem h2ExpLogLv2(Random r, int i) => switch (i % 3) {
+ElemAdvancedItem h2ExpLogLv2(Random r, int i) => switch (i % 6) {
       0 => _lv2Hap(r),
       1 => _lv2Roots(r),
-      _ => _lv2Compare(r),
+      2 => _lv2Compare(r),
+      3 => h2ExpLogHardGenLv2(r, 0),
+      4 => h2ExpLogHardGenLv2(r, 1),
+      _ => h2ExpLogHardGenLv2(r, 2),
     };
 
 // ───────────────────────── Lv 3 ─────────────────────────
@@ -284,10 +289,13 @@ ElemAdvancedItem _lv3Compare(Random r) {
   ].map((t) => t.replaceAll('$b가', ega('$b'))).toList(), '밑이 0과 1 사이이면 「지수의 부등호 방향이 바뀐다」. 헷갈리면 밑을 1보다 큰 수로 바꿔 쓰고, 음수를 곱할 때 방향을 바꿔요.');
 }
 
-ElemAdvancedItem h2ExpLogLv3(Random r, int i) => switch (i % 3) {
+ElemAdvancedItem h2ExpLogLv3(Random r, int i) => switch (i % 6) {
       0 => _lv3Hap(r),
       1 => _lv3LogProd(r),
-      _ => _lv3Compare(r),
+      2 => _lv3Compare(r),
+      3 => h2ExpLogHardGenLv3(r, 0),
+      4 => h2ExpLogHardGenLv3(r, 1),
+      _ => h2ExpLogHardGenLv3(r, 2),
     };
 
 // ───────────────────────── Lv 4 ─────────────────────────
@@ -385,10 +393,13 @@ ElemAdvancedItem _lv4Compare(Random r) {
   }
 }
 
-ElemAdvancedItem h2ExpLogLv4(Random r, int i) => switch (i % 3) {
+ElemAdvancedItem h2ExpLogLv4(Random r, int i) => switch (i % 6) {
       0 => _lv4Hap(r),
       1 => _lv4Count(r),
-      _ => _lv4Compare(r),
+      2 => _lv4Compare(r),
+      3 => h2ExpLogHardGenLv4(r, 0),
+      4 => h2ExpLogHardGenLv4(r, 1),
+      _ => h2ExpLogHardGenLv4(r, 2),
     };
 
 // ───────────────────────── Lv 5 ─────────────────────────
@@ -516,11 +527,13 @@ ElemAdvancedItem _lv5Compare(Random r) {
   }
 }
 
-ElemAdvancedItem h2ExpLogLv5(Random r, int i) => switch (i % 4) {
+ElemAdvancedItem h2ExpLogLv5(Random r, int i) => switch (i % 6) {
       0 => _lv5Hap(r),
       1 => _lv5Sum(r),
       2 => _lv5Lattice(r),
-      _ => _lv5Compare(r),
+      3 => _lv5Compare(r),
+      4 => h2ExpLogHardGenLv5(r, 0),
+      _ => h2ExpLogHardGenLv5(r, 1),
     };
 
 final ElemAdvancedLadder h2ExpLogLadder = ElemAdvancedLadder(
@@ -531,7 +544,7 @@ final ElemAdvancedLadder h2ExpLogLadder = ElemAdvancedLadder(
       level: ElemAdvancedLevel.applied,
       title: '거듭제곱근 · 로그의 성질 ㄱ·ㄴ·ㄷ · 치환과 실근 조건 · 풀이 비교(진수 조건)',
       summary: '거듭제곱근과 로그의 성질을 ㄱ·ㄴ·ㄷ으로 판단하고, 치환한 이차방정식의 양의 실근 조건을 따지고, 진수 조건을 확인한 풀이와 빠뜨린 풀이를 비교해요.',
-      typeTitles: const ['ㄱ·ㄴ·ㄷ 거듭제곱근과 로그의 성질', '치환한 방정식이 두 실근을 가질 조건', '풀이 1 vs 풀이 2 진수 조건'],
+      typeTitles: const ['ㄱ·ㄴ·ㄷ 거듭제곱근과 로그의 성질', '치환한 방정식이 두 실근을 가질 조건', '풀이 1 vs 풀이 2 진수 조건', '거듭제곱근 두 실근과 곱의 정수 조건', '증가하는 역함수 쌍이 두 점에서 만날 조건', '지수와 일차식의 합이 만드는 정수해'],
       seconds: 80,
       gen: h2ExpLogLv2,
       guideSource: h2ExpLogGuideLv2,
@@ -540,7 +553,7 @@ final ElemAdvancedLadder h2ExpLogLadder = ElemAdvancedLadder(
       level: ElemAdvancedLevel.deep,
       title: '지수함수 그래프 ㄱ·ㄴ·ㄷ · 로그의 곱 최대 · 최소 · 풀이 비교(부등호 방향)',
       summary: '지수함수 그래프의 점근선 · 역함수 · 지나는 사분면을 ㄱ·ㄴ·ㄷ으로 가리고, 로그의 곱을 이차함수로 바꿔 최대 · 최소를 구하고, 밑이 1보다 작은 지수부등식의 두 풀이를 비교해요.',
-      typeTitles: const ['ㄱ·ㄴ·ㄷ 지수함수의 그래프', '로그의 곱 꼴 최대 · 최소', '풀이 1 vs 풀이 2 부등호 방향'],
+      typeTitles: const ['ㄱ·ㄴ·ㄷ 지수함수의 그래프', '로그의 곱 꼴 최대 · 최소', '풀이 1 vs 풀이 2 부등호 방향', '로그 정의역의 길이와 최댓값', '치환한 지수방정식과 근과 계수의 관계', '치환한 근의 위치 조건'],
       seconds: 100,
       gen: h2ExpLogLv3,
       guideSource: h2ExpLogGuideLv3,
@@ -549,7 +562,7 @@ final ElemAdvancedLadder h2ExpLogLadder = ElemAdvancedLadder(
       level: ElemAdvancedLevel.top,
       title: '로그함수와 역함수 ㄱ·ㄴ·ㄷ · 지수와 로그가 섞인 부등식 · 풀이 비교(t > 0)',
       summary: '로그함수와 그 역함수의 그래프를 ㄱ·ㄴ·ㄷ으로 판단하고, 지수 인수와 로그 인수의 곱으로 된 부등식의 정수해를 세고, 치환한 t의 범위를 지킨 풀이와 놓친 풀이를 비교해요.',
-      typeTitles: const ['ㄱ·ㄴ·ㄷ 로그함수와 역함수', '(bˣ − bᵐ)(log_{b} x − n) ≤ 0의 정수해', '풀이 1 vs 풀이 2 치환한 t의 범위'],
+      typeTitles: const ['ㄱ·ㄴ·ㄷ 로그함수와 역함수', '(bˣ − bᵐ)(log_{b} x − n) ≤ 0의 정수해', '풀이 1 vs 풀이 2 치환한 t의 범위', '지수곡선과 직선 사이의 격자점', '밑의 분류와 유한한 해집합', '로그부등식의 정수해 끼워 넣기'],
       seconds: 120,
       gen: h2ExpLogLv4,
       guideSource: h2ExpLogGuideLv4,
@@ -558,7 +571,7 @@ final ElemAdvancedLadder h2ExpLogLadder = ElemAdvancedLadder(
       level: ElemAdvancedLevel.challenge,
       title: '대칭인 두 곡선과 직선 ㄱ·ㄴ·ㄷ · n제곱근의 조건 · 격자점 · 풀이 비교(세로 vs 가로 세기)',
       summary: '모의고사 21 · 22 · 30번 수준이에요. y = 2ˣ와 y = log_{2} x의 대칭을 직선과 함께 ㄱ·ㄴ·ㄷ으로 판단하고, n제곱근 중 음의 실수가 있을 조건으로 n을 고르고, 로그 곡선 아래 격자점을 세는 두 방법을 비교해요.',
-      typeTitles: const ['ㄱ·ㄴ·ㄷ 직선 y = −x + k와 대칭인 두 곡선', 'n제곱근 중 음의 실수가 있을 조건', '곡선 아래 격자점의 개수', '풀이 1 vs 풀이 2 세로로 세기 vs 가로로 세기'],
+      typeTitles: const ['ㄱ·ㄴ·ㄷ 직선 y = −x + k와 대칭인 두 곡선', 'n제곱근 중 음의 실수가 있을 조건', '곡선 아래 격자점의 개수', '풀이 1 vs 풀이 2 세로로 세기 vs 가로로 세기', '절댓값 지수함수의 평평한 구간', '역함수 대칭인 네 점과 사각형의 넓이'],
       seconds: 150,
       gen: h2ExpLogLv5,
       guideSource: h2ExpLogGuideLv5,

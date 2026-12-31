@@ -555,7 +555,7 @@ ElemProblem _t3Deep(Random r, int i) {
       final a = pick<int>(r, const [-2, -1, 1, 2]), k = rnd(r, -4, 4), b = rnd(r, -2, 3);
       final m = a * a * a + k * a * a;
       final v = 3 * b * b + 2 * k * b;
-      return signedQ(r, '함수 f(x)와 상수 k에 대하여 모든 실수 x에서 ${defi(a, 'x', 'f(t)', 't')} = ${fga('x³ + kx²${tail(-m)}')} 성립할 때, f(${numText(b)})의 값은?', v,
+      return signedQ(r, '연속인 함수 f(x)와 상수 k에 대하여 모든 실수 x에서 ${defi(a, 'x', 'f(t)', 't')} = ${fga('x³ + kx²${tail(-m)}')} 성립할 때, f(${numText(b)})의 값은?', v,
           '양변에 x = ${feul(numText(a))} 넣으면 0 = ${numText(a * a * a)} + ${coefOf(a * a, 'k')}${tail(-m)}이라 k = ${fyo(numText(k))}. 양변을 미분하면 f(x) = 3x²${termS(2 * k, 'x')}, '
           'f(${numText(b)}) = ${fyo(numText(v))}.');
     case 1:

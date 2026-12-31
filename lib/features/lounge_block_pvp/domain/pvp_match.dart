@@ -73,7 +73,16 @@ class PvpMatchController extends ChangeNotifier {
     required this.board,
     this.myName = '나',
     this.opponentName = '상대',
-  });
+  }) {
+    // 같은 방의 두 선수가 같은 번개 난수 씨앗을 쓴다.
+    if (roomCode.isNotEmpty) {
+      var h = 23;
+      for (final c in roomCode.codeUnits) {
+        h = (h * 31 + c) % 2147483646;
+      }
+      board.lightningSeed = h;
+    }
+  }
 
   final PvpMatchSettings settings;
   final PvpRoomService service;
@@ -477,6 +486,7 @@ PvpQuickSimResult pvpQuickSim({
     random: math.Random(seed),
   );
   a.skillsEnabled = b.skillsEnabled = settings.rule == PvpBattleRule.skills;
+  a.lightningSeed = b.lightningSeed = seed;
   var seq = 0;
   void play(LoungePvpBoard me, LoungePvpBoard other, String tag) {
     if (me.ko) return;

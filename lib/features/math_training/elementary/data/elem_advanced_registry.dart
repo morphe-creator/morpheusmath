@@ -8,6 +8,8 @@
 /// 기존 소단원 단계 id · 진도 키는 그대로이고, 심화 기록만 `<기준 트리id>/adv<레벨>` ·
 /// `<기준 트리id>/exam-<난이도>` 키로 새로 쌓인다.
 library;
+import 'advanced/h1_counting_advanced.dart';
+
 
 import 'package:morpheusmath/features/math_training/elementary/data/advanced/g5_area_advanced.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/advanced/g5_avg_advanced.dart';
@@ -38,6 +40,8 @@ import 'package:morpheusmath/features/math_training/elementary/data/advanced/h1_
 import 'package:morpheusmath/features/math_training/elementary/data/advanced/h1_circle_advanced.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/advanced/h1_line_advanced.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/high1_movement.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/advanced/h1_equation_advanced.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/advanced/h1_polynomial_advanced.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/advanced/h1_remainder_advanced.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/advanced/h1_prop_advanced.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/advanced/h1_set_advanced.dart';
@@ -131,8 +135,11 @@ abstract final class ElemAdvancedRegistry {
     h1PropLadder,
     h1FnLadder,
     h1AbsFnLadder,
+    h1CountingLadder,
     h1LineLadder,
     h1MovementLadder,
+    h1PolynomialLadder,
+    h1EquationLadder,
     h1RemainderLadder,
     h1CircleLadder,
     // 고2 1학기

@@ -22,7 +22,11 @@ class ElemKoCourse extends StatefulWidget {
     this.terms = kElemKo12AllTerms,
     this.selectTopBar,
     this.soundButton,
+    this.beforeOpen,
   });
+
+  /// 단원을 열기 전 확인(학습 자유이용권). false면 열지 않는다.
+  final Future<bool> Function(String chapterId)? beforeOpen;
 
   /// 고르기 화면의 학기 탭(기본: 1-1 … 2-2 + 1·2학년 더하기).
   final List<ElemKoTerm> terms;
@@ -63,7 +67,11 @@ class _ElemKoCourseState extends State<ElemKoCourse> {
         unlockAll: widget.unlockAll,
         initialTerm: _term,
         onTermChanged: (i) => _term = i,
-        onOpen: (c) => setState(() => _current = c),
+        onOpen: (c) async {
+          final gate = widget.beforeOpen;
+          if (gate != null && (!await gate(c.id) || !mounted)) return;
+          setState(() => _current = c);
+        },
       );
     }
     return ChapterFlow(

@@ -42,6 +42,9 @@ class SubjectMissionUnit {
 bool supportsSubjectMission(EntranceSubject subject) =>
     subject == EntranceSubject.science || subject == EntranceSubject.social;
 
+bool supportsLanguageMission(EntranceSubject subject) =>
+    subject == EntranceSubject.korean || subject == EntranceSubject.english;
+
 bool _valid(SubjectMissionQuestion q) =>
     q.prompt.trim().isNotEmpty &&
     q.explanation.trim().isNotEmpty &&

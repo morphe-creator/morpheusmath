@@ -1,4 +1,5 @@
 import 'dart:convert';
+import 'package:morpheusmath/core/services/family_access_policy.dart';
 import 'dart:typed_data';
 
 import 'package:google_generative_ai/google_generative_ai.dart';
@@ -58,6 +59,7 @@ class CloudAiClient {
     int maxTokens = defaultMaxTokens,
     bool preferJsonObject = false,
   }) async {
+    FamilyAccessPolicy.requireExternalAi();
     if (apiKey.trim().isEmpty) {
       throw StateError('${provider.name} API 키가 비어 있습니다.');
     }
@@ -146,6 +148,7 @@ class CloudAiClient {
     required List<VisionImageInput> images,
     int maxTokens = 2000,
   }) async {
+    FamilyAccessPolicy.requireExternalAi();
     if (apiKey.trim().isEmpty) {
       throw StateError('${provider.name} API 키가 비어 있습니다.');
     }

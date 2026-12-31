@@ -1,6 +1,9 @@
 import 'package:flutter/foundation.dart';
+import 'package:morpheusmath/core/services/family_access_policy.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_tts/flutter_tts.dart';
+import 'package:morpheusmath/core/tts/english_reading_voice.dart';
+import 'package:morpheusmath/core/tts/speaker_voice_presets.dart';
 
 /// 단어·뜻 음성 재생 (영어 en-US, 한국어 ko-KR)
 class WordTtsService {
@@ -13,6 +16,7 @@ class WordTtsService {
   var _ready = false;
   Future<void>? _initFuture;
   List<Map<String, String>>? _voices;
+  bool _readingVoiceSelected = false;
 
   Future<void> _init() async {
     if (_initFuture != null) return _initFuture!;
@@ -44,14 +48,62 @@ class WordTtsService {
     }
   }
 
+  // Restricted mode never falls back to a voice with ambiguous/network metadata.
+  Future<bool> _setProvenLocalVoice(String language) async {
+    if (defaultTargetPlatform != TargetPlatform.android) return false;
+    final locale = normalizeReadingLocale(language).split('-').first;
+    for (final voice in await listVoices()) {
+      final net = (voice['network_required'] ?? '').toLowerCase();
+      final features = (voice['features'] ?? '').toLowerCase();
+      if ((net != 'false' && net != '0') || features.contains('notinstalled') ||
+          normalizeReadingLocale(voice['locale'] ?? '').split('-').first != locale) continue;
+      try {
+        final result = await _tts.setVoice(voice);
+        if (result == true || result == 1) return true;
+      } catch (_) {}
+    }
+    return false;
+  }
   Future<void> speakEnglish(String text) async {
-    await _speak(text, language: 'en-US');
+    await _speak(text, language: 'en-US', rate: 0.45);
+  }
+
+  /// Reading lesson playback uses an explicit rate and cancellation guard.
+  Future<void> speakEnglishAtRateWhile(
+    String text,
+    double rate,
+    bool Function() shouldSpeak,
+  ) => _speak(text, language: 'en-US', rate: rate, shouldSpeak: shouldSpeak);
+
+  /// Reading dialogue only: use the actual speaker and locale when available,
+  /// with an explicitly distinct pitch fallback for opaque/missing voices.
+  Future<void> speakReadingRoleAtRateWhile(
+    String text, double rate, bool Function() shouldSpeak,
+    EnglishReadingRole role, bool korean,
+  ) => _speak(korean ? koreanSpeechText(text) : text,
+      language: korean ? 'ko-KR' : 'en-US', rate: rate,
+      shouldSpeak: shouldSpeak, readingRole: role);
+
+  Future<Map<String,String>?> _readingVoice(String language, EnglishReadingRole role) async {
+    final available = await listVoices();
+    if(language=='ko-KR'){
+      final preset=switch(role){
+        EnglishReadingRole.elia || EnglishReadingRole.girl || EnglishReadingRole.adultFemale => SpeakerVoicePresets.studentFemale,
+        EnglishReadingRole.boy || EnglishReadingRole.adultMale => SpeakerVoicePresets.studentMale,
+        EnglishReadingRole.guide => SpeakerVoicePresets.hollong,
+        EnglishReadingRole.narrator => SpeakerVoicePresets.narrator,
+      };
+      final match=SpeakerVoicePresets.matchVoice(voices:available,preferredName:preset.name,locale:language);
+      if(match!=null && normalizeReadingLocale(match['locale']??'')==normalizeReadingLocale(language))return match;
+    }
+    return selectReadingNativeVoice(available,language:language,role:role);
   }
 
   /// 일본어(ja-JP) TTS 사용 가능 여부를 확인한다. 미지원 환경에서는 false를 반환한다.
   Future<bool> isJapaneseAvailable() async {
     if (!_ready) await _init();
     if (!_ready) return false;
+    if (!FamilyAccessPolicy.externalAiAndMediaAllowed) return _setProvenLocalVoice('ja-JP');
     try {
       final jaJp = await _tts.isLanguageAvailable('ja-JP');
       if (jaJp == true || jaJp == 1) return true;
@@ -89,7 +141,9 @@ class WordTtsService {
       } catch (_) {
         // 일부 플랫폼은 isLanguageAvailable 조회가 실패해도 setLanguage가 동작할 수 있다.
       }
-      await _tts.setLanguage(lang);
+      if (!FamilyAccessPolicy.externalAiAndMediaAllowed) {
+        if (!await _setProvenLocalVoice(lang)) return false;
+      } else { await _tts.setLanguage(lang); }
       await _tts.setPitch(1.0);
       await _tts.setVolume((volume ?? 1.0).clamp(0.0, 1.0));
       await _tts.setSpeechRate(rate);
@@ -104,14 +158,27 @@ class WordTtsService {
   /// 일본어 느리게(약 0.65x) 재생.
   Future<bool> speakJapaneseSlow(String text, {double? volume}) =>
       speakJapanese(text, rate: 0.29, volume: volume);
-  Future<void> speakKorean(String text, {double rate = 0.45, double? volume}) async {
-    await _speak(koreanSpeechText(text), language: 'ko-KR', rate: rate, volume: volume);
+  Future<void> speakKorean(
+    String text, {
+    double rate = 0.45,
+    double? volume,
+  }) async {
+    await _speak(
+      koreanSpeechText(text),
+      language: 'ko-KR',
+      rate: rate,
+      volume: volume,
+    );
   }
 
   /// Stop a pending course read before it reaches the platform voice.
   Future<void> speakKoreanWhile(String text, bool Function() shouldSpeak) =>
-      _speak(koreanSpeechText(text), language: 'ko-KR', rate: 0.45,
-          shouldSpeak: shouldSpeak);
+      _speak(
+        koreanSpeechText(text),
+        language: 'ko-KR',
+        rate: 0.45,
+        shouldSpeak: shouldSpeak,
+      );
 
   /// 화면을 떠나면 대기 중인 한국어 음성을 취소한다.
   Future<void> speakKoreanAtRateWhile(
@@ -155,7 +222,10 @@ class WordTtsService {
     try {
       await _tts.stop();
       var applied = false;
-      if (voice != null && (voice['name'] ?? '').isNotEmpty) {
+      if (!FamilyAccessPolicy.externalAiAndMediaAllowed) {
+        applied = await _setProvenLocalVoice(language);
+        if (!applied) return;
+      } else if (voice != null && (voice['name'] ?? '').isNotEmpty) {
         try {
           await _tts.setVoice(voice);
           applied = true;
@@ -196,14 +266,42 @@ class WordTtsService {
     double? rate,
     double? volume,
     bool Function()? shouldSpeak,
+    EnglishReadingRole? readingRole,
   }) async {
     if (text.trim().isEmpty) return;
     if (!_ready) await _init();
     if (!_ready || shouldSpeak?.call() == false) return;
     await _tts.stop();
-    await _tts.setLanguage(language);
-    await _tts.setPitch(1.0);
+    if (shouldSpeak?.call() == false) return;
+    if (_readingVoiceSelected || readingRole != null) {
+      try { await _tts.clearVoice(); } catch (_) {}
+      _readingVoiceSelected = false;
+    }
+    if (shouldSpeak?.call() == false) return;
+    bool matched = false;
+    if (!FamilyAccessPolicy.externalAiAndMediaAllowed) {
+      if (!await _setProvenLocalVoice(language)) return;
+      // Local voice is proven offline, not necessarily the requested speaker role.
+      matched = false;
+      _readingVoiceSelected = true;
+    } else { await _tts.setLanguage(language); }
+    if (shouldSpeak?.call() == false) return;
+    if (FamilyAccessPolicy.externalAiAndMediaAllowed && readingRole != null) {
+      final voice = await _readingVoice(language,readingRole);
+      if (shouldSpeak?.call() == false) return;
+      if(voice!=null){
+        try {
+          final result=await _tts.setVoice(voice);
+          matched=result==1||result==true;
+          _readingVoiceSelected=matched;
+        } catch (_) {}
+      }
+    }
+    if (shouldSpeak?.call() == false) return;
+    await _tts.setPitch(readingRole == null ? 1.0 : readingVoicePitch(readingRole,nativeMatched:matched));
+    if (shouldSpeak?.call() == false) return;
     await _tts.setVolume((volume ?? 1.0).clamp(0.0, 1.0));
+    if (shouldSpeak?.call() == false) return;
     if (rate != null) await _tts.setSpeechRate(rate);
     if (shouldSpeak?.call() != false) await _tts.speak(text);
   }
@@ -259,6 +357,9 @@ List<Map<String, String>> _parseTtsVoices(dynamic raw) {
     if (locale != null) map['locale'] = locale;
     final id = read('identifier');
     if (id != null) map['identifier'] = id;
+    for(final key in ['gender','quality','network_required','features']){
+      final value=read(key);if(value!=null)map[key]=value;
+    }
     out.add(map);
   }
   return out;

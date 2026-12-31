@@ -9,6 +9,7 @@ import 'package:morpheusmath/features/second_language/domain/second_language_pro
 import 'package:morpheusmath/features/second_language/presentation/widgets/second_language_chrome.dart';
 import 'package:morpheusmath/features/second_language/presentation/widgets/study_learning_layout.dart';
 import 'package:morpheusmath/features/second_language/services/japanese_listening_audio_player.dart';
+import 'package:morpheusmath/features/second_language/services/japanese_correct_sound.dart';
 import 'package:morpheusmath/features/second_language/services/japanese_tts_client.dart';
 import 'package:morpheusmath/templates/unit_select/unit_select_split_view.dart';
 
@@ -67,6 +68,7 @@ class _ReadingQuizScreenState extends ConsumerState<ReadingQuizScreen> {
   late final JapaneseListeningAudioPlayer _audioPlayer;
   late final bool _ownsAudioPlayer;
   StreamSubscription<bool>? _audioSub;
+  Future<void>? _answerSound;
 
   List<ReadingQuizItem> get _items => _review ? _wrong : widget.items;
   bool get _hasGuide =>
@@ -119,7 +121,9 @@ class _ReadingQuizScreenState extends ConsumerState<ReadingQuizScreen> {
   }
 
   Future<void> _speak(ReadingQuizItem item, {bool slow = false}) async {
-    if (!mounted) return;
+    final pendingSound = _answerSound;
+    if (pendingSound != null) await pendingSound;
+    if (!mounted || _finished || !identical(_items[_index], item)) return;
     setState(() {
       _ttsNote = null;
       _playingSlow = slow;
@@ -172,6 +176,12 @@ class _ReadingQuizScreenState extends ConsumerState<ReadingQuizScreen> {
         }
       }
     });
+    if (_submitted == index && index == item.correctIndex) {
+      _answerSound = playJapaneseCorrectSound(
+        context,
+        beforePlay: _stopAudio,
+      );
+    }
   }
 
   void _resetQuestion() {

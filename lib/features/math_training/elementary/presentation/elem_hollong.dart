@@ -9,6 +9,7 @@ import 'dart:math';
 
 import 'package:flutter/material.dart';
 import 'package:morpheusmath/core/constants/storage_keys.dart';
+import 'package:morpheusmath/core/services/family_access_policy.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_course.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_math_text.dart';
 import 'package:morpheusmath/features/profile/data/profile_repository.dart';
@@ -215,6 +216,7 @@ Future<String> elemStudentLabel() async {
     final prefs = await SharedPreferences.getInstance();
     final custom = prefs.getString(StorageKeys.customDisplayName)?.trim();
     if (custom != null && custom.isNotEmpty) return custom;
+    if (!FamilyAccessPolicy.onlineAllowed) return '학생';
     final google = prefs.getString(StorageKeys.googleUserDisplayName)?.trim();
     if (google != null && google.isNotEmpty) return google;
   } catch (_) {}

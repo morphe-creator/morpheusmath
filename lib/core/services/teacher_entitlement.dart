@@ -1,4 +1,5 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:morpheusmath/core/services/family_access_policy.dart';
 import 'package:morpheusmath/core/constants/admin_config.dart';
 import 'package:morpheusmath/core/constants/iap_config.dart';
 import 'package:morpheusmath/core/constants/storage_keys.dart';
@@ -35,7 +36,8 @@ abstract final class TeacherEntitlement {
 
   /// 관리자 계정은 구독 없이 무료.
   static bool canUseTeacherTools(String? email, SharedPreferences prefs) {
-    return AdminConfig.isAdminEmail(email) || isLocalSubActive(prefs);
+    return FamilyAccessPolicy.onlineAllowed &&
+        (AdminConfig.isAdminEmail(email) || isLocalSubActive(prefs));
   }
 
   /// 스토어(또는 테스트 오버라이드) 기준 추가 좌석 팩 개수. 관리자는 무시해도 됨.

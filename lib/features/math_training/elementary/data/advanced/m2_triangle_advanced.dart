@@ -37,8 +37,8 @@ ElemAdvancedItem _lv2Ext(Random r) {
 
 ElemAdvancedItem _lv2Circ(Random r) {
   final p = rnd(r, 10, 60), q = rnd(r, 10, 79 - p), ans = 90 - p - q;
-  return m1Num('점 O가 △ABC의 외심이고 ∠OAB = $p°, ∠OBC = $q°일 때, ∠OCA의 크기는 몇 도인가?', ans,
-      trig('OA = OB = OC라서 △OAB, △OBC, △OCA는 모두 이등변삼각형이에요. 그래서 2(∠OAB + ∠OBC + ∠OCA) = 180°이고 ∠OCA = 90° − $p° − $q° = $ans°예요.',
+  return m1Num('예각삼각형 ABC의 외심을 O라 하고 ∠OAB = $p°, ∠OBC = $q°일 때, ∠OCA의 크기는 몇 도인가?', ans,
+      trig('예각삼각형의 외심 O는 내부에 있고 OA = OB = OC라서 세 이등변삼각형으로 나뉘어요. 그래서 2(∠OAB + ∠OBC + ∠OCA) = 180°이고 ∠OCA = 90° − $p° − $q° = $ans°예요.',
           '외심 O에서 세 꼭짓점까지 거리가 같아 세 이등변삼각형으로 나뉘어요.', '외심은 세 변의 수직이등분선의 교점이라 세 꼭짓점에서 거리가 같아요. 그래서 반지름 두 개씩으로 이등변삼각형 세 개가 생겨요.'));
 }
 

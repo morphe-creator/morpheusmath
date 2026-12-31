@@ -21,13 +21,13 @@ const Color _greenFill = Color(0xFFD4EBD8);
 const Color _noteFill = Color(0xFFFFF3D6);
 
 /// 새 개념 그림. 해당하지 않으면 null.
-Widget? elemInfoFigure(ElemFigure f) => switch (f) {
+Widget? elemInfoFigure(ElemFigure f, {String? nativeLabelFontFamily}) => switch (f) {
       ElemExprCompareFigure() => _ExprCompareView(f),
       ElemOrderFlowFigure() => _OrderFlowView(f),
       ElemPlaneFigure() => _PlaneView(f),
       ElemIneqLineFigure() => _IneqLineView(f),
       ElemVerticalCalcFigure() => _VerticalCalcView(f),
-      ElemGeoFigure() => _GeoView(f),
+      ElemGeoFigure() => _GeoView(f, nativeLabelFontFamily),
       _ => null,
     };
 
@@ -354,26 +354,28 @@ class _PlanePainter extends CustomPainter {
 
   final ElemPlaneFigure f;
 
-  static void _text(Canvas c, String s, Offset at, {double size = 14, Color color = _ink, bool bold = false, Alignment anchor = Alignment.center}) {
+  static void _text(Canvas c, String s, Offset at, {double size = 14, Color color = _ink, bool bold = false, Alignment anchor = Alignment.center, String? fontFamily}) {
     final tp = TextPainter(
       text: TextSpan(
         text: s,
-        style: TextStyle(fontSize: size, color: color, fontWeight: bold ? FontWeight.w900 : FontWeight.w700),
+        style: TextStyle(fontFamily: fontFamily, fontSize: size, color: color, fontWeight: bold ? FontWeight.w900 : FontWeight.w700),
       ),
       textDirection: TextDirection.ltr,
     )..layout();
     tp.paint(c, Offset(at.dx - tp.width * (anchor.x + 1) / 2, at.dy - tp.height * (anchor.y + 1) / 2));
   }
 
+  void _planeText(Canvas c, String s, Offset at, {double size = 14, Color color = _ink, bool bold = false, Alignment anchor = Alignment.center}) => _text(c,s,at,size:size,color:color,bold:bold,anchor:anchor,fontFamily:f.labelFontFamily);
+
   /// π 눈금 글자: k 눈금 = {kπ/2}. 짝수 k 는 π · 2π …, 홀수 k 는 분자(π · 3π …) · 가로선 · 분모 2로 쌓는다.
-  static void _piTick(Canvas c, int k, Offset at, {required bool negative}) {
+  void _piTick(Canvas c, int k, Offset at, {required bool negative}) {
     final sign = negative ? '−' : '';
     if (k.isEven) {
-      _text(c, '$sign${k == 2 ? '' : '${k ~/ 2}'}π', at, size: 11, color: _soft);
+      _planeText(c, '$sign${k == 2 ? '' : '${k ~/ 2}'}π', at, size: 11, color: _soft);
       return;
     }
     TextPainter tp(String t) => TextPainter(
-          text: TextSpan(text: t, style: const TextStyle(fontSize: 10, color: _soft, fontWeight: FontWeight.w700)),
+          text: TextSpan(text: t, style: TextStyle(fontFamily: f.labelFontFamily, fontSize: 10, color: _soft, fontWeight: FontWeight.w700)),
           textDirection: TextDirection.ltr,
         )..layout();
     final n = tp('${k == 1 ? '' : '$k'}π'), d = tp('2');
@@ -383,7 +385,7 @@ class _PlanePainter extends CustomPainter {
       ..color = _soft
       ..strokeWidth = 1.1);
     d.paint(c, Offset(at.dx - d.width / 2, at.dy + 0.5));
-    if (negative) _text(c, '−', Offset(at.dx - w / 2 - 4, at.dy), size: 11, color: _soft);
+    if (negative) _planeText(c, '−', Offset(at.dx - w / 2 - 4, at.dy), size: 11, color: _soft);
   }
 
   @override
@@ -409,9 +411,9 @@ class _PlanePainter extends CustomPainter {
     final head = Paint()..color = _ink;
     canvas.drawPath(Path()..moveTo(p(r + 0.5, 0).dx, p(r + 0.5, 0).dy)..lineTo(p(r + 0.2, 0.18).dx, p(r + 0.2, 0.18).dy)..lineTo(p(r + 0.2, -0.18).dx, p(r + 0.2, -0.18).dy)..close(), head);
     canvas.drawPath(Path()..moveTo(p(0, r + 0.5).dx, p(0, r + 0.5).dy)..lineTo(p(0.18, r + 0.2).dx, p(0.18, r + 0.2).dy)..lineTo(p(-0.18, r + 0.2).dx, p(-0.18, r + 0.2).dy)..close(), head);
-    _text(canvas, 'x', p(r + 0.55, -0.45), size: 16, bold: true);
-    _text(canvas, 'y', p(0.45, r + 0.55), size: 16, bold: true);
-    _text(canvas, 'O', p(-0.35, -0.35), size: 13, color: _soft);
+    _planeText(canvas, 'x', p(r + 0.55, -0.45), size: 16, bold: true);
+    _planeText(canvas, 'y', p(0.45, r + 0.55), size: 16, bold: true);
+    _planeText(canvas, 'O', p(-0.35, -0.35), size: 13, color: _soft);
     final step = r > 6 ? 2 : 1;
     // 삼각함수 그래프: x 한 눈금 = π/2 라 글자를 π 로 단다(π/2, π, 3π/2, 2π …).
     // 홀수 눈금(kπ/2)은 분수로 쌓아 쓴다(π 위 · 2 아래, 음수는 앞에 −). 정수 눈금 글자는 모눈을 그릴 때만 단다.
@@ -420,11 +422,11 @@ class _PlanePainter extends CustomPainter {
         _piTick(canvas, k, p(k, -0.62), negative: false);
         _piTick(canvas, k, p(-k, -0.62), negative: true);
       } else {
-        _text(canvas, '$k', p(k, -0.45), size: 12, color: _soft);
-        _text(canvas, '−$k', p(-k, -0.45), size: 12, color: _soft);
+        _planeText(canvas, '$k', p(k, -0.45), size: 12, color: _soft);
+        _planeText(canvas, '−$k', p(-k, -0.45), size: 12, color: _soft);
       }
-      _text(canvas, '$k', p(-0.4, k), size: 12, color: _soft);
-      _text(canvas, '−$k', p(-0.5, -k), size: 12, color: _soft);
+      _planeText(canvas, '$k', p(-0.4, k), size: 12, color: _soft);
+      _planeText(canvas, '−$k', p(-0.5, -k), size: 12, color: _soft);
     }
     final curve = Paint()
       ..color = _blue
@@ -500,12 +502,12 @@ class _PlanePainter extends CustomPainter {
     }
     for (final (name, x, y) in f.points) {
       canvas.drawCircle(p(x, y), 5.5, Paint()..color = const Color(0xFFD84343));
-      _text(canvas, name, p(x + 0.45, y + 0.45), size: 15, color: const Color(0xFF9A2A1A), bold: true);
+      _planeText(canvas, name, p(x + 0.45, y + 0.45), size: 15, color: const Color(0xFF9A2A1A), bold: true);
     }
     // 곡선 · 점근선 이름표(문제 글에 나온 것만). 흰 바탕을 깔아 선과 겹쳐도 읽히게 한다.
     for (final (text, x, y) in f.labels) {
       final tp = TextPainter(
-        text: TextSpan(text: text, style: const TextStyle(fontSize: 13, color: _ink, fontWeight: FontWeight.w800, fontStyle: FontStyle.italic)),
+        text: TextSpan(text: text, style: TextStyle(fontFamily: f.labelFontFamily, fontSize: 13, color: _ink, fontWeight: FontWeight.w800, fontStyle: FontStyle.italic)),
         textDirection: TextDirection.ltr,
       )..layout();
       final o = p(x, y);
@@ -523,7 +525,8 @@ class _PlanePainter extends CustomPainter {
 
 /// 삼각형 · 외심 · 내심 그림: 색칠한 다각형, 실선 · 점선, 같은 길이 눈금, 각 표시(호와 글자), 직각 표시, 원, 점 이름.
 class _GeoView extends StatelessWidget {
-  const _GeoView(this.f);
+  const _GeoView(this.f, this.nativeLabelFontFamily);
+  final String? nativeLabelFontFamily;
 
   final ElemGeoFigure f;
 
@@ -533,21 +536,22 @@ class _GeoView extends StatelessWidget {
       key: const ValueKey('elem-geo'),
       width: 380,
       height: 280,
-      child: CustomPaint(painter: _GeoPainter(f)),
+      child: CustomPaint(painter: _GeoPainter(f, nativeLabelFontFamily)),
     );
   }
 }
 
 class _GeoPainter extends CustomPainter {
-  _GeoPainter(this.f);
+  _GeoPainter(this.f, this.nativeLabelFontFamily);
+  final String? nativeLabelFontFamily;
 
   final ElemGeoFigure f;
 
-  static void _label(Canvas c, String s, Offset at, {double size = 18, Color color = _ink}) {
+  void _label(Canvas c, String s, Offset at, {double size = 18, Color color = _ink}) {
     if (s.isEmpty) return;
     if (s.contains('√{')) return _radicalLabel(c, s, at, size: size, color: color);
     final tp = TextPainter(
-      text: TextSpan(text: s, style: TextStyle(fontSize: size, color: color, fontWeight: FontWeight.w800)),
+      text: TextSpan(text: s, style: TextStyle(fontFamily: nativeLabelFontFamily, fontSize: size, color: color, fontWeight: FontWeight.w800)),
       textDirection: TextDirection.ltr,
     )..layout();
     tp.paint(c, at - Offset(tp.width / 2, tp.height / 2));
@@ -555,8 +559,8 @@ class _GeoPainter extends CustomPainter {
 
   /// 근호가 든 이름표(중3, 예: `2√{3} cm`): 근호 안의 수 위에 가로 막대를 긋는다.
   /// 그림 이름표 안의 근호: 기호를 직접 그리고, 기호 끝에서 이어진 가로 막대가 근호 안 글 전체를 덮는다.
-  static void _radicalLabel(Canvas c, String s, Offset at, {required double size, required Color color}) {
-    final style = TextStyle(fontSize: size, color: color, fontWeight: FontWeight.w800);
+  void _radicalLabel(Canvas c, String s, Offset at, {required double size, required Color color}) {
+    final style = TextStyle(fontFamily: nativeLabelFontFamily, fontSize: size, color: color, fontWeight: FontWeight.w800);
     final sign = size * 0.55;
     // (글, 근호 안인지)
     final pieces = <(TextPainter, bool)>[];
@@ -784,7 +788,7 @@ class _GeoPainter extends CustomPainter {
   }
 
   @override
-  bool shouldRepaint(covariant _GeoPainter old) => old.f != f;
+  bool shouldRepaint(covariant _GeoPainter old) => old.f != f || old.nativeLabelFontFamily != nativeLabelFontFamily;
 }
 
 class _VerticalCalcView extends StatelessWidget {

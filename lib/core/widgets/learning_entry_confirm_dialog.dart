@@ -23,7 +23,7 @@ abstract final class LearningEntryConfirmDialog {
           constraints: const BoxConstraints(maxWidth: 360),
           child: Padding(
             padding: const EdgeInsets.fromLTRB(22, 20, 22, 18),
-            child: Column(
+            child: SingleChildScrollView(child: Column(
               mainAxisSize: MainAxisSize.min,
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
@@ -39,8 +39,6 @@ abstract final class LearningEntryConfirmDialog {
                 Text(
                   title,
                   key: const ValueKey('learning-entry-title'),
-                  maxLines: 2,
-                  overflow: TextOverflow.ellipsis,
                   style: const TextStyle(
                     color: Color(0xFF2B2118),
                     fontSize: 20,
@@ -69,13 +67,13 @@ abstract final class LearningEntryConfirmDialog {
                         size: 24,
                       ),
                       const SizedBox(width: 8),
-                      Text(
+                      Expanded(child: Text(
                         '파랑별 $blueCost개가 소모됩니다.',
                         style: const TextStyle(
                           color: Color(0xFF153A51),
                           fontWeight: FontWeight.w900,
                         ),
-                      ),
+                      )),
                     ],
                   ),
                 ),
@@ -85,9 +83,8 @@ abstract final class LearningEntryConfirmDialog {
                   spacing: 10,
                   runSpacing: 8,
                   children: [
-                    SizedBox(
-                      width: 104,
-                      height: 44,
+                    ConstrainedBox(
+                      constraints: const BoxConstraints(minWidth: 104, minHeight: 48),
                       child: OutlinedButton(
                         key: const ValueKey('learning-entry-cancel'),
                         onPressed: () => Navigator.pop(context, false),
@@ -98,9 +95,8 @@ abstract final class LearningEntryConfirmDialog {
                         child: const Text('취소'),
                       ),
                     ),
-                    SizedBox(
-                      width: 104,
-                      height: 44,
+                    ConstrainedBox(
+                      constraints: const BoxConstraints(minWidth: 104, minHeight: 48),
                       child: FilledButton(
                         key: const ValueKey('learning-entry-confirm'),
                         onPressed: () => Navigator.pop(context, true),
@@ -117,7 +113,7 @@ abstract final class LearningEntryConfirmDialog {
                   ],
                 ),
               ],
-            ),
+            )),
           ),
         ),
       ),

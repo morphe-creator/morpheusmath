@@ -171,6 +171,7 @@ List<EntranceSessionItem> _worldPool() {
             levelId: unit.id,
             titleKo: unit.title,
             laneTitle: area.title,
+            passage: question.source,
             shuffle: false,
           ),
         );
@@ -212,6 +213,7 @@ EntranceSessionItem _fromPredict(
   required String titleKo,
   required String laneTitle,
   required bool shuffle,
+  String? passage,
   Random? random,
 }) {
   var choices = List<String>.of(item.choices);
@@ -231,6 +233,7 @@ EntranceSessionItem _fromPredict(
     area: EntranceArea.history,
     kind: EntranceItemKind.mc,
     question: item.question,
+    passage: passage,
     choices: choices,
     correctIndex: correct,
     explanation: item.why,

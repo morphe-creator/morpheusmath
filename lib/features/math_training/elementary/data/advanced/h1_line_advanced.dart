@@ -7,6 +7,8 @@
 /// 칸은 끝에 붙이기만 하면 Lv 5 · 6으로 늘릴 수 있다(ElemAdvancedLadder.steps).
 /// 풀이 비교 문항은 두 풀이를 나란히 보여 주고, 왜 한 풀이가 더 빠르거나 안전한지 「발상 트리거」 한 줄로 정리한다.
 library;
+import 'h1_line_hard_addon.dart';
+
 
 import 'dart:math';
 
@@ -370,7 +372,7 @@ ElemAdvancedItem h1LineLv4(Random r, int i) => switch (i % 3) {
       _ => _lv4Bisector(r),
     };
 
-final ElemAdvancedLadder h1LineLadder = ElemAdvancedLadder(
+final ElemAdvancedLadder h1LineBaselineLadder = ElemAdvancedLadder(
   unitId: 'h1-line',
   treeId: '고1-직선-01',
   steps: [
@@ -401,5 +403,20 @@ final ElemAdvancedLadder h1LineLadder = ElemAdvancedLadder(
       gen: h1LineLv4,
       guideSource: h1LineGuideLv4,
     ),
+  ],
+);
+
+ElemAdvancedStep _appendHard(ElemAdvancedStep step, List<String> labels, ElemAdvancedGen extra) => ElemAdvancedStep(
+  level: step.level, title: step.title, summary: step.summary,
+  typeTitles: [...step.typeTitles, ...labels], seconds: step.seconds,
+  guideSource: step.guideSource, displayDifficulty: step.displayDifficulty, directTypeReview: step.directTypeReview,
+  gen: (r,i) { final k = i % (step.typeTitles.length + labels.length); return k < step.typeTitles.length ? step.gen(r,k) : extra(r,k-step.typeTitles.length); },
+);
+final ElemAdvancedLadder h1LineLadder = ElemAdvancedLadder(
+  unitId: h1LineBaselineLadder.unitId, treeId: h1LineBaselineLadder.treeId, branches: h1LineBaselineLadder.branches,
+  steps: [
+    _appendHard(h1LineBaselineLadder.steps[0], [h1LineCoach03.problemTitle,h1LineCoach05.problemTitle,h1LineCoach08.problemTitle], (r,i)=>switch(i){0=>h1LineHardGenLv3(r,1),1=>h1LineHardGenLv4(r,2),_=>h1LineHardGenLv2(r,1)}),
+    _appendHard(h1LineBaselineLadder.steps[1], [h1LineCoach07.problemTitle], (r,i)=>h1LineHardGenLv2(r,0)),
+    _appendHard(h1LineBaselineLadder.steps[2], [h1LineCoach01.problemTitle,h1LineCoach04.problemTitle,h1LineCoach06.problemTitle], (r,i)=>switch(i){0=>h1LineHardGenLv3(r,0),1=>h1LineHardGenLv4(r,1),_=>h1LineHardGenLv3(r,2)}),
   ],
 );

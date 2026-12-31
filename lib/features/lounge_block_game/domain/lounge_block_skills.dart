@@ -97,8 +97,93 @@ abstract final class LoungeSkillRules {
   static int blueBand(int level, int stage) => (stage >= 3 ? 1 : 0) + (level >= 4 ? 1 : 0);
   static bool blueCross(int level, int stage) => stage >= 2 || level >= 5;
 
-  static int yellowStrikes(int level, int stage) => 3 + level + 3 * (stage - 1);
-  static int yellowObstacleStrikes(int level, int stage) => stage + (level >= 3 ? 1 : 0);
+  // ---- 번개 연쇄 ----
+  // 시작 칸을 포함한 타격 횟수.
+  static int yellowStrikes(int level, int stage) =>
+      stage.clamp(1, maxStage) + 1 + (level.clamp(1, maxLevel) - 1);
+  static int yellowBigChance(int level, int stage) =>
+      (3 + 2 * (stage.clamp(1, maxStage) - 1) + 8 * (level.clamp(1, maxLevel) - 1))
+          .clamp(0, 100);
+  static int yellowSmallChance(int level, int stage) {
+    final big = yellowBigChance(level, stage);
+    final small = 30 + 5 * (stage.clamp(1, maxStage) - 1) + 8 * (level.clamp(1, maxLevel) - 1);
+    return small.clamp(0, 100 - big);
+  }
+  static int yellowSingleChance(int level, int stage) =>
+      100 - yellowBigChance(level, stage) - yellowSmallChance(level, stage);
+  static int yellowMetalDamage(int level) => level >= 3 ? 2 : 1;
+  static int yellowExtraBounces(int level) => level >= 5 ? 3 : 0;
+  static bool yellowIsMetal(int v) =>
+      v == LoungeBlockCell.steel || v == LoungeBlockCell.crackedSteel;
+
+  /// roll은 0..99. 반환값은 십자 팔 길이(0, 1, 2).
+  static int yellowArmForRoll(int level, int stage, int roll) {
+    final big = yellowBigChance(level, stage);
+    if (roll < big) return 2;
+    if (roll < big + yellowSmallChance(level, stage)) return 1;
+    return 0;
+  }
+
+  static List<LoungeBlockPos> yellowImpactCells(LoungeBlockPos c, int arm) {
+    final out = <LoungeBlockPos>[c];
+    for (var d = 1; d <= arm.clamp(0, 2); d++) {
+      for (final (dx, dy) in const [(1, 0), (-1, 0), (0, 1), (0, -1)]) {
+        final x = c.x + dx * d, y = c.y + dy * d;
+        if (x >= 0 && y >= 0 && x < LoungeBlockRules.boardSize && y < LoungeBlockRules.boardSize) {
+          out.add(LoungeBlockPos(x, y));
+        }
+      }
+    }
+    return out;
+  }
+
+  /// 발동 전 보드로 경로를 정한다. 미리보기와 실제 기본 경로가 같다.
+  static List<LoungeBlockPos> yellowPath(
+    List<List<int>> board,
+    LoungeBlockPos target,
+    int count, [
+    List<LoungeBlockPos> initial = const [],
+  ]) {
+    if (count <= 0) return <LoungeBlockPos>[];
+    final path = initial.isEmpty ? <LoungeBlockPos>[target] : <LoungeBlockPos>[...initial];
+    final visited = path.toSet();
+    final n = LoungeBlockRules.boardSize;
+    while (path.length < count) {
+      final from = path.last;
+      LoungeBlockPos? pick(int mode) {
+        LoungeBlockPos? best;
+        var bestDist = 1000000;
+        for (var y = 0; y < n; y++) {
+          for (var x = 0; x < n; x++) {
+            final v = board[y][x];
+            if (v == LoungeBlockCell.empty) continue;
+            final p = LoungeBlockPos(x, y);
+            if (mode < 2 && visited.contains(p)) continue;
+            if (mode == 0 && !yellowIsMetal(v)) continue;
+            if (mode == 2 && p == from) continue;
+            final dx = x - from.x, dy = y - from.y;
+            final dist = dx * dx + dy * dy;
+            if (dist < bestDist) {
+              best = p;
+              bestDist = dist;
+            }
+          }
+        }
+        return best;
+      }
+      final next = pick(0) ?? pick(1) ?? pick(2);
+      if (next == null) break;
+      path.add(next);
+      visited.add(next);
+    }
+    return path;
+  }
+
+  /// 다른 게임 난수를 소비하지 않는 번개 전용 난수.
+  static const int yellowRngModulus = 2147483647;
+  static int yellowSeedNormalize(int seed) => seed % (yellowRngModulus - 1) + 1;
+  static int yellowNextSeed(int seed) =>
+      (yellowSeedNormalize(seed) * 48271) % yellowRngModulus;
 
   static int greenRadius(int level, int stage) =>
       stage + (level >= 3 ? 1 : 0) + (level >= 5 ? 1 : 0);
@@ -157,7 +242,12 @@ extension LoungeSkillInfo on LoungeSkillKind {
   String get description => switch (this) {
         LoungeSkillKind.red => '고른 칸을 중심으로 별빛이 폭발해 주변을 한꺼번에 날려요.',
         LoungeSkillKind.blue => '고른 칸의 가로줄(단계가 오르면 세로줄까지)을 물결로 쓸어내요.',
-        LoungeSkillKind.yellow => '고른 칸과 같은 색 타일, 그리고 장애물에 번개가 연달아 떨어져요.',
+        LoungeSkillKind.yellow =>
+          '고른 칸에서 시작해 가까운 강철로 튀는 번개예요. 강철이 없으면 가까운 블록으로 튀고, '
+          '닿을 때마다 9칸 십자 ${LoungeSkillRules.yellowBigChance(1, 1)}%, '
+          '5칸 십자 ${LoungeSkillRules.yellowSmallChance(1, 1)}%, '
+          '그 칸만 ${LoungeSkillRules.yellowSingleChance(1, 1)}%(Lv.1·1단계)의 충격파가 퍼져요. '
+          '단계와 레벨이 오르면 십자 확률이 올라가요.',
         LoungeSkillKind.green => '고른 칸 주변을 같은 색으로 물들여 큰 콤보를 만들어요.',
         LoungeSkillKind.pink => '꽃가루가 상하좌우로 퍼지며 색을 바꾸고 장애물을 두드려요.',
         LoungeSkillKind.orange => '누르는 즉시 유성이 쏟아져 무작위 타일을 십자 스파크로 깨요.',
@@ -185,8 +275,12 @@ extension LoungeSkillInfo on LoungeSkillKind {
         '줄 폭 ${tri((s) => 1 + 2 * LoungeSkillRules.blueBand(lv, s))}줄'
             '${LoungeSkillRules.blueCross(lv, 1) ? ' · 1단계부터 십자' : ' · 2단계부터 십자'}$heavyText',
       LoungeSkillKind.yellow =>
-        '번개 ${tri((s) => LoungeSkillRules.yellowStrikes(lv, s))}개'
-            ' + 장애물 ${tri((s) => LoungeSkillRules.yellowObstacleStrikes(lv, s))}개$heavyText',
+        '번개 ${tri((s) => LoungeSkillRules.yellowStrikes(lv, s))}회'
+            ' · 9칸 십자 ${tri((s) => LoungeSkillRules.yellowBigChance(lv, s))}%'
+            ' · 5칸 십자 ${tri((s) => LoungeSkillRules.yellowSmallChance(lv, s))}%'
+            ' · 1칸 ${tri((s) => LoungeSkillRules.yellowSingleChance(lv, s))}%'
+            ' · 강철 ${LoungeSkillRules.yellowMetalDamage(lv)}피해'
+            '${LoungeSkillRules.yellowExtraBounces(lv) > 0 ? ' · 9칸 적중 시 추가 번개 +1(최대 ${LoungeSkillRules.yellowExtraBounces(lv)})' : ''} (1/2/3단계)',
       LoungeSkillKind.green => '물들이기 반경 ${tri((s) => LoungeSkillRules.greenRadius(lv, s))}칸'
           '${lv >= 5 ? ' · 바위도 물들임' : ''}',
       LoungeSkillKind.pink => '가루 길이 ${tri((s) => LoungeSkillRules.pinkLength(lv, s))}칸$heavyText',

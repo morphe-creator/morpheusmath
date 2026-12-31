@@ -48,8 +48,8 @@ class ElemPlaneGuidePainter extends CustomPainter {
 
   final ElemPlaneFigure f;
 
-  static TextPainter _tp(String t, double size, Color color, {bool bold = true}) => TextPainter(
-        text: TextSpan(text: t, style: TextStyle(fontSize: size, color: color, fontWeight: bold ? FontWeight.w800 : FontWeight.w600)),
+  TextPainter _tp(String t, double size, Color color, {bool bold = true}) => TextPainter(
+        text: TextSpan(text: t, style: TextStyle(fontFamily: f.labelFontFamily, fontSize: size, color: color, fontWeight: bold ? FontWeight.w800 : FontWeight.w600)),
         textDirection: TextDirection.ltr,
       )..layout();
 
@@ -58,7 +58,7 @@ class ElemPlaneGuidePainter extends CustomPainter {
 
   /// 글을 조각(보통 · 아래첨자 · 위첨자)과 근호 막대 자리로 나눠 배치한다. 첨자 숫자는 글꼴에 기대지 않고
   /// 작은 숫자를 아래 · 위로 옮겨 직접 그린다.
-  static _Rich _layout(String s, double size, Color color, bool bold) {
+  _Rich _layout(String s, double size, Color color, bool bold) {
     final pieces = <_Piece>[];
     final radicals = <(double, double, double)>[]; // (기호 시작 x, 안쪽 시작 x, 끝 x)
     var x = 0.0;
@@ -102,7 +102,7 @@ class ElemPlaneGuidePainter extends CustomPainter {
   }
 
   /// 근호 `√{…}` · 첨자 숫자가 든 글을 가운데 맞춤으로 그린다(근호 기호 + 안을 덮는 가로 막대).
-  static Size paintRich(Canvas c, String s, Offset at, {required double size, required Color color, bool bold = true}) {
+  Size paintRich(Canvas c, String s, Offset at, {required double size, required Color color, bool bold = true}) {
     final r = _layout(s, size, color, bold);
     final left = at.dx - r.w / 2;
     final top = at.dy - r.h / 2;
@@ -133,7 +133,7 @@ class ElemPlaneGuidePainter extends CustomPainter {
     return Size(r.w, r.h);
   }
 
-  static Size richSize(String s, double size) {
+  Size richSize(String s, double size) {
     final r = _layout(s, size, _ink, true);
     return Size(r.w, r.h);
   }
@@ -158,22 +158,29 @@ class ElemPlaneGuidePainter extends CustomPainter {
     final left = fs * 1.6, right = fs * 1.3, top = fs * 1.2, bottom = fs * 1.7;
     final spanX = x1 - x0, spanY = y1 - y0;
     final unit = math.min((s.width - left - right) / spanX, (s.height - top - bottom) / spanY);
-    final w = unit * spanX, h = unit * spanY;
+    final independent=f.functionPlotAxisScale && f.circles.isEmpty && f.rights.isEmpty && !f.numberLine;
+    final axisRatio=independent?f.functionPlotAxisRatioCap.clamp(6.0,18.0):6.0;
+    final unitX=independent?math.min((s.width-left-right)/spanX,unit*axisRatio):unit;
+    final unitY=independent?math.min((s.height-top-bottom)/spanY,unit*axisRatio):unit;
+    final w = unitX * spanX, h = unitY * spanY;
     final ox = left + (s.width - left - right - w) / 2;
     final oy = top + (s.height - top - bottom - h) / 2;
-    Offset p(num x, num y) => Offset(ox + (x - x0) * unit, oy + (y1 - y) * unit);
+    Offset p(num x, num y) => Offset(ox + (x - x0) * unitX, oy + (y1 - y) * unitY);
     final colors = kElemGuideColors;
 
     final nl = f.numberLine;
     // 바탕 모눈(수직선은 없음)
+    final stepX = math.max(spanX > 11 ? 2 : 1, (fs * 1.5 / unitX).ceil());
+    final stepY = math.max(spanY > 11 ? 2 : 1, (fs * 1.2 / unitY).ceil());
+    final sparse=independent && f.functionPlotSparseGrid;
     final grid = Paint()
       ..color = _grid
       ..strokeWidth = 1;
     for (var k = x0.ceil(); !nl && k <= x1.floor(); k++) {
-      canvas.drawLine(p(k, y0), p(k, y1), grid);
+      if(!sparse || k%stepX==0) canvas.drawLine(p(k, y0), p(k, y1), grid);
     }
     for (var k = y0.ceil(); !nl && k <= y1.floor(); k++) {
-      canvas.drawLine(p(x0, k), p(x1, k), grid);
+      if(!sparse || k%stepY==0) canvas.drawLine(p(x0, k), p(x1, k), grid);
     }
     // 색칠한 삼각형
     for (final t in f.tris) {
@@ -191,8 +198,10 @@ class ElemPlaneGuidePainter extends CustomPainter {
     final axis = Paint()
       ..color = _ink
       ..strokeWidth = 2.2;
-    canvas.drawLine(p(x0 - 0.15, ay), p(x1 + 0.15, ay), axis);
-    if (!nl) canvas.drawLine(p(ax, y0 - 0.15), p(ax, y1 + 0.15), axis);
+    final dxExt=independent?math.min(0.15,3/unitX):0.15;
+    final dyExt=independent?math.min(0.15,3/unitY):0.15;
+    canvas.drawLine(p(x0 - dxExt, ay), p(x1 + dxExt, ay), axis);
+    if (!nl) canvas.drawLine(p(ax, y0 - dyExt), p(ax, y1 + dyExt), axis);
     if (nl) {
       for (var k = x0.ceil(); k <= x1.floor(); k++) {
         canvas.drawLine(p(k, ay) + const Offset(0, -6), p(k, ay) + const Offset(0, 6), axis..strokeWidth = 1.8);
@@ -200,7 +209,7 @@ class ElemPlaneGuidePainter extends CustomPainter {
     }
     final head = Paint()..color = _ink;
     final hs = fs * 0.45;
-    final ex = p(x1 + 0.15, ay), ey = p(ax, y1 + 0.15);
+    final ex = p(x1 + dxExt, ay), ey = p(ax, y1 + dyExt);
     canvas.drawPath(Path()..moveTo(ex.dx + hs, ex.dy)..lineTo(ex.dx - hs * 0.3, ex.dy - hs * 0.55)..lineTo(ex.dx - hs * 0.3, ex.dy + hs * 0.55)..close(), head);
     if (!nl) {
       canvas.drawPath(Path()..moveTo(ey.dx, ey.dy - hs)..lineTo(ey.dx - hs * 0.55, ey.dy + hs * 0.3)..lineTo(ey.dx + hs * 0.55, ey.dy + hs * 0.3)..close(), head);
@@ -209,19 +218,19 @@ class ElemPlaneGuidePainter extends CustomPainter {
     _tp('x', fs, _ink).paint(canvas, ex + Offset(hs + 2, -fs * 0.55));
     // 눈금 글자
     // 눈금 글자끼리 겹치지 않게: 칸이 작아 눈금 간격(unit)이 글자보다 좁으면 건너뛰며 쓴다.
-    final stepX = math.max(spanX > 11 ? 2 : 1, (fs * 1.5 / unit).ceil());
-    final stepY = math.max(spanY > 11 ? 2 : 1, (fs * 1.2 / unit).ceil());
+
+
     for (var k = x0.ceil(); k <= x1.floor(); k++) {
-      if ((k == 0 && !nl) || k % stepX != 0) continue;
+      if ((k == 0 && !nl && !independent) || k % stepX != 0) continue;
       final t = _tp(k < 0 ? '−${-k}' : '$k', fs * 0.82, _soft);
-      t.paint(canvas, p(k, ay) + Offset(-t.width / 2, nl ? 9 : 4));
+      t.paint(canvas, p(k, independent?y0:ay) + Offset(-t.width / 2, nl ? 9 : 4));
     }
     for (var k = y0.ceil(); !nl && k <= y1.floor(); k++) {
-      if (k == 0 || k % stepY != 0) continue;
+      if ((k == 0 && !independent) || k % stepY != 0) continue;
       final t = _tp(k < 0 ? '−${-k}' : '$k', fs * 0.82, _soft);
-      t.paint(canvas, p(ax, k) + Offset(-t.width - 5, -t.height / 2));
+      t.paint(canvas, p(independent?x0:ax, k) + Offset(-t.width - 5, -t.height / 2));
     }
-    if (!nl && x0 <= 0 && 0 <= x1 && y0 <= 0 && 0 <= y1) {
+    if (!nl && !independent && x0 <= 0 && 0 <= x1 && y0 <= 0 && 0 <= y1) {
       final t = _tp('O', fs * 0.82, _soft);
       t.paint(canvas, p(0, 0) + Offset(-t.width - 4, 3));
     }

@@ -1,12 +1,12 @@
 import 'package:morpheusmath/features/entrance_exam/domain/entrance_exam_models.dart';
 import 'package:morpheusmath/features/horong_mission/domain/daily_subject_mission_bank.dart';
 import 'package:morpheusmath/features/entrance_exam/domain/entrance_korean_selection.dart';
-import 'package:morpheusmath/features/entrance_exam/domain/entrance_math_selection.dart';
+import 'package:morpheusmath/features/entrance_exam/domain/entrance_new_lab_math_adapter.dart';
 import 'package:morpheusmath/features/entrance_exam/domain/horong_daily_mission_box.dart';
 import 'package:morpheusmath/features/korean/data/annex_grade12_vocabulary.dart';
 import 'package:morpheusmath/features/korean/data/grade34_vocabulary.dart';
-import 'package:morpheusmath/features/korean/data/korean_vocabulary_training.dart';
 import 'package:morpheusmath/features/math_diagnostic/domain/learner_grade_preference.dart';
+import 'package:morpheusmath/features/math_training/elementary/domain/elem_high_subject.dart';
 import 'package:morpheusmath/features/nonfiction/data/nonfiction_catalog.dart';
 
 /// 런타임 트리·은행에서 오늘 풀을 모은다. 없는 ID는 넣지 않는다.
@@ -21,46 +21,47 @@ Future<HorongMissionPools> loadHorongMissionPools({
     final step =
         state.statusOf(EntranceSubject.math).result?.startStep ??
         EntranceStartStep(grade: grade ?? LearnerGradeChoice.none);
-    var units = collectEntranceMathUnits(
-      tabs: entranceMathTabsFor(grade: step.grade, semester: step.semester),
-    );
-    if (units.isEmpty) {
-      units = collectEntranceMathUnits(
-        tabs: entranceMathTabsFor(grade: step.grade),
+    final result = state.statusOf(EntranceSubject.math).result;
+    final scope = [
+      if (result?.firstMissionLevelId case final id?) id,
+      for (final item in result?.itemScores ?? const <EntranceMathItemScore>[])
+        item.levelId,
+    ].map(entranceHighMathSubjectOfLevel).whereType<ElemHighSubject>().where((s) => s.grade == entranceNewLabGradeOf(step.grade)).firstOrNull;
+    final g = entranceNewLabGradeOf(step.grade);
+    if (g == 12 && scope == null) {
+      math.add(const HorongMissionUnit(
+        levelId: 'mission-highMathScope', titleKo: '고3 선택과목 선택',
+        subject: EntranceSubject.math,
+      ));
+    } else if (g != null) {
+      final units = entranceNewLabUnitsFor(
+        grade: step.grade, semester: step.semester, subject: scope,
       );
+      math.addAll([
+        for (final u in units)
+          HorongMissionUnit(
+            levelId: entranceNewLabLevelId(g, u.id),
+            titleKo: u.title,
+            subject: EntranceSubject.math,
+          ),
+      ]);
     }
-    math.addAll([
-      for (final u in units)
-        HorongMissionUnit(
-          levelId: u.levelId,
-          titleKo: u.titleKo,
-          subject: EntranceSubject.math,
-        ),
-    ]);
   }
-
-  final vocab = <HorongMissionUnit>[];
-  final nonfiction = <HorongMissionUnit>[];
-  if (diagnosed.contains(EntranceSubject.korean)) {
-    final koreanGrade =
-        state.statusOf(EntranceSubject.korean).result?.startStep.grade ??
-        grade ??
-        LearnerGradeChoice.none;
-    vocab.addAll(await _vocabUnits(koreanGrade, vocabLoader));
-    nonfiction.addAll([
-      for (final unit in NonfictionCatalog.missionUnits)
-        HorongMissionUnit(
-          levelId: unit.id,
-          titleKo: unit.displayTitle,
-          subject: EntranceSubject.korean,
-        ),
-    ]);
-  }
-
+  final hasGrade = grade != null && grade != LearnerGradeChoice.none;
+  final korean = hasGrade && diagnosed.contains(EntranceSubject.korean);
+  final vocab = <HorongMissionUnit>[
+    if (korean) const HorongMissionUnit(levelId: 'mission-koreanVocab', titleKo: '학년별 어휘', subject: EntranceSubject.korean),
+  ];
+  final nonfiction = <HorongMissionUnit>[
+    if (korean) const HorongMissionUnit(levelId: 'mission-koreanNonfiction', titleKo: '학년별 비문학', subject: EntranceSubject.korean),
+  ];
   return HorongMissionPools(
     math: math,
     vocab: vocab,
     nonfiction: nonfiction,
+    english: diagnosed.contains(EntranceSubject.english) && hasGrade
+        ? [const HorongMissionUnit(levelId: 'mission-englishVocab', titleKo: '영어 어휘', subject: EntranceSubject.english), if (grade!.isElementary) const HorongMissionUnit(levelId: 'mission-englishReading', titleKo: '학년별 영어 독해', subject: EntranceSubject.english)]
+        : const [],
     science: [
       for (final u in subjectMissionUnits(grade, EntranceSubject.science))
         u.descriptor,
@@ -70,61 +71,6 @@ Future<HorongMissionPools> loadHorongMissionPools({
         u.descriptor,
     ],
   );
-}
-
-Future<List<HorongMissionUnit>> _vocabUnits(
-  LearnerGradeChoice grade,
-  EntranceKoreanVocabLoader? vocabLoader,
-) async {
-  final range = entranceKoreanVocabRangeFor(grade);
-  if (range == EntranceKoreanVocabRange.annex12) {
-    return [
-      for (final level in AnnexGrade12Vocab.levels)
-        if (level.inQuestionPool)
-          HorongMissionUnit(
-            levelId: level.id,
-            titleKo: level.title,
-            subject: EntranceSubject.korean,
-          ),
-    ];
-  }
-  if (range == EntranceKoreanVocabRange.grade34) {
-    return [
-      for (final level in Grade34Vocab.levels)
-        if (level.inQuestionPool)
-          HorongMissionUnit(
-            levelId: level.id,
-            titleKo: level.title,
-            subject: EntranceSubject.korean,
-          ),
-    ];
-  }
-  final bands = entranceKoreanTrainingBandsFor(grade);
-  if (bands.isEmpty) return const [];
-  final loader =
-      vocabLoader ??
-      (bs) async {
-        final out = <KoreanVocabularyTrainingEntry>[];
-        for (final band in bs) {
-          out.addAll(await KoreanVocabularyTrainingRepository.forBand(band));
-        }
-        return out;
-      };
-  try {
-    final entries = KoreanVocabularyTrainingRepository.uniqueWords(
-      await loader(bands),
-    );
-    return [
-      for (final e in entries)
-        HorongMissionUnit(
-          levelId: e.id,
-          titleKo: e.word,
-          subject: EntranceSubject.korean,
-        ),
-    ];
-  } catch (_) {
-    return const [];
-  }
 }
 
 bool horongMissionIdIsKnown(String levelId, {HorongMissionPools? pools}) {

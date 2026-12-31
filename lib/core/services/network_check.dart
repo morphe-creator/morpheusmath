@@ -2,6 +2,7 @@ import 'dart:async';
 import 'dart:io' show InternetAddress, SocketException;
 
 import 'package:flutter/foundation.dart';
+import 'package:morpheusmath/core/services/family_access_policy.dart';
 import 'package:flutter/material.dart';
 import 'package:morpheusmath/core/widgets/cosmic_dialog_shell.dart';
 
@@ -17,6 +18,7 @@ abstract final class NetworkCheck {
   }) async {
     final override = debugOverride;
     if (override != null) return override();
+    if (!FamilyAccessPolicy.onlineAllowed) return false;
     if (kIsWeb) return true;
     try {
       final result = await InternetAddress.lookup(

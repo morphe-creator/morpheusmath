@@ -759,7 +759,7 @@
           "badge": "JLPT N4 · 청해",
           "listeningType": "발화 표현",
           "audioAsset": "assets/second_language/audio/jlpt/n4_listening_09.mp3",
-          "prompt": "【상황】 친구가 새로 산 가방을 보고 예쁘다며 칭찬했는데, 어디서 샀는지 물어보고 싶습니다. 가장 알맞은 말은?",
+          "prompt": "【상황】 친구가 새로 산 가방이 예뻐서, 어디서 샀는지 물어보고 싶습니다. 가장 알맞은 말은?",
           "subPrompt": "상황 안내 음성을 듣고 자연스러운 질문 표현을 고르세요.",
           "ttsText": "友達の新しいかばんがとてもすてきです。どこの店で買ったのか聞きたいです。何と言いますか。",
           "isListening": true,

@@ -324,8 +324,10 @@ class FriendRepository {
     String? preferredId,
   }) async {
     if (preferredId != null) {
-      final preferred =
-          await db.collection('friendships').doc(preferredId).get();
+      final preferred = await db
+          .collection('friendships')
+          .doc(preferredId)
+          .get();
       if (preferred.exists && preferred.data()?['status'] == 'accepted') {
         return preferredId;
       }
@@ -525,9 +527,7 @@ class FriendRepository {
       if (redStars < 1 || redStars > 9999) return '별은 1~9999개';
       final target = await _sync.fetchByInviteCodeOrEmail(inviteCode);
       if (target == null) {
-        return inviteCode.contains('@')
-            ? '이메일을 찾을 수 없습니다'
-            : '아이디코드를 찾을 수 없습니다';
+        return inviteCode.contains('@') ? '이메일을 찾을 수 없습니다' : '아이디코드를 찾을 수 없습니다';
       }
       if (target.uid == me.uid) return '자기 자신에게는 보낼 수 없습니다';
       final name = resolveDisplayName(_prefs, user: me);
@@ -657,9 +657,7 @@ class FriendRepository {
   }
 
   /// 읽은 진도 메일과 이미 받은 선물만 저장소에서 지운다.
-  Future<int> deleteReadInbox({
-    Set<String> locallyClaimed = const {},
-  }) async {
+  Future<int> deleteReadInbox({Set<String> locallyClaimed = const {}}) async {
     final me = _user;
     final db = _db;
     if (me == null || db == null) return 0;
@@ -730,32 +728,67 @@ class FriendRepository {
   }
 
   /// 계정 삭제: 나와 관련된 소셜·우편 문서 전부 제거.
-  Future<void> deleteMySocialData() async {
-    final me = _user;
-    final db = _db;
-    if (me == null || db == null) return;
+  FirebaseFirestore? get _deletionDb {
+    final override = _firestoreOverride;
+    if (override != null) return override;
+    if (!FirebaseBootstrap.isInitialized) return null;
+    try {
+      return FirebaseFirestore.instance;
+    } catch (_) {
+      return null;
+    }
+  }
+
+  User? get _deletionUser {
+    final override = _authOverride?.currentUser;
+    if (override != null) return override;
+    if (!FirebaseBootstrap.isInitialized) return null;
+    try {
+      return FirebaseAuth.instance.currentUser;
+    } catch (_) {
+      return null;
+    }
+  }
+
+  /// 계정 삭제: 나와 관련된 소셜·우편 문서 전부 제거.
+  /// 동의 게이트와 무관하게 현재 로그인 UID의 문서만 지운다.
+  /// 실행할 수 없으면 성공으로 넘기지 않는다.
+  Future<void> deleteMySocialData({String? expectedUid}) async {
+    final me = _deletionUser;
+    final db = _deletionDb;
+    if (me == null || db == null) {
+      throw StateError('친구·우편 데이터를 지울 수 없어 계정 삭제를 보류했습니다. 다시 시도해 주세요.');
+    }
+    final uid = expectedUid ?? me.uid;
+    if (_deletionUser?.uid != uid) {
+      throw StateError('계정이 바뀌어 계정 삭제를 보류했습니다. 다시 시도해 주세요.');
+    }
+
+    void ensureUid() {
+      if (_deletionUser?.uid != uid) {
+        throw StateError('Account changed during deletion');
+      }
+    }
 
     Future<void> deleteByQuery(Query<Map<String, dynamic>> query) async {
       while (true) {
-        final snap = await query.limit(200).get();
+        ensureUid();
+        final snap = await query
+            .limit(200)
+            .get(const GetOptions(source: Source.server));
+        ensureUid();
         if (snap.docs.isEmpty) break;
-        var batch = db.batch();
-        var n = 0;
-        for (final d in snap.docs) {
-          batch.delete(d.reference);
-          n++;
-          if (n >= 450) {
-            await batch.commit();
-            batch = db.batch();
-            n = 0;
-          }
+        final batch = db.batch();
+        for (final doc in snap.docs) {
+          batch.delete(doc.reference);
         }
-        if (n > 0) await batch.commit();
+        ensureUid();
+        await batch.commit();
+        ensureUid();
         if (snap.docs.length < 200) break;
       }
     }
 
-    final uid = me.uid;
     await deleteByQuery(
       db.collection('friendRequests').where('fromUid', isEqualTo: uid),
     );

@@ -17,6 +17,7 @@ import '../template/spec.dart';
 import '../template/template.dart';
 import 'high_sci_v2_frame.dart';
 import 'high_sci_v2_progress.dart';
+import 'package:morpheusmath/core/learning_nudge/mid_exit_support_dialog.dart';
 
 /// 노드를 마쳤을 때 (노드 위치, 첫 시도 정답 수, 문항 수)
 typedef HighSciV2NodeDone = void Function(int node, int correct, int total);
@@ -63,14 +64,29 @@ class _HighSciV2UnitFlowScreenState extends State<HighSciV2UnitFlowScreen> {
 
   void _open(int i) {
     if (i > _done || i >= _n) return;
-    Navigator.of(context).push(MaterialPageRoute<void>(
+    _openNode(i);
+  }
+
+  /// 노드를 열고, 끝내지 않고 중간에 나왔으면 간헐 규칙에 따라 아랫단원 추천 팝업을 띄운다.
+  Future<void> _openNode(int i) async {
+    final startedAt = DateTime.now();
+    var completed = false;
+    await Navigator.of(context).push(MaterialPageRoute<void>(
       builder: (routeCtx) => HighSciV2Frame(
         child: _nodeScreen(i, (correct, total) {
+          completed = true;
           Navigator.of(routeCtx).maybePop();
           _complete(i, correct, total);
         }),
       ),
     ));
+    if (completed || !mounted) return;
+    await maybeShowMidExitSupportDialog(
+      context,
+      completed: false,
+      stayed: DateTime.now().difference(startedAt),
+      recommendations: () => LowerContentMapper.forHighScience(widget.unit),
+    );
   }
 
   void _complete(int i, int correct, int total) {

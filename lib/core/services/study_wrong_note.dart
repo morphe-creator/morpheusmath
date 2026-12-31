@@ -3,6 +3,7 @@ import 'dart:math' as math;
 import 'dart:ui' as ui;
 
 import 'package:firebase_auth/firebase_auth.dart';
+import 'package:morpheusmath/core/services/family_access_policy.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -19,7 +20,7 @@ class StudyWrongNoteStore {
   static Future<StudyWrongNoteStore> open() async {
     String? uid;
     try {
-      uid = FirebaseAuth.instance.currentUser?.uid;
+      if (FamilyAccessPolicy.onlineAllowed) uid = FirebaseAuth.instance.currentUser?.uid;
     } catch (_) {
       // Firebase is optional in local guest mode and widget tests.
     }

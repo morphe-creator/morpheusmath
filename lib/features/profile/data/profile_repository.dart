@@ -5,6 +5,7 @@ import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:morpheusmath/core/constants/storage_keys.dart';
+import 'package:morpheusmath/core/services/family_access_policy.dart';
 import 'package:morpheusmath/core/services/settings_repository.dart';
 import 'package:morpheusmath/features/profile/domain/profile_catalog.dart';
 import 'package:path_provider/path_provider.dart';
@@ -49,7 +50,7 @@ class ProfileRepository {
 
   /// 기존 사용자 마이그레이션: 구글+닉네임 있으면 기본 아바타로 완료 처리.
   Future<void> migrateIfNeeded() async {
-    if (isSetupComplete) return;
+    if (isSetupComplete || !FamilyAccessPolicy.onlineAllowed) return;
 
     final googleId = _prefs.getString(StorageKeys.googleUserId);
     final hasGoogle = googleId != null && googleId.isNotEmpty;
@@ -94,6 +95,10 @@ class ProfileRepository {
           .firstWhere((u) => u != null, orElse: () => null)
           .timeout(authWait, onTimeout: () => null);
       if (user == null) return false;
+      if (FamilyAccessPolicy.isRestrictedAge &&
+          !FamilyAccessPolicy.onlineDataAllowedFor(user.uid)) {
+        return false;
+      }
 
       final localNick =
           _prefs.getString(StorageKeys.customDisplayName)?.trim() ?? '';
@@ -114,13 +119,17 @@ class ProfileRepository {
       } catch (e) {
         debugPrint('ProfileRepository.restoreFromCloudIfNeeded offline: $e');
       }
-      if (!serverRead && serverNick.isEmpty && localNick.isEmpty) {
-        serverNick = (user.displayName ?? '').trim();
-        if (serverNick.isEmpty) {
-          serverNick = (user.email ?? '').split('@').first.trim();
+      // 구글 이름·이메일 아이디는 닉네임으로 저장하지 않는다(나중에 공개 닉네임으로
+      // 올라갈 수 있음). 닉네임이 없어도 로그인 계정이 있으면 아래에서 계속 쓰게 한다.
+      if (serverNick.isEmpty && localNick.isEmpty) {
+        if (serverRead) return false;
+        if ((_prefs.getString(StorageKeys.googleUserId) ?? '').isEmpty) {
+          await _prefs.setString(StorageKeys.googleUserId, user.uid);
         }
+        await _applyLook(serverData, preferServer: false);
+        await markSetupComplete();
+        return true;
       }
-      if (serverNick.isEmpty && localNick.isEmpty) return false;
 
       if (localNick.isEmpty) {
         await _prefs.setString(StorageKeys.customDisplayName, serverNick);
@@ -236,6 +245,10 @@ class ProfileRepository {
     try {
       final user = (auth ?? FirebaseAuth.instance).currentUser;
       if (user == null) return false;
+      if (FamilyAccessPolicy.isRestrictedAge &&
+          !FamilyAccessPolicy.onlineDataAllowedFor(user.uid)) {
+        return false;
+      }
       final snap = await (firestore ?? FirebaseFirestore.instance)
           .collection('users')
           .doc(user.uid)

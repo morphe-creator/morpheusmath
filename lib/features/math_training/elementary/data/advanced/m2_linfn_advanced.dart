@@ -176,7 +176,7 @@ ElemAdvancedItem _lv3Hap(Random r) {
     final a = _nz(r, -4, 4), b = rnd(r, -6, 6), p = _nz(r, -3, 3), q = rnd(r, -6, 6);
     final icpt = q - a * p;
     final shown = t ? icpt : icpt + pick<int>(r, const [-2, -1, 1, 2]);
-    return (text: '일차함수 y = ${lin(a, b)}의 그래프와 평행하고 점 ${m1Eul(_pt(p, q))} 지나는 직선의 y절편은 ${mn(shown)}이다.', truth: t, why: '기울기 ${mn(a)}로 점을 지나면 y절편은 ${yo(mn(icpt))}');
+    return (text: '일차함수 y = ${lin(a, b)}의 그래프와 기울기가 같고 점 ${m1Eul(_pt(p, q))} 지나는 직선의 y절편은 ${mn(shown)}이다.', truth: t, why: '기울기 ${mn(a)}로 점을 지나면 y절편은 ${yo(mn(icpt))}');
   }
 
   return m1Hap('다음에 대하여', _uniq(r, [rel, rel, par]), '평행하면 기울기가 같고, 일치하면 y절편까지 같아요.');

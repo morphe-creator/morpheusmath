@@ -5,6 +5,7 @@ import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:morpheusmath/core/constants/star_economy.dart';
+import 'package:morpheusmath/core/services/display_name_helper.dart';
 import 'package:morpheusmath/core/firebase/firebase_bootstrap.dart';
 import 'package:morpheusmath/features/duel/data/duel_online_bands.dart';
 import 'package:morpheusmath/features/duel/data/duel_question_factory.dart';
@@ -125,7 +126,7 @@ class DuelRepository {
       );
     }
     final name = _myName();
-    final photo = me.photoURL;
+    final String? photo = null;
     final now = DateTime.now();
     final host = DuelMember(
       uid: me.uid,
@@ -195,7 +196,7 @@ class DuelRepository {
     final host = DuelMember(
       uid: me.uid,
       displayName: _myName(),
-      photoUrl: me.photoURL,
+      photoUrl: null,
       characterId: characterId,
       backgroundId: backgroundId,
       frameId: frameId,
@@ -432,7 +433,7 @@ class DuelRepository {
         final member = DuelMember(
           uid: me.uid,
           displayName: _myName(),
-          photoUrl: me.photoURL,
+          photoUrl: null,
           characterId: characterId,
           backgroundId: backgroundId,
           frameId: frameId,
@@ -515,7 +516,7 @@ class DuelRepository {
     final member = DuelMember(
       uid: target.uid,
       displayName: target.displayName,
-      photoUrl: target.photoUrl,
+      photoUrl: null,
       status: DuelMemberStatus.invited,
       invitedAt: now,
     );
@@ -600,7 +601,7 @@ class DuelRepository {
     final member = DuelMember(
       uid: uid,
       displayName: invite.targetName ?? '플레이어',
-      photoUrl: target?.photoUrl,
+      photoUrl: null,
       status: DuelMemberStatus.invited,
       invitedAt: now,
     );
@@ -666,7 +667,7 @@ class DuelRepository {
                   DuelMember(
                     uid: me.uid,
                     displayName: _myName(),
-                    photoUrl: me.photoURL,
+                    photoUrl: null,
                     characterId: characterId,
                     backgroundId: backgroundId,
                     frameId: frameId,
@@ -939,12 +940,8 @@ class DuelRepository {
   }
 
   String _myName() {
-    final u = _user;
-    final n = u?.displayName?.trim();
-    if (n != null && n.isNotEmpty) return n;
-    final e = u?.email?.trim();
-    if (e != null && e.isNotEmpty) return e;
-    return '학습자';
+    // 대결 상대에게 구글 이름·이메일이 보이지 않게 닉네임만 쓴다.
+    return resolveDisplayName(_sync.prefsForDisplayName);
   }
 
   Future<DuelRoom> _load(String roomId) async {

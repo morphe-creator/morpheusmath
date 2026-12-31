@@ -677,6 +677,7 @@ class _LoungeBlockGameScreenState extends ConsumerState<LoungeBlockGameScreen>
         cellRects: [for (final p in res.area) rectOf(p)],
         target: t == null ? boardRect.center : rectOf(t).center,
         sparkCenters: [for (final p in res.sparkCenters) rectOf(p).center],
+        chainArms: res.chainArms,
         dir: res.dir,
       );
     });

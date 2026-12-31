@@ -117,7 +117,7 @@ ElemAdvancedItem _lv2Compare(Random r) {
   final g2 = '풀이 2: ${jira('P($t, ${2 * p * s})')} PF = √{($t − $p)² + ${4 * p * p * s * s}} = √{${ans * ans}} = ${_ida('$ans')}';
   final b1 = '풀이 1: 준선이 x = ${jira('$p')} PF는 P에서 준선까지의 거리 $t − $p = ${_ida(numText(t - p))}';
   final b2 = '풀이 2: ${jira('P($t, ${p * s})')} PF = √{($t − $p)² + ${p * p * s * s}} = ${_ida(rad((t - p) * (t - p) + p * p * s * s))}';
-  return _compare('포물선 ${paraT(p)} 위의 점 P의 x좌표가 $t일 때, 점 P에서 초점 F까지의 거리를', variant, (g1, g2), (b1, b2),
+  return _compare('포물선 ${paraT(p)} 위의 점 P의 x좌표가 $t이고 y좌표가 양수일 때, 점 P에서 초점 F까지의 거리를', variant, (g1, g2), (b1, b2),
       _whys('$ans', '정의를 쓰면 근호 없이 한 줄로 끝나요.', '준선을 x = ${jro('$p')} 잘못 잡았어요. 준선은 x = ${jyo('−$p')}', 'P의 y좌표를 잘못 구했어요. y² = ${4 * p} × $t에서 y = ${jyo('${2 * p * s}')}'),
       '포물선 위의 점과 초점 사이의 거리가 나오면 준선까지의 거리(x + p)로 바꿔요. 좌표로 근호를 쓰는 것보다 빠르고 덜 틀려요.');
 }

@@ -18,6 +18,7 @@ import 'package:morpheusmath/features/math_training/elementary/domain/elem_figur
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_two_pass.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_figure_view.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_math_text.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_synthetic_board.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_text_scale.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_widgets.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/page_templates/elem_page_motion.dart' show ElemChatMessage;
@@ -106,6 +107,8 @@ class _ElemTwoPassViewState extends State<ElemTwoPassView>
         : widget.explainFirst
         ? '먼저 제가 이 문제를 한 단계씩 풀어 볼게요.'
         : '먼저 어떤 순서로 풀면 좋을지 같이 살펴봐요.';
+    // 예제가 있는 유형별 풀이 학습은 시작할 때 풀 문제 전체를 대화에서도 먼저 보여 준다(2026-12-30).
+    // 문제 전문은 왼쪽 맨 위 「문제」 칸에 늘 보이므로, 대화에서는 되풀이하지 않는다(2026-12-30).
     _msgs.add(_Msg(_MsgKind.horong, opening));
   }
 
@@ -353,6 +356,12 @@ class _ElemTwoPassViewState extends State<ElemTwoPassView>
         : chip;
   }
 
+  /// 칠판 줄 번호. 걸음이 6개를 넘으면 ⑦ 뒤로 이어 쓰고, 20개를 넘으면 숫자로 쓴다.
+  String _boardMark(int i) {
+    const marks = '①②③④⑤⑥⑦⑧⑨⑩⑪⑫⑬⑭⑮⑯⑰⑱⑲⑳';
+    return i < marks.length ? marks[i] : '${i + 1}.';
+  }
+
   Widget _left() {
     return EyPaperCard(
       key: const ValueKey('elem-twopass-board'),
@@ -365,6 +374,11 @@ class _ElemTwoPassViewState extends State<ElemTwoPassView>
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
               for (var i = 0; i < _board.length; i++)
+                // 조립제법 표는 가장 최근 것만 보여 준다(앞 단계 표는 그 안에 쌓여 있다).
+                if (!(_board[i].startsWith(kElemSyntheticBoardPrefix) &&
+                    _board
+                        .skip(i + 1)
+                        .any((b) => b.startsWith(kElemSyntheticBoardPrefix))))
                 Container(
                   key: ValueKey('elem-twopass-line-$i'),
                   margin: const EdgeInsets.only(bottom: 4),
@@ -379,8 +393,14 @@ class _ElemTwoPassViewState extends State<ElemTwoPassView>
                     borderRadius: BorderRadius.circular(8),
                     border: Border.all(color: EyChrome.keyBorder),
                   ),
-                  child: elemMathText(
-                    '${'①②③④⑤⑥'[i < 6 ? i : 5]} ${_board[i]}',
+                  child: _board[i].startsWith(kElemSyntheticBoardPrefix)
+                      ? ElemSyntheticBoardTable(
+                          spec: _board[i],
+                          mark: _boardMark(i),
+                          compact: compact,
+                        )
+                      : elemMathText(
+                    '${_boardMark(i)} ${_board[i]}',
                     style: TextStyle(
                       color: EyChrome.ink,
                       fontSize: compact ? 13 : 18,
@@ -435,8 +455,20 @@ class _ElemTwoPassViewState extends State<ElemTwoPassView>
               Row(children: [ElemPaneLabel(_stageLabel)]),
               const SizedBox(height: 6),
               ConstrainedBox(
-                constraints: BoxConstraints(maxHeight: compact ? 70 : 130),
-                child: SingleChildScrollView(child: statement),
+                constraints: BoxConstraints(maxHeight: compact ? 92 : 150),
+                child: SingleChildScrollView(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      const Align(
+                        alignment: Alignment.centerLeft,
+                        child: ElemPaneLabel('문제'),
+                      ),
+                      const SizedBox(height: 3),
+                      statement,
+                    ],
+                  ),
+                ),
               ),
               const SizedBox(height: 6),
               Expanded(

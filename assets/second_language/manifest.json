@@ -21,7 +21,9 @@
     "assets/second_language/jlpt_n4_mock.json",
     "assets/second_language/jlpt_n3_mock.json",
     "assets/second_language/jlpt_n2_mock.json",
-    "assets/second_language/jlpt_n1_mock.json"
+    "assets/second_language/jlpt_n1_mock.json",
+    "assets/second_language/jlpt_n2_areas.json",
+    "assets/second_language/jlpt_n1_areas.json"
   ],
   "vocabFiles": [
     "assets/second_language/vocab_intro.json",

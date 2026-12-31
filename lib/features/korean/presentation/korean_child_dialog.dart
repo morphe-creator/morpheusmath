@@ -17,7 +17,7 @@ class KoreanChildDialog extends StatelessWidget {
   static const background = Color(0xFFF4FBFF);
   static const titleColor = Color(0xFF12345B);
   static const bodyColor = Color(0xFF294966);
-  static const primary = Color(0xFF287BC1);
+  static const primary = Color(0xFF246FAE);
 
   @override
   Widget build(BuildContext context) {
@@ -78,18 +78,24 @@ class KoreanChildDialog extends StatelessWidget {
 
   static ButtonStyle textButtonStyle() => TextButton.styleFrom(
         foregroundColor: primary,
+        minimumSize: const Size(0, 48),
+        tapTargetSize: MaterialTapTargetSize.padded,
         textStyle: const TextStyle(fontWeight: FontWeight.w900),
       );
 
   static ButtonStyle outlinedButtonStyle() => OutlinedButton.styleFrom(
         foregroundColor: primary,
         side: const BorderSide(color: primary, width: 1.5),
+        minimumSize: const Size(0, 48),
+        tapTargetSize: MaterialTapTargetSize.padded,
         textStyle: const TextStyle(fontWeight: FontWeight.w900),
       );
 
   static ButtonStyle filledButtonStyle() => FilledButton.styleFrom(
         backgroundColor: primary,
         foregroundColor: Colors.white,
+        minimumSize: const Size(0, 48),
+        tapTargetSize: MaterialTapTargetSize.padded,
         textStyle: const TextStyle(fontWeight: FontWeight.w900),
       );
 }

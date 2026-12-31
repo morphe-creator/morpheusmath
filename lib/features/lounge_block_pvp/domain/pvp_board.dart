@@ -120,6 +120,8 @@ class LoungePvpBoard {
   final math.Random _skillRandom;
   final List<LoungeEquippedSkill> equippedSkills;
   double skillCharge = 0;
+  int lightningSeed = 1729;
+  int lightningCasts = 0;
   // Disabled when an opponent has an older app without PvP skill support.
   bool skillsEnabled = true;
   static const maxCharge =
@@ -437,7 +439,9 @@ class LoungePvpBoard {
       return null;
     // 빈 보드에 잘못 눌러 충전을 잃는 일은 방지한다.
     if (emptyCells == n * n) return null;
-    final engine = _skillEngine();
+    final engine = _skillEngine()
+      ..lightningSeed = lightningSeed
+      ..lightningCasts = lightningCasts;
     final res = engine.castSkill(
       skill.kind,
       level: skill.level,
@@ -449,6 +453,7 @@ class LoungePvpBoard {
     _board = engine.boardSnapshot;
     _lantern = engine.lanternSnapshot;
     skillCharge = engine.skillCharge;
+    lightningCasts = engine.lightningCasts;
     score += res.skillPoints + res.bonusPoints;
     blocksCleared += res.destroyed.length;
     // 색 변환으로 발생한 연쇄에는 대전 규칙을 적용하되 게이지는 재충전하지 않는다.
@@ -470,6 +475,7 @@ class LoungePvpBoard {
       converted: res.converted,
       convertColor: res.convertColor,
       sparkCenters: res.sparkCenters,
+      chainArms: res.chainArms,
       chain: chain,
       skillPoints: res.skillPoints,
       bonusPoints: res.bonusPoints,

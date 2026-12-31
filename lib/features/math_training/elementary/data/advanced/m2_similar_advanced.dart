@@ -152,8 +152,8 @@ ElemAdvancedItem _lv3Hap(Random r) {
     (t) {
       final a = rnd(r, 2, 9), b = rnd(r, 1, 9), e = rnd(r, 2, 12), v = simp(e * b, a);
       final shown = t ? v : simp(e * a, b);
-      if (!t && qeq(shown, v)) return (text: '△ABC에서 DE ∥ BC이고 AD = $a cm, DB = $b cm, AE = $e cm이면 EC = ${qs(qadd(v, qn(1)))} cm이다.', truth: false, why: 'EC = $e × $b ÷ $a = ${qs(v)} cm예요');
-      return (text: '△ABC에서 DE ∥ BC이고 AD = $a cm, DB = $b cm, AE = $e cm이면 EC = ${qs(shown)} cm이다.', truth: t, why: 'EC = $e × $b ÷ $a = ${qs(v)} cm예요');
+      if (!t && qeq(shown, v)) return (text: '△ABC의 변 AB, AC 위의 점 D, E에 대하여 DE ∥ BC이고 AD = $a cm, DB = $b cm, AE = $e cm이면 EC = ${qs(qadd(v, qn(1)))} cm이다.', truth: false, why: 'EC = $e × $b ÷ $a = ${qs(v)} cm예요');
+      return (text: '△ABC의 변 AB, AC 위의 점 D, E에 대하여 DE ∥ BC이고 AD = $a cm, DB = $b cm, AE = $e cm이면 EC = ${qs(shown)} cm이다.', truth: t, why: 'EC = $e × $b ÷ $a = ${qs(v)} cm예요');
     },
     (t) {
       final ok = ['△ABC의 무게중심 G에 대하여 △GAB의 넓이는 △ABC의 넓이의 {1/3}이다.', '△ABC의 무게중심 G와 중선 AD에 대하여 AG : GD = 2 : 1이다.'];

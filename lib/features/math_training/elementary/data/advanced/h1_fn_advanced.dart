@@ -10,6 +10,8 @@ library;
 
 import 'dart:math';
 
+import 'h1_fn_hard_addon.dart';
+
 import 'package:morpheusmath/features/math_training/elementary/data/advanced/h1_fn_guides.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/high1_fn_kit.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_advanced.dart';
@@ -135,10 +137,14 @@ ElemAdvancedItem _lv2Compare(Random r) {
   return _item(h1Fixed('함수 f(x) = ${lin(a, b)}에 대하여 (f⁻¹∘f⁻¹)(${numText(k)})의 값을 두 학생이 다음과 같이 구하였다.\n$s1\n$s2\n두 풀이에 대한 설명으로 옳은 것은?', answer, choices, why));
 }
 
-ElemAdvancedItem h1FnLv2(Random r, int i) => switch (i % 3) {
+ElemAdvancedItem h1FnLv2(Random r, int i) => switch (i % 7) {
       0 => _lv2Hap(r),
       1 => _lv2Piece(r),
-      _ => _lv2Compare(r),
+      2 => _lv2Compare(r),
+      3 => h1FnHardGenLv2(r, 0),
+      4 => h1FnHardGenLv2(r, 1),
+      5 => h1FnHardGenLv2(r, 2),
+      _ => h1FnHardGenLv2(r, 3),
     };
 
 // ───────────────────────── Lv 3 ─────────────────────────
@@ -286,10 +292,14 @@ ElemAdvancedItem _lv3Tan(Random r) {
   ));
 }
 
-ElemAdvancedItem h1FnLv3(Random r, int i) => switch (i % 3) {
+ElemAdvancedItem h1FnLv3(Random r, int i) => switch (i % 7) {
       0 => _lv3Hap(r),
       1 => _lv3Dec(r),
-      _ => _lv3Tan(r),
+      2 => _lv3Tan(r),
+      3 => h1FnHardGenLv3(r, 0),
+      4 => h1FnHardGenLv3(r, 1),
+      5 => h1FnHardGenLv3(r, 2),
+      _ => h1FnHardGenLv3(r, 3),
     };
 
 // ───────────────────────── Lv 4 ─────────────────────────
@@ -427,10 +437,12 @@ ElemAdvancedItem _lv4Count(Random r) {
 /// 1부터 n까지 집합 글.
 String _rangeText(int n) => setText([for (var i = 1; i <= n; i++) i]);
 
-ElemAdvancedItem h1FnLv4(Random r, int i) => switch (i % 3) {
+ElemAdvancedItem h1FnLv4(Random r, int i) => switch (i % 5) {
       0 => _lv4Hap(r),
       1 => _lv4Range(r),
-      _ => _lv4Count(r),
+      2 => _lv4Count(r),
+      3 => h1FnHardGenLv4(r, 0),
+      _ => h1FnHardGenLv4(r, 1),
     };
 
 final ElemAdvancedLadder h1FnLadder = ElemAdvancedLadder(
@@ -441,7 +453,7 @@ final ElemAdvancedLadder h1FnLadder = ElemAdvancedLadder(
       level: ElemAdvancedLevel.applied,
       title: '합성 · 역함수 ㄱ·ㄴ·ㄷ · 이어 붙인 일대일대응 · 풀이 비교',
       summary: '두 일차함수의 합성 · 역함수를 ㄱ·ㄴ·ㄷ으로 판단하고, 구간별 함수가 일대일대응이 될 조건을 찾고, (f⁻¹∘f⁻¹)(k)의 두 풀이를 비교해요.',
-      typeTitles: const ['ㄱ·ㄴ·ㄷ 합성 · 역함수', '구간별 함수의 일대일대응', '풀이 1 vs 풀이 2 역함수 값'],
+      typeTitles: const ['ㄱ·ㄴ·ㄷ 합성 · 역함수', '구간별 함수의 일대일대응', '풀이 1 vs 풀이 2 역함수 값', '반복 합성의 순환과 부등식', '함수와 역함수 사이 넓이', '유리함수 정수점 개수의 역조건', '무리함수 합성의 정의역과 치역'],
       seconds: 80,
       gen: h1FnLv2,
       guideSource: h1FnGuideLv2,
@@ -450,7 +462,7 @@ final ElemAdvancedLadder h1FnLadder = ElemAdvancedLadder(
       level: ElemAdvancedLevel.deep,
       title: '유리함수의 성질 · 감소함수의 교점 · 접하는 직선',
       summary: '유리함수의 성질을 ㄱ·ㄴ·ㄷ으로 가리고, 감소함수와 그 역함수의 y = x 밖 교점을 찾고, 유리함수에 접하는 직선을 판별식으로 구해요.',
-      typeTitles: const ['ㄱ·ㄴ·ㄷ 유리함수', '감소함수와 역함수의 교점', '접하는 직선과 판별식'],
+      typeTitles: const ['ㄱ·ㄴ·ㄷ 유리함수', '감소함수와 역함수의 교점', '접하는 직선과 판별식', '절댓값 합성 방정식의 근의 개수', '구간별 함수의 역함수 존재', '유리함수와 절댓값 그래프의 교점', '무리함수와 직선의 두 교점'],
       seconds: 100,
       gen: h1FnLv3,
       guideSource: h1FnGuideLv3,
@@ -459,7 +471,7 @@ final ElemAdvancedLadder h1FnLadder = ElemAdvancedLadder(
       level: ElemAdvancedLevel.top,
       title: '무리함수와 역함수 ㄱ·ㄴ·ㄷ · 도는 직선의 범위 · 함수의 개수',
       summary: '무리함수와 역함수의 성질을 판단하고, 정점을 지나는 직선이 두 점에서 만나는 범위를 그래프로 구하고, 합성 조건을 만족하는 함수를 세요.',
-      typeTitles: const ['ㄱ·ㄴ·ㄷ 무리함수 · 역함수', '두 점에서 만나는 기울기 범위', '조건을 만족하는 함수의 개수'],
+      typeTitles: const ['ㄱ·ㄴ·ㄷ 무리함수 · 역함수', '두 점에서 만나는 기울기 범위', '조건을 만족하는 함수의 개수', '절댓값 이차함수의 일대일대응', '구간별 합성 방정식의 실근'],
       seconds: 120,
       gen: h1FnLv4,
       guideSource: h1FnGuideLv4,

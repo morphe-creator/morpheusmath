@@ -24,7 +24,6 @@ import 'package:morpheusmath/features/horong_mission/domain/daily_subject_missio
 import 'package:morpheusmath/features/horong_mission/presentation/daily_subject_mission_screen.dart';
 import 'package:morpheusmath/features/horong_orb/data/horong_orb_wallet.dart';
 import 'package:morpheusmath/features/math_diagnostic/data/learner_grade_repository.dart';
-import 'package:morpheusmath/features/math_training/data/math_wrong_repository.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/elem_homework.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/elem_progress_store.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_grade_label.dart';
@@ -169,10 +168,7 @@ class _MidDailyMissionPanelState extends ConsumerState<MidDailyMissionPanel> {
         store.placement(MidStudySubject.math) ??
         midGradeStartPlacement(ref.read(learnerGradeRepositoryProvider).load());
     _next = findMidNextStudy(placement: placement, passed: progress.passed);
-    final legacy = _safe(() {
-      final n = MathWrongRepository(prefs).loadAll().length;
-      return n >= MathWrongRepository.minToStart ? n : 0;
-    });
+    const legacy = 0;
     final nonfic = _safe(() => NonfictionWrongRepository(prefs).load().length);
     final wallet = ref.read(horongOrbControllerProvider);
     final state = MidDailyMissionState(
@@ -349,6 +345,7 @@ class _MidDailyMissionPanelState extends ConsumerState<MidDailyMissionPanel> {
 
   String _subjectLine(MidStudySubject s) {
     if (s != MidStudySubject.math) {
+      if (supportsLanguageMission(s.entranceSubject)) return '학습 영역 선택 · 5문제';
       final grade = ref.read(learnerGradeRepositoryProvider).load();
       final all = subjectMissionUnits(grade, s.entranceSubject);
       final done = _store.subjectUnitsDoneOn(_now);
@@ -521,7 +518,7 @@ class _MidDailyMissionPanelState extends ConsumerState<MidDailyMissionPanel> {
         final index =
             at?.tree.stages.indexWhere((s) => s.id == entry!.stageId) ?? -1;
         if (at == null || index < 0) {
-          if (entry != null) await store.clearWrongStage(entry.stageId);
+          // Keep historical entries; they are not eligible for this route.
           return;
         }
         MidMissionRecorder.activeReviewStageId = entry!.stageId;
@@ -536,10 +533,8 @@ class _MidDailyMissionPanelState extends ConsumerState<MidDailyMissionPanel> {
           MidMissionRecorder.activeReviewStageId = null;
         }
       case MidReviewSource.mathPool:
-        await GoRouter.of(
-          context,
-        ).push('${AppRoutes.mathQuiz}?mode=wrong&count=10');
-        await store.markReviewDone(_now);
+        // Historical notes stay stored; the mission never opens the old pool.
+        return;
       case MidReviewSource.nonfiction:
         await GoRouter.of(context).push(AppRoutes.nonfictionWrongNote);
         await store.markReviewDone(_now);

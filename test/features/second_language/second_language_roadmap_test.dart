@@ -121,15 +121,25 @@ void main() {
     final prefs = await _openRoadmap(tester, {
       StorageKeys.googleUserEmail: AdminConfig.googleEmail,
     });
+    // 개발자 계정은 「잠금해제」 칩을 누르지 않아도 처음부터 모든 단원이 열려 있다.
+    expect(tester.widget<FilterChip>(find.byKey(_bypassKey)).selected, isTrue);
     await tester.tap(find.text('둘째 연습').first);
     await tester.pumpAndSettle();
+    expect(find.textContaining('잠김 · 앞 단원'), findsNothing);
+
+    // 칩을 끄면 학생에게 보이는 순차 잠금을 그대로 미리 볼 수 있다.
+    await tester.tap(find.byKey(_bypassKey));
+    await tester.pumpAndSettle();
     expect(find.textContaining('잠김 · 앞 단원'), findsOneWidget);
+
+    // 다시 켜면 잠금이 풀리고, 그동안 기존 진도는 바뀌지 않는다.
     await tester.tap(find.byKey(_bypassKey));
     await tester.pumpAndSettle();
     expect(find.textContaining('잠김 · 앞 단원'), findsNothing);
     expect(prefs.getInt(_firstBoss), isNull);
-    await tester.tap(find.byKey(_bypassKey));
-    await tester.pumpAndSettle();
-    expect(find.textContaining('잠김 · 앞 단원'), findsOneWidget);
+    expect(
+      prefs.getKeys().where((k) => k.startsWith('classroom_result_v1:')),
+      isEmpty,
+    );
   });
 }

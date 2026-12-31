@@ -1,6 +1,8 @@
 import 'dart:async';
 
 import 'package:flutter/material.dart';
+import 'package:morpheusmath/core/learning_pass/learning_pass_sheet.dart';
+import 'package:morpheusmath/features/learning_pass/new_classroom_learning_pass.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -86,6 +88,24 @@ class _AnnexLevelPlayScreenState extends ConsumerState<AnnexLevelPlayScreen> {
     _step = _isBoss ? 3 : widget.initialStep.clamp(0, 4);
     _loadPrefs();
     WidgetsBinding.instance.addPostFrameCallback((_) => _speakCurrent());
+    if (widget.path == AnnexPathKind.hangul &&
+        widget.level > kElementaryFreeUnits) {
+      WidgetsBinding.instance.addPostFrameCallback((_) => _gateHangulPass());
+    }
+  }
+
+
+  /// 한글 길 Lv.3부터: 그 레벨 이용권이나 전단원 이용권이 있어야 한다.
+  /// 숫자 길(유아 수학)은 무료라 확인하지 않는다.
+  Future<void> _gateHangulPass() async {
+    if (!mounted) return;
+    final ok = await ensureLearningPassUnit(
+      context,
+      subject: annexHangulPass,
+      unitId: annexHangulLevelUnit(widget.level),
+    );
+    if (!mounted || ok) return;
+    Navigator.of(context).maybePop();
   }
 
   @override

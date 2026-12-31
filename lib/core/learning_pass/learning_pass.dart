@@ -108,6 +108,8 @@ class LearningPassSubject {
     this.legacyFullPassStorageKey,
     this.universal = false,
     this.supportsWorksheet = false,
+    this.unitPriceOverride,
+    this.excludeFreeUnitsFromFullPrice = false,
   });
 
   /// 저장 id에 쓰는 과목 키. 예: `high_soc_v2.tongsa`, `elem_sci_g3`.
@@ -138,20 +140,25 @@ class LearningPassSubject {
 
   /// 공용 문제 생성과 학습지 내보내기가 실제 연결된 과목.
   final bool supportsWorksheet;
+  final int? unitPriceOverride;
+  final bool excludeFreeUnitsFromFullPrice;
 
   StarKind get starKind =>
       universal ? LearningPassPricing.universalStarKind : LearningPassPricing.starKind;
 
   int get unitCount => unitIds.length;
-  int get unitPrice =>
-      universal ? tier.unitUniversalCost : LearningPassPricing.unitPrice(tier);
+  int get unitPrice => unitPriceOverride ??
+      (universal ? tier.unitUniversalCost : LearningPassPricing.unitPrice(tier));
+  int get pricedUnitCount => excludeFreeUnitsFromFullPrice
+      ? math.max(0, unitCount - freeUnitCount)
+      : unitCount;
   int get fullPassListPrice => LearningPassPricing.fullPassListPrice(
-    unitCount: unitCount,
+    unitCount: pricedUnitCount,
     unitPrice: unitPrice,
   );
 
   /// 전단원 정가에서 할인된 금액(1단원 값).
-  int get fullPassDiscount => unitCount * unitPrice - fullPassListPrice;
+  int get fullPassDiscount => pricedUnitCount * unitPrice - fullPassListPrice;
 
   int indexOfUnit(String unitId) => unitIds.indexOf(unitId);
 
@@ -236,17 +243,17 @@ class LearningPassStore {
   /// 이 과목에서 따로 산 단원 수(맛보기 단원은 사지 않으므로 빠진다).
   int ownedUnitCount(LearningPassSubject s) => <String>{
     for (final u in s.unitIds)
-      if (boughtUnit(s, u)) u,
+      if (boughtUnit(s, u) && (!s.excludeFreeUnitsFromFullPrice || !s.isFreeUnit(u))) u,
   }.length;
 
   int fullPassPrice(LearningPassSubject s) => LearningPassPricing.fullPassPrice(
-    unitCount: s.unitCount,
+    unitCount: s.pricedUnitCount,
     unitPrice: s.unitPrice,
     ownedUnitCount: ownedUnitCount(s),
   );
 
   int ownedCredit(LearningPassSubject s) => LearningPassPricing.ownedCredit(
-    unitCount: s.unitCount,
+    unitCount: s.pricedUnitCount,
     unitPrice: s.unitPrice,
     ownedUnitCount: ownedUnitCount(s),
   );

@@ -1,4 +1,6 @@
 import 'package:flutter/foundation.dart';
+import 'package:morpheusmath/core/constants/admin_config.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -17,7 +19,12 @@ class GoogleSignInProbeSheet extends ConsumerStatefulWidget {
 
   final GoogleSignInResult? initialResult;
 
-  static Future<void> show(BuildContext context, {GoogleSignInResult? result}) {
+  static Future<void> show(BuildContext context, {GoogleSignInResult? result}) async {
+    if (!kDebugMode) {
+      final prefs = await SharedPreferences.getInstance();
+      if (!AdminConfig.isAdminFromPrefs(prefs)) return;
+    }
+    if (!context.mounted) return;
     return showModalBottomSheet<void>(
       context: context,
       isScrollControlled: true,

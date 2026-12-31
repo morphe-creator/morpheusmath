@@ -10,7 +10,7 @@ import 'package:morpheusmath/features/main/presentation/main_hub_screen.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/hub_tap_object.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/lobby_star_claim.dart';
 
-/// Front-view dorm hallway hub — two doors, plaques, first-visit name prompt.
+/// Front-view dorm hallway hub — name is requested only on explicit My room entry.
 class DormHubScreen extends ConsumerStatefulWidget {
   const DormHubScreen({super.key});
 
@@ -22,21 +22,6 @@ class DormHubScreen extends ConsumerStatefulWidget {
 }
 
 class _DormHubScreenState extends ConsumerState<DormHubScreen> {
-  var _namePromptShown = false;
-
-  @override
-  void initState() {
-    super.initState();
-    WidgetsBinding.instance.addPostFrameCallback((_) => _maybeAskName());
-  }
-
-  Future<void> _maybeAskName() async {
-    if (!mounted || _namePromptShown) return;
-    if (ref.read(dormRepositoryProvider).hasOwnerName) return;
-    _namePromptShown = true;
-    await _showNameDialog(firstTime: true);
-  }
-
   Future<void> _showNameDialog({required bool firstTime}) async {
     final saved = ref.read(dormRepositoryProvider).ownerName ?? '';
     await showDialog<void>(

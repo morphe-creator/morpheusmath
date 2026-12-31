@@ -28,7 +28,8 @@ void main() {
     );
     expect(ok, isTrue);
     expect(repo.isSetupComplete, isTrue);
-    expect(prefs.getString(StorageKeys.customDisplayName), '모르페우스');
+    // 구글 이름은 공개 닉네임으로 저장하지 않는다(닉네임이 없으면 '학습자'로 보인다).
+    expect(prefs.getString(StorageKeys.customDisplayName), isNull);
     expect(prefs.getString(StorageKeys.googleUserId), 'u9');
   });
 

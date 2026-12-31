@@ -1,5 +1,5 @@
 /// 대전 화면(16:9 가로). 왼쪽: 내 함정 예고 바 + 큰 내 보드 + 손패 트레이,
-/// 가운데: 남은 시간·점수·스킬 자리, 오른쪽: 상대 보드·예고·콤보 요약과 함정 기록.
+/// 가운데: 남은 시간·점수·스킬 자리, 오른쪽: 상대 보드·예고·점수·콤보·스킬 단계.
 library;
 
 import 'dart:async';
@@ -14,6 +14,8 @@ import 'package:morpheusmath/features/lounge_block_game/domain/lounge_block_engi
 import 'package:morpheusmath/features/lounge_block_game/domain/lounge_block_skills.dart';
 import 'package:morpheusmath/features/lounge_block_game/presentation/lounge_block_effects.dart';
 import 'package:morpheusmath/features/lounge_block_game/presentation/lounge_block_sound.dart';
+import 'package:morpheusmath/core/services/settings_repository.dart';
+import 'package:morpheusmath/features/lounge_block_game/presentation/lounge_block_bgm_scope.dart';
 import 'package:morpheusmath/features/lounge_block_pvp/data/pvp_horong_progress.dart';
 import 'package:morpheusmath/features/lounge_block_pvp/data/pvp_friend_invite.dart';
 import 'package:morpheusmath/features/lounge_block_pvp/domain/pvp_ai_levels.dart';
@@ -24,6 +26,7 @@ import 'package:morpheusmath/features/lounge_block_pvp/domain/pvp_rules.dart';
 import 'package:morpheusmath/features/lounge_block_pvp/presentation/pvp_board_fx.dart';
 import 'package:morpheusmath/features/lounge_block_pvp/presentation/pvp_launch.dart';
 import 'package:morpheusmath/features/lounge_block_pvp/presentation/pvp_result_screen.dart';
+import 'package:morpheusmath/features/lounge_block_pvp/presentation/pvp_skill_visuals.dart';
 import 'package:morpheusmath/features/lounge_block_pvp/presentation/pvp_widgets.dart';
 
 /// 화면 크기에 맞춘 대전 화면 배치 값(테스트에서도 쓴다).
@@ -38,7 +41,7 @@ class PvpBattleLayout {
     this.rightW,
   );
 
-  factory PvpBattleLayout.of(double w, double h) {
+  factory PvpBattleLayout.of(double w, double h, {bool skills = false}) {
     const gap = PvpBattleLayout.gap;
     final queueH = (h * 0.05).clamp(22.0, 34.0);
     final centerW = (w * 0.14).clamp(118.0, 190.0);
@@ -49,14 +52,24 @@ class PvpBattleLayout {
     while (right(board) < 150 && board > 120) {
       board -= 4;
     }
+    // 스킬전은 내 보드 크기는 그대로 두고 오른쪽의 남는 폭 일부를 가운데에 준다.
+    final extra = skills
+        ? math.max(
+            0.0,
+            math.min(
+              (w * 0.18).clamp(150.0, 235.0) - centerW,
+              right(board) - 170.0,
+            ),
+          )
+        : 0.0;
     return PvpBattleLayout._(
       w,
       h,
       queueH,
       board,
       tray(board),
-      centerW,
-      right(board),
+      centerW + extra,
+      right(board) - extra,
     );
   }
 
@@ -343,6 +356,7 @@ class _LoungePvpBattleScreenState extends ConsumerState<LoungePvpBattleScreen> {
             ? rect.center
             : rectOf(result.target!).center,
         sparkCenters: result.sparkCenters.map((p) => rectOf(p).center).toList(),
+        chainArms: result.chainArms,
         dir: result.dir,
       ),
       onImpact: () {
@@ -455,13 +469,24 @@ class _LoungePvpBattleScreenState extends ConsumerState<LoungePvpBattleScreen> {
           padding: const EdgeInsets.all(8),
           child: LayoutBuilder(
             builder: (context, box) {
-              final l = PvpBattleLayout.of(box.maxWidth, box.maxHeight);
+              final l = PvpBattleLayout.of(
+                box.maxWidth,
+                box.maxHeight,
+                skills: c.settings.rule == PvpBattleRule.skills,
+              );
               return Stack(
                 children: [
                   Row(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      _myArea(l),
+                      if (c.settings.rule == PvpBattleRule.skills)
+                        SizedBox(
+                          width: l.rightW,
+                          height: l.height,
+                          child: _rival(l),
+                        )
+                      else
+                        _myArea(l),
                       const SizedBox(width: PvpBattleLayout.gap),
                       SizedBox(
                         width: l.centerW,
@@ -469,11 +494,14 @@ class _LoungePvpBattleScreenState extends ConsumerState<LoungePvpBattleScreen> {
                         child: _center(l),
                       ),
                       const SizedBox(width: PvpBattleLayout.gap),
-                      SizedBox(
-                        width: l.rightW,
-                        height: l.height,
-                        child: _rival(l),
-                      ),
+                      if (c.settings.rule == PvpBattleRule.skills)
+                        _myArea(l)
+                      else
+                        SizedBox(
+                          width: l.rightW,
+                          height: l.height,
+                          child: _rival(l),
+                        ),
                     ],
                   ),
                   if (_countdownMs > 0) _countdownOverlay(),
@@ -486,7 +514,7 @@ class _LoungePvpBattleScreenState extends ConsumerState<LoungePvpBattleScreen> {
     );
   }
 
-  // ---------- 왼쪽: 내 보드 ----------
+  // ---------- 내 보드: 스킬전은 오른쪽, 콤보전은 왼쪽 ----------
 
   Widget _myArea(PvpBattleLayout l) {
     final b = c.board;
@@ -510,7 +538,10 @@ class _LoungePvpBattleScreenState extends ConsumerState<LoungePvpBattleScreen> {
                   tiles: b.pendingTiles,
                   total: b.pendingTraps,
                   height: l.queueH,
-                  label: '받을 함정',
+                  label:
+                      freshIncoming && c.settings.rule == PvpBattleRule.skills
+                      ? '→ 받을 함정'
+                      : '받을 함정',
                   highlight: freshIncoming,
                 ),
                 const SizedBox(height: 6),
@@ -548,11 +579,35 @@ class _LoungePvpBattleScreenState extends ConsumerState<LoungePvpBattleScreen> {
         }
       }
     }
-    return LoungeShake(
-      token: _shakeToken,
-      intensity: _shakeIntensity,
-      delay: _shakeDelay,
-      child: _myBoardTarget(l, b, ghost, ghostOk),
+    // 스킬 연출은 흔들림(LoungeShake) 바깥에 둔다. 안에 두면 흔들림이 시작·종료될 때
+    // 감싸는 위젯이 바뀌면서 연출이 처음부터 다시 재생되고, 맞는 순간 다시 흔들려
+    // 연출이 끝없이 반복되며 조작이 잠긴다(개인 모드처럼 연출을 흔들림 밖에 둔다).
+    return Stack(
+      children: [
+        LoungeShake(
+          token: _shakeToken,
+          intensity: _shakeIntensity,
+          delay: _shakeDelay,
+          child: _myBoardTarget(l, b, ghost, ghostOk),
+        ),
+        if (_skillPlayback != null)
+          Positioned.fill(
+            child: IgnorePointer(child: _skillFx(l, _skillPlayback!)),
+          ),
+        if (_skillPlayback != null && _skillPlayback!.kind != LoungeSkillKind.yellow)
+          Positioned.fill(
+            key: ValueKey('pvp-skill-burst-${c.skillCastCount}'),
+            child: PvpSkillActivationBurst(
+              kind: _skillPlayback!.kind,
+              center: _skillPlayback!.target == null
+                  ? Offset(l.boardSide / 2, l.boardSide / 2)
+                  : Offset(
+                      (_skillPlayback!.target!.x + 0.5) * l.cell,
+                      (_skillPlayback!.target!.y + 0.5) * l.cell,
+                    ),
+            ),
+          ),
+      ],
     );
   }
 
@@ -647,10 +702,6 @@ class _LoungePvpBattleScreenState extends ConsumerState<LoungePvpBattleScreen> {
                     ),
                   ),
                 ),
-            if (_skillPlayback != null)
-              Positioned.fill(
-                child: IgnorePointer(child: _skillFx(l, _skillPlayback!)),
-              ),
             if (b.ko)
               Positioned.fill(
                 child: Container(
@@ -767,8 +818,52 @@ class _LoungePvpBattleScreenState extends ConsumerState<LoungePvpBattleScreen> {
     final op = c.opponentScore;
     final ratio = (my + op) == 0 ? 0.5 : my / (my + op);
     // 가운데 열은 200px 폭 설계 캔버스를 열 높이 비율에 맞춰 만들고 통째로 맞춘다(여백 없이 꽉 채움).
-    const w = 200.0;
-    final designH = math.max(470.0, w * l.height / l.centerW);
+    var w = 200.0;
+    var designH = math.max(470.0, w * l.height / l.centerW);
+    if (s.rule == PvpBattleRule.skills) {
+      // 작은 가로 화면이나 큰 글자에서도 가운데 열이 넘치지 않도록
+      // 설계 캔버스 비율을 유지한 채 필요한 세로 공간을 확보한다.
+      final scale = MediaQuery.textScalerOf(context).scale(12) / 12;
+      final minH = 580.0 + math.max(0.0, scale - 1.0) * 350.0;
+      if (designH < minH) {
+        designH = minH;
+        w = designH * l.centerW / l.height;
+      }
+    }
+    final timerContent = Column(
+      mainAxisAlignment: MainAxisAlignment.center,
+      children: [
+        const PvpFitText(
+          '남은 시간',
+          alignment: Alignment.center,
+          style: TextStyle(
+            color: PvpPalette.soft,
+            fontSize: 12,
+            fontWeight: FontWeight.w700,
+          ),
+        ),
+        PvpFitText(
+          pvpClock(c.remaining),
+          key: const ValueKey('pvp-timer'),
+          alignment: Alignment.center,
+          style: TextStyle(
+            color: low ? PvpPalette.warn : PvpPalette.ink,
+            fontSize: 58,
+            height: 1.0,
+            fontWeight: FontWeight.w900,
+            fontFeatures: const [FontFeature.tabularFigures()],
+          ),
+        ),
+        PvpFitText(
+          '${s.timeLimit.label} 경기',
+          alignment: Alignment.center,
+          style: const TextStyle(
+            color: PvpPalette.soft,
+            fontSize: 11,
+          ),
+        ),
+      ],
+    );
     final content = SizedBox(
       width: w,
       height: designH,
@@ -776,44 +871,16 @@ class _LoungePvpBattleScreenState extends ConsumerState<LoungePvpBattleScreen> {
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           Expanded(
-            flex: 3,
+            flex: s.rule == PvpBattleRule.skills ? 5 : 3,
             child: PvpPanel(
               padding: const EdgeInsets.symmetric(vertical: 6, horizontal: 8),
               border: low ? PvpPalette.warn : null,
-              child: Column(
-                mainAxisAlignment: MainAxisAlignment.center,
-                children: [
-                  const PvpFitText(
-                    '남은 시간',
-                    alignment: Alignment.center,
-                    style: TextStyle(
-                      color: PvpPalette.soft,
-                      fontSize: 12,
-                      fontWeight: FontWeight.w700,
-                    ),
-                  ),
-                  PvpFitText(
-                    pvpClock(c.remaining),
-                    key: const ValueKey('pvp-timer'),
-                    alignment: Alignment.center,
-                    style: TextStyle(
-                      color: low ? PvpPalette.warn : PvpPalette.ink,
-                      fontSize: 58,
-                      height: 1.0,
-                      fontWeight: FontWeight.w900,
-                      fontFeatures: const [FontFeature.tabularFigures()],
-                    ),
-                  ),
-                  PvpFitText(
-                    '${s.timeLimit.label} 경기',
-                    alignment: Alignment.center,
-                    style: const TextStyle(
-                      color: PvpPalette.soft,
-                      fontSize: 11,
-                    ),
-                  ),
-                ],
-              ),
+              child: s.rule == PvpBattleRule.skills
+                  ? FittedBox(
+                      fit: BoxFit.scaleDown,
+                      child: SizedBox(width: w - 18, child: timerContent),
+                    )
+                  : timerContent,
             ),
           ),
           const SizedBox(height: 6),
@@ -868,14 +935,29 @@ class _LoungePvpBattleScreenState extends ConsumerState<LoungePvpBattleScreen> {
                     height: 8,
                     child: Row(
                       children: [
+                        if (s.rule == PvpBattleRule.skills)
+                          Expanded(
+                            flex: math.max(1, ((1 - ratio) * 1000).round()),
+                            child: Container(
+                              key: const ValueKey('pvp-score-meter-rival'),
+                              color: PvpPalette.rival,
+                            ),
+                          ),
                         Expanded(
                           flex: math.max(1, (ratio * 1000).round()),
-                          child: Container(color: PvpPalette.me),
+                          child: Container(
+                            key: const ValueKey('pvp-score-meter-me'),
+                            color: PvpPalette.me,
+                          ),
                         ),
-                        Expanded(
-                          flex: math.max(1, ((1 - ratio) * 1000).round()),
-                          child: Container(color: PvpPalette.rival),
-                        ),
+                        if (s.rule != PvpBattleRule.skills)
+                          Expanded(
+                            flex: math.max(1, ((1 - ratio) * 1000).round()),
+                            child: Container(
+                              key: const ValueKey('pvp-score-meter-rival'),
+                              color: PvpPalette.rival,
+                            ),
+                          ),
                       ],
                     ),
                   ),
@@ -884,7 +966,10 @@ class _LoungePvpBattleScreenState extends ConsumerState<LoungePvpBattleScreen> {
             ),
           ),
           const SizedBox(height: 6),
-          Expanded(flex: 4, child: _skillPanel()),
+          Expanded(
+            flex: s.rule == PvpBattleRule.skills ? 12 : 4,
+            child: _skillPanel(),
+          ),
           const SizedBox(height: 6),
           Row(
             children: [
@@ -914,20 +999,33 @@ class _LoungePvpBattleScreenState extends ConsumerState<LoungePvpBattleScreen> {
                   ),
                 ),
               ),
-              const PvpSoundToggles(size: 18),
+              const SizedBox(width: 4),
+              const _PvpBattleSettingsButton(),
             ],
           ),
-          TextButton(
+          const SizedBox(height: 4),
+          FilledButton(
             key: const ValueKey('pvp-forfeit'),
             onPressed: c.finished ? null : () => c.forfeit(),
-            style: TextButton.styleFrom(
-              foregroundColor: PvpPalette.soft,
+            style: FilledButton.styleFrom(
+              backgroundColor: const Color(0xFFD32F2F),
+              foregroundColor: Colors.white,
+              disabledBackgroundColor: const Color(0x66D32F2F),
+              disabledForegroundColor: Colors.white70,
+              padding: const EdgeInsets.symmetric(vertical: 6, horizontal: 4),
               visualDensity: VisualDensity.compact,
+              shape: RoundedRectangleBorder(
+                borderRadius: BorderRadius.circular(8),
+              ),
             ),
             child: const PvpFitText(
               '그만하기(기권)',
               alignment: Alignment.center,
-              style: TextStyle(fontSize: 12),
+              style: TextStyle(
+                fontSize: 13,
+                fontWeight: FontWeight.w900,
+                color: Colors.white,
+              ),
             ),
           ),
         ],
@@ -1021,30 +1119,39 @@ class _LoungePvpBattleScreenState extends ConsumerState<LoungePvpBattleScreen> {
               ? '방향 선택'
               : _skillTarget == null
               ? '내 보드 칸 선택'
+              : selected.kind == LoungeSkillKind.yellow
+              ? '한 번 더 눌러 발동 (충격파 무작위)'
               : '한 번 더 눌러 발동')
         : b.skillStage == 0
         ? '블록을 깨서 충전'
         : '${b.skillStage}단계 발동 가능';
+    Widget slot(int i) =>
+        _skillSlot(i, i < equipped.length ? equipped[i] : null);
+    // 2행 2열: 왼쪽 위 원형 게이지, 나머지 세 칸에 스킬 슬롯 3개.
+    Widget row(Widget left, Widget right) => Expanded(
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Expanded(child: left),
+          const SizedBox(width: 6),
+          Expanded(child: right),
+        ],
+      ),
+    );
     return PvpPanel(
       key: const ValueKey('pvp-skill-panel'),
-      padding: const EdgeInsets.all(8),
+      padding: const EdgeInsets.all(6),
       child: Column(
-        mainAxisAlignment: MainAxisAlignment.center,
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           PvpFitText(
-            '스킬 게이지',
-            alignment: Alignment.center,
-            style: const TextStyle(
-              color: PvpPalette.ink,
-              fontWeight: FontWeight.w900,
-              fontSize: 15,
-            ),
-          ),
-          PvpFitText(
             text,
             alignment: Alignment.center,
-            style: const TextStyle(color: PvpPalette.soft, fontSize: 11),
+            style: const TextStyle(
+              color: PvpPalette.soft,
+              fontSize: 11,
+              fontWeight: FontWeight.w700,
+            ),
           ),
           if (directions)
             Row(
@@ -1068,57 +1175,23 @@ class _LoungePvpBattleScreenState extends ConsumerState<LoungePvpBattleScreen> {
                           LoungeSkillDir.right => Icons.keyboard_arrow_right,
                         },
                         color: PvpPalette.accent,
-                        size: 24,
+                        size: 26,
                       ),
                     ),
                   ),
               ],
             ),
-          const SizedBox(height: 5),
-          Row(
-            key: const ValueKey('pvp-skill-gauge'),
-            children: [
-              for (var i = 0; i < LoungeSkillRules.maxStage; i++) ...[
-                if (i > 0) const SizedBox(width: 3),
-                Expanded(
-                  child: Container(
-                    height: 7,
-                    decoration: BoxDecoration(
-                      color: PvpPalette.boardBg,
-                      border: Border.all(color: PvpPalette.line),
-                      borderRadius: BorderRadius.circular(4),
-                    ),
-                    child: FractionallySizedBox(
-                      alignment: Alignment.centerLeft,
-                      widthFactor: b.skillSegment(i),
-                      child: DecoratedBox(
-                        decoration: BoxDecoration(
-                          color: PvpPalette.accent,
-                          borderRadius: BorderRadius.circular(4),
-                        ),
-                      ),
-                    ),
-                  ),
-                ),
-              ],
-            ],
-          ),
-          const SizedBox(height: 7),
-          Flexible(
-            child: Row(
-              children: [
-                for (var i = 0; i < LoungeSkillRules.maxEquipped; i++) ...[
-                  if (i > 0) const SizedBox(width: 4),
-                  Expanded(
-                    child: _skillSlot(
-                      i,
-                      i < equipped.length ? equipped[i] : null,
-                    ),
-                  ),
-                ],
-              ],
+          const SizedBox(height: 4),
+          row(
+            PvpSkillRingGauge(
+              key: const ValueKey('pvp-skill-gauge'),
+              charge: b.skillCharge,
+              stage: b.skillStage,
             ),
+            slot(0),
           ),
+          const SizedBox(height: 6),
+          row(slot(1), slot(2)),
         ],
       ),
     );
@@ -1126,59 +1199,32 @@ class _LoungePvpBattleScreenState extends ConsumerState<LoungePvpBattleScreen> {
 
   Widget _skillSlot(int index, LoungeEquippedSkill? skill) {
     final label = skill == null ? '빈 슬롯' : skill.kind.title;
-    final tone = skill == null
-        ? PvpPalette.soft
-        : LoungeSkillVisuals.colorOf(skill.kind);
     final enabled =
         skill != null &&
         c.canUseSkill &&
         !_locked &&
         c.board.emptyCells < PvpRules.boardSize * PvpRules.boardSize;
     final selected = _armedSkill == index;
+    final levelText = skill == null ? '' : 'Lv.${skill.level}';
     return Semantics(
       button: true,
       enabled: enabled,
       label:
-          '스킬 ${index + 1}: $label ${skill == null ? "" : "Lv.${skill.level}"}, ${enabled ? "발동 가능" : "충전 중"}',
+          '스킬 ${index + 1}: $label $levelText, ${enabled ? "발동 가능" : "충전 중"}',
       excludeSemantics: true,
       child: GestureDetector(
         onTap: enabled ? () => _chooseSkill(index) : null,
         behavior: HitTestBehavior.opaque,
-        child: Container(
-          key: ValueKey('pvp-skill-slot-$index'),
-          decoration: BoxDecoration(
-            color: selected ? PvpPalette.panelSoft : PvpPalette.boardBg,
-            border: Border.all(
-              color: tone.withValues(alpha: enabled ? 1 : 0.36),
-              width: selected ? 2 : 1,
-            ),
-            borderRadius: BorderRadius.circular(8),
-          ),
-          padding: const EdgeInsets.symmetric(horizontal: 2, vertical: 4),
-          child: FittedBox(
-            fit: BoxFit.scaleDown,
-            child: Column(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                Icon(
-                  skill == null
-                      ? Icons.lock_outline_rounded
-                      : LoungeSkillVisuals.iconOf(skill.kind),
-                  color: tone.withValues(alpha: enabled ? 1 : 0.5),
-                  size: 20,
-                ),
-                const SizedBox(height: 2),
-                Text(
-                  skill == null ? label : '$label Lv.${skill.level}',
-                  style: TextStyle(
-                    color: enabled ? PvpPalette.ink : PvpPalette.soft,
-                    fontSize: 10,
-                    fontWeight: FontWeight.w700,
-                  ),
-                ),
-              ],
-            ),
-          ),
+        child: PvpSkillCard(
+          key: ValueKey('pvp-skill-card-$index'),
+          slotKey: ValueKey('pvp-skill-slot-$index'),
+          skill: skill,
+          enabled: enabled,
+          selected: selected,
+          charging: c.board.skillStage == 0,
+          fallbackIcon: skill == null
+              ? Icons.lock_outline_rounded
+              : LoungeSkillVisuals.iconOf(skill.kind),
         ),
       ),
     );
@@ -1228,6 +1274,18 @@ class _LoungePvpBattleScreenState extends ConsumerState<LoungePvpBattleScreen> {
     return IgnorePointer(
       child: AnimatedSwitcher(
         duration: const Duration(milliseconds: 160),
+        transitionBuilder: (child, animation) {
+          final fade = FadeTransition(opacity: animation, child: child);
+          // 상대가 왼쪽인 스킬전: 오른쪽에서 왼쪽으로 전송 표시가 진입.
+          if (c.settings.rule != PvpBattleRule.skills) return fade;
+          return SlideTransition(
+            position: Tween<Offset>(
+              begin: const Offset(0.18, 0),
+              end: Offset.zero,
+            ).animate(animation),
+            child: fade,
+          );
+        },
         child: !show
             ? const SizedBox.shrink()
             : PvpPanel(
@@ -1239,7 +1297,10 @@ class _LoungePvpBattleScreenState extends ConsumerState<LoungePvpBattleScreen> {
                   child: PvpFitText(
                     [
                       if (e.offset > 0) '상쇄 ${e.offset}',
-                      if (e.count > 0) '전송 ${e.count}',
+                      if (e.count > 0)
+                        c.settings.rule == PvpBattleRule.skills
+                            ? '← 전송 ${e.count}'
+                            : '전송 ${e.count}',
                     ].join(' · '),
                     key: const ValueKey('pvp-attack-banner'),
                     alignment: Alignment.center,
@@ -1255,7 +1316,7 @@ class _LoungePvpBattleScreenState extends ConsumerState<LoungePvpBattleScreen> {
     );
   }
 
-  // ---------- 오른쪽: 상대 실시간 ----------
+  // ---------- 상대 실시간: 스킬전은 왼쪽, 콤보전은 오른쪽 ----------
 
   Widget _rival(PvpBattleLayout l) {
     final o = c.opponent;
@@ -1301,11 +1362,17 @@ class _LoungePvpBattleScreenState extends ConsumerState<LoungePvpBattleScreen> {
           ),
         ),
         const SizedBox(height: 4),
-        Center(
-          child: CustomPaint(
-            key: const ValueKey('pvp-rival-mini-board'),
-            size: Size.square(l.miniSide),
-            painter: PvpBoardPainter(board: board, dim: !alive),
+        Flexible(
+          child: Center(
+            heightFactor: 1,
+            child: FittedBox(
+              fit: BoxFit.scaleDown,
+              child: CustomPaint(
+                key: const ValueKey('pvp-rival-mini-board'),
+                size: Size.square(l.miniSide),
+                painter: PvpBoardPainter(board: board, dim: !alive),
+              ),
+            ),
           ),
         ),
         const SizedBox(height: 4),
@@ -1317,113 +1384,107 @@ class _LoungePvpBattleScreenState extends ConsumerState<LoungePvpBattleScreen> {
           label: '상대 예고',
         ),
         const SizedBox(height: 4),
-        SizedBox(
-          height: small ? 18 : 22,
-          child: PvpFitText(
-            recentSkill && rivalSkill != null
-                ? '${rivalSkill.title} ${o?.lastSkillStage}단계 발동!'
-                : '점수 ${_fmt(o?.score ?? 0)} · ${o?.combo ?? 0}콤보 · 최대 ${o?.maxCombo ?? 0} · 스킬 ${o?.skillStage ?? 0}단계',
-            key: const ValueKey('pvp-rival-stats'),
-            style: const TextStyle(
-              color: PvpPalette.ink,
-              fontWeight: FontWeight.w700,
-              fontSize: 13,
-            ),
+        // 상대 점수·콤보·스킬 단계: 가운데 내 점수판과 같은 모양의 판 + 작은 원형 스킬 게이지.
+        PvpPanel(
+          key: const ValueKey('pvp-rival-stats'),
+          padding: EdgeInsets.symmetric(
+            horizontal: 6,
+            vertical: small ? 3 : 5,
+          ),
+          child: Row(
+            children: [
+              Expanded(
+                child: Column(
+                  mainAxisSize: MainAxisSize.min,
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    Row(
+                      children: [
+                        Container(
+                          width: 8,
+                          height: 8,
+                          decoration: const BoxDecoration(
+                            color: PvpPalette.rival,
+                            shape: BoxShape.circle,
+                          ),
+                        ),
+                        const SizedBox(width: 6),
+                        const Expanded(
+                          child: PvpFitText(
+                            '상대 점수',
+                            style: TextStyle(
+                              color: PvpPalette.rival,
+                              fontWeight: FontWeight.w800,
+                              fontSize: 13,
+                            ),
+                          ),
+                        ),
+                        Expanded(
+                          child: PvpFitText(
+                            _fmt(o?.score ?? 0),
+                            key: const ValueKey('pvp-rival-score'),
+                            alignment: Alignment.centerRight,
+                            style: const TextStyle(
+                              color: PvpPalette.ink,
+                              fontWeight: FontWeight.w900,
+                              fontSize: 18,
+                            ),
+                          ),
+                        ),
+                      ],
+                    ),
+                    SizedBox(height: small ? 1 : 3),
+                    PvpFitText(
+                      recentSkill && rivalSkill != null
+                          ? '${rivalSkill.title} ${o?.lastSkillStage}단계 발동!'
+                          : '${o?.combo ?? 0}콤보 · 최대 ${o?.maxCombo ?? 0}콤보',
+                      key: const ValueKey('pvp-rival-combo'),
+                      style: TextStyle(
+                        color: recentSkill && rivalSkill != null
+                            ? PvpPalette.attack
+                            : PvpPalette.soft,
+                        fontWeight: FontWeight.w800,
+                        fontSize: 12,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+              if (c.settings.rule == PvpBattleRule.skills) ...[
+                const SizedBox(width: 6),
+                SizedBox.square(
+                  dimension: small ? 38 : 50,
+                  child: PvpSkillRingGauge(
+                    key: const ValueKey('pvp-rival-skill-gauge'),
+                    stage: o?.skillStage ?? 0,
+                    color: PvpPalette.rival,
+                    caption: '스킬',
+                  ),
+                ),
+              ],
+            ],
           ),
         ),
         const SizedBox(height: 4),
         SizedBox(height: small ? 24 : 30, child: _comboStatus()),
         const SizedBox(height: 4),
         SizedBox(height: small ? 23 : 26, child: _attackFlash()),
-        Align(
-          alignment: Alignment.centerRight,
-          child: TextButton.icon(
-            key: const ValueKey('pvp-trap-history'),
-            onPressed: _showTrapHistory,
-            icon: const Icon(Icons.history_rounded, size: 15),
-            label: const Text('함정 기록', style: TextStyle(fontSize: 12)),
-            style: TextButton.styleFrom(
-              foregroundColor: PvpPalette.soft,
-              padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 3),
-              minimumSize: const Size(0, 38),
-              tapTargetSize: MaterialTapTargetSize.shrinkWrap,
-            ),
-          ),
-        ),
       ],
     );
   }
 
-  void _showTrapHistory() {
+  /// 소리 설정 창. 기존 함정 기록 창과 같이 경기를 멈추지 않고, 경기가 끝나면 함께 닫힌다.
+  void _showSettings() {
     if (c.finished || _historyRoute != null) return;
-    // Opening history never pauses the match.
     final route = DialogRoute<void>(
       context: context,
-      builder: (context) => AlertDialog(
-        backgroundColor: PvpPalette.panel,
-        title: const Text('함정 기록', style: TextStyle(color: PvpPalette.ink)),
-        content: SizedBox(width: 360, height: 165, child: _serverLog()),
-        actions: [
-          TextButton(
-            onPressed: () => Navigator.of(context).pop(),
-            style: TextButton.styleFrom(foregroundColor: PvpPalette.accent),
-            child: const Text('닫기'),
-          ),
-        ],
-      ),
+      builder: (_) => const _PvpBattleSettingsDialog(),
     );
     _historyRoute = route;
     unawaited(
       Navigator.of(context).push<void>(route).whenComplete(() {
         if (identical(_historyRoute, route)) _historyRoute = null;
       }),
-    );
-  }
-
-  Widget _serverLog() {
-    final rows = <(int, bool, PvpTrapPacket)>[
-      for (final p in c.sentPackets) (p.sentAtMs, true, p),
-      for (final p in c.receivedPackets) (p.sentAtMs, false, p),
-    ]..sort((a, b) => b.$1.compareTo(a.$1));
-    return PvpPanel(
-      key: const ValueKey('pvp-server-trap-log'),
-      padding: const EdgeInsets.fromLTRB(8, 4, 8, 4),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          Expanded(
-            child: rows.isEmpty
-                ? const Align(
-                    alignment: Alignment.topLeft,
-                    child: PvpFitText(
-                      '아직 오간 함정이 없어요',
-                      style: TextStyle(color: PvpPalette.soft, fontSize: 11),
-                    ),
-                  )
-                : ListView.builder(
-                    padding: EdgeInsets.zero,
-                    itemCount: rows.length,
-                    itemExtent: 26,
-                    itemBuilder: (_, i) {
-                      final (_, out, p) = rows[i];
-                      final t = pvpClock(Duration(milliseconds: p.sentAtMs));
-                      return PvpFitText(
-                        out
-                            ? '#${p.seq} $t  나 ▶ 상대  함정 ${p.count} (${p.combo}콤보)'
-                            : '#${p.seq} $t  상대 ▶ 나  함정 ${p.count} (${p.combo}콤보)',
-                        style: TextStyle(
-                          color: out
-                              ? PvpPalette.attack
-                              : const Color(0xFFFFB3A8),
-                          fontSize: 13,
-                          fontWeight: FontWeight.w700,
-                        ),
-                      );
-                    },
-                  ),
-          ),
-        ],
-      ),
     );
   }
 
@@ -1461,3 +1522,470 @@ String _fmt(int v) {
 }
 
 String formatPvpScore(int v) => _fmt(v);
+
+/// 원형 스킬 게이지. 테두리가 12시에서 시계 방향으로 한 바퀴 찰 때마다
+/// 단계가 1 → 2 → 3으로 오르고, 가운데에 현재 단계를 크게 보여 준다.
+/// 값은 기존 [skillCharge]·[skillStage] 규칙을 그대로 쓴다.
+/// [charge]가 없으면(상대 스냅숏은 단계만 보낸다) 단계 비율만큼 테두리를 채운다.
+class PvpSkillRingGauge extends StatefulWidget {
+  const PvpSkillRingGauge({
+    super.key,
+    required this.stage,
+    this.charge,
+    this.color = PvpPalette.accent,
+    this.caption,
+  });
+
+  final int stage;
+  final double? charge;
+  final Color color;
+  final String? caption;
+
+  @override
+  State<PvpSkillRingGauge> createState() => _PvpSkillRingGaugeState();
+}
+
+class _PvpSkillRingGaugeState extends State<PvpSkillRingGauge>
+    with SingleTickerProviderStateMixin {
+  late final AnimationController _pulse = AnimationController(
+    vsync: this,
+    duration: const Duration(milliseconds: 650),
+    value: 1,
+  );
+
+  @override
+  void didUpdateWidget(covariant PvpSkillRingGauge oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (widget.stage > oldWidget.stage &&
+        !(MediaQuery.maybeDisableAnimationsOf(context) ?? false)) {
+      _pulse.forward(from: 0);
+    }
+  }
+
+  @override
+  void dispose() {
+    _pulse.dispose();
+    super.dispose();
+  }
+
+  double get _progress {
+    final st = widget.stage.clamp(0, LoungeSkillRules.maxStage);
+    final ch = widget.charge;
+    if (ch == null) return st / LoungeSkillRules.maxStage;
+    if (st >= LoungeSkillRules.maxStage) return 1;
+    return ((ch - st * LoungeSkillRules.stageSize) /
+            LoungeSkillRules.stageSize)
+        .clamp(0.0, 1.0);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final st = widget.stage.clamp(0, LoungeSkillRules.maxStage);
+    final caption = widget.caption;
+    return Semantics(
+      label: '스킬 게이지 $st단계',
+      child: LayoutBuilder(
+        builder: (context, box) {
+          final side = math.min(box.maxWidth, box.maxHeight);
+          return Center(
+            child: RepaintBoundary(
+              child: SizedBox.square(
+                dimension: side.isFinite ? side : 48,
+                child: AnimatedBuilder(
+                  animation: _pulse,
+                  builder: (context, child) => CustomPaint(
+                    painter: _PvpSkillRingPainter(
+                      progress: _progress,
+                      color: widget.color,
+                      stroke: (side * 0.1).clamp(3.0, 9.0),
+                      stage: st,
+                      pulse: _pulse.value,
+                    ),
+                    child: child,
+                  ),
+                  child: Center(
+                    child: Padding(
+                      padding: EdgeInsets.all(side * 0.2),
+                      child: FittedBox(
+                        fit: BoxFit.contain,
+                        child: Column(
+                          mainAxisSize: MainAxisSize.min,
+                          children: [
+                            if (caption != null)
+                              Text(
+                                caption,
+                                style: const TextStyle(
+                                  color: PvpPalette.soft,
+                                  fontSize: 10,
+                                  fontWeight: FontWeight.w700,
+                                  height: 1,
+                                ),
+                              ),
+                            Text(
+                              '$st',
+                              key: caption == null
+                                  ? const ValueKey('pvp-skill-gauge-stage')
+                                  : null,
+                              style: TextStyle(
+                                color: st >= 1 ? PvpPalette.ink : PvpPalette.soft,
+                                fontSize: 40,
+                                fontWeight: FontWeight.w900,
+                                height: 1,
+                                shadows: st >= 1
+                                    ? [Shadow(color: widget.color.withValues(alpha: 0.85), blurRadius: 12)]
+                                    : null,
+                              ),
+                            ),
+                            if (caption == null)
+                              const Text(
+                                '단계',
+                                style: TextStyle(
+                                  color: PvpPalette.soft,
+                                  fontSize: 11,
+                                  fontWeight: FontWeight.w700,
+                                  height: 1.1,
+                                ),
+                              ),
+                          ],
+                        ),
+                      ),
+                    ),
+                  ),
+                ),
+              ),
+            ),
+          );
+        },
+      ),
+    );
+  }
+}
+
+class _PvpSkillRingPainter extends CustomPainter {
+  _PvpSkillRingPainter({
+    required this.progress,
+    required this.color,
+    required this.stroke,
+    required this.stage,
+    required this.pulse,
+  });
+
+  final double progress;
+  final Color color;
+  final double stroke;
+  final int stage;
+  final double pulse;
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final c = size.center(Offset.zero);
+    final radius = size.shortestSide / 2;
+    final ringR = radius - stroke / 2 - math.max(2.0, radius * 0.10);
+    if (ringR <= 0) return;
+    final rect = Rect.fromCircle(center: c, radius: ringR);
+    final active = stage >= 1;
+    final tone = active ? color : Color.lerp(PvpPalette.soft, color, 0.45)!;
+    final light = Color.lerp(tone, Colors.white, 0.6)!;
+    final deep = Color.lerp(tone, const Color(0xFFFF7A32), 0.35)!;
+
+    canvas.drawCircle(
+      c,
+      ringR,
+      Paint()
+        ..shader = RadialGradient(
+          colors: [
+            Color.lerp(PvpPalette.panel, tone, active ? 0.38 : 0.10)!,
+            const Color(0xFF21170F),
+            const Color(0xFF130D09),
+          ],
+          stops: const [0, 0.72, 1],
+        ).createShader(rect),
+    );
+    canvas.drawCircle(
+      c,
+      ringR,
+      Paint()
+        ..style = PaintingStyle.stroke
+        ..strokeWidth = stroke + 2
+        ..color = const Color(0xFF100B07),
+    );
+    canvas.drawCircle(
+      c,
+      ringR,
+      Paint()
+        ..style = PaintingStyle.stroke
+        ..strokeWidth = stroke
+        ..color = PvpPalette.line.withValues(alpha: 0.55),
+    );
+
+    final pr = progress.clamp(0.0, 1.0);
+    Offset point(double fraction, double r) {
+      final a = -math.pi / 2 + 2 * math.pi * fraction;
+      return c + Offset(math.cos(a) * r, math.sin(a) * r);
+    }
+    if (pr > 0) {
+      canvas.drawArc(
+        rect,
+        -math.pi / 2,
+        2 * math.pi * pr,
+        false,
+        Paint()
+          ..style = PaintingStyle.stroke
+          ..strokeWidth = stroke * 1.45
+          ..strokeCap = StrokeCap.round
+          ..color = tone.withValues(alpha: active ? 0.65 : 0.3)
+          ..maskFilter = MaskFilter.blur(BlurStyle.normal, math.max(2, stroke * 0.65)),
+      );
+      canvas.drawArc(
+        rect,
+        -math.pi / 2,
+        2 * math.pi * pr,
+        false,
+        Paint()
+          ..style = PaintingStyle.stroke
+          ..strokeWidth = stroke
+          ..strokeCap = StrokeCap.round
+          ..shader = SweepGradient(
+            colors: [deep, tone, Color.lerp(tone, light, 0.5)!, light],
+            stops: const [0, 0.35, 0.7, 1],
+            transform: const GradientRotation(-math.pi / 2),
+          ).createShader(rect),
+      );
+      final tip = point(pr, ringR);
+      canvas.drawCircle(tip, stroke * 0.42, Paint()..color = light);
+    }
+
+    // 바깥 눈금과 단계 표시.
+    final ticks = 12;
+    for (var i = 0; i < ticks; i++) {
+      final f = i / ticks;
+      final major = i % 4 == 0;
+      canvas.drawLine(
+        point(f, ringR + stroke / 2 + 1),
+        point(f, math.min(radius, ringR + stroke / 2 + (major ? radius * 0.095 : radius * 0.05))),
+        Paint()
+          ..strokeWidth = major ? 1.6 : 1
+          ..color = (f <= pr && pr > 0 ? light : PvpPalette.soft).withValues(alpha: major ? 0.8 : 0.4),
+      );
+    }
+    final innerR = ringR - stroke / 2 - math.max(1.5, radius * 0.055);
+    canvas.drawCircle(
+      c,
+      innerR,
+      Paint()
+        ..style = PaintingStyle.stroke
+        ..strokeWidth = 0.8
+        ..color = tone.withValues(alpha: 0.35),
+    );
+    for (var level = 1; level <= LoungeSkillRules.maxStage; level++) {
+      final f = level / LoungeSkillRules.maxStage;
+      final a = point(f == 1 ? 0 : f, innerR);
+      final d = math.max(1.8, radius * 0.065);
+      final gem = Path()
+        ..moveTo(a.dx, a.dy - d)
+        ..lineTo(a.dx + d, a.dy)
+        ..lineTo(a.dx, a.dy + d)
+        ..lineTo(a.dx - d, a.dy)
+        ..close();
+      canvas.drawPath(gem, Paint()..color = stage >= level ? light : const Color(0xFF5B4938));
+      canvas.drawPath(
+        gem,
+        Paint()
+          ..style = PaintingStyle.stroke
+          ..strokeWidth = 0.8
+          ..color = const Color(0xFF21170F),
+      );
+    }
+
+    if (pulse < 1) {
+      final fade = 1 - pulse;
+      canvas.drawCircle(
+        c,
+        ringR * (0.75 + 0.25 * Curves.easeOutCubic.transform(pulse)),
+        Paint()..color = light.withValues(alpha: 0.28 * fade),
+      );
+      canvas.drawCircle(
+        c,
+        ringR + (radius - ringR) * pulse,
+        Paint()
+          ..style = PaintingStyle.stroke
+          ..strokeWidth = 1 + stroke * 0.65 * fade
+          ..color = light.withValues(alpha: 0.95 * fade),
+      );
+    }
+  }
+
+  @override
+  bool shouldRepaint(covariant _PvpSkillRingPainter old) =>
+      old.progress != progress ||
+      old.color != color ||
+      old.stroke != stroke ||
+      old.stage != stage ||
+      old.pulse != pulse;
+}
+
+/// 대전 화면 설정(톱니바퀴). 배경음·효과음을 각각 켜고 끄고 크기를 조절한다.
+/// 값은 앱 설정과 같은 저장소([backgroundMusicEnabledProvider] 등)를 써서 다음 실행에도 유지된다.
+/// 기존 함정 기록 창처럼 창을 열어도 경기는 멈추지 않는다.
+class _PvpBattleSettingsButton extends ConsumerWidget {
+  const _PvpBattleSettingsButton();
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    // 대전 중 타일게임 배경음이 이어지도록 구역을 잡는다(예전 소리 토글과 같은 역할).
+    return LoungeBlockBgmScope(
+      child: IconButton(
+        key: const ValueKey('pvp-settings-open'),
+        tooltip: '설정',
+        visualDensity: VisualDensity.compact,
+        constraints: const BoxConstraints.tightFor(width: 34, height: 34),
+        padding: EdgeInsets.zero,
+        iconSize: 22,
+        color: PvpPalette.ink,
+        icon: const Icon(Icons.settings_rounded),
+        onPressed: () {
+          final battle = context
+              .findAncestorStateOfType<_LoungePvpBattleScreenState>();
+          battle?._showSettings();
+        },
+      ),
+    );
+  }
+}
+
+class _PvpBattleSettingsDialog extends ConsumerWidget {
+  const _PvpBattleSettingsDialog();
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final bgm = ref.watch(backgroundMusicEnabledProvider);
+    final sfx = ref.watch(soundEffectsEnabledProvider);
+    final bgmVol = ref.watch(backgroundMusicVolumeProvider);
+    final sfxVol = ref.watch(soundEffectsVolumeProvider);
+    Widget section({
+      required Key toggleKey,
+      required Key sliderKey,
+      required String label,
+      required IconData icon,
+      required bool enabled,
+      required double volume,
+      required ValueChanged<bool> onToggle,
+      required ValueChanged<double> onVolume,
+    }) => Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        Row(
+          children: [
+            Icon(icon, color: PvpPalette.ink, size: 20),
+            const SizedBox(width: 8),
+            Expanded(
+              child: Text(
+                label,
+                style: const TextStyle(
+                  color: PvpPalette.ink,
+                  fontWeight: FontWeight.w800,
+                  fontSize: 15,
+                ),
+              ),
+            ),
+            Switch(
+              key: toggleKey,
+              value: enabled,
+              activeThumbColor: PvpPalette.accent,
+              onChanged: onToggle,
+            ),
+          ],
+        ),
+        Row(
+          children: [
+            Expanded(
+              child: Slider(
+                key: sliderKey,
+                value: volume.clamp(0.0, 1.0),
+                onChanged: enabled ? onVolume : null,
+                activeColor: PvpPalette.accent,
+              ),
+            ),
+            SizedBox(
+              width: 42,
+              child: Text(
+                '${(volume * 100).round()}%',
+                textAlign: TextAlign.right,
+                style: const TextStyle(color: PvpPalette.soft, fontSize: 12),
+              ),
+            ),
+          ],
+        ),
+      ],
+    );
+    final width = MediaQuery.sizeOf(context).width;
+    final sideBySide = width >= 560;
+    final bgmSection = section(
+                toggleKey: const ValueKey('pvp-bgm-toggle'),
+                sliderKey: const ValueKey('pvp-bgm-volume'),
+                label: '배경음',
+                icon: Icons.music_note_rounded,
+                enabled: bgm,
+                volume: bgmVol,
+                onToggle: (v) => ref
+                    .read(backgroundMusicEnabledProvider.notifier)
+                    .setEnabled(v),
+                onVolume: (v) => ref
+                    .read(backgroundMusicVolumeProvider.notifier)
+                    .setVolume(v),
+              );
+    final sfxSection = section(
+                toggleKey: const ValueKey('pvp-sfx-toggle'),
+                sliderKey: const ValueKey('pvp-sfx-volume'),
+                label: '효과음',
+                icon: Icons.volume_up_rounded,
+                enabled: sfx,
+                volume: sfxVol,
+                onToggle: (v) =>
+                    ref.read(soundEffectsEnabledProvider.notifier).setEnabled(v),
+                onVolume: (v) =>
+                    ref.read(soundEffectsVolumeProvider.notifier).setVolume(v),
+              );
+    return AlertDialog(
+      key: const ValueKey('pvp-settings-dialog'),
+      backgroundColor: PvpPalette.panel,
+      insetPadding: const EdgeInsets.symmetric(horizontal: 24, vertical: 12),
+      titlePadding: const EdgeInsets.fromLTRB(20, 12, 20, 4),
+      contentPadding: const EdgeInsets.fromLTRB(20, 4, 20, 0),
+      title: const Text(
+        '소리 설정',
+        style: TextStyle(
+          color: PvpPalette.ink,
+          fontWeight: FontWeight.w900,
+          fontSize: 20,
+        ),
+      ),
+      content: SizedBox(
+        width: sideBySide ? 600 : 340,
+        child: SingleChildScrollView(
+          child: sideBySide
+              ? Row(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Expanded(child: bgmSection),
+                    const SizedBox(width: 24),
+                    Expanded(child: sfxSection),
+                  ],
+                )
+              : Column(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [bgmSection, const Divider(height: 12), sfxSection],
+                ),
+        ),
+      ),
+      actions: [
+        TextButton(
+          key: const ValueKey('pvp-settings-close'),
+          onPressed: () => Navigator.of(context).pop(),
+          style: TextButton.styleFrom(foregroundColor: PvpPalette.accent),
+          child: const Text('닫기'),
+        ),
+      ],
+    );
+  }
+}

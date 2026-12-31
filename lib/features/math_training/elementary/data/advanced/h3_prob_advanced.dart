@@ -79,7 +79,7 @@ ElemAdvancedItem _lv2Hap(Random r) {
         };
     final stmts = [for (var i = 0; i < 3; i++) make(kinds[i], want[i])];
     if (stmts.map((s) => s.text).toSet().length < 3) continue;
-    return _hap('두 사건 A, B에 대하여 P(A) = ${a.text}, P(B) = ${b.text}, P(A ∪ B) = ${u.text}일 때,', stmts,
+    return _hap('모든 근원사건의 발생확률이 같은 유한표본공간의 두 사건 A, B에 대하여 P(A) = ${a.text}, P(B) = ${b.text}, P(A ∪ B) = ${u.text}일 때,', stmts,
         '세 값이 주어지면 덧셈정리로 P(A ∩ B)부터 구하고, 벤 다이어그램의 네 부분을 모두 채운 뒤 하나씩 확인해요.');
   }
 }
@@ -161,7 +161,7 @@ ElemAdvancedItem _lv3Hap(Random r) {
       }
     }
     if (!ok || stmts.map((s) => s.text).toSet().length < 3) continue;
-    return _hap('두 사건 A, B에 대하여 P(A) = ${a.text}, P(B) = ${b.text}, P(A ∪ B) = ${u.text}일 때,', stmts,
+    return _hap('모든 근원사건의 발생확률이 같은 유한표본공간의 두 사건 A, B에 대하여 P(A) = ${a.text}, P(B) = ${b.text}, P(A ∪ B) = ${u.text}일 때,', stmts,
         '배반은 P(A ∩ B) = 0, 독립은 P(A ∩ B) = P(A)P(B)예요. 덧셈정리로 P(A ∩ B)를 먼저 구하면 두 판정이 한 번에 끝나요.');
   }
 }

@@ -192,7 +192,7 @@ ElemAdvancedItem _lv3Hap(Random r) {
     final (A, B, aop, bop) = p > 0 ? (p * lo + q, p * hi + q, lop, hop) : (p * hi + q, p * lo + q, hop, lop);
     final shown = t ? (A, B, aop, bop) : pick(r, [(A, B, bop, aop), (A - 1, B, aop, bop), (-B, -A, aop, bop)]);
     if (!t && shown == (A, B, aop, bop)) return range(t);
-    return (text: '${mn(lo)} $lop x $hop ${mn(hi)}이면 ${mn(shown.$1)} ${shown.$3} $f ${shown.$4} ${mn(shown.$2)}이다.', truth: t, why: '바른 범위는 ${mn(A)} $aop $f $bop ${yo(mn(B))}');
+    return (text: '${mn(lo)} $lop x $hop ${mn(hi)}이면 ${f}의 정확한 값의 범위는 ${mn(shown.$1)} ${shown.$3} $f ${shown.$4} ${mn(shown.$2)}이다.', truth: t, why: '바른 범위는 ${mn(A)} $aop $f $bop ${yo(mn(B))}');
   }
 
   HapStmt sol(bool t) {

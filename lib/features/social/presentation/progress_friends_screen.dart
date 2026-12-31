@@ -11,6 +11,7 @@ import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:morpheusmath/core/router/app_router.dart';
+import 'package:morpheusmath/core/services/family_access_policy.dart';
 import 'package:morpheusmath/core/constants/admin_config.dart';
 import 'package:morpheusmath/core/constants/star_economy.dart';
 import 'package:morpheusmath/core/constants/storage_keys.dart';
@@ -56,6 +57,7 @@ import 'package:morpheusmath/features/social/presentation/teacher_bulk_homework_
 import 'package:morpheusmath/features/learning_status/presentation/learning_status_screen.dart';
 import 'package:morpheusmath/features/social/presentation/school_record_page.dart';
 import 'package:morpheusmath/features/guardian_report/presentation/guardian_report_screen.dart';
+import 'package:morpheusmath/features/guardian_report/presentation/wrong_check_screen.dart';
 import 'package:morpheusmath/core/services/homework_play_session.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/elem_homework.dart';
 import 'package:morpheusmath/core/services/installed_app_version.dart';
@@ -90,7 +92,7 @@ class _ProgressFriendsScreenState extends ConsumerState<ProgressFriendsScreen>
   List<GiftMail> _gifts = [];
   List<FriendLink> _students = [];
   List<HomeworkAssignment> _myHomework = [];
-  RelationOffer _offer = RelationOffer.friend;
+  RelationOffer _offer = FamilyAccessPolicy.socialFriendsAllowed ? RelationOffer.friend : RelationOffer.iAmStudent;
   int? _wordThemeCount;
   Map<String, String> _studentAliases = {};
   bool _selecting = false;
@@ -634,6 +636,12 @@ class _ProgressFriendsScreenState extends ConsumerState<ProgressFriendsScreen>
     _codeCtrl.clear();
     setState(() => _busy = true);
     try {
+      if (_offer == RelationOffer.friend && !FamilyAccessPolicy.socialFriendsAllowed) {
+        if (mounted) {
+          setState(() => _message = '현재 연령 설정에서는 친구 연결을 신청할 수 없어요. 선생님 연결만 이용할 수 있습니다.');
+        }
+        return;
+      }
       if (_offer == RelationOffer.iAmTeacher) {
         final ok = await TeacherPaywall.ensureCanAddStudent(
           context: context,
@@ -846,6 +854,32 @@ class _ProgressFriendsScreenState extends ConsumerState<ProgressFriendsScreen>
     );
   }
 
+  /// 선생님: 담당 학생의 오답을 학년별로 모아 보는 「학생 오답 체크하기」.
+  void _openStudentWrongCheck() {
+    final students = [
+      for (final s in _students)
+        TeacherReportStudent.fromFriend(s, name: _studentName(s)),
+    ];
+    String? me;
+    try {
+      me = ref.read(cloudSyncServiceProvider).currentUid;
+    } catch (_) {
+      me = null;
+    }
+    final learners = teacherWrongCheckLearners(
+      students: students,
+      prefs: ref.read(sharedPreferencesProvider),
+      currentUid: me,
+    );
+    Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        builder: (_) => WrongCheckScreen(
+          teacherMode: true,
+          learners: learners,
+        ),
+      ),
+    );
+  }
   /// 선생님: 보호자 리포트와 같은 학생 진도·상태분석 리포트를 연다.
   void _openStudentAnalysis(FriendLink student) {
     final roster = _students.isEmpty ? <FriendLink>[student] : _students;
@@ -877,7 +911,7 @@ class _ProgressFriendsScreenState extends ConsumerState<ProgressFriendsScreen>
               '상대가 우편함에서 수락하기 전까지 현재 관계가 유지됩니다.',
             ),
           ),
-          for (final offer in RelationOffer.values)
+          for (final offer in RelationOffer.values.where((o) => o != RelationOffer.friend || FamilyAccessPolicy.socialFriendsAllowed))
             SimpleDialogOption(
               onPressed: () => Navigator.pop(ctx, offer),
               child: Column(
@@ -1470,7 +1504,7 @@ class _ProgressFriendsScreenState extends ConsumerState<ProgressFriendsScreen>
               Wrap(
                 spacing: 6,
                 children: [
-                  for (final o in RelationOffer.values)
+                  for (final o in RelationOffer.values.where((o) => o != RelationOffer.friend || FamilyAccessPolicy.socialFriendsAllowed))
                     ChoiceChip(
                       label: Text(
                         o == RelationOffer.friend
@@ -1670,6 +1704,14 @@ class _ProgressFriendsScreenState extends ConsumerState<ProgressFriendsScreen>
     if (_busy) return;
     setState(() => _busy = true);
     try {
+      if (accept && request.relationOffer == RelationOffer.friend && !FamilyAccessPolicy.socialFriendsAllowed) {
+        if (mounted) {
+          setState(() {
+            _message = '현재 연령 설정에서는 친구 연결을 수락할 수 없어요. 선생님 연결만 이용할 수 있습니다.';
+          });
+        }
+        return;
+      }
       if (accept && request.relationOffer == RelationOffer.iAmStudent) {
         final ok = await TeacherPaywall.ensureCanAddStudent(
           context: context,
@@ -2227,6 +2269,19 @@ class _ProgressFriendsScreenState extends ConsumerState<ProgressFriendsScreen>
             );
           },
         ),
+        if (_students.isNotEmpty)
+          Padding(
+            padding: const EdgeInsets.only(bottom: 10),
+            child: Align(
+              alignment: Alignment.centerLeft,
+              child: OutlinedButton.icon(
+                key: const Key('open-student-wrong-check'),
+                onPressed: _openStudentWrongCheck,
+                icon: const Icon(Icons.fact_check_outlined),
+                label: const Text('학생 오답 체크하기'),
+              ),
+            ),
+          ),
         if (_students.isNotEmpty)
           Padding(
             padding: const EdgeInsets.only(bottom: 10),

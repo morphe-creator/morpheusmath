@@ -5,6 +5,7 @@ import 'package:morpheusmath/core/layout/app_safe_viewport.dart';
 import 'package:morpheusmath/core/services/settings_repository.dart';
 import 'package:morpheusmath/features/shop/presentation/store_product_block_screen.dart';
 import 'package:morpheusmath/features/profile/presentation/profile_setup_screen.dart';
+import 'package:morpheusmath/core/services/family_access_policy.dart';
 import 'package:morpheusmath/features/profile/data/profile_repository.dart';
 import 'package:morpheusmath/features/intro/presentation/intro_screen.dart';
 import 'package:morpheusmath/features/language/presentation/language_selection_screen.dart';
@@ -369,6 +370,16 @@ final routerProvider = Provider<GoRouter>((ref) {
         return AppRoutes.intro;
       }
       if (loc == AppRoutes.mathAdvancedTraining) {
+        return AppRoutes.classroomMath;
+      }
+      // Local learning is still accessible; only clearly online-only routes are gated.
+      if (FamilyAccessPolicy.isRouteBlocked(state.uri.path)) {
+        return AppRoutes.intro;
+      }
+      // The old calculation lab is only available from developer settings.
+      // Existing quiz/result links remain for historical homework and drill compatibility.
+      if (state.uri.path == AppRoutes.mathTraining &&
+          !(ref.read(googleAccountProvider)?.isAdmin ?? false)) {
         return AppRoutes.classroomMath;
       }
       final prefs = ref.read(sharedPreferencesProvider);

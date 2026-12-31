@@ -127,6 +127,8 @@ class ElemAdvancedStep {
     required this.seconds,
     required this.gen,
     this.guideSource = '',
+    this.displayDifficulty,
+    this.directTypeReview = false,
   });
 
   final ElemAdvancedLevel level;
@@ -147,7 +149,17 @@ class ElemAdvancedStep {
   /// 호롱이 풀이 요령 원고(마크다운). 비어 있으면 바로 문제로 들어간다.
   final String guideSource;
 
-  List<ElemScreen> get guideScreens => ElemAdvancedGuide.parse(guideSource);
+  /// 표시 전용 난도. 레벨 식별자와 보상/진도는 기존 enum을 유지한다.
+  final String? displayDifficulty;
+
+  /// 승인된 단일 유형 시범: 별도 유형정리와 기존 레벨 문제풀이를 연결한다.
+  final bool directTypeReview;
+
+  String badgeForGrade(int grade) => displayDifficulty ?? level.badgeForGrade(grade);
+
+  List<ElemScreen> get guideScreens => directTypeReview
+      ? ElemAdvancedGuide.parseTypeReview(guideSource)
+      : ElemAdvancedGuide.parse(guideSource);
 }
 
 /// 사다리 옆가지 노드(선택 학습). 레벨 사다리의 해금 순서를 막지 않는다.
@@ -323,7 +335,7 @@ abstract final class ElemAdvanced {
     final stage = ElemStage(
       id: id,
       kind: ElemStageKind.applied,
-      title: '${step.level.badge} · ${step.title}',
+      title: step.directTypeReview ? step.title : '${step.level.badge} · ${step.title}',
       seconds: step.seconds,
       typeId: id,
       gen: (random, index) => step.gen(random, index).problem,
@@ -354,6 +366,70 @@ abstract final class ElemAdvanced {
 /// ```
 /// `#`로 시작하는 줄 중 `##`가 아닌 줄과 빈 줄, `@`로 시작하는 메타 줄은 건너뛴다.
 abstract final class ElemAdvancedGuide {
+  /// 승인된 스텝 원고 전용. 질문의 정오답은 화면 내부 확인일 뿐 저장하지 않는다.
+  /// 기존 마크다운 파서는 그대로 유지한다.
+  static List<ElemScreen> parseTypeReview(String raw) {
+    final pages = <ElemScreen>[];
+    String? title;
+    var lines = <ElemLine>[];
+    List<String>? choices;
+    String? answer;
+    var reveal = <String>[];
+    void flush() {
+      if (title == null) return;
+      ElemCheck? check;
+      if (choices != null || answer != null) {
+        final index = choices?.indexOf(answer ?? '') ?? -1;
+        if (index < 0 || reveal.isEmpty) {
+          throw FormatException('Invalid type review check: $title');
+        }
+        check = ElemCheck(
+          choices: List.unmodifiable(choices!),
+          answerIndex: index,
+          reveal: reveal.join('\n'),
+        );
+      }
+      pages.add(ElemScreen(
+        title: title,
+        lines: List.unmodifiable(lines),
+        check: check,
+        figureOpen: false,
+      ));
+      lines = <ElemLine>[];
+      choices = null;
+      answer = null;
+      reveal = <String>[];
+    }
+
+    for (final rawLine in raw.split('\n')) {
+      final line = rawLine.trim();
+      if (line.isEmpty) continue;
+      if (RegExp(r'^스텝 \d+\.').hasMatch(line)) {
+        flush();
+        title = line;
+      } else if (line.startsWith('질문:')) {
+        lines.add(tea(line.substring('질문:'.length).trim()));
+      } else if (line.startsWith('보기:')) {
+        choices = line.substring('보기:'.length).split(' / ').map((s) => s.trim()).toList();
+      } else if (line.startsWith('정답:')) {
+        answer = line.substring('정답:'.length).trim();
+      } else if (line.startsWith('호롱:')) {
+        final text = line.substring('호롱:'.length).trim();
+        if (answer != null) {
+          reveal.add(text);
+        } else {
+          lines.add(tea(text));
+        }
+      } else if (line.startsWith('학생:')) {
+        lines.add(stu(line.substring('학생:'.length).trim()));
+      } else {
+        throw FormatException('Unrecognized type review line: $line');
+      }
+    }
+    flush();
+    return List.unmodifiable(pages);
+  }
+
   static List<ElemScreen> parse(String raw) {
     if (raw.trim().isEmpty) return const [];
     final keyPoints = <String>[];

@@ -49,6 +49,12 @@ import 'package:morpheusmath/features/math_training/elementary/data/h3_ai_unit_r
 import 'package:morpheusmath/features/math_training/elementary/data/h3_ai_core_exam.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/elem_unit_complete_rewards.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/elem_courses.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/h1_approved_type_review.dart';
+import '../data/h1_astra_batch_review.dart';
+import 'h1_astra_review_screen.dart';
+import '../data/middle_review_catalog.dart';
+import '../data/middle_review_data.g.dart';
+import 'middle_review_screen.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_advanced.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_unit_exam.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/math_mock_sampler.dart';
@@ -59,7 +65,9 @@ import 'package:morpheusmath/core/exam/range_mock.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_advanced_ladder_view.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/h1_movement_bonus_screen.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/elem_drill_source.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/elem_concept_ox_bank.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/elem_progress_store.dart';
+import 'package:morpheusmath/features/math_training/elementary/domain/elem_concept_ox.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_course.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_high_subject.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_math_text.dart';
@@ -75,6 +83,7 @@ import 'package:morpheusmath/features/math_training/elementary/presentation/elem
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_widgets.dart';
 import 'package:morpheusmath/features/science/presentation/mech_energy/ey_chrome.dart';
 import 'package:morpheusmath/templates/prereq/prereq_review_ask.dart';
+import 'package:morpheusmath/core/learning_nudge/mid_exit_support_dialog.dart';
 
 class ElemCourseScreen extends ConsumerStatefulWidget {
   const ElemCourseScreen({
@@ -88,6 +97,7 @@ class ElemCourseScreen extends ConsumerStatefulWidget {
     this.subject,
     this.mapHeader,
     this.onMapBack,
+    this.onPracticeCompleted,
   }) : assert(!h3AiOnly || grade == 12),
        assert(!h3AiOnly || subject == null);
 
@@ -100,6 +110,7 @@ class ElemCourseScreen extends ConsumerStatefulWidget {
   /// Optional navigation supplied by the classroom hosting this map.
   final Widget? mapHeader;
   final VoidCallback? onMapBack;
+  final ValueChanged<String>? onPracticeCompleted;
 
   final int grade;
   final ElemProgressStore? store;
@@ -297,6 +308,7 @@ class _ElemCourseScreenState extends ConsumerState<ElemCourseScreen> {
       redStars: ctx.wallet.redStars,
       adminBypass: ctx.admin,
       conceptCost: cost(ElemLabEntryKind.concept, _conceptAlready(ctx, tree)),
+      oxCost: cost(ElemLabEntryKind.practice, _store?.passed(ElemConceptOx.stageId(tree.id)) ?? false),
       examplesCost: cost(ElemLabEntryKind.concept, _conceptAlready(ctx, tree)),
       stageCosts: [
         for (final stage in tree.stages)
@@ -500,12 +512,17 @@ class _ElemCourseScreenState extends ConsumerState<ElemCourseScreen> {
     if (!await _gate(tree, ElemLabEntryKind.concept, label: '${tree.title} 개념 보기')) return;
     if (!mounted) return;
     _rememberLast(tree: tree, activity: '개념정리');
+    final startedAt = DateTime.now();
     final done = await _push(ElemConceptScreen(
       title: tree.title,
       screens: tree.screens,
       finishLabel: tree.examples.isNotEmpty ? '유형 예제 보기' : '이 유형으로 연습',
     ));
-    if (!done || !mounted) return;
+    if (!mounted) return;
+    if (!done) {
+      await _midExitNudge(startedAt, completed: false, treeId: tree.id);
+      return;
+    }
     await _store?.markConceptSeen(tree.id);
     if (tree.examples.isNotEmpty) {
       await _openExamples(tree);
@@ -518,16 +535,38 @@ class _ElemCourseScreenState extends ConsumerState<ElemCourseScreen> {
     if (!await _gate(tree, ElemLabEntryKind.concept, label: '${tree.title} 유형 예제')) return;
     if (!mounted) return;
     _rememberLast(tree: tree, activity: '유형 예제');
+    final startedAt = DateTime.now();
     final done = await _push(ElemConceptScreen(
       title: '${tree.title} 유형 예제',
       screens: tree.examples,
       finishLabel: '이 유형으로 연습',
     ));
-    if (done && mounted) await _runPractice(tree, 0);
+    if (!mounted) return;
+    if (done) {
+      await _runPractice(tree, 0);
+    } else {
+      await _midExitNudge(startedAt, completed: false, treeId: tree.id);
+    }
+  }
+
+  /// 학습을 끝내지 않고 나왔을 때, 간헐 규칙에 맞으면 아랫단원 추천 팝업을 띄운다.
+  Future<void> _midExitNudge(
+    DateTime startedAt, {
+    required bool completed,
+    String? treeId,
+    String? unitId,
+  }) async {
+    if (completed || !mounted) return;
+    await maybeShowMidExitSupportDialog(
+      context,
+      completed: completed,
+      stayed: DateTime.now().difference(startedAt),
+      recommendations: () => LowerContentMapper.forMath(treeId: treeId, unitId: unitId),
+    );
   }
 
   /// 연습 화면이 다른 단계 번호를 돌려주면 이어서 연다.
-  Future<void> _runPractice(ElemTree tree, int first) async {
+  Future<void> _runPractice(ElemTree tree, int first, {bool skipFirstGuidance = false}) async {
     final unit = _course?.unitOfTree(tree.id);
     final wasDone = unit != null && _foundationDone(unit) && _treeDone(unit.applied);
     var goFinal = false;
@@ -545,11 +584,15 @@ class _ElemCourseScreenState extends ConsumerState<ElemCourseScreen> {
       }
       if (!mounted) return;
       _rememberLast(tree: tree, activity: stage.title);
+      final startedAt = DateTime.now();
+      final exitFlag = LearningExitFlag();
       final r = await Navigator.of(context).push<Object?>(
         MaterialPageRoute<Object?>(
           builder: (_) => ElemPracticeScreen(
             tree: tree,
             stageIndex: idx,
+            skipTypeGuidance: idx == first && skipFirstGuidance,
+            exitFlag: exitFlag,
             store: _store,
             enableSound: widget.enableSound,
             questionCount: _count,
@@ -557,6 +600,9 @@ class _ElemCourseScreenState extends ConsumerState<ElemCourseScreen> {
           ),
         ),
       );
+      if (exitFlag.completed && unit != null) {
+        widget.onPracticeCompleted?.call(unit.id);
+      }
       _countOverride = null;
       if (mounted) setState(() {});
       next = r is int ? r : null;
@@ -567,6 +613,9 @@ class _ElemCourseScreenState extends ConsumerState<ElemCourseScreen> {
       if (r is ElemGoUnit) {
         await _goUnit(r);
         return;
+      }
+      if (r == null && next == null && !exitFlag.completed) {
+        await _midExitNudge(startedAt, completed: false, treeId: tree.id);
       }
     }
     // 유형을 모두 통과해 결과 화면에서 「총괄평가로」를 고르면 바로 이어서 연다.
@@ -611,16 +660,146 @@ class _ElemCourseScreenState extends ConsumerState<ElemCourseScreen> {
     );
   }
 
+  // Unscored, independently reviewed content-only entry. Existing
+  // practice remains exactly as before. Completing review returns here.
+  Future<bool> _middleReviewMenu(String title, List<MiddleReviewEntry> entries, String route, {required bool advanced}) async {
+    if(entries.isEmpty) return true;
+    while(mounted){
+      final picked=await showDialog<String>(context:context,builder:(ctx)=>AlertDialog(
+        title:Text(title),scrollable:true,
+        content:Column(mainAxisSize:MainAxisSize.min,crossAxisAlignment:CrossAxisAlignment.stretch,children:[
+          for(final e in entries) OutlinedButton(
+            key:ValueKey('middle-entry-$route-${e.typeId}'),
+            onPressed:()=>Navigator.of(ctx).pop(e.typeId),
+            child:Text('① 유형정리 · ${e.title}')),
+          const Text('유형정리는 무점수 학습이며 기존 진도와 별개입니다.'),
+        ]),
+        actions:[FilledButton(
+          key:ValueKey('middle-existing-$route'),onPressed:()=>Navigator.of(ctx).pop('existing'),
+          child:Text(advanced?'② 기존 학습·문제풀이':'② 문제풀이'))]));
+      if(!mounted||picked==null)return false;
+      if(picked=='existing')return true;
+      final entry=entries.firstWhere((e)=>e.typeId==picked);
+      final done=await _push(MiddleReviewScreen(entry:entry));
+      if(!mounted)return false;
+      if(!done)return false;
+    }
+    return false;
+  }
+
   /// 유형은 앞선 유형의 통과 여부와 관계없이 시작할 수 있다.
   Future<void> _openStage(ElemTree tree, int i) async {
     if (!mounted) return;
-    await _runPractice(tree, i);
+    final stage = tree.stages[i];
+    if(widget.grade==7||widget.grade==8||widget.grade==9){
+      final middle=middleReviewCatalog.direct(grade:widget.grade,tree:tree.id,stage:stage.id,type:stage.typeId);
+      if(!await _middleReviewMenu(stage.title,middle,stage.id,advanced:false)||!mounted)return;
+    }
+    final reviews = h1ReviewsForStage(stage.id);
+    if (reviews.isEmpty) {
+      await _runPractice(tree, i);
+      return;
+    }
+    // Same existing stage; only the display-level entry choice is new.
+    final pick = await showDialog<String>(
+      context: context,
+      builder: (ctx) => AlertDialog(
+        title: Text(stage.title),
+        scrollable: true,
+        content: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            for (final review in reviews)
+              OutlinedButton(
+                key: ValueKey('elem-basic-review-${stage.id}-${review.code}'),
+                onPressed: () => Navigator.of(ctx).pop(review.code),
+                child: Text(reviews.length == 1
+                    ? '① 유형정리'
+                    : '① 유형정리 · ${review.title}'),
+              ),
+          ],
+        ),
+        actions: [
+          SizedBox(
+            width: double.infinity,
+            child: FilledButton(
+              key: ValueKey('elem-basic-practice-${stage.id}'),
+              onPressed: () => Navigator.of(ctx).pop('practice'),
+              child: const Text('② 문제풀이'),
+            ),
+          ),
+        ],
+      ),
+    );
+    if (!mounted || pick == null) return;
+    var skipGuidance = h1SkipLegacyGuidance(stage.id);
+    if (pick != 'practice') {
+      final review = reviews.firstWhere((r) => r.code == pick);
+      final astra = h1AstraReviewFor(stage.id, review.code);
+      final go = await _push(astra != null ? H1AstraReviewScreen(review: astra) : ElemConceptScreen(
+        title: '${review.title} · ${review.difficulty} 유형정리',
+        screens: review.screens,
+        wrapChoices: true,
+        useTreeRecap: false,
+        finishLabel: '문제풀이 시작',
+      ));
+      if (!mounted || !go) return;
+      // F2 is the introductory lesson. If PRM-1's F4 lesson was not
+      // selected, preserve the existing adjacency-specific practice guide.
+      if (review.code == 'F2') skipGuidance = false;
+    }
+    await _runPractice(tree, i, skipFirstGuidance: skipGuidance);
   }
 
   ElemFinalState _finalState(ElemTree t) {
     if (!ElemFinalAssessment.exists(t)) return ElemFinalState.none;
     if (_store?.passed(ElemFinalAssessment.stageId(t)) ?? false) return ElemFinalState.passed;
     return ElemFinalState.open;
+  }
+
+  /// 소단원 개념 OX 퀴즈(`<treeId>/ox`). 기존 `<treeId>/check` 키와 분리해 저장한다.
+  Future<void> _openConceptOx(ElemTree tree) async {
+    final bank = ElemConceptOxBank.of(tree.id);
+    if (bank.isEmpty || !mounted) return;
+    final oxId = ElemConceptOx.stageId(tree.id);
+    if (!await _gate(
+      tree,
+      ElemLabEntryKind.practice,
+      label: '${tree.title} ${ElemConceptOx.title}',
+      stageId: oxId,
+    )) {
+      return;
+    }
+    if (!mounted) return;
+    _rememberLast(tree: tree, activity: ElemConceptOx.title);
+    final qCount = _count < bank.length ? _count : bank.length;
+    final startedAt = DateTime.now();
+    final exitFlag = LearningExitFlag();
+    final r = await Navigator.of(context).push<Object?>(
+      MaterialPageRoute<Object?>(
+        builder: (_) => ElemPracticeScreen(
+          tree: ElemConceptOx.treeFor(tree, bank),
+          stageIndex: 0,
+          store: _store,
+          enableSound: widget.enableSound,
+          skipTypeGuidance: true,
+          questionCount: qCount,
+          problemSet: (random) => ElemConceptOx.buildSet(bank, random, count: qCount),
+          contentGrade: widget.grade,
+          exitFlag: exitFlag,
+        ),
+      ),
+    );
+    _countOverride = null;
+    if (mounted) setState(() {});
+    if (r is ElemGoUnit && mounted) {
+      await _goUnit(r);
+      return;
+    }
+    if (!exitFlag.completed && mounted) {
+      await _midExitNudge(startedAt, completed: false, treeId: tree.id);
+    }
   }
 
   /// 소단원 총괄평가도 유형 완료와 관계없이 도전할 수 있다.
@@ -857,8 +1036,25 @@ class _ElemCourseScreenState extends ConsumerState<ElemCourseScreen> {
     _prefsCache ??= await _prefs();
     if (!mounted) return;
     final row = _advancedRowsFor(unit, ladder).firstWhere((r) => r.level.number == level);
+    if((widget.grade==7||widget.grade==8||widget.grade==9)&&!row.locked){
+      final route=ElemAdvanced.stageId(base.id,level);
+      final middle=middleReviewCatalog.advanced(grade:widget.grade,unit:unit.id,
+          tree:base.id,level:level,slots:step.typeTitles.length);
+      if(!await _middleReviewMenu('${unit.title} · ${step.displayDifficulty ?? step.level.badge}',middle,route,advanced:true)||!mounted)return;
+    }
     final guide = step.guideScreens;
     final plans = ElemAdvancedStudyCatalog.plans(unit.id, step);
+    if (!row.locked && plans != null && !step.directTypeReview && plans.any((p) => p.coaching != null)) {
+      _rememberLast(unit: unit, tree: base, activity: step.displayDifficulty ?? step.level.badge);
+      await Navigator.of(context).push<void>(MaterialPageRoute(builder: (_) =>
+        ElemAdvancedStudyScreen(base: base, step: step, plans: plans,
+          store: _store, enableSound: widget.enableSound, practiceCount: _count,
+          contentGrade: widget.grade,
+          levelLabel: step.level.badgeForGrade(widget.grade),
+          onAssessmentReward: (ok) => _claimAdvancedReward(ladder.treeId, step.level.number, ok))));
+      if (mounted) setState(() {});
+      return;
+    }
     final pick = await showElemAdvancedLevelSheet(
       context: context,
       unitTitle: unit.title,
@@ -866,25 +1062,36 @@ class _ElemCourseScreenState extends ConsumerState<ElemCourseScreen> {
       step: step,
       lockedWhy: '',
       hasGuide: guide.isNotEmpty,
-      hasTypeStudy: plans != null,
+      hasTypeStudy: plans != null && !step.directTypeReview,
+      directTypeReview: step.directTypeReview,
     );
     if (pick == null || !mounted) return;
-    _rememberLast(unit: unit, tree: base, activity: step.level.badge);
-    if (pick == ElemAdvancedEntry.types && plans != null && !row.locked) {
+    _rememberLast(unit: unit, tree: base, activity: step.displayDifficulty ?? step.level.badge);
+    if (pick == ElemAdvancedEntry.types && plans != null && !row.locked && !step.directTypeReview) {
       await Navigator.of(context).push<void>(MaterialPageRoute(builder: (_) =>
         ElemAdvancedStudyScreen(base: base, step: step, plans: plans,
           store: _store, enableSound: widget.enableSound, practiceCount: _count,
           contentGrade: widget.grade,
-          levelLabel: step.level.badgeForGrade(widget.grade))));
+          levelLabel: step.level.badgeForGrade(widget.grade),
+          onAssessmentReward: (ok) => _claimAdvancedReward(ladder.treeId, step.level.number, ok))));
+      if (mounted) setState(() {});
       return;
     }
     if (pick == ElemAdvancedEntry.concept) {
+      final startedAt = DateTime.now();
       final go = await _push(ElemConceptScreen(
-        title: '${unit.title} · ${step.level.badge} 개념정리',
+        title: '${unit.title} · ${step.displayDifficulty ?? step.level.badge} ${step.directTypeReview ? '유형정리' : '개념정리'}',
         screens: guide,
+        wrapChoices: step.directTypeReview,
+        useTreeRecap: !step.directTypeReview,
         finishLabel: row.locked ? '닫기' : '문제풀이 시작',
       ));
-      if (!go || row.locked || !mounted) return;
+      if (!mounted) return;
+      if (!go) {
+        await _midExitNudge(startedAt, completed: false, unitId: unit.id, treeId: base.id);
+        return;
+      }
+      if (row.locked) return;
     }
     await _runAdvancedPractice(unit, base, ladder, step);
   }
@@ -897,17 +1104,21 @@ class _ElemCourseScreenState extends ConsumerState<ElemCourseScreen> {
   ) async {
     final level = step.level.number;
     final nextStep = ladder.step(level + 1);
+    final startedAt = DateTime.now();
+    final exitFlag = LearningExitFlag();
     final r = await Navigator.of(context).push<Object?>(
       MaterialPageRoute<Object?>(
         builder: (_) => ElemPracticeScreen(
           tree: ElemAdvanced.treeFor(base, step),
+          skipTypeGuidance: step.directTypeReview,
+          exitFlag: exitFlag,
           stageIndex: 0,
           store: _store,
           enableSound: widget.enableSound,
           questionCount: _count,
           onRunReward: (ok) => _claimAdvancedReward(ladder.treeId, level, ok),
           nextLevel: nextStep?.level.number,
-          nextLevelLabel: nextStep == null ? null : '다음: ${nextStep.level.badgeForGrade(widget.grade)}',
+          nextLevelLabel: nextStep == null ? null : '다음: ${nextStep.badgeForGrade(widget.grade)}',
         ),
       ),
     );
@@ -916,6 +1127,9 @@ class _ElemCourseScreenState extends ConsumerState<ElemCourseScreen> {
     if (r is ElemGoUnit && mounted) await _goUnit(r);
     // 통과 후 「다음 레벨」을 고르면 그 레벨 시트(개념정리 · 문제풀이)를 이어서 연다.
     if (r is ElemGoNextLevel && mounted) await _openAdvancedLevel(unit, ladder, r.level);
+    if (r == null && !exitFlag.completed && mounted) {
+      await _midExitNudge(startedAt, completed: false, unitId: unit.id, treeId: base.id);
+    }
   }
 
   /// 심화 Lv 3·4 최초 클리어 보상(별빛 결정). 받았으면 결과 화면 배지 글을 돌려준다.
@@ -1121,6 +1335,8 @@ class _ElemCourseScreenState extends ConsumerState<ElemCourseScreen> {
       switch (choice.step) {
         case ElemSubunitStep.concept:
           if (await _conceptWithPrereqAsk(unit, tree)) return;
+        case ElemSubunitStep.oxQuiz:
+          await _openConceptOx(tree);
         case ElemSubunitStep.examples:
           await _openExamples(tree);
         case ElemSubunitStep.stage:

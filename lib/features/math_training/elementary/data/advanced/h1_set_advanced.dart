@@ -10,9 +10,12 @@ library;
 
 import 'dart:math';
 
+import 'h1_set_hard_addon.dart';
+
 import 'package:morpheusmath/features/math_training/elementary/data/advanced/h1_set_guides.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/elem_gen_kit.dart' show eunNeun, eulReul, yeyo;
 import 'package:morpheusmath/features/math_training/elementary/data/high1_set_kit.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/high1_fn_kit.dart' show fga, fgo;
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_advanced.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_course.dart';
 
@@ -136,10 +139,13 @@ ElemAdvancedItem _lv2Compare(Random r) {
   ));
 }
 
-ElemAdvancedItem h1SetLv2(Random r, int i) => switch (i % 3) {
+ElemAdvancedItem h1SetLv2(Random r, int i) => switch (i % 6) {
       0 => _lv2Hap(r),
       1 => _lv2Subsets(r),
-      _ => _lv2Compare(r),
+      2 => _lv2Compare(r),
+      3 => h1SetHardGenLv2(r, 0),
+      4 => h1SetHardGenLv2(r, 1),
+      _ => h1SetHardGenLv2(r, 2),
     };
 
 // ───────────────────────── Lv 3 ─────────────────────────
@@ -221,10 +227,13 @@ ElemAdvancedItem _lv3Three(Random r) {
   ));
 }
 
-ElemAdvancedItem h1SetLv3(Random r, int i) => switch (i % 3) {
+ElemAdvancedItem h1SetLv3(Random r, int i) => switch (i % 6) {
       0 => _lv3Laws(r),
       1 => _lv3MaxMin(r),
-      _ => _lv3Three(r),
+      2 => _lv3Three(r),
+      3 => h1SetHardGenLv3(r, 0),
+      4 => h1SetHardGenLv3(r, 1),
+      _ => h1SetHardGenLv3(r, 2),
     };
 
 // ───────────────────────── Lv 4 ─────────────────────────
@@ -298,10 +307,13 @@ ElemAdvancedItem _lv4AtLeast(Random r) {
     final ans = (pow2(odd) - 1) * (pow2(even) - 1);
     return _item(numQ(
       '집합 ${rangeText(n)}의 부분집합 중 홀수와 짝수를 각각 적어도 하나씩 원소로 갖는 것의 개수는?',
-      ans,
-      '풀이 1(곱으로 나누기): 홀수 $odd개로 만드는 공집합이 아닌 부분 2${sup(odd)} − 1 = ${pow2(odd) - 1}가지, 짝수 $even개도 2${sup(even)} − 1 = ${pow2(even) - 1}가지라서 ${pow2(odd) - 1} × ${pow2(even) - 1} = ${yo(ans)}.\n'
-          '풀이 2(여사건): 전체 ${pow2(n)}개에서 홀수가 없는 ${pow2(even)}개, 짝수가 없는 ${pow2(odd)}개를 빼고 두 번 뺀 ∅ 1개를 더하면 ${pow2(n)} − ${pow2(even)} − ${pow2(odd)} + 1 = ${yo(ans)}.\n'
-          '발상 트리거: 조건이 서로 다른 원소 묶음에 따로 걸리면 곱(풀이 1), 하나의 「적어도」면 여사건(풀이 2)이 빨라요.',
+      ans,'학생: 홀수도 적어도 하나, 짝수도 적어도 하나씩 넣으라니 경우를 다 나눠야 하나요?\n'
+'호롱: 홀수 묶음과 짝수 묶음은 겹치지 않으니까 따로 골라 곱하면 훨씬 깔끔해요. '
+'홀수 $odd개로 만들 수 있는 부분집합은 2${sup(odd)} = ${pow2(odd)}개인데, 하나도 안 고르는 공집합 1개를 빼면 ${pow2(odd) - 1}가지예요. '
+'짝수 $even개도 마찬가지로 공집합을 빼면 2${sup(even)} − 1 = ${pow2(even) - 1}가지예요.\n'
+'호롱: 두 선택을 곱하면 ${pow2(odd) - 1} × ${pow2(even) - 1} = ${yo(ans)}. '
+'(여사건으로 전체 ${pow2(n)}개에서 홀수 없음 ${pow2(even)}개와 짝수 없음 ${pow2(odd)}개를 빼고, 두 번 빠진 공집합 1개를 다시 더해도 같은 답이에요.)\n'
+'기억: 겹치지 않는 묶음마다 「적어도 하나」가 걸리면 (2ᵃ − 1)(2ᵇ − 1)로 곱해요.',
     ));
   }
   final n = rnd(r, 6, 9), k = rnd(r, 2, 4);
@@ -309,9 +321,11 @@ ElemAdvancedItem _lv4AtLeast(Random r) {
   final ans = pow2(n) - pow2(n - k);
   return _item(numQ(
     'U = ${rangeText(n)}, A = ${setText(a)}일 때, U의 부분집합 X 중 A ∩ X ≠ ∅인 것의 개수는?',
-    ans,
-    'A ∩ X ≠ ∅은 「A의 원소를 적어도 하나 갖는다」는 뜻이에요. 전체 2${sup(n)} = ${pow2(n)}개에서 A의 원소를 하나도 갖지 않는 2${sup(n - k)} = ${pow2(n - k)}개를 빼면 ${yo(ans)}.\n'
-        '발상 트리거: 「≠ ∅」은 「적어도 하나」예요. 「= ∅」인 경우를 세어 전체에서 빼요.',
+    ans,'학생: A ∩ X ≠ ∅이면 A의 원소를 1개, 2개, … 갖는 경우를 다 나눠서 더해야 하나요?\n'
+'호롱: 그렇게 나눠도 되지만, 「적어도 하나 갖는다」는 반대 경우인 「하나도 안 갖는다(A ∩ X = ∅)」를 빼는 게 훨씬 빨라요. '
+'전체 부분집합은 2${sup(n)} = ${pow2(n)}개이고, A의 원소 $k개를 모두 제외하고 나머지 ${n - k}개로만 만든 부분집합은 2${sup(n - k)} = ${pow2(n - k)}개예요.\n'
+'호롱: 따라서 전체에서 반대 경우를 빼면 ${pow2(n)} − ${pow2(n - k)} = ${yo(ans)}.\n'
+'기억: 「A ∩ X ≠ ∅」은 「적어도 하나 포함」이므로 전체 2ⁿ에서 제외 경우 2ⁿ⁻ᵏ를 빼요.',
   ));
 }
 
@@ -322,32 +336,40 @@ ElemAdvancedItem _lv4Infer(Random r) {
     case 0:
       return _item(numQ(
         'n(U) = $u, n(A) = $a, n(B) = $b, n(Aᶜ ∩ Bᶜ) = $out일 때, n(A ∩ B)의 값은?',
-        both,
-        'Aᶜ ∩ Bᶜ = (A ∪ B)ᶜ이니 n(A ∪ B) = $u − $out = ${yo(u - out)}. n(A ∩ B) = $a + $b − ${u - out} = ${yo(both)}.\n'
-            '발상 트리거: 여집합끼리의 교집합은 드모르간으로 합집합의 여집합으로 바꿔요.',
+        both,'학생: n(Aᶜ ∩ Bᶜ) = ${fga(out)} 주어졌는데, 여집합끼리 교집합이라 벤 다이어그램에서 어디인지 헷갈려요.\n'
+'호롱: 드모르간 법칙으로 묶으면 Aᶜ ∩ Bᶜ = (A ∪ B)ᶜ이에요. 즉 A ∪ B 바깥쪽의 원소가 $out개라는 뜻이죠. '
+'전체 n(U) = $u에서 바깥 $out개를 빼면 n(A ∪ B) = $u − $out = ${yo(u - out)}.\n'
+'호롱: 이제 합집합 공식 n(A ∪ B) = n(A) + n(B) − n(A ∩ B)에 넣으면 n(A ∩ B) = $a + $b − ${u - out} = ${yo(both)}.\n'
+'기억: Aᶜ ∩ Bᶜ = (A ∪ B)ᶜ으로 먼저 바꾼 뒤 전체에서 빼서 합집합 개수를 구해요.',
       ));
     case 1:
       return _item(numQ(
         'n(U) = $u, n(Aᶜ) = ${u - a}, n(Bᶜ) = ${u - b}, n(Aᶜ ∪ Bᶜ) = ${u - both}일 때, n(A ∪ B)의 값은?',
-        a + b - both,
-        'n(A) = $u − ${u - a} = $a, n(B) = $u − ${u - b} = ${yo(b)}. Aᶜ ∪ Bᶜ = (A ∩ B)ᶜ이니 n(A ∩ B) = $u − ${u - both} = ${yo(both)}. '
-            'n(A ∪ B) = $a + $b − $both = ${yo(a + b - both)}.',
+        a + b - both,'학생: 여집합 개수가 세 개나 나와서 어디부터 정리해야 할지 모르겠어요.\n'
+'호롱: 하나씩 전체 n(U) = $u에서 빼서 원래 집합 개수로 바꾸면 쉬워요! '
+'먼저 n(A) = $u − ${u - a} = $a, n(B) = $u − ${u - b} = ${yo(b)}. '
+'또 드모르간 법칙으로 Aᶜ ∪ Bᶜ = (A ∩ B)ᶜ이므로 n(A ∩ B) = $u − ${u - both} = ${yo(both)}.\n'
+'호롱: 이제 n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = $a + $b − $both = ${yo(a + b - both)}.\n'
+'기억: 여집합 조건은 모두 n(U)에서 빼 원래 집합과 교집합 개수로 바꾼 뒤 공식에 넣어요.',
       ));
     default:
       return _item(numQ(
         'n(A ∪ B) = ${onlyA + onlyB + both}, n(A − B) = $onlyA, n(B − A) = $onlyB일 때, n(A) × n(B)의 값은?',
-        a * b,
-        'A ∪ B = (A − B) ∪ (A ∩ B) ∪ (B − A)이고 겹치지 않으니 n(A ∩ B) = ${onlyA + onlyB + both} − $onlyA − $onlyB = ${yo(both)}. '
-            'n(A) = $a, n(B) = $b이니 곱은 ${yo(a * b)}.',
+        a * b,'학생: n(A − B)랑 n(B − A)는 아는데 n(A)와 n(B)를 구하려면 교집합 개수가 필요하지 않나요?\n'
+'호롱: 맞아요! 벤 다이어그램을 보면 A ∪ B는 서로 겹치지 않는 세 조각 (A − B), (A ∩ B), (B − A)로 딱 나뉘어요. '
+'그래서 n(A ∩ B) = ${onlyA + onlyB + both} − $onlyA − $onlyB = ${yo(both)}.\n'
+'호롱: 그러면 n(A) = $onlyA + $both = $a, n(B) = $onlyB + $both = ${fgo(b)}이고, 구하는 곱은 $a × $b = ${yo(a * b)}.\n'
+'기억: A ∪ B를 세 겹치지 않는 영역으로 나누면 교집합 개수가 바로 나와요.',
         figure: venn2(),
       ));
   }
 }
 
-ElemAdvancedItem h1SetLv4(Random r, int i) => switch (i % 3) {
+ElemAdvancedItem h1SetLv4(Random r, int i) => switch (i % 4) {
       0 => _lv4Mult(r),
       1 => _lv4AtLeast(r),
-      _ => _lv4Infer(r),
+      2 => _lv4Infer(r),
+      _ => h1SetHardGenLv4(r),
     };
 
 final ElemAdvancedLadder h1SetLadder = ElemAdvancedLadder(
@@ -358,7 +380,7 @@ final ElemAdvancedLadder h1SetLadder = ElemAdvancedLadder(
       level: ElemAdvancedLevel.applied,
       title: 'ㄱ·ㄴ·ㄷ 판단 · 조건 붙은 부분집합 · 풀이 비교',
       summary: '구체적인 집합으로 ㄱ·ㄴ·ㄷ을 판단하고, 반드시 포함 · 제외 · 적어도 하나 조건의 부분집합을 세고, 두 풀이를 비교해요.',
-      typeTitles: const ['ㄱ·ㄴ·ㄷ 집합 판단', '조건 붙은 부분집합 세기', '풀이 1 vs 풀이 2'],
+      typeTitles: const ['ㄱ·ㄴ·ㄷ 집합 판단', '조건 붙은 부분집합 세기', '풀이 1 vs 풀이 2', '세 과목 정확히 둘 최대·최소', '대칭차집합과 포함·배제', 'B ∖ A 합 조건 순서쌍'],
       seconds: 70,
       gen: h1SetLv2,
       guideSource: h1SetGuideLv2,
@@ -367,7 +389,7 @@ final ElemAdvancedLadder h1SetLadder = ElemAdvancedLadder(
       level: ElemAdvancedLevel.deep,
       title: '집합의 법칙 · 최댓값과 최솟값 · 세 집합',
       summary: '집합의 법칙을 반례로 판단하고, n(A ∩ B)의 범위를 두 가지 풀이로 구하고, 세 집합의 원소의 개수를 구해요.',
-      typeTitles: const ['ㄱ·ㄴ·ㄷ 집합의 법칙', 'n(A ∩ B)의 최댓값 · 최솟값', '세 집합의 원소의 개수'],
+      typeTitles: const ['ㄱ·ㄴ·ㄷ 집합의 법칙', 'n(A ∩ B)의 최댓값 · 최솟값', '세 집합의 원소의 개수', '합·곱 배수 조건 부분집합', '배수 집합 삼중 대칭차집합', '조건제시법 U 경계 합집합'],
       seconds: 95,
       gen: h1SetLv3,
       guideSource: h1SetGuideLv3,
@@ -376,7 +398,7 @@ final ElemAdvancedLadder h1SetLadder = ElemAdvancedLadder(
       level: ElemAdvancedLevel.top,
       title: '배수 집합 Aₖ · 여사건으로 세기 · 영역 추론',
       summary: '배수 집합의 포함 관계와 연산을 판단하고, 「적어도 하나」 조건을 여사건으로 세고, 여집합 조건에서 영역을 거꾸로 추론해요.',
-      typeTitles: const ['배수 집합 Aₖ ㄱ·ㄴ·ㄷ', '여사건으로 부분집합 세기', '조건으로 영역 추론'],
+      typeTitles: const ['배수 집합 Aₖ ㄱ·ㄴ·ㄷ', '여사건으로 부분집합 세기', '조건으로 영역 추론', 'A∩B∩C=∅ 쌍별 교집합 최대·최소'],
       seconds: 120,
       gen: h1SetLv4,
       guideSource: h1SetGuideLv4,

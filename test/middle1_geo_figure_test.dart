@@ -11,6 +11,7 @@ import 'package:morpheusmath/features/math_training/elementary/domain/elem_cours
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_figure.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_figure_view.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_practice_screen.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/page_templates/elem_page_problem.dart';
 
 import 'elementary_upper_kit.dart';
 import 'mid2_geo_test_kit.dart' show geoFigureProblem, len, angAt;
@@ -178,7 +179,7 @@ void main() {
     }
   });
 
-  testWidgets('합동 · 평행선 그림이 그려지고, 연습 화면 왼쪽 [도형] 보기에 그림이 보인다', (tester) async {
+  testWidgets('합동 · 평행선 그림이 그려지고, 좌우 배치와 오른쪽 그림/연습장 전환이 원문을 보존한다', (tester) async {
     await setLandscape(tester);
     final r = Random(5);
     final con = _tree('중1-작도-03').stages.first.buildSet(r, count: 8);
@@ -194,9 +195,70 @@ void main() {
     await tester.pumpWidget(elemTestApp(ElemPracticeScreen(tree: tree, stageIndex: 0, random: Random(4), store: store, enableSound: false, questionCount: 4)));
     await tester.pump();
     expect(tester.takeException(), isNull);
-    // 그림은 왼쪽 카드의 [도형] 보기에서 크게 보인다.
-    await tester.tap(find.byKey(const ValueKey('elem-problem-tab-figure')));
+    // 현재 화면은 도형의 좌우 배치를 바꾸며, 오른쪽 도형/연습장 탭은
+    // 도형이 오른쪽일 때만 표시한다. 실제 도형 하나와 원문을 보존한다.
+    final question = find.byKey(const ValueKey('elem-problem-question'));
+    final inline = find.byKey(const ValueKey('elem-problem-inline-figure'));
+    final right = find.byKey(const ValueKey('elem-problem-view-figure'));
+    final toggle = find.byKey(const ValueKey('elem-figure-place-toggle'));
+    final geo = find.byKey(const ValueKey('elem-geo'), skipOffstage: false);
+    final padTab = find.byKey(const ValueKey('elem-right-tab-pad'));
+    final figureTab = find.byKey(const ValueKey('elem-right-tab-figure'));
+    final body = tester.widget<ElemProblemPracticeBody>(find.byType(ElemProblemPracticeBody));
+    final original = body.problem;
+    final prefs = await SharedPreferences.getInstance();
+    final before = {for (final key in prefs.getKeys()) key: prefs.get(key)};
+    void unchanged() {
+      expect(tester.widget<ElemProblemPracticeBody>(find.byType(ElemProblemPracticeBody)).problem, same(original));
+      expect(geo, findsOneWidget);
+      expect(find.byKey(const ValueKey('elem-solution-figure')), findsNothing);
+      expect({for (final key in prefs.getKeys()) key: prefs.get(key)}, before);
+      expect(tester.takeException(), isNull);
+    }
+    void leftFigure() {
+      expect(inline, findsOneWidget);
+      expect(find.descendant(of: question, matching: geo), findsOneWidget);
+      expect(right, findsNothing);
+      expect(padTab, findsNothing);
+      expect(figureTab, findsNothing);
+      expect(find.byKey(const ValueKey('elem-scratch-0')), findsOneWidget);
+      unchanged();
+    }
+    void rightFigure() {
+      expect(inline, findsNothing);
+      expect(find.descendant(of: question, matching: geo), findsNothing);
+      expect(find.descendant(of: right, matching: geo), findsOneWidget);
+      expect(padTab, findsOneWidget);
+      expect(figureTab, findsOneWidget);
+      expect(tester.widget<IndexedStack>(find.descendant(of: find.byKey(const ValueKey('elem-problem-pad-0')), matching: find.byType(IndexedStack))).index, 1);
+      unchanged();
+    }
+    expect(toggle, findsOneWidget);
+    if (original.figurePlacement == ElemFigurePlacement.left) {
+      leftFigure();
+    } else {
+      rightFigure();
+      await tester.tap(toggle);
+      await tester.pumpAndSettle();
+      leftFigure();
+    }
+    await tester.tap(toggle);
     await tester.pumpAndSettle();
-    expect(find.descendant(of: find.byKey(const ValueKey('elem-problem-question')), matching: find.byKey(const ValueKey('elem-geo'))), findsOneWidget);
+    rightFigure();
+    await tester.tap(padTab);
+    await tester.pumpAndSettle();
+    // IndexedStack keeps the hidden drawing alive; default finder must not expose it.
+    expect(right, findsNothing);
+    final hiddenRight = find.byKey(const ValueKey('elem-problem-view-figure'), skipOffstage: false);
+    expect(hiddenRight, findsOneWidget);
+    expect(tester.widget<IndexedStack>(find.descendant(of: find.byKey(const ValueKey('elem-problem-pad-0')), matching: find.byType(IndexedStack))).index, 0);
+    expect(find.byKey(const ValueKey('elem-scratch-0')), findsOneWidget);
+    unchanged();
+    await tester.tap(figureTab);
+    await tester.pumpAndSettle();
+    rightFigure();
+    await tester.tap(toggle);
+    await tester.pumpAndSettle();
+    leftFigure();
   });
 }

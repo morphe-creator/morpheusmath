@@ -9,6 +9,8 @@ library;
 
 import 'dart:math';
 
+import 'h1_prop_hard_addon.dart';
+
 import 'package:morpheusmath/features/math_training/elementary/data/advanced/h1_prop_guides.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/elem_gen_kit.dart' show eunNeun;
 import 'package:morpheusmath/features/math_training/elementary/data/high1_prop_kit.dart';
@@ -246,10 +248,14 @@ ElemAdvancedItem _lv3Quant(Random r) {
   ));
 }
 
-ElemAdvancedItem h1PropLv3(Random r, int i) => switch (i % 3) {
+ElemAdvancedItem h1PropLv3(Random r, int i) => switch (i % 7) {
       0 => _lv3Laws(r),
       1 => _lv3Amgm(r),
-      _ => _lv3Quant(r),
+      2 => _lv3Quant(r),
+      3 => h1PropHardGenLv3(r, 0),
+      4 => h1PropHardGenLv3(r, 1),
+      5 => h1PropHardGenLv3(r, 2),
+      _ => h1PropHardGenLv3(r, 3),
     };
 
 // ───────────────────────── Lv 4 ─────────────────────────
@@ -375,7 +381,7 @@ final ElemAdvancedLadder h1PropLadder = ElemAdvancedLadder(
       level: ElemAdvancedLevel.deep,
       title: '명제의 성질 · 등호 함정 · 모든과 어떤',
       summary: '명제 · 조건의 성질을 반례로 가리고, 산술 · 기하평균의 등호 함정을 피하고, 「모든 · 어떤」 명제를 판별식으로 풀어요.',
-      typeTitles: const ['ㄱ·ㄴ·ㄷ 명제의 성질', '산술 · 기하평균 등호 조건', '모든 · 어떤과 판별식'],
+      typeTitles: const ['ㄱ·ㄴ·ㄷ 명제의 성질', '산술 · 기하평균 등호 조건', '모든 · 어떤과 판별식', '세 모든·어떤 중 2개 참', '대우와 나머지 배수 명제', '절댓값·이차부등식 필요충분', '산술·기하·판별식 참 2개'],
       seconds: 100,
       gen: h1PropLv3,
       guideSource: h1PropGuideLv3,

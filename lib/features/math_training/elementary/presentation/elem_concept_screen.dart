@@ -60,7 +60,8 @@ class _ElemConceptScreenState extends State<ElemConceptScreen> {
   final Map<int, int> _picked = {};
   var _inRecap = false;
 
-  ElemScreen get _screen => widget.screens[_page];
+  ElemScreen get _screen =>
+      widget.screens[_page.clamp(0, widget.screens.length - 1)];
 
   void _finish() {
     if (widget.onFinish != null) {
@@ -94,6 +95,39 @@ class _ElemConceptScreenState extends State<ElemConceptScreen> {
       );
     }
     final n = widget.screens.length;
+    if (n == 0) {
+      return ElemPageScaffold(
+        title: widget.title,
+        right: '',
+        body: const Center(
+          child: Padding(
+            padding: EdgeInsets.all(24),
+            child: Text(
+              '이 유형은 별도 개념 안내 없이 바로 문제풀이로 이어져요.',
+              textAlign: TextAlign.center,
+              style: TextStyle(fontSize: 16, fontWeight: FontWeight.w700),
+            ),
+          ),
+        ),
+        bottom: Row(
+          children: [
+            OutlinedButton(
+              key: const ValueKey('elem-concept-empty-close'),
+              style: elemOutlined(),
+              onPressed: () => Navigator.of(context).maybePop(false),
+              child: const Text('닫기'),
+            ),
+            const Spacer(),
+            FilledButton(
+              key: const ValueKey('elem-concept-finish'),
+              style: elemFilled(),
+              onPressed: _finish,
+              child: Text(widget.finishLabel),
+            ),
+          ],
+        ),
+      );
+    }
     final last = _page >= n - 1;
     final s = _screen;
     final figures = s.allFigures;

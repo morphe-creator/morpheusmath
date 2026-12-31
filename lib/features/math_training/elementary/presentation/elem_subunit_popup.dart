@@ -7,7 +7,9 @@ library;
 
 import 'package:flutter/material.dart';
 import 'elem_learning_choice_dialog.dart';
+import 'package:morpheusmath/features/math_training/elementary/data/elem_concept_ox_bank.dart';
 import 'package:morpheusmath/features/math_training/elementary/data/elem_progress_store.dart';
+import 'package:morpheusmath/features/math_training/elementary/domain/elem_concept_ox.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_course.dart';
 import 'package:morpheusmath/features/math_training/elementary/domain/elem_final_assessment.dart';
 import 'package:morpheusmath/features/math_training/elementary/presentation/elem_hollong.dart';
@@ -18,6 +20,7 @@ import 'package:morpheusmath/features/science/presentation/mech_energy/ey_concep
 
 enum ElemSubunitStep {
   concept,
+  oxQuiz,
   examples,
   stage,
   finalTest,
@@ -42,6 +45,7 @@ class ElemLabStarOffer {
     required this.redStars,
     required this.adminBypass,
     required this.conceptCost,
+    this.oxCost = 0,
     required this.examplesCost,
     required this.stageCosts,
     required this.drillCost,
@@ -54,6 +58,7 @@ class ElemLabStarOffer {
   final int redStars;
   final bool adminBypass;
   final int conceptCost;
+  final int oxCost;
   final int examplesCost;
   final List<int> stageCosts;
   final int drillCost;
@@ -170,6 +175,7 @@ class _SubunitPopupBodyState extends State<_SubunitPopupBody> {
     final seen = widget.store?.conceptSeen(tree.id) ?? false;
     final offer = widget.starOffer;
     final conceptCost = _owned ? 0 : (offer?.conceptCost ?? 0);
+    final oxCost = _owned ? 0 : (offer?.oxCost ?? 0);
     final examplesCost = _owned ? 0 : (offer?.examplesCost ?? 0);
     final drillCost = _owned ? 0 : (offer?.drillCost ?? 0);
     final finalCost = _owned ? 0 : (offer?.finalCost ?? 0);
@@ -183,6 +189,27 @@ class _SubunitPopupBodyState extends State<_SubunitPopupBody> {
         choice: const ElemSubunitChoice(ElemSubunitStep.concept),
         done: seen,
       ),
+      if (!applied && ElemConceptOxBank.exists(tree.id))
+        () {
+          final oxId = ElemConceptOx.stageId(tree.id);
+          final oxPassed = _passed(oxId);
+          final oxTried = widget.store?.attempted(oxId) ?? false;
+          final oxCount = ElemConceptOxBank.of(tree.id).length;
+          return _Row(
+            buttonKey: ValueKey('elem-ox-quiz-${tree.id}'),
+            icon: oxPassed ? Icons.check_circle : Icons.fact_check_outlined,
+            title: ElemConceptOx.title,
+            sub: (oxTried
+                    ? _record(oxId)
+                    : '개념을 O/X로 점검해요 ($oxCount문항 은행 · 90% 이상 통과)') +
+                _starHint(oxCost),
+            label: oxPassed ? '다시' : '시작',
+            choice: const ElemSubunitChoice(ElemSubunitStep.oxQuiz),
+            done: oxPassed,
+            gradeLabel: widget.store?.bestGrade(oxId)?.label,
+            gradeKey: ValueKey('elem-stage-grade-$oxId'),
+          );
+        }(),
       if (tree.examples.isNotEmpty)
         _Row(
           buttonKey: ValueKey('elem-open-examples-${tree.id}'),

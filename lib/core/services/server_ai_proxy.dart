@@ -2,6 +2,7 @@ import 'dart:convert';
 
 import 'package:cloud_functions/cloud_functions.dart';
 import 'package:firebase_auth/firebase_auth.dart';
+import 'package:morpheusmath/core/services/family_access_policy.dart';
 import 'package:flutter/foundation.dart';
 import 'package:morpheusmath/core/services/cloud_ai_client.dart';
 import 'package:morpheusmath/core/constants/admin_config.dart';
@@ -81,6 +82,7 @@ class ServerAiProxy {
       diagnostic.providerUsed == 'grok' && diagnostic.fallbackFrom == 'openai';
 
   static bool get _developerDiagnosticsEnabled =>
+      FamilyAccessPolicy.externalAiAndMediaAllowed &&
       AdminConfig.isAdminEmail(FirebaseAuth.instance.currentUser?.email);
 
   static void _record(ServerAiDiagnostic diagnostic) {
@@ -123,6 +125,7 @@ class ServerAiProxy {
     String? requestId,
     int? attempt,
   }) async {
+    FamilyAccessPolicy.requireExternalAi();
     if (FirebaseAuth.instance.currentUser == null) {
       throw StateError('서버 AI를 쓰려면 Firebase 로그인이 필요합니다.');
     }

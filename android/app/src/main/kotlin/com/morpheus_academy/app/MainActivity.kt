@@ -14,6 +14,7 @@ import io.flutter.plugin.common.MethodChannel
 
 class MainActivity : FlutterActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
+        FamilyPushGate.reconcile(this)
         super.onCreate(savedInstanceState)
         // Keep the native window aligned with Flutter's explicit edge-to-edge
         // mode. Flutter consumes the insets; do not set a legacy cutout mode.
@@ -48,6 +49,11 @@ class MainActivity : FlutterActivity() {
 
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
         super.configureFlutterEngine(flutterEngine)
+        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "mophe/family_push_gate")
+            .setMethodCallHandler { call, result ->
+                if (call.method == "reconcile") result.success(FamilyPushGate.reconcile(this))
+                else result.notImplemented()
+            }
         MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "mophe/system_ui")
             .setMethodCallHandler { call, result ->
                 if (call.method == "enterImmersive") {

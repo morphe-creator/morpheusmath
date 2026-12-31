@@ -2,10 +2,14 @@ import 'dart:async';
 import 'dart:convert';
 
 import 'package:flutter/material.dart';
+import 'package:morpheusmath/core/learning_pass/learning_pass.dart';
+import 'package:morpheusmath/core/learning_pass/learning_pass_sheet.dart';
+import 'package:morpheusmath/features/learning_pass/new_classroom_learning_pass.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:morpheusmath/core/services/quiz_sound_service.dart';
 import 'package:morpheusmath/core/services/word_tts_service.dart';
+import 'package:morpheusmath/core/tts/english_reading_voice.dart';
 import 'package:morpheusmath/features/word_training/presentation/word_speech_input.dart';
 
 import 'elementary_horongi_game_screen.dart';
@@ -14,14 +18,62 @@ import 'english_eraser_guided_screen.dart';
 import 'english_stationery_choice_ladder.dart';
 import 'elementary_english_transfer.dart';
 import 'elementary_english_split.dart';
+import 'english_horongi_find.dart';
+
+part 'elementary_english_reading_modern.dart';
 
 const _assetDirectory = 'assets/english_reading/';
 const _lessonAsset = '${_assetDirectory}elementary_pilot.json';
 const _previewAsset = '${_assetDirectory}elementary_reviewed_preview.json';
+const _expandedAsset =
+    '${_assetDirectory}elementary_reading_e1_e6_reviewed.json';
 const _lastLessonKey = 'english_reading_last_reviewed_v1';
 const _ink = Color(0xff243747);
 const _accent = Color(0xff17645e);
 const _paper = Color(0xfff8f5e9);
+
+// Multipliers relative to the app's ordinary 0.45 TTS rate.
+const _readingSpeeds = <double>[0.5, 0.75, 1.0, 1.25, 1.5];
+typedef _RateSpeech = Future<void> Function(String, double, bool Function());
+typedef _RoleSpeech = Future<void> Function(String,double,bool Function(),EnglishReadingRole,bool);
+EnglishReadingRole _roleAt(ElementaryEnglishLesson lesson,int i) =>
+    readingRoleForSpeaker(i < lesson.scriptSpeakers.length ? lesson.scriptSpeakers[i] : null);
+String _readingSpeedLabel(double speed) => '${speed == 1 ? '1.0' : speed}×';
+Widget _readingSpeedButton(double speed, ValueChanged<double> change) =>
+    PopupMenuButton<double>(
+      key: const ValueKey('english-reading-speed'),
+      tooltip: '재생속도 조절',
+      initialValue: speed,
+      onSelected: change,
+      itemBuilder: (_) => [
+        for (final value in _readingSpeeds)
+          PopupMenuItem<double>(
+            key: ValueKey('english-reading-speed-$value'),
+            value: value,
+            child: Text(_readingSpeedLabel(value)),
+          ),
+      ],
+      child: Padding(
+        padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
+        child: Text(
+          _readingSpeedLabel(speed),
+          style: const TextStyle(
+            color: _accent,
+            fontWeight: FontWeight.w800,
+            fontSize: 14,
+          ),
+        ),
+      ),
+    );
+
+String? _meaningAt(ElementaryEnglishLesson lesson, int i) =>
+    i < lesson.fullKo.length ? lesson.fullKo[i]?.trim() : null;
+bool _allMeanings(ElementaryEnglishLesson lesson) =>
+    lesson.audioLines.isNotEmpty &&
+    List.generate(
+      lesson.audioLines.length,
+      (i) => i,
+    ).every((i) => (_meaningAt(lesson, i) ?? '').isNotEmpty);
 
 /// The surrounding school uses a dark theme, but reading uses light paper.
 ThemeData _readingPaperTheme(ThemeData surrounding) {
@@ -69,6 +121,14 @@ class ElementaryEnglishLesson {
     this.scriptSpeakers = const [],
     this.episodeId,
     this.transfer,
+    this.questions = const [],
+    this.titleEn,
+    this.theme = '일상',
+    this.vLevel,
+    this.pLevel,
+    this.keyExpressions = const [],
+    this.fullKo = const [],
+    this.hideSceneDuringQuiz = false,
   });
 
   final int grade, answer;
@@ -82,6 +142,25 @@ class ElementaryEnglishLesson {
   final List<String> scriptSpeakers;
   final String? episodeId;
   final ReadingTransfer? transfer;
+  final List<ElementaryEnglishQuestion> questions;
+  final String? titleEn, vLevel, pLevel;
+  final String theme;
+  final List<ElementaryEnglishExpression> keyExpressions;
+  final List<String?> fullKo;
+  final bool hideSceneDuringQuiz;
+  bool get isExpanded => id.startsWith('ER');
+  String get displayVLevel => vLevel ?? 'V$grade';
+  String get displayPLevel => pLevel ?? 'P$grade';
+  List<ElementaryEnglishQuestion> get allQuestions => questions.isNotEmpty
+      ? questions
+      : [
+          ElementaryEnglishQuestion(
+            prompt: question,
+            choices: choices,
+            answerIndex: answer,
+            feedback: feedback,
+          ),
+        ];
   String get id => episodeId ?? 'E$grade-01';
 
   bool get usesStationeryLadder =>
@@ -94,6 +173,7 @@ class ElementaryEnglishLesson {
       choices[2] == 'a blue pencil';
 
   factory ElementaryEnglishLesson.fromJson(Map<String, dynamic> json) {
+    if (json['episodeId'] != null) return _parseExpandedLesson(json);
     final grade = json['grade'] as int;
     String line(String key) {
       final value = (json[key] as String).trim();
@@ -115,6 +195,12 @@ class ElementaryEnglishLesson {
         .toList(growable: false);
     final choices = lines('choices');
     final audioLines = lines('audioLines');
+    final fullKo = json['fullKo'] == null ? const <String>[] : lines('fullKo');
+    if (fullKo.isNotEmpty &&
+        (fullKo.length != audioLines.length ||
+            fullKo.any((line) => line.isEmpty))) {
+      throw const FormatException('Invalid aligned Korean reading lines');
+    }
     final speakingPrompt = json['speakingPrompt'] == null
         ? null
         : line('speakingPrompt');
@@ -174,9 +260,12 @@ class ElementaryEnglishLesson {
       choiceLadder: json['choiceLadder'] as String?,
       intro: json['intro'] == null ? null : line('intro'),
       isNarrative: json['isNarrative'] == true,
-      scriptSpeakers: speakers,
+      scriptSpeakers: episodeId == 'E1-02'
+          ? List.unmodifiable(speakers.map((s) => s == '호롱이' ? '엘리아' : s))
+          : speakers,
       episodeId: episodeId,
       transfer: transfer,
+      fullKo: fullKo,
     );
   }
 
@@ -225,20 +314,34 @@ class _ElementaryEnglishReadingScreenState
   }
 
   Future<List<ElementaryEnglishLesson>> _load(AssetBundle bundle) async {
-    final pilot = ElementaryEnglishLesson.parseCatalog(
-      await bundle.loadString(_lessonAsset),
-    );
+    final sources = await Future.wait([
+      bundle.loadString(_lessonAsset),
+      if (widget.enableReviewedPreview) bundle.loadString(_previewAsset),
+      if (widget.enableReviewedPreview) bundle.loadString(_expandedAsset),
+    ]);
+    final pilot = ElementaryEnglishLesson.parseCatalog(sources.first);
     if (!widget.enableReviewedPreview) return pilot;
-    final json =
-        jsonDecode(await bundle.loadString(_previewAsset))
-            as Map<String, dynamic>;
+    final json = jsonDecode(sources[1]) as Map<String, dynamic>;
     final reviewed = (json['lessons'] as List)
         .map(
           (entry) =>
               ElementaryEnglishLesson.fromJson(entry as Map<String, dynamic>),
         )
         .toList();
-    final all = [...pilot, ...reviewed];
+    final expandedJson = jsonDecode(sources[2]) as Map<String, dynamic>;
+    final expanded = (expandedJson['lessons'] as List)
+        .map(
+          (entry) =>
+              ElementaryEnglishLesson.fromJson(entry as Map<String, dynamic>),
+        )
+        .toList();
+    if (expanded.length != 200 ||
+        expanded.fold<int>(0, (n, e) => n + e.questions.length) != 520 ||
+        expanded.any((e) => !e.isExpanded)) {
+      throw const FormatException('Invalid expanded reading catalog');
+    }
+    final all = [...pilot, ...reviewed]..sort((a, b) => a.id.compareTo(b.id));
+    all.addAll(expanded);
     if (reviewed.any((e) => e.transfer == null) ||
         all.map((e) => e.id).toSet().length != all.length) {
       throw const FormatException('Invalid preview lesson catalog');
@@ -248,7 +351,7 @@ class _ElementaryEnglishReadingScreenState
     } catch (_) {
       // Lesson access never depends on local storage availability.
     }
-    return List.unmodifiable(all..sort((a, b) => a.id.compareTo(b.id)));
+    return List.unmodifiable(all);
   }
 
   bool _isDone(ElementaryEnglishLesson lesson) =>
@@ -272,7 +375,7 @@ class _ElementaryEnglishReadingScreenState
       key: ValueKey('english-reading-episode-${lesson.id}'),
       title: Text(lesson.title),
       subtitle: Text(
-        lesson.transfer == null
+        lesson.transfer == null && !lesson.isExpanded
             ? '첫 체험'
             : _isDone(lesson)
             ? '새 장면 완료'
@@ -283,8 +386,31 @@ class _ElementaryEnglishReadingScreenState
     ),
   );
 
-  void _openLesson(ElementaryEnglishLesson lesson) {
-    if (lesson.transfer != null) {
+  List<ElementaryEnglishLesson> _loadedLessons = const [];
+
+  /// 앞 2편은 맛보기. 이후 편은 그 편 이용권이나 전단원 이용권이 있어야 연다.
+  Future<bool> _gateLesson(ElementaryEnglishLesson lesson) async {
+    final lessons = [..._loadedLessons]..sort((a, b) => a.id.compareTo(b.id));
+    if (lessons.isEmpty) return true;
+    final pass = elementaryEnglishReadingPass(
+      [for (final l in lessons) l.id],
+      {for (final l in lessons) l.id: l.title},
+    );
+    LearningPassCatalog.register(pass);
+    if (!pass.containsUnit(lesson.id)) return true;
+    return ensureLearningPassUnit(
+      context,
+      subject: pass,
+      unitId: lesson.id,
+      started: _isDone(lesson),
+      accent: _accent,
+      paper: _paper,
+    );
+  }
+
+  Future<void> _openLesson(ElementaryEnglishLesson lesson) async {
+    if (!await _gateLesson(lesson) || !mounted) return;
+    if (lesson.transfer != null || lesson.isExpanded) {
       unawaited(_savePreview(_lastLessonKey, lesson.id));
     }
     Navigator.of(context).push<void>(
@@ -354,118 +480,144 @@ class _ElementaryEnglishReadingScreenState
   );
 
   @override
-  Widget build(BuildContext context) => Theme(
-    data: _readingPaperTheme(Theme.of(context)),
-    child: Scaffold(
-      backgroundColor: _paper,
-      appBar: AppBar(
-        title: const Text('초등 영어 독해 훈련소'),
-        foregroundColor: _ink,
-        backgroundColor: _paper,
-      ),
-      body: SafeArea(
-        child: FutureBuilder<List<ElementaryEnglishLesson>>(
-          future: _lessons,
-          builder: (context, result) {
-            if (result.hasError) {
-              return Center(
-                child: Column(
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    const Text('독해 자료를 열지 못했어요.'),
-                    OutlinedButton(
-                      onPressed: () => setState(() {
-                        _lessons = _load(DefaultAssetBundle.of(context));
-                      }),
-                      child: const Text('다시 열기'),
-                    ),
-                  ],
-                ),
-              );
-            }
-            final lessons = result.data;
-            if (lessons == null) {
-              return const Center(child: CircularProgressIndicator());
-            }
-            final previews = lessons.any((e) => e.transfer != null);
-            final last = lessons
-                .where((e) => e.id == _prefs?.getString(_lastLessonKey))
-                .firstOrNull;
-            return Center(
-              child: ConstrainedBox(
-                constraints: const BoxConstraints(maxWidth: 900),
-                child: ListView(
-                  key: ValueKey(_activeGrade),
-                  padding: const EdgeInsets.all(16),
-                  children: [
-                    if (_activeGrade == null && !_travelDismissed) ...[
-                      _travelPostcard(lessons.first),
-                      const SizedBox(height: 14),
-                    ],
-                    const Text(
-                      '그림을 보고, 영어를 듣고, 글에서 답의 단서를 찾아봐요.',
-                      style: TextStyle(color: _ink, fontSize: 16),
-                    ),
-                    const SizedBox(height: 8),
-                    if (_activeGrade != null) ...[
-                      Align(
-                        alignment: Alignment.centerLeft,
-                        child: TextButton.icon(
-                          key: const ValueKey('english-reading-back-to-grades'),
-                          onPressed: () => setState(() => _activeGrade = null),
-                          icon: const Icon(Icons.arrow_back),
-                          label: const Text('단계 목록'),
-                        ),
-                      ),
-                      Text('초등 $_activeGrade학년 · 수업 고르기'),
-                      for (final lesson in lessons.where(
-                        (e) => e.grade == _activeGrade,
-                      ))
-                        _lessonTile(lesson),
-                    ] else ...[
-                      Text(
-                        previews
-                            ? '학년마다 첫 체험과 새 장면 연습을 골라 할 수 있어요.'
-                            : '학년별 체험 1편 · 원하는 단계부터 시작할 수 있어요.',
-                      ),
-                      if (last != null)
-                        OutlinedButton.icon(
-                          key: const ValueKey('english-reading-resume-episode'),
-                          onPressed: () => _openLesson(last),
-                          icon: const Icon(Icons.history),
-                          label: Text('이어 하기 · ${last.title}'),
-                        ),
-                      const SizedBox(height: 12),
-                      for (final lesson in lessons.where(
-                        (e) => e.transfer == null,
-                      ))
-                        Card(
-                          child: ListTile(
-                            key: ValueKey(
-                              'english-reading-grade-${lesson.grade}',
+  Widget build(BuildContext context) => LayoutBuilder(
+    builder: (context, bounds) => MediaQuery(
+      data: MediaQuery.of(context).copyWith(size: bounds.biggest),
+      child: Builder(
+        builder: (context) => Theme(
+          data: _readingPaperTheme(Theme.of(context)),
+          child: Scaffold(
+            backgroundColor: _paper,
+            appBar: _wideReading(MediaQuery.sizeOf(context))
+                ? null
+                : AppBar(
+                    title: const Text('초등 영어 독해 훈련소'),
+                    leading: _activeGrade == null
+                        ? null
+                        : IconButton(
+                            key: const ValueKey(
+                              'english-reading-back-to-grades',
                             ),
-                            leading: CircleAvatar(
-                              child: Text('${lesson.grade}'),
-                            ),
-                            title: Text(
-                              '초등 ${lesson.grade}학년 · ${lesson.title}',
-                            ),
-                            trailing: const Icon(Icons.chevron_right),
-                            onTap: () {
-                              if (previews) {
-                                setState(() => _activeGrade = lesson.grade);
-                              } else {
-                                _openLesson(lesson);
-                              }
-                            },
+                            tooltip: '단계 목록',
+                            onPressed: () =>
+                                setState(() => _activeGrade = null),
+                            icon: const Icon(Icons.arrow_back),
                           ),
-                        ),
-                    ],
-                  ],
-                ),
+                    foregroundColor: _ink,
+                    backgroundColor: _paper,
+                  ),
+            body: SafeArea(
+              left: false,
+              right: false,
+              child: FutureBuilder<List<ElementaryEnglishLesson>>(
+                future: _lessons,
+                builder: (context, result) {
+                  if (result.hasError) {
+                    return Center(
+                      child: Column(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          const Text('독해 자료를 열지 못했어요.'),
+                          OutlinedButton(
+                            onPressed: () => setState(() {
+                              _lessons = _load(DefaultAssetBundle.of(context));
+                            }),
+                            child: const Text('다시 열기'),
+                          ),
+                        ],
+                      ),
+                    );
+                  }
+                  final lessons = result.data;
+                  if (lessons == null) {
+                    return const Center(child: CircularProgressIndicator());
+                  }
+                  _loadedLessons = lessons;
+                  if (_wideReading(MediaQuery.sizeOf(context))) {
+                    return _EnglishCatalogLand(
+                      lessons: lessons,
+                      onOpen: _openLesson,
+                      isDone: _isDone,
+                      lastId: _prefs?.getString(_lastLessonKey),
+                    );
+                  }
+                  final previews = lessons.any((e) => e.transfer != null);
+                  final last = lessons
+                      .where((e) => e.id == _prefs?.getString(_lastLessonKey))
+                      .firstOrNull;
+                  return Center(
+                    child: ConstrainedBox(
+                      constraints: const BoxConstraints(maxWidth: 900),
+                      child: ListView(
+                        key: ValueKey(_activeGrade),
+                        padding: const EdgeInsets.all(16),
+                        children: [
+                          if (_activeGrade == null && !_travelDismissed) ...[
+                            _travelPostcard(lessons.first),
+                            const SizedBox(height: 14),
+                          ],
+                          const Text(
+                            '그림을 보고, 영어를 듣고, 글에서 답의 단서를 찾아봐요.',
+                            style: TextStyle(color: _ink, fontSize: 16),
+                          ),
+                          const SizedBox(height: 8),
+                          if (_activeGrade != null) ...[
+                            Text('초등 $_activeGrade학년 · 수업 고르기'),
+                            for (final lesson in lessons.where(
+                              (e) => e.grade == _activeGrade,
+                            ))
+                              _lessonTile(lesson),
+                          ] else ...[
+                            Text(
+                              previews
+                                  ? '학년마다 첫 체험과 새 장면 연습을 골라 할 수 있어요.'
+                                  : '학년별 체험 1편 · 원하는 단계부터 시작할 수 있어요.',
+                            ),
+                            if (last != null)
+                              OutlinedButton.icon(
+                                key: const ValueKey(
+                                  'english-reading-resume-episode',
+                                ),
+                                onPressed: () => _openLesson(last),
+                                icon: const Icon(Icons.history),
+                                label: Text('이어 하기 · ${last.title}'),
+                              ),
+                            const SizedBox(height: 12),
+                            for (final lesson in lessons.where(
+                              (e) => e.transfer == null && !e.isExpanded,
+                            ))
+                              Card(
+                                child: ListTile(
+                                  key: ValueKey(
+                                    'english-reading-grade-${lesson.grade}',
+                                  ),
+                                  leading: CircleAvatar(
+                                    child: Text('${lesson.grade}'),
+                                  ),
+                                  title: Text(
+                                    '초등 ${lesson.grade}학년 · ${lesson.title}',
+                                  ),
+                                  trailing: const Icon(Icons.chevron_right),
+                                  onTap: () {
+                                    if (previews) {
+                                      setState(
+                                        () => _activeGrade = lesson.grade,
+                                      );
+                                    } else {
+                                      _openLesson(lesson);
+                                    }
+                                  },
+                                ),
+                              ),
+                          ],
+                        ],
+                      ),
+                    ),
+                  );
+                },
               ),
-            );
-          },
+            ),
+          ),
         ),
       ),
     ),
@@ -482,8 +634,32 @@ class _LiveEnglishReadingLesson extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
+    return LayoutBuilder(
+      builder: (context, bounds) => MediaQuery(
+        data: MediaQuery.of(context).copyWith(size: bounds.biggest),
+        child: Builder(builder: (context) => _buildLesson(context, ref)),
+      ),
+    );
+  }
+
+  Widget _buildLesson(BuildContext context, WidgetRef ref) {
     final tts = ref.read(wordTtsServiceProvider);
     final sound = ref.read(quizSoundServiceProvider);
+    if (lesson.isExpanded ||
+        (lesson.transfer != null && _wideReading(MediaQuery.sizeOf(context)))) {
+      return _ModernReadingLesson(
+        lesson: lesson,
+        speak: tts.speakEnglish,
+        speakKorean: tts.speakKorean,
+        speakAtRate: tts.speakEnglishAtRateWhile,
+        speakRole: tts.speakReadingRoleAtRateWhile,
+        speakKoreanAtRate: (text, rate, guard) =>
+            tts.speakKoreanAtRateWhile(text, guard, rate: rate),
+        stopSpeaking: tts.stop,
+        correctSound: sound.playCorrect,
+        onCompleted: onTransferCompleted,
+      );
+    }
     if (lesson.usesStationeryLadder) {
       return EnglishEraserGuidedScreen(
         title: lesson.title,
@@ -494,11 +670,21 @@ class _LiveEnglishReadingLesson extends ConsumerWidget {
         stopSpeaking: tts.stop,
         correctSound: sound.playCorrect,
         dialogueCue: (actor) => sound.playDialogueCue(actor.name),
+        speakAs: (text,actor,korean,guard) => tts.speakReadingRoleAtRateWhile(
+          text, .45, guard, switch(actor.name){
+            'elia'=>EnglishReadingRole.elia,
+            'student'=>EnglishReadingRole.boy,
+            _=>EnglishReadingRole.guide,
+          }, korean),
       );
     }
     return ElementaryEnglishLessonScreen(
       lesson: lesson,
       speak: tts.speakEnglish,
+      speakAtRate: tts.speakEnglishAtRateWhile,
+      speakRole: tts.speakReadingRoleAtRateWhile,
+      speakKoreanAtRate: (text, rate, guard) =>
+          tts.speakKoreanAtRateWhile(text, guard, rate: rate),
       stopSpeaking: tts.stop,
       correctSound: sound.playCorrect,
       onTransferCompleted: onTransferCompleted,
@@ -521,6 +707,9 @@ class ElementaryEnglishLessonScreen extends StatefulWidget {
     required this.speak,
     required this.stopSpeaking,
     required this.correctSound,
+    this.speakAtRate,
+    this.speakRole,
+    this.speakKoreanAtRate,
     this.sceneImage,
     this.sceneAspectRatio = 16 / 9,
     this.speechInput,
@@ -530,6 +719,8 @@ class ElementaryEnglishLessonScreen extends StatefulWidget {
 
   final ElementaryEnglishLesson lesson;
   final Future<void> Function(String) speak;
+  final _RateSpeech? speakAtRate, speakKoreanAtRate;
+  final _RoleSpeech? speakRole;
   final Future<void> Function() stopSpeaking, correctSound;
   final Widget? sceneImage;
   final double sceneAspectRatio;
@@ -549,14 +740,11 @@ class _ElementaryEnglishLessonScreenState
   final _panelAnchor = GlobalKey();
   _ReadingTab? _tab;
   int _readToken = 0;
+  double _speed = 1.0;
+  Future<void> _pendingStop = Future<void>.value();
   int? _speakingLine, _selected;
   bool _listening = false, _complete = false, _audioError = false;
-  bool _found = false, _skip = false, _findWithButtons = false;
   bool _speakingOpen = false;
-  int _misses = 0;
-  double? _assetAspect;
-  ImageStream? _imageStream;
-  ImageStreamListener? _imageListener;
 
   ElementaryEnglishLesson get _lesson => widget.lesson;
 
@@ -567,37 +755,7 @@ class _ElementaryEnglishLessonScreenState
   }
 
   @override
-  void didChangeDependencies() {
-    super.didChangeDependencies();
-    if (widget.sceneImage != null || _lesson.transfer != null) return;
-    final next = AssetImage(
-      '$_assetDirectory${_lesson.image}',
-    ).resolve(createLocalImageConfiguration(context));
-    if (_imageStream?.key == next.key) return;
-    _detachImageListener();
-    final listener = ImageStreamListener((info, synchronous) {
-      final ratio = info.image.width / info.image.height;
-      info.dispose();
-      if (!mounted) return;
-      if (synchronous) {
-        _assetAspect = ratio;
-      } else {
-        setState(() => _assetAspect = ratio);
-      }
-    }, onError: (error, stackTrace) {});
-    _imageStream = next;
-    _imageListener = listener;
-    next.addListener(listener);
-  }
-
-  void _detachImageListener() {
-    final listener = _imageListener;
-    if (listener != null) _imageStream?.removeListener(listener);
-  }
-
-  @override
   void dispose() {
-    _detachImageListener();
     WidgetsBinding.instance.removeObserver(this);
     _readToken++;
     if (_listening) unawaited(_bestEffort(widget.stopSpeaking));
@@ -623,10 +781,15 @@ class _ElementaryEnglishLessonScreenState
       _listening = false;
       _speakingLine = null;
     });
-    unawaited(_bestEffort(widget.stopSpeaking));
+    _pendingStop = _bestEffort(widget.stopSpeaking);
   }
 
-  Future<void> _play(Iterable<int> lines) async {
+  void _changeSpeed(double speed) {
+    if (_listening) _cancelSpeech();
+    setState(() => _speed = speed);
+  }
+
+  Future<void> _play(Iterable<int> lines, {bool bilingual = false}) async {
     if (_listening) {
       _cancelSpeech();
       return;
@@ -637,11 +800,31 @@ class _ElementaryEnglishLessonScreenState
       _audioError = false;
       _speakingOpen = false;
     });
+    final rate = 0.45 * _speed;
+    bool active() => mounted && token == _readToken;
     try {
+      await _pendingStop;
       for (final line in lines) {
-        if (!mounted || token != _readToken) break;
+        if (!active()) break;
         setState(() => _speakingLine = line);
-        await widget.speak(_lesson.audioLines[line]);
+        // The injected platform callback guards cancellation during setup.
+        final role = _roleAt(_lesson,line);
+        if (widget.speakRole != null) {
+          await widget.speakRole!(_lesson.audioLines[line],rate,active,role,false);
+        } else if (widget.speakAtRate != null) {
+          await widget.speakAtRate!(_lesson.audioLines[line], rate, active);
+        } else {
+          await widget.speak(_lesson.audioLines[line]);
+        }
+        if (!active()) break;
+        final ko = _meaningAt(_lesson, line);
+        if (bilingual && ko != null && ko.isNotEmpty) {
+          if(widget.speakRole!=null){
+            await widget.speakRole!(ko,rate,active,role,true);
+          } else {
+            await widget.speakKoreanAtRate?.call(ko, rate, active);
+          }
+        }
       }
     } catch (_) {
       if (mounted && token == _readToken) setState(() => _audioError = true);
@@ -653,19 +836,6 @@ class _ElementaryEnglishLessonScreenState
         });
       }
     }
-  }
-
-  void _find(Offset point, Size size) {
-    if (_found || _skip) return;
-    setState(() {
-      if (_lesson.hotspot.contains(
-        Offset(point.dx / size.width, point.dy / size.height),
-      )) {
-        _found = true;
-      } else {
-        _misses++;
-      }
-    });
   }
 
   void _choose(int i) {
@@ -741,6 +911,10 @@ class _ElementaryEnglishLessonScreenState
             ).textTheme.titleLarge?.copyWith(color: _ink),
           ),
           const SizedBox(height: 8),
+          if (validHorongiTarget(_lesson.hotspot)) ...[
+            _findPicture(),
+            const SizedBox(height: 8),
+          ],
           if (_lesson.transfer!.practiceMap.isNotEmpty)
             ReadingMapPanel(grid: _lesson.transfer!.practiceMap),
           if (_lesson.id == 'E2-06')
@@ -778,6 +952,16 @@ class _ElementaryEnglishLessonScreenState
     );
   }
 
+  Widget _findPicture() => HorongiFindPanel(
+    asset: _readingImagePath(_lesson.image),
+    target: _lesson.hotspot,
+    sceneLabel: _lesson.scene,
+    findLine: _lesson.findLine,
+    sceneImage: widget.sceneImage,
+    sceneAspectRatio: widget.sceneAspectRatio,
+    correctSound: widget.correctSound,
+  );
+
   Widget _imagePane() => _lesson.transfer != null
       ? _previewScene()
       : _card(
@@ -790,128 +974,7 @@ class _ElementaryEnglishLessonScreenState
                 style: const TextStyle(color: _ink, fontSize: 16),
               ),
               const SizedBox(height: 10),
-              AspectRatio(
-                aspectRatio: 16 / 9,
-                child: LayoutBuilder(
-                  builder: (context, constraints) {
-                    final canvas = constraints.biggest;
-                    final fit = applyBoxFit(
-                      BoxFit.contain,
-                      Size(_assetAspect ?? widget.sceneAspectRatio, 1),
-                      canvas,
-                    );
-                    final frame = Alignment.center.inscribe(
-                      fit.destination,
-                      Offset.zero & canvas,
-                    );
-                    final size = frame.size;
-                    final target = _lesson.hotspot;
-                    return ClipRRect(
-                      borderRadius: BorderRadius.circular(14),
-                      child: GestureDetector(
-                        key: const ValueKey('english-reading-scene'),
-                        excludeFromSemantics: true,
-                        onTapUp: (details) {
-                          if (frame.contains(details.localPosition)) {
-                            _find(details.localPosition - frame.topLeft, size);
-                          }
-                        },
-                        child: Stack(
-                          fit: StackFit.expand,
-                          children: [
-                            widget.sceneImage ??
-                                Image.asset(
-                                  '$_assetDirectory${_lesson.image}',
-                                  fit: BoxFit.contain,
-                                  semanticLabel: _lesson.scene,
-                                  errorBuilder: (context, error, stackTrace) =>
-                                      const ColoredBox(
-                                        color: _paper,
-                                        child: Center(
-                                          child: Text('그림을 열지 못했어요.'),
-                                        ),
-                                      ),
-                                ),
-                            if (_found)
-                              Positioned(
-                                left: frame.left + target.left * size.width,
-                                top: frame.top + target.top * size.height,
-                                width: target.width * size.width,
-                                height: target.height * size.height,
-                                child: IgnorePointer(
-                                  child: DecoratedBox(
-                                    decoration: BoxDecoration(
-                                      color: const Color(0x30ffffff),
-                                      border: Border.all(
-                                        width: 3,
-                                        color: const Color(0xff17645e),
-                                      ),
-                                      borderRadius: BorderRadius.circular(10),
-                                    ),
-                                  ),
-                                ),
-                              ),
-                          ],
-                        ),
-                      ),
-                    );
-                  },
-                ),
-              ),
-              const SizedBox(height: 10),
-              if (!_found && !_skip) ...[
-                const Text('그림 놀이 · 숨어 있는 호롱이를 찾아 눌러 봐요. (선택)'),
-                if (_misses > 0)
-                  Semantics(
-                    liveRegion: true,
-                    child: Text(
-                      _misses < 2
-                          ? '아직 못 찾았어요. 주변을 한 번 더 찬찬히 봐요.'
-                          : '힌트: 그림 ${_lesson.hotspot.center.dx < .5 ? '왼쪽' : '오른쪽'}을 살펴봐요.',
-                    ),
-                  ),
-                Wrap(
-                  spacing: 8,
-                  children: [
-                    TextButton(
-                      onPressed: () =>
-                          setState(() => _findWithButtons = !_findWithButtons),
-                      child: const Text('위치 버튼으로 찾기'),
-                    ),
-                    TextButton(
-                      key: const ValueKey('english-reading-skip'),
-                      onPressed: () => setState(() => _skip = true),
-                      child: const Text('그림 놀이 건너뛰기'),
-                    ),
-                  ],
-                ),
-                if (_findWithButtons)
-                  Wrap(
-                    spacing: 8,
-                    children: [
-                      for (final (label, isLeft) in [
-                        ('그림 왼쪽', true),
-                        ('그림 오른쪽', false),
-                      ])
-                        OutlinedButton(
-                          onPressed: () => setState(() {
-                            if ((_lesson.hotspot.center.dx < .5) == isLeft) {
-                              _found = true;
-                            } else {
-                              _misses++;
-                            }
-                          }),
-                          child: Text(label),
-                        ),
-                    ],
-                  ),
-              ],
-              if (_found)
-                Semantics(
-                  liveRegion: true,
-                  child: Text('호롱이를 찾았어요! ${_lesson.findLine}'),
-                ),
-              if (_skip) const Text('그림 놀이는 건너뛰었어요. 독해 문제는 그대로 풀 수 있어요.'),
+              _findPicture(),
             ],
           ),
         );
@@ -1045,7 +1108,24 @@ class _ElementaryEnglishLessonScreenState
             onPressed: () =>
                 _play(Iterable.generate(_lesson.audioLines.length)),
             icon: Icon(_listening ? Icons.stop : Icons.volume_up_outlined),
-            label: Text(_listening ? '읽어주기 멈춤' : '전체 읽어주기'),
+            label: Text(_listening ? '읽어주기 멈춤' : '영어 전체 읽기'),
+          ),
+          Tooltip(
+            message: _allMeanings(_lesson)
+                ? '영어 한 문장씩 듣고 한국어 해석 듣기'
+                : '문장별 해석 원고 준비 중',
+            child: OutlinedButton.icon(
+              key: const ValueKey('english-reading-listen-bilingual'),
+              onPressed:
+                  _allMeanings(_lesson) && widget.speakKoreanAtRate != null
+                  ? () => _play(
+                      Iterable.generate(_lesson.audioLines.length),
+                      bilingual: true,
+                    )
+                  : null,
+              icon: const Icon(Icons.translate),
+              label: const Text('영어+해석 읽기'),
+            ),
           ),
         ],
       ),
@@ -1262,8 +1342,14 @@ class _ElementaryEnglishLessonScreenState
         backgroundColor: _paper,
         foregroundColor: _ink,
         title: Text('초등 ${_lesson.grade}학년 · ${_lesson.title}'),
+        actions: [
+          if (widget.speakAtRate != null)
+            _readingSpeedButton(_speed, _changeSpeed),
+        ],
       ),
       body: SafeArea(
+        left: false,
+        right: false,
         child: ElementaryEnglishSplit(
           material: _imagePane(),
           activity: _readingPane(),

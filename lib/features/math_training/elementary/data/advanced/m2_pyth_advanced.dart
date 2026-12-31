@@ -56,8 +56,8 @@ ElemAdvancedItem _lv2Cond(Random r) {
   final (a, b) = _ab(r);
   final obtuse = r.nextBool();
   final n = _count(a, b, obtuse);
-  return m1Num('세 변의 길이가 $a cm, $b cm, x cm인 삼각형에서 x가 가장 긴 변의 길이일 때, 이 삼각형이 ${obtuse ? '둔각삼각형' : '예각삼각형'}이 되도록 하는 자연수 x의 개수는?', n,
-      trig('가장 긴 변이라서 x > $b이고, 삼각형이 되려면 x < $a + $b = ${a + b}이어야 해요. ${obtuse ? '둔각삼각형은 x² > $a² + $b² = ${a * a + b * b}' : '예각삼각형은 x² < $a² + $b² = ${a * a + b * b}'}라서 조건에 맞는 자연수는 $n개예요.',
+  return m1Num('세 변의 길이가 $a cm, $b cm, x cm인 삼각형에서 x가 다른 두 변의 길이보다 각각 클 때, 이 삼각형이 ${obtuse ? '둔각삼각형' : '예각삼각형'}이 되도록 하는 자연수 x의 개수는?', n,
+      trig('x가 다른 두 변보다 길어서 x > $b이고, 삼각형이 되려면 x < $a + $b = ${a + b}이어야 해요. ${obtuse ? '둔각삼각형은 x² > $a² + $b² = ${a * a + b * b}' : '예각삼각형은 x² < $a² + $b² = ${a * a + b * b}'}라서 조건에 맞는 자연수는 $n개예요.',
           '가장 긴 변 c에 대하여 c² < a² + b²이면 예각, c² > a² + b²이면 둔각삼각형이에요. 삼각형이 될 조건도 함께 봐요.', '두 변을 고정하고 끼인각을 키우면 마주 보는 변이 길어져요. 그래서 c²이 직각일 때의 값 a² + b²보다 크면 둔각, 작으면 예각이에요.'));
 }
 
@@ -103,7 +103,7 @@ ElemAdvancedItem _lv2Compare(Random r) {
   final good2 = 'x = $right이면 직각삼각형이므로 빼고, x는 ${right + 1}부터 ${a + b - 1}까지라서 $good개다. 따라서 답은 $good이다.';
   final badS = 'x² ≥ ${a * a + b * b}이고 x < ${a + b}이므로 ${_xs(right, a + b - 1)}이고 개수는 $bad이다. 따라서 답은 $bad이다.';
   final sound = rnd(r, 0, 2);
-  return m1Compare('세 변의 길이가 $a cm, $b cm, x cm인 삼각형에서 x가 가장 긴 변의 길이일 때, 이 삼각형이 둔각삼각형이 되도록 하는 자연수 x의 개수는?', sound == 1 ? badS : good1, sound != 1,
+  return m1Compare('세 변의 길이가 $a cm, $b cm, x cm인 삼각형에서 x가 다른 두 변의 길이보다 각각 클 때, 이 삼각형이 둔각삼각형이 되도록 하는 자연수 x의 개수는?', sound == 1 ? badS : good1, sound != 1,
       sound == 2 ? badS : good2, sound != 2, '$good',
       trig(sound == 0 ? '두 풀이 모두 맞아요. 답은 ${yo(good)}.' : 'x = ${m1I(right)} 되면 x² = ${m2Raseo('$a² + $b²')} 직각삼각형이에요. 둔각삼각형은 등호가 없어서 바른 답은 ${yo(good)}.',
           '예각 · 직각 · 둔각의 경계(등호)를 꼭 따로 확인해요.', 'c² = a² + b²이면 정확히 직각이라 예각에도 둔각에도 들어가지 않아요.'));

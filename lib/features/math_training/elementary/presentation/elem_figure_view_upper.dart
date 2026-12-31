@@ -32,10 +32,10 @@ Paint _stroke(Color c, double w) => Paint()
 
 Paint _fill(Color c) => Paint()..color = c;
 
-void _text(Canvas canvas, String s, Offset center, {double size = 20, Color color = _ink, bool bold = true}) {
+void _text(Canvas canvas, String s, Offset center, {double size = 20, Color color = _ink, bool bold = true, String? fontFamily}) {
   if (s.isEmpty) return;
   final tp = TextPainter(
-    text: TextSpan(text: s, style: TextStyle(fontSize: size, color: color, fontWeight: bold ? FontWeight.w800 : FontWeight.w500)),
+    text: TextSpan(text: s, style: TextStyle(fontFamily: fontFamily, fontSize: size, color: color, fontWeight: bold ? FontWeight.w800 : FontWeight.w500)),
     textDirection: TextDirection.ltr,
   )..layout();
   tp.paint(canvas, center - Offset(tp.width / 2, tp.height / 2));
@@ -55,7 +55,7 @@ void _dashed(Canvas canvas, Offset a, Offset b, Paint p, {double dash = 8, doubl
 }
 
 /// 그림 종류에 맞는 위젯. 3~6학년 그림이 아니면 null.
-Widget? elemUpperFigure(ElemFigure f) => switch (f) {
+Widget? elemUpperFigure(ElemFigure f, {String? nativeLabelFontFamily}) => switch (f) {
       ElemFractionFigure() => _FractionView(f),
       ElemPolyFigure() => _paint(360, 270, _PolyPainter(f)),
       ElemLinesFigure() => _paint(380, (f.kind == 'foot' || f.kind == 'intersect') ? 280 : 200, _LinesPainter(f)),
@@ -67,7 +67,7 @@ Widget? elemUpperFigure(ElemFigure f) => switch (f) {
       ElemGridMoveFigure() => _paint(44.0 * f.cols + 20, 44.0 * f.rows + 20, _GridMovePainter(f)),
       ElemTileFigure() => _paint(f.showResult ? 420 : 200, 200, _TilePainter(f)),
       ElemGaugeFigure() => _paint(300, 300, _GaugePainter(f)),
-      ElemCuboidFigure() => _paint(360, 300, _CuboidPainter(f)),
+      ElemCuboidFigure() => _paint(360, 300, _CuboidPainter(f, nativeLabelFontFamily)),
       ElemSolidFigure() => _paint(300, 300, _SolidPainter(f)),
       ElemNetFigure() => _paint(420, 300, _NetPainter(f)),
       ElemRatioGraphFigure() => f.pie ? _paint(420, 300, _PiePainter(f)) : _paint(520, 160, _BandPainter(f)),
@@ -471,9 +471,13 @@ class _PictureGraphView extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    // Use one shared icon scale so that picture sizes remain comparable across rows.
+    final maxWidth = f.values.fold<double>(0, (w, value) => math.max(w,
+        (value ~/ f.big) * 42.0 + ((value % f.big) ~/ f.small) * 24.0));
+    final scale = maxWidth > 330.0 ? 330.0 / maxWidth : 1.0;
     Widget icon(double size, Color c) => Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 3),
-          child: Icon(Icons.circle, size: size, color: c),
+          padding: EdgeInsets.symmetric(horizontal: 3 * scale),
+          child: Icon(Icons.circle, size: size * scale, color: c),
         );
     return Column(
       mainAxisSize: MainAxisSize.min,
@@ -701,7 +705,8 @@ class _GaugePainter extends CustomPainter {
 }
 
 class _CuboidPainter extends CustomPainter {
-  _CuboidPainter(this.f);
+  _CuboidPainter(this.f, this.nativeLabelFontFamily);
+  final String? nativeLabelFontFamily;
 
   final ElemCuboidFigure f;
 
@@ -729,13 +734,13 @@ class _CuboidPainter extends CustomPainter {
     _dashed(canvas, a, a + sh, hidden);
     _dashed(canvas, a + sh, b + sh, hidden);
     _dashed(canvas, a + sh, d + sh, hidden);
-    _text(canvas, f.w, (a + b) / 2 + const Offset(0, 20), color: _blue);
-    _text(canvas, f.h, (b + c) / 2 + const Offset(-28, 0), color: _blue);
-    _text(canvas, f.d, (b + b + sh) / 2 + const Offset(24, 10), color: _blue);
+    _text(canvas, f.w, (a + b) / 2 + const Offset(0, 20), color: _blue, fontFamily: nativeLabelFontFamily);
+    _text(canvas, f.h, nativeLabelFontFamily == null ? (b + c) / 2 + const Offset(-28, 0) : (a + d) / 2 + const Offset(-24, 0), color: _blue, fontFamily: nativeLabelFontFamily);
+    _text(canvas, f.d, (b + b + sh) / 2 + const Offset(24, 10), color: _blue, fontFamily: nativeLabelFontFamily);
   }
 
   @override
-  bool shouldRepaint(covariant _CuboidPainter old) => old.f != f;
+  bool shouldRepaint(covariant _CuboidPainter old) => old.f != f || old.nativeLabelFontFamily != nativeLabelFontFamily;
 }
 
 class _SolidPainter extends CustomPainter {

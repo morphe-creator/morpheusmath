@@ -23,6 +23,7 @@ enum HorongMissionKind {
   recommended,
   science,
   social,
+  english,
 }
 
 extension HorongMissionKindKo on HorongMissionKind {
@@ -35,14 +36,15 @@ extension HorongMissionKindKo on HorongMissionKind {
     HorongMissionKind.recommended => '성적표 추천',
     HorongMissionKind.science => '오늘의 과학',
     HorongMissionKind.social => '오늘의 사회',
+    HorongMissionKind.english => '오늘의 영어',
   };
 
   String get defaultSubtitleKo => switch (this) {
     HorongMissionKind.arithmetic => '10문제',
-    HorongMissionKind.vocab => '1세트',
-    HorongMissionKind.nonfiction => '1지문',
+    HorongMissionKind.vocab => '학년별 5문제',
+    HorongMissionKind.nonfiction => '학년별 5문제',
     HorongMissionKind.recommended => '성적표 약한 단원 5문제',
-    HorongMissionKind.science || HorongMissionKind.social => '개정 학습소 5문제',
+    HorongMissionKind.science || HorongMissionKind.social || HorongMissionKind.english => '개정 학습소 5문제',
   };
 
   bool get isKorean =>
@@ -64,6 +66,7 @@ int horongMissionColorOf(HorongMissionKind kind) => switch (kind) {
   HorongMissionKind.recommended => HorongMissionColors.recommended,
   HorongMissionKind.science => 0xFF355D83,
   HorongMissionKind.social => 0xFF64528B,
+  HorongMissionKind.english => 0xFF456B9A,
 };
 
 /// 기기 날짜(연·월·일)로 돌리는 시드. 같은 날·같은 풀이면 같은 단원이 나온다.
@@ -281,6 +284,7 @@ class HorongMissionPools {
     this.nonfiction = const [],
     this.science = const [],
     this.social = const [],
+    this.english = const [],
   });
 
   final List<HorongMissionUnit> math;
@@ -289,10 +293,12 @@ class HorongMissionPools {
 
   final List<HorongMissionUnit> science;
   final List<HorongMissionUnit> social;
+  final List<HorongMissionUnit> english;
 
   Set<String> get knownIds => {
     for (final u in science) u.levelId,
     for (final u in social) u.levelId,
+    for (final u in english) u.levelId,
     for (final u in math) u.levelId,
     for (final u in vocab) u.levelId,
     for (final u in nonfiction) u.levelId,
@@ -342,6 +348,7 @@ HorongMissionUnit? _recommendedUnit({
       EntranceSubject.korean => [...pools.vocab, ...pools.nonfiction],
       EntranceSubject.science => pools.science,
       EntranceSubject.social => pools.social,
+      EntranceSubject.english => pools.english,
       _ => const <HorongMissionUnit>[],
     };
     final picked = horongPickUnit(pool, seed: item.score, exclude: exclude);
@@ -454,6 +461,7 @@ HorongDailyMissionBox generateHorongDailyMissionBox({
   for (final (kind, pool, offset) in [
     (HorongMissionKind.science, pools.science, 31),
     (HorongMissionKind.social, pools.social, 43),
+    (HorongMissionKind.english, pools.english, 53),
   ]) {
     final picked =
         horongPickUnit(

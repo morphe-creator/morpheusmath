@@ -7,6 +7,8 @@ import 'dart:ui' as ui;
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
+import 'package:morpheusmath/core/learning_pass/learning_pass_sheet.dart';
+import 'package:morpheusmath/features/learning_pass/new_classroom_learning_pass.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:morpheusmath/core/services/quiz_sound_service.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -153,7 +155,23 @@ class _SocialSimRoomScreenState extends ConsumerState<SocialSimRoomScreen> with 
     super.dispose();
   }
 
+  /// Lv.1은 무료. 저장된 항해가 Lv.2 이상이면 지금 레벨의 이용권(또는 전단원)을 확인한다.
+  /// 사지 않으면 목록에 머물고, 진행 저장본은 바꾸지 않는다.
+  Future<bool> _gateSailLevel() async {
+    await _loadVoyage();
+    if (!mounted) return false;
+    final level = _voyage.level;
+    if (level <= 1) return true;
+    return ensureLearningPassUnit(
+      context,
+      subject: sailSimPass,
+      unitId: sailSimLevelUnit(level),
+    );
+  }
+
   Future<void> _openSail({required bool restart}) async {
+    if (!restart && !await _gateSailLevel()) return;
+    if (!mounted) return;
     if (restart) {
       final confirmed = await showDialog<bool>(
         context: context,

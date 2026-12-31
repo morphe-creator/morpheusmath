@@ -6,6 +6,9 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:morpheusmath/core/constants/star_economy.dart';
 import 'package:morpheusmath/core/constants/star_ledger_category.dart';
+import 'package:morpheusmath/core/learning_pass/learning_pass.dart';
+import 'package:morpheusmath/core/learning_pass/learning_pass_sheet.dart';
+import 'package:morpheusmath/features/science/presentation/mech_energy/ey_live_worksheet.dart';
 import 'package:morpheusmath/core/router/app_router.dart';
 import 'package:morpheusmath/core/services/quiz_sound_service.dart';
 import 'package:morpheusmath/core/services/study_wrong_note.dart';
@@ -102,6 +105,9 @@ class _EyTopicScreenState extends ConsumerState<EyTopicScreen> {
   void _bind() {
     if (_bound == widget.levelId) return;
     _bound = widget.levelId;
+    _passChecked = false;
+    _passAllowed = true;
+    _practiceWaived = false;
     _kind = MechEnergyCatalog.kindOf(widget.levelId);
     final mock = MechEnergyCatalog.mockFor(widget.levelId);
     _unit = mock?.asUnit ?? MechEnergyCatalog.unitFor(widget.levelId);
@@ -120,6 +126,7 @@ class _EyTopicScreenState extends ConsumerState<EyTopicScreen> {
     if (_isPractice) {
       WidgetsBinding.instance.addPostFrameCallback((_) => _chargeStar());
     }
+    WidgetsBinding.instance.addPostFrameCallback((_) => _gatePass());
     if (_isMock) {
       WidgetsBinding.instance.addPostFrameCallback((_) => _payMock());
     }
@@ -159,8 +166,63 @@ class _EyTopicScreenState extends ConsumerState<EyTopicScreen> {
     _recorded = false;
   }
 
+  var _passChecked = false;
+  var _passAllowed = true;
+  var _practiceWaived = false;
+
+  /// 이 노드가 속한 대단원 이용권(또는 전단원)을 가졌는지.
+  bool _ownsGroupPass() {
+    final group = MechEnergyCatalog.groupOf(widget.levelId);
+    if (group == null) return false;
+    try {
+      final prefs = ref.read(sharedPreferencesProvider);
+      return LearningPassStore(prefs).ownsUnit(eyLearningPassSubject, group.zoneId);
+    } catch (_) {
+      return false;
+    }
+  }
+
+  /// 지도 말고 경로·「다음」으로 들어와도 대단원 이용권을 확인한다.
+  /// 대단원 Ⅰ은 맛보기라 바로 열린다.
+  Future<void> _gatePass() async {
+    if (!mounted || _passChecked) return;
+    _passChecked = true;
+    final group = MechEnergyCatalog.groupOf(widget.levelId);
+    if (group == null) return;
+    final waived = _ownsGroupPass();
+    if (waived && mounted) setState(() => _practiceWaived = true);
+    final ok = await ensureLearningPassUnit(
+      context,
+      subject: eyLearningPassSubject,
+      unitId: group.zoneId,
+      started: MechEnergyCatalog.levelsOf(group).any(
+        (l) => ref
+            .read(scienceScoreRepositoryProvider)
+            .getAllBestRecords()
+            .containsKey(l.id),
+      ),
+      accent: const Color(MechEnergyCatalog.zoneAccent),
+    );
+    if (!mounted) return;
+    if (!ok) {
+      setState(() => _passAllowed = false);
+      _leave();
+      return;
+    }
+    if (_ownsGroupPass() && !_practiceWaived) {
+      setState(() => _practiceWaived = true);
+    }
+  }
+
   Future<void> _chargeStar() async {
     if (!mounted || !_isPractice || _starCharged || _starChargeStarted) return;
+    if (_practiceWaived || _ownsGroupPass()) {
+      setState(() {
+        _practiceWaived = true;
+        _starCharged = true;
+      });
+      return;
+    }
     final stars = ref.read(gamificationRepositoryProvider).blueStars;
     if (stars < StarEconomy.lessonAttemptCost) return;
     _starChargeStarted = true;
@@ -182,10 +244,14 @@ class _EyTopicScreenState extends ConsumerState<EyTopicScreen> {
       Navigator.of(context).maybePop();
       return;
     }
-    if (context.canPop()) {
-      context.pop();
+    // 라우터 없이 띄운 화면(테스트 등)에서도 오류 없이 닫는다.
+    final router = GoRouter.maybeOf(context);
+    if (router == null) {
+      Navigator.of(context).maybePop();
+    } else if (router.canPop()) {
+      router.pop();
     } else {
-      context.go(AppRoutes.scienceTraining);
+      router.go(AppRoutes.scienceTraining);
     }
   }
 
@@ -342,8 +408,13 @@ class _EyTopicScreenState extends ConsumerState<EyTopicScreen> {
   Widget build(BuildContext context) {
     final unit = _unit;
     final blueStars = ref.watch(gamificationRepositoryProvider).blueStars;
+    if (!_passAllowed) {
+      return const Scaffold(body: SizedBox.shrink());
+    }
     if (_isPractice &&
         !_starCharged &&
+        !_practiceWaived &&
+        !_ownsGroupPass() &&
         blueStars < StarEconomy.lessonAttemptCost) {
       return const Scaffold(
         body: BlueStarDepletedPanel(

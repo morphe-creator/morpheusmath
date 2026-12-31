@@ -95,6 +95,164 @@ bool followsJapaneseStroke(List<Offset> attempt, List<Offset> guide) {
   return distanceSum / 7 <= pathLimit;
 }
 
+/// 그림자 없이 쓴 손글씨를 목표 글자의 획 가이드와 모양으로 비교한다.
+///
+/// 위치와 크기는 글자가 차지한 영역(가로·세로 중 긴 쪽)에 맞춰 정규화하므로
+/// 칸의 구석에 작게 쓰거나 크게 써도 같은 모양이면 통과한다.
+/// 획 수와 획 순서는 요구하지 않는다(손가락 필기에서 획을 잇거나 나누는 경우 허용).
+/// 대신 양방향 거리(쓴 획 → 가이드, 가이드 → 쓴 획)를 함께 보아
+/// 전혀 다른 글자, 빠진 획, 빈 낙서는 걸러 낸다.
+bool matchesJapaneseFreehandShape(
+  List<List<Offset>> attempt,
+  List<StrokeGuide> guides, {
+  double threshold = 0.12,
+}) {
+  final guideStrokes = <List<Offset>>[
+    for (final g in guides)
+      if (g.points.isNotEmpty) g.points,
+  ];
+  final userStrokes = <List<Offset>>[
+    for (final s in attempt)
+      if (s.isNotEmpty && s.every((p) => p.dx.isFinite && p.dy.isFinite)) s,
+  ];
+  if (guideStrokes.isEmpty || userStrokes.isEmpty) return false;
+  if (userStrokes.length > guideStrokes.length * 3 + 3) return false;
+
+  List<Offset> cloud(List<List<Offset>> strokes) {
+    final pts = <Offset>[];
+    for (final s in strokes) {
+      if (s.length == 1) {
+        pts.add(s.first);
+        continue;
+      }
+      for (var i = 1; i < s.length; i++) {
+        final a = s[i - 1];
+        final b = s[i];
+        final len = (b - a).distance;
+        final n = math.max(1, (len / 0.02).ceil());
+        if (i == 1) pts.add(a);
+        for (var k = 1; k <= n; k++) {
+          pts.add(Offset.lerp(a, b, k / n)!);
+        }
+      }
+    }
+    return pts;
+  }
+
+  double spanOf(List<Offset> pts) {
+    var minX = double.infinity, minY = double.infinity;
+    var maxX = -double.infinity, maxY = -double.infinity;
+    for (final p in pts) {
+      minX = math.min(minX, p.dx);
+      maxX = math.max(maxX, p.dx);
+      minY = math.min(minY, p.dy);
+      maxY = math.max(maxY, p.dy);
+    }
+    return math.max(maxX - minX, maxY - minY);
+  }
+
+  List<Offset>? normalize(List<Offset> pts) {
+    var minX = double.infinity, minY = double.infinity;
+    var maxX = -double.infinity, maxY = -double.infinity;
+    for (final p in pts) {
+      minX = math.min(minX, p.dx);
+      maxX = math.max(maxX, p.dx);
+      minY = math.min(minY, p.dy);
+      maxY = math.max(maxY, p.dy);
+    }
+    final span = math.max(maxX - minX, maxY - minY);
+    if (span < 1e-6) return null;
+    final cx = (minX + maxX) / 2;
+    final cy = (minY + maxY) / 2;
+    return [
+      for (final p in pts)
+        Offset(0.5 + (p.dx - cx) / span, 0.5 + (p.dy - cy) / span),
+    ];
+  }
+
+  double pathLength(List<List<Offset>> strokes) {
+    var total = 0.0;
+    for (final s in strokes) {
+      for (var i = 1; i < s.length; i++) {
+        total += (s[i] - s[i - 1]).distance;
+      }
+    }
+    return total;
+  }
+
+  final rawUser = cloud(userStrokes);
+  // 점 하나짜리 낙서나 아주 작은 표시는 글자로 보지 않는다.
+  if (rawUser.length < 4 || spanOf(rawUser) < 0.08) return false;
+
+  final user = normalize(rawUser);
+  final guide = normalize(cloud(guideStrokes));
+  if (user == null || guide == null) return false;
+
+  // 정규화 좌표계에서 잉크 길이를 비교해, 지나치게 짧거나 덧그린 낙서를 거른다.
+  List<List<Offset>> renormalizeStrokes(List<List<Offset>> strokes) {
+    final all = [for (final s in strokes) ...s];
+    var minX = double.infinity, minY = double.infinity;
+    var maxX = -double.infinity, maxY = -double.infinity;
+    for (final p in all) {
+      minX = math.min(minX, p.dx);
+      maxX = math.max(maxX, p.dx);
+      minY = math.min(minY, p.dy);
+      maxY = math.max(maxY, p.dy);
+    }
+    final span = math.max(maxX - minX, maxY - minY);
+    final cx = (minX + maxX) / 2;
+    final cy = (minY + maxY) / 2;
+    return [
+      for (final s in strokes)
+        [
+          for (final p in s)
+            Offset(0.5 + (p.dx - cx) / span, 0.5 + (p.dy - cy) / span),
+        ],
+    ];
+  }
+
+  final userLen = pathLength(renormalizeStrokes(userStrokes));
+  final guideLen = pathLength(renormalizeStrokes(guideStrokes));
+  if (guideLen <= 0) return false;
+  final lengthRatio = userLen / guideLen;
+  if (lengthRatio < 0.45 || lengthRatio > 2.1) return false;
+
+  double nearest(Offset p, List<Offset> pts) {
+    var best = double.infinity;
+    for (final q in pts) {
+      final d = (p - q).distanceSquared;
+      if (d < best) best = d;
+    }
+    return math.sqrt(best);
+  }
+
+  List<double> distances(List<Offset> from, List<Offset> to) {
+    final ds = [for (final p in from) nearest(p, to)]..sort();
+    return ds;
+  }
+
+  double mean(List<double> ds) => ds.reduce((a, b) => a + b) / ds.length;
+  double pct(List<double> ds, double q) =>
+      ds[math.min(ds.length - 1, (q * (ds.length - 1)).round())];
+
+  final forward = distances(user, guide);
+  final backward = distances(guide, user);
+  final metric =
+      (mean(forward) + mean(backward)) / 2 +
+      0.5 * math.max(pct(forward, 0.9), pct(backward, 0.9));
+  return metric <= threshold;
+}
+
+/// ML Kit 후보 문자열과 목표 글자를 비교한다. 앞뒤 공백·사이 공백은 무시한다.
+bool japaneseInkCandidatesContain(List<String> candidates, String target) {
+  final t = target.replaceAll(RegExp(r'\s+'), '');
+  if (t.isEmpty) return false;
+  for (final c in candidates) {
+    if (c.replaceAll(RegExp(r'\s+'), '') == t) return true;
+  }
+  return false;
+}
+
 class StrokeTracingCanvas extends StatefulWidget {
   const StrokeTracingCanvas({
     super.key,
@@ -112,6 +270,7 @@ class StrokeTracingCanvas extends StatefulWidget {
     this.allowHintPeek = false,
     this.recognitionButtonLabel = '필기 인식',
     this.statusOverride,
+    this.showFeedbackPopup = true,
     this.onListen,
     this.listenLabel = '발음 듣기',
   });
@@ -149,6 +308,9 @@ class StrokeTracingCanvas extends StatefulWidget {
 
   /// 외부에서 안내 문구를 덮어쓸 때 사용(선택).
   final String? statusOverride;
+
+  /// Hide transient tracing instructions after the learner completes a character.
+  final bool showFeedbackPopup;
 
   /// 좌우 사이드 도구 배치([expand])에서 왼쪽 컬럼에 「발음 듣기」를 둘 때 사용.
   final VoidCallback? onListen;
@@ -363,17 +525,19 @@ class _StrokeTracingCanvasState extends State<StrokeTracingCanvas>
 
   bool get _hasInk => _userStrokes.isNotEmpty || _retryStroke != null;
 
-  bool _fallbackStrokeMatch() {
+  List<List<Offset>> get _freehandInk => [
+    ..._userStrokes,
+    ?_retryStroke,
+  ];
+
+  /// 그림자 없는 필기의 모양 보조 판정.
+  bool _fallbackStrokeMatch({double threshold = 0.12}) {
     if (widget.strokes.isEmpty) return _userStrokes.isNotEmpty;
-    if (_userStrokes.length != widget.strokes.length) return false;
-    for (var i = 0; i < widget.strokes.length; i++) {
-      final guide = widget.strokes[i].points;
-      if (guide.length < 2) continue;
-      if (!followsJapaneseStroke(_userStrokes[i], guide)) {
-        return false;
-      }
-    }
-    return true;
+    return matchesJapaneseFreehandShape(
+      _freehandInk,
+      widget.strokes,
+      threshold: threshold,
+    );
   }
 
   Future<void> _runInkCheck() async {
@@ -404,7 +568,12 @@ class _StrokeTracingCanvasState extends State<StrokeTracingCanvas>
         candidates = const [];
       }
       if (!mounted || revision != _inkRevision) return;
-      final matched = candidates.contains(target);
+      var matched = japaneseInkCandidatesContain(candidates, target);
+      // ML Kit이 아무 후보도 주지 못하면(모델 준비 실패 등) 모양 보조 판정으로
+      // 확인한다. 다른 글자로 읽힌 경우에는 ML Kit 판정을 따른다.
+      if (!matched && candidates.isEmpty && widget.strokes.isNotEmpty) {
+        matched = _fallbackStrokeMatch();
+      }
       setState(() {
         _recognizing = false;
         _inkMatched = matched;
@@ -508,14 +677,14 @@ class _StrokeTracingCanvasState extends State<StrokeTracingCanvas>
       return drawn == 0 ? '캔버스에 자유롭게 써 보세요.' : '현재 $drawn획 작성 중';
     }
     if (drawn == 0) {
-      return '총 $expected획 · 번호 순서대로 그림자 위를 따라 써 보세요.';
+      return '번호 순서대로 그림자 위를 따라 써 보세요.';
     }
     if (drawn < expected) {
       final nextHint = widget.strokes[drawn].hint;
       return '$drawn / $expected획 작성 완료${nextHint != null ? " · 다음: $nextHint" : ""}';
     }
     if (drawn == expected) {
-      return '총 $expected획 완료! 아주 깔끔하게 따라 썼어요.';
+      return '따라쓰기 완료! 아주 깔끔하게 따라 썼어요.';
     }
     return '$drawn획 작성됨 (권장 $expected획 · 지우거나 되돌려 다시 써 볼 수 있어요)';
   }
@@ -621,18 +790,16 @@ class _StrokeTracingCanvasState extends State<StrokeTracingCanvas>
 
     if (widget.expand) {
       // 좌우 남는 공간에 도구 버튼을 세로로 두고, 가운데 정사각형 캔버스를 크게 쓴다.
+      // 안내 팝업은 자리를 차지하지 않고, 글씨판 바깥 위쪽(진한 띠 위)에 잠깐 겹쳐 띄운다.
       return LayoutBuilder(
         builder: (context, constraints) {
           final w = constraints.maxWidth;
-          final sideWidth = w < 420 ? 76.0 : (w < 560 ? 92.0 : 104.0);
-          final compactSide = sideWidth < 90;
-          return Column(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
+          final sideWidth = w < 420 ? 92.0 : (w < 560 ? 96.0 : 100.0);
+          const compactSide = true;
+          return Stack(
+            clipBehavior: Clip.none,
             children: [
-              popupAboveBoard,
-              const SizedBox(height: 4),
-              Expanded(
-                child: Row(
+              Row(
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
                     SizedBox(
@@ -647,6 +814,29 @@ class _StrokeTracingCanvasState extends State<StrokeTracingCanvas>
                       child: _sideColumn(_rightTools(compactSide)),
                     ),
                   ],
+              ),
+              if (widget.showFeedbackPopup)
+                Positioned(
+                left: 4,
+                right: 92,
+                top: -42,
+                height: 36,
+                child: IgnorePointer(
+                  child: AnimatedOpacity(
+                    key: const ValueKey('second-lang-tracing-popup'),
+                    opacity: _popupVisible ? 1 : 0,
+                    duration: const Duration(milliseconds: 320),
+                    curve: Curves.easeOut,
+                    child: Center(
+                      child: FittedBox(
+                        fit: BoxFit.scaleDown,
+                        child: _FeedbackPopup(
+                          text: _popupText,
+                          tone: _popupTone,
+                        ),
+                      ),
+                    ),
+                  ),
                 ),
               ),
             ],
@@ -659,7 +849,7 @@ class _StrokeTracingCanvasState extends State<StrokeTracingCanvas>
       crossAxisAlignment: CrossAxisAlignment.stretch,
       mainAxisSize: MainAxisSize.min,
       children: [
-        popupAboveBoard,
+        if (widget.showFeedbackPopup) popupAboveBoard,
         const SizedBox(height: 4),
         canvasBox,
         const SizedBox(height: 10),
@@ -746,7 +936,11 @@ class _StrokeTracingCanvasState extends State<StrokeTracingCanvas>
         _SideToolButton(
           key: const ValueKey('second-lang-ink-check'),
           icon: Icons.auto_fix_high_rounded,
-          label: _recognizing ? '인식 중...' : widget.recognitionButtonLabel,
+          label: _recognizing
+              ? '인식 중...'
+              : widget.recognitionButtonLabel == '필기 인식 확인'
+              ? '인식 확인'
+              : widget.recognitionButtonLabel,
           compact: compact,
           tone: _SideTone.primary,
           accent: widget.accentColor,
@@ -971,7 +1165,7 @@ class _SideToolButton extends StatelessWidget {
           borderRadius: BorderRadius.circular(12),
           onTap: onPressed,
           child: Container(
-            constraints: BoxConstraints(minHeight: compact ? 54 : 60),
+            constraints: BoxConstraints(minHeight: compact ? 46 : 60),
             padding: const EdgeInsets.symmetric(horizontal: 4, vertical: 7),
             decoration: BoxDecoration(
               borderRadius: BorderRadius.circular(12),

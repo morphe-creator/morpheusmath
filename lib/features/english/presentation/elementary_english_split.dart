@@ -11,9 +11,11 @@ class ElementaryEnglishSplit extends StatelessWidget {
     required this.activityScrollKey,
     required this.materialKey,
     required this.activityKey,
+    this.fixedLayout = false,
   });
 
   final Widget material, activity;
+  final bool fixedLayout;
   final Key activityScrollKey, materialKey, activityKey;
 
   @override
@@ -23,6 +25,16 @@ class ElementaryEnglishSplit extends StatelessWidget {
     final right = KeyedSubtree(key: activityKey, child: activity);
     return LayoutBuilder(
       builder: (context, frame) {
+        if (fixedLayout && frame.maxWidth >= 680) {
+          return Row(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              Expanded(flex: 46, child: left),
+              const SizedBox(width: 8),
+              Expanded(flex: 54, child: right),
+            ],
+          );
+        }
         final split = profile.splitSideBySide && frame.maxWidth >= 680;
         if (!split) {
           return SingleChildScrollView(

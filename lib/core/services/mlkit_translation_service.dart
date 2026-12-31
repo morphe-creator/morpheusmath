@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:morpheusmath/core/services/family_access_policy.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:google_mlkit_translation/google_mlkit_translation.dart';
 
@@ -43,11 +44,13 @@ class MlKitTranslationService {
       final ko = TranslateLanguage.korean.bcpCode;
 
       if (!await _modelManager.isModelDownloaded(en)) {
+        if (!FamilyAccessPolicy.externalAiAndMediaAllowed) return false;
         await _modelManager.downloadModel(en, isWifiRequired: wifiOnly);
       }
       _enReady = true;
 
       if (!await _modelManager.isModelDownloaded(ko)) {
+        if (!FamilyAccessPolicy.externalAiAndMediaAllowed) return false;
         await _modelManager.downloadModel(ko, isWifiRequired: wifiOnly);
       }
       _koReady = true;
@@ -65,7 +68,7 @@ class MlKitTranslationService {
   /// Translate one English word to Korean using the on-device model.
   /// Caller is expected to have called ensureModelsDownloaded() beforehand (or it will try).
   Future<String> translateWord(String word) async {
-    await ensureModelsDownloaded();
+    if (!await ensureModelsDownloaded()) throw StateError('Offline translation model is not installed');
 
     final translator = OnDeviceTranslator(
       sourceLanguage: TranslateLanguage.english,
@@ -82,7 +85,7 @@ class MlKitTranslationService {
 
   /// Batch version (used by the memorization list builder).
   Future<Map<String, String>> translateWords(List<String> words) async {
-    await ensureModelsDownloaded();
+    if (!await ensureModelsDownloaded()) throw StateError('Offline translation model is not installed');
 
     final translator = OnDeviceTranslator(
       sourceLanguage: TranslateLanguage.english,

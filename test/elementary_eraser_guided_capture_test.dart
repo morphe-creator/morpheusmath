@@ -9,6 +9,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:morpheusmath/core/services/quiz_sound_service.dart';
 import 'package:morpheusmath/core/services/word_tts_service.dart';
+import 'package:morpheusmath/core/tts/english_reading_voice.dart';
 import 'package:morpheusmath/core/theme/app_theme.dart';
 import 'package:morpheusmath/features/english/presentation/elementary_english_reading_screen.dart';
 import 'package:morpheusmath/features/english/presentation/english_eraser_guided_screen.dart';
@@ -20,6 +21,8 @@ const _scene = 'assets/english_reading/grade2.webp';
 Finder k(String id) => find.byKey(ValueKey(id));
 
 class _QuietTts implements WordTtsService {
+  @override
+  Future<void> speakReadingRoleAtRateWhile(String line,double rate,bool Function() guard,EnglishReadingRole role,bool korean) async {}
   @override
   Future<void> speakEnglish(String line) async {}
   @override
@@ -171,7 +174,12 @@ void main() {
   testWidgets('public grade-2 catalog entry opens guided lesson', (t) async {
     _viewport(t);
     _serveProjectAssets(t);
-    SharedPreferences.setMockInitialValues({});
+    // This test exercises the entitled reader route; it must not bypass the live gate.
+    SharedPreferences.setMockInitialValues({
+      'direct_content_unlocks_v1': <String>[
+        'learningPass:elem_english_reading:all',
+      ],
+    });
     await t.pumpWidget(
       _app(const ElementaryEnglishReadingScreen(enableReviewedPreview: false)),
     );
@@ -180,6 +188,9 @@ void main() {
       await _tap(t, 'english-travel-skip');
     }
     await _tap(t, 'english-reading-grade-2');
+    // Landscape grade tabs select the catalog; opening its recommended lesson
+    // is the second tap (portrait's old direct entry is a different route).
+    await _tap(t, 'english-reading-recommend');
     expect(find.byType(EnglishEraserGuidedScreen), findsOneWidget);
     expect(k('eraser-next'), findsOneWidget);
     expect(t.takeException(), isNull);
@@ -339,9 +350,12 @@ void main() {
       await _tap(t, 'eraser-open-test');
       await throughIntro();
       await _tap(t, 'eraser-hint');
+      expect(k('eraser-found-ring'), findsNothing);
+      expect(k('english-reading-horongi-hint-ring'), findsOneWidget);
+      expect(sounds, 3, reason: 'revealing the hint is not scored as a hit');
+      await _tap(t, 'eraser-hotspot');
       expect(k('eraser-found-ring'), findsOneWidget);
-      expect(sounds, 3, reason: 'revealing the answer is not scored as a hit');
-      expect(find.textContaining('여기 있지'), findsWidgets);
+      expect(sounds, 4, reason: 'actual hit after hint is scored exactly once');
       await next();
       expect(k('eraser-option-1'), findsOneWidget);
       expect(t.takeException(), isNull);

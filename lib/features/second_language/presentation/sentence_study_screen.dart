@@ -15,6 +15,7 @@ import 'package:morpheusmath/features/second_language/presentation/kanji_study_s
 import 'package:morpheusmath/features/second_language/presentation/reading_quiz_screen.dart';
 import 'package:morpheusmath/features/second_language/presentation/widgets/second_language_chrome.dart';
 import 'package:morpheusmath/features/second_language/presentation/widgets/sentence_step_template.dart';
+import 'package:morpheusmath/features/second_language/services/japanese_correct_sound.dart';
 import 'package:morpheusmath/features/second_language/services/japanese_tts_client.dart';
 
 class SentenceStudyScreen extends ConsumerStatefulWidget {
@@ -86,6 +87,7 @@ class _SentenceStudyScreenState extends ConsumerState<SentenceStudyScreen> {
   int _quizCorrect = 0;
   bool _quizFinished = false;
   final List<ReadingQuizItem> _quizWrong = [];
+  Future<void>? _answerSound;
 
   SchoolLessonSteps get _lesson => widget.unit.lesson;
   List<LanguageExampleWord> get _vocab =>
@@ -126,7 +128,9 @@ class _SentenceStudyScreenState extends ConsumerState<SentenceStudyScreen> {
   }
 
   Future<void> _speak(String text, {bool slow = false}) async {
-    if (text.trim().isEmpty) return;
+    final pendingSound = _answerSound;
+    if (pendingSound != null) await pendingSound;
+    if (!mounted || text.trim().isEmpty) return;
     final ok = slow ? await _tts.speakSlow(text) : await _tts.speakNormal(text);
     if (!mounted || ok) return;
     ScaffoldMessenger.of(context).showSnackBar(
@@ -1339,7 +1343,8 @@ class _SentenceStudyScreenState extends ConsumerState<SentenceStudyScreen> {
   SentenceBuildItem? get _currentBuild =>
       _builds.isEmpty ? null : _builds[_buildIndex.clamp(0, _builds.length - 1)];
 
-  void _checkBuild() {
+  Future<void> _checkBuild() async {
+    if (_buildCorrect == true) return;
     final item = _currentBuild;
     if (item == null) return;
     final made = [for (final i in _picked) item.tokens[i]];
@@ -1350,7 +1355,16 @@ class _SentenceStudyScreenState extends ConsumerState<SentenceStudyScreen> {
       _buildCorrect = ok;
       if (ok) _solvedBuilds.add(_buildIndex);
     });
-    if (ok) _speak(item.sentence);
+    if (ok) {
+      final index = _buildIndex;
+      final sound = playJapaneseCorrectSound(context, beforePlay: _tts.stop);
+      _answerSound = sound;
+      await sound;
+      if (mounted && _step == 3 && _buildIndex == index &&
+          _buildCorrect == true) {
+        await _speak(item.sentence);
+      }
+    }
   }
 
   Widget _buildLeftPane() {
@@ -1590,6 +1604,9 @@ class _SentenceStudyScreenState extends ConsumerState<SentenceStudyScreen> {
         _quizWrong.add(item);
       }
     });
+    if (_quizSubmitted == index && index == _quiz[_quizIndex].correctIndex) {
+      _answerSound = playJapaneseCorrectSound(context, beforePlay: _tts.stop);
+    }
   }
 
   void _nextQuiz() {

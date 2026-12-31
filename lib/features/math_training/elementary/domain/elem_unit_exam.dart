@@ -90,9 +90,9 @@ abstract final class ElemUnitExam {
       ElemProblem draw(int i) {
         if (step == null) {
           final s = basics[i % basics.length];
-          return elemOrderChoices(s.gen(random, (i ~/ basics.length) % 10));
+          return elemOrderChoices(s.gen(random, (i ~/ basics.length) % 10), choiceSeed: nextHardDbChoiceSeed());
         }
-        return elemOrderChoices(step.gen(random, i % 10).problem);
+        return elemOrderChoices(step.gen(random, i % 10).problem, choiceSeed: nextHardDbChoiceSeed());
       }
 
       // 1단계: 학생 눈에 같은 문항이 없게.

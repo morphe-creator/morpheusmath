@@ -13,6 +13,7 @@ import 'package:morpheusmath/core/constants/storage_keys.dart';
 import 'package:morpheusmath/core/services/settings_repository.dart';
 import 'package:morpheusmath/core/widgets/study_template/study_template.dart';
 import 'package:morpheusmath/features/science/elementary/data/elem_science_courses.dart';
+import 'package:morpheusmath/features/science/elementary/data/elem_science_g1_webp_slots.dart';
 import 'package:morpheusmath/features/science/elementary/data/elem_science_g2_webp_slots.dart';
 import 'package:morpheusmath/features/science/elementary/data/elem_science_g3_webp_slots.dart';
 import 'package:morpheusmath/features/science/elementary/data/elem_science_g4_webp_slots.dart';
@@ -63,6 +64,7 @@ Future<void> _clear(WidgetTester tester) async {
 
 /// 학년 → (슬롯 맵, 준비된 id).
 final _grades = <int, (Map<String, String>, Set<String>)>{
+  1: (kElemSciG1WebpSlots, kElemSciG1WebpReady),
   2: (kElemSciG2WebpSlots, kElemSciG2WebpReady),
   3: (kElemSciG3WebpSlots, kElemSciG3WebpReady),
   4: (kElemSciG4WebpSlots, kElemSciG4WebpReady),

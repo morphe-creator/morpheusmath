@@ -1,4 +1,5 @@
 import 'dart:math';
+import 'entrance_social_diagnostic_materials.dart';
 import 'package:morpheusmath/features/social/elementary/data/elem_social_courses.dart';
 
 import 'package:morpheusmath/features/entrance_exam/domain/entrance_exam_models.dart';
@@ -61,6 +62,7 @@ List<EntranceSessionItem> entranceSocialPool(LearnerGradeChoice grade) {
       for (final course in RevisedSocial3F.integratedCourses)
         for (final id in RevisedSocial3F.unitsFor(course))
           for (final q in RevisedSocial3F.itemsFor(id))
+            if (!entranceSocialDiagnosticImageHold.contains(q.id))
             EntranceSessionItem(
               levelId: id,
               openId: id,
@@ -69,7 +71,7 @@ List<EntranceSessionItem> entranceSocialPool(LearnerGradeChoice grade) {
               area: EntranceArea.social,
               kind: EntranceItemKind.mc,
               question: q.prompt,
-              passage: q.source,
+              passage: entranceSocialDiagnosticPassage(q.id, q.source),
               choices: q.choices,
               correctIndex: q.answerIndex,
               explanation: q.explanation,

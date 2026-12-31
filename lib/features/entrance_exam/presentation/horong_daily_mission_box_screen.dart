@@ -21,7 +21,9 @@ import 'package:morpheusmath/features/horong_orb/data/horong_orb_wallet.dart';
 import 'package:morpheusmath/features/math_diagnostic/data/learner_grade_repository.dart';
 import 'package:morpheusmath/features/math_diagnostic/domain/learner_grade_preference.dart';
 import 'package:morpheusmath/features/math_diagnostic/presentation/math_diagnostic_paper.dart';
-import 'package:morpheusmath/features/math_training/data/skill_levels.dart';
+import 'package:morpheusmath/features/entrance_exam/domain/entrance_new_lab_math_adapter.dart';
+import 'package:morpheusmath/features/math_training/elementary/presentation/elem_course_screen.dart';
+import 'package:morpheusmath/features/math_training/elementary/domain/elem_high_subject.dart';
 import 'package:morpheusmath/features/nonfiction/data/nonfiction_catalog.dart';
 import 'package:morpheusmath/features/social/presentation/social_study_chrome.dart';
 
@@ -107,8 +109,69 @@ class _HorongDailyMissionBoxScreenState
       ).showSnackBar(const SnackBar(content: Text('이 단원은 아직 열 수 없어요.')));
       return;
     }
+    if (slot.levelId == 'mission-highMathScope' && slot.subject == EntranceSubject.math) {
+      if (_openingSubjectMission) return;
+      _openingSubjectMission = true;
+      final day = DateTime.now();
+      try {
+        final scope = await showDialog<ElemHighSubject>(
+          context: context,
+          builder: (ctx) => SimpleDialog(
+            title: const Text('고3 선택과목을 골라 주세요'),
+            children: [
+              for (final s in entranceHighMathSubjectsFor(LearnerGradeChoice.h3))
+                SimpleDialogOption(
+                  onPressed: () => Navigator.pop(ctx, s),
+                  child: Text(s.label),
+                ),
+            ],
+          ),
+        );
+        if (scope == null || !mounted) return;
+        var completed = false;
+        await Navigator.of(context).push(MaterialPageRoute<void>(
+          builder: (_) => ElemCourseScreen(
+            grade: 12, subject: scope,
+            onPracticeCompleted: (id) { if (scope.unitIds.contains(id)) completed = true; },
+          ),
+        ));
+        if (completed && mounted && horongSameDay(day, DateTime.now())) {
+          await ref.read(horongDailyMissionControllerProvider.notifier).markSlotDone(slot.kind);
+        }
+        if (mounted) await _refresh();
+      } finally { _openingSubjectMission = false; }
+      return;
+    }
+    final lab = parseEntranceNewLabLevelId(slot.levelId);
+    if (lab != null && slot.subject == EntranceSubject.math) {
+      if (_openingSubjectMission) return;
+      _openingSubjectMission = true;
+      final day = DateTime.now();
+      var completed = false;
+      try {
+        await Navigator.of(context).push(MaterialPageRoute<void>(
+          builder: (_) => ElemCourseScreen(
+            grade: lab.grade,
+            initialUnitId: lab.unit.id,
+            subject: entranceHighMathSubjectOfLevel(slot.levelId),
+            onPracticeCompleted: (id) {
+              if (id == lab.unit.id) completed = true;
+            },
+          ),
+        ));
+        if (completed && mounted && horongSameDay(day, DateTime.now())) {
+          await ref.read(horongDailyMissionControllerProvider.notifier)
+              .markSlotDone(slot.kind);
+        }
+        if (mounted) await _refresh();
+      } finally {
+        _openingSubjectMission = false;
+      }
+      return;
+    }
     final subject = slot.subject;
-    if (subject != null && supportsSubjectMission(subject)) {
+    if (subject == EntranceSubject.math) return;
+    if (subject != null && (supportsSubjectMission(subject) || supportsLanguageMission(subject))) {
       if (_openingSubjectMission) return;
       _openingSubjectMission = true;
       try {
@@ -123,8 +186,10 @@ class _HorongDailyMissionBoxScreenState
           suggestedId: slot.kind == HorongMissionKind.recommended
               ? slot.levelId
               : null,
+          requiredId: supportsLanguageMission(subject) || slot.kind == HorongMissionKind.recommended ? slot.levelId : null,
         );
         if (completed != null &&
+            (!(supportsLanguageMission(subject) || slot.kind == HorongMissionKind.recommended) || completed == slot.levelId) &&
             mounted &&
             horongSameDay(day, DateTime.now())) {
           await ref
@@ -322,10 +387,7 @@ class HorongMissionEnvelopeCard extends StatelessWidget {
                     fontWeight: FontWeight.w800,
                   ),
                 ),
-                if (!slot.done &&
-                    !supportsSubjectMission(
-                      slot.subject ?? EntranceSubject.math,
-                    )) ...[
+                if (!slot.done && slot.known && slot.subject == EntranceSubject.history) ...[
                   const SizedBox(height: 4),
                   Align(
                     alignment: Alignment.centerLeft,
@@ -374,15 +436,6 @@ Future<bool> openHorongMissionSlot(
 ) async {
   final id = slot.levelId;
   if (id.isEmpty) return false;
-  final count = slot.kind == HorongMissionKind.arithmetic
-      ? 10
-      : (slot.kind == HorongMissionKind.recommended ? 5 : 10);
-  if (findSkillLevel(id) != null) {
-    await context.push(
-      '${AppRoutes.mathQuiz}?levelId=${Uri.encodeQueryComponent(id)}&count=$count',
-    );
-    return true;
-  }
   final area = switch (slot.subject) {
     EntranceSubject.korean =>
       slot.kind == HorongMissionKind.nonfiction

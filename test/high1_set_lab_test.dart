@@ -325,7 +325,10 @@ void _checkShape(ElemProblem p, String where) {
   for (final t in texts) {
     expect(t.contains('^'), isFalse, reason: '$where: ^ 대신 위첨자를 써야 함: $t');
     expect(t.contains('/'), isFalse, reason: '$where: /는 분수로 그려짐: $t');
-    expect(RegExp(r'\((은|는|이|가|을|를|과|와)\)').hasMatch(t), isFalse, reason: '$where: 조사 자리표시 남음: $t');
+    expect(RegExp(r'\((은|는|이|가|을|를|과|와)\)').hasMatch(
+        // 줄 처음에 오는 조건 번호 (가)는 조사 자리표시가 아니다.
+        t.replaceAllMapped(RegExp(r'(^|\n)\(가\) '), (m) => m.group(1)!)), isFalse,
+        reason: '$where: 조사 자리표시 남음: $t');
     expect(RegExp(r'(^|[^0-9A-Za-z])-\d').hasMatch(t), isFalse, reason: '$where: 음수는 −로: $t');
     expect(t.contains('중4'), isFalse, reason: where);
     expect(t.contains('풀이: 풀이'), isFalse, reason: where);

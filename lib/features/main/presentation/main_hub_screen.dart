@@ -7,7 +7,9 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:morpheusmath/core/router/app_router.dart';
 import 'package:morpheusmath/core/constants/admin_config.dart';
+import 'package:morpheusmath/core/constants/storage_keys.dart';
 import 'package:morpheusmath/core/services/cloud_ai_provider_utils.dart';
+import 'package:morpheusmath/core/services/family_access_policy.dart';
 import 'package:morpheusmath/core/services/quiz_sound_service.dart';
 import 'package:morpheusmath/core/services/settings_repository.dart';
 import 'package:morpheusmath/core/services/teacher_entitlement.dart';
@@ -17,6 +19,7 @@ import 'package:morpheusmath/features/main/presentation/widgets/hub_tap_object.d
 import 'package:morpheusmath/features/main/presentation/widgets/lobby_star_claim.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/lobby_connection_banner.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/lobby_door_plaque_label.dart';
+import 'package:morpheusmath/features/main/presentation/widgets/lobby_parental_consent_dialog.dart';
 import 'package:morpheusmath/features/settings/presentation/settings_sheet.dart';
 import 'package:morpheusmath/features/duel/presentation/duel_invite_prompt_listener.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/lobby_study_hub_button.dart';
@@ -30,7 +33,6 @@ import 'package:morpheusmath/features/entrance_exam/presentation/horong_daily_mi
 import 'package:morpheusmath/features/entrance_exam/presentation/horong_memory_orb_plate.dart';
 import 'package:morpheusmath/features/horong_orb/data/horong_orb_wallet.dart';
 import 'package:morpheusmath/features/math_diagnostic/data/learner_grade_repository.dart';
-import 'package:morpheusmath/features/math_diagnostic/domain/learner_grade_preference.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/lobby_button_style.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/lobby_annex_button.dart';
 import 'package:morpheusmath/features/main/presentation/widgets/lobby_entrance_exam_button.dart';
@@ -130,8 +132,29 @@ class _MainHubScreenState extends ConsumerState<MainHubScreen> {
     );
     Future<void>.delayed(const Duration(seconds: 5), _promptOwnerConflictOnce);
     WidgetsBinding.instance.addPostFrameCallback(
-      (_) => unawaited(_maybeShowEntranceApplicationOnce()),
+      (_) => unawaited(_showLobbyPromptsOnce()),
     );
+  }
+
+  Future<void> _showLobbyPromptsOnce() async {
+    if (!mounted) return;
+    if (FamilyAccessPolicy.isRestrictedAgeLocalOnly) {
+      final prefs = ref.read(sharedPreferencesProvider);
+      final cached = prefs.getString(StorageKeys.userInviteCodeCache);
+      await LobbyParentalConsentPrompt.maybeShow(
+        context,
+        prefs: prefs,
+        existingInviteCode: (cached == null || cached.isEmpty) ? null : cached,
+        studentOwnEmail: ref.read(googleAccountProvider)?.email,
+        onPolicyChanged: () {
+          if (!mounted) return;
+          ref.invalidate(googleAccountProvider);
+          setState(() {});
+        },
+      );
+    }
+    if (!mounted) return;
+    await _maybeShowEntranceApplicationOnce();
   }
 
   Future<void> _maybeShowEntranceApplicationOnce() async {
@@ -145,25 +168,8 @@ class _MainHubScreenState extends ConsumerState<MainHubScreen> {
     if (!mounted) return;
     final choice = await showEntranceStartChoiceDialog(context);
     if (!mounted || choice != EntranceStartChoice.takeExam) return;
-    final result = await Navigator.of(
-      context,
-    ).push(EntranceApplicationScreen.route(firstVisit: true));
-    if (!mounted || result != LearnerGradeChoice.none) return;
-    await showDialog<void>(
-      context: context,
-      builder: (dialogContext) => AlertDialog(
-        key: const ValueKey('entrance-application-deferred-guide'),
-        title: const Text('입학시험은 나중에도 볼 수 있어요'),
-        content: const Text(
-          '로비의 진단평가 버튼이나 호롱, 성적표를 누르면 입학 원서를 다시 작성하고 진단평가를 시작할 수 있어요.',
-        ),
-        actions: [
-          FilledButton(
-            onPressed: () => Navigator.of(dialogContext).pop(),
-            child: const Text('알겠어요'),
-          ),
-        ],
-      ),
+    await Navigator.of(context).push(
+      EntranceApplicationScreen.route(firstVisit: true),
     );
   }
 
